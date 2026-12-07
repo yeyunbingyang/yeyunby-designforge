@@ -35,6 +35,8 @@
 - .agents/skills：Agent Skills。
 - docs：产品、架构、数据模型和迁移文档。
 
+WebUI 标签页图标使用 `apps/frontend/public/favicon.svg`，构建后通过 `/favicon.svg` 提供，独立浏览器和 ToolOrbit 内嵌页面共用此入口。
+
 ## 本地开发
 
 ### 前端
