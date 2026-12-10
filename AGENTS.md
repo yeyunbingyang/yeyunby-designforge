@@ -2,9 +2,9 @@
 
 ## 项目架构
 
-本项目是一个统一平台 Monorepo。apps 只包含：
-- apps/frontend：React + TypeScript + Vite。
-- apps/backend：Python + FastAPI。
+本项目是一个统一平台 Monorepo。app 包含：
+- app/frontend：React + TypeScript + Vite。
+- app/backend：Python + FastAPI。
 
 不得为 Style Explorer、Design Systems、Page Library、Component Library、Motion Library、Source Center、Research Center 或 AI Workspace 创建独立 App。它们属于统一前端和后端中的业务模块。
 
@@ -14,8 +14,8 @@
 
 - content：经过整理、可正式浏览和复用的设计资产。
 - docs/sources：外部来源、原始采集、研究证据和许可证信息。
-- apps/frontend：页面、业务 Feature、共享组件、API Client 和样式。
-- apps/backend：API、业务模块、服务层、Repository、数据库和集成。
+- app/frontend：页面、业务 Feature、共享组件、API Client 和样式。
+- app/backend：API、业务模块、服务层、Repository、数据库和集成。
 - tools：通用采集、转换、迁移和校验脚本。
 - docs：PRD、架构、数据模型、迁移和验收规范。
 - .agents/skills：Agent Skill 的规范入口。

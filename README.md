@@ -23,19 +23,19 @@
 | API | REST / JSON，统一前缀 /api/v1 |
 | 资源 | Markdown、JSON、HTML、CSS、图片和源码 |
 
-这是一个单仓库统一平台。apps 只包含 apps/frontend 与 apps/backend；Style Explorer、Design Systems、Page Library、Component Library、Motion Library、Source Center、Research Center、AI Workspace 和 Settings 均属于同一个平台内部的业务模块。
+这是一个单仓库统一平台。app 包含 app/frontend 与 app/backend；Style Explorer、Design Systems、Page Library、Component Library、Motion Library、Source Center、Research Center、AI Workspace 和 Settings 均属于同一个平台内部的业务模块。
 
 ## 目录
 
-- apps/frontend：统一 React 网站。
-- apps/backend：统一 FastAPI 服务和 SQLite 数据访问。
+- app/frontend：统一 React 网站。
+- app/backend：统一 FastAPI 服务和 SQLite 数据访问。
 - content：已整理的正式设计资源。
 - docs/sources：外部来源、原始归档和研究证据。
 - tools：采集、迁移、转换和校验工具。
 - .agents/skills：Agent Skills。
 - docs：产品、架构、数据模型和迁移文档。
 
-WebUI 标签页图标使用 `apps/frontend/public/favicon.svg`，构建后通过 `/favicon.svg` 提供，独立浏览器和 ToolOrbit 内嵌页面共用此入口。
+WebUI 标签页图标使用 `app/frontend/public/favicon.svg`，构建后通过 `/favicon.svg` 提供，独立浏览器和 ToolOrbit 内嵌页面共用此入口。
 
 ## 本地开发
 
@@ -43,7 +43,7 @@ WebUI 标签页图标使用 `apps/frontend/public/favicon.svg`，构建后通过
 
 需要 Node.js 20+。
 
-    cd apps/frontend
+    cd app/frontend
     npm install
     npm run dev
 
@@ -53,7 +53,7 @@ WebUI 标签页图标使用 `apps/frontend/public/favicon.svg`，构建后通过
 
 需要 Python 3.11+。
 
-    cd apps/backend
+    cd app/backend
     python -m venv .venv
     # Windows PowerShell: .venv\Scripts\Activate.ps1
     # macOS / Linux: source .venv/bin/activate

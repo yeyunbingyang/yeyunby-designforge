@@ -1,6 +1,6 @@
 # Applications
 
-apps/ 只承载统一平台的两个运行工程：
+app/ 只承载统一平台的两个运行工程：
 
 - frontend：React + TypeScript + Vite，负责全部平台页面与交互。
 - backend：Python + FastAPI，负责全部 API、业务逻辑和 SQLite 数据访问。

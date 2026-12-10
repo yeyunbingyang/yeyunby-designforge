@@ -9,8 +9,8 @@ Yeyunby DesignForge 是统一的 UI 设计研究、设计知识管理、资源�
 ## 2. 产品形态与技术决策
 
 - 单一统一平台，不拆分多个业务 App。
-- 前端：React + TypeScript + Vite，apps/frontend。
-- 后端：Python + FastAPI，apps/backend。
+- 前端：React + TypeScript + Vite，app/frontend。
+- 后端：Python + FastAPI，app/backend。
 - 数据库：SQLite，SQLAlchemy 2.x + Alembic。
 - API：REST / JSON，统一前缀 /api/v1。
 - 资源文件：Markdown、JSON、HTML、CSS、SVG、图片和代码。

@@ -3,7 +3,7 @@
 ## 1. 根目录
 
     yeyunby-designforge/
-    ├── apps/
+    ├── app/
     │   ├── frontend/
     │   └── backend/
     ├── content/
@@ -28,11 +28,11 @@
     ├── AGENTS.md
     └── manifest.json
 
-apps 只包含统一平台的 frontend 和 backend，不创建 showcase、studio、api 等并列业务应用。
+app 包含统一平台的 frontend 和 backend，不创建 showcase、studio、api 等并列业务应用。
 
 ## 2. 前端
 
-    apps/frontend/
+    app/frontend/
     ├── public/
     ├── src/
     │   ├── app/                 # 路由、Providers、布局和应用配置
@@ -63,7 +63,7 @@ pages 只负责路由组合；features 承载业务界面和状态；components 
 
 ## 3. 后端
 
-    apps/backend/
+    app/backend/
     ├── app/
     │   ├── main.py
     │   ├── core/
@@ -130,10 +130,10 @@ pages 只负责路由组合；features 承载业务界面和状态；components 
 
 | 内容 | 归属 |
 | --- | --- |
-| React 页面与组件 | apps/frontend |
-| FastAPI 路由与业务逻辑 | apps/backend |
-| SQLite 数据库 | apps/backend/data，运行时生成 |
-| 上传与生成文件 | apps/backend/storage，运行时生成 |
+| React 页面与组件 | app/frontend |
+| FastAPI 路由与业务逻辑 | app/backend |
+| SQLite 数据库 | app/backend/data，运行时生成 |
+| 上传与生成文件 | app/backend/storage，运行时生成 |
 | 正式设计资产 | content |
 | 外部原始资料与研究证据 | docs/sources |
 | Agent Skill | .agents/skills |

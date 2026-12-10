@@ -7,7 +7,7 @@ function Test-ProjectEnvironment {
     }
     & python.exe -c 'import http.server, sys; print(sys.version.split()[0]); sys.exit(sys.version_info < (3, 8))' | Out-Host
     if ($LASTEXITCODE -ne 0) { return 1 }
-    foreach ($file in @('docs/prototypes/preview.html', 'docs/prototypes/local-preview.html', 'localized', 'docs/sources/research/getdesign-home/index.json', 'script/server.py')) {
+    foreach ($file in @('docs/prototypes/preview.html', 'docs/prototypes/local-preview.html', 'localized', 'docs/sources/research/getdesign-home/index.json', 'app/preview_server.py')) {
         if (-not (Test-Path -LiteralPath (Join-Path $projectRoot $file))) {
             Write-Host "[检查] 缺少 $file"
             return 1
@@ -24,6 +24,6 @@ function Install-ProjectEnvironment {
 
 function Start-ProjectApplication {
     param([string]$HostAddress, [int]$Port)
-    & python.exe -X utf8 -u (Join-Path $PSScriptRoot 'server.py') $HostAddress $Port | Out-Host
+    & python.exe -X utf8 -u (Join-Path $projectRoot 'app/preview_server.py') $HostAddress $Port | Out-Host
     return $LASTEXITCODE
 }
