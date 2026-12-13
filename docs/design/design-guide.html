@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>从 DESIGN.md 到交互原型 · DesignForge 使用指南</title>
+<style>
+  :root { --bg:#0b1220; --panel:#101c2e; --line:#28374b; --mint:#8bdcc3; --muted:#abbcd0; }
+  * { box-sizing:border-box }
+  html { scroll-padding-top:30px }
+  body { margin:0; background:var(--bg); color:#e8edf5; font:16px/1.8 Inter,"Microsoft YaHei",sans-serif; overflow-wrap:anywhere }
+  a { color:var(--mint); text-underline-offset:4px; text-decoration-thickness:1px }
+  a:hover { color:white }
+  :focus { outline:2px solid var(--mint); outline-offset:4px }
+  aside { position:fixed; inset:0 auto 0 0; top:0; bottom:0; left:0; width:248px; background:#0a111e; border-right:1px solid var(--line); padding:36px 22px; overflow:auto }
+  .brand { font:bold 22px/1.2 Arial,sans-serif; letter-spacing:-.6px }
+  .brand i { display:inline-block; width:17px; height:17px; margin:0 13px 0 7px; border:3px solid var(--mint); transform:rotate(45deg); box-shadow:4px -4px 0 #4b837e }
+  .label { color:var(--mint); font:600 13px/1.6 Consolas,monospace; letter-spacing:1.5px }
+  aside p { margin:48px 12px 12px; font-size:13px; color:var(--muted) }
+  nav a { display:block; padding:10px 12px; margin-bottom:5px; color:var(--muted); text-decoration:none; border-left:3px solid transparent }
+  nav [aria-current] { color:var(--mint); background:#132931; border-color:var(--mint); font-weight:bold }
+  main { margin-left:248px; padding:0 5% 60px }
+  article { max-width:1100px; margin:auto }
+  section { padding:48px 0; border-bottom:1px solid var(--line) }
+  header { color:var(--muted); font-size:14px; line-height:66px; border-bottom:1px solid var(--line) }
+  h1,h2,h3,p { margin:0 0 16px }
+  h1 { font-size:44px; line-height:1.32; letter-spacing:-1.4px; margin:14px 0 20px }
+  h1 span { color:var(--mint) }
+  h2 { font-size:28px; line-height:1.4 }
+  h3 { font-size:18px; margin:0 0 6px }
+  p,dd,li { color:var(--muted) }
+  strong,dt { color:#edf3fa }
+  code { color:#b8f1df; font: .94em/1.6 Consolas,monospace }
+  .intro,.pair { display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center }
+  .paper { --primary:#244c3c; --pressed:#17352a; background:#f6f3eb; color:#222720; padding:26px; border-radius:14px; font:16px/1.65 system-ui,"Microsoft YaHei",sans-serif }
+  .paper h3 { font:700 30px/1.3 Georgia,SimSun,serif; margin:10px 0 18px }
+  .paper small,.paper p { color:#4e5b50; font-size:14px }
+  .paper p { margin:14px 0 0 }
+  .sheet { padding:20px; border:1px solid #cbc8ba; border-radius:12px; background:#fffcf6 }
+  .row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px }
+  .paper button { font:600 16px/1.65 system-ui,"Microsoft YaHei",sans-serif; background:var(--primary); color:#fff; border:0; border-radius:8px; padding:8px 16px; min-height:44px; cursor:pointer }
+  .paper button:hover,.paper button:active { background:var(--pressed) }
+  .paper button:focus { outline:2px solid var(--primary); outline-offset:3px }
+  .dots { display:flex; gap:5px }
+  .dots i { width:20px; height:20px; border-radius:50%; border:1px solid #cbc8ba }
+  .path { margin:22px 0 0; padding:16px 20px; border-left:3px solid var(--mint); background:var(--panel) }
+  dl { margin:24px 0 }
+  dl>div { display:grid; grid-template-columns:190px 1fr; padding:14px 0; border-top:1px solid var(--line); gap:18px }
+  dt { font-weight:600 }
+  dd { margin:0 }
+  .pair { align-items:start; gap:24px; margin:24px 0 }
+  .pair>div { background:var(--panel); padding:22px; border-radius:12px }
+  .pair p:last-child { margin:0 }
+  .links { display:flex; flex-wrap:wrap; gap:8px 22px; font-size:15px }
+  .examples dd .links { margin-top:8px }
+  details { border-top:1px solid var(--line); padding:13px 0 }
+  summary { cursor:pointer; font-weight:600 }
+  details p { margin:10px 0 0 }
+  footer { padding:26px 0; font-size:14px; color:var(--muted) }
+  @media(max-width:1100px) { .intro,.pair { grid-template-columns:1fr } }
+  @media(max-width:850px) {
+    aside { position:static; width:auto; padding:20px 5%; border-bottom:1px solid var(--line) }
+    aside p,header { display:none }
+    nav { display:flex; flex-wrap:wrap; margin-top:18px; gap:4px }
+    nav a { font-size:14px; padding:6px 9px; margin:0 }
+    main { margin:0 }
+    section { padding:32px 0 }
+    dl>div { grid-template-columns:1fr; gap:4px }
+    h1 { font-size:34px }
+    h2 { font-size:24px }
+    .paper { padding:16px }
+  }
+</style>
+</head>
+<body>
+<aside>
+  <div class="brand"><i aria-hidden="true"></i>DesignForge</div>
+  <p>项目指南</p>
+  <nav aria-label="指南章节">
+    <a href="#start" aria-current="location">规范与实例</a>
+    <a href="#design">编写 DESIGN.md</a>
+    <a href="#sample">制作 HTML 样张</a>
+    <a href="#prototypes">查看原型</a>
+    <a href="#files">项目结构</a>
+    <a href="#review">交付检查</a>
+  </nav>
+</aside>
+<main><article>
+<header>Yeyunby DesignForge　 /　 设计资料库　 /　 使用指南</header>
+<section id="start">
+  <div class="intro">
+    <div>
+      <div class="label">设计系统 · 项目导读</div>
+      <h1>从 <span>DESIGN.md</span><br>到交互原型</h1>
+      <p>做一个知识库时，主按钮用什么颜色？按下后怎么反馈？用户怎样知道一篇文档已经读过？</p>
+      <p><strong>设计规范</strong>写清全站共用的规则，<strong>HTML 样张</strong>展示规则组合后的效果，<strong>原型</strong>让你走一遍具体任务。</p>
+      <a href="#design">从规则的写法开始 ↓</a>
+    </div>
+    <div class="paper">
+      <div class="row"><small>纸页　/　交互演示</small><span class="dots" aria-hidden="true"><i style="background:#fffcf6"></i><i style="background:#244c3c"></i><i style="background:#17352a"></i></span></div>
+      <h3>文档工作区</h3>
+      <div class="sheet">
+        <div class="row"><b>排版走查</b><small id="state">未读</small></div>
+        <p><button id="read" type="button">标记为已读</button></p>
+      </div>
+      <p role="status" id="feedback">试着点击按钮，或用 Tab 聚焦后按回车。</p>
+    </div>
+  </div>
+  <p class="path">上方是根据「纸页」改编的本地演示。主按钮沿用规范中的深绿色，读写状态借用原样张文档列表的交互。原样张的列表操作使用次按钮。刷新后演示重置。</p>
+</section>
+<section id="design">
+  <h2>一条设计规则要写到什么程度？</h2>
+  <p>写到开发者或 AI 能据此实现，审查者也能在页面上核对。下面以「纸页」为例，数值只适用于这套示例。</p>
+  <dl>
+    <div><dt>风格与用途</dt><dd>先用一段话描述适用产品和可观察的特征。知识库用暖白背景承载长文，衬线标题划分层级，深绿突出主要操作。</dd></div>
+    <div><dt>颜色与设计词元</dt><dd>给重复使用的设计值命名，写出名称、值和用途。例如 <code>{colors.primary}</code> 取 <code>#244c3c</code>，用于主按钮和焦点轮廓。组件引用同一名称。</dd></div>
+    <div><dt>字体与排版</dt><dd>逐级说明字体栈、字号、字重、行高和字距。示例正文用 <code>system-ui, "Microsoft YaHei", sans-serif</code>，字号 16px，字重 400，行高 1.65，字距 0。</dd></div>
+    <div><dt>布局与层次</dt><dd>记录容器、网格、间距、圆角、边框与阴影。纸页卡片使用 20px 内边距、1px 边框和 12px 圆角。桌面章节之间留 48px。</dd></div>
+    <div><dt>组件与状态</dt><dd>说明结构、尺寸和适用状态。主按钮最小高度 44px，悬停及按下变为 <code>#17352a</code>，键盘焦点使用 2px 实线、外偏移 3px。禁用使用原生 <code>disabled</code>。有选中状态的控件另写选中规则。</dd></div>
+    <div><dt>响应式与动效</dt><dd>在 <code>max-width: 767px</code> 时，组件试样从双列变单列，首屏标题从 56px 降至 36px，章节间距缩至 32px。纸页直接切换状态。有动画时说明触发、属性、时长、缓动和减少动态效果时的行为。</dd></div>
+    <div><dt>来源与已知缺口</dt><dd>注明资料出处、适用范围和缺失状态。原文缺少的参数若用于演示，明确标为示意。外部资源登记作者、链接、许可证、采集与核验日期。</dd></div>
+  </dl>
+  <div class="pair">
+    <div><h3>写 DesignForge 自身界面</h3><p>遵循深蓝工作区、薄荷绿强调色、桌面侧栏和可见焦点等平台规则。组件文档补充导航、弹窗、加载和错误反馈。</p><div class="links"><a href="DESIGN.md">平台 DESIGN</a><a href="COMPONENTS.md">组件约定</a></div></div>
+    <div><h3>整理外部品牌规范</h3><p>英文原件保留为 DESIGN.md，中文另存 DESIGN.zh.md。翻译用途与说明，保留字体栈、CSS 表达式、单位、符号、代码、词元和链接。无法核实的句子保留原文并说明。</p><a href="../../.agents/skills/designforge-authoring/SKILL.md">查看编写与校订规则</a></div>
+  </div>
+</section>
+<section id="sample">
+  <h2>如何把规则做成 HTML 样张？</h2>
+  <p>原创样张可以沿着下面四步组织。整理已有品牌时，保持原章节顺序和编号，常规与深色版本分别核对。</p>
+  <dl>
+    <div><dt>先看整页风格</dt><dd>首屏让人看清背景、标题、正文和主要操作。目录、详情和样张沿用同一风格名。品牌在导航与来源里可辨认，每个章节链接对应唯一目标。</dd></div>
+    <div><dt>再看基础词元</dt><dd>把 <code>{colors.primary}</code> 映射为 <code>--primary: #244c3c</code>，主按钮引用 <code>var(--primary)</code>。色板写值和用途，字号用真实文字展示，间距、圆角、阴影做成可直接比较的试样。</dd></div>
+    <div><dt>逐个试组件</dt><dd>鼠标悬停看颜色，Tab 看焦点，回车看反馈。标出静态试样，给可操作按钮提供结果。层次卡写清视觉处理、用途和参数。</dd></div>
+    <div><dt>最后走一遍任务</dt><dd>把组件放进同一业务场景。预约页选择日期和时段后，摘要同步更新。知识库切换阅读状态后，按钮提供反向操作。字段、页脚和术语跟随产品，演示账号与价格明确标注。</dd></div>
+  </dl>
+  <p class="path">需要离线交付时，用单页 HTML、内嵌 CSS 和少量原生 JavaScript。交互只更新本页。平台内嵌外部 HTML 时使用隔离预览。历史品牌样张可能引用外部字体或图片。</p>
+</section>
+<section id="prototypes">
+  <h2>打开实例，按任务对照</h2>
+  <p>以下链接在仓库内打开对应文件。浏览器可能将 Markdown 显示为纯文本或下载文件。</p>
+  <dl class="examples">
+    <div><dt>纸页 · 原创范例</dt><dd>先读主按钮规则，再打开样张的「组件状态」，尝试键盘操作。到「文档列表」切换已读和未读。<div class="links"><a href="../../.agents/skills/designforge-authoring/assets/DESIGN.md">规范原文</a><a href="../../.agents/skills/designforge-authoring/assets/preview.html">完整样张</a></div></dd></div>
+    <div><dt>Cal.com · 预约</dt><dd>在「设计走查」中选日期、换时段，再切换明暗，观察选择摘要和按钮状态。下方可展开双语规则。<div class="links"><a href="../../content/design-systems/cal/specification/DESIGN.zh-en.md">双语规范</a><a href="../../content/design-systems/cal/specification/preview.html">预约原型</a></div></dd></div>
+    <div><dt>1win · 本地化对照</dt><dd>审查标准以它的可读性和一致性为参考。对照中文文档与两份样张，检查色板名称、色值和用途是否对应。<div class="links"><a href="../../localized/1win/DESIGN.zh.md">中文规范</a><a href="../../localized/1win/preview.html">常规样张</a><a href="../../localized/1win/preview-dark.html">深色样张</a></div></dd></div>
+    <div><dt>品牌目录与交互页</dt><dd>总览演示查找品牌、查看来源、切换实时预览和中英文规范。本地交互页可以对比各品牌的表格、弹窗、表单和专属场景。<div class="links"><a href="../prototypes/preview.html">设计系统总览</a><a href="../prototypes/local-preview.html?brand=notion">Notion 工作区</a><a href="../prototypes/local-preview.html?brand=cal">Cal.com 交互页</a></div></dd></div>
+    <div><dt>完整业务模板</dt><dd>用脱敏数据查看导航、筛选、列表、抽屉等如何配合。页面库收录影视、番剧、游戏和图册四个模板，可用于研究更换风格后任务流程是否清晰。<div class="links"><a href="../../content/page-patterns/real-projects/index.html">模板目录</a><a href="../../content/page-patterns/real-projects/game-catalog-desk.html">游戏检索台</a><a href="../../content/page-patterns/real-projects/media-vault-workbench.html">影视工作台</a></div></dd></div>
+  </dl>
+</section>
+<section id="files">
+  <h2>这些文件放在哪里？</h2>
+  <p>从项目根目录看，原始资料、整理后的设计资产和运行平台各有存放位置。以 Cal.com 为例，沿着下列路径可以找到一套规范对应的文件。</p>
+  <dl>
+    <div><dt><code>docs/sources/</code></dt><dd>保存原件、许可证和研究证据。品牌归档位于 <code>research/getdesign-home/</code>，校订时用它核对来源。<div><a href="../sources/README.md">来源归档说明</a></div></dd></div>
+    <div><dt><code>content/</code></dt><dd>整理后的设计资产。<code>design-systems/cal/specification/</code> 放原规范、双语稿和独立样张，旁边的 <code>localized/</code> 放本地化文件。完整业务模板在 <code>page-patterns/real-projects/</code>。另有视觉风格、组件、动效分类。<div class="links"><a href="../../content/design-systems/cal/specification/DESIGN.md">Cal.com 原件</a><a href="../../content/catalog/design-systems.json">设计系统索引</a><a href="../../content/catalog/page-patterns.json">页面索引</a></div></dd></div>
+    <div><dt><code>localized/</code><br><code>docs/prototypes/</code></dt><dd>根目录的 localized 保存旧版品牌译稿、样张和缩略图。总览与本地交互原型在 docs/prototypes。历史总览收录 85 套，迁移索引记录 84 套，分别按各自清单核对。<div><a href="../product/PRD-legacy.md">旧版范围与验收依据</a></div></dd></div>
+    <div><dt><code>docs/design/</code><br><code>.agents/skills/</code></dt><dd>前者存放平台界面规则、本指南和审查记录。后者的 designforge-authoring 目录包含编写流程、纸页范例和批量本地化脚本。</dd></div>
+    <div><dt><code>app/frontend/</code><br><code>app/backend/</code></dt><dd>统一前端使用 React、TypeScript 和 Vite，后端使用 FastAPI 与 SQLite。当前已有工作台、模块入口和健康检查。设计上由数据库索引元数据，Markdown、HTML 和图片独立存放，完整资源管理与 AI 工作区仍在规划中。</dd></div>
+    <div><dt><code>script/</code><br><code>manifest.json</code></dt><dd>保留 ToolOrbit 启动脚本和插件入口。阅读这份指南或打开单独的本地样张可直接使用浏览器。</dd></div>
+  </dl>
+  <div class="links"><a href="../../README.md">项目说明</a><a href="../architecture/DIRECTORY-STRUCTURE.md">完整目录职责</a><a href="../product/PRD.md">产品需求</a></div>
+</section>
+<section id="review">
+  <h2>交付前如何检查？</h2>
+  <p>按检查对象展开。记录结果时分别注明自动扫描、人工核对和浏览器实测的范围。</p>
+  <details open><summary>文档与页面是否一致？</summary><p>逐格比对词元、符号、单位和所属条目，逐卡查看标题、用途与参数。响应式表格按「设备、宽度、布局变化」组织。查乱码、占位符、误译和重复编号，保留色板名、排版样式名与技术原值。</p></details>
+  <details><summary>按钮、导航和反馈是否可用？</summary><p>键盘走完章节导航、主操作和状态切换。确认焦点可见，锚点唯一，按钮反馈能被感知。核对模拟操作不会影响真实业务数据。</p></details>
+  <details><summary>桌面、手机和离线怎样验证？</summary><p>分别以 1440px 与 375px 检查标题换行、卡片重排和表格滚动。宽表只在容器内横向滚动。断网重开，记录字体回退、缺图和核心内容可读性。历史回归重点看 1win、HP 与 Together AI。</p></details>
+  <details><summary>批量品牌归档怎样验收？</summary><p>旧版范围包含 85 份英文规范和 170 份 HTML 原件。核对 255 份原件的哈希及 85 项双语下载的字节内容。把问题所在页面、模式、元素、原文依据、验证方式和复测结果写入审查记录。</p></details>
+  <p class="links" style="margin-top:22px"><a href="预览HTML编写与审查标准.md">编写与审查标准</a><a href="HTML内容审查.md">历史审查记录</a></p>
+</section>
+<footer class="row"><span>指南正文与演示可离线阅读。原件链接依赖仓库相对路径。</span><a href="#start">回到开头 ↑</a></footer>
+</article></main>
+<script>
+  const action = document.getElementById('read');
+  const state = document.getElementById('state');
+  const feedback = document.getElementById('feedback');
+  action.addEventListener('click', () => {
+    const read = state.textContent === '未读';
+    state.textContent = read ? '已读' : '未读';
+    action.textContent = read ? '标记为未读' : '标记为已读';
+    feedback.textContent = '「排版走查」已标记为' + state.textContent + '。';
+  });
+
+  const links = Array.from(document.querySelectorAll('nav a'));
+  function highlightSection() {
+    const atEnd = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    let active = links[0];
+    for (const link of links) {
+      if (atEnd || document.querySelector(link.hash).getBoundingClientRect().top <= 70) active = link;
+    }
+    for (const link of links) {
+      if (link === active) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    }
+  }
+  window.addEventListener('scroll', highlightSection, {passive:true});
+  window.addEventListener('resize', highlightSection);
+  highlightSection();
+</script>
+</body>
+</html>

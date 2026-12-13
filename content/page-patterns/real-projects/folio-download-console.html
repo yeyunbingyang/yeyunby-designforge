@@ -1,0 +1,1878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <title>FolioConsole 画集下载控制台</title>
+  
+<style id="real-project-base-styles">
+:root {
+  color-scheme: dark;
+  --canvas: #10110f;
+  --surface: #171916;
+  --surface-raised: #1e211d;
+  --line: rgba(245, 240, 222, 0.12);
+  --line-strong: rgba(245, 240, 222, 0.22);
+  --ink: rgba(251, 247, 234, 0.9);
+  --muted: rgba(251, 247, 234, 0.58);
+  --amber: #d6a743;
+  --amber-dim: #8f6f2d;
+  --green: #76bd8c;
+  --red: #e17d70;
+  --radius-sm: 5px;
+  --radius-md: 9px;
+  --radius-lg: 13px;
+  --sans: "Microsoft YaHei UI", "PingFang SC", "Noto Sans SC", system-ui, sans-serif;
+  --mono: "Cascadia Mono", Consolas, monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--canvas); }
+
+body {
+  min-width: 320px;
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button, input, select, textarea { font: inherit; }
+
+button { touch-action: manipulation; }
+
+.skip-link {
+  position: fixed;
+  top: 0;
+  left: 12px;
+  z-index: 5;
+  padding: 8px 12px;
+  background: var(--amber);
+  color: #1c170b;
+  transform: translateY(-120%);
+}
+
+.skip-link:focus { transform: translateY(0); }
+
+.console-shell {
+  width: min(1440px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 42px 0 56px;
+}
+
+.masthead {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 26px;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.eyebrow, .panel-index {
+  margin: 0 0 4px;
+  color: var(--amber);
+  font-family: var(--mono);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+h1, h2, p { margin-top: 0; }
+
+h1 {
+  margin-bottom: 0;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: clamp(28px, 4vw, 42px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+h1 span { color: var(--muted); font-weight: 400; }
+
+h2 { margin-bottom: 0; font-size: 19px; line-height: 1.35; }
+
+.service-state { display: flex; align-items: center; gap: 10px; min-width: 220px; }
+.service-state strong, .service-state span { display: block; }
+.service-state strong { font-size: 14px; }
+.service-state span:not(.state-dot) { color: var(--muted); font-size: 13px; }
+.masthead-actions { display: flex; align-items: center; justify-content: flex-end; gap: 20px; }
+.utility-actions { display: flex; align-items: center; gap: 7px; }
+
+.state-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 0 4px rgba(118, 189, 140, 0.09);
+}
+.state-dot.is-running { background: var(--amber); box-shadow: 0 0 0 4px rgba(214, 167, 67, 0.12); }
+.state-dot.is-stopping { background: var(--red); box-shadow: 0 0 0 4px rgba(225, 125, 112, 0.12); }
+
+.utility-dialog { width: min(620px, calc(100vw - 32px)); max-width: none; max-height: min(82dvh, 760px); padding: 0; overflow: auto; border: 1px solid var(--line-strong); border-radius: var(--radius-lg); background: var(--surface); color: var(--ink); }
+.utility-dialog::backdrop { background: rgba(0, 0, 0, 0.72); }
+.dialog-content { padding: 22px; }
+.dialog-heading { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; padding-bottom: 17px; border-bottom: 1px solid var(--line); }
+.dialog-heading .panel-index { margin-bottom: 3px; }
+.dialog-close { flex: 0 0 auto; }
+.settings-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 12px; align-items: end; padding-top: 18px; }
+.settings-form .form-hint { grid-column: 1 / -1; margin: 0; color: var(--muted); font-size: 12px; }
+.help-list { margin: 0; padding: 18px 8px 2px 26px; color: var(--muted); font-size: 13px; }
+.help-list li + li { margin-top: 7px; }
+.help-list code { color: var(--amber); font-family: var(--mono); font-size: 0.92em; }
+
+.workspace-layout { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); grid-template-areas: "scan scan scan scan scan manage manage manage manage manage" "controls controls controls controls controls controls controls controls controls controls" "list list list list list list list log log log"; gap: 14px 12px; align-items: start; margin-top: 26px; }
+.workspace-layout.is-log-hidden { grid-template-areas: "scan scan scan scan scan manage manage manage manage manage" "controls controls controls controls controls controls controls controls controls controls" "list list list list list list list list list list"; }
+.task-workspace { display: contents; }
+.workspace-layout > .work-panel { margin-top: 0; }
+#batch-panel { grid-area: scan; }
+.batch-management { grid-area: manage; }
+.workspace-layout .batch-list-panel { grid-area: list; margin-top: 0; }
+.control-strip { grid-area: controls; margin-top: 0; }
+#log-sidebar { grid-area: log; }
+#batch-panel { container-name: batch-panel; container-type: inline-size; }
+.batch-management { container-name: batch-management; container-type: inline-size; }
+.work-panel, .log-panel {
+  margin-top: 14px;
+  padding: 25px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+}
+
+.work-panel.is-hidden { display: none; }
+
+.panel-heading, .log-header, .control-strip {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+}
+.panel-heading > p { max-width: 49ch; margin: 3px 0 0; color: var(--muted); font-size: 13px; }
+
+.task-form { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) auto; gap: 14px; align-items: end; margin-top: 24px; }
+.task-form.batch-form { grid-template-columns: minmax(0, 1fr) auto; }
+
+label { display: grid; gap: 6px; min-width: 0; }
+label span { color: var(--muted); font-family: var(--mono); font-size: 12px; }
+
+input {
+  width: 100%;
+  min-height: 42px;
+  padding: 9px 11px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  outline: none;
+  background: #11130f;
+  color: var(--ink);
+}
+input::placeholder { color: rgba(251, 247, 234, 0.32); }
+input:focus-visible { border-color: var(--amber); box-shadow: 0 0 0 3px rgba(214, 167, 67, 0.15); }
+textarea, select {
+  width: 100%;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  outline: none;
+  background: #11130f;
+  color: var(--ink);
+}
+textarea { min-height: 82px; padding: 9px 11px; resize: vertical; }
+textarea::placeholder { color: rgba(251, 247, 234, 0.32); }
+textarea:focus-visible, select:focus-visible { border-color: var(--amber); box-shadow: 0 0 0 3px rgba(214, 167, 67, 0.15); }
+
+.button-group { display: flex; flex-wrap: wrap; gap: 8px; }
+
+.download-preview { margin-top: 22px; border-top: 1px solid var(--line); }
+.download-preview[hidden] { display: none; }
+.download-preview-summary { padding: 14px 0; color: var(--amber); font-weight: 700; }
+.download-preview-list { max-height: 470px; margin: 0; padding: 0; overflow-y: auto; list-style: none; }
+.download-preview-row { display: grid; gap: 3px; padding: 10px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.download-preview-row strong { font-size: 13px; }
+.download-preview-row span { color: var(--muted); font-size: 12px; }
+.download-preview-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 12px; }
+.download-preview-links a { color: var(--amber); }
+.button {
+  min-height: 42px;
+  padding: 9px 14px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-weight: 700;
+  transition-property: background-color, color, border-color, transform;
+  transition-duration: 150ms;
+}
+.button:active { transform: scale(0.96); }
+.button:disabled { cursor: not-allowed; opacity: 0.42; }
+.button-primary { background: var(--amber); color: #211a0a; }
+.button-secondary { border-color: var(--line-strong); background: transparent; color: var(--ink); }
+.button-danger { border-color: rgba(225, 125, 112, 0.58); background: transparent; color: #f1a398; }
+.button-quiet { border-color: var(--line); background: transparent; color: var(--muted); }
+
+.batch-management { padding: 20px 22px 14px; border-color: var(--line-strong); background: var(--surface-raised); }
+.batch-management-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 16px; }
+.batch-management-heading .panel-index { margin-bottom: 3px; }
+.batch-management-heading h2 { font-size: 17px; }
+.batch-management-heading > p { max-width: 44ch; margin: 0 0 2px; color: var(--muted); font-size: 12px; }
+.batch-add-form { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 16px; align-items: end; }
+.batch-add-form .button-group { align-self: end; justify-content: flex-end; }
+.batch-add-form .button-group { padding-bottom: 0; }
+.batch-add-form textarea { min-height: 92px; }
+.batch-management .form-hint { padding: 9px 0 0; margin-bottom: 0; }
+.batch-list-panel .table-wrap { margin-top: 0; border-top: 0; }
+
+@container batch-panel (max-width: 540px) {
+  #batch-panel .panel-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
+  #batch-panel .task-form.batch-form { grid-template-columns: minmax(0, 1fr); }
+  #batch-panel .batch-form .button-group { justify-content: flex-start; }
+}
+
+@container batch-management (max-width: 540px) {
+  .batch-management-heading { align-items: flex-start; flex-direction: column; gap: 3px; }
+  .batch-add-form { grid-template-columns: minmax(0, 1fr); }
+  .batch-add-form .button-group { justify-content: flex-start; }
+}
+
+.table-wrap { margin-top: 22px; overflow-x: auto; border-top: 1px solid var(--line); }
+.table-pagination { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding: 14px 0 2px; }
+.table-pagination[hidden] { display: none; }
+.table-page-summary { color: var(--muted); font-size: 12px; }
+.table-page-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.table-page-button { min-width: 34px; min-height: 34px; padding: 4px 9px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: transparent; color: var(--ink); cursor: pointer; font-size: 12px; }
+.table-page-button[aria-current="page"] { border-color: var(--amber); background: rgba(214, 167, 67, 0.14); color: var(--amber); }
+.table-page-button:disabled { cursor: not-allowed; opacity: 0.42; }
+.table-page-gap { padding: 0 3px; color: var(--muted); }
+table { width: 100%; min-width: 710px; border-collapse: collapse; font-size: 13px; }
+th, td { padding: 11px 10px; border-bottom: 1px solid var(--line); text-align: left; }
+th { color: var(--muted); font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.05em; }
+.task-cover-cell, th:first-child { width: 68px; text-align: center; }
+.task-number-cell, th:nth-child(2) { width: 68px; text-align: center; font-variant-numeric: tabular-nums; }
+td:nth-last-child(2), th:nth-last-child(2) { width: 82px; }
+td:last-child, th:last-child { width: 200px; text-align: right; }
+.empty-row td { color: var(--muted); text-align: center; }
+.task-cover { position: relative; display: grid; place-items: center; width: 48px; height: 64px; margin: 0 auto; overflow: hidden; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface-raised); }
+.task-cover img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.task-cover-fallback { color: var(--muted); font-size: 10px; line-height: 1.2; }
+.task-status { font-family: var(--mono); font-size: 12px; }
+.task-status.idle { color: var(--muted); }
+.task-status.done { color: var(--green); }
+.task-status.running, .task-status.checking { color: var(--amber); }
+.task-status.failed, .task-status.stopped { color: var(--red); }
+.task-editor { min-height: 34px; padding: 5px 7px; font-size: 13px; }
+.task-number { width: 54px; text-align: center; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+.task-keyword { min-width: 130px; }
+.folder-status { min-width: 82px; min-height: 34px; padding: 5px 7px; color: var(--ink); font-size: 13px; }
+.folder-status.update { border-color: rgba(214, 167, 67, 0.58); color: var(--amber); }
+.folder-status.serializing { border-color: rgba(118, 189, 140, 0.55); color: var(--green); }
+.folder-status.complete { color: var(--muted); }
+.folder-status.unmarked { border-color: rgba(225, 125, 112, 0.52); color: #f1a398; }
+.row-action { min-height: 32px; padding: 5px 8px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: transparent; color: var(--muted); cursor: pointer; font-size: 12px; font-weight: 700; transition-property: border-color, color, transform; transition-duration: 150ms; }
+.row-action:active { transform: scale(0.96); }
+.row-action:disabled { cursor: not-allowed; opacity: 0.42; }
+.row-action-group { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px; }
+.row-action-group .row-action { width: 100%; min-width: 0; white-space: nowrap; }
+.row-update { border-color: rgba(214, 167, 67, 0.45); color: var(--amber); }
+
+.control-strip { align-items: center; margin-top: 0; padding: 5px 0; }
+.control-strip p { margin: 0; color: var(--muted); font-size: 13px; }
+
+.log-sidebar { position: sticky; top: 20px; height: calc(100dvh - 40px); min-height: 430px; }
+.log-panel { display: flex; flex-direction: column; height: 100%; margin: 0; padding: 0; overflow: hidden; background: #0c0d0b; }
+.log-header { align-items: stretch; flex-direction: column; gap: 10px; padding: 17px 20px; border-bottom: 1px solid var(--line); background: #141612; }
+.log-title-row { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+.log-header .panel-index { margin-bottom: 1px; }
+.log-header h2 { font-size: 16px; }
+.log-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 4px; }
+.log-filter { display: block; flex: 1 0 100%; width: 100%; }
+.log-filter input { min-height: 36px; padding: 7px 9px; font-family: var(--mono); font-size: 12px; }
+.text-button { min-height: 36px; padding: 6px 8px; border: 0; border-radius: var(--radius-sm); background: transparent; color: var(--muted); cursor: pointer; transition-property: background-color, color, transform; transition-duration: 150ms; }
+.text-button[aria-pressed="false"] { color: var(--amber); }
+.text-button:active { transform: scale(0.96); }
+.log-output { flex: 1; min-height: 0; margin: 0; overflow: auto; color: rgba(251, 247, 234, 0.78); font-family: var(--mono); font-size: 12px; line-height: 1.7; }
+.log-row { display: grid; grid-template-columns: 76px minmax(0, 1fr); gap: 12px; padding: 8px 20px; border-bottom: 1px solid rgba(245, 240, 222, 0.06); }
+.log-time { color: rgba(251, 247, 234, 0.38); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.log-line { min-width: 0; white-space: pre-wrap; word-break: break-word; }
+.log-row.is-success .log-line { color: var(--green); }
+.log-row.is-warning .log-line { color: var(--amber); }
+.log-row.is-error .log-line { color: var(--red); }
+.log-empty { margin: 0; padding: 20px; color: var(--muted); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+
+.notice { position: fixed; right: 20px; bottom: 20px; max-width: min(400px, calc(100% - 40px)); padding: 11px 14px; border: 1px solid var(--line-strong); border-radius: var(--radius-sm); background: var(--surface-raised); color: var(--ink); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.26); }
+.notice.is-error { border-color: rgba(225, 125, 112, 0.6); color: #ffd2cb; }
+.log-reveal { position: fixed; top: 50%; right: 0; z-index: 4; min-height: 44px; padding: 8px 10px; border: 1px solid var(--amber-dim); border-right: 0; border-radius: var(--radius-sm) 0 0 var(--radius-sm); background: var(--surface-raised); color: var(--amber); cursor: pointer; font-weight: 700; transform: translateY(-50%); transition-property: background-color, color, transform; transition-duration: 150ms; }
+.log-reveal:active { transform: translateY(-50%) scale(0.96); }
+
+@media (hover: hover) {
+  .button-primary:hover { background: #e3b652; }
+  .button-secondary:hover, .button-quiet:hover { border-color: var(--amber-dim); color: var(--ink); }
+  .button-danger:hover { background: rgba(225, 125, 112, 0.11); }
+  .text-button:hover { background: rgba(251, 247, 234, 0.07); color: var(--ink); }
+  .row-action:hover { border-color: var(--amber-dim); color: var(--ink); }
+  .table-page-button:not(:disabled):hover { border-color: var(--amber-dim); color: var(--amber); }
+  .row-update:hover { border-color: var(--amber); color: var(--amber); }
+  .log-reveal:hover { background: var(--surface); color: var(--ink); }
+}
+
+button:focus-visible, .table-wrap:focus-visible, .text-button:focus-visible, .row-action:focus-visible, .table-page-button:focus-visible, .log-reveal:focus-visible { outline: 3px solid rgba(214, 167, 67, 0.45); outline-offset: 3px; }
+
+@media (max-width: 1100px) {
+  .workspace-layout, .workspace-layout.is-log-hidden { display: block; margin-top: 26px; }
+  .workspace-layout .batch-list-panel { margin-top: 14px; }
+  .log-sidebar { position: static; height: auto; min-height: 0; margin-top: 24px; }
+  .log-panel { height: auto; }
+  .log-output { min-height: 250px; max-height: 460px; }
+}
+
+@media (max-width: 1120px) {
+  .task-form.batch-form { grid-template-columns: minmax(0, 1fr); }
+  .batch-form .button-group { justify-content: flex-start; }
+}
+
+@media (max-width: 760px) {
+  .console-shell { width: min(100% - 24px, 1180px); padding-top: 28px; }
+  .masthead, .panel-heading, .control-strip { align-items: flex-start; flex-direction: column; gap: 14px; }
+  .masthead-actions { width: 100%; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+  .service-state { min-width: 0; }
+  .work-panel { padding: 19px; }
+  .task-workspace { grid-template-columns: minmax(0, 1fr); }
+  .batch-list-panel, .task-workspace > .control-strip { grid-column: auto; }
+  .task-form, .task-form.batch-form { grid-template-columns: 1fr; }
+  .batch-management { padding: 16px 14px 12px; }
+  .batch-management-heading { align-items: flex-start; flex-direction: column; gap: 2px; margin-bottom: 12px; }
+  .batch-add-form { grid-template-columns: 1fr; gap: 12px; }
+  .batch-add-form .button-group { justify-content: flex-start; }
+  .settings-form { grid-template-columns: 1fr; }
+  .button-group { width: 100%; }
+  .button-group .button { flex: 0 0 auto; }
+  .control-strip .button-group { width: auto; }
+  .dialog-content { padding: 18px; }
+  .settings-form { grid-template-columns: 1fr; }
+  .settings-form .form-hint { grid-column: auto; }
+  .log-header { align-items: stretch; gap: 12px; }
+  .log-actions { justify-content: flex-start; width: 100%; }
+  .log-filter { flex: 1 0 100%; width: 100%; }
+  .log-row { grid-template-columns: 64px minmax(0, 1fr); gap: 8px; padding: 8px 16px; }
+}
+
+@media (max-width: 420px) {
+  .batch-form .button-group, .batch-add-form .button-group { display: grid; grid-template-columns: 1fr; }
+  .batch-form .button-group .button, .batch-add-form .button-group .button { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+}
+
+/* 插件标题、正文与运行数据采用各自的字体层级。 */
+h1, h2 {
+  font-family: "Arial Narrow", "SimHei", "Segoe UI", "Microsoft YaHei UI", system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+pre, code {
+  font-family: "Cascadia Code", Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+</style>
+<style id="designforge-style-transfer-slot">
+/* === DESIGNFORGE STYLE TRANSFER SLOT === */
+/* 在此处覆盖 CSS 变量或注入目标 DesignForge 设计系统即可一键换肤 */
+</style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">跳到主要内容</a>
+  <main id="main-content" class="console-shell">
+    <header class="masthead">
+      <div>
+        <p class="eyebrow">LOCAL DOWNLOAD CONSOLE</p>
+        <h1>FolioConsole <span>下载控制台</span></h1>
+      </div>
+      <div class="masthead-actions">
+        <div class="service-state" aria-live="polite">
+          <span id="state-dot" class="state-dot" aria-hidden="true"></span>
+          <div>
+            <strong id="state-title">就绪</strong>
+            <span id="state-detail">本地服务仅监听此设备</span>
+          </div>
+        </div>
+        <nav class="utility-actions" aria-label="辅助操作">
+          <button id="open-settings" class="button button-quiet" type="button">下载设置</button>
+          <button id="open-help" class="button button-quiet" type="button">使用说明</button>
+        </nav>
+      </div>
+    </header>
+
+    <dialog id="settings-dialog" class="utility-dialog" aria-labelledby="settings-heading">
+      <div class="dialog-content">
+        <div class="dialog-heading">
+          <div>
+            <p class="panel-index">SETTINGS</p>
+            <h2 id="settings-heading">下载设置</h2>
+          </div>
+          <button class="text-button dialog-close" type="button" data-dialog-close aria-label="关闭下载设置">关闭</button>
+        </div>
+        <form id="settings-form" class="settings-form">
+          <label>
+            <span>默认批量父目录</span>
+            <input id="default-batch-parent-dir" name="default_batch_parent_dir" type="text" autocomplete="off" placeholder="D:\\FolioVault\\Batch">
+          </label>
+          <p class="form-hint">扫描批量目录时会自动填入此路径，也可直接在批量页面修改。</p>
+          <button class="button button-primary" type="submit">保存设置</button>
+        </form>
+      </div>
+    </dialog>
+
+    <dialog id="help-dialog" class="utility-dialog help-dialog" aria-labelledby="help-heading">
+      <div class="dialog-content">
+        <div class="dialog-heading">
+          <div>
+            <p class="panel-index">GUIDE</p>
+            <h2 id="help-heading">使用说明</h2>
+          </div>
+          <button class="text-button dialog-close" type="button" data-dialog-close aria-label="关闭使用说明">关闭</button>
+        </div>
+        <ol class="help-list">
+          <li>批量文件夹：目录状态只有“连载、完结、未整理”。连载会下载或续传；完结与未整理不会参与批量执行。可单独点击“检查更新”查看新内容。</li>
+          <li>续传：每个下载目录保留 <code>state.json</code>，再次运行会跳过已经完成的文件。</li>
+          <li>停止：点击停止任务会在当前下载检查点结束，状态文件会保留以便下次续传。</li>
+          <li>后台运行：关闭浏览器标签不会停止下载。任务空闲后，才可以使用“退出服务”关闭本地服务。</li>
+        </ol>
+      </div>
+    </dialog>
+
+    <div id="workspace-layout" class="workspace-layout">
+      <div class="task-workspace">
+        <section id="batch-panel" class="work-panel" aria-labelledby="batch-heading">
+          <div class="panel-heading">
+            <div>
+              <p class="panel-index">01</p>
+              <h2 id="batch-heading">批量文件夹</h2>
+            </div>
+            <p>目录状态为连载、完结或未整理。选择状态会立即更名；编辑编号或关键词后，可点击“应用更名”统一保存。</p>
+          </div>
+          <form id="batch-form" class="task-form batch-form">
+            <label>
+              <span>批量父目录</span>
+              <input id="batch-parent-dir" name="parent_dir" type="text" autocomplete="off" placeholder="D:\\FolioVault\\Batch" required>
+            </label>
+            <div class="button-group">
+              <button id="batch-scan" class="button button-secondary" type="submit">扫描子文件夹</button>
+              <button id="batch-start" class="button button-primary" type="button" disabled>按状态批量处理</button>
+            </div>
+          </form>
+        </section>
+
+        <section class="work-panel batch-management" aria-labelledby="batch-management-heading">
+          <div class="batch-management-heading">
+            <div>
+              <p class="panel-index">02</p>
+              <h2 id="batch-management-heading">目录维护</h2>
+            </div>
+            <p>快速添加作品，或统一保存列表中的名称修改。</p>
+          </div>
+          <form id="batch-add-form" class="batch-add-form">
+            <label>
+              <span>快速添加画集名称</span>
+              <textarea id="batch-add-names" rows="3" autocomplete="off" placeholder="每行一个画集名称，将自动创建为下一个编号的【连载】文件夹"></textarea>
+            </label>
+            <div class="button-group">
+              <button id="batch-add" class="button button-secondary" type="submit" disabled>快速添加文件夹</button>
+              <button id="batch-apply" class="button button-primary" type="button" disabled>应用更名</button>
+            </div>
+          </form>
+          <p id="batch-feedback" class="form-hint">先扫描批量父目录，再添加或编辑子文件夹。</p>
+        </section>
+
+        <section class="control-strip" aria-label="运行控制">
+          <p id="control-message" aria-live="polite">任务尚未启动。</p>
+          <div class="button-group">
+            <button id="stop-task" class="button button-danger" type="button" disabled>停止任务</button>
+            <button id="exit-service" class="button button-quiet" type="button">退出服务</button>
+          </div>
+        </section>
+
+        <section class="work-panel batch-list-panel" aria-label="批量目录列表">
+          <div class="table-wrap" tabindex="0">
+            <table>
+              <thead>
+                <tr><th scope="col">封面</th><th scope="col">编号</th><th scope="col">关键词</th><th scope="col">目录状态</th><th scope="col">运行状态</th><th scope="col">操作</th></tr>
+              </thead>
+              <tbody id="batch-tasks">
+                <tr class="empty-row"><td colspan="6">扫描后将在这里显示子文件夹。</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <aside id="log-sidebar" class="log-sidebar" aria-label="运行日志侧栏">
+        <section class="log-panel" aria-labelledby="log-heading">
+          <div class="log-header">
+            <div class="log-title-row">
+              <div>
+                <p class="panel-index">LIVE</p>
+                <h2 id="log-heading">运行日志</h2>
+              </div>
+              <button id="hide-log-panel" class="text-button" type="button" aria-controls="log-sidebar" aria-expanded="true">隐藏日志</button>
+            </div>
+            <div class="log-actions">
+              <label class="log-filter">
+                <span class="visually-hidden">筛选日志</span>
+                <input id="log-filter" type="search" autocomplete="off" placeholder="筛选日志">
+              </label>
+              <button id="log-follow" class="text-button" type="button" aria-pressed="true">暂停跟随</button>
+              <button id="copy-log" class="text-button" type="button">复制可见</button>
+              <button id="clear-log" class="text-button" type="button">清空视图</button>
+            </div>
+          </div>
+          <div id="log-output" class="log-output" role="log" aria-live="polite" aria-label="运行日志">
+            <p class="log-empty">等待任务启动…</p>
+          </div>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <button id="show-log-panel" class="log-reveal" type="button" aria-controls="log-sidebar" aria-expanded="false" hidden>日志</button>
+  <div id="notice" class="notice" role="status" aria-live="polite" hidden></div>
+  
+<script>
+/**
+ * DesignForge Real-Project Template · Courseware Auto-Playback Engine (Proposal 1)
+ * 悬浮多剧本胶囊 + 向上展开多剧本抽屉 + 虚拟鼠标指针 + 人工操作自动让位
+ *
+ * 用法：
+ *   window.DesignForgeCourseware.mount({
+ *     getActivePageKey: () => document.body.dataset.page || 'home',
+ *     pageLabels: { home: '首页', list: '列表页' },
+ *     pageNavOrder: [
+ *       { key: 'home', sel: '.nav[data-page="home"]' },
+ *       { key: 'list', sel: '.nav[data-page="list"]' },
+ *     ],
+ *     scenarios: {
+ *       home: [
+ *         { name: '主流程演示', steps: [{ sel: '#btnScan', tip: '点击执行扫描' }] },
+ *       ],
+ *     },
+ *     navSelector: '.nav',
+ *     stepIntervalMs: 3100,
+ *     idleResumeMs: 7000,
+ *     onInit: () => {},
+ *   });
+ */
+(() => {
+  const STYLE_ID = 'df-courseware-engine-styles';
+  const ENGINE_CSS = `
+    @keyframes dfDemoBtnPulse {
+      0% { box-shadow: 0 0 0 0 rgba(45, 212, 191, .55); }
+      70% { box-shadow: 0 0 0 9px rgba(45, 212, 191, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); }
+    }
+    @keyframes dfDemoRippleOut {
+      0% { transform: translate(-50%, -50%) scale(.25); opacity: .95; }
+      100% { transform: translate(-50%, -50%) scale(2.4); opacity: 0; }
+    }
+    .demo-scan-pulse {
+      animation: dfDemoBtnPulse 1.05s ease-out infinite !important;
+      border-color: var(--ui-accent, #2dd4bf) !important;
+    }
+    .demo-ghost-cursor {
+      position: fixed; left: 0; top: 0; z-index: 9999; pointer-events: none;
+      display: flex; align-items: flex-start; gap: 6px; opacity: 0;
+      transition: transform 680ms cubic-bezier(.22, 1, .36, 1), opacity 220ms ease;
+      will-change: transform, opacity;
+    }
+    .demo-ghost-cursor.visible { opacity: 1; }
+    .demo-ghost-cursor svg {
+      width: 22px; height: 22px;
+      filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .45));
+      transition: transform 130ms ease;
+    }
+    .demo-ghost-cursor.clicking svg { transform: scale(.82); }
+    .demo-cursor-tip {
+      margin-top: 16px; padding: 5px 10px; border-radius: 7px;
+      background: rgba(12, 17, 24, .92);
+      border: 1px solid var(--ui-accent, #2dd4bf);
+      color: #f0fdfa; font-size: 12px; font-weight: 600; white-space: nowrap;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, .35);
+    }
+    .demo-click-ripple {
+      position: fixed; z-index: 9998; width: 22px; height: 22px; border-radius: 50%;
+      border: 2px solid var(--ui-accent, #2dd4bf); background: rgba(45, 212, 191, .22);
+      pointer-events: none;
+      animation: dfDemoRippleOut 520ms cubic-bezier(.16, 1, .3, 1) forwards;
+    }
+    .demo-dock-wrap {
+      position: fixed; right: 18px; bottom: 16px; z-index: 96;
+      display: flex; flex-direction: column; align-items: flex-end; gap: 8px;
+      font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei UI", sans-serif;
+    }
+    .demo-popover {
+      width: 344px; max-width: calc(100vw - 32px); padding: 12px; border-radius: 12px;
+      border: 1px solid var(--ui-accent-border, rgba(45, 212, 191, .42));
+      background: var(--ui-surface, #131a24); color: var(--ui-text, #eef3f8);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .42);
+      display: none; flex-direction: column; gap: 8px;
+    }
+    .demo-popover.open { display: flex; }
+    .demo-pop-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--ui-border-soft, #1d2736);
+      font-size: 13px; font-weight: 700;
+    }
+    .demo-pop-head small { font-weight: 500; font-size: 11px; color: var(--ui-muted, #8b9bb4); }
+    .demo-pop-list { display: flex; flex-direction: column; gap: 6px; max-height: 260px; overflow: auto; }
+    .demo-scen-btn {
+      width: 100%; height: auto !important; padding: 9px 11px !important; border-radius: 8px !important;
+      border: 1px solid var(--ui-border, #253142) !important;
+      background: var(--ui-surface-2, #18212e) !important;
+      display: flex !important; flex-direction: column !important; align-items: flex-start !important; gap: 2px !important;
+      text-align: left; cursor: pointer;
+    }
+    .demo-scen-btn.active {
+      border-color: var(--ui-accent, #2dd4bf) !important;
+      background: var(--ui-accent-soft, rgba(45, 212, 191, .13)) !important;
+    }
+    .demo-scen-btn b { font-size: 12px; color: var(--ui-text, #eef3f8); }
+    .demo-scen-btn small { font-size: 11px; color: var(--ui-muted, #8b9bb4); }
+    .demo-scen-btn.active small { color: var(--ui-accent, #2dd4bf); }
+    .demo-mode-bar {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+      padding-top: 8px; border-top: 1px solid var(--ui-border-soft, #1d2736);
+    }
+    .demo-mode-bar button {
+      height: 28px !important; padding: 0 4px !important; font-size: 11px !important;
+      border-radius: 6px !important; cursor: pointer;
+      border: 1px solid var(--ui-border, #253142);
+      background: var(--ui-surface-2, #18212e); color: var(--ui-text, #eef3f8);
+    }
+    .demo-mode-bar button.active {
+      background: var(--ui-accent-soft, rgba(45, 212, 191, .14)) !important;
+      border-color: var(--ui-accent-border, rgba(45, 212, 191, .45)) !important;
+      color: var(--ui-accent, #2dd4bf) !important; font-weight: 700;
+    }
+    .demo-cycle-dock {
+      display: flex; align-items: center; gap: 7px; padding: 5px 8px 5px 11px;
+      border-radius: 99px;
+      border: 1px solid var(--ui-accent-border, rgba(45, 212, 191, .42));
+      background: var(--ui-surface, #131a24); color: var(--ui-text, #eef3f8);
+      font-size: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, .32);
+    }
+    .demo-cycle-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--ui-accent, #2dd4bf); flex: none;
+    }
+    .demo-cycle-dock.paused .demo-cycle-dot { background: var(--ui-muted, #8b9bb4); }
+    .demo-scen-trigger {
+      height: 26px !important; padding: 0 8px !important; border: 0 !important;
+      background: transparent !important; color: var(--ui-text, #eef3f8) !important;
+      font-size: 12px !important; font-weight: 600 !important; cursor: pointer;
+      white-space: nowrap;
+    }
+    .demo-scen-trigger:hover { background: var(--ui-surface-hover, rgba(255, 255, 255, .06)) !important; border-radius: 99px; }
+    .demo-cycle-dock .demo-mini-btn {
+      height: 26px !important; padding: 0 9px !important; font-size: 11px !important;
+      border-radius: 99px !important; cursor: pointer; white-space: nowrap;
+      border: 1px solid var(--ui-border, #253142);
+      background: var(--ui-surface-2, #18212e); color: var(--ui-text, #eef3f8);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .demo-ghost-cursor { transition: opacity 120ms ease; }
+      .demo-scan-pulse { animation: none !important; }
+    }
+  `;
+
+  let activeInstance = null;
+
+  function mount(config) {
+    if (activeInstance) activeInstance.destroy();
+    const cfg = Object.assign(
+      {
+        getActivePageKey: () => document.body.dataset.page || 'home',
+        pageLabels: {},
+        pageNavOrder: [],
+        scenarios: {},
+        navSelector: '.nav',
+        stepIntervalMs: 3100,
+        idleResumeMs: 7000,
+        defaultMode: 'page-all',
+        onInit: null,
+      },
+      config || {}
+    );
+
+    if (!document.getElementById(STYLE_ID)) {
+      const style = document.createElement('style');
+      style.id = STYLE_ID;
+      style.textContent = ENGINE_CSS;
+      document.head.appendChild(style);
+    }
+
+    const ghost = document.createElement('div');
+    ghost.className = 'demo-ghost-cursor';
+    ghost.innerHTML =
+      '<svg viewBox="0 0 24 24"><path d="M4 3l14 9-6.2 1.4L9 20z" fill="#ffffff" stroke="#0c1118" stroke-width="1.8" stroke-linejoin="round"/></svg>' +
+      '<span class="demo-cursor-tip" id="dfDemoCursorTip">自动演示中</span>';
+    document.body.appendChild(ghost);
+
+    const wrap = document.createElement('div');
+    wrap.className = 'demo-dock-wrap';
+    wrap.innerHTML = `
+      <div class="demo-popover" id="dfDemoPopover" role="dialog" aria-label="本页演示剧本">
+        <div class="demo-pop-head"><span id="dfDemoPopTitle">本页演示剧本</span><small id="dfDemoPopCount"></small></div>
+        <div class="demo-pop-list" id="dfDemoPopList"></div>
+        <div class="demo-mode-bar" role="group" aria-label="演示模式">
+          <button type="button" data-demo-mode="page-all">本页连播</button>
+          <button type="button" data-demo-mode="single">单剧本循环</button>
+          <button type="button" data-demo-mode="tour">跨页巡演</button>
+        </div>
+      </div>
+      <div class="demo-cycle-dock" id="dfDemoDock">
+        <span class="demo-cycle-dot"></span>
+        <button type="button" class="demo-scen-trigger" id="dfDemoScenTrigger">演示就绪 ▾</button>
+        <button type="button" class="demo-mini-btn" id="dfDemoCycleToggle">暂停</button>
+        <button type="button" class="demo-mini-btn" id="dfDemoNextScen">下个</button>
+      </div>`;
+    document.body.appendChild(wrap);
+
+    const popover = wrap.querySelector('#dfDemoPopover');
+    const dock = wrap.querySelector('#dfDemoDock');
+    let manualPaused = false;
+    let userIdleUntil = 0;
+    let playMode = cfg.defaultMode;
+    let activeKey = cfg.getActivePageKey();
+    let scenIdx = 0;
+    let stepIdx = 0;
+
+    function isPlaybackActive() {
+      return !manualPaused && Date.now() >= userIdleUntil;
+    }
+
+    function renderDockAndPopover() {
+      const key = cfg.getActivePageKey();
+      if (key !== activeKey) {
+        activeKey = key;
+        scenIdx = 0;
+        stepIdx = 0;
+      }
+      const list = cfg.scenarios[key] || [];
+      const curScen = list[scenIdx % Math.max(1, list.length)];
+      const waitingUser = !manualPaused && Date.now() < userIdleUntil;
+      dock.classList.toggle('paused', manualPaused || waitingUser);
+      wrap.querySelector('#dfDemoScenTrigger').textContent = curScen
+        ? (waitingUser
+            ? `手动操作中 · ${curScen.name} ▾`
+            : `剧本 ${(scenIdx % list.length) + 1}/${list.length} · ${curScen.name} ▾`)
+        : '本页无剧本';
+      wrap.querySelector('#dfDemoCycleToggle').textContent = manualPaused ? '继续' : '暂停';
+      wrap.querySelector('#dfDemoPopTitle').textContent = `${cfg.pageLabels[key] || key} · 功能剧本`;
+      wrap.querySelector('#dfDemoPopCount').textContent = `${list.length} 个剧本`;
+      wrap.querySelector('#dfDemoPopList').innerHTML = list
+        .map(
+          (s, i) => `
+          <button type="button" class="demo-scen-btn ${i === scenIdx % list.length ? 'active' : ''}" data-pick-scen="${i}">
+            <b>0${i + 1} · ${s.name}</b>
+            <small>${s.steps.length} 步${i === scenIdx % list.length ? ' · 当前选中' : ' · 点击立即播放'}</small>
+          </button>`
+        )
+        .join('');
+      wrap.querySelectorAll('[data-pick-scen]').forEach((b) => {
+        b.onclick = (e) => {
+          e.stopPropagation();
+          scenIdx = Number(b.dataset.pickScen) || 0;
+          stepIdx = 0;
+          manualPaused = false;
+          userIdleUntil = 0;
+          popover.classList.remove('open');
+          renderDockAndPopover();
+          setTimeout(playNextStep, 180);
+        };
+      });
+      wrap.querySelectorAll('[data-demo-mode]').forEach((b) => {
+        b.classList.toggle('active', b.dataset.demoMode === playMode);
+      });
+    }
+
+    wrap.querySelector('#dfDemoScenTrigger').onclick = (e) => {
+      e.stopPropagation();
+      popover.classList.toggle('open');
+      renderDockAndPopover();
+    };
+    wrap.querySelector('#dfDemoCycleToggle').onclick = (e) => {
+      e.stopPropagation();
+      manualPaused = !manualPaused;
+      userIdleUntil = 0;
+      if (manualPaused) ghost.classList.remove('visible');
+      renderDockAndPopover();
+    };
+    wrap.querySelector('#dfDemoNextScen').onclick = (e) => {
+      e.stopPropagation();
+      const list = cfg.scenarios[cfg.getActivePageKey()] || [];
+      if (list.length) {
+        scenIdx = (scenIdx + 1) % list.length;
+        stepIdx = 0;
+      }
+      manualPaused = false;
+      userIdleUntil = 0;
+      renderDockAndPopover();
+      setTimeout(playNextStep, 160);
+    };
+    wrap.querySelectorAll('[data-demo-mode]').forEach((b) => {
+      b.onclick = (e) => {
+        e.stopPropagation();
+        playMode = b.dataset.demoMode;
+        renderDockAndPopover();
+      };
+    });
+
+    const onUserInteract = (e) => {
+      if (!e.isTrusted) return;
+      if (wrap.contains(e.target)) return;
+      popover.classList.remove('open');
+      userIdleUntil = Date.now() + cfg.idleResumeMs;
+      ghost.classList.remove('visible');
+      renderDockAndPopover();
+    };
+    window.addEventListener('pointerdown', onUserInteract, true);
+    window.addEventListener('keydown', onUserInteract, true);
+
+    function glideAndClick(selectorOrEl, tipText, action) {
+      if (!isPlaybackActive()) return;
+      const el = typeof selectorOrEl === 'string' ? document.querySelector(selectorOrEl) : selectorOrEl;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const x = Math.round(rect.left + rect.width * 0.5);
+      const y = Math.round(rect.top + rect.height * 0.5);
+      const tip = document.getElementById('dfDemoCursorTip');
+      if (tip) {
+        tip.textContent = tipText || '点击操作';
+        tip.style.marginLeft = x > window.innerWidth - 280 ? '-210px' : '0';
+      }
+      ghost.classList.add('visible');
+      ghost.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+      setTimeout(() => {
+        if (!isPlaybackActive()) return;
+        ghost.classList.add('clicking');
+        const ripple = document.createElement('span');
+        ripple.className = 'demo-click-ripple';
+        ripple.style.left = `${x}px`;
+        ripple.style.top = `${y}px`;
+        document.body.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 550);
+        el.classList.add('demo-scan-pulse');
+        try {
+          if (action) action(el);
+          else el.click();
+        } catch (_) {}
+        setTimeout(() => {
+          ghost.classList.remove('clicking');
+          el.classList.remove('demo-scan-pulse');
+        }, 440);
+      }, 720);
+    }
+
+    function playNextStep() {
+      renderDockAndPopover();
+      if (!isPlaybackActive()) return;
+      const key = cfg.getActivePageKey();
+      const list = cfg.scenarios[key];
+      if (!list || !list.length) {
+        ghost.classList.remove('visible');
+        return;
+      }
+      const sIdx = scenIdx % list.length;
+      const scen = list[sIdx];
+      if (stepIdx >= scen.steps.length) {
+        stepIdx = 0;
+        if (playMode === 'page-all') {
+          scenIdx = (sIdx + 1) % list.length;
+        } else if (playMode === 'tour') {
+          if (sIdx + 1 < list.length) {
+            scenIdx = sIdx + 1;
+          } else if (cfg.pageNavOrder.length) {
+            const curNavIdx = cfg.pageNavOrder.findIndex((x) => x.key === key);
+            const nextNav = cfg.pageNavOrder[(curNavIdx + 1) % cfg.pageNavOrder.length];
+            const navBtn = nextNav && document.querySelector(nextNav.sel);
+            if (navBtn) {
+              glideAndClick(navBtn, `跨页巡演 · 进入「${cfg.pageLabels[nextNav.key] || nextNav.key}」`, (b) => b.click());
+              return;
+            }
+          }
+        }
+        renderDockAndPopover();
+      }
+      const nextScen = list[scenIdx % list.length];
+      const st = nextScen.steps[stepIdx];
+      stepIdx += 1;
+      glideAndClick(st.sel, `${nextScen.name}：${st.tip}`, st.act);
+    }
+
+    const navListeners = [];
+    if (cfg.navSelector) {
+      document.querySelectorAll(cfg.navSelector).forEach((nav) => {
+        const fn = (e) => {
+          if (e.isTrusted) userIdleUntil = 0;
+          popover.classList.remove('open');
+          ghost.classList.remove('visible');
+          setTimeout(() => {
+            renderDockAndPopover();
+            playNextStep();
+          }, 420);
+        };
+        nav.addEventListener('click', fn);
+        navListeners.push([nav, fn]);
+      });
+    }
+
+    const initTimer = setTimeout(() => {
+      try {
+        if (typeof cfg.onInit === 'function') cfg.onInit();
+      } catch (_) {}
+      setTimeout(() => {
+        renderDockAndPopover();
+        playNextStep();
+      }, 600);
+    }, 450);
+
+    const loopTimer = setInterval(playNextStep, cfg.stepIntervalMs);
+
+    activeInstance = {
+      playNextStep,
+      renderDockAndPopover,
+      destroy() {
+        clearTimeout(initTimer);
+        clearInterval(loopTimer);
+        window.removeEventListener('pointerdown', onUserInteract, true);
+        window.removeEventListener('keydown', onUserInteract, true);
+        navListeners.forEach(([nav, fn]) => nav.removeEventListener('click', fn));
+        ghost.remove();
+        wrap.remove();
+        activeInstance = null;
+      },
+    };
+    return activeInstance;
+  }
+
+  window.DesignForgeCourseware = {
+    mount,
+    destroy: () => activeInstance && activeInstance.destroy(),
+  };
+})();
+
+;
+
+(() => {
+  const jsonResp = (data, status = 200) =>
+    Promise.resolve(
+      new Response(JSON.stringify(data), {
+        status,
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+      })
+    );
+
+  function nowTime() {
+    const d = new Date();
+    return d.toTimeString().slice(0, 8);
+  }
+
+  function makeFolioCover(num, c1, c2, accent) {
+    const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 128">
+      <defs>
+        <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="${c1}"/>
+          <stop offset="100%" stop-color="${c2}"/>
+        </linearGradient>
+      </defs>
+      <rect width="96" height="128" rx="6" fill="url(#g)"/>
+      <rect x="8" y="8" width="80" height="112" rx="4" fill="none" stroke="${accent}" stroke-opacity="0.35" stroke-width="1.2"/>
+      <circle cx="66" cy="40" r="22" fill="${accent}" fill-opacity="0.28"/>
+      <path d="M18 86 L42 58 L62 76 L78 62 L78 96 L18 96 Z" fill="${accent}" fill-opacity="0.45"/>
+      <rect x="14" y="14" width="34" height="16" rx="8" fill="rgba(10,12,11,0.72)"/>
+      <text x="31" y="25" fill="#f8fafc" font-family="Consolas,monospace" font-size="9" font-weight="700" text-anchor="middle">${num}</text>
+    </svg>`;
+    return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+  }
+
+  const palette = [
+    ['#18221e', '#2c4237', '#4ade80'],
+    ['#1b202b', '#2e3b52', '#60a5fa'],
+    ['#271e1a', '#4a3529', '#f59e0b'],
+    ['#231b2b', '#3f2d52', '#c084fc'],
+    ['#162426', '#264449', '#2dd4bf'],
+    ['#291d22', '#4c2c38', '#fb7185'],
+  ];
+
+  const seedSpecs = [
+    [1, '极光建筑摄影集', 'serializing', 'done', true],
+    [2, '深海植物手绘志', 'serializing', 'idle', true],
+    [3, '工业机械概念图鉴', 'serializing', 'idle', true],
+    [4, '北欧木构空间集', 'complete', 'done', true],
+    [5, '星云天文观测录', 'serializing', 'idle', true],
+    [6, '复古印刷排版档案', 'complete', 'done', true],
+    [7, '山岳地貌航拍图册', 'unmarked', 'idle', true],
+    [8, '微距矿物晶体图谱', 'serializing', 'failed', true],
+    [9, '现代陶艺器皿年鉴', 'complete', 'done', true],
+    [10, '城市夜景胶片选集', 'serializing', 'idle', true],
+    [11, '湿地飞鸟生态图鉴', 'unmarked', 'idle', true],
+    [12, '传统木版年画典藏', 'complete', 'done', true],
+    [13, '极简工业设计草图', 'serializing', 'idle', false],
+    [14, '海岸灯塔建筑测绘', 'serializing', 'done', true],
+  ];
+
+  const statusPrefix = { serializing: '连载', complete: '完结', unmarked: '未整理' };
+  const makeFolderName = (num, kw, st) => `${String(num).padStart(3, '0')}-【${statusPrefix[st] || '未整理'}】${kw}`;
+
+  const stateStore = {
+    state: 'idle',
+    running: false,
+    message: '已扫描 14 个画集目录：8 个连载、4 个完结、2 个未整理。',
+    error: '',
+    batch_parent: 'D:\\FolioVault\\Batch',
+    default_batch_parent_dir: 'D:\\FolioVault\\Batch',
+    batch_tasks: seedSpecs.map(([num, kw, fst, rst, hasCover], idx) => {
+      const [c1, c2, ac] = palette[idx % palette.length];
+      const fname = makeFolderName(num, kw, fst);
+      return {
+        number: num,
+        keyword: kw,
+        folder_status: fst,
+        status: rst,
+        error: rst === 'failed' ? '第 42 页原图超时，点击「下载/续传」可从检查点继续' : '',
+        folder_name: fname,
+        folder: `D:\\FolioVault\\Batch\\${fname}`,
+        has_cover: hasCover,
+        cover_data: hasCover ? makeFolioCover(String(num).padStart(3, '0'), c1, c2, ac) : '',
+      };
+    }),
+  };
+
+  // Offline Mock EventSource for /api/events
+  const sseClients = new Set();
+  function emitSse(eventType, payload) {
+    sseClients.forEach((client) => {
+      const list = client._listeners[eventType] || [];
+      const evt = { data: JSON.stringify(payload) };
+      list.forEach((fn) => {
+        try { fn(evt); } catch (_) {}
+      });
+    });
+  }
+
+  class MockEventSource {
+    constructor(url) {
+      this.url = url;
+      this._listeners = {};
+      sseClients.add(this);
+      setTimeout(() => {
+        const bootLogs = [
+          { time: '08:10:02', line: '[服务] 本地画集下载控制台已就绪，监听 127.0.0.1' },
+          { time: '08:10:05', line: '[扫描] 已加载父目录 D:\\FolioVault\\Batch，共识别 14 个子目录' },
+          { time: '08:11:18', line: '[完成] 001-【连载】极光建筑摄影集 · 增量校验通过，新增 18 页已下载' },
+          { time: '08:12:41', line: '[警告] 008-【连载】微距矿物晶体图谱 · 第 42 页超时，已保存 state.json 检查点' },
+          { time: '08:14:09', line: '[跳过] 004-【完结】北欧木构空间集 · 目录状态为完结，自动跳过批量下载' },
+        ];
+        bootLogs.forEach((entry) => emitSse('log', entry));
+      }, 220);
+    }
+    addEventListener(type, fn) {
+      (this._listeners[type] ||= []).push(fn);
+    }
+    close() {
+      sseClients.delete(this);
+    }
+  }
+  window.EventSource = MockEventSource;
+
+  let activeTimers = [];
+  function clearRunTimers() {
+    activeTimers.forEach((id) => clearTimeout(id));
+    activeTimers = [];
+  }
+
+  function snapshotStatus() {
+    return {
+      state: stateStore.state,
+      running: stateStore.running,
+      message: stateStore.message,
+      error: stateStore.error,
+      batch_parent: stateStore.batch_parent,
+      batch_tasks: stateStore.batch_tasks.map((t) => ({ ...t })),
+    };
+  }
+
+  const origFetch = window.fetch.bind(window);
+  window.fetch = async (input, init = {}) => {
+    const rawUrl = typeof input === 'string' ? input : input.url;
+    if (rawUrl.startsWith('/__live_version')) return origFetch(input, init);
+    const u = new URL(rawUrl, location.origin);
+    const path = u.pathname;
+    const method = (init.method || 'GET').toUpperCase();
+    const body = init.body && typeof init.body === 'string' ? JSON.parse(init.body || '{}') : {};
+
+    if (path === '/api/status' && method === 'GET') return jsonResp(snapshotStatus());
+    if (path === '/api/settings' && method === 'GET') {
+      return jsonResp({ default_batch_parent_dir: stateStore.default_batch_parent_dir });
+    }
+    if (path === '/api/settings' && method === 'PUT') {
+      stateStore.default_batch_parent_dir = (body.default_batch_parent_dir || '').trim() || 'D:\\FolioVault\\Batch';
+      emitSse('log', { time: nowTime(), line: `[设置] 默认批量父目录已更新为 ${stateStore.default_batch_parent_dir}` });
+      return jsonResp({ default_batch_parent_dir: stateStore.default_batch_parent_dir });
+    }
+    if (path === '/api/batch/scan' && method === 'POST') {
+      stateStore.batch_parent = (body.parent_dir || '').trim() || stateStore.default_batch_parent_dir;
+      stateStore.message = `扫描完成：共发现 ${stateStore.batch_tasks.length} 个子文件夹，状态索引已刷新。`;
+      emitSse('log', { time: nowTime(), line: `[扫描] 完成扫描 ${stateStore.batch_parent}，共 ${stateStore.batch_tasks.length} 个画集目录` });
+      return jsonResp(snapshotStatus());
+    }
+    if (path === '/api/batch/folders' && method === 'POST') {
+      const names = String(body.names || '')
+        .split(/\r?\n/)
+        .map((s) => s.trim())
+        .filter(Boolean);
+      if (!names.length) return jsonResp({ error: '请输入至少一个画集名称。' }, 400);
+      let maxNum = stateStore.batch_tasks.reduce((m, t) => Math.max(m, Number(t.number) || 0), 0);
+      names.forEach((kw) => {
+        maxNum += 1;
+        const [c1, c2, ac] = palette[maxNum % palette.length];
+        const fname = makeFolderName(maxNum, kw, 'serializing');
+        stateStore.batch_tasks.unshift({
+          number: maxNum,
+          keyword: kw,
+          folder_status: 'serializing',
+          status: 'idle',
+          error: '',
+          folder_name: fname,
+          folder: `${stateStore.batch_parent}\\${fname}`,
+          has_cover: true,
+          cover_data: makeFolioCover(String(maxNum).padStart(3, '0'), c1, c2, ac),
+        });
+        emitSse('log', { time: nowTime(), line: `[完成] 已新建连载目录：${fname}` });
+      });
+      stateStore.message = `已新增 ${names.length} 个【连载】目录，共 ${stateStore.batch_tasks.length} 项。`;
+      return jsonResp(snapshotStatus());
+    }
+    const patchFolder = /^\/api\/batch\/tasks\/(\d+)\/folder$/.exec(path);
+    if (patchFolder && method === 'PATCH') {
+      const idx = Number(patchFolder[1]);
+      const t = stateStore.batch_tasks[idx];
+      if (!t) return jsonResp({ error: '未找到对应目录。' }, 404);
+      const num = parseInt(body.number, 10) || t.number;
+      const kw = (body.keyword || '').trim() || t.keyword;
+      const fst = body.folder_status || t.folder_status;
+      t.number = num;
+      t.keyword = kw;
+      t.folder_status = fst;
+      t.folder_name = makeFolderName(num, kw, fst);
+      t.folder = `${stateStore.batch_parent}\\${t.folder_name}`;
+      emitSse('log', { time: nowTime(), line: `[更名] 目录已切换为 ${t.folder_name}` });
+      return jsonResp(snapshotStatus());
+    }
+    if (path === '/api/batch/tasks' && method === 'PUT') {
+      (body.tasks || []).forEach((item) => {
+        const t = stateStore.batch_tasks[item.index];
+        if (!t) return;
+        t.number = parseInt(item.number, 10) || t.number;
+        t.keyword = (item.keyword || '').trim() || t.keyword;
+        t.folder_status = item.folder_status || t.folder_status;
+        t.folder_name = makeFolderName(t.number, t.keyword, t.folder_status);
+        t.folder = `${stateStore.batch_parent}\\${t.folder_name}`;
+      });
+      emitSse('log', { time: nowTime(), line: '[完成] 已批量应用列表中的编号与关键词更名' });
+      return jsonResp(snapshotStatus());
+    }
+    if (path === '/api/tasks/batch' && method === 'POST') {
+      clearRunTimers();
+      const targets = stateStore.batch_tasks.filter((t) => t.folder_status === 'serializing').slice(0, 2);
+      stateStore.state = 'running';
+      stateStore.running = true;
+      stateStore.message = `正在按状态批量处理（共 ${targets.length} 个连载目录）…`;
+      if (targets[0]) targets[0].status = 'running';
+      emitSse('log', { time: nowTime(), line: `[批量] 启动按状态处理：匹配 ${targets.length} 个连载目录，读取 state.json 断点` });
+      activeTimers.push(
+        setTimeout(() => {
+          if (targets[0]) {
+            targets[0].status = 'done';
+            targets[0].error = '';
+            emitSse('log', { time: nowTime(), line: `[完成] ${targets[0].folder_name} · 已续传 12 张高清图，校验一致` });
+          }
+          if (targets[1]) targets[1].status = 'running';
+          emitSse('state', snapshotStatus());
+        }, 1200),
+        setTimeout(() => {
+          if (targets[1]) targets[1].status = 'done';
+          stateStore.state = 'idle';
+          stateStore.running = false;
+          stateStore.message = '批量处理完成：所有连载目录已同步至最新检查点。';
+          emitSse('log', { time: nowTime(), line: '[完成] 本轮按状态批量处理全部结束，服务恢复就绪' });
+          emitSse('state', snapshotStatus());
+        }, 2400)
+      );
+      return jsonResp(snapshotStatus());
+    }
+    const singleRun = /^\/api\/tasks\/batch\/(\d+)$/.exec(path);
+    if (singleRun && method === 'POST') {
+      clearRunTimers();
+      const t = stateStore.batch_tasks[Number(singleRun[1])];
+      if (!t) return jsonResp({ error: '任务不存在' }, 404);
+      stateStore.state = 'running';
+      stateStore.running = true;
+      t.status = 'running';
+      t.error = '';
+      stateStore.message = `正在下载/续传：${t.folder_name}`;
+      emitSse('log', { time: nowTime(), line: `[续传] 开始处理 ${t.folder_name} · 跳过已完成分卷` });
+      activeTimers.push(
+        setTimeout(() => {
+          t.status = 'done';
+          stateStore.state = 'idle';
+          stateStore.running = false;
+          stateStore.message = `下载/续传完成：${t.folder_name}`;
+          emitSse('log', { time: nowTime(), line: `[完成] ${t.folder_name} · 增量图册已写入本地目录` });
+          emitSse('state', snapshotStatus());
+        }, 1500)
+      );
+      return jsonResp(snapshotStatus());
+    }
+    const checkUpd = /^\/api\/tasks\/batch\/(\d+)\/check-updates$/.exec(path);
+    if (checkUpd && method === 'POST') {
+      clearRunTimers();
+      const t = stateStore.batch_tasks[Number(checkUpd[1])];
+      if (!t) return jsonResp({ error: '任务不存在' }, 404);
+      stateStore.state = 'running';
+      stateStore.running = true;
+      t.status = 'checking';
+      stateStore.message = `正在检查更新：${t.folder_name}`;
+      emitSse('log', { time: nowTime(), line: `[检查] 正在比对远端索引与本地 state.json：${t.folder_name}` });
+      activeTimers.push(
+        setTimeout(() => {
+          t.status = 'done';
+          stateStore.state = 'idle';
+          stateStore.running = false;
+          stateStore.message = `检查更新完成：${t.folder_name} 发现 2 个新章节可续传。`;
+          emitSse('log', { time: nowTime(), line: `[完成] ${t.folder_name} 检查完毕：发现 2 篇新图册待下载` });
+          emitSse('state', snapshotStatus());
+        }, 1400)
+      );
+      return jsonResp(snapshotStatus());
+    }
+    if (path === '/api/tasks/stop' && method === 'POST') {
+      clearRunTimers();
+      stateStore.state = 'idle';
+      stateStore.running = false;
+      stateStore.batch_tasks.forEach((t) => { if (t.status === 'running' || t.status === 'checking') t.status = 'stopped'; });
+      stateStore.message = '任务已在当前检查点安全停止，state.json 已保留。';
+      emitSse('log', { time: nowTime(), line: '[警告] 收到停止指令：已在当前检查点暂停并保存进度' });
+      return jsonResp(snapshotStatus());
+    }
+    if (path === '/api/service/exit' && method === 'POST') {
+      return jsonResp({ ok: true });
+    }
+    return jsonResp({ ok: true });
+  };
+
+  window.addEventListener('load', () => {
+    if (!window.DesignForgeCourseware) return;
+    window.DesignForgeCourseware.mount({
+      getActivePageKey: () => 'console',
+      pageLabels: { console: '画集下载控制台' },
+      pageNavOrder: [{ key: 'console', sel: '#batch-scan' }],
+      navSelector: null,
+      scenarios: {
+        console: [
+          {
+            name: '扫描目录与单册检查更新',
+            steps: [
+              { sel: '#batch-scan', tip: '扫描父目录并加载 14 个画集子文件夹与封面' },
+              { sel: '#batch-tasks tr[data-index="1"] .row-update', tip: '对《深海植物手绘志》执行「检查更新」并实时推送日志' },
+              { sel: '#batch-tasks tr[data-index="7"] .row-action', tip: '对失败条目点击「下载/续传」从断点恢复' },
+            ],
+          },
+          {
+            name: '按状态批量处理与分页浏览',
+            steps: [
+              { sel: '#batch-start', tip: '一键按「连载」状态启动批量续传并观察右侧实时日志流' },
+              { sel: '.table-page-controls button:last-child', tip: '切换到第 2 页查看其余画集目录' },
+              { sel: '.table-page-controls button:first-child', tip: '返回第 1 页列表' },
+            ],
+          },
+          {
+            name: '日志侧栏筛选、折叠与弹窗设置',
+            steps: [
+              {
+                sel: '#log-filter',
+                tip: '在右侧实时日志栏输入「完成」过滤成功记录',
+                act: (el) => { el.value = '完成'; el.dispatchEvent(new Event('input')); },
+              },
+              {
+                sel: '#log-filter',
+                tip: '清空筛选关键词恢复全量日志流',
+                act: (el) => { el.value = ''; el.dispatchEvent(new Event('input')); },
+              },
+              { sel: '#open-settings', tip: '打开原生「下载设置」对话框' },
+              { sel: '#settings-dialog [data-dialog-close]', tip: '关闭设置对话框' },
+              { sel: '#open-help', tip: '打开「使用说明」对话框查看续传与状态规则' },
+              { sel: '#help-dialog [data-dialog-close]', tip: '关闭使用说明返回主控制台' },
+            ],
+          },
+        ],
+      },
+    });
+  });
+})();
+
+;
+const endpoint = (path, options = {}) => fetch(path, {
+  headers: { 'Content-Type': 'application/json', ...(options.headers || {}) },
+  ...options,
+});
+
+const elements = {
+  openSettings: document.querySelector('#open-settings'),
+  openHelp: document.querySelector('#open-help'),
+  settingsDialog: document.querySelector('#settings-dialog'),
+  helpDialog: document.querySelector('#help-dialog'),
+  settingsForm: document.querySelector('#settings-form'),
+  defaultBatchParentDir: document.querySelector('#default-batch-parent-dir'),
+  batchForm: document.querySelector('#batch-form'),
+  batchParentDir: document.querySelector('#batch-parent-dir'),
+  batchScan: document.querySelector('#batch-scan'),
+  batchStart: document.querySelector('#batch-start'),
+  batchAddForm: document.querySelector('#batch-add-form'),
+  batchAddNames: document.querySelector('#batch-add-names'),
+  batchAdd: document.querySelector('#batch-add'),
+  batchApply: document.querySelector('#batch-apply'),
+  batchFeedback: document.querySelector('#batch-feedback'),
+  stop: document.querySelector('#stop-task'),
+  exit: document.querySelector('#exit-service'),
+  stateDot: document.querySelector('#state-dot'),
+  stateTitle: document.querySelector('#state-title'),
+  stateDetail: document.querySelector('#state-detail'),
+  controlMessage: document.querySelector('#control-message'),
+  workspace: document.querySelector('#workspace-layout'),
+  tableWrap: document.querySelector('.table-wrap'),
+  logSidebar: document.querySelector('#log-sidebar'),
+  tasks: document.querySelector('#batch-tasks'),
+  log: document.querySelector('#log-output'),
+  logFilter: document.querySelector('#log-filter'),
+  logFollow: document.querySelector('#log-follow'),
+  copyLog: document.querySelector('#copy-log'),
+  clearLog: document.querySelector('#clear-log'),
+  hideLogPanel: document.querySelector('#hide-log-panel'),
+  showLogPanel: document.querySelector('#show-log-panel'),
+  notice: document.querySelector('#notice'),
+};
+elements.batchPagination = document.createElement('nav');
+elements.batchPagination.className = 'table-pagination';
+elements.batchPagination.setAttribute('aria-label', '批量文件夹分页');
+elements.batchPagination.hidden = true;
+elements.tableWrap.after(elements.batchPagination);
+
+const MAX_LOG_ENTRIES = 1000;
+const BATCH_PAGE_SIZE = 10;
+let noticeTimer = null;
+let logEntries = [];
+let followLogs = true;
+let logPanelVisible = true;
+let batchTasks = [];
+let batchRunning = false;
+let batchPage = 1;
+let batchParent = '';
+const batchDrafts = new Map();
+
+const stateLabels = {
+  idle: '就绪',
+  running: '运行中',
+  stopping: '正在停止',
+  previewing: '正在预览',
+};
+
+const taskLabels = {
+  idle: '等待执行',
+  running: '下载中',
+  checking: '检查更新中',
+  done: '完成',
+  failed: '失败',
+  stopped: '已停止',
+};
+
+const folderStatusLabels = {
+  serializing: '连载',
+  complete: '完结',
+  unmarked: '未整理',
+};
+
+const actionableFolderStatuses = new Set(['serializing']);
+
+function showNotice(message, isError = false) {
+  elements.notice.textContent = message;
+  elements.notice.hidden = false;
+  elements.notice.classList.toggle('is-error', isError);
+  window.clearTimeout(noticeTimer);
+  noticeTimer = window.setTimeout(() => { elements.notice.hidden = true; }, 4200);
+}
+
+async function readJson(response) {
+  const data = await response.json().catch(() => ({}));
+  if (!response.ok) throw new Error(data.error || '请求未完成，请稍后重试。');
+  return data;
+}
+
+async function requestJson(path, { method = 'GET', body } = {}) {
+  const response = await endpoint(path, {
+    method,
+    body: body === undefined ? undefined : JSON.stringify(body),
+  });
+  return readJson(response);
+}
+
+function renderBatchPagination(total) {
+  const pageCount = Math.ceil(total / BATCH_PAGE_SIZE);
+  const nav = elements.batchPagination;
+  nav.hidden = pageCount <= 1;
+  if (nav.hidden) return;
+  const summary = document.createElement('span');
+  summary.className = 'table-page-summary';
+  const first = (batchPage - 1) * BATCH_PAGE_SIZE + 1;
+  summary.textContent = `显示 ${first}–${Math.min(batchPage * BATCH_PAGE_SIZE, total)} 项，共 ${total} 项`;
+  const controls = document.createElement('div');
+  controls.className = 'table-page-controls';
+  const addButton = (label, page, disabled = false) => {
+    const button = document.createElement('button');
+    button.className = 'table-page-button';
+    button.type = 'button';
+    button.textContent = label;
+    button.disabled = disabled;
+    if (page === batchPage && !disabled) button.setAttribute('aria-current', 'page');
+    button.addEventListener('click', () => {
+      batchPage = page;
+      renderTasks(batchTasks, { running: batchRunning });
+    });
+    controls.append(button);
+  };
+  addButton('上一页', batchPage - 1, batchPage === 1);
+  const pages = new Set([1, pageCount, batchPage - 1, batchPage, batchPage + 1]);
+  let previous = 0;
+  [...pages].filter((page) => page >= 1 && page <= pageCount).sort((a, b) => a - b).forEach((page) => {
+    if (page > previous + 1) {
+      const gap = document.createElement('span');
+      gap.className = 'table-page-gap';
+      gap.textContent = '…';
+      controls.append(gap);
+    }
+    addButton(String(page), page);
+    previous = page;
+  });
+  addButton('下一页', batchPage + 1, batchPage === pageCount);
+  nav.replaceChildren(summary, controls);
+}
+
+function renderTasks(tasks = [], { running = false } = {}) {
+  batchTasks = tasks;
+  batchRunning = running;
+  batchPage = Math.max(1, Math.min(batchPage, Math.ceil(tasks.length / BATCH_PAGE_SIZE) || 1));
+  renderBatchPagination(tasks.length);
+  if (!tasks.length) {
+    elements.tasks.innerHTML = '<tr class="empty-row"><td colspan="6">扫描后将在这里显示子文件夹。</td></tr>';
+    return;
+  }
+  const firstIndex = (batchPage - 1) * BATCH_PAGE_SIZE;
+  elements.tasks.replaceChildren(...tasks.slice(firstIndex, firstIndex + BATCH_PAGE_SIZE).map((task, offset) => {
+    const index = firstIndex + offset;
+    const draft = batchDrafts.get(task.folder);
+    const row = document.createElement('tr');
+    row.dataset.index = String(index);
+
+    const coverCell = document.createElement('td');
+    coverCell.className = 'task-cover-cell';
+    const cover = document.createElement('div');
+    cover.className = 'task-cover';
+    const fallback = document.createElement('span');
+    fallback.className = 'task-cover-fallback';
+    fallback.textContent = '无封面';
+    fallback.setAttribute('aria-hidden', 'true');
+    cover.append(fallback);
+    if (task.has_cover) {
+      const image = document.createElement('img');
+      image.src = task.cover_data || `/api/batch/tasks/${index}/cover`;
+      image.alt = `${task.keyword}的封面`;
+      image.width = 48;
+      image.height = 64;
+      image.loading = 'lazy';
+      image.addEventListener('error', () => image.remove());
+      cover.append(image);
+    } else {
+      cover.setAttribute('aria-label', '暂无封面');
+    }
+    coverCell.append(cover);
+
+    const numberCell = document.createElement('td');
+    numberCell.className = 'task-number-cell';
+    const numberInput = document.createElement('input');
+    numberInput.className = 'task-editor task-number';
+    numberInput.type = 'text';
+    numberInput.inputMode = 'numeric';
+    numberInput.value = draft?.number ?? (Number.isInteger(task.number) ? String(task.number).padStart(3, '0') : '');
+    numberInput.setAttribute('aria-label', `${task.folder_name} 的编号`);
+    numberInput.disabled = running;
+    numberCell.append(numberInput);
+
+    const keywordCell = document.createElement('td');
+    const keywordInput = document.createElement('input');
+    keywordInput.className = 'task-editor task-keyword';
+    keywordInput.type = 'text';
+    keywordInput.value = draft?.keyword ?? task.keyword;
+    keywordInput.setAttribute('aria-label', `${task.folder_name} 的关键词`);
+    keywordInput.disabled = running;
+    keywordCell.append(keywordInput);
+    const saveDraft = () => batchDrafts.set(task.folder, {
+      number: numberInput.value,
+      keyword: keywordInput.value,
+    });
+    numberInput.addEventListener('input', saveDraft);
+    keywordInput.addEventListener('input', saveDraft);
+
+    const folderStatusCell = document.createElement('td');
+    const folderStatus = document.createElement('select');
+    folderStatus.className = `folder-status ${task.folder_status}`;
+    folderStatus.setAttribute('aria-label', `${task.folder_name} 的目录状态`);
+    folderStatus.disabled = running;
+    Object.entries(folderStatusLabels).forEach(([value, label]) => {
+      const option = document.createElement('option');
+      option.value = value;
+      option.textContent = label;
+      option.selected = value === task.folder_status;
+      folderStatus.append(option);
+    });
+    folderStatus.addEventListener('change', async () => {
+      const selectedStatus = folderStatus.value;
+      if (selectedStatus === task.folder_status) return;
+      numberInput.disabled = true;
+      keywordInput.disabled = true;
+      folderStatus.disabled = true;
+      try {
+        const status = await requestJson(`/api/batch/tasks/${index}/folder`, {
+          method: 'PATCH',
+          body: {
+            number: numberInput.value,
+            keyword: keywordInput.value,
+            folder_status: selectedStatus,
+          },
+        });
+        batchDrafts.delete(task.folder);
+        renderStatus(status);
+        showNotice('目录状态已保存，文件夹已立即更名。');
+      } catch (error) {
+        folderStatus.value = task.folder_status;
+        numberInput.disabled = false;
+        keywordInput.disabled = false;
+        folderStatus.disabled = false;
+        showNotice(error.message, true);
+      }
+    });
+    folderStatusCell.append(folderStatus);
+
+    const runtimeCell = document.createElement('td');
+    runtimeCell.className = `task-status ${task.status}`;
+    runtimeCell.textContent = taskLabels[task.status] || task.status;
+    if (task.error) {
+      runtimeCell.title = `失败详情：${task.error}`;
+      runtimeCell.setAttribute('aria-label', `${runtimeCell.textContent}，失败详情：${task.error}`);
+    }
+    row.append(coverCell, numberCell, keywordCell, folderStatusCell, runtimeCell);
+    const downloadAction = document.createElement('button');
+    downloadAction.className = 'row-action';
+    downloadAction.type = 'button';
+    downloadAction.textContent = '下载/续传';
+    downloadAction.title = `下载或续传“${task.folder_name}”`;
+    downloadAction.disabled = running;
+    downloadAction.addEventListener('click', async () => {
+      try {
+        renderStatus(await post(`/api/tasks/batch/${index}`));
+        showNotice(`已开始下载或续传：${task.folder_name}`);
+      } catch (error) { showNotice(error.message, true); }
+    });
+    const updateAction = document.createElement('button');
+    updateAction.className = 'row-action row-update';
+    updateAction.type = 'button';
+    updateAction.textContent = '检查更新';
+    updateAction.title = `检查“${task.folder_name}”是否有新内容`;
+    updateAction.disabled = running;
+    updateAction.addEventListener('click', async () => {
+      try {
+        renderStatus(await post(`/api/tasks/batch/${index}/check-updates`));
+        showNotice(`已开始检查更新：${task.folder_name}`);
+      } catch (error) { showNotice(error.message, true); }
+    });
+    const actionCell = document.createElement('td');
+    actionCell.className = 'task-action';
+    const actionGroup = document.createElement('div');
+    actionGroup.className = 'row-action-group';
+    actionGroup.append(downloadAction, updateAction);
+    actionCell.append(actionGroup);
+    row.append(actionCell);
+    return row;
+  }));
+}
+
+function renderStatus(status) {
+  const running = status.running;
+  elements.stateTitle.textContent = stateLabels[status.state] || status.state;
+  elements.stateDetail.textContent = status.error || status.message || '本地服务仅监听此设备';
+  elements.controlMessage.textContent = status.error || status.message || '任务尚未启动。';
+  elements.stateDot.classList.toggle('is-running', status.state === 'running');
+  elements.stateDot.classList.toggle('is-stopping', status.state === 'stopping');
+  elements.batchScan.disabled = running;
+  elements.stop.disabled = status.state !== 'running';
+  elements.exit.disabled = running;
+  const batchReady = Boolean(status.batch_parent);
+  elements.batchStart.disabled = running || !status.batch_tasks.some((task) => actionableFolderStatuses.has(task.folder_status));
+  elements.batchAdd.disabled = running || !batchReady;
+  elements.batchApply.disabled = running || !batchReady || !status.batch_tasks.length;
+  elements.batchAddNames.disabled = running || !batchReady;
+  elements.batchFeedback.textContent = batchReady
+    ? '选择目录状态会立即更名。编辑编号或关键词后可应用更名，所有操作均会先检查重复与冲突。'
+    : '先扫描批量父目录，再添加或编辑子文件夹。';
+  if (status.batch_parent !== batchParent) {
+    batchDrafts.clear();
+    batchPage = 1;
+    batchParent = status.batch_parent;
+  }
+  renderTasks(status.batch_tasks, { running });
+}
+
+function logTone(line) {
+  const text = line.toLowerCase();
+  if (/(失败|错误|异常|error|failed|traceback)/.test(text)) return 'is-error';
+  if (/(警告|重试|跳过|warning|retry|skip)/.test(text)) return 'is-warning';
+  if (/(完成|成功|已下载|done|success|finished)/.test(text)) return 'is-success';
+  return '';
+}
+
+function visibleLogEntries() {
+  const keyword = elements.logFilter.value.trim().toLocaleLowerCase();
+  if (!keyword) return logEntries;
+  return logEntries.filter((entry) => `${entry.time} ${entry.line}`.toLocaleLowerCase().includes(keyword));
+}
+
+function renderLogs({ scrollToLatest = false } = {}) {
+  const entries = visibleLogEntries();
+  if (!entries.length) {
+    const empty = document.createElement('p');
+    empty.className = 'log-empty';
+    empty.textContent = logEntries.length ? '没有符合筛选条件的日志。' : '等待任务启动…';
+    elements.log.replaceChildren(empty);
+  } else {
+    const fragment = document.createDocumentFragment();
+    entries.forEach((entry) => {
+      const row = document.createElement('div');
+      row.className = `log-row ${logTone(entry.line)}`.trim();
+      const time = document.createElement('time');
+      time.className = 'log-time';
+      time.textContent = entry.time;
+      const line = document.createElement('span');
+      line.className = 'log-line';
+      line.textContent = entry.line;
+      row.append(time, line);
+      fragment.append(row);
+    });
+    elements.log.replaceChildren(fragment);
+  }
+  if (scrollToLatest && followLogs) elements.log.scrollTop = elements.log.scrollHeight;
+}
+
+function appendLog(entry) {
+  logEntries.push({ time: entry.time || '--:--:--', line: String(entry.line || '') });
+  if (logEntries.length > MAX_LOG_ENTRIES) logEntries = logEntries.slice(-MAX_LOG_ENTRIES);
+  renderLogs({ scrollToLatest: true });
+}
+
+function updateFollowButton() {
+  elements.logFollow.textContent = followLogs ? '暂停跟随' : '跟随最新';
+  elements.logFollow.setAttribute('aria-pressed', String(followLogs));
+}
+
+function setLogPanelVisible(visible) {
+  logPanelVisible = visible;
+  elements.workspace.classList.toggle('is-log-hidden', !visible);
+  elements.logSidebar.hidden = !visible;
+  elements.showLogPanel.hidden = visible;
+  elements.hideLogPanel.setAttribute('aria-expanded', String(visible));
+  elements.showLogPanel.setAttribute('aria-expanded', String(visible));
+  if (visible) renderLogs({ scrollToLatest: followLogs });
+}
+
+async function copyText(text) {
+  if (navigator.clipboard?.writeText) {
+    try {
+      await navigator.clipboard.writeText(text);
+      return true;
+    } catch (_) { /* 继续使用兼容复制方式。 */ }
+  }
+  const textarea = document.createElement('textarea');
+  textarea.value = text;
+  textarea.setAttribute('readonly', '');
+  textarea.style.position = 'fixed';
+  textarea.style.opacity = '0';
+  document.body.append(textarea);
+  textarea.select();
+  const copied = document.execCommand('copy');
+  textarea.remove();
+  return copied;
+}
+
+async function refreshStatus() {
+  try {
+    renderStatus(await requestJson('/api/status'));
+  } catch (error) {
+    showNotice(error.message, true);
+  }
+}
+
+async function loadSettings() {
+  try {
+    const settings = await requestJson('/api/settings');
+    elements.defaultBatchParentDir.value = settings.default_batch_parent_dir || '';
+    if (!elements.batchParentDir.value.trim()) elements.batchParentDir.value = settings.default_batch_parent_dir || '';
+  } catch (error) {
+    showNotice(error.message, true);
+  }
+}
+
+function post(path, body) {
+  return requestJson(path, { method: 'POST', body });
+}
+
+function collectBatchEdits() {
+  return batchTasks.map((task, index) => ({
+    index,
+    number: batchDrafts.get(task.folder)?.number
+      ?? (Number.isInteger(task.number) ? String(task.number).padStart(3, '0') : ''),
+    keyword: batchDrafts.get(task.folder)?.keyword ?? task.keyword,
+    folder_status: task.folder_status,
+  }));
+}
+
+elements.openSettings.addEventListener('click', () => elements.settingsDialog.showModal());
+elements.openHelp.addEventListener('click', () => elements.helpDialog.showModal());
+document.querySelectorAll('[data-dialog-close]').forEach((button) => {
+  button.addEventListener('click', () => button.closest('dialog').close());
+});
+[elements.settingsDialog, elements.helpDialog].forEach((dialog) => {
+  dialog.addEventListener('click', (event) => {
+    if (event.target === dialog) dialog.close();
+  });
+});
+elements.settingsForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  try {
+    const settings = await requestJson('/api/settings', {
+      method: 'PUT', body: {
+        default_batch_parent_dir: elements.defaultBatchParentDir.value,
+      },
+    });
+    elements.defaultBatchParentDir.value = settings.default_batch_parent_dir || '';
+    if (!batchParent) elements.batchParentDir.value = settings.default_batch_parent_dir || '';
+    showNotice('默认批量父目录已保存。');
+    elements.settingsDialog.close();
+  } catch (error) { showNotice(error.message, true); }
+});
+elements.batchForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  try {
+    const status = await post('/api/batch/scan', { parent_dir: elements.batchParentDir.value });
+    batchDrafts.clear();
+    batchPage = 1;
+    renderStatus(status);
+    showNotice('批量目录扫描完成。');
+  } catch (error) { showNotice(error.message, true); }
+});
+elements.batchAddForm.addEventListener('submit', async (event) => {
+  event.preventDefault();
+  try {
+    const status = await post('/api/batch/folders', { names: elements.batchAddNames.value });
+    elements.batchAddNames.value = '';
+    renderStatus(status);
+    showNotice('子文件夹已快速添加。');
+  } catch (error) { showNotice(error.message, true); }
+});
+elements.batchApply.addEventListener('click', async () => {
+  try {
+    const status = await requestJson('/api/batch/tasks', {
+      method: 'PUT', body: { tasks: collectBatchEdits() },
+    });
+    batchDrafts.clear();
+    renderStatus(status);
+    showNotice('文件夹名称已应用。');
+  } catch (error) { showNotice(error.message, true); }
+});
+elements.batchStart.addEventListener('click', async () => {
+  try {
+    renderStatus(await post('/api/tasks/batch'));
+    showNotice('已按目录状态启动批量任务。');
+  } catch (error) { showNotice(error.message, true); }
+});
+elements.stop.addEventListener('click', async () => {
+  try { renderStatus(await post('/api/tasks/stop')); } catch (error) { showNotice(error.message, true); }
+});
+elements.exit.addEventListener('click', async () => {
+  if (!window.confirm('确定退出本地服务吗？已完成的下载状态会保留在各目录中。')) return;
+  try {
+    await post('/api/service/exit');
+    showNotice('服务正在退出。');
+  } catch (error) { showNotice(error.message, true); }
+});
+elements.logFilter.addEventListener('input', () => renderLogs());
+elements.logFollow.addEventListener('click', () => {
+  followLogs = !followLogs;
+  updateFollowButton();
+  if (followLogs) renderLogs({ scrollToLatest: true });
+});
+elements.copyLog.addEventListener('click', async () => {
+  const text = visibleLogEntries().map((entry) => `[${entry.time}] ${entry.line}`).join('\n');
+  if (!text) {
+    showNotice('没有可复制的日志。', true);
+    return;
+  }
+  showNotice(await copyText(text) ? '当前可见日志已复制。' : '浏览器未允许复制，请手动选择日志。');
+});
+elements.clearLog.addEventListener('click', () => {
+  logEntries = [];
+  renderLogs();
+  showNotice('当前日志视图已清空。');
+});
+elements.hideLogPanel.addEventListener('click', () => {
+  setLogPanelVisible(false);
+  elements.showLogPanel.focus();
+});
+elements.showLogPanel.addEventListener('click', () => {
+  setLogPanelVisible(true);
+  elements.hideLogPanel.focus();
+});
+
+function connectEvents() {
+  const events = new EventSource('/api/events');
+  events.addEventListener('log', (event) => appendLog(JSON.parse(event.data)));
+  events.addEventListener('state', (event) => renderStatus(JSON.parse(event.data)));
+  events.addEventListener('batch-task', () => refreshStatus());
+  events.onerror = () => { /* EventSource 会自动重连。 */ };
+}
+
+updateFollowButton();
+setLogPanelVisible(true);
+renderLogs();
+refreshStatus();
+loadSettings();
+connectEvents();
+
+</script>
+</body>
+</html>
