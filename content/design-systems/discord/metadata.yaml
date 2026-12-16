@@ -1,0 +1,122 @@
+schemaVersion: 3
+id: discord
+type: design-system
+brand: Discord
+status: review
+style:
+  name: 深靛蓝游戏社区风
+  nameEn: Indigo community
+  summary: 样张用靛蓝背景和明亮文字突出社区入口，大标题营造活跃气氛。适合社群邀请，不适合严肃政务。
+  overview: Indigo community · Discord
+  aliases:
+  - 深靛蓝游戏社区风
+  - Indigo community
+  tags:
+  - 深色
+  - 紫色
+  - 社区
+  - 社群邀请
+  suitableFor:
+  - 社群邀请
+  unsuitableFor:
+  - 严肃政务
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 深靛蓝分隔频道和消息列表，亮色标明未读与在线状态，头像帮助跟踪发言者。
+source:
+  url: https://getdesign.md/discord/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/discord
+  originalHash: b4be872ea66e4c285aa3c1d9ba954335622913edda916fe035bbd9dfbc545ec9
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 95922afe1d6ba1fa8bee19ce5abe493ba2bb49bf0e3c312991abf43c1f084f04
+  specificationHash: b4be872ea66e4c285aa3c1d9ba954335622913edda916fe035bbd9dfbc545ec9
+  translationHash: a8358f138397d0db39bef3a8d102105571afc0e3cb7adde18954a789f512787a
+  coverSourceHash: 95922afe1d6ba1fa8bee19ce5abe493ba2bb49bf0e3c312991abf43c1f084f04
+cover:
+  source: index.html
+  hash: 714c7811b23483a2334a670a3ef3f33d9e63717e513e6cfd805e059c2cab06ff
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:58+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: discord
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/discord/specification/DESIGN.md: b4be872ea66e4c285aa3c1d9ba954335622913edda916fe035bbd9dfbc545ec9
+      content/design-systems/discord/localized/preview.html: 56eb209c5083bdab83fd60d6d68bb3a4290320309de2cf27e54028c3afc5e06c
+      content/design-systems/discord/localized/DESIGN.zh.md: 3b02ced3f2d9680e1150bf80bf1d91c86e848d755cbed42e7363715715c12aaa
+      content/design-systems/discord/style.yaml: a56ec7cfc9afac7537e47a3088a6369e168bbc844a0c815114f20a04d5ae7dbe
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues:
+    - 采集原件和双语正文已核对，外部许可待核验。
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/discord
+  batch: 2
+experience:
+  id: discord-lab
+  title: 频道权限与本地发言
+  type: local-teaching
+  parameter: 消息保留数
+  action: 模拟发言
+  engine: DesignForgeDemo
+  motion: 语音连麦

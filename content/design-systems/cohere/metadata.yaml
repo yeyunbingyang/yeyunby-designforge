@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: cohere
+type: design-system
+brand: Cohere
+status: review
+style:
+  name: 白场深绿企业分区
+  nameEn: Green enterprise
+  summary: 白色阅读区和深绿产品块交替，帮助读者在介绍和功能间切换。适合企业方案，不适合娱乐社区。
+  overview: Green enterprise · Cohere
+  aliases:
+  - 白底与深绿产品块
+  - Green enterprise
+  tags:
+  - 明亮
+  - 绿色
+  - AI
+  - 企业方案
+  suitableFor:
+  - 企业方案
+  unsuitableFor:
+  - 娱乐社区
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 白色留白分隔企业叙事，深绿色强调检索入口。结果先呈现要点，再附出处。
+source:
+  url: https://getdesign.md/cohere/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/cohere
+  originalHash: cca2fc9a59a893424562569dfed4f22ddeac29911314e078379f6631f77da357
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: e7c1b2543dc277961f7bafd45ba65819e17d3ea6ccde54978a1494ee97ac9348
+  specificationHash: cca2fc9a59a893424562569dfed4f22ddeac29911314e078379f6631f77da357
+  translationHash: c6f3c077ded5a6421907f5dbbbe52fbdda6d939f4d850ae7cae3c10d7c5b7862
+  coverSourceHash: e7c1b2543dc277961f7bafd45ba65819e17d3ea6ccde54978a1494ee97ac9348
+cover:
+  source: index.html
+  hash: 64692719b1243f87af4e38598b8643708fe46d054713dc00bd7b6e270637bf0a
+  dependencies: {}
+  generatedAt: '2026-12-14T15:12:57+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: cohere
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/cohere/specification/DESIGN.md: cca2fc9a59a893424562569dfed4f22ddeac29911314e078379f6631f77da357
+      content/design-systems/cohere/localized/preview.html: 49b3eeaabdcf2332b508c3b237d33e93b1d516ef26794d40da5ee73e997c0e3c
+      content/design-systems/cohere/localized/DESIGN.zh.md: 8f97fb3eec1ea89917d30714deb342ef8a0eeed89494a7f1e66a6641467acefa
+      content/design-systems/cohere/style.yaml: cf0e0aabd93a6def2fb8ed3cc5e3092e0c9adc8854e7457413bc6054bac6e2fc
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/cohere
+  batch: 2
+experience:
+  id: cohere-lab
+  title: 检索企业知识库
+  type: local-teaching
+  parameter: 相关度
+  action: 检索片段
+  engine: DesignForgeDemo
+  motion: 语义簇合并

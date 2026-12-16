@@ -1,0 +1,24 @@
+asset: mintlify
+mode: compare
+status: draft
+inputs:
+  content/design-systems/mintlify/specification/DESIGN.md: 87bc025751a4d0d83fb89ee70a140d35d891a4fb7474d5908b97a23d7c8c3e29
+  content/design-systems/mintlify/localized/preview.html: f56ce7a74368d6f0bcc998f367c6a3714906014c4c5eb037ccfa8e74c55fa02d
+  content/design-systems/mintlify/localized/DESIGN.zh.md: ffcb06204ca5ecf6ee80da5be8081e929b12ef8712b0ce49c5131fcc6f615811
+  content/design-systems/mintlify/style.yaml: 6a854db88e1bb5cdf1d249a6d9fb16512a3e4bf5029132e597031bfeb4ffc256
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

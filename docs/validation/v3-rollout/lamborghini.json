@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "lamborghini",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "c79cf8c501703c4c13f15453f986e86944281d3c17057eb29b435cb886d08ba9",
+        "DESIGN.zh.md": "e0586f37767efaeed86594d438e9a51b792f059be70857ed81c9184f7ab5aba2",
+        "index.html": "540188ad8e9c82b36041bafe084fdd05ee2a58f79c12ec5d5cf7c48be0ce6fde",
+        "cover.webp": "0d84cea47fb27c6d3485fc7993c6d917b951ccd1a745e1ab3bf1c500d38aa6d9",
+        "metadata.yaml": "2fc586ef21cb9833cc56526a24f407483ac9d9866bb7209370b4ba8bfeeae921"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 40 个字段，例如 colors.canvas, colors.ink, colors.palette-10",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 43 项，差异 0 项",
+        "content\\design-systems\\lamborghini\\DESIGN.md SHA256=c79cf8c501703c4c13f15453f986e86944281d3c17057eb29b435cb886d08ba9",
+        "content\\design-systems\\lamborghini\\index.html SHA256=540188ad8e9c82b36041bafe084fdd05ee2a58f79c12ec5d5cf7c48be0ce6fde",
+        "content\\design-systems\\lamborghini\\DESIGN.zh.md SHA256=e0586f37767efaeed86594d438e9a51b792f059be70857ed81c9184f7ab5aba2",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 32 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "21c6f64aa66f243176fc2115fa3883f6d88b5119fa02aa73c1cd3fcb9116c7e5",
+        "workflow.yaml": "2c13b190ead8210b4ef90019883c27e3884351f47a60b5066430b259093a5e34",
+        "specification/DESIGN.md": "48ade727a4ffb3d4edf279441426ffc300f47390dcd35ed09be46bc24400d4ad",
+        "localized/DESIGN.zh-en.md": "77912966c6bf861c92dbd1ea3cff0385b3ce86a4dffc6c0459c07936dab88382",
+        "localized/DESIGN.zh.md": "8b7ed62ee5daf6b58fadd3df39342142ac6f06528a3fd47aab73db87b9357f34",
+        "localized/directory-hero.webp": "3fa3f0357e0601393f11aa3ec2d0523c392adb04ff9071cec28d4f181ed36fa7",
+        "localized/preview-dark.html": "131d1a434655445fdea5a63fac91598f8c6e5da9a39d72626e83c176f1e90cfc",
+        "localized/preview.html": "67c3836ce0e4e4d92a025111d8e40771e8d0c55282f82c97ff01ba4de4f2ba6a"
+      },
+      "missing": [],
+      "id": "lamborghini",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

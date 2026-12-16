@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: wired
+type: design-system
+brand: WIRED
+status: review
+style:
+  name: 报刊分栏墨蓝链接
+  nameEn: Newspaper columns
+  summary: 报刊式栏线整理密集标题，墨蓝链接为继续阅读提供线索。适合深度报道，不适合单品展示。
+  overview: Newspaper columns · WIRED
+  aliases:
+  - 报刊栏式与墨蓝链接
+  - Newspaper columns
+  tags:
+  - 明亮
+  - 网格
+  - 阅读
+  - 深度报道
+  suitableFor:
+  - 深度报道
+  unsuitableFor:
+  - 单品展示
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 报刊式分栏与墨蓝链接组织长篇报道，用衬线正文和黑色报头明确阅读层级。
+source:
+  url: https://getdesign.md/wired/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/wired
+  originalHash: 31515abe6c3763b2019e0b6630c4a28e79f54e9f6191c60c1101c5805ad67014
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 60956127023756ae5f95f98f75f8c81b35289a17ffa54b02f4916a2a035d6ae4
+  specificationHash: 31515abe6c3763b2019e0b6630c4a28e79f54e9f6191c60c1101c5805ad67014
+  translationHash: d0536cad8aaa82d73b6a34c830eac94f5fa4ff19688c69b0676a482f0c29726c
+  coverSourceHash: 60956127023756ae5f95f98f75f8c81b35289a17ffa54b02f4916a2a035d6ae4
+cover:
+  source: index.html
+  hash: 7d454369a2bf5734f58977276392ef4fd7dccbbd3d4ea10c997ec7900b8b0b28
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:21+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: wired
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/wired/specification/DESIGN.md: 31515abe6c3763b2019e0b6630c4a28e79f54e9f6191c60c1101c5805ad67014
+      content/design-systems/wired/localized/preview.html: e3da22d0dc7fbe09140d1f3c39f1be3ec0d24abd9abedc71dffe51d175d7ea87
+      content/design-systems/wired/localized/DESIGN.zh.md: 9f6166cbd57d73ba659e933d9278fde55ac4c43a5095b355b517b0b15776b40b
+      content/design-systems/wired/style.yaml: e8497a7d4cee0a1fe882a37ead6cbcb81f8299039905fc16b1d510688a8f0103
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/wired
+  batch: 6
+experience:
+  id: wired-lab
+  title: 设置深度报道阅读版
+  type: local-teaching
+  parameter: 正文大小
+  action: 生成阅读版
+  engine: DesignForgeDemo
+  motion: 字模反转

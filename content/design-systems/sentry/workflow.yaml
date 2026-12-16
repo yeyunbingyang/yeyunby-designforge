@@ -1,0 +1,25 @@
+asset: sentry
+mode: compare
+status: draft
+inputs:
+  content/design-systems/sentry/specification/DESIGN.md: 236737d73ea8319402b67aacc2eaad0eccce863c5f14a852193fd923ee4392cc
+  content/design-systems/sentry/localized/preview.html: 6be7619c9d7258eaa252a21c6b54324c4408565c41b0c0d4e1052f3c4b2d5259
+  content/design-systems/sentry/localized/DESIGN.zh.md: 890eaca311dc47f5045c2b7dafbd3a7581de0c7df229e40aebb82ab93d9386e4
+  content/design-systems/sentry/style.yaml: 22c4d7579f6de7c4f1ac230b300d9fa4e33d82e143e8234674c8e96808ba2622
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

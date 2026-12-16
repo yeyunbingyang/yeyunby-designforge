@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "webflow",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "5999263b6a568bb776cc4c7916ba6fd585c4d994070e95c606b1bc77888910f7",
+        "DESIGN.zh.md": "c2e61618cd7ce411ff37cb190491bbc42106821921af173a54e2b805018e5f1f",
+        "index.html": "c09cf2c2fe6d81a86daf01bf2b572d108f1456382882102d0cf60ac8e39afea2",
+        "cover.webp": "d6b0520f132e8977ce4cd8c480e65f456fa335f41e6bbc48535aa7116f2eed88",
+        "metadata.yaml": "a860eba4e709e64c0a04672bc8fe709ea5cf68f1ccd4a59a71a153efc8889977"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 251 个字段，例如 colors.accent-blue, colors.accent-blue-deep, colors.accent-blue-info",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 254 项，差异 0 项",
+        "content\\design-systems\\webflow\\DESIGN.md SHA256=5999263b6a568bb776cc4c7916ba6fd585c4d994070e95c606b1bc77888910f7",
+        "content\\design-systems\\webflow\\index.html SHA256=c09cf2c2fe6d81a86daf01bf2b572d108f1456382882102d0cf60ac8e39afea2",
+        "content\\design-systems\\webflow\\DESIGN.zh.md SHA256=c2e61618cd7ce411ff37cb190491bbc42106821921af173a54e2b805018e5f1f",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 48 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "01f383ac6d6e31d43b7ee7762b6bf4dd814cb5111d829673ac4dab1adc698df4",
+        "workflow.yaml": "035c4d3e5ce30962527a82e793d600df19c30501de29c5e57ed8f2cde6b82ff2",
+        "specification/DESIGN.md": "5999263b6a568bb776cc4c7916ba6fd585c4d994070e95c606b1bc77888910f7",
+        "localized/DESIGN.zh-en.md": "ee74c1a24b6fbc96d169b16e1685ad7a449b28894aa077b1f713d7fa645265f8",
+        "localized/DESIGN.zh.md": "fdc6c6948c245e07ccf6170eaf80b9ad4043d4f069c63bbfd7bdbd412d19e4c6",
+        "localized/directory-hero.webp": "9ced34b3d7dd18e09d4cd9598c7ad9fbcd848c8807137862801ce4bd44160353",
+        "localized/preview-dark.html": "09a7636f3e41d0f73bda21cfc22ab08dcaa45a4fe8a85f88643987251ed1d2b5",
+        "localized/preview.html": "156d3f098c84b04f90d92aacdf797d59e7d4037a15c616689023c77e1f82a224"
+      },
+      "missing": [],
+      "id": "webflow",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

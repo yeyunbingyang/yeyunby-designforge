@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: spotify
+type: design-system
+brand: Spotify
+status: review
+style:
+  name: 炭黑绿键封面墙
+  nameEn: Album wall
+  summary: 多层炭黑表面托起彩色专辑，亮绿圆形播放键提示可立即试听。适合音乐播放，不适合长文档案。
+  overview: Album wall · Spotify
+  aliases:
+  - 黑绿对比与专辑封面
+  - Album wall
+  tags:
+  - 深色
+  - 绿色
+  - 音乐
+  - 音乐播放
+  suitableFor:
+  - 音乐播放
+  unsuitableFor:
+  - 长文档案
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 炭黑多层背景托起彩色专辑封面，绿色圆形播放键和进度线形成稳定的操作锚点。
+source:
+  url: https://getdesign.md/spotify/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/spotify
+  originalHash: 70b9f126c31b49002a043a0b92b39289e3c4ef79a28c6f64cb5eace3b4af200b
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 5d4797339f5080500440615caff553c2e3b5ab3ecc7f54782441db71abb2e383
+  specificationHash: cea50434e5a96e9af5e43bcacf6ddc812f51bb8908e1f5d342b9a555535f9120
+  translationHash: 7954d2da62a7bb4c7ad5a131f03bb1f86fcc3a49c3f1b69fb89513d6b29cc4c4
+  coverSourceHash: 5d4797339f5080500440615caff553c2e3b5ab3ecc7f54782441db71abb2e383
+cover:
+  source: index.html
+  hash: 92ba3e49da7d40e46c3affc0c4f7e69773b95df8fec108ea056c0de7477bef04
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:34+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: spotify
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/spotify/specification/DESIGN.md: 70b9f126c31b49002a043a0b92b39289e3c4ef79a28c6f64cb5eace3b4af200b
+      content/design-systems/spotify/localized/preview.html: 311428190ef7b3513950d1da3b318ed6e80e150b5447909b9f7be0f77506064a
+      content/design-systems/spotify/localized/DESIGN.zh.md: a5393484f5a3ae7c3e5d0eec199a35c4c612ab2c5977f371f03be3ec99a036fa
+      content/design-systems/spotify/style.yaml: 230a25149d190a54a7a9904b508c702ab018bed23345a3b6e02e9071bd648aad
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/spotify
+  batch: 7
+experience:
+  id: spotify-lab
+  title: 试听并调整播放队列
+  type: local-teaching
+  parameter: 播放速度
+  action: 播放片段
+  engine: DesignForgeDemo
+  motion: 黑胶旋转

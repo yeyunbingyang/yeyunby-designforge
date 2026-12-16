@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: ollama
+type: design-system
+brand: Ollama
+status: review
+style:
+  name: 白底单色等宽终端
+  nameEn: Monochrome terminal
+  summary: 黑白等宽文字把操作步骤排得像终端命令，装饰退到最少。适合本地模型，不适合摄影杂志。
+  overview: Monochrome terminal · Ollama
+  aliases:
+  - 单色等宽终端
+  - Monochrome terminal
+  tags:
+  - 明亮
+  - 黑白
+  - 等宽
+  - 开发者
+  - 本地模型
+  suitableFor:
+  - 本地模型
+  unsuitableFor:
+  - 摄影杂志
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 白底等宽文本把注意力集中到命令行。输入、输出与提示符仅靠字重和行距区分。
+source:
+  url: https://getdesign.md/ollama/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/ollama
+  originalHash: a6f825214e49adbba75fa5be4d130a3c3662142958e7e3990037ece629ce5040
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 9620a6b21a2ac9524d542261b383c133e2ace82eb1c63e7b8034f0365e85f00e
+  specificationHash: a6f825214e49adbba75fa5be4d130a3c3662142958e7e3990037ece629ce5040
+  translationHash: 2f0a8e9c3a20daa87bb5890491606aea9772b445c75cfcb56f42922d0ff4d462
+  coverSourceHash: 9620a6b21a2ac9524d542261b383c133e2ace82eb1c63e7b8034f0365e85f00e
+cover:
+  source: index.html
+  hash: 7e785370b314c128c4e4289b28d538584b81c25484bf447ad2af95c610d9d3aa
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:18+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: ollama
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/ollama/specification/DESIGN.md: a6f825214e49adbba75fa5be4d130a3c3662142958e7e3990037ece629ce5040
+      content/design-systems/ollama/localized/preview.html: b4cac88dd587426d1adb2a935942f6d357f410959687aac18e40e19d7357ddab
+      content/design-systems/ollama/localized/DESIGN.zh.md: aebe65448233d160988b3e182d7d117eea4c57bb675dc5c6e46ff70b2441abb6
+      content/design-systems/ollama/style.yaml: f4f14b31bae0629293a9932fe971451ecce1904cb77fe135825abaca78ae669d
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/ollama
+  batch: 4
+experience:
+  id: ollama-lab
+  title: 准备本地模型指令
+  type: local-teaching
+  parameter: 上下文长度
+  action: 生成命令预览
+  engine: DesignForgeDemo
+  motion: 模型装载

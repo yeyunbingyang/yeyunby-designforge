@@ -1,0 +1,24 @@
+asset: linear.app
+mode: compare
+status: draft
+inputs:
+  content/design-systems/linear.app/specification/DESIGN.md: 28dab306d0f7e6be4b3fd95734319b05dfc138809afcbc220caf147e57a07592
+  content/design-systems/linear.app/localized/preview.html: bb75227333679749d4c59c0273ed9fb2f0ee214479f5bb4018e3d30f554ad7b0
+  content/design-systems/linear.app/localized/DESIGN.zh.md: b565d695169171bdf0fbd9dee254b9565ac786b7974535e505d864b38805cb77
+  content/design-systems/linear.app/style.yaml: 0746c30ed0389ab08132054e50a50a44c10d19d0ed061fb4eae46056c075bc34
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 与 docs/product/design-system-style-drafts.yaml 归纳字段一致，待人工确认。
+issues: []
+nextAction: 核对来源许可与英文规范，复查 linear.app 的词元、中文初译及样张差异。

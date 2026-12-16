@@ -1,0 +1,90 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "mintlify",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "87bc025751a4d0d83fb89ee70a140d35d891a4fb7474d5908b97a23d7c8c3e29",
+        "DESIGN.zh.md": "ffcb06204ca5ecf6ee80da5be8081e929b12ef8712b0ce49c5131fcc6f615811",
+        "index.html": "ce2b143edc841d773ba3c76109043c00609b54e4264037d37af3fd38af6e2b7c",
+        "cover.webp": "b85e358a73cb2a87a4649ba41fdb04de3eaa819898b675abdb09633b742db705",
+        "metadata.yaml": "94b68c8e99a29eab2c0f716d480bf311f22800a05b16abf255a8efc01040e6fc"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "描述 colors.steel 邻近 16px，定义为 #5a5a5c",
+        "未静态核对 365 个字段，例如 colors.brand-annotate, colors.brand-cursor, colors.brand-error",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 368 项，差异 0 项",
+        "content\\design-systems\\mintlify\\DESIGN.md SHA256=87bc025751a4d0d83fb89ee70a140d35d891a4fb7474d5908b97a23d7c8c3e29",
+        "content\\design-systems\\mintlify\\index.html SHA256=ce2b143edc841d773ba3c76109043c00609b54e4264037d37af3fd38af6e2b7c",
+        "content\\design-systems\\mintlify\\DESIGN.zh.md SHA256=ffcb06204ca5ecf6ee80da5be8081e929b12ef8712b0ce49c5131fcc6f615811",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 71 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "6a854db88e1bb5cdf1d249a6d9fb16512a3e4bf5029132e597031bfeb4ffc256",
+        "workflow.yaml": "9752c1eb53d67d3bc51eb98af2ad4330f2528e3ab3bb5f90310ad52e4a652d12",
+        "specification/DESIGN.md": "87bc025751a4d0d83fb89ee70a140d35d891a4fb7474d5908b97a23d7c8c3e29",
+        "localized/DESIGN.zh-en.md": "72c5db94fa4de724b0c2f09abb44b81ef6e50460ba96ceb34ac6376bec921a5e",
+        "localized/DESIGN.zh.md": "ffcb06204ca5ecf6ee80da5be8081e929b12ef8712b0ce49c5131fcc6f615811",
+        "localized/directory-hero.webp": "c0af20f682a823e735d22321c8c019203ab8fdb9a46db217c1309e61c99c1e3c",
+        "localized/preview-dark.html": "6a535d6004651c7348d900f9428ba9967d293b2b900d1f2dad832181e1bb956b",
+        "localized/preview.html": "f56ce7a74368d6f0bcc998f367c6a3714906014c4c5eb037ccfa8e74c55fa02d"
+      },
+      "missing": [],
+      "id": "mintlify",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

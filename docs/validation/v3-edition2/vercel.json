@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "vercel",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "90490a5f921964e18175cdad895b355ee55b0346806182e4ef44e31ac9eb9f14",
+        "DESIGN.zh.md": "82d32d4827dcc3175f20b5fba60a4c11c1640ef779cf8d5ef8ac5a41b51aca33",
+        "index.html": "ecdbd3814a519ace4a67845d623d829864ecfd863e5250f5692b7962a8ccec02",
+        "cover.webp": "deba090e42538dcfe448e5a5c1be353b7cfd6615146cf6af7ad09c6a5f736169",
+        "metadata.yaml": "8117f28f745946419f2d65b7844f54ada2e991b0da3605944cc19cb50c0d0438"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 318 个字段，例如 colors.body, colors.canvas, colors.canvas-soft",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 321 项，差异 0 项",
+        "content\\design-systems\\vercel\\DESIGN.md SHA256=90490a5f921964e18175cdad895b355ee55b0346806182e4ef44e31ac9eb9f14",
+        "content\\design-systems\\vercel\\index.html SHA256=ecdbd3814a519ace4a67845d623d829864ecfd863e5250f5692b7962a8ccec02",
+        "content\\design-systems\\vercel\\DESIGN.zh.md SHA256=82d32d4827dcc3175f20b5fba60a4c11c1640ef779cf8d5ef8ac5a41b51aca33",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 71 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "4b0a113a18df1284f38e40083630b3b260a21b7e320f982866cf0857895bbbe3",
+        "workflow.yaml": "88cfb0202a1a484f5511fc1052bccfa0c244894afc7893b17962639f5bd6e3db",
+        "specification/DESIGN.md": "90490a5f921964e18175cdad895b355ee55b0346806182e4ef44e31ac9eb9f14",
+        "localized/DESIGN.zh-en.md": "67474db0b6e7326fa66774a52b4de7017960aeb42ba143c2807487726ae56f66",
+        "localized/DESIGN.zh.md": "94b4a91b35afe75ac6d2c4b40336b96864d2292987c711cd59b57b2722ab3531",
+        "localized/directory-hero.webp": "ac4ab0441de1b81297f654d29cb6d344cacb488abc0c2c8a166d519c70ce782f",
+        "localized/preview-dark.html": "9a9764b4cffb701ccd9d11bcd2e1730c3fc3a44ea60dd7a30ade5bb188eab60c",
+        "localized/preview.html": "737979f48d9225707fd7ba303231502676fd2e452f5fdf186fd212989a075010"
+      },
+      "missing": [],
+      "id": "vercel",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

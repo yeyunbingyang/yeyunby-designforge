@@ -1,0 +1,18 @@
+status: draft
+brand: DJI
+styleName: 亮白影棚设备展陈
+summary: 白色影棚式背景突出设备外形，蓝色操作让读者从观赏转向选购。适合器材商城，不适合后台工单。
+aliases:
+- 影棚式设备陈列
+- Studio hardware
+tags:
+- 明亮
+- 蓝色
+- 摄影
+- 器材商城
+overview: Studio hardware · DJI
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「影棚式设备陈列」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #0070d5、ink #262626'

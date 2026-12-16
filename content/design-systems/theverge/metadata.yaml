@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: theverge
+type: design-system
+brand: The Verge
+status: review
+style:
+  name: 荧光撞色杂志版
+  nameEn: Neon magazine
+  summary: 荧光色打破常规新闻层级，强烈对照让头条从密集版面跳出。适合科技媒体，不适合法律资料。
+  overview: Neon magazine · The Verge
+  aliases:
+  - 荧光配色的杂志版式
+  - Neon magazine
+  tags:
+  - 深色
+  - 多彩
+  - 阅读
+  - 科技媒体
+  suitableFor:
+  - 科技媒体
+  unsuitableFor:
+  - 法律资料
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 荧光薄荷和紫色打断常规新闻网格。重字标题与紧凑的编辑信息形成强烈对照。
+source:
+  url: https://getdesign.md/theverge/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/theverge
+  originalHash: 57c657b4e05d32887c17e14af36ef3b0a36323d239e382a8f5749bc5f1df2330
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 69fe33e44ad9ef31dcc8c1081fa5a6b6aef3dedb4c133818654df41ef3247815
+  specificationHash: c92a73774e9cfba282857c2017da3bab26551dce2bd69d4986c1629f18729549
+  translationHash: 09eaa93e39a3590ac6d336639d55b4ede87b9058dbf18ac71c9a3b8b2236b8a1
+  coverSourceHash: 69fe33e44ad9ef31dcc8c1081fa5a6b6aef3dedb4c133818654df41ef3247815
+cover:
+  source: index.html
+  hash: 478986b4bf5ae09ddbd46ebc8851c668f055cb45521098696f64ac2d039b5a73
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:38+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: theverge
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/theverge/specification/DESIGN.md: 57c657b4e05d32887c17e14af36ef3b0a36323d239e382a8f5749bc5f1df2330
+      content/design-systems/theverge/localized/preview.html: 6e026a650f3d5aeb97efc21bc866e569a8302b73d69763fcf97194c0b6e04454
+      content/design-systems/theverge/localized/DESIGN.zh.md: 7609396911a819c017f626580b42b2c58362c89c6880687752bb99946bad766f
+      content/design-systems/theverge/style.yaml: 1f70326b81fa59a4a36113bd69897dd252d105a192f17e714469e3d0ac2b25f6
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/theverge
+  batch: 7
+experience:
+  id: theverge-lab
+  title: 重排科技专题
+  type: local-teaching
+  parameter: 标题字号
+  action: 替换封面标题
+  engine: DesignForgeDemo
+  motion: 标题错位

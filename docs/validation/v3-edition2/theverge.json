@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "theverge",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "c92a73774e9cfba282857c2017da3bab26551dce2bd69d4986c1629f18729549",
+        "DESIGN.zh.md": "09eaa93e39a3590ac6d336639d55b4ede87b9058dbf18ac71c9a3b8b2236b8a1",
+        "index.html": "69fe33e44ad9ef31dcc8c1081fa5a6b6aef3dedb4c133818654df41ef3247815",
+        "cover.webp": "478986b4bf5ae09ddbd46ebc8851c668f055cb45521098696f64ac2d039b5a73",
+        "metadata.yaml": "0aa25b321b503a8f55e0deda921f7bdaa7c68d1ce6d4150598d641045b7c02e6"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 36 个字段，例如 colors.canvas, colors.ink, colors.palette-10",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 39 项，差异 0 项",
+        "content\\design-systems\\theverge\\DESIGN.md SHA256=c92a73774e9cfba282857c2017da3bab26551dce2bd69d4986c1629f18729549",
+        "content\\design-systems\\theverge\\index.html SHA256=69fe33e44ad9ef31dcc8c1081fa5a6b6aef3dedb4c133818654df41ef3247815",
+        "content\\design-systems\\theverge\\DESIGN.zh.md SHA256=09eaa93e39a3590ac6d336639d55b4ede87b9058dbf18ac71c9a3b8b2236b8a1",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 28 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "1f70326b81fa59a4a36113bd69897dd252d105a192f17e714469e3d0ac2b25f6",
+        "workflow.yaml": "ff9f69a1a53b99270dd12d715f4b6dd02c81e3301b4dc42b8b4010f48c50304b",
+        "specification/DESIGN.md": "57c657b4e05d32887c17e14af36ef3b0a36323d239e382a8f5749bc5f1df2330",
+        "localized/DESIGN.zh-en.md": "d4bcfc59307ec963ad8c8a78b7bdc71b07c44cb53bd080e08ec7f2d068f4d25a",
+        "localized/DESIGN.zh.md": "7609396911a819c017f626580b42b2c58362c89c6880687752bb99946bad766f",
+        "localized/directory-hero.webp": "e1deaf8d5f6e988e7354d4887546befcede6d591ee10e1090912bf9471a48b98",
+        "localized/preview-dark.html": "125a51cd1fbf3c1ce1fe69384931fa781a86870ccc7eca3819fbf3dc2366b954",
+        "localized/preview.html": "6e026a650f3d5aeb97efc21bc866e569a8302b73d69763fcf97194c0b6e04454"
+      },
+      "missing": [],
+      "id": "theverge",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

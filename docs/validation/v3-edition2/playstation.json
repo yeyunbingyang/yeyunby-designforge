@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "playstation",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "f6217bf5ec7ee2fc0c1194bc167ef46e0b4af3587653cc6fd50da4d360e562aa",
+        "DESIGN.zh.md": "934a73650b2743073ddacd7ca8e1253df4098ab53efcc1e1e4bca794fc48ebf2",
+        "index.html": "07f0aa57c0e64c272eea456088592ad673498e3aaa1c40541bf047bd0d1909fb",
+        "cover.webp": "979de6b3ebfc17d004d06e68a6781bdbf984785f7e4693d1331513a28fa163fd",
+        "metadata.yaml": "9edd3ef5e6a464ea3ff7fb2fd7ee891b9e03c524b92c2a4ac75b24a6a89ef745"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 255 个字段，例如 colors.ash-dark, colors.ash-light, colors.body-dark",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 258 项，差异 0 项",
+        "content\\design-systems\\playstation\\DESIGN.md SHA256=f6217bf5ec7ee2fc0c1194bc167ef46e0b4af3587653cc6fd50da4d360e562aa",
+        "content\\design-systems\\playstation\\index.html SHA256=07f0aa57c0e64c272eea456088592ad673498e3aaa1c40541bf047bd0d1909fb",
+        "content\\design-systems\\playstation\\DESIGN.zh.md SHA256=934a73650b2743073ddacd7ca8e1253df4098ab53efcc1e1e4bca794fc48ebf2",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 63 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "5971dbd9bcb09f5e04194cb8ebddd905bb555774d81249413d6e9375cc331075",
+        "workflow.yaml": "642a6b1980baf36210ae83dfcb8b8132b96fef48924f669475847db518ef59b5",
+        "specification/DESIGN.md": "f6217bf5ec7ee2fc0c1194bc167ef46e0b4af3587653cc6fd50da4d360e562aa",
+        "localized/DESIGN.zh-en.md": "7b587fe6b771a2167320e840ab94d379447fb602bcc1af3a01b87c81f6df7b7d",
+        "localized/DESIGN.zh.md": "13c51146fb15495c4564bee295dca667922df8d4f27b2d970b78d8d49f830eab",
+        "localized/directory-hero.webp": "86759e4f68b0e424982f5dd0b3553a01aa98d96e49656e1528b6fcbe7cb39cb4",
+        "localized/preview-dark.html": "59c831c6cd455c10b419c59ab130c3f85ee22506805c8f9aead8e90974661b85",
+        "localized/preview.html": "db49d866156080f8331f2d65a6cb775c5fe1b5ddd871d8ec48c7ab9d0e2a73ae"
+      },
+      "missing": [],
+      "id": "playstation",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

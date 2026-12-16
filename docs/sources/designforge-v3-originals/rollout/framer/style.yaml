@@ -1,0 +1,19 @@
+status: draft
+brand: Framer
+styleName: 蓝黑舞台式动效风
+summary: 暗底把注意力留给蓝色高光和动态展示，白字标记操作。适合建站工具，不适合静态法条。
+aliases:
+- 蓝黑反差与动效
+- Blue motion stage
+tags:
+- 深色
+- 蓝色
+- 动效
+- SaaS
+- 建站工具
+overview: Blue motion stage · Framer
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「蓝黑反差与动效」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #090909、primary #ffffff、ink #ffffff'

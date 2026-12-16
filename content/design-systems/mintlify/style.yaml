@@ -1,0 +1,18 @@
+status: draft
+brand: Mintlify
+styleName: 绿标留白文档风
+summary: 绿色只强调导航和阅读节点，宽松正文帮助扫描技术文档。适合文档中心，不适合节庆促销。
+aliases:
+- 绿色强调的阅读版式
+- Green documentation
+tags:
+- 绿色
+- 阅读
+- 开发者
+- 文档中心
+overview: Green documentation · Mintlify
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「绿色强调的阅读版式」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #0a0a0a、ink #0a0a0a'

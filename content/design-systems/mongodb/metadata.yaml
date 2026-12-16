@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: mongodb
+type: design-system
+brand: MongoDB
+status: review
+style:
+  name: 深海蓝荧绿技术风
+  nameEn: Deep teal technology
+  summary: 深青首屏和亮绿操作形成高反差，白色内容区承接详细说明。适合数据库服务，不适合生活杂志。
+  overview: Deep teal technology · MongoDB
+  aliases:
+  - 深海蓝与品牌绿
+  - Deep teal technology
+  tags:
+  - 深色
+  - 绿色
+  - 开发者
+  - 数据库服务
+  suitableFor:
+  - 数据库服务
+  unsuitableFor:
+  - 生活杂志
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 深海蓝和荧绿色形成强对比。文档字段、键值与查询条件用等宽字体排列。
+source:
+  url: https://getdesign.md/mongodb/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/mongodb
+  originalHash: 431a51e8dd0be9e49b88181a8cd04942bf86d598d1fe3b241e6be1220084bd53
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: d77b37b3aa902e1c540efba3b3744dcd3edf434e9ed7c04741e8d75fe26ed3d2
+  specificationHash: 431a51e8dd0be9e49b88181a8cd04942bf86d598d1fe3b241e6be1220084bd53
+  translationHash: 1621406d6e7712892826bbfbeca4d17bff116c729846a9101e3a02b4e36dbd72
+  coverSourceHash: d77b37b3aa902e1c540efba3b3744dcd3edf434e9ed7c04741e8d75fe26ed3d2
+cover:
+  source: index.html
+  hash: fdf28f0abf2955f041f5570923758b429b737374290df7635881b6436002a1b8
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:08+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: mongodb
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/mongodb/specification/DESIGN.md: 431a51e8dd0be9e49b88181a8cd04942bf86d598d1fe3b241e6be1220084bd53
+      content/design-systems/mongodb/localized/preview.html: 0aa9487d1ab510336910908eb01fb776008179fd711518666499ab8df83c7d94
+      content/design-systems/mongodb/localized/DESIGN.zh.md: c3028d59b3b310f32f0c8359ab2c07cd7c8c8b92c9b0e69ddbb040dff80e5358
+      content/design-systems/mongodb/style.yaml: baec5c97a251421f79963609869e4d7f09e80543af8872a2456e479023149922
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/mongodb
+  batch: 3
+experience:
+  id: mongodb-lab
+  title: 查询文档集合
+  type: local-teaching
+  parameter: 最小记录值
+  action: 执行筛选
+  engine: DesignForgeDemo
+  motion: 文档叶脉

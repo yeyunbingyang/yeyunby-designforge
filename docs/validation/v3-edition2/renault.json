@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "renault",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "d1dfb43d9ee268a113c3047f25c9a844fabdea17aa6dad2d9c9d7125b68445cb",
+        "DESIGN.zh.md": "24010fda84b7f014b007da9d9a59bbaad641420a24c1ca6c12694d8e5277275b",
+        "index.html": "816fd92b17238faa0914b1c76790da11ad8296a063893ad2e3e7ef5836f7d60a",
+        "cover.webp": "577dc71e796c3f2f65575ce607dc8e0055e7ee5f716897ebca65515b542bf464",
+        "metadata.yaml": "911cbcf9c2b4d6de652389d0c38424c7d2f55a79570bedc8e285ca81807adda8"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 207 个字段，例如 colors.ash, colors.badge-new, colors.body",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 210 项，差异 0 项",
+        "content\\design-systems\\renault\\DESIGN.md SHA256=d1dfb43d9ee268a113c3047f25c9a844fabdea17aa6dad2d9c9d7125b68445cb",
+        "content\\design-systems\\renault\\index.html SHA256=816fd92b17238faa0914b1c76790da11ad8296a063893ad2e3e7ef5836f7d60a",
+        "content\\design-systems\\renault\\DESIGN.zh.md SHA256=24010fda84b7f014b007da9d9a59bbaad641420a24c1ca6c12694d8e5277275b",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 55 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "2945563eedb46b2bad481fd48320d8ca61e8d4e79b341291e77815daf4e148a4",
+        "workflow.yaml": "1e7aa369251373b7ce00852f1cfe5322ba93be8bbdf30618e41a2b508d7b4cb1",
+        "specification/DESIGN.md": "d1dfb43d9ee268a113c3047f25c9a844fabdea17aa6dad2d9c9d7125b68445cb",
+        "localized/DESIGN.zh-en.md": "bbfa2b0a0fc7ef0394a5ad52288aa936bea9aeec59ab74c7912ae234b552fe76",
+        "localized/DESIGN.zh.md": "e48256fefe8841672c6a81dac21ce6720d7269df7ae04495e2bb46aacd79e873",
+        "localized/directory-hero.webp": "c61f6698c7db8e254c09864f7cb8b6a61b053c6549a5a211a75cb0f9c422c7ca",
+        "localized/preview-dark.html": "e9462d2bdf331569a485b0a2c1a9ac9ff88d5af4d794948acd75809b28f6b0e7",
+        "localized/preview.html": "8f8655bf49d7a855789ef101ab6a92b44bd8276186151b68af55cf854f97b159"
+      },
+      "missing": [],
+      "id": "renault",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

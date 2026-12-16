@@ -1,0 +1,18 @@
+status: draft
+brand: NVIDIA
+styleName: 黑场亮绿计算展台
+summary: 亮绿在深色展示区标出技术重点，强反差突出计算硬件。适合计算产品，不适合柔和健康内容。
+aliases:
+- 深色底与计算绿
+- Green compute
+tags:
+- 深色
+- 绿色
+- 硬件
+- 计算产品
+overview: Green compute · NVIDIA
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深色底与计算绿」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #76b900、ink #000000'

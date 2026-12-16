@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "ibm",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "435881f55ac62cd0adbf9b1f27e78da42d7e6d5b8a4e742626c19a50ff558e3b",
+        "DESIGN.zh.md": "6a4c387c5e6567085ec2eabdc079338c0998b78e533be016b2c7f235e06f0a99",
+        "index.html": "b513473bc69917fefe3f9148e764893a00c95cbc1cb70a5d4ef3c42d5993344d",
+        "cover.webp": "46cb3a6714fc6be9ebb7414956e3bf75ee2647170447238c2e9e9533bc6e400f",
+        "metadata.yaml": "4f03d42d5bf0fa033ad7f899c278bc72493b6a5ca4536d6db3a8817de67a59d4"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 210 个字段，例如 colors.blue-60, colors.blue-80, colors.blue-hover",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 213 项，差异 0 项",
+        "content\\design-systems\\ibm\\DESIGN.md SHA256=435881f55ac62cd0adbf9b1f27e78da42d7e6d5b8a4e742626c19a50ff558e3b",
+        "content\\design-systems\\ibm\\index.html SHA256=b513473bc69917fefe3f9148e764893a00c95cbc1cb70a5d4ef3c42d5993344d",
+        "content\\design-systems\\ibm\\DESIGN.zh.md SHA256=6a4c387c5e6567085ec2eabdc079338c0998b78e533be016b2c7f235e06f0a99",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 49 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "04f2e4c1d71b59bc5a650d0f7702d5746ca298b5f6fb3409ad14a58f3b3a29ba",
+        "workflow.yaml": "9fac09bd51b9870121c8ae7d47a9eebd9f75e85da74013e6931dde0fb376f090",
+        "specification/DESIGN.md": "435881f55ac62cd0adbf9b1f27e78da42d7e6d5b8a4e742626c19a50ff558e3b",
+        "localized/DESIGN.zh-en.md": "e198769e704a5c3d87a022e4623cf221922d6f26c13310bbf410af664852618b",
+        "localized/DESIGN.zh.md": "d1dbaeca3738b204a0f2c6d33b968e7ef2477bef40d41ea4cd5844de765dfd7a",
+        "localized/directory-hero.webp": "83c9e211f3a3e0aa8c48d7d630752a62cc456ea0abdfdcd04b4c6df0b0ec7684",
+        "localized/preview-dark.html": "efdce1610ffa496fb0032244f66cf6403a891cbb75e265fa36eb9346497d17c0",
+        "localized/preview.html": "3b2c4673d7c28ac3e351a7f5939e3317658db77554724124f4f48d707eddca55"
+      },
+      "missing": [],
+      "id": "ibm",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

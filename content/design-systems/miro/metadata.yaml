@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: miro
+type: design-system
+brand: Miro
+status: review
+style:
+  name: 亮黄协作白板风
+  nameEn: Yellow whiteboard
+  summary: 亮黄色在白色画布上建立识别点，深色文字保持多人内容易读。适合协作白板，不适合严肃报告。
+  overview: Yellow whiteboard · Miro
+  aliases:
+  - 亮黄协作画布
+  - Yellow whiteboard
+  tags:
+  - 明亮
+  - 黄色
+  - 协作
+  - 协作白板
+  suitableFor:
+  - 协作白板
+  unsuitableFor:
+  - 严肃报告
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 以明黄和浅色便签区分讨论区域，细网格给自由排列的对象提供对齐参考。
+source:
+  url: https://getdesign.md/miro/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/miro
+  originalHash: 7020259dd4344dbd2bf30c70e56996451325d4970bac6a02f5095105a46084ea
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: d826ee24d8c3c9edd450556e63d4e84d3052c3f9831212ab33faa51089d8cfdf
+  specificationHash: 7020259dd4344dbd2bf30c70e56996451325d4970bac6a02f5095105a46084ea
+  translationHash: 2ca70487ed3828e770ac328697bccf8b1de38d05c5e2fc2a843e0113b0c7dd1c
+  coverSourceHash: d826ee24d8c3c9edd450556e63d4e84d3052c3f9831212ab33faa51089d8cfdf
+cover:
+  source: index.html
+  hash: 4e50832309f3441486f9f3b479e4f91f4a541b06bdebd6ba71a4626fea196a44
+  dependencies: {}
+  generatedAt: '2026-12-14T15:22:07+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: miro
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/miro/specification/DESIGN.md: 7020259dd4344dbd2bf30c70e56996451325d4970bac6a02f5095105a46084ea
+      content/design-systems/miro/localized/preview.html: 9bc34c164ff1bc0b5c4004fa542e12e3b68bc112d541de41e326bed52a3699ee
+      content/design-systems/miro/localized/DESIGN.zh.md: 451f3e9e5ef09c17b0f6b9b43c5432e8f2771e43bf456b625908b63e3234312d
+      content/design-systems/miro/style.yaml: f5f87f60f8705b03f2d630fe57190ec1ce0dd1570c7c41cd6030d07c6f67e065
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/miro
+  batch: 3
+experience:
+  id: miro-lab
+  title: 排列工作坊便签
+  type: local-teaching
+  parameter: 便签间距
+  action: 整理白板
+  engine: DesignForgeDemo
+  motion: 便签汇聚

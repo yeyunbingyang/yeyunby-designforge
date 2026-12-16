@@ -1,0 +1,24 @@
+asset: dji
+mode: compare
+status: draft
+inputs:
+  content/design-systems/dji/specification/DESIGN.md: 09305f2fbccbffd250fdc7760b992142cf5b34fbf333904fe664620188ac9ed7
+  content/design-systems/dji/localized/preview.html: 50c815dc7e2615fabe6ab0da418be4eaa0942da8cddf8aa8de5dd434aeec67b2
+  content/design-systems/dji/localized/DESIGN.zh.md: 1e0486cbd0e8609c46f63cbeb957b9169a3677074e3e2fe2e369f5ee584d1ad2
+  content/design-systems/dji/style.yaml: b8d2c0105e2ed9990722b5aafde0ddb23110b612250a758c394d4770e0d59ed9
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

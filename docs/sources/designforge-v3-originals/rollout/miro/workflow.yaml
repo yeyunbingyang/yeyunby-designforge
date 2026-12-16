@@ -1,0 +1,24 @@
+asset: miro
+mode: compare
+status: draft
+inputs:
+  content/design-systems/miro/specification/DESIGN.md: 7020259dd4344dbd2bf30c70e56996451325d4970bac6a02f5095105a46084ea
+  content/design-systems/miro/localized/preview.html: 9bc34c164ff1bc0b5c4004fa542e12e3b68bc112d541de41e326bed52a3699ee
+  content/design-systems/miro/localized/DESIGN.zh.md: 451f3e9e5ef09c17b0f6b9b43c5432e8f2771e43bf456b625908b63e3234312d
+  content/design-systems/miro/style.yaml: f5f87f60f8705b03f2d630fe57190ec1ce0dd1570c7c41cd6030d07c6f67e065
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

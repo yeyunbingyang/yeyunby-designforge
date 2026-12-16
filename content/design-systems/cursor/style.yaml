@@ -1,0 +1,18 @@
+status: draft
+brand: Cursor
+styleName: 暖灰橙点代码展台
+summary: 暖灰底柔化代码区和正文的边界，少量橙色引导下载。适合编辑器介绍，不适合缤纷活动页。
+aliases:
+- 暖白橙色开发者风
+- Warm code showcase
+tags:
+- 暖色
+- 橙色
+- 开发者
+- 编辑器介绍
+overview: Warm code showcase · Cursor
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖白橙色开发者风」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #f7f7f4、primary #f54e00、ink #26251e'

@@ -1,11 +1,20 @@
 ---
 name: designforge-authoring
-description: 编写、校订或本地化全站共用的 DESIGN.md，并从规范制作或审查独立 HTML 设计样张。适用于设计词元、组件状态、响应式和中文技术原值保留任务。
+description: 根据确认后的 HTML 提炼或修订 DESIGN.md，按规范制作品牌预览，归纳可搜索风格名并校订中英文对照。适用于设计词元、组件状态、响应式和中文技术原值保留任务。
 ---
 
 # DESIGN.md 与 HTML 样张编写规范
 
 将 `DESIGN.md` 作为全站页面共用的设计依据，用 `preview.html` 展示这些规则组合后的视觉和操作效果。已有项目先读现行规范、相关组件文档及原始资料。根据任务只编辑对应交付物。新建时可参考同一套原创示例的 [DESIGN.md](assets/DESIGN.md) 和 [preview.html](assets/preview.html)。
+
+## 先判断制作方向
+
+在 DesignForge 中遵循[资产工作流](../../../docs/design/asset-workflow.md)。旧版独立样张保留原入口。新版执行[四页合同](../../../docs/product/design-systems-preview.md)和[验收规范](../../../docs/design/asset-validation.md)。
+
+- HTML 已确认时先核对实际渲染状态，再生成规范草稿。已有 DESIGN.md 是对照基线。规范驱动时由同一组取值生成样张和说明。双向修改保留冲突证据，不靠更新时间决定胜负。
+- 需要风格命名与检索时读[风格分析](../designforge-style-analysis/SKILL.md)，需要讲解实例时读[交互演示](../interactive-demo/SKILL.md)。风格归纳用独立风格名、品牌、别名、检索词、视觉总结与证据。首页风格名为主，顶部只保留首页、HTML 参数化说明、HTML 化 MD、相关实例，复制完整英文原文为独立操作。
+- 参数、英文正文和中文对照通过稳定键和章节关联。英文为主，中文按章辅助，技术值保持原样。十类样张、术语解释、自动播放、减少动态效果与独立实例的操作要求见四页合同。缺证据标为教学或待核验。
+- 交付前触发[验收](../designforge-validation/SKILL.md)。对已发布、采集原件和用户已有改动使用独立草稿。没有收录或修改授权时只报告差异。
 
 ## 写 DESIGN.md
 

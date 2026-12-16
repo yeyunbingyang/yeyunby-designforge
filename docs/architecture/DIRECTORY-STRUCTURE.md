@@ -1,5 +1,15 @@
 # 目录结构与文件归属规范
 
+## PRD v3.0 设计系统
+
+`content/design-systems/{slug}/` 中的 85 套资产从根目录读取 `metadata.yaml`、`index.html`、`DESIGN.md`、`DESIGN.zh.md` 和 `cover.webp`。英文是规范主稿，对照视图由 HTML 提供。元数据负责风格、来源、同步摘要、工作进度及验收状态。改动规范后须同步 HTML 内嵌数据、核对翻译并重新确认封面和摘要。
+
+保留[三套原件](../sources/designforge-v3-originals/sha256.json)及[七批归档与迁移前全库摘要](../sources/designforge-v3-originals/rollout/originals.json)。过渡期保留原路径下的历史文件供旧入口使用。平台沿用现有资源 ID 和 SQLite 表，重建索引时优先读取新版元数据。风格和系统共享同一首页封面。通过 `GET /api/v1/resources/{id}/package` 下载当前版本五文件，缺件或索引与磁盘不符时拒绝打包。
+
+迁移工具 `tools/migrate_v3.py` 根据 [批次](../sources/designforge-v3-originals/rollout/batches.json)、`tools/templates/v3-system.html`、场景表及 `tools/designforge_poster.py` 生成核对用副本。仅接受工作区 .runtime 下的新暂存目录，禁止覆盖正式资产。首次运行前需设置非系统盘临时目录。示例命令为 `python -B tools/migrate_v3.py 2 --only figma --out .runtime/v3-recheck --chrome $chrome`。归档反映本轮迁移前的版本，日常修订应从当前五文件开始。
+
+以下树形图包含规划中的业务模块，交付情况见[第三阶段验收](phase3-verification.md)。
+
 ## 1. 根目录
 
     yeyunby-designforge/
@@ -12,6 +22,8 @@
     │   ├── visual-styles/
     │   ├── page-patterns/
     │   ├── component-patterns/
+    │   ├── interactions/
+    │   ├── instances/
     │   └── motion/
     ├── docs/
     │   ├── README.md
@@ -43,6 +55,7 @@ app 包含统一平台的 frontend 和 backend，不创建 showcase、studio、a
     │   │   ├── design-systems/
     │   │   ├── page-library/
     │   │   ├── component-library/
+    │   │   ├── interaction-library/
     │   │   ├── motion-library/
     │   │   ├── source-center/
     │   │   ├── research-center/
@@ -69,6 +82,7 @@ pages 只负责路由组合；features 承载业务界面和状态；components 
     │   ├── core/
     │   ├── api/v1/
     │   ├── modules/
+    │   │   ├── resources/           # 统一索引、交互与实例关系
     │   │   ├── dashboard/
     │   │   ├── styles/
     │   │   ├── design_systems/
@@ -102,13 +116,16 @@ pages 只负责路由组合；features 承载业务界面和状态；components 
     │   ├── localized/
     │   ├── previews/
     │   ├── assets/
-    │   └── metadata.json
+    │   ├── style.yaml             # 可选风格归纳
+    │   └── workflow.yaml          # 可选生产进度
     ├── visual-styles/<slug>/
     ├── page-patterns/<category>/<slug>/
     ├── component-patterns/<category>/<slug>/
+    ├── interactions/<slug>/
+    ├── instances/<slug>/
     └── motion/<category>/<slug>/
 
-正式资源应尽可能提供 metadata.json，记录 id、slug、title、resource_type、status、tags、source_ids、license、created_at、updated_at 和 files。未知信息标记 unknown，不得猜测。
+新独立资产使用 [asset.yaml 清单](resource-model-v2.md)，示例见[搜索恢复](../../content/interactions/search-recovery/asset.yaml)。旧模板继续从 catalog/page-patterns.json 登记。未知来源字段留空，待核验后再补。
 
 ## 5. 来源目录
 
@@ -144,3 +161,14 @@ pages 只负责路由组合；features 承载业务界面和状态；components 
 ## 8. 迁移约束
 
 先复制并校验，再切换读取路径，最后才考虑删除旧路径。英文原件不得被译文覆盖。迁移记录 old_path、new_path 和 blob SHA 或内容哈希。验收文件数量、哈希、HTML 相对链接、脚本引用和 ToolOrbit Manifest。docs/prototypes/ 下的旧版原型和插件入口在替代功能验收前继续保留。
+
+## 设计资产生产与验收
+
+项目内 .agents/skills/designforge-workflow 负责任务路由和续做，designforge-authoring 负责制作，designforge-validation 负责验收。tools/designforge_progress.py 只在显式初始化时创建单项 workflow.yaml，存放在 content/design-systems/<slug>/。同级 style.yaml 保存风格归纳。tools/designforge_check.py、tools/designforge_browser.py 和 tools/test_designforge.py 负责只读检查、实验原型回归与临时样本测试。见[验收合同](../design/asset-validation.md)。不引入新服务或修改数据库。
+
+项目 .agents/skills/designforge-style-analysis 管理风格归纳方法，tools/designforge_style.py 查验和检索。interactive-demo 提供教学页源文件，复用 designforge-real-template/assets/courseware-engine.js 作为唯一引擎源码，保留旧挂载名。tools/designforge_demo.py 内联打包，tools/test_designforge_phase2.py 用临时副本回归。docs/prototypes/interaction-workshop.html 是交付快照。
+
+
+### 风格教学版
+
+`tools/refine_v3.py` 从 `docs/sources/designforge-v3-originals/edition2` 的已归档五文件和摄影来源构建七批副本。场景保存在 `tools/templates/v3-signatures.*`，实例保存在 `tools/templates/v3-experiences.*`。每套只嵌入对应场景，摄影随 HTML 离线交付。暂存目录位于项目 `.runtime`，按哈希核对后写入 `content/design-systems/<slug>`。逐套验收与离线图鉴见 `docs/validation/v3-edition2`。

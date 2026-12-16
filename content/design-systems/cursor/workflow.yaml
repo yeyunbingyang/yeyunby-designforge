@@ -1,0 +1,24 @@
+asset: cursor
+mode: compare
+status: draft
+inputs:
+  content/design-systems/cursor/specification/DESIGN.md: 1a91c81636c7f5d22fe1cbf74f41c1741009688948fe30d00352b4b1d491f686
+  content/design-systems/cursor/localized/preview.html: e8459c540463be5568140aa2969f60fba1b97657cbf2ba33eefd2f023af0055a
+  content/design-systems/cursor/localized/DESIGN.zh.md: 0485e2de3e4705885179e1b6aecbfdb3b24fa392264229686478fe126ba0ff58
+  content/design-systems/cursor/style.yaml: 0aeaa447abe2afd08731d88437d85136e8067154095bddba6c28d0dd9f6fe32f
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

@@ -1,0 +1,24 @@
+asset: replicate
+mode: compare
+status: draft
+inputs:
+  content/design-systems/replicate/specification/DESIGN.md: 1c543fcf279a197cc42cb8baaa48fed33129a7a0b1470f59f8ee2de59540acc1
+  content/design-systems/replicate/localized/preview.html: 70168e579954dfce1b1d4044ffeba7b37bb4f43f1c6f66b955657a39ce4f0fbc
+  content/design-systems/replicate/localized/DESIGN.zh.md: 21e778ba4d64ab2e0d3c7b33976047dce7c57f215c72bff47259bcad1b4a9112
+  content/design-systems/replicate/style.yaml: 28e292118365753c85ddd9ea3fd2661858e844841476918aadd05cf9bb68475c
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

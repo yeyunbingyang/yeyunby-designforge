@@ -1,0 +1,24 @@
+asset: zapier
+mode: compare
+status: draft
+inputs:
+  content/design-systems/zapier/specification/DESIGN.md: 8970cac5635585f8ad339ed0ebe7690221081aade7af56231fe148b4baa8fda2
+  content/design-systems/zapier/localized/preview.html: ccbd36d70affe9f5c5422d498388ecde97db3438d55899da719ed0dca3785ae5
+  content/design-systems/zapier/localized/DESIGN.zh.md: df963aa4855a5e75ef9d4ac306ea35e47d9ad6638a6187b6cc784df8df0a4735
+  content/design-systems/zapier/style.yaml: 2dc03d4ad14b6e1d15c44858dbf17a22367e5093e0136aa9eb820bb7a8b3351a
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

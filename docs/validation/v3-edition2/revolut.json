@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "revolut",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "83612891b690e4f50ebfd291ad608d085c97c5d18bc379abc84c12676b4b50d0",
+        "DESIGN.zh.md": "3a2bdd3c46da6a0f8a6befb91b745681838bf7846c79251561aa64433dc5ac64",
+        "index.html": "c048934867118fe2aa502fdc0ec7f807e4ddb377f9907a1f94a5e59a64d7c6e9",
+        "cover.webp": "b2240b41a3b555a3431896a28c7e2e4b702d72128ad86e7ad4c866da38301274",
+        "metadata.yaml": "39712f475360ce5506976cee8c1eac9feaae2d528e5c713a4c201029a269c4c4"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 239 个字段，例如 colors.accent-blue-link, colors.accent-brown, colors.accent-danger",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 242 项，差异 0 项",
+        "content\\design-systems\\revolut\\DESIGN.md SHA256=83612891b690e4f50ebfd291ad608d085c97c5d18bc379abc84c12676b4b50d0",
+        "content\\design-systems\\revolut\\index.html SHA256=c048934867118fe2aa502fdc0ec7f807e4ddb377f9907a1f94a5e59a64d7c6e9",
+        "content\\design-systems\\revolut\\DESIGN.zh.md SHA256=3a2bdd3c46da6a0f8a6befb91b745681838bf7846c79251561aa64433dc5ac64",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 68 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "08151a680957090e3bf645f3a0ef40bf94e8a777bb6b0fa2bb299e6599492c53",
+        "workflow.yaml": "0e5aadc2dcd75f10f996a1c2ec796a455a5ca34fdcbb9f4afb580c0d26a72a31",
+        "specification/DESIGN.md": "83612891b690e4f50ebfd291ad608d085c97c5d18bc379abc84c12676b4b50d0",
+        "localized/DESIGN.zh-en.md": "1bb4e55b596548540d65e2c778a92d8fce9e5984489bc5178b19dcbd86cf419c",
+        "localized/DESIGN.zh.md": "e040d9bd8ddd12d061e8794f209fcd8ff5930dfce22c93366e12c124af5b0318",
+        "localized/directory-hero.webp": "1da5475b6185ef7d2ff39d2e86be991f0ce05a07fb27a00ac442d8dc0c275ea8",
+        "localized/preview-dark.html": "1e4fbd7ba3bc30f90d60739444f14a809a4c16cd85c228eb0901f2163b60ec6a",
+        "localized/preview.html": "eb1937162a171b03b6534d73b4e7ad6d9508e407004c69908c786971bab3bbee"
+      },
+      "missing": [],
+      "id": "revolut",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

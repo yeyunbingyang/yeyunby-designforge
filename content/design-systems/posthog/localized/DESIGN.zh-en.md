@@ -433,7 +433,7 @@ There is no photography. Visual elements are limited to:
 - 携带文章体段,代码块,呼号横幅,以及医生页面内的表格.
 
 **`feature-tile`** 小型销售特色瓦
-- 集装箱:背景 `{colors.surface-card}`, 1px 固态 `{colors.hairline}`, 编译 `{spacing.lg}` (20px),四舍五入 `{rounded.md}`.
+- 集装箱:背景 `{colors.surface-card}`, 1px 固态 `{colors.hairline}`, 编译 `components.feature-tile.padding` (20px),四舍五入 `{rounded.md}`.
 - 用于 3- 上层或 4- 家庭网页和工作流程页面上的上网格——配对小图标和 1- 线条描述。
 
 **`pricing-tier-card`** ——定价计划卡.
@@ -553,7 +553,7 @@ There is no photography. Visual elements are limited to:
 - Carries article body sections, code blocks, callout banners, and tables inside doc pages.
 
 **`feature-tile`** — small marketing feature tile
-- Container: background `{colors.surface-card}`, 1px solid `{colors.hairline}`, padding `{spacing.lg}` (20px), rounded `{rounded.md}`.
+- Container: background `{colors.surface-card}`, 1px solid `{colors.hairline}`, padding `components.feature-tile.padding` (20px), rounded `{rounded.md}`.
 - Used in 3-up or 4-up grids on home and workflows pages — paired with a small icon and a 1-line description.
 
 **`pricing-tier-card`** — pricing plan card
@@ -793,8 +793,6 @@ The only "imagery" in the system is hand-drawn hedgehog illustrations rendered a
 </details>
 
 ## 设计词元原值
-
-A playful developer-tools system rendered on a warm cream canvas with hand-drawn hedgehog mascots dotted across every page like marginalia in a sketchbook. The chrome reads like a friendly engineering blog: olive-gray ink (#4d4f46) for body, deep olive-charcoal (#23251d) for headlines, IBM Plex Sans Variable typography in tight 1.43-line-height paragraphs, and a single saturated yellow-orange CTA pill (#f7a501) carrying every primary action. The system actively rejects the genre's typical somber dark-tech aesthetic in favor of a creamy, textbook-illustration sensibility — bordered cards stack on the cream canvas with 4–6px radii, doc sidebars use rounded outline-icon mini-illustrations, and the home page leans on cartoon characters (hedgehogs in lab coats, hedgehogs at terminals, hedgehogs in lounge chairs) as its signature decoration. Code samples and product analytics charts live inside white-on-cream cards with thin olive borders; the contrast between the playful illustration and the data-dense product imagery is the brand's signature voice.
 
 ```yaml
 ---

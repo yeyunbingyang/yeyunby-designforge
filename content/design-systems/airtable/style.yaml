@@ -1,0 +1,18 @@
+status: draft
+brand: Airtable
+styleName: 白底彩色模块编排
+summary: 白底和深色标题保持阅读顺序，彩色模块区分不同工作流程。适合协作工具，不适合单图展览。
+aliases:
+- 多彩模块编辑风
+- Modular editorial
+tags:
+- 明亮
+- 多彩
+- SaaS
+- 协作工具
+overview: Modular editorial · Airtable
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「多彩模块编辑风」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #181d26、ink #181d26'

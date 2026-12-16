@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: composio
+type: design-system
+brand: Composio
+status: review
+style:
+  name: 暗面电蓝开发者界面
+  nameEn: Electric blue developer
+  summary: 电蓝强调色从暗底上分离出接入工具的入口，让技术细节退居次位。适合接口集成，不适合长篇新闻。
+  overview: Electric blue developer · Composio
+  aliases:
+  - 深色底与电光蓝
+  - Electric blue developer
+  tags:
+  - 深色
+  - 蓝色
+  - 开发者
+  - 接口集成
+  suitableFor:
+  - 接口集成
+  unsuitableFor:
+  - 长篇新闻
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 用电蓝线条连接暗色节点。连接状态、权限和执行结果分别占用一行。
+source:
+  url: https://getdesign.md/composio/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/composio
+  originalHash: 47e99b1f98c243fce4bff230287b15df9aa87f070587a7d3529ec60a697317ef
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: a003079168b0fe9aa9c576296d2f7b05ef34b241445864425f286c35d6fc0b0d
+  specificationHash: 47e99b1f98c243fce4bff230287b15df9aa87f070587a7d3529ec60a697317ef
+  translationHash: 2b7ba2b0f6699bbfea96b1abdaba105291b359a3f4d18866b3f304a259410e8f
+  coverSourceHash: a003079168b0fe9aa9c576296d2f7b05ef34b241445864425f286c35d6fc0b0d
+cover:
+  source: index.html
+  hash: 4a56fd823291a65706a9830e8f2858b6d83213b7815da43de1a9a630e26e0a8f
+  dependencies: {}
+  generatedAt: '2026-12-14T15:12:59+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: composio
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/composio/specification/DESIGN.md: 47e99b1f98c243fce4bff230287b15df9aa87f070587a7d3529ec60a697317ef
+      content/design-systems/composio/localized/preview.html: ac2669d3f0ee2f17d6d7a214d5fcc0c53b41b6833e1329561ec2fdd0ee6a5fa4
+      content/design-systems/composio/localized/DESIGN.zh.md: c47a3a44398d778fe49a1692157b4829d032d51d2df7587152b704d4a34bfebc
+      content/design-systems/composio/style.yaml: be806287220bb69483c18c82481caffca997445a14d0f2c75beffcf60d72f420
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/composio
+  batch: 2
+experience:
+  id: composio-lab
+  title: 连接工具并测试授权
+  type: local-teaching
+  parameter: 同步条数
+  action: 测试连接
+  engine: DesignForgeDemo
+  motion: 接口咬合

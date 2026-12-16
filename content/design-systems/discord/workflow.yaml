@@ -1,0 +1,26 @@
+asset: discord
+mode: compare
+status: draft
+inputs:
+  content/design-systems/discord/specification/DESIGN.md: b4be872ea66e4c285aa3c1d9ba954335622913edda916fe035bbd9dfbc545ec9
+  content/design-systems/discord/localized/preview.html: 56eb209c5083bdab83fd60d6d68bb3a4290320309de2cf27e54028c3afc5e06c
+  content/design-systems/discord/localized/DESIGN.zh.md: 3b02ced3f2d9680e1150bf80bf1d91c86e848d755cbed42e7363715715c12aaa
+  content/design-systems/discord/style.yaml: a56ec7cfc9afac7537e47a3088a6369e168bbc844a0c815114f20a04d5ae7dbe
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues:
+- 采集原件和双语正文已核对，外部许可待核验。
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

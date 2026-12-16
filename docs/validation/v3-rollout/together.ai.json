@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "together.ai",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "1523b9aaece6164a92a03e974961c9f0a6cd44798f158975f028f32638687832",
+        "DESIGN.zh.md": "85c42c0671acce532c975d4908a78ce18be32e32c0617f28fcf85edd76d79fc8",
+        "index.html": "3009fbd3ccf7b3d74f82f03950955db5b6ae803c924d1562ebd93e60e9f8c80e",
+        "cover.webp": "03becb262d9716e120e7334031c25e82636162c9bd9b645ddfcd619c7bcabc3c",
+        "metadata.yaml": "4d45d83675d02c351c7f0841d453ea19b5ee544edadd587007f7af300852c4fd"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 262 个字段，例如 colors.accent-magenta, colors.accent-mint, colors.accent-orange",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 265 项，差异 0 项",
+        "content\\design-systems\\together.ai\\DESIGN.md SHA256=1523b9aaece6164a92a03e974961c9f0a6cd44798f158975f028f32638687832",
+        "content\\design-systems\\together.ai\\index.html SHA256=3009fbd3ccf7b3d74f82f03950955db5b6ae803c924d1562ebd93e60e9f8c80e",
+        "content\\design-systems\\together.ai\\DESIGN.zh.md SHA256=85c42c0671acce532c975d4908a78ce18be32e32c0617f28fcf85edd76d79fc8",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 45 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "e52355ed6114a2202e5d63c22cc33967b82a2df6b39014739d3f94dfda67c1ee",
+        "workflow.yaml": "00bee6a54713c9169a093e2fcd2826e6e991ee5e68c730f343925898c8f9832d",
+        "specification/DESIGN.md": "1523b9aaece6164a92a03e974961c9f0a6cd44798f158975f028f32638687832",
+        "localized/DESIGN.zh-en.md": "fdb4f47c0b756fc32a6e042800a79e07565301bbac180c27d7c3f9ed274fdfb7",
+        "localized/DESIGN.zh.md": "85c42c0671acce532c975d4908a78ce18be32e32c0617f28fcf85edd76d79fc8",
+        "localized/directory-hero.webp": "49d0e078ff8674c202513487e6fecf4c2fad4f4abafdc31733b48a03f5504da3",
+        "localized/preview-dark.html": "0a8a433ddbd65753e6348c676d9062db87ff8bad2138e6621150fad8073143ed",
+        "localized/preview.html": "85d280ae9a55c60c9bddcd045cd189c322ff5c38cc3cf219c82e6cdb4bc79686"
+      },
+      "missing": [],
+      "id": "together.ai",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

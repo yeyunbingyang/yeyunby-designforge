@@ -1,0 +1,18 @@
+status: draft
+brand: Replicate
+styleName: 暖白橙标模型目录
+summary: 暖白页面用橙色标出可执行操作，模型示例保持主角地位。适合模型试用，不适合奢华展厅。
+aliases:
+- 暖底亮橙开发者风
+- Orange model gallery
+tags:
+- 暖色
+- 橙色
+- 开发者
+- 模型试用
+overview: Orange model gallery · Replicate
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖底亮橙开发者风」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #f9f7f3、primary #ea2804、ink #202020'

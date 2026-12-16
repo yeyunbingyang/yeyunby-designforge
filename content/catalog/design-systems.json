@@ -3,7 +3,7 @@
   "generatedFrom": "dev legacy resource archive",
   "resourceType": "design_system",
   "count": 84,
-  "note": "This index maps the original archived files into the canonical content directory. Source files are copied by Git blob SHA without content modification.",
+  "note": "此历史索引包含最初迁移的 84 套。blobSha 对应当前路径的 Git 对象，已修订条目的 originalBlobSha 保留迁移原件的 Git 对象。",
   "items": [
     {
       "id": "design-system:1win",
@@ -763,19 +763,22 @@
         {
           "sourcePath": "design-md/elevenlabs/DESIGN.md",
           "path": "content/design-systems/elevenlabs/specification/DESIGN.md",
-          "blobSha": "4d13eb977b5fb8f596b69a1ecc8f6de42c1a54a9"
+          "blobSha": "ee65f5b06d9f4a2b82d2c99527b1a9f6b7e2b6b2",
+          "originalBlobSha": "4d13eb977b5fb8f596b69a1ecc8f6de42c1a54a9"
         }
       ],
       "localizedFiles": [
         {
           "sourcePath": "localized/elevenlabs/DESIGN.zh-en.md",
           "path": "content/design-systems/elevenlabs/localized/DESIGN.zh-en.md",
-          "blobSha": "39aa0ed2296541d89d55fa3e1d0083efd5d999ea"
+          "blobSha": "c5f8f0d4f6b9147e8c548e96ba804044ab804252",
+          "originalBlobSha": "39aa0ed2296541d89d55fa3e1d0083efd5d999ea"
         },
         {
           "sourcePath": "localized/elevenlabs/DESIGN.zh.md",
           "path": "content/design-systems/elevenlabs/localized/DESIGN.zh.md",
-          "blobSha": "f983fa5850f787c4934c9a0a13b17f08bd933836"
+          "blobSha": "1f4f46e5d10195ae7d632c263236c0fc949385fe",
+          "originalBlobSha": "f983fa5850f787c4934c9a0a13b17f08bd933836"
         },
         {
           "sourcePath": "localized/elevenlabs/directory-hero.webp",
@@ -1699,19 +1702,22 @@
         {
           "sourcePath": "design-md/nike/DESIGN.md",
           "path": "content/design-systems/nike/specification/DESIGN.md",
-          "blobSha": "c82517b67c20b9f1b8b189615c934899f28cd1f8"
+          "blobSha": "55353895c05e9ec4e2a81473cf148190467dcac0",
+          "originalBlobSha": "c82517b67c20b9f1b8b189615c934899f28cd1f8"
         }
       ],
       "localizedFiles": [
         {
           "sourcePath": "localized/nike/DESIGN.zh-en.md",
           "path": "content/design-systems/nike/localized/DESIGN.zh-en.md",
-          "blobSha": "545d66ef6e4a6e45f3fe99d6e54bcda3b61db31c"
+          "blobSha": "2a8896c14d069dde9ebb356a6f5a2ecd654961ee",
+          "originalBlobSha": "545d66ef6e4a6e45f3fe99d6e54bcda3b61db31c"
         },
         {
           "sourcePath": "localized/nike/DESIGN.zh.md",
           "path": "content/design-systems/nike/localized/DESIGN.zh.md",
-          "blobSha": "ed6ff4352947d7a9e1449688a50a83ab03631066"
+          "blobSha": "99efb1d3ceda071236c728443825289809fdc04d",
+          "originalBlobSha": "ed6ff4352947d7a9e1449688a50a83ab03631066"
         },
         {
           "sourcePath": "localized/nike/directory-hero.webp",
@@ -1777,19 +1783,22 @@
         {
           "sourcePath": "design-md/notion/DESIGN.md",
           "path": "content/design-systems/notion/specification/DESIGN.md",
-          "blobSha": "7d306bd2713d24a35967310102d43e3585f0536a"
+          "blobSha": "9780ba1ff96d0175ded2a92fc614366182a3bb80",
+          "originalBlobSha": "7d306bd2713d24a35967310102d43e3585f0536a"
         }
       ],
       "localizedFiles": [
         {
           "sourcePath": "localized/notion/DESIGN.zh-en.md",
           "path": "content/design-systems/notion/localized/DESIGN.zh-en.md",
-          "blobSha": "a1555fc297d12fb820d8b19832b2036783ae6ba6"
+          "blobSha": "b057f9ec52a93025fce83c6c0c96da3dda165806",
+          "originalBlobSha": "a1555fc297d12fb820d8b19832b2036783ae6ba6"
         },
         {
           "sourcePath": "localized/notion/DESIGN.zh.md",
           "path": "content/design-systems/notion/localized/DESIGN.zh.md",
-          "blobSha": "e76b412fc35438b939769f72044b46a6a7feca0b"
+          "blobSha": "5bc6078ac5d9e3ccd61e11373ff206c044552f3a",
+          "originalBlobSha": "e76b412fc35438b939769f72044b46a6a7feca0b"
         },
         {
           "sourcePath": "localized/notion/directory-hero.webp",
@@ -2089,19 +2098,22 @@
         {
           "sourcePath": "design-md/posthog/DESIGN.md",
           "path": "content/design-systems/posthog/specification/DESIGN.md",
-          "blobSha": "4aac00897402ce1a79bfd209b79c9a0de078e485"
+          "blobSha": "f53044cb8f4b1e8c03dc070d18c74d1e3316edad",
+          "originalBlobSha": "4aac00897402ce1a79bfd209b79c9a0de078e485"
         }
       ],
       "localizedFiles": [
         {
           "sourcePath": "localized/posthog/DESIGN.zh-en.md",
           "path": "content/design-systems/posthog/localized/DESIGN.zh-en.md",
-          "blobSha": "de54ba99d43701971291593fa71cabf80962f927"
+          "blobSha": "52b61b28f391b77464f7b7f184e62a4685e68376",
+          "originalBlobSha": "de54ba99d43701971291593fa71cabf80962f927"
         },
         {
           "sourcePath": "localized/posthog/DESIGN.zh.md",
           "path": "content/design-systems/posthog/localized/DESIGN.zh.md",
-          "blobSha": "dad68ba388ac3bf25d6bcf4e282ec611b025826c"
+          "blobSha": "1313dd0f9a17dfe00450a1fad268287d52b10f8b",
+          "originalBlobSha": "dad68ba388ac3bf25d6bcf4e282ec611b025826c"
         },
         {
           "sourcePath": "localized/posthog/directory-hero.webp",
@@ -2128,19 +2140,22 @@
         {
           "sourcePath": "design-md/raycast/DESIGN.md",
           "path": "content/design-systems/raycast/specification/DESIGN.md",
-          "blobSha": "fa7a74cf19918d7acfada8282a02619c8ff80829"
+          "blobSha": "fb68f8e8c30ddd012954f77f0856a8b829de01c2",
+          "originalBlobSha": "fa7a74cf19918d7acfada8282a02619c8ff80829"
         }
       ],
       "localizedFiles": [
         {
           "sourcePath": "localized/raycast/DESIGN.zh-en.md",
           "path": "content/design-systems/raycast/localized/DESIGN.zh-en.md",
-          "blobSha": "6ccc17a37664445c72d784ec6c23f36348c9778e"
+          "blobSha": "57007d63c17094f3f792897ad2e3bfe84c761639",
+          "originalBlobSha": "6ccc17a37664445c72d784ec6c23f36348c9778e"
         },
         {
           "sourcePath": "localized/raycast/DESIGN.zh.md",
           "path": "content/design-systems/raycast/localized/DESIGN.zh.md",
-          "blobSha": "3b8243a9c5e9695336546d98f3475259c467f838"
+          "blobSha": "e1520f98b350f56104668dcabfebcb5c6d6ee394",
+          "originalBlobSha": "3b8243a9c5e9695336546d98f3475259c467f838"
         },
         {
           "sourcePath": "localized/raycast/directory-hero.webp",
@@ -2174,12 +2189,14 @@
         {
           "sourcePath": "localized/renault/DESIGN.zh-en.md",
           "path": "content/design-systems/renault/localized/DESIGN.zh-en.md",
-          "blobSha": "d4efe48226407344611948e824f468df137a169b"
+          "blobSha": "76eabc2706a0ac91838b14fd62bbf1c0a28dd62f",
+          "originalBlobSha": "d4efe48226407344611948e824f468df137a169b"
         },
         {
           "sourcePath": "localized/renault/DESIGN.zh.md",
           "path": "content/design-systems/renault/localized/DESIGN.zh.md",
-          "blobSha": "c578b8cb1b4a57ea24ca6a63886eb1a1c515cf48"
+          "blobSha": "2de86870d0573875e0f5b3396007fc6abac6efe0",
+          "originalBlobSha": "c578b8cb1b4a57ea24ca6a63886eb1a1c515cf48"
         },
         {
           "sourcePath": "localized/renault/directory-hero.webp",
@@ -2330,12 +2347,14 @@
         {
           "sourcePath": "localized/runwayml/DESIGN.zh-en.md",
           "path": "content/design-systems/runwayml/localized/DESIGN.zh-en.md",
-          "blobSha": "4a0e1e58b6f6509822ce40bbabe8dce9d0bd5cf8"
+          "blobSha": "4fa6f9bc07dea6888c85ab1729bf90b18589b277",
+          "originalBlobSha": "4a0e1e58b6f6509822ce40bbabe8dce9d0bd5cf8"
         },
         {
           "sourcePath": "localized/runwayml/DESIGN.zh.md",
           "path": "content/design-systems/runwayml/localized/DESIGN.zh.md",
-          "blobSha": "8c24d9f0bf2f34533125b140657c73e735e156b4"
+          "blobSha": "9e5fda473b3bcf33d1d8e83dcb095c7be63b5226",
+          "originalBlobSha": "8c24d9f0bf2f34533125b140657c73e735e156b4"
         },
         {
           "sourcePath": "localized/runwayml/directory-hero.webp",
@@ -2369,12 +2388,14 @@
         {
           "sourcePath": "localized/sanity/DESIGN.zh-en.md",
           "path": "content/design-systems/sanity/localized/DESIGN.zh-en.md",
-          "blobSha": "458181a17dcfc0e81e8646d98268c58a9fd7cf29"
+          "blobSha": "8cecb952ef189d052d963502e7aa78933ebb2c6c",
+          "originalBlobSha": "458181a17dcfc0e81e8646d98268c58a9fd7cf29"
         },
         {
           "sourcePath": "localized/sanity/DESIGN.zh.md",
           "path": "content/design-systems/sanity/localized/DESIGN.zh.md",
-          "blobSha": "5b3b3d199457c871ce3f10ffe4877282374575d5"
+          "blobSha": "506f0b50290d6b36f783f301d4eec74bb3f3b33d",
+          "originalBlobSha": "5b3b3d199457c871ce3f10ffe4877282374575d5"
         },
         {
           "sourcePath": "localized/sanity/directory-hero.webp",
@@ -2447,12 +2468,14 @@
         {
           "sourcePath": "localized/sentry/DESIGN.zh-en.md",
           "path": "content/design-systems/sentry/localized/DESIGN.zh-en.md",
-          "blobSha": "523aca35a20d5b7d64676e950834e7be023fda23"
+          "blobSha": "4e3a536f0a962e2e651e317b0cdc066ca3ca6ad1",
+          "originalBlobSha": "523aca35a20d5b7d64676e950834e7be023fda23"
         },
         {
           "sourcePath": "localized/sentry/DESIGN.zh.md",
           "path": "content/design-systems/sentry/localized/DESIGN.zh.md",
-          "blobSha": "3af4e6e22bba19caf7bbe0f67ec3a3ea1e46629a"
+          "blobSha": "c1dc96736d4e4f377eaa332b018db14d6108aed9",
+          "originalBlobSha": "3af4e6e22bba19caf7bbe0f67ec3a3ea1e46629a"
         },
         {
           "sourcePath": "localized/sentry/directory-hero.webp",
@@ -2486,12 +2509,14 @@
         {
           "sourcePath": "localized/shopify/DESIGN.zh-en.md",
           "path": "content/design-systems/shopify/localized/DESIGN.zh-en.md",
-          "blobSha": "f4a22abb5e98b617d3428814bd1e1eaeef994c96"
+          "blobSha": "7155eb56fdec89c5d02001f145e5b98b0413c745",
+          "originalBlobSha": "f4a22abb5e98b617d3428814bd1e1eaeef994c96"
         },
         {
           "sourcePath": "localized/shopify/DESIGN.zh.md",
           "path": "content/design-systems/shopify/localized/DESIGN.zh.md",
-          "blobSha": "63821e22f8706141e7763687727d8f40082dcc83"
+          "blobSha": "97bdd7c4f8937d268fc9ba062ec648ecc19399c1",
+          "originalBlobSha": "63821e22f8706141e7763687727d8f40082dcc83"
         },
         {
           "sourcePath": "localized/shopify/directory-hero.webp",
@@ -2525,12 +2550,14 @@
         {
           "sourcePath": "localized/slack/DESIGN.zh-en.md",
           "path": "content/design-systems/slack/localized/DESIGN.zh-en.md",
-          "blobSha": "7fbded9683871549d217d05570088c0f67e7e412"
+          "blobSha": "8510485d413e676fdb99ab11d626bf283e5fa919",
+          "originalBlobSha": "7fbded9683871549d217d05570088c0f67e7e412"
         },
         {
           "sourcePath": "localized/slack/DESIGN.zh.md",
           "path": "content/design-systems/slack/localized/DESIGN.zh.md",
-          "blobSha": "356fdcd18ad6292d69b8fd518a9a250fc96e5803"
+          "blobSha": "f5af36b2f290805ff792539777764ff1e74bd1a4",
+          "originalBlobSha": "356fdcd18ad6292d69b8fd518a9a250fc96e5803"
         },
         {
           "sourcePath": "localized/slack/directory-hero.webp",
@@ -2564,12 +2591,14 @@
         {
           "sourcePath": "localized/spacex/DESIGN.zh-en.md",
           "path": "content/design-systems/spacex/localized/DESIGN.zh-en.md",
-          "blobSha": "104fd8393db0e1619a718a2e64dc4b130759eb19"
+          "blobSha": "8260449e914e6bd7b24403d516730c3127cc2a3a",
+          "originalBlobSha": "104fd8393db0e1619a718a2e64dc4b130759eb19"
         },
         {
           "sourcePath": "localized/spacex/DESIGN.zh.md",
           "path": "content/design-systems/spacex/localized/DESIGN.zh.md",
-          "blobSha": "0341a4b19efe379a14018cfa23b3d20ab3f3b700"
+          "blobSha": "b8c70fe63e802d854a1437eda2d6c9dba4d730f3",
+          "originalBlobSha": "0341a4b19efe379a14018cfa23b3d20ab3f3b700"
         },
         {
           "sourcePath": "localized/spacex/directory-hero.webp",
@@ -2584,7 +2613,8 @@
         {
           "sourcePath": "localized/spacex/preview.html",
           "path": "content/design-systems/spacex/localized/preview.html",
-          "blobSha": "d0571034ce8b6568080b5593d4f5299a4e8d37c9"
+          "blobSha": "d57c354b29bd3ecc080d2a2fba55183d20777cea",
+          "originalBlobSha": "d0571034ce8b6568080b5593d4f5299a4e8d37c9"
         }
       ],
       "rawArchivePath": "sources/research/getdesign-home/spacex/"
@@ -2681,12 +2711,14 @@
         {
           "sourcePath": "localized/stripe/DESIGN.zh-en.md",
           "path": "content/design-systems/stripe/localized/DESIGN.zh-en.md",
-          "blobSha": "c3c93ca64683830336404bced8251f66546b78e2"
+          "blobSha": "7352b2ad017912359094b09a074dc27ce54898b0",
+          "originalBlobSha": "c3c93ca64683830336404bced8251f66546b78e2"
         },
         {
           "sourcePath": "localized/stripe/DESIGN.zh.md",
           "path": "content/design-systems/stripe/localized/DESIGN.zh.md",
-          "blobSha": "fd18a91b79fae7638238f248dd0116515277288d"
+          "blobSha": "313bf27d6145d8f9d4f820c63eb86c61dcda887f",
+          "originalBlobSha": "fd18a91b79fae7638238f248dd0116515277288d"
         },
         {
           "sourcePath": "localized/stripe/directory-hero.webp",
@@ -2713,19 +2745,22 @@
         {
           "sourcePath": "design-md/supabase/DESIGN.md",
           "path": "content/design-systems/supabase/specification/DESIGN.md",
-          "blobSha": "ef9f0a27f61aeff93f3a2fbe5430f3d33e37b4c1"
+          "blobSha": "60dd2ef5e3258439114089da7e26860c48badc03",
+          "originalBlobSha": "ef9f0a27f61aeff93f3a2fbe5430f3d33e37b4c1"
         }
       ],
       "localizedFiles": [
         {
           "sourcePath": "localized/supabase/DESIGN.zh-en.md",
           "path": "content/design-systems/supabase/localized/DESIGN.zh-en.md",
-          "blobSha": "eb70a0d421e0d6c4ec71886960503f462520984f"
+          "blobSha": "da70efbeabace1c34320dc856ec83d4623164491",
+          "originalBlobSha": "eb70a0d421e0d6c4ec71886960503f462520984f"
         },
         {
           "sourcePath": "localized/supabase/DESIGN.zh.md",
           "path": "content/design-systems/supabase/localized/DESIGN.zh.md",
-          "blobSha": "8d79d8401a160fb97518d4203c15564f468ddce8"
+          "blobSha": "adf3fc201fb521a1911fc2b1465c0bbb082e4779",
+          "originalBlobSha": "8d79d8401a160fb97518d4203c15564f468ddce8"
         },
         {
           "sourcePath": "localized/supabase/directory-hero.webp",
@@ -2759,12 +2794,14 @@
         {
           "sourcePath": "localized/superhuman/DESIGN.zh-en.md",
           "path": "content/design-systems/superhuman/localized/DESIGN.zh-en.md",
-          "blobSha": "8a36e445912bb12c5b90ab8d95fabb70e0bfd913"
+          "blobSha": "d482722fc54a9c53091f6fca386febbbe3ace5c8",
+          "originalBlobSha": "8a36e445912bb12c5b90ab8d95fabb70e0bfd913"
         },
         {
           "sourcePath": "localized/superhuman/DESIGN.zh.md",
           "path": "content/design-systems/superhuman/localized/DESIGN.zh.md",
-          "blobSha": "c0899d8ebc2df92dc793f218581e8150369c1ad3"
+          "blobSha": "b31477c04fc7957ea980b80efe6761259397e69e",
+          "originalBlobSha": "c0899d8ebc2df92dc793f218581e8150369c1ad3"
         },
         {
           "sourcePath": "localized/superhuman/directory-hero.webp",
@@ -2869,19 +2906,22 @@
         {
           "sourcePath": "design-md/together.ai/DESIGN.md",
           "path": "content/design-systems/together.ai/specification/DESIGN.md",
-          "blobSha": "33d8b717bcdad344f7f7a804128c748a1d1374e0"
+          "blobSha": "d363656b65ca93fa9ee28cea2448b8bfc4d253ae",
+          "originalBlobSha": "33d8b717bcdad344f7f7a804128c748a1d1374e0"
         }
       ],
       "localizedFiles": [
         {
           "sourcePath": "localized/together.ai/DESIGN.zh-en.md",
           "path": "content/design-systems/together.ai/localized/DESIGN.zh-en.md",
-          "blobSha": "01f99806acfa13526009614bd7dd4c6b26fd3ea7"
+          "blobSha": "cd459e1785fa1a5510268f57fb96a81d696b9a3f",
+          "originalBlobSha": "01f99806acfa13526009614bd7dd4c6b26fd3ea7"
         },
         {
           "sourcePath": "localized/together.ai/DESIGN.zh.md",
           "path": "content/design-systems/together.ai/localized/DESIGN.zh.md",
-          "blobSha": "aa8e59fb32274f7914bb8c548e43d1130a24c004"
+          "blobSha": "3d5cebbd9d215e78a00be3942b213b36aa887f3f",
+          "originalBlobSha": "aa8e59fb32274f7914bb8c548e43d1130a24c004"
         },
         {
           "sourcePath": "localized/together.ai/directory-hero.webp",
@@ -2954,12 +2994,14 @@
         {
           "sourcePath": "localized/vercel/DESIGN.zh-en.md",
           "path": "content/design-systems/vercel/localized/DESIGN.zh-en.md",
-          "blobSha": "0314aa7a7ef86d581397779e113ccbb19bfda35b"
+          "blobSha": "04258f4e1577771eb0d153e29b985e60b161dbcd",
+          "originalBlobSha": "0314aa7a7ef86d581397779e113ccbb19bfda35b"
         },
         {
           "sourcePath": "localized/vercel/DESIGN.zh.md",
           "path": "content/design-systems/vercel/localized/DESIGN.zh.md",
-          "blobSha": "4bad514e6d6816dbe134b28075520b974e2a30f1"
+          "blobSha": "4a5503d12b87cce63023d9ed3c98a2bd04a8d868",
+          "originalBlobSha": "4bad514e6d6816dbe134b28075520b974e2a30f1"
         },
         {
           "sourcePath": "localized/vercel/directory-hero.webp",

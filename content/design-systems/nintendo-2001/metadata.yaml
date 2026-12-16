@@ -1,0 +1,130 @@
+schemaVersion: 3
+id: nintendo-2001
+type: design-system
+brand: Nintendo (2001)
+status: review
+style:
+  name: 千禧蓝紫金属面板
+  nameEn: Y2K metallic
+  summary: 蓝紫金属表面模拟设备外壳，鲜红标识唤起早期主机网页的质感。适合怀旧游戏，不适合现代极简文档。
+  overview: Y2K metallic · Nintendo (2001)
+  aliases:
+  - 千禧年金属主机风
+  - Y2K metallic
+  tags:
+  - 复古
+  - 紫色
+  - 金属
+  - 怀旧游戏
+  suitableFor:
+  - 怀旧游戏
+  unsuitableFor:
+  - 现代极简文档
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 蓝紫色金属面板和高光描边还原早期游戏目录，积分条保留夸张的撞色。
+source:
+  url: https://getdesign.md/nintendo-2001/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/nintendo-2001
+  originalHash: 498fde164afb8ccc8211f3b3546c5b4a48566a1493c7babfe561da3e7e396bd3
+  photograph:
+    title: GameCube-Silver-Optional-Set.jpg
+    url: https://commons.wikimedia.org/wiki/File:GameCube-Silver-Optional-Set.jpg
+    author: Evan-Amos
+    license: Public domain
+    terms: https://creativecommons.org/publicdomain/mark/1.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/GameCube-Silver-Optional-Set.jpg/1280px-GameCube-Silver-Optional-Set.jpg
+    sha256: 4072041e2cc8588650e9c553a9a10630db6230c53ba33d049ec65d6db81c696b
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 25d7d52532d271042775f3d2d1cceab8f316ec3b231657395487cc5933379e1f
+  specificationHash: 498fde164afb8ccc8211f3b3546c5b4a48566a1493c7babfe561da3e7e396bd3
+  translationHash: 163dd02124ac5b1f09701c1a68d7e3b6e7e5cd8d8deb6938a5d6656acd3f4b28
+  coverSourceHash: 25d7d52532d271042775f3d2d1cceab8f316ec3b231657395487cc5933379e1f
+cover:
+  source: index.html
+  hash: f6ece5a08b05efb2aa0295f67619d4dfb3108f0d6813c72e1d09a2dfa073c596
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:16+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: nintendo-2001
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/nintendo-2001/specification/DESIGN.md: 498fde164afb8ccc8211f3b3546c5b4a48566a1493c7babfe561da3e7e396bd3
+      content/design-systems/nintendo-2001/localized/preview.html: 9c26062664e40f06a460295eb978f54ba57f3d37ba7d1aa60545a01e4073afa7
+      content/design-systems/nintendo-2001/localized/DESIGN.zh.md: 3bfcf103cbe6d9ec679dadf7b64e934c59ac43df7b26475fe626dd3fc2146499
+      content/design-systems/nintendo-2001/style.yaml: 87bc61d93b1cc939f4cde6828d4f7c454dcac47d22f3fb85ea07798bfc254019
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/nintendo-2001
+  batch: 4
+experience:
+  id: nintendo-2001-lab
+  title: 双人竞速积分
+  type: local-teaching
+  parameter: 目标积分
+  action: 记录一轮
+  engine: DesignForgeDemo
+  motion: 像素赛车冲线

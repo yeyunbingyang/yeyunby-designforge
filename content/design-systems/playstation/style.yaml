@@ -1,0 +1,18 @@
+status: draft
+brand: PlayStation
+styleName: 冷蓝层叠主机风
+summary: 冷蓝色调和前后层叠的内容面板突出游戏入口。适合主机商城，不适合白纸公文。
+aliases:
+- 冷色层叠主机界面
+- Layered gaming
+tags:
+- 蓝色
+- 冷色
+- 游戏
+- 主机商城
+overview: Layered gaming · PlayStation
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「冷色层叠主机界面」
+- source: specification/DESIGN.md
+  observation: 'Overview、primary #0070d1、ink #000000'

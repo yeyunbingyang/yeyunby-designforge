@@ -1,0 +1,24 @@
+asset: intercom
+mode: compare
+status: draft
+inputs:
+  content/design-systems/intercom/specification/DESIGN.md: f466784f0100063342cf3fee4b137351923c02fecb1efe97ef3884eac594fd9b
+  content/design-systems/intercom/localized/preview.html: 2fae95ef1f842da8ec66ccef8441a6a25e6d2bba126f6f4bcd6f55d4680ad1c0
+  content/design-systems/intercom/localized/DESIGN.zh.md: db26dd003d116ec44429fcfb3c784b5a1fe2d54222cf745f79d0686b44df8067
+  content/design-systems/intercom/style.yaml: 78cdfe9975fd157591ce0b74cd486a91b74a059c16fb31d57b0914f2471b2779
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

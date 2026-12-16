@@ -1,0 +1,90 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "elevenlabs",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "60ba6b6dd588f1ccde8273cfe2b28bb69dde8769eff0e904eee7e9d8a187493b",
+        "DESIGN.zh.md": "5e44f2da54899d33e92efe8a77b54d0b6ce91c7b84c39cefccd5670bef8871f5",
+        "index.html": "01fb493ed2de79ee142a9ab89eaa8fcd64a00214a999bbf337f086370f69a30c",
+        "cover.webp": "ff282052d5c975e9cb8b53ad44b8e55815dfb7f52a96f4b26d99830e21533ab0",
+        "metadata.yaml": "f3a9f3595e2a49fecde11a8daa70bee2c8dcf1d4d5a839edba05b1a4afe3179c"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 204 个字段，例如 colors.body, colors.body-strong, colors.canvas",
+        "没有可核对的静态参数，需检查渲染后的页面",
+        "封面与实测首页存在像素差异，需复核压缩及画面内容"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 207 项，差异 0 项",
+        "content\\design-systems\\elevenlabs\\DESIGN.md SHA256=60ba6b6dd588f1ccde8273cfe2b28bb69dde8769eff0e904eee7e9d8a187493b",
+        "content\\design-systems\\elevenlabs\\index.html SHA256=01fb493ed2de79ee142a9ab89eaa8fcd64a00214a999bbf337f086370f69a30c",
+        "content\\design-systems\\elevenlabs\\DESIGN.zh.md SHA256=5e44f2da54899d33e92efe8a77b54d0b6ce91c7b84c39cefccd5670bef8871f5",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.061/255",
+        "实际计算样式核对 59 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "c2da6b68ebac20e8dbe8aa2e134b16f3735af7624edde0887dfaf169f874af35",
+        "workflow.yaml": "e459027502f466fbd2d5c3d753b0cc0e41270c6e9b11376ac39eca3b9dcd8c5d",
+        "specification/DESIGN.md": "60ba6b6dd588f1ccde8273cfe2b28bb69dde8769eff0e904eee7e9d8a187493b",
+        "localized/DESIGN.zh-en.md": "eeac401143f45f13a05b4a4fe21c69710ba67535bf6c9f425090848e8fc5c998",
+        "localized/DESIGN.zh.md": "fb4fc6ba9cfb8bbe97e2b69353b2ad08e440fcc84567919e6303e7fb876ed0d6",
+        "localized/directory-hero.webp": "569256888e811840c048b76137f8964eec6546eee747c3fb9cbe5771726067f3",
+        "localized/preview-dark.html": "c467b5d1ad68f1ab78a9509afffaecd6f6b05a24af3dcff2dfcdc02c8ee6f9ef",
+        "localized/preview.html": "e13232453c4d388aba7d57146416776d4a33b12dc64dd1c8083037e479a02732"
+      },
+      "missing": [],
+      "id": "elevenlabs",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

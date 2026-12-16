@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: kraken
+type: design-system
+brand: Kraken
+status: review
+style:
+  name: 白底紫键轻阴影
+  nameEn: Purple soft shadow
+  summary: 紫色圆角按钮聚焦交易入口，极浅阴影只提示层级。适合数字资产，不适合重装饰海报。
+  overview: Purple soft shadow · Kraken
+  aliases:
+  - 白底品牌紫交易界面
+  - Purple soft shadow
+  tags:
+  - 明亮
+  - 紫色
+  - 金融
+  - 数字资产
+  suitableFor:
+  - 数字资产
+  unsuitableFor:
+  - 重装饰海报
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 白底上的紫色圆角按钮提供清晰入口。交易数据用浅边界分区，减少装饰性阴影。
+source:
+  url: https://getdesign.md/kraken/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/kraken
+  originalHash: 935b1c8cad0bebe2c357d0004cb58db7b25aad15e6e489cbeb65af8b4f65f1b4
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 813c51b1001e35e16fa391a4a9b53c3da627724eb7b4dc652b39615fd9e7d352
+  specificationHash: ae50984f20c9c8d27d92c5867c2c0e83e54378527c5dfff7a326ef4b5fbd0855
+  translationHash: beb05d2a6bc930eb5b6d9e769d86b33871160a3f928bf4897c0036dc72168233
+  coverSourceHash: 813c51b1001e35e16fa391a4a9b53c3da627724eb7b4dc652b39615fd9e7d352
+cover:
+  source: index.html
+  hash: 274e5f06feda8bbc01feac041fdf9bc791a252974ffe3332d2125c12001f9a06
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:28+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: kraken
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/kraken/specification/DESIGN.md: 935b1c8cad0bebe2c357d0004cb58db7b25aad15e6e489cbeb65af8b4f65f1b4
+      content/design-systems/kraken/localized/preview.html: 14f51cc31d516016e8077391ccb41b9235d340771d6971e5339702cf21bf8976
+      content/design-systems/kraken/localized/DESIGN.zh.md: 4b2950a70219b21cd9349946b25ecef5bdd96d9287e4898aff2af45b969f5204
+      content/design-systems/kraken/style.yaml: 6f3873addf1fcb905816ab3b09f135bd30e053644932ed74f6d8941afc2fb154
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/kraken
+  batch: 7
+experience:
+  id: kraken-lab
+  title: 观察价格波动
+  type: local-teaching
+  parameter: 波动上限
+  action: 保存波动区间
+  engine: DesignForgeDemo
+  motion: 买卖盘深度

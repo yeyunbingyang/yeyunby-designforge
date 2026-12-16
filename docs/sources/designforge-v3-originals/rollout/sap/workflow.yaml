@@ -1,0 +1,24 @@
+asset: sap
+mode: compare
+status: draft
+inputs:
+  content/design-systems/sap/specification/DESIGN.md: c53bee0a4c18633fa323ab6486c5e1fcb125666538b5377831b34beff1d2c3fd
+  content/design-systems/sap/localized/preview.html: 0e0889ebe68b675b68ebf0fb09ea18fdc99895c62175019324bae3f1c0596cd7
+  content/design-systems/sap/localized/DESIGN.zh.md: 2986133d4c691c110a5bf84ec60b19498d3e4c8885c27463ae09bb898772b952
+  content/design-systems/sap/style.yaml: 042706ddde454b7f2ff658c56057f6c8b0507de1b99beaabcdd0b355312285ae
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

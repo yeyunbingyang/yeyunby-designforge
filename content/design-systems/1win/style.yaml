@@ -1,0 +1,18 @@
+status: draft
+brand: 1win
+styleName: 炭灰荧绿密集面板
+summary: 深灰分区容纳并列数据，荧光绿把视线引向操作区。适合实时看板，不适合长篇阅读。
+aliases:
+- 深灰底与荧光绿
+- Neon green dashboard
+tags:
+- 深色
+- 绿色
+- 高密度
+- 实时看板
+overview: Neon green dashboard · 1win
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深灰底与荧光绿」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #141415、primary #00b24b、ink #f0f2f5'

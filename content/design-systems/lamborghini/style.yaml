@@ -1,0 +1,18 @@
+status: draft
+brand: Lamborghini
+styleName: 黑金高反差超跑风
+summary: 金色细节打破黑色大底，强明暗对比强化跑车的雕塑感。适合高端车展，不适合日常办公。
+aliases:
+- 纯黑与金色奢华
+- Black gold luxury
+tags:
+- 深色
+- 金色
+- 摄影
+- 高端车展
+overview: Black gold luxury · Lamborghini
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「纯黑与金色奢华」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

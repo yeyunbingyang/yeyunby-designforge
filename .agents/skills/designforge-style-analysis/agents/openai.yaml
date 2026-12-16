@@ -1,0 +1,3 @@
+interface:
+  display_name: "设计风格分析"
+  short_description: "根据设计证据归纳可检索风格名、视觉特征、交互术语和适用场景"

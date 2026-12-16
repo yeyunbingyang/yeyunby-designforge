@@ -1,0 +1,24 @@
+asset: composio
+mode: compare
+status: draft
+inputs:
+  content/design-systems/composio/specification/DESIGN.md: 47e99b1f98c243fce4bff230287b15df9aa87f070587a7d3529ec60a697317ef
+  content/design-systems/composio/localized/preview.html: ac2669d3f0ee2f17d6d7a214d5fcc0c53b41b6833e1329561ec2fdd0ee6a5fa4
+  content/design-systems/composio/localized/DESIGN.zh.md: c47a3a44398d778fe49a1692157b4829d032d51d2df7587152b704d4a34bfebc
+  content/design-systems/composio/style.yaml: be806287220bb69483c18c82481caffca997445a14d0f2c75beffcf60d72f420
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

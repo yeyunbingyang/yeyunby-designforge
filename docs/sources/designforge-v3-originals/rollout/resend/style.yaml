@@ -1,0 +1,18 @@
+status: draft
+brand: Resend
+styleName: 纯黑留白衬线大字
+summary: 大幅黑色留白围住明亮衬线字，让短句在技术介绍中形成停顿。适合邮件服务，不适合密集操作台。
+aliases:
+- 深色留白与大衬线标题
+- Dark display serif
+tags:
+- 深色
+- 衬线
+- 留白
+- 邮件服务
+overview: Dark display serif · Resend
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深色留白与大衬线标题」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #000000、primary #fcfdff、ink #fcfdff'

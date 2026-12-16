@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: nvidia
+type: design-system
+brand: NVIDIA
+status: review
+style:
+  name: 黑场亮绿计算展台
+  nameEn: Green compute
+  summary: 亮绿在深色展示区标出技术重点，强反差突出计算硬件。适合计算产品，不适合柔和健康内容。
+  overview: Green compute · NVIDIA
+  aliases:
+  - 深色底与计算绿
+  - Green compute
+  tags:
+  - 深色
+  - 绿色
+  - 硬件
+  - 计算产品
+  suitableFor:
+  - 计算产品
+  unsuitableFor:
+  - 柔和健康内容
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 黑色背景和荧绿色数据突出计算结果。性能指标用大数字和简洁刻度呈现。
+source:
+  url: https://getdesign.md/nvidia/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/nvidia
+  originalHash: 019a8832676046d51c5700e576f3eaaff8f1c540f47c9acf19e2e28143bd843d
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 531f20d0fdcfd0bf4bbf70c7316e1e2061f0cdbfa006a7ea68421af700df4b50
+  specificationHash: 019a8832676046d51c5700e576f3eaaff8f1c540f47c9acf19e2e28143bd843d
+  translationHash: 3d14a5e4ecf6dc728e22bbdda38cf2677c43147d3436b75323106477cc03190d
+  coverSourceHash: 531f20d0fdcfd0bf4bbf70c7316e1e2061f0cdbfa006a7ea68421af700df4b50
+cover:
+  source: index.html
+  hash: 564945709147e480df1503de669f20d8bba6b0c76f1171229706d8807f92cca2
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:18+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: nvidia
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/nvidia/specification/DESIGN.md: 019a8832676046d51c5700e576f3eaaff8f1c540f47c9acf19e2e28143bd843d
+      content/design-systems/nvidia/localized/preview.html: d6d6c1f2adaa023f32a85380064f61bee72fa1345cebadc52d88850590d65638
+      content/design-systems/nvidia/localized/DESIGN.zh.md: 1619b63d976969fb7b0546ad9af00ed3db6a6747cf1d78c8fb2ab24d111f276e
+      content/design-systems/nvidia/style.yaml: a078ae2782bc3fe9db28c64735f466c7096b1556be280a4115bffc74f45bd677
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/nvidia
+  batch: 4
+experience:
+  id: nvidia-lab
+  title: 比较渲染帧率
+  type: local-teaching
+  parameter: 输出宽度
+  action: 运行模拟基准
+  engine: DesignForgeDemo
+  motion: 光线追踪

@@ -1,0 +1,18 @@
+status: draft
+brand: Raycast
+styleName: 近黑细线命令面板
+summary: 细线把近黑面板分出层次，浅色命令文字保持第一阅读顺序。适合快捷启动，不适合海报画廊。
+aliases:
+- 深底细线命令面板
+- Dark command palette
+tags:
+- 深色
+- 极简
+- 细描边
+- 快捷启动
+overview: Dark command palette · Raycast
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深底细线命令面板」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #07080a、primary #ffffff、ink #f4f4f6'

@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: expo
+type: design-system
+brand: Expo
+status: review
+style:
+  name: 天蓝光晕白底工具风
+  nameEn: Sky glow
+  summary: 蓝色柔光在白底形成视觉中心，黑字维持技术介绍的清晰度。适合开发平台，不适合印刷报纸。
+  overview: Sky glow · Expo
+  aliases:
+  - 白底天蓝光晕
+  - Sky glow
+  tags:
+  - 明亮
+  - 蓝色
+  - 渐变
+  - 开发者
+  - 开发平台
+  suitableFor:
+  - 开发平台
+  unsuitableFor:
+  - 印刷报纸
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 天蓝光晕从白色工具区向外扩散，用简洁的构建列表标出各端进度。
+source:
+  url: https://getdesign.md/expo/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/expo
+  originalHash: f3660ec8bc207fee491f0fe6cc21573dadb75947f12aba928090d0758391ab6e
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: a1e306f7404f6bec4d18201b3187d7889693f94b916c38c194dabae93ec57a79
+  specificationHash: f3660ec8bc207fee491f0fe6cc21573dadb75947f12aba928090d0758391ab6e
+  translationHash: a1255f5c394041b941822729bb6e4389f4f50241f5792744e71b572938cb1d9d
+  coverSourceHash: a1e306f7404f6bec4d18201b3187d7889693f94b916c38c194dabae93ec57a79
+cover:
+  source: index.html
+  hash: 9ceef0bb9c5cf9e4320e64cde2a5990f1b613f21aa581d63ee64981afc267af1
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:05+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: expo
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/expo/specification/DESIGN.md: f3660ec8bc207fee491f0fe6cc21573dadb75947f12aba928090d0758391ab6e
+      content/design-systems/expo/localized/preview.html: 99c98a8147029d8eaf9fa06602df563cd6ad067293b84633f847a93de8a44fa1
+      content/design-systems/expo/localized/DESIGN.zh.md: fea352077865e711773e4d15c96341fd7bb2cb8042e3c02520739ab5503fdcc6
+      content/design-systems/expo/style.yaml: e69d42f81577f4da3fbebd5dcc07e049c4f8664113af05fa283e66a26332fd71
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/expo
+  batch: 2
+experience:
+  id: expo-lab
+  title: 生成跨端构建任务
+  type: local-teaching
+  parameter: 并发任务
+  action: 构建预览
+  engine: DesignForgeDemo
+  motion: 跨端折叠

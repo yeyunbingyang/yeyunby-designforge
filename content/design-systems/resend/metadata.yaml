@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: resend
+type: design-system
+brand: Resend
+status: review
+style:
+  name: 纯黑留白衬线大字
+  nameEn: Dark display serif
+  summary: 大幅黑色留白围住明亮衬线字，让短句在技术介绍中形成停顿。适合邮件服务，不适合密集操作台。
+  overview: Dark display serif · Resend
+  aliases:
+  - 深色留白与大衬线标题
+  - Dark display serif
+  tags:
+  - 深色
+  - 衬线
+  - 留白
+  - 邮件服务
+  suitableFor:
+  - 邮件服务
+  unsuitableFor:
+  - 密集操作台
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 纯黑留白配衬线大字。邮件正文回到清晰的阅读字号，代码预览使用单独的等宽区。
+source:
+  url: https://getdesign.md/resend/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/resend
+  originalHash: 7e3db0fba54006e97ef2cb828eac6df22df0a804a45992c102584ef366b83d1a
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 78759df93e2d603b4201f10099745a1abf38e071684a91e7e7c8ad39289c5206
+  specificationHash: 7e3db0fba54006e97ef2cb828eac6df22df0a804a45992c102584ef366b83d1a
+  translationHash: aab9933f524b94e88d95ce3caf35685794bf1d8cf569b57224dfbd7dc2387bc5
+  coverSourceHash: 78759df93e2d603b4201f10099745a1abf38e071684a91e7e7c8ad39289c5206
+cover:
+  source: index.html
+  hash: 7c87ff4daff91d2a54e0f5ac7ebb3c36f0e14701983e515e2821b347350064e8
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:16+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: resend
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/resend/specification/DESIGN.md: 7e3db0fba54006e97ef2cb828eac6df22df0a804a45992c102584ef366b83d1a
+      content/design-systems/resend/localized/preview.html: f5defa3bfcc9969c930c105005b8018dd863d266a6c186c090d09570586e9ea9
+      content/design-systems/resend/localized/DESIGN.zh.md: 8e6b88fc82eb17225fb446c0248acd155c65f04c01231a6d969ebf8bf7073f26
+      content/design-systems/resend/style.yaml: 81ec1a1c54ff89e4c8098853180fa982f2575eb106f527e077e477ce2a298e32
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/resend
+  batch: 5
+experience:
+  id: resend-lab
+  title: 预览邮件与主题
+  type: local-teaching
+  parameter: 预览行数
+  action: 生成邮件预览
+  engine: DesignForgeDemo
+  motion: 信封开合

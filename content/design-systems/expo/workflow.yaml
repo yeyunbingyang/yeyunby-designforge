@@ -1,0 +1,24 @@
+asset: expo
+mode: compare
+status: draft
+inputs:
+  content/design-systems/expo/specification/DESIGN.md: f3660ec8bc207fee491f0fe6cc21573dadb75947f12aba928090d0758391ab6e
+  content/design-systems/expo/localized/preview.html: 99c98a8147029d8eaf9fa06602df563cd6ad067293b84633f847a93de8a44fa1
+  content/design-systems/expo/localized/DESIGN.zh.md: fea352077865e711773e4d15c96341fd7bb2cb8042e3c02520739ab5503fdcc6
+  content/design-systems/expo/style.yaml: e69d42f81577f4da3fbebd5dcc07e049c4f8664113af05fa283e66a26332fd71
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

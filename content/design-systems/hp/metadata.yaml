@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: hp
+type: design-system
+brand: HP
+status: review
+style:
+  name: 蓝白棱角设备目录
+  nameEn: Angular catalog
+  summary: 蓝白硬边区块明确分开设备系列，规整边缘方便沿列对齐。适合设备采购，不适合有机手绘。
+  overview: Angular catalog · HP
+  aliases:
+  - 蓝白棱角设备目录
+  - Angular catalog
+  tags:
+  - 明亮
+  - 蓝色
+  - 直角
+  - 设备采购
+  suitableFor:
+  - 设备采购
+  unsuitableFor:
+  - 有机手绘
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 利落的蓝白分区强调设备规格。使用棱角分明的面板，让套餐与配件可横向比较。
+source:
+  url: https://getdesign.md/hp/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/hp
+  originalHash: 9c47a0d3900942f452f31678df6ac76eb167d45690ca8483857a0391ac555315
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 42ba8f311ffdf7e5c72840fa456d67112328c279c40a8cbeea73a7641c718141
+  specificationHash: 9c47a0d3900942f452f31678df6ac76eb167d45690ca8483857a0391ac555315
+  translationHash: b49efe2397c9b198dbbff64e9be8f8a2848a7f5da33af905d6140654a9dfffe1
+  coverSourceHash: 42ba8f311ffdf7e5c72840fa456d67112328c279c40a8cbeea73a7641c718141
+cover:
+  source: index.html
+  hash: 0db81bb0d8c3aaad7023eb12d54e637aa55024cdd448f0fe62c7bc16baf59ea5
+  dependencies: {}
+  generatedAt: '2026-12-14T15:12:58+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: hp
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/hp/specification/DESIGN.md: 9c47a0d3900942f452f31678df6ac76eb167d45690ca8483857a0391ac555315
+      content/design-systems/hp/localized/preview.html: ce08d4062703e88584eb9be2752b208badf689262da75c6264429659a4d218ad
+      content/design-systems/hp/localized/DESIGN.zh.md: 3af3a0801ebbbcb15b089b416188fa335c895cd32037c724ca7af89d58e9e50d
+      content/design-systems/hp/style.yaml: c3879725ad47a9dd28a72acc7383b3dcb95a9906b3e72478efe9b17067479c3c
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/hp
+  batch: 3
+experience:
+  id: hp-lab
+  title: 采购电脑套装
+  type: local-teaching
+  parameter: 采购台数
+  action: 生成清单
+  engine: DesignForgeDemo
+  motion: 显示器开合

@@ -1,0 +1,18 @@
+status: draft
+brand: Composio
+styleName: 暗面电蓝开发者界面
+summary: 电蓝强调色从暗底上分离出接入工具的入口，让技术细节退居次位。适合接口集成，不适合长篇新闻。
+aliases:
+- 深色底与电光蓝
+- Electric blue developer
+tags:
+- 深色
+- 蓝色
+- 开发者
+- 接口集成
+overview: Electric blue developer · Composio
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深色底与电光蓝」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #0f0f0f、primary #0007cd、ink #ffffff'

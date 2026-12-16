@@ -1,0 +1,130 @@
+schemaVersion: 3
+id: bmw-m
+type: design-system
+brand: BMW M
+status: review
+style:
+  name: 黑底三色赛道海报
+  nameEn: Motorsport poster
+  summary: 近黑背景衬出车身轮廓，三色条纹强化运动方向。适合赛事专题，不适合财务报表。
+  overview: Motorsport poster · BMW M
+  aliases:
+  - 黑底三色赛车风
+  - Motorsport poster
+  tags:
+  - 深色
+  - 多彩
+  - 摄影
+  - 赛事专题
+  suitableFor:
+  - 赛事专题
+  unsuitableFor:
+  - 财务报表
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 黑色大画幅托住车身轮廓，蓝紫红三条斜带标出运动系列，数据用短行大字。
+source:
+  url: https://getdesign.md/bmw-m/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/bmw-m
+  originalHash: 67961d8e1ea2acace102df2053b27946c6e396e8edab01e6fc6a95876272344c
+  photograph:
+    title: 2021 BMW M4 Competition Automatic 3.0 Front.jpg
+    url: https://commons.wikimedia.org/wiki/File:2021_BMW_M4_Competition_Automatic_3.0_Front.jpg
+    author: Vauxford
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/2021_BMW_M4_Competition_Automatic_3.0_Front.jpg/1280px-2021_BMW_M4_Competition_Automatic_3.0_Front.jpg
+    sha256: 3c8cb2314ba70d75b1a152b91a70d584c351c1cf7c0b0aecbf02e9e5055859d2
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 076a68a514c2219c0b09998704f009fd404e1fa86f61921dbe04b9bba2496d15
+  specificationHash: 67961d8e1ea2acace102df2053b27946c6e396e8edab01e6fc6a95876272344c
+  translationHash: 3c4120cf66f930be8c0f4c19e1ba93cf4bbc8acf714be46d26192e19bd33fe30
+  coverSourceHash: 076a68a514c2219c0b09998704f009fd404e1fa86f61921dbe04b9bba2496d15
+cover:
+  source: index.html
+  hash: a4122082c0403ea826e69ac3af8ac066962067f55ff4512ccc18b7afd45f58d1
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:04+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: bmw-m
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/bmw-m/specification/DESIGN.md: 67961d8e1ea2acace102df2053b27946c6e396e8edab01e6fc6a95876272344c
+      content/design-systems/bmw-m/localized/preview.html: bcf78a770bc6b869353df3049a1f99b6a8f07f5024186cb6b627dddd37b633f5
+      content/design-systems/bmw-m/localized/DESIGN.zh.md: 8d8b604e2dad1734a5841faade2b2f351c5d5f8d4f7691b8c43b14bee824f0e8
+      content/design-systems/bmw-m/style.yaml: 1cdeb88f5866ca137f435090a1b0f374c75c1558fc1d58cddb9d84427ed8a730
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/bmw-m
+  batch: 1
+experience:
+  id: bmw-m-lab
+  title: 保存驾驶模式
+  type: local-teaching
+  parameter: 悬架刚度
+  action: 保存模式
+  engine: DesignForgeDemo
+  motion: 三色切风

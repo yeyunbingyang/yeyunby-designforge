@@ -1,0 +1,25 @@
+asset: posthog
+mode: compare
+status: draft
+inputs:
+  content/design-systems/posthog/specification/DESIGN.md: d4896f4429e0e57e193a429c999a423f3045b1cbb66fa14a57fd7afd62fb9ac6
+  content/design-systems/posthog/localized/preview.html: 54e334482d00b999784775b0f9f1f92abfb3ff1b2612e9c01875458482fe00f5
+  content/design-systems/posthog/localized/DESIGN.zh.md: faba8fc32d60225e4e80ca1ebf3db9b7fd77585c7568e8cf7c036b9d20f1e1e2
+  content/design-systems/posthog/style.yaml: c42058b5084d87f6212eaa9027d49bcb6490ea47ca7105f9ce670ee1a245ff30
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

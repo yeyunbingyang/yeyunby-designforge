@@ -1,0 +1,24 @@
+asset: mydealz
+mode: compare
+status: draft
+inputs:
+  content/design-systems/mydealz/specification/DESIGN.md: dad6819f7d7812153c516f19e6abd7a894009173a25c08e81ed2192dd806079d
+  content/design-systems/mydealz/localized/preview.html: 01904c76145b2bdef1c8d401f53cf46996696c120f6f137c4485103352a58ec5
+  content/design-systems/mydealz/localized/DESIGN.zh.md: a8aa265df74eee22048fbebecb3df0b299b1ee03bfa87d15d61b19c6867cbf9d
+  content/design-systems/mydealz/style.yaml: 98a23aceb53d69f2808fc6294eb75b0e280f555886885e1c398ac5a718a6c90f
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

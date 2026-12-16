@@ -1,0 +1,24 @@
+asset: claude
+mode: compare
+status: draft
+inputs:
+  content/design-systems/claude/specification/DESIGN.md: 64bb619392894ea804b261db7732cb56d0225c9ac63a297807290a4adbb3b194
+  content/design-systems/claude/localized/preview.html: d0d1e247a0f81fe5e53863699c18821e9c5e21ba95a295c5390620b98f51defe
+  content/design-systems/claude/localized/DESIGN.zh.md: 6002c33356c638712df01120faa40cd3e56eb54284d989c45219b08ec96b0e13
+  content/design-systems/claude/style.yaml: c4701df5919faf0691c0c69fd1837d7e1172e396b4b812e29cd07c14acd2dfe8
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

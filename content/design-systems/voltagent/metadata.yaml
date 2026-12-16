@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: voltagent
+type: design-system
+brand: VoltAgent
+status: review
+style:
+  name: 黑底翠绿终端风
+  nameEn: Emerald terminal
+  summary: 翠绿高亮在黑底上模拟终端反馈，突出开发操作。适合智能体工具，不适合生活摄影。
+  overview: Emerald terminal · VoltAgent
+  aliases:
+  - 纯黑底与翠绿终端风
+  - Emerald terminal
+  tags:
+  - 深色
+  - 绿色
+  - 等宽
+  - 开发者
+  - 智能体工具
+  suitableFor:
+  - 智能体工具
+  unsuitableFor:
+  - 生活摄影
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 黑色终端以翠绿色勾勒任务节点，等宽输出区保留每一步的执行反馈。
+source:
+  url: https://getdesign.md/voltagent/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/voltagent
+  originalHash: 59f2785632f26fbd0ab1cbaf3f84adb99e94b0c94c66d355b072fdaa1499d99e
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 9874b6042ebced2da49349382dda4e05b4a9b169601f6f187a2ad31923ef1518
+  specificationHash: 59f2785632f26fbd0ab1cbaf3f84adb99e94b0c94c66d355b072fdaa1499d99e
+  translationHash: f8e0de514ec0faa788ec90f594dc614bc500772b9475251b88c97e314f352821
+  coverSourceHash: 9874b6042ebced2da49349382dda4e05b4a9b169601f6f187a2ad31923ef1518
+cover:
+  source: index.html
+  hash: 5bbdd6bd415a0657c49b44ccc0d82f404ef4f9bb8e5d93d1943bf58cf0989fb0
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:18+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: voltagent
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/voltagent/specification/DESIGN.md: 59f2785632f26fbd0ab1cbaf3f84adb99e94b0c94c66d355b072fdaa1499d99e
+      content/design-systems/voltagent/localized/preview.html: 9e0078610526d2dbb31ea60528aa8b15fa303940f326fef9b81f7d9effb81401
+      content/design-systems/voltagent/localized/DESIGN.zh.md: b1f409f1a786047b5b6427487db596793710f505ed3de62d39d419f10d380095
+      content/design-systems/voltagent/style.yaml: 101a77a4b105fcc4a91dc857c507b31a0231b6792f7c7787c9ba9fe847ef12d2
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/voltagent
+  batch: 6
+experience:
+  id: voltagent-lab
+  title: 编排助手任务链
+  type: local-teaching
+  parameter: 并行助手
+  action: 试跑任务链
+  engine: DesignForgeDemo
+  motion: 节点调度

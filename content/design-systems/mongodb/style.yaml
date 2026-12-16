@@ -1,0 +1,18 @@
+status: draft
+brand: MongoDB
+styleName: 深海蓝荧绿技术风
+summary: 深青首屏和亮绿操作形成高反差，白色内容区承接详细说明。适合数据库服务，不适合生活杂志。
+aliases:
+- 深海蓝与品牌绿
+- Deep teal technology
+tags:
+- 深色
+- 绿色
+- 开发者
+- 数据库服务
+overview: Deep teal technology · MongoDB
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深海蓝与品牌绿」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #00ed64、ink #001e2b'

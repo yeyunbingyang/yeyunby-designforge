@@ -1,0 +1,24 @@
+asset: theverge
+mode: compare
+status: draft
+inputs:
+  content/design-systems/theverge/specification/DESIGN.md: 57c657b4e05d32887c17e14af36ef3b0a36323d239e382a8f5749bc5f1df2330
+  content/design-systems/theverge/localized/preview.html: 6e026a650f3d5aeb97efc21bc866e569a8302b73d69763fcf97194c0b6e04454
+  content/design-systems/theverge/localized/DESIGN.zh.md: 7609396911a819c017f626580b42b2c58362c89c6880687752bb99946bad766f
+  content/design-systems/theverge/style.yaml: 1f70326b81fa59a4a36113bd69897dd252d105a192f17e714469e3d0ac2b25f6
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

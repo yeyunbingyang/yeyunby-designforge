@@ -1,0 +1,130 @@
+schemaVersion: 3
+id: uber
+type: design-system
+brand: Uber
+status: review
+style:
+  name: 黑白通栏出行图文
+  nameEn: Monochrome mobility
+  summary: 大幅出行照片配简洁黑白标题，让乘车或注册动作容易发现。适合出行平台，不适合多色数据分析。
+  overview: Monochrome mobility · Uber
+  aliases:
+  - 黑白图文与通栏摄影
+  - Monochrome mobility
+  tags:
+  - 黑白
+  - 摄影
+  - 极简
+  - 出行平台
+  suitableFor:
+  - 出行平台
+  unsuitableFor:
+  - 多色数据分析
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 黑白出行界面优先展示路线与费用。实景图和简洁的上车点输入区分栏排列。
+source:
+  url: https://getdesign.md/uber/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/uber
+  originalHash: 251ea40ead2d37007cbf0f53d08d3aeb46c56d6e786a8ef1f801765eb665ee6a
+  photograph:
+    title: Taxicabs of New York City.jpg
+    url: https://commons.wikimedia.org/wiki/File:Taxicabs_of_New_York_City.jpg
+    author: Z22
+    license: CC BY-SA 3.0
+    terms: https://creativecommons.org/licenses/by-sa/3.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Taxicabs_of_New_York_City.jpg/1280px-Taxicabs_of_New_York_City.jpg
+    sha256: f7984f503670e0af04289b527c3f682a4f8856342c818f331895d5ed1f5e9d1a
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 34de64ff9b2d4fc90fcef8b1bb8525532f93e7615a1fe33915f711d5e7adbb76
+  specificationHash: 251ea40ead2d37007cbf0f53d08d3aeb46c56d6e786a8ef1f801765eb665ee6a
+  translationHash: 94b61e1f1a4a9f59badc07608858dc811015e2e37c963203b562a8ce54f65749
+  coverSourceHash: 34de64ff9b2d4fc90fcef8b1bb8525532f93e7615a1fe33915f711d5e7adbb76
+cover:
+  source: index.html
+  hash: 8f0d8cc4e0ce133cbc2341991038bc280640ef23d520b7a3dfb9264379390965
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:16+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: uber
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/uber/specification/DESIGN.md: 251ea40ead2d37007cbf0f53d08d3aeb46c56d6e786a8ef1f801765eb665ee6a
+      content/design-systems/uber/localized/preview.html: 565d03d9ecb87ade0960d7e44a14e91f13c20c102aac1a8a3724b40d6e2bf683
+      content/design-systems/uber/localized/DESIGN.zh.md: 00215dbb70664730e00f27abd695e08defd98a2a8fdbf0598cc36ab1db77b189
+      content/design-systems/uber/style.yaml: f81dfd6705ef39895367be9cf027ed98e3ee3776e8b06e62a54f6be3efc42048
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/uber
+  batch: 6
+experience:
+  id: uber-lab
+  title: 选择路线与车型
+  type: local-teaching
+  parameter: 乘客数
+  action: 生成行程单
+  engine: DesignForgeDemo
+  motion: 折线路径

@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "sap",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "c53bee0a4c18633fa323ab6486c5e1fcb125666538b5377831b34beff1d2c3fd",
+        "DESIGN.zh.md": "2986133d4c691c110a5bf84ec60b19498d3e4c8885c27463ae09bb898772b952",
+        "index.html": "bb101455923f6f2aeff71f4b890fed226e91813faaceebd3ebfc41508bdae92a",
+        "cover.webp": "ae0460b4c576c42b6c6731ea6a8752392fa4762595aa3ecd4fc2f8348ba46518",
+        "metadata.yaml": "ebbca6c79bf6f8ae8b2724f471639825d94f2554b57096ed827d8c49d58ef37a"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 264 个字段，例如 colors.band, colors.band-blue, colors.band-lavender",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 267 项，差异 0 项",
+        "content\\design-systems\\sap\\DESIGN.md SHA256=c53bee0a4c18633fa323ab6486c5e1fcb125666538b5377831b34beff1d2c3fd",
+        "content\\design-systems\\sap\\index.html SHA256=bb101455923f6f2aeff71f4b890fed226e91813faaceebd3ebfc41508bdae92a",
+        "content\\design-systems\\sap\\DESIGN.zh.md SHA256=2986133d4c691c110a5bf84ec60b19498d3e4c8885c27463ae09bb898772b952",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 48 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "042706ddde454b7f2ff658c56057f6c8b0507de1b99beaabcdd0b355312285ae",
+        "workflow.yaml": "049577233d31aa9d620f76f650a611c50d710fe8c88326e2c3e6c321799c2c97",
+        "specification/DESIGN.md": "c53bee0a4c18633fa323ab6486c5e1fcb125666538b5377831b34beff1d2c3fd",
+        "localized/DESIGN.zh-en.md": "6f9d737ab47284e9a7069b20e8fd74e79784b442a08c5ae235a11fed18d1207c",
+        "localized/DESIGN.zh.md": "2986133d4c691c110a5bf84ec60b19498d3e4c8885c27463ae09bb898772b952",
+        "localized/directory-hero.webp": "176d6fcd7593e1f833bd67f7c40ad99d9b57114d471e6f22ae32d78ee1176766",
+        "localized/preview-dark.html": "f72c845d9fb3ff8041a501a598ca09164ad236772263a38e7f583654703e67d9",
+        "localized/preview.html": "0e0889ebe68b675b68ebf0fb09ea18fdc99895c62175019324bae3f1c0596cd7"
+      },
+      "missing": [],
+      "id": "sap",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

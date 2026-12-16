@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "shopify",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "6ffd39973d44ec9ce6496b7c057b635f86a35b918be3c25d4b54738623c5c7a4",
+        "DESIGN.zh.md": "16e3eea1081a299d74f2283d711ed447b46a5310d5a5127ffc42f108a0a51fcc",
+        "index.html": "7fca84a565a954b2072025f8f0776ff3b03dbdb63d8f558cdee41531c352aaa8",
+        "cover.webp": "f88bde385291d4a4d53e1f4f80f4b6f066ad98630dfc8b4171d48311180fda8c",
+        "metadata.yaml": "a2df6cfecc7fa18fe5536908db390c68f689b881586a53f712b171cc899b3bcf"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 216 个字段，例如 colors.aloe-10, colors.canvas-cream, colors.canvas-light",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 219 项，差异 0 项",
+        "content\\design-systems\\shopify\\DESIGN.md SHA256=6ffd39973d44ec9ce6496b7c057b635f86a35b918be3c25d4b54738623c5c7a4",
+        "content\\design-systems\\shopify\\index.html SHA256=7fca84a565a954b2072025f8f0776ff3b03dbdb63d8f558cdee41531c352aaa8",
+        "content\\design-systems\\shopify\\DESIGN.zh.md SHA256=16e3eea1081a299d74f2283d711ed447b46a5310d5a5127ffc42f108a0a51fcc",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 51 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "b790aab79a8a549a23ea205dbd4c129b32aa58574ee215d83765a18816f2c764",
+        "workflow.yaml": "bfb46988c787cf9e4f9f5d33fa74e2bccc397cf8ec314d5fa751d3feb8de371a",
+        "specification/DESIGN.md": "6ffd39973d44ec9ce6496b7c057b635f86a35b918be3c25d4b54738623c5c7a4",
+        "localized/DESIGN.zh-en.md": "1f38305e280d041d261faebbe07deef78f2b5b0871bbd991fc03ccb052105134",
+        "localized/DESIGN.zh.md": "89eabc4cb88c222a516b912e32b2ef57b5fb88b4c6b48f409215822e30503e34",
+        "localized/directory-hero.webp": "ce83a202eeaac369bb27bb777ec4584b4213fe11b2ee2aaaed1e18254faa9474",
+        "localized/preview-dark.html": "78450122860168a2486cfb17faef316d782fff0b5403c161fb811014967e6cc4",
+        "localized/preview.html": "4a3825673b63839346ab9715637a86699114d52cfdbbe5b9e45b02fe03ee1b86"
+      },
+      "missing": [],
+      "id": "shopify",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

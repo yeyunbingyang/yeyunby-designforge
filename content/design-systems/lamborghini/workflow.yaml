@@ -1,0 +1,24 @@
+asset: lamborghini
+mode: compare
+status: draft
+inputs:
+  content/design-systems/lamborghini/specification/DESIGN.md: 48ade727a4ffb3d4edf279441426ffc300f47390dcd35ed09be46bc24400d4ad
+  content/design-systems/lamborghini/localized/preview.html: 67c3836ce0e4e4d92a025111d8e40771e8d0c55282f82c97ff01ba4de4f2ba6a
+  content/design-systems/lamborghini/localized/DESIGN.zh.md: 8b7ed62ee5daf6b58fadd3df39342142ac6f06528a3fd47aab73db87b9357f34
+  content/design-systems/lamborghini/style.yaml: 21c6f64aa66f243176fc2115fa3883f6d88b5119fa02aa73c1cd3fcb9116c7e5
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

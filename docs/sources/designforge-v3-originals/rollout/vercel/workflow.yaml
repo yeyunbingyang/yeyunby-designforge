@@ -1,0 +1,25 @@
+asset: vercel
+mode: compare
+status: draft
+inputs:
+  content/design-systems/vercel/specification/DESIGN.md: 90490a5f921964e18175cdad895b355ee55b0346806182e4ef44e31ac9eb9f14
+  content/design-systems/vercel/localized/preview.html: 737979f48d9225707fd7ba303231502676fd2e452f5fdf186fd212989a075010
+  content/design-systems/vercel/localized/DESIGN.zh.md: 94b4a91b35afe75ac6d2c4b40336b96864d2292987c711cd59b57b2722ab3531
+  content/design-systems/vercel/style.yaml: 4b0a113a18df1284f38e40083630b3b260a21b7e320f982866cf0857895bbbe3
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

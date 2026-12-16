@@ -1,0 +1,131 @@
+schemaVersion: 3
+id: shopify
+type: design-system
+brand: Shopify
+status: review
+style:
+  name: 电影暗场亮绿电商
+  nameEn: Cinematic commerce
+  summary: 暗调影像建立商家故事背景，亮绿色把视线带回开店操作。适合电商服务，不适合账务明细。
+  overview: Cinematic commerce · Shopify
+  aliases:
+  - 电影感深色与亮绿
+  - Cinematic commerce
+  tags:
+  - 深色
+  - 绿色
+  - 摄影
+  - 电商服务
+  suitableFor:
+  - 电商服务
+  unsuitableFor:
+  - 账务明细
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 以暗场商品摄影吸引注意，用明绿色标明经营动作。库存编辑与商品预览并列。
+source:
+  url: https://getdesign.md/shopify/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/shopify
+  originalHash: 6ffd39973d44ec9ce6496b7c057b635f86a35b918be3c25d4b54738623c5c7a4
+  photograph:
+    title: Air Jordan 1 Banned.jpg
+    url: https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg
+    author: HI 622
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Air_Jordan_1_Banned.jpg/1280px-Air_Jordan_1_Banned.jpg
+    sha256: 490fd3967dac8e3e42c364a575e7e316be7ec922a2a46c624fc7c355f2286ec2
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 7fca84a565a954b2072025f8f0776ff3b03dbdb63d8f558cdee41531c352aaa8
+  specificationHash: 6ffd39973d44ec9ce6496b7c057b635f86a35b918be3c25d4b54738623c5c7a4
+  translationHash: 16e3eea1081a299d74f2283d711ed447b46a5310d5a5127ffc42f108a0a51fcc
+  coverSourceHash: 7fca84a565a954b2072025f8f0776ff3b03dbdb63d8f558cdee41531c352aaa8
+cover:
+  source: index.html
+  hash: f88bde385291d4a4d53e1f4f80f4b6f066ad98630dfc8b4171d48311180fda8c
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:21+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: shopify
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/shopify/specification/DESIGN.md: 6ffd39973d44ec9ce6496b7c057b635f86a35b918be3c25d4b54738623c5c7a4
+      content/design-systems/shopify/localized/preview.html: 4a3825673b63839346ab9715637a86699114d52cfdbbe5b9e45b02fe03ee1b86
+      content/design-systems/shopify/localized/DESIGN.zh.md: 89eabc4cb88c222a516b912e32b2ef57b5fb88b4c6b48f409215822e30503e34
+      content/design-systems/shopify/style.yaml: b790aab79a8a549a23ea205dbd4c129b32aa58574ee215d83765a18816f2c764
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/shopify
+  batch: 5
+experience:
+  id: shopify-lab
+  title: 创建商品变体
+  type: local-teaching
+  parameter: 备货数量
+  action: 加入上架清单
+  engine: DesignForgeDemo
+  motion: 吊牌摇摆

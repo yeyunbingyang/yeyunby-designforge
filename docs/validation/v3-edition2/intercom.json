@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "intercom",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "f466784f0100063342cf3fee4b137351923c02fecb1efe97ef3884eac594fd9b",
+        "DESIGN.zh.md": "0e540fb40d07ea8238cf007323f33ef7c8d147a9d2fadefe0f9e771ce26d7176",
+        "index.html": "675d94693d1062e1e11e217bcd043fd8b467984ae3e99005a4db36af58a0448a",
+        "cover.webp": "4085e1a002d790f94971f15af6faf304dcdc1fe35901fdbcf53dbcc027e687aa",
+        "metadata.yaml": "88d4a43f691c6ddeef098056b3f6c86596a4add98b592b9952ba2fadb4146cd9"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 205 个字段，例如 colors.brand-blue, colors.canvas, colors.fin-orange",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 208 项，差异 0 项",
+        "content\\design-systems\\intercom\\DESIGN.md SHA256=f466784f0100063342cf3fee4b137351923c02fecb1efe97ef3884eac594fd9b",
+        "content\\design-systems\\intercom\\index.html SHA256=675d94693d1062e1e11e217bcd043fd8b467984ae3e99005a4db36af58a0448a",
+        "content\\design-systems\\intercom\\DESIGN.zh.md SHA256=0e540fb40d07ea8238cf007323f33ef7c8d147a9d2fadefe0f9e771ce26d7176",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 54 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "78cdfe9975fd157591ce0b74cd486a91b74a059c16fb31d57b0914f2471b2779",
+        "workflow.yaml": "ae7ec28a3f45672500b5d11ef27ae41d4d5115a541af3550cefea6290dd44813",
+        "specification/DESIGN.md": "f466784f0100063342cf3fee4b137351923c02fecb1efe97ef3884eac594fd9b",
+        "localized/DESIGN.zh-en.md": "f1db27fa281bfd7d6abce8da3fb5d137d04852d3cc675c7f1c034801cdd2105f",
+        "localized/DESIGN.zh.md": "db26dd003d116ec44429fcfb3c784b5a1fe2d54222cf745f79d0686b44df8067",
+        "localized/directory-hero.webp": "e3110ffcdfbb8532305ba20fb4735808c32246882da4528565892fada0b257c7",
+        "localized/preview-dark.html": "d08fa537d7f5ea62e7e31d36aef3a92b218d09b22c9918f87a53abbcf7ed124e",
+        "localized/preview.html": "2fae95ef1f842da8ec66ccef8441a6a25e6d2bba126f6f4bcd6f55d4680ad1c0"
+      },
+      "missing": [],
+      "id": "intercom",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

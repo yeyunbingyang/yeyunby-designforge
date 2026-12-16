@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: elevenlabs
+type: design-system
+brand: ElevenLabs
+status: review
+style:
+  name: 浅灰柔光渐变球体
+  nameEn: Gradient orb
+  summary: 克制的灰白文字区衬托柔和彩色球体，给抽象声音一个视觉焦点。适合音频工具，不适合密集表格。
+  overview: Gradient orb · ElevenLabs
+  aliases:
+  - 暖白与柔和渐变球体
+  - Gradient orb
+  tags:
+  - 明亮
+  - 渐变
+  - AI
+  - 音频工具
+  suitableFor:
+  - 音频工具
+  unsuitableFor:
+  - 密集表格
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 浅灰背景包住柔和渐变波形，播放位置用深色竖线标记。试听与编辑共用一条时间轴。
+source:
+  url: https://getdesign.md/elevenlabs/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/elevenlabs
+  originalHash: 60ba6b6dd588f1ccde8273cfe2b28bb69dde8769eff0e904eee7e9d8a187493b
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 01fb493ed2de79ee142a9ab89eaa8fcd64a00214a999bbf337f086370f69a30c
+  specificationHash: 60ba6b6dd588f1ccde8273cfe2b28bb69dde8769eff0e904eee7e9d8a187493b
+  translationHash: 5e44f2da54899d33e92efe8a77b54d0b6ce91c7b84c39cefccd5670bef8871f5
+  coverSourceHash: 01fb493ed2de79ee142a9ab89eaa8fcd64a00214a999bbf337f086370f69a30c
+cover:
+  source: index.html
+  hash: ff282052d5c975e9cb8b53ad44b8e55815dfb7f52a96f4b26d99830e21533ab0
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:04+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: elevenlabs
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/elevenlabs/specification/DESIGN.md: 60ba6b6dd588f1ccde8273cfe2b28bb69dde8769eff0e904eee7e9d8a187493b
+      content/design-systems/elevenlabs/localized/preview.html: e13232453c4d388aba7d57146416776d4a33b12dc64dd1c8083037e479a02732
+      content/design-systems/elevenlabs/localized/DESIGN.zh.md: fb4fc6ba9cfb8bbe97e2b69353b2ad08e440fcc84567919e6303e7fb876ed0d6
+      content/design-systems/elevenlabs/style.yaml: c2da6b68ebac20e8dbe8aa2e134b16f3735af7624edde0887dfaf169f874af35
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/elevenlabs
+  batch: 2
+experience:
+  id: elevenlabs-lab
+  title: 旁白节奏试听
+  type: local-teaching
+  parameter: 语速
+  action: 播放节奏
+  engine: DesignForgeDemo
+  motion: 声纹起伏

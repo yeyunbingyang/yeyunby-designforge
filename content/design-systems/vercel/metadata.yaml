@@ -1,0 +1,122 @@
+schemaVersion: 3
+id: vercel
+type: design-system
+brand: Vercel
+status: review
+style:
+  name: 黑白细线工程网格
+  nameEn: Technical grid
+  summary: 细灰线在黑白表面划出技术网格，产品模块沿统一轴线排列。适合部署服务，不适合手作市集。
+  overview: Technical grid · Vercel
+  aliases:
+  - 黑白细线技术网格
+  - Technical grid
+  tags:
+  - 黑白
+  - 网格
+  - 极简
+  - 开发者
+  - 部署服务
+  suitableFor:
+  - 部署服务
+  unsuitableFor:
+  - 手作市集
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 黑白工程网格强调版本与构建阶段。细线分隔任务，状态文字与圆点配合。
+source:
+  url: https://getdesign.md/vercel/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/vercel
+  originalHash: 90490a5f921964e18175cdad895b355ee55b0346806182e4ef44e31ac9eb9f14
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: ecdbd3814a519ace4a67845d623d829864ecfd863e5250f5692b7962a8ccec02
+  specificationHash: 90490a5f921964e18175cdad895b355ee55b0346806182e4ef44e31ac9eb9f14
+  translationHash: 82d32d4827dcc3175f20b5fba60a4c11c1640ef779cf8d5ef8ac5a41b51aca33
+  coverSourceHash: ecdbd3814a519ace4a67845d623d829864ecfd863e5250f5692b7962a8ccec02
+cover:
+  source: index.html
+  hash: deba090e42538dcfe448e5a5c1be353b7cfd6615146cf6af7ad09c6a5f736169
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:16+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: vercel
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/vercel/specification/DESIGN.md: 90490a5f921964e18175cdad895b355ee55b0346806182e4ef44e31ac9eb9f14
+      content/design-systems/vercel/localized/preview.html: 737979f48d9225707fd7ba303231502676fd2e452f5fdf186fd212989a075010
+      content/design-systems/vercel/localized/DESIGN.zh.md: 94b4a91b35afe75ac6d2c4b40336b96864d2292987c711cd59b57b2722ab3531
+      content/design-systems/vercel/style.yaml: 4b0a113a18df1284f38e40083630b3b260a21b7e320f982866cf0857895bbbe3
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/vercel
+  batch: 6
+experience:
+  id: vercel-lab
+  title: 部署并检查构建结果
+  type: local-teaching
+  parameter: 构建任务
+  action: 模拟部署
+  engine: DesignForgeDemo
+  motion: 棱镜分光

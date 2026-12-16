@@ -1,0 +1,18 @@
+status: draft
+brand: OpenCode
+styleName: 暖纸等宽代码版式
+summary: 偏暖纸面降低长时间阅读的视觉反差，等宽字保持代码对齐。适合命令行工具，不适合时尚大片。
+aliases:
+- 暖米白等宽版式
+- Warm monospace
+tags:
+- 暖色
+- 等宽
+- 开发者
+- 命令行工具
+overview: Warm monospace · OpenCode
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖米白等宽版式」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #fdfcfc、primary #201d1d、ink #201d1d'

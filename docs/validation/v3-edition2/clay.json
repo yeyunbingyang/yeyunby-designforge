@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "clay",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "bd98d2b1884cf88290c160e3263e24f4180adfdfa812570280dc2384ed2466ce",
+        "DESIGN.zh.md": "7951d2d88a4e80ba687ab330a9c12c0dde248a8cbd32abe5eeda48bc5e47fdf9",
+        "index.html": "a0aa6d641d6564c8a6473a446dd014e15dab41e9814ceb99867899dd8a89be71",
+        "cover.webp": "b55ba0f178cbf0cefaabd9cc15ac2d2643f0048d15cc81c356252507e2ee6051",
+        "metadata.yaml": "56bfaff732acb6551cd23193a3792850afe12f1341fbd819646cbdf52c4b0d0f"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 237 个字段，例如 colors.body, colors.body-strong, colors.brand-coral",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 240 项，差异 0 项",
+        "content\\design-systems\\clay\\DESIGN.md SHA256=bd98d2b1884cf88290c160e3263e24f4180adfdfa812570280dc2384ed2466ce",
+        "content\\design-systems\\clay\\index.html SHA256=a0aa6d641d6564c8a6473a446dd014e15dab41e9814ceb99867899dd8a89be71",
+        "content\\design-systems\\clay\\DESIGN.zh.md SHA256=7951d2d88a4e80ba687ab330a9c12c0dde248a8cbd32abe5eeda48bc5e47fdf9",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 57 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "83dbc3745ea056441f8bb38be449e02e5e614bcad5a654ec563373d8490739d9",
+        "workflow.yaml": "50e6e2da861d4e206b36fa7950346dbed6f375af9ed1319f9cfbc88e1c9510b1",
+        "specification/DESIGN.md": "bd98d2b1884cf88290c160e3263e24f4180adfdfa812570280dc2384ed2466ce",
+        "localized/DESIGN.zh-en.md": "ff2539aeb65fbb344199dd8ae60c76c5de5c9bb44b24614aa2c9dfc22a99d2d5",
+        "localized/DESIGN.zh.md": "d1a9b72ff47f394272df49082ddd70f5542a9071b93609b2005d916f6bf24b4d",
+        "localized/directory-hero.webp": "0219203b21c16b8378c2487678cae1c15c2df21adcae3b42ad282d0979a757df",
+        "localized/preview-dark.html": "92c6bf0890d5192ef27693e821b601b428228a458f02ee761f07d727320ae541",
+        "localized/preview.html": "cb8b2a1d0c09a370ec44dc6b4002ffeb4f73da6c0c7c9545b1e18d1a763c867f"
+      },
+      "missing": [],
+      "id": "clay",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

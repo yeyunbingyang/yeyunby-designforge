@@ -1,0 +1,24 @@
+asset: spotify
+mode: compare
+status: draft
+inputs:
+  content/design-systems/spotify/specification/DESIGN.md: 70b9f126c31b49002a043a0b92b39289e3c4ef79a28c6f64cb5eace3b4af200b
+  content/design-systems/spotify/localized/preview.html: 311428190ef7b3513950d1da3b318ed6e80e150b5447909b9f7be0f77506064a
+  content/design-systems/spotify/localized/DESIGN.zh.md: a5393484f5a3ae7c3e5d0eec199a35c4c612ab2c5977f371f03be3ec99a036fa
+  content/design-systems/spotify/style.yaml: 230a25149d190a54a7a9904b508c702ab018bed23345a3b6e02e9071bd648aad
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

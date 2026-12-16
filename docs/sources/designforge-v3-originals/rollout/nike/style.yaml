@@ -1,0 +1,18 @@
+status: draft
+brand: Nike
+styleName: 重黑字通栏运动摄影
+summary: 粗重标题压住大幅运动照片，极少的辅助颜色让动作成为主体。适合运动新品，不适合研究文献。
+aliases:
+- 重字与通栏运动摄影
+- Bold sport photography
+tags:
+- 明亮
+- 黑白
+- 摄影
+- 运动新品
+overview: Bold sport photography · Nike
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「重字与通栏运动摄影」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #111111、ink #111111'

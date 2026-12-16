@@ -1,0 +1,18 @@
+status: draft
+brand: SAP
+styleName: 白底企业蓝区块
+summary: 蓝色区块在白底上划分业务入口，便于逐层查找解决方案。适合企业门户，不适合个人影展。
+aliases:
+- 白底与企业蓝区块
+- Blue enterprise blocks
+tags:
+- 明亮
+- 蓝色
+- 企业
+- 企业门户
+overview: Blue enterprise blocks · SAP
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「白底与企业蓝区块」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #0057d2、ink #000000'

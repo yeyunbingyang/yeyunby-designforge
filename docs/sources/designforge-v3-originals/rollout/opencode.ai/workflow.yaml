@@ -1,0 +1,24 @@
+asset: opencode.ai
+mode: compare
+status: draft
+inputs:
+  content/design-systems/opencode.ai/specification/DESIGN.md: faaec3b3467aa495987d426ca5492cc06d56b27a4a5c79304732e9e018f57eec
+  content/design-systems/opencode.ai/localized/preview.html: e9813e148d366f0bcf638f03944c05f3bab1e934cc53d19bb0e944a1ce57c195
+  content/design-systems/opencode.ai/localized/DESIGN.zh.md: 6cb22e3a0e636c78e6d227545ea3aa97f24bad6911d94fc8784457fb85b094fd
+  content/design-systems/opencode.ai/style.yaml: 35bc01160e4f2af22ceb84749f1a95fd2bfd98540dba32be71339188326432f1
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

@@ -1,0 +1,19 @@
+status: draft
+brand: Slack
+styleName: 茄紫暖彩协作风
+summary: 茄紫锚定主要入口，暖浅色渐变把协作场景串联起来。适合团队沟通，不适合单色终端。
+aliases:
+- 茄紫与暖浅色渐变
+- Aubergine collaboration
+tags:
+- 紫色
+- 暖色
+- 渐变
+- SaaS
+- 团队沟通
+overview: Aubergine collaboration · Slack
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「茄紫与暖浅色渐变」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #4a154b、ink #1d1d1d'

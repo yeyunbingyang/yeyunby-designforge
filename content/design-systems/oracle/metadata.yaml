@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: oracle
+type: design-system
+brand: Oracle
+status: review
+style:
+  name: 暖灰中性企业画册
+  nameEn: Warm enterprise
+  summary: 深灰标题配暖中性色块，长篇解决方案在分区后更易浏览。适合企业方案，不适合潮流海报。
+  overview: Warm enterprise · Oracle
+  aliases:
+  - 暖中性色企业界面
+  - Warm enterprise
+  tags:
+  - 暖色
+  - 企业
+  - 阅读
+  - 企业方案
+  suitableFor:
+  - 企业方案
+  unsuitableFor:
+  - 潮流海报
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 中性灰和细线把企业内容组织成画册，关键数字和章节标题靠字号区分。
+source:
+  url: https://getdesign.md/oracle/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/oracle
+  originalHash: c608db1cbc44c5d6a6409be82340c28fed83863fd3f0a1d4f57327a964ac8938
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 7ecf9f1bbc42a85ae80b7ec1a2c0f34ff71f984cd8688ef3c44b717461c9bc87
+  specificationHash: c608db1cbc44c5d6a6409be82340c28fed83863fd3f0a1d4f57327a964ac8938
+  translationHash: 6e0704dda4d08dcee2a84e9dbe08aa799f45fc72154b36ce76538673b41e660d
+  coverSourceHash: 7ecf9f1bbc42a85ae80b7ec1a2c0f34ff71f984cd8688ef3c44b717461c9bc87
+cover:
+  source: index.html
+  hash: eb9fddbec805eae035df76a1f780512ccbbcac146e5e4f124620cce0ae5f0d76
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:20+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: oracle
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/oracle/specification/DESIGN.md: c608db1cbc44c5d6a6409be82340c28fed83863fd3f0a1d4f57327a964ac8938
+      content/design-systems/oracle/localized/preview.html: 560eca1cd803ddcb7522b138cec2c0ab314c559e47604d042269eaf7cf5884c3
+      content/design-systems/oracle/localized/DESIGN.zh.md: 814d97601287bc6008bb3f3ba3f7ae3b445d79d69f257dd62c5d8520ee456e27
+      content/design-systems/oracle/style.yaml: fdff96429ae5d2a192210bfb744da79279515d65eca0121f428a1ebcf7d00fc3
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/oracle
+  batch: 4
+experience:
+  id: oracle-lab
+  title: 汇总行业报表
+  type: local-teaching
+  parameter: 订单下限
+  action: 生成报表
+  engine: DesignForgeDemo
+  motion: 报表翻页

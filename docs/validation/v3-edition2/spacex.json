@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "spacex",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "130cad7b7c858137e4bbcf3d0649cb06bbddfd954a9ad647eda67ab547a732fa",
+        "DESIGN.zh.md": "e708e41a6be61cd16d4fab05a251623474212c46dc94f05f71e5aa9ddee4f3f7",
+        "index.html": "572020856451357c28e26f84c90261d1e1a91e9937ae84a4ec2b1371efa4723c",
+        "cover.webp": "eb7f16b73e20654ae738200200b6557e683eb999c8d12cd1d87243ede2570c39",
+        "metadata.yaml": "e54fc2b623212d1a13df8f50963a431bd08074fa6cc222e1d809b0138f13c7e3"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 116 个字段，例如 colors.canvas-cool, colors.canvas-light, colors.canvas-night",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 119 项，差异 0 项",
+        "content\\design-systems\\spacex\\DESIGN.md SHA256=130cad7b7c858137e4bbcf3d0649cb06bbddfd954a9ad647eda67ab547a732fa",
+        "content\\design-systems\\spacex\\index.html SHA256=572020856451357c28e26f84c90261d1e1a91e9937ae84a4ec2b1371efa4723c",
+        "content\\design-systems\\spacex\\DESIGN.zh.md SHA256=e708e41a6be61cd16d4fab05a251623474212c46dc94f05f71e5aa9ddee4f3f7",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 34 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "2a9fd5129d92f125a50fa018d5392fa7a9f5a031bddf0b3417de3e26b13033aa",
+        "workflow.yaml": "7127fd1251e74f47905724656c0885ad2044f3d597a94a5e69d9a4dc90a0c0eb",
+        "specification/DESIGN.md": "130cad7b7c858137e4bbcf3d0649cb06bbddfd954a9ad647eda67ab547a732fa",
+        "localized/DESIGN.zh-en.md": "932cb0e45248b6c56cee06250e536c14bd44e9ed4a81f74582d3f98865641004",
+        "localized/DESIGN.zh.md": "f09288654499f460672d6243876e4a4d6a48d232e04ab9b96dc430dbc7c794e0",
+        "localized/directory-hero.webp": "92f0a7f8b44c039c1c3672173d987e95ca7ffb365ab91b7dd08565407a48c6f8",
+        "localized/preview-dark.html": "af8501bf56241b58109fa3915ac77c5e0066f5e5a84b03dbcac76186fa761932",
+        "localized/preview.html": "c3676259fe41e3e1eea2d35841eff000697429300e87c2dd94677f64524862d3"
+      },
+      "missing": [],
+      "id": "spacex",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

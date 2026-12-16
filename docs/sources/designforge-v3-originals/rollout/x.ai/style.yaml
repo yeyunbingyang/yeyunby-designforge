@@ -1,0 +1,18 @@
+status: draft
+brand: xAI
+styleName: 黑白大尺度科技风
+summary: 近黑背景与大幅白色文字形成尺度对照，用少量信息突出技术主题。适合研究发布，不适合复杂后台。
+aliases:
+- 大尺度黑白科技风
+- Monumental monochrome
+tags:
+- 深色
+- 黑白
+- AI
+- 研究发布
+overview: Monumental monochrome · xAI
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「大尺度黑白科技风」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #0a0a0a、primary #ffffff、ink #ffffff'

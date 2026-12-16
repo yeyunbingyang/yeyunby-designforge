@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: intercom
+type: design-system
+brand: Intercom
+status: review
+style:
+  name: 暖白橙色客服叙事
+  nameEn: Cream support
+  summary: 柔和米色让说明更像对话，橙色强调智能客服相关信息。适合客服产品，不适合证券交易。
+  overview: Cream support · Intercom
+  aliases:
+  - 暖白底与 Fin 橙
+  - Cream support
+  tags:
+  - 暖色
+  - 橙色
+  - SaaS
+  - 客服产品
+  suitableFor:
+  - 客服产品
+  unsuitableFor:
+  - 证券交易
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 暖白色对话区用橙色标出需要响应的会话。客户问题、处理人和答复顺序清楚。
+source:
+  url: https://getdesign.md/intercom/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/intercom
+  originalHash: f466784f0100063342cf3fee4b137351923c02fecb1efe97ef3884eac594fd9b
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 675d94693d1062e1e11e217bcd043fd8b467984ae3e99005a4db36af58a0448a
+  specificationHash: f466784f0100063342cf3fee4b137351923c02fecb1efe97ef3884eac594fd9b
+  translationHash: 0e540fb40d07ea8238cf007323f33ef7c8d147a9d2fadefe0f9e771ce26d7176
+  coverSourceHash: 675d94693d1062e1e11e217bcd043fd8b467984ae3e99005a4db36af58a0448a
+cover:
+  source: index.html
+  hash: 4085e1a002d790f94971f15af6faf304dcdc1fe35901fdbcf53dbcc027e687aa
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:00+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: intercom
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/intercom/specification/DESIGN.md: f466784f0100063342cf3fee4b137351923c02fecb1efe97ef3884eac594fd9b
+      content/design-systems/intercom/localized/preview.html: 2fae95ef1f842da8ec66ccef8441a6a25e6d2bba126f6f4bcd6f55d4680ad1c0
+      content/design-systems/intercom/localized/DESIGN.zh.md: db26dd003d116ec44429fcfb3c784b5a1fe2d54222cf745f79d0686b44df8067
+      content/design-systems/intercom/style.yaml: 78cdfe9975fd157591ce0b74cd486a91b74a059c16fb31d57b0914f2471b2779
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/intercom
+  batch: 3
+experience:
+  id: intercom-lab
+  title: 分派客服会话
+  type: local-teaching
+  parameter: 响应时限
+  action: 分派并回复
+  engine: DesignForgeDemo
+  motion: 对话接力

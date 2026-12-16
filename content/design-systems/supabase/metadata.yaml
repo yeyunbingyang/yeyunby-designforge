@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: supabase
+type: design-system
+brand: Supabase
+status: review
+style:
+  name: 黑白分层翠绿操作
+  nameEn: Emerald developer
+  summary: 黑白表面切换时保留翠绿操作色，用户能快速辨认入口。适合开发后台，不适合复古纸刊。
+  overview: Emerald developer · Supabase
+  aliases:
+  - 黑白表面与翠绿操作
+  - Emerald developer
+  tags:
+  - 明暗
+  - 绿色
+  - 开发者
+  - 开发后台
+  suitableFor:
+  - 开发后台
+  unsuitableFor:
+  - 复古纸刊
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 用黑白明度区分编辑器和结果表。翠绿色只提示运行与成功状态。
+source:
+  url: https://getdesign.md/supabase/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/supabase
+  originalHash: 663c67f77c950a16f6d2e9b69b309763d75a43ce863e1cb1c3f77661d43c8cd0
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: f07b066d23dce076a8d74f5bea4f41802ba37dbff4490122bfbf7f04c0a5e571
+  specificationHash: 663c67f77c950a16f6d2e9b69b309763d75a43ce863e1cb1c3f77661d43c8cd0
+  translationHash: f6d526341be0eb1cad54afce40ab229479e8aa24b996a61f8211c7088dcf5f22
+  coverSourceHash: f07b066d23dce076a8d74f5bea4f41802ba37dbff4490122bfbf7f04c0a5e571
+cover:
+  source: index.html
+  hash: dd099fbb8c31615c6379b45cf0572dfaacbbd8efc86b197292f6854cbc9e26ba
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:25+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: supabase
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/supabase/specification/DESIGN.md: 663c67f77c950a16f6d2e9b69b309763d75a43ce863e1cb1c3f77661d43c8cd0
+      content/design-systems/supabase/localized/preview.html: 6437caed4544d84d9a730b585e4f3b3b7c569db06ce84ec2e1a171fbd065ea19
+      content/design-systems/supabase/localized/DESIGN.zh.md: 686ac7ea56a09ff60139e828c04a59763d93e4e79a0fe7171dfc8996e48781cb
+      content/design-systems/supabase/style.yaml: fe21537972937a22afaa11d7c329f00ffb9e08a8f249b1c023f97b43dae2a5a8
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/supabase
+  batch: 5
+experience:
+  id: supabase-lab
+  title: 查看数据表记录
+  type: local-teaching
+  parameter: 行数限制
+  action: 执行只读查询
+  engine: DesignForgeDemo
+  motion: 数据行写入

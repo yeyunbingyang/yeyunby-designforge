@@ -1,0 +1,18 @@
+status: draft
+brand: Wise
+styleName: 鼠尾草底亮绿操作
+summary: 柔和灰绿底降低大色块刺激，亮绿操作让汇款入口更明确。适合跨境支付，不适合深夜影音。
+aliases:
+- 鼠尾草浅底与亮绿操作
+- Sage finance
+tags:
+- 明亮
+- 绿色
+- 金融
+- 跨境支付
+overview: Sage finance · Wise
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「鼠尾草浅底与亮绿操作」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #9fe870、ink #0e0f0c'

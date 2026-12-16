@@ -1,0 +1,1706 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DesignForge 规范总览 · 文件结构、DESIGN.md、样板 HTML 与脱敏模板</title>
+<style>
+:root{
+  --canvas:#fbfaf8;
+  --surface:#ffffff;
+  --surface-2:#f4f2ec;
+  --ink:#202728;
+  --muted:#5b6763;
+  --line:#dcdfd9;
+  --line-strong:#c8d0cb;
+  --primary:#244c3c;
+  --pressed:#17352a;
+  --on-primary:#ffffff;
+  --accent-soft:#e9f1ec;
+  --warn:#8a5a12;
+  --warn-soft:#fbf3e2;
+  --sans:system-ui,-apple-system,"Segoe UI","Microsoft YaHei UI","PingFang SC","Noto Sans SC",sans-serif;
+  --mono:"Cascadia Mono",Consolas,"Courier New",monospace;
+  --radius:12px;
+  --rail:248px;
+  --ui-accent:#244c3c;
+  --ui-accent-border:rgba(36,76,60,.42);
+  --ui-accent-soft:rgba(36,76,60,.10);
+  --ui-surface:#ffffff;
+  --ui-surface-2:#f4f2ec;
+  --ui-text:#202728;
+  --ui-muted:#5b6763;
+  --ui-border:#dcdfd9;
+  --ui-border-soft:#e8eae5;
+  --ui-surface-hover:rgba(0,0,0,.05);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 16px/1.75 var(--sans);overflow-wrap:anywhere;padding-bottom:96px}
+a{color:var(--primary);text-underline-offset:3px}
+a:hover{color:var(--pressed)}
+:focus-visible{outline:2px solid var(--primary);outline-offset:3px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:var(--on-primary);padding:10px 16px;border-radius:0 0 8px 0;z-index:100}
+.skip:focus{left:0}
+
+aside{position:fixed;top:0;left:0;bottom:0;width:var(--rail);background:var(--surface);border-right:1px solid var(--line);padding:28px 18px;overflow:auto}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:17px;letter-spacing:-.2px}
+.brand i{flex:none;width:14px;height:14px;border:3px solid var(--primary);transform:rotate(45deg)}
+.rail-note{margin:14px 0 22px;font-size:12.5px;line-height:1.6;color:var(--muted)}
+nav a{display:flex;align-items:center;gap:10px;padding:9px 10px;margin-bottom:4px;border-radius:8px;color:var(--muted);text-decoration:none;font-size:14px;border-left:3px solid transparent}
+nav a:hover{background:var(--surface-2);color:var(--ink)}
+nav a[aria-current="true"]{background:var(--accent-soft);color:var(--primary);border-left-color:var(--primary);font-weight:600}
+nav .num{flex:none;width:22px;height:22px;border-radius:50%;background:var(--surface-2);color:var(--muted);font:600 12px/22px var(--mono);text-align:center}
+nav a[aria-current="true"] .num{background:var(--primary);color:var(--on-primary)}
+.rail-foot{margin-top:26px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);line-height:1.7}
+
+main{margin-left:var(--rail);padding:0 40px 40px}
+article{max-width:1100px;margin:0 auto}
+.topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;height:60px;border-bottom:1px solid var(--line);font-size:13px;color:var(--muted)}
+.topbar code{font-family:var(--mono);font-size:12.5px}
+.hero{padding:34px 0 26px;border-bottom:1px solid var(--line)}
+.eyebrow{font:600 12px/1.6 var(--mono);letter-spacing:1.4px;color:var(--primary);text-transform:uppercase}
+h1{margin:12px 0 14px;font-size:34px;line-height:1.3;letter-spacing:-.6px}
+h2{margin:0 0 12px;font-size:25px;line-height:1.35;letter-spacing:-.3px}
+h3{margin:26px 0 8px;font-size:17px;line-height:1.5}
+h4{margin:18px 0 6px;font-size:15px;line-height:1.5}
+p{margin:0 0 12px}
+.lead{max-width:46em;color:var(--muted);font-size:16px}
+section{padding:40px 0;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:5px 11px;border:1px solid var(--line);border-radius:99px;background:var(--surface);font-size:12.5px;color:var(--muted)}
+.chip b{color:var(--primary);font-family:var(--mono);font-weight:600}
+
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grid2 .card,.grid3 .card{margin:0}
+.card h4{margin-top:0}
+.card p:last-child,.card ul:last-child{margin-bottom:0}
+.num-card{display:flex;gap:12px;align-items:flex-start}
+.num-card .n{flex:none;width:26px;height:26px;border-radius:7px;background:var(--accent-soft);color:var(--primary);font:700 13px/26px var(--mono);text-align:center}
+ul,ol{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:5px}
+code{font-family:var(--mono);font-size:.92em;background:var(--surface-2);padding:1px 5px;border-radius:4px;color:var(--pressed)}
+.card code,.table-wrap code{background:transparent;padding:0}
+
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);margin:14px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+caption{text-align:left;padding:12px 16px 0;color:var(--muted);font-size:13px}
+th,td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{background:var(--surface-2);font-weight:600;white-space:nowrap}
+tbody tr:last-child th,tbody tr:last-child td{border-bottom:0}
+tbody th{font-weight:600;white-space:nowrap}
+
+.tree{margin:14px 0;padding:16px 18px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);font:13px/1.75 var(--mono);white-space:pre;overflow-x:auto;color:var(--ink)}
+details{margin:12px 0;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface)}
+summary{cursor:pointer;padding:11px 16px;font-weight:600;font-size:14px;list-style:none;display:flex;align-items:center;gap:8px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"+";font-family:var(--mono);color:var(--primary);font-weight:700}
+details[open] summary::before{content:"\2212"}
+details[open] summary{border-bottom:1px solid var(--line)}
+.details-body{padding:14px 16px}
+.details-body>:first-child{margin-top:0}
+.details-body>:last-child{margin-bottom:0}
+
+.callout{margin:16px 0;padding:14px 16px;border-left:3px solid var(--primary);background:var(--accent-soft);border-radius:0 8px 8px 0;font-size:14.5px}
+.callout.warn{border-left-color:var(--warn);background:var(--warn-soft)}
+.callout p:last-child{margin-bottom:0}
+.callout strong{color:var(--ink)}
+
+.swatch{display:inline-block;width:26px;height:16px;border:1px solid var(--line-strong);border-radius:4px;vertical-align:-3px;margin-right:8px}
+.token{font-family:var(--mono);font-size:13px;color:var(--pressed)}
+
+.code-block{margin:14px 0;border:1px solid var(--line);border-radius:var(--radius);background:var(--surface);overflow:hidden}
+.code-head{display:flex;align-items:center;gap:10px;padding:8px 12px;background:var(--surface-2);border-bottom:1px solid var(--line);font-size:13px}
+.code-head .name{font-family:var(--mono);font-weight:600;color:var(--ink)}
+.code-head .desc{color:var(--muted);font-size:12.5px}
+.code-head .meta{margin-left:auto;font-family:var(--mono);font-size:12px;color:var(--muted);white-space:nowrap}
+.code-head button{min-height:30px;padding:3px 11px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface);color:var(--ink);font:500 12.5px/1.4 var(--sans);cursor:pointer}
+.code-head button:hover{background:var(--accent-soft);border-color:var(--primary);color:var(--primary)}
+.code-scroll{max-height:460px;overflow:auto;background:#fcfbf8}
+.code-scroll.tall{max-height:none}
+.code-line{display:flex;font:12.5px/1.65 var(--mono)}
+.code-line .no{flex:none;width:54px;padding:0 10px;text-align:right;color:#9aa39e;background:var(--surface-2);border-right:1px solid var(--line);position:sticky;left:0;user-select:none}
+.code-line .tx{padding:0 14px;white-space:pre}
+.code-line.cm .tx{color:#7d8b84;font-style:italic}
+.code-line.hd .tx{color:var(--primary);font-weight:600}
+
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
+.tab{min-height:38px;padding:6px 13px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted);font:500 13px/1.4 var(--sans);cursor:pointer;text-align:left}
+.tab:hover{background:var(--surface-2);color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--primary);color:var(--on-primary);border-color:var(--primary)}
+.tab small{display:block;font-family:var(--mono);font-size:11px;opacity:.8;margin-top:2px}
+
+.frame-bar{display:flex;align-items:center;gap:10px;margin:16px 0 0}
+.frame-bar .hint{font-size:12.5px;color:var(--muted)}
+.frame-bar button{margin-left:auto;min-height:32px;padding:4px 12px;border:1px solid var(--line-strong);border-radius:6px;background:var(--surface);color:var(--ink);font:500 12.5px/1.4 var(--sans);cursor:pointer}
+.frame-bar button:hover{background:var(--accent-soft);border-color:var(--primary);color:var(--primary)}
+iframe{display:block;width:100%;height:760px;margin-top:10px;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+iframe.tall{height:1500px}
+
+.workbench{--wb-canvas:#f6f3eb;--wb-surface:#fffcf6;--wb-ink:#222720;--wb-muted:#4e5b50;--wb-line:#cbc8ba;--wb-primary:#244c3c;--wb-pressed:#17352a;--wb-on-primary:#fff;--wb-soft:#e7efe9;margin-top:18px;border:1px solid var(--wb-line);border-radius:var(--radius);background:var(--wb-canvas);color:var(--wb-ink);padding:16px}
+.workbench[data-wb-theme="dark"]{--wb-canvas:#16211f;--wb-surface:#21312d;--wb-ink:#eaf1ed;--wb-muted:#a9bdb4;--wb-line:#3c4d47;--wb-primary:#a9d7c8;--wb-pressed:#c5e6da;--wb-on-primary:#172822;--wb-soft:#2a3a35}
+.wb-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding-bottom:12px;border-bottom:1px solid var(--wb-line)}
+.wb-nav{display:flex;gap:6px}
+.wb-nav-btn{min-height:40px;padding:6px 14px;border:1px solid var(--wb-line);border-radius:8px;background:var(--wb-surface);color:var(--wb-muted);font:600 14px/1.4 var(--sans);cursor:pointer}
+.wb-nav-btn[aria-selected="true"]{background:var(--wb-primary);color:var(--wb-on-primary);border-color:var(--wb-primary)}
+.wb-tools{margin-left:auto;display:flex;gap:8px}
+.wb-btn{min-height:40px;padding:6px 14px;border:1px solid var(--wb-line);border-radius:8px;background:var(--wb-surface);color:var(--wb-ink);font:600 14px/1.4 var(--sans);cursor:pointer}
+.wb-btn.primary{background:var(--wb-primary);color:var(--wb-on-primary);border-color:var(--wb-primary)}
+.wb-btn.primary:hover:enabled{background:var(--wb-pressed);border-color:var(--wb-pressed)}
+.wb-btn:disabled{opacity:.5;cursor:default}
+.wb-status{margin:12px 0;min-height:1.75em;font-size:14px;color:var(--wb-muted)}
+.wb-panel[hidden]{display:none}
+.wb-filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+.wb-chip{min-height:34px;padding:4px 12px;border:1px solid var(--wb-line);border-radius:99px;background:var(--wb-surface);color:var(--wb-muted);font:500 13px/1.4 var(--sans);cursor:pointer}
+.wb-chip[aria-pressed="true"]{background:var(--wb-soft);color:var(--wb-primary);border-color:var(--wb-primary);font-weight:600}
+.wb-table-wrap{overflow-x:auto;border:1px solid var(--wb-line);border-radius:10px;background:var(--wb-surface)}
+.wb-table{width:100%;border-collapse:collapse;font-size:14px;min-width:480px}
+.wb-table th,.wb-table td{text-align:left;padding:9px 12px;border-bottom:1px solid var(--wb-line)}
+.wb-table thead th{background:var(--wb-soft);font-weight:600;white-space:nowrap}
+.wb-table tbody tr:last-child th,.wb-table tbody tr:last-child td{border-bottom:0}
+.wb-table td.wb-num{font-family:var(--mono);font-size:13px;color:var(--wb-muted)}
+.wb-state{display:inline-block;padding:2px 9px;border-radius:99px;font-size:12px;font-weight:600;white-space:nowrap;border:1px solid var(--wb-line);background:var(--wb-soft);color:var(--wb-primary)}
+.wb-state.done{background:transparent;color:var(--wb-muted)}
+.wb-state.failed{background:transparent;color:#a8432f;border-color:#d9b3aa}
+.workbench[data-wb-theme="dark"] .wb-state.failed{color:#f0a796;border-color:#5d4038}
+.wb-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}
+.wb-count{font-size:13px;color:var(--wb-muted)}
+.wb-queue{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.wb-queue li{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:11px 13px;border:1px solid var(--wb-line);border-radius:10px;background:var(--wb-surface)}
+.wb-queue .q-name{font-weight:600;font-size:14px}
+.wb-queue .q-bar{grid-column:1/-1;height:6px;border-radius:99px;background:var(--wb-soft);overflow:hidden}
+.wb-queue .q-fill{display:block;height:100%;background:var(--wb-primary);transition:width .5s ease}
+.wb-queue .q-btn{min-height:34px;padding:4px 11px;border:1px solid var(--wb-line);border-radius:7px;background:var(--wb-surface);color:var(--wb-ink);font:500 13px/1.4 var(--sans);cursor:pointer}
+.wb-note{margin-top:14px;font-size:13px;color:var(--wb-muted)}
+
+.obs{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.obs li{display:flex;gap:10px;align-items:flex-start;padding:10px 13px;border:1px solid var(--line);border-radius:10px;background:var(--surface);font-size:14px}
+.obs li b{flex:none;color:var(--primary);font-family:var(--mono)}
+
+footer{margin-left:var(--rail);padding:22px 40px 40px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer div{max-width:1100px;margin:0 auto}
+
+@media (max-width:1024px){
+  :root{--rail:64px}
+  aside{padding:20px 8px}
+  .brand span,.rail-note,.rail-foot,nav .txt{display:none}
+  .brand{justify-content:center}
+  nav a{justify-content:center;padding:9px 4px}
+  main,footer{margin-left:var(--rail)}
+  main{padding:0 24px 32px}
+  footer{padding:20px 24px 32px}
+  .grid3{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:720px){
+  :root{--rail:0px}
+  aside{position:static;width:auto;border-right:0;border-bottom:1px solid var(--line);padding:14px 16px;overflow:visible}
+  .brand span,.rail-note{display:block}
+  .brand{justify-content:flex-start}
+  nav{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+  nav a{margin-bottom:0;border-left:0;border:1px solid var(--line)}
+  nav .txt{display:inline}
+  .rail-foot{display:none}
+  main,footer{margin-left:0}
+  main{padding:0 16px 28px}
+  footer{padding:18px 16px 28px}
+  h1{font-size:27px}
+  h2{font-size:21px}
+  .grid2,.grid3{grid-template-columns:minmax(0,1fr)}
+  .topbar{height:auto;padding:10px 0;flex-wrap:wrap}
+  iframe{height:620px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .wb-queue .q-fill{transition:none}
+}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#structure">跳到正文</a>
+
+<aside>
+  <div class="brand"><i aria-hidden="true"></i><span>DesignForge 规范总览</span></div>
+  <p class="rail-note">收拢插件内分散的规范文档，并内嵌课件引擎 skill 的全部源文件。</p>
+  <nav aria-label="章节导航">
+    <a href="#structure" aria-current="true"><span class="num">1</span><span class="txt">项目文件结构</span></a>
+    <a href="#design-md"><span class="num">2</span><span class="txt">DESIGN.md 规范</span></a>
+    <a href="#preview-html"><span class="num">3</span><span class="txt">样板 HTML 规范</span></a>
+    <a href="#sanitize"><span class="num">4</span><span class="txt">脱敏模板说明</span></a>
+    <a href="#skill-files"><span class="num">5</span><span class="txt">课件引擎 skill 全文</span></a>
+    <a href="#demo"><span class="num">6</span><span class="txt">可交互演示</span></a>
+  </nav>
+  <div class="rail-foot">
+    单文件离线页面<br>零外部依赖<br>双击即可打开
+  </div>
+</aside>
+
+<main>
+<article>
+
+<div class="topbar">
+  <span>docs/design/规范总览.html</span>
+  <code>6 章 · 8 份内嵌源文件 · 零外链</code>
+</div>
+
+<header class="hero">
+  <div class="eyebrow">DesignForge · 规范总览</div>
+  <h1>文件结构、DESIGN.md、样板 HTML 与脱敏模板</h1>
+  <p class="lead">把插件里分散在 <code>docs/</code>、<code>content/</code> 与 <code>.agents/skills/</code> 的规范收拢到一页，并完整内嵌课件引擎 skill 的 6 个源文件。全部内容取自仓库真实文件，未做改写。</p>
+  <div class="chips">
+    <span class="chip"><b>6</b> 个章节</span>
+    <span class="chip"><b>8</b> 份内嵌源文件</span>
+    <span class="chip"><b>40.6</b> KB skill 源码</span>
+    <span class="chip"><b>0</b> 处外部链接</span>
+  </div>
+</header>
+
+<section id="structure" aria-labelledby="structure-title">
+  <h2 id="structure-title">1 · 项目文件结构说明</h2>
+  <p>本项目是统一平台 Monorepo。<code>app/</code> 只包含前端与后端，不为 Style Explorer、Design Systems、Page Library 等业务模块创建并列应用，它们是统一前端与后端里的业务模块。数据库使用 SQLite，SQLAlchemy 2.x 负责 ORM，Alembic 负责结构迁移，API 统一使用 <code>/api/v1</code>。</p>
+
+  <h3>根目录</h3>
+  <div class="tree">yeyunby-designforge/
+├── app/
+│   ├── frontend/
+│   └── backend/
+├── content/
+│   ├── catalog/
+│   ├── design-systems/
+│   ├── visual-styles/
+│   ├── page-patterns/
+│   ├── component-patterns/
+│   └── motion/
+├── docs/
+│   ├── README.md
+│   ├── architecture/
+│   ├── design/
+│   ├── product/
+│   ├── prototypes/
+│   └── sources/
+├── localized/
+├── script/
+├── tools/
+├── .agents/skills/
+├── design-yeyunby-designforge.bat
+├── AGENTS.md
+└── manifest.json</div>
+
+  <h3>目录职责</h3>
+  <div class="grid2">
+    <div class="card">
+      <h4>内容与来源</h4>
+      <ul>
+        <li><code>content</code>：经过整理、可正式浏览和复用的设计资产。</li>
+        <li><code>docs/sources</code>：外部来源、原始采集、研究证据和许可证信息。</li>
+        <li>每项外部资源记录 URL、作者或组织、许可证、采集时间和最后核验时间。</li>
+        <li>原始英文 <code>DESIGN.md</code> 不得被中文稿覆盖。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>应用与工具</h4>
+      <ul>
+        <li><code>app/frontend</code>：页面、业务 Feature、共享组件、API Client 和样式。</li>
+        <li><code>app/backend</code>：API、业务模块、服务层、Repository、数据库和集成。</li>
+        <li><code>tools</code>：通用采集、转换、迁移和校验脚本。</li>
+        <li><code>.agents/skills</code>：Agent Skill 的规范入口。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>分层结构</h3>
+
+  <details>
+    <summary>前端 app/frontend</summary>
+    <div class="details-body">
+      <div class="tree">app/frontend/
+├── public/
+├── src/
+│   ├── app/                 # 路由、Providers、布局和应用配置
+│   ├── pages/               # 路由级页面组合
+│   ├── features/            # 业务功能模块
+│   │   ├── dashboard/
+│   │   ├── style-explorer/
+│   │   ├── design-systems/
+│   │   ├── page-library/
+│   │   ├── component-library/
+│   │   ├── motion-library/
+│   │   ├── source-center/
+│   │   ├── research-center/
+│   │   ├── ai-workspace/
+│   │   └── settings/
+│   ├── components/          # 跨业务复用 UI、导航、预览和反馈组件
+│   ├── services/            # API Client
+│   ├── stores/
+│   ├── hooks/
+│   ├── types/
+│   ├── utils/
+│   ├── styles/
+│   └── assets/
+├── tests/
+└── package.json</div>
+      <p><code>pages</code> 只负责路由组合，<code>features</code> 承载业务界面和状态，<code>components</code> 放跨业务复用组件，<code>services</code> 放 API 请求。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>后端 app/backend</summary>
+    <div class="details-body">
+      <div class="tree">app/backend/
+├── app/
+│   ├── main.py
+│   ├── core/
+│   ├── api/v1/
+│   ├── modules/
+│   │   ├── dashboard/
+│   │   ├── styles/
+│   │   ├── design_systems/
+│   │   ├── pages/
+│   │   ├── components/
+│   │   ├── motions/
+│   │   ├── sources/
+│   │   ├── research/
+│   │   ├── ai/
+│   │   └── settings/
+│   ├── database/
+│   │   ├── models/
+│   │   ├── repositories/
+│   │   └── migrations/
+│   ├── services/
+│   ├── integrations/
+│   └── schemas/
+├── data/                    # SQLite 运行时文件，不提交 Git
+├── storage/                 # 上传、截图、导出等运行时文件
+├── tests/
+└── pyproject.toml</div>
+      <p>每个业务模块按复杂度增加 router、schemas、models、repository 和 service，不为形式强行创建空文件。</p>
+    </div>
+  </details>
+
+  <details>
+    <summary>内容资源 content 与来源目录 docs/sources</summary>
+    <div class="details-body">
+      <div class="tree">content/
+├── catalog/
+├── design-systems/&lt;slug&gt;/
+│   ├── specification/
+│   ├── localized/
+│   ├── previews/
+│   ├── assets/
+│   └── metadata.json
+├── visual-styles/&lt;slug&gt;/
+├── page-patterns/&lt;category&gt;/&lt;slug&gt;/
+├── component-patterns/&lt;category&gt;/&lt;slug&gt;/
+└── motion/&lt;category&gt;/&lt;slug&gt;/
+
+docs/sources/
+├── websites/&lt;source-slug&gt;/
+├── github/&lt;owner-repo&gt;/
+└── research/&lt;research-project&gt;/</div>
+      <p>正式资源应尽可能提供 <code>metadata.json</code>，记录 id、slug、title、resource_type、status、tags、source_ids、license、created_at、updated_at 和 files。未知信息标记 <code>unknown</code>，不得猜测。正式资源通过稳定 <code>source_id</code> 关联来源。</p>
+    </div>
+  </details>
+
+  <h3>文件归属</h3>
+  <div class="table-wrap">
+    <table>
+      <caption>每类内容落到哪个目录</caption>
+      <thead><tr><th scope="col">内容</th><th scope="col">归属</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">React 页面与组件</th><td><code>app/frontend</code></td></tr>
+        <tr><th scope="row">FastAPI 路由与业务逻辑</th><td><code>app/backend</code></td></tr>
+        <tr><th scope="row">SQLite 数据库</th><td><code>app/backend/data</code>，运行时生成</td></tr>
+        <tr><th scope="row">上传与生成文件</th><td><code>app/backend/storage</code>，运行时生成</td></tr>
+        <tr><th scope="row">正式设计资产</th><td><code>content</code></td></tr>
+        <tr><th scope="row">外部原始资料与研究证据</th><td><code>docs/sources</code></td></tr>
+        <tr><th scope="row">Agent Skill</th><td><code>.agents/skills</code></td></tr>
+        <tr><th scope="row">通用脚本</th><td><code>tools</code></td></tr>
+        <tr><th scope="row">PRD、架构和开发文档</th><td><code>docs</code></td></tr>
+        <tr><th scope="row">测试</th><td>对应工程 <code>tests</code> 或根 <code>tests</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>Skills 与工具</h3>
+  <ul>
+    <li>Agent Skills 以 <code>.agents/skills/&lt;skill-name&gt;/SKILL.md</code> 为规范入口。</li>
+    <li>Skill 模板、示例和静态资源放在其自身 <code>assets/</code> 或 <code>references/</code>。</li>
+    <li><code>tools/</code> 放通用采集、迁移、转换、校验和维护脚本。</li>
+    <li>本地化与样张维护脚本位于 <code>.agents/skills/designforge-authoring/scripts/</code>，<code>script/</code> 存放 ToolOrbit 兼容入口。</li>
+  </ul>
+
+  <div class="callout warn">
+    <p><strong>迁移约束：</strong>先复制并校验，再切换读取路径，最后才考虑删除旧路径。英文原件不得被译文覆盖。迁移记录 old_path、new_path 和 blob SHA 或内容哈希。验收文件数量、哈希、HTML 相对链接、脚本引用和 ToolOrbit Manifest。<code>docs/prototypes/</code> 下的旧版原型和插件入口在替代功能验收前继续保留。</p>
+  </div>
+</section>
+
+<section id="design-md" aria-labelledby="design-md-title">
+  <h2 id="design-md-title">2 · DESIGN.md 编写规范</h2>
+  <p><code>DESIGN.md</code> 是全站页面共用的设计依据，<code>preview.html</code> 展示这些规则组合后的视觉和操作效果。两者应来自同一版本。</p>
+
+  <h3>写法规则</h3>
+  <div class="grid2">
+    <div class="card num-card"><span class="n">1</span><div><h4>写能落地的指令</h4><p>用一段话交代整体风格、可观察特征和用途。规则写成可执行指令，例如「主要按钮使用 <code>{colors.primary}</code>」，避免只写「有科技感」。</p></div></div>
+    <div class="card num-card"><span class="n">2</span><div><h4>记录词元与规格</h4><p>按项目需要记录颜色、字体、排版、间距、网格、圆角和层次。颜色写词元、色值和用途；字体写字号、字重、行高、字距及替代字体。组件引用同一组基础词元。</p></div></div>
+    <div class="card num-card"><span class="n">3</span><div><h4>写清状态与断点</h4><p>对相关组件记录结构、尺寸、默认和交互状态，区分悬停、按下、选中、焦点和禁用。响应式以具体断点和布局变化描述。已确认的动效记录触发时机、属性、时长、缓动和减少动态效果时的行为。</p></div></div>
+    <div class="card num-card"><span class="n">4</span><div><h4>标注出处与缺口</h4><p>标注规则出处和已知缺口。未记录的颜色、状态或断点可以作为明确标注的演示设置。把示例产品文案、价格和账户数据标为演示。</p></div></div>
+  </div>
+
+  <h3>中文稿校订规则</h3>
+  <ul>
+    <li>已有英文原件时，将中文独立交付为 <code>DESIGN.zh.md</code>，翻译标题、用途、状态说明和自然语言，保持英文原件可查。中文正文中的词元引用留在原有用途旁。</li>
+    <li>原样保留 CSS 属性、关键字、完整函数和声明、选择器、伪类、媒体条件、字体名及字体栈。按上下文判断表达，例如 CSS 值 <code>transparent</code> 保留，描述视觉效果时可写「透明背景」。</li>
+    <li>同样保留色值、数值、正负号、单位、范围、词元引用、链接目标及代码和配置。未加反引号的技术字面量也受保护。</li>
+    <li>批量处理时先锁定字面量，再按原文段落或表格行比较译前与译后。保持代码块、内联代码和 YAML 原值。</li>
+    <li>遇到缺项、错位、乱码、重复或无法核实的译文，保留对应原文并在文档说明。重点人工检查字体名、属性和值的组合，以及组件与词元的对应关系。</li>
+  </ul>
+
+  <h3>原创样板：纸页设计规范</h3>
+  <p>以下为 <code>.agents/skills/designforge-authoring/assets/DESIGN.md</code> 的完整内容，词元表按原值渲染出色块，便于和第 3 章的样张对照。暖白背景配深绿主操作，标题用衬线体，正文和控件用无衬线体，适用于文档与知识库。</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption>基础词元 · 颜色</caption>
+      <thead><tr><th scope="col">词元</th><th scope="col">值</th><th scope="col">用途</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><span class="token">{colors.canvas}</span></th><td><span class="swatch" style="background:#f6f3eb"></span><code>#f6f3eb</code></td><td>页面背景</td></tr>
+        <tr><th scope="row"><span class="token">{colors.surface}</span></th><td><span class="swatch" style="background:#fffcf6"></span><code>#fffcf6</code></td><td>卡片与次按钮背景</td></tr>
+        <tr><th scope="row"><span class="token">{colors.ink}</span></th><td><span class="swatch" style="background:#222720"></span><code>#222720</code></td><td>标题和正文</td></tr>
+        <tr><th scope="row"><span class="token">{colors.muted}</span></th><td><span class="swatch" style="background:#4e5b50"></span><code>#4e5b50</code></td><td>辅助说明</td></tr>
+        <tr><th scope="row"><span class="token">{colors.primary}</span></th><td><span class="swatch" style="background:#244c3c"></span><code>#244c3c</code></td><td>主按钮和焦点轮廓</td></tr>
+        <tr><th scope="row"><span class="token">{colors.pressed}</span></th><td><span class="swatch" style="background:#17352a"></span><code>#17352a</code></td><td>主按钮悬停和按下</td></tr>
+        <tr><th scope="row"><span class="token">{colors.border}</span></th><td><span class="swatch" style="background:#cbc8ba"></span><code>#cbc8ba</code></td><td>表格分隔线和卡片边框</td></tr>
+        <tr><th scope="row"><span class="token">{colors.on-primary}</span></th><td><span class="swatch" style="background:#ffffff"></span><code>#ffffff</code></td><td>主按钮文字</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>基础词元 · 间距与圆角</caption>
+      <thead><tr><th scope="col">词元</th><th scope="col">值</th><th scope="col">用途</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><span class="token">{spacing.section}</span></th><td><code>48px</code></td><td>桌面章节间距</td></tr>
+        <tr><th scope="row"><span class="token">{rounded.card}</span></th><td><code>12px</code></td><td>试样卡片圆角</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <caption>排版规格</caption>
+      <thead><tr><th scope="col">样式</th><th scope="col">font-family</th><th scope="col">font-size</th><th scope="col">font-weight</th><th scope="col">line-height</th><th scope="col">letter-spacing</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">首屏标题</th><td><code>Georgia, "Songti SC", SimSun, serif</code></td><td><code>56px</code></td><td><code>700</code></td><td><code>1.15</code></td><td><code>0</code></td></tr>
+        <tr><th scope="row">正文</th><td><code>system-ui, "Microsoft YaHei", sans-serif</code></td><td><code>16px</code></td><td><code>400</code></td><td><code>1.65</code></td><td><code>0</code></td></tr>
+        <tr><th scope="row">按钮</th><td><code>system-ui, "Microsoft YaHei", sans-serif</code></td><td><code>16px</code></td><td><code>600</code></td><td><code>1.65</code></td><td><code>0</code></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h4>组件和布局</h4>
+  <ul>
+    <li>主按钮最小高度 <code>44px</code>。使用 <code>{colors.primary}</code> 和 <code>{colors.on-primary}</code>，悬停及按下改用 <code>{colors.pressed}</code>。键盘焦点 <code>:focus-visible</code> 使用 <code>2px</code> 实线轮廓，<code>outline-offset: 3px</code>。禁用时降低文字和背景对比，并使用原生 <code>disabled</code>。</li>
+    <li>卡片使用 <code>{colors.surface}</code>、<code>1px</code> 边框及 <code>{rounded.card}</code>，内容内边距 <code>20px</code>。组件状态试样在宽屏双列展示。</li>
+    <li>在 <code>@media (max-width: 767px)</code> 下，试样改为单列，首屏标题缩至 <code>36px</code>，章节间距减至 <code>32px</code>。本样张切换状态时直接更新，无过渡动画。</li>
+  </ul>
+
+  <h4>组合场景</h4>
+  <p>文档列表展示标题、状态和操作的阅读顺序。使用「标记为已读」切换当前示例的状态，反馈由 <code>role="status"</code> 朗读。文档标题和内容均为本地演示数据。</p>
+
+  <div class="callout">
+    <p><strong>关于平台自身的 DESIGN.md：</strong><code>docs/design/DESIGN.md</code> 定义的是 DesignForge 产品界面的深色工作区（背景 <code>#0b1220</code>、侧栏 <code>#0a111e</code>、主表面 <code>#0f1a2a</code> 与 <code>#19273b</code>、主强调 <code>#8bdcc3</code>、正文 <code>#e8edf5</code>；侧栏基线 248px、顶栏 66px、主内容约 1180px、桌面内边距 42px、4px 间距基准、卡片圆角 12–14px）。本页刻意采用上面这套纸页浅色样板，以便读者在同一页里对照「规范—样张—演示」三处一致的浅色表现。</p>
+  </div>
+</section>
+
+<section id="preview-html" aria-labelledby="preview-html-title">
+  <h2 id="preview-html-title">3 · 样板 HTML 规范</h2>
+  <p>HTML 预览要让读者看见同一套设计规范在页面里的实际表现：先用首屏建立整体风格，再把颜色、排版、组件和布局拆开对照，最后用一两个场景说明它们如何组合。</p>
+
+  <h3>编写要求</h3>
+  <div class="table-wrap">
+    <table>
+      <caption>七类检查对象与合格条件</caption>
+      <thead><tr><th scope="col">检查对象</th><th scope="col">合格条件</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">名称与来源</th><td>侧栏、详情和首屏使用同一风格名。来源与导航可辨认品牌。系统说明对照对应归档，常规和深色差异分别核对。</td></tr>
+        <tr><th scope="row">章节与栏眉</th><td>同页术语一致，编号对应原章节，导航跳转到唯一目标。</td></tr>
+        <tr><th scope="row">表格</th><td>逐格对应原文。响应式表头使用「设备、宽度、布局变化」。每行说明列数、导航或内容变化，按原样保留 <code>&lt; 480px</code>、<code>~36px</code> 等值。</td></tr>
+        <tr><th scope="row">卡片</th><td>短标题说明视觉处理，一句话说明用途，列出对应参数。层次卡依次为平面区块、细边框容器、轻投影卡片、浮层，原始投影表达式逐卡核对。</td></tr>
+        <tr><th scope="row">示例</th><td>页脚、标题、字段、数据、状态和操作对应平台类型。同一场景共用业务对象与术语。标注模拟价格、账号和状态，保留品牌代表场景。</td></tr>
+        <tr><th scope="row">控件</th><td>静态试样标明用途。活跃按钮有可验证反馈，同页链接有目标。用键盘验证操作及焦点。</td></tr>
+        <tr><th scope="row">离线与窄屏</th><td>在 1440px 和 375px 检查标题换行、卡片重排及表格容器滚动。断网后核心文字仍可阅读，记录字体回退和素材缺失。</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>从规范到页面</h3>
+  <div class="grid2">
+    <div class="card num-card"><span class="n">1</span><div><h4>先确定对应文件</h4><p>预览与 <code>DESIGN.md</code> 应来自同一版本。预览本地版本时就用本地色值，官网版本仅作参考。</p></div></div>
+    <div class="card num-card"><span class="n">2</span><div><h4>词元映射成 CSS 变量</h4><p>页面底色、正文、主要操作、操作文字、边框和卡片表面各有独立变量。遇到 YAML 无法解析或缺少结构化参数，回到正文查有出处的值。补用演示值时在样张中标明。</p></div></div>
+    <div class="card num-card"><span class="n">3</span><div><h4>用可看见的试样说明规则</h4><p>颜色要有色块、名称、值和用途。字体要用真正的文字排出层级，并标字号、字重、行高、字距。间距用同一比例的长度条，圆角用形状，层次用平面、细边框和抬高表面的对照。</p></div></div>
+    <div class="card num-card"><span class="n">4</span><div><h4>复用同一套样式展示状态</h4><p>按钮、链接、徽标、卡片和输入框使用同一组变量，并排展示默认、按下、禁用和聚焦。真实交互使用原生控件，点击后的变化要能看见、能用键盘触发。</p></div></div>
+    <div class="card num-card"><span class="n">5</span><div><h4>用场景检验组合</h4><p>选择能体现品牌特征的产品区块，再加有代表性的组合组件。用明确的演示数据，避免把虚构套餐和价格读成产品事实。</p></div></div>
+    <div class="card num-card"><span class="n">6</span><div><h4>明暗和响应式都实测</h4><p>明暗变体优先共用组件结构，分别定义背景、文字、边框和操作色。缺少正式暗色词元时标注「衍生深色样张」。在 375px 检查排版、控件和表格，允许表格容器独立滚动。</p></div></div>
+  </div>
+
+  <h3>原创离线 HTML 骨架</h3>
+  <p>使用本机字体，无外部依赖。所有词元和业务内容均为演示，接入品牌时逐项改为该版本的真实值。</p>
+  <div class="code-block" data-file="skeleton"></div>
+
+  <h3>样板样张</h3>
+  <p>下方区域直接内嵌 <code>assets/preview.html</code> 的源码并渲染，不引用任何外部文件。样张内容取自本仓库自有资产，因此不加沙箱，以便样张内的「规范原文」链接能正常指向当前目录的 <code>docs/design/DESIGN.md</code>。</p>
+  <div class="frame-bar">
+    <span class="hint">内嵌源码渲染 · 可在框内滚动、点击按钮、切换键盘焦点</span>
+    <button type="button" id="frameToggle">展开全页</button>
+  </div>
+  <iframe id="previewFrame" title="纸页设计规范样张"></iframe>
+  <div class="code-block" data-file="preview"></div>
+
+  <h3>交付前验收</h3>
+  <ul>
+    <li>对照 Markdown、页面和下载文件，核对颜色、字体名、CSS 属性、状态、断点、词元、原始代码和链接目标。批量归档时校验英文原件哈希。</li>
+    <li>在桌面和 <code>375px</code> 宽度检查标题、章节导航、试样和表格。验证键盘焦点及演示操作。</li>
+    <li>声明支持离线时断网打开，检查字体回退和资源加载。</li>
+    <li>明确验证范围，区分全量自动检查、逐句校订和浏览器实测。</li>
+  </ul>
+  <div class="callout">
+    <p><strong>验收例子：</strong>在桌面与 375px 手机宽度打不开网络时，页面仍应可读，栅格从双列变单列；切换深色样张后，底色、文字、卡片、按钮和色块一起变化，色块旁同步显示色值；用键盘打开「归档资料」，焦点进入弹窗，按 Esc 取消后焦点回到原按钮；换用品牌数据后，抽查一个色块、一个字体层级、一个组件状态和一个场景，每个都应能追溯到规范中的词元、正文规则或明确标注的演示值。</p>
+  </div>
+</section>
+
+<section id="sanitize" aria-labelledby="sanitize-title">
+  <h2 id="sanitize-title">4 · 脱敏模板说明</h2>
+  <p>真实项目模板把任意真实业务 WebUI 完整抽取为可归档到 <code>content/page-patterns/real-projects/</code> 的单文件离线 HTML，同时作为后续风格迁移与交互流程演示的标准底座。</p>
+  <div class="callout warn">
+    <p><strong>核心原则：</strong>真实源码 1:1 编译内联，严禁手写简化版骨架冒充真实项目。</p>
+  </div>
+
+  <h3>交付物六项硬指标</h3>
+  <div class="grid3">
+    <div class="card num-card"><span class="n">1</span><div><h4>1:1 真实前端还原</h4><p>直接提取源项目真实 DOM 结构、全部 CSS 层（保持原有加载顺序）与真实前端 JS 模块，保留所有真实页面、侧边栏、表单控件、表格、抽屉、弹窗与主题切换。</p></div></div>
+    <div class="card num-card"><span class="n">2</span><div><h4>100% 脱敏与离线自包含</h4><p>0 敏感词、0 真实内部站点与账号人名、0 局域网 UNC 路径与本机私有路径、0 外部 CDN 链接。封面与缩略图使用离线内联 <code>data:image/svg+xml</code> 或本地 Canvas 生成，断网双击即可完整运行。</p></div></div>
+    <div class="card num-card"><span class="n">3</span><div><h4>全页真实感虚拟数据</h4><p>在真实前端脚本加载前注入 <code>window.fetch</code> 及必要的 <code>EventSource</code> 拦截器，覆盖全部 <code>/api/*</code> 接口。每个页面首屏与交互态都有逼真的领域化演示数据，杜绝空白表格或空态死页。</p></div></div>
+    <div class="card num-card"><span class="n">4</span><div><h4>悬浮多剧本课件引擎</h4><p>右下角提供不侵占原界面布局的悬浮状态胶囊与向上展开的多剧本抽屉。每页 2–3 套剧本，支持本页连播、单剧本循环、跨页巡演三种模式，配虚拟鼠标指针、步骤解说气泡与点击涟漪。</p></div></div>
+    <div class="card num-card"><span class="n">5</span><div><h4>风格迁移标准插槽</h4><p>在基础样式 <code>#real-project-base-styles</code> 之后紧跟 <code>#designforge-style-transfer-slot</code>，应用任意设计系统时只需向该插槽注入变量覆盖或主题样式，不破坏原业务 DOM 与 JS。</p></div></div>
+    <div class="card num-card"><span class="n">6</span><div><h4>热更新预览与自动验收</h4><p>用 <code>live_preview_server.py</code> 拉起无侵入热更新预览服务，文件保存后 700ms 内浏览器自动刷新；用 <code>sanitize_audit.py</code> 通过零泄露与离线自包含审计。</p></div></div>
+  </div>
+
+  <h3>标准工作流</h3>
+  <ol>
+    <li><strong>前端资产盘点与映射设计。</strong>梳理源项目技术栈，列出全部页面与子标签清单、CSS 加载顺序、JS 模块顺序和所有 <code>/api/*</code> 契约。设计一套领域化、中性且专业的脱敏替换词表。抽取脚本保存在临时工作区，禁止把引用私有源码路径的构建脚本提交到公开仓库。</li>
+    <li><strong>编译内联与样式插槽注入。</strong>编译源 HTML，剥离外部 <code>/static/</code> 或 CDN 标签。按运行顺序合并全部真实 CSS 到 <code>#real-project-base-styles</code>，紧跟插槽样式。再按顺序合并「Mock 拦截器 + 真实前端 JS + 课件引擎挂载代码」到 <code>&lt;/body&gt;</code> 前。</li>
+    <li><strong>全页 Mock 数据与占位视觉补齐。</strong>核对真实 JS 读取的每个响应字段名，避免字段名偏差导致渲染空白。为卡片、列表、详情页生成高对比、构图干净的内联 SVG 海报或缩略图网格，避开真实 UI 叠加在卡片四角或底部的文字徽章区域。</li>
+    <li><strong>接入悬浮多剧本课件引擎。</strong>传入 <code>getActivePageKey()</code>、<code>pageLabels</code>、<code>pageNavOrder</code>、<code>scenarios</code> 以及可选的 <code>onInit()</code> 首屏预热钩子。需要先扫描才有数据的页面，在剧本步骤中模拟「清空并展示扫描中过渡态 → 触发真实扫描按钮 → 勾选结果行」的闭环。</li>
+    <li><strong>热更新预览、脱敏审计与实测验收。</strong>启动预览服务，运行审计脚本，按逐页验收清单在浏览器完成 0 报错、样式完整、自动演示流畅与人工接管验收，并登记到 <code>content/catalog/page-patterns.json</code> 与目录页。</li>
+  </ol>
+
+  <h3>按前端技术栈选择抽取策略</h3>
+  <div class="grid3">
+    <div class="card">
+      <h4>A · 原生 HTML + CSS + JS</h4>
+      <p>FastAPI 或 Flask 静态页。若后端包含模板渲染或运行时壳层，先执行同等编译得到最终 HTML 骨架。</p>
+      <ul>
+        <li>按页面实际 <code>&lt;link&gt;</code> 与 <code>&lt;script&gt;</code> 声明顺序读取全部本地 CSS 与 JS，脱敏后内联。</li>
+        <li>剥离指向 <code>/static/*</code>、favicon 或外部字体的标签。</li>
+        <li><strong>Mock 顺序铁律：</strong>Mock 脚本必须排在所有真实业务 JS 之前执行。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>B · React / Vue + Vite SPA</h4>
+      <p>优先使用 <code>npm run build</code> 产出的 <code>dist/index.html</code> 与 <code>dist/assets/*.css</code>、<code>*.js</code> 内联打包。</p>
+      <ul>
+        <li>在 <code>&lt;head&gt;</code> 顶部通过经典 <code>&lt;script&gt;</code> 率先挂载 <code>window.fetch</code> 拦截器，确保 ES Module 顶层请求也能被拦截。</li>
+        <li>使用 <code>BrowserRouter</code> 时，离线双击 <code>file://</code> 打开需回退为 <code>HashRouter</code> 或补齐 <code>history.pushState</code> 垫片，防止 <code>SecurityError</code>。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>C · 服务端流式接口</h4>
+      <p>SSE、WebSocket 或轮询任务。</p>
+      <ul>
+        <li>对日志流或任务进度接口，提供轻量 <code>EventSource</code> 或轮询 Mock。</li>
+        <li>按步骤推送带时间戳的结构化日志与百分比进度，使任务面板呈现真实动态感。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>内联样式结构与风格迁移插槽</h3>
+  <p>每个真实项目模板的 <code>&lt;head&gt;</code> 末尾必须保持双 <code>&lt;style&gt;</code> 结构。风格迁移时不改业务 DOM 结构与交互 JS，仅向插槽注入目标设计系统的色彩词元、字体栈、圆角、边框、表面层级与组件微调样式。源项目支持深浅双主题时，迁移样式应同步声明对应主题选择器。</p>
+  <div class="code-block" data-file="slot"></div>
+
+  <h3>离线视觉占位与图文防重叠</h3>
+  <ul>
+    <li><strong>零外部图片：</strong>禁止引用任何 <code>http://</code> 或 <code>https://</code> 图片地址与本地磁盘绝对路径；全部封面、海报、头像、缩略图网格均通过 <code>data:image/svg+xml</code> 编码函数按条目 ID 确定性生成。</li>
+    <li><strong>放行 <code>data:</code> 协议：</strong>若源项目前端 JS 会把图片地址包装为 <code>/api/proxy/image?url=...</code>，需补充判断，当 <code>url.startsWith('data:')</code> 时直接使用原值。</li>
+    <li><strong>避让文字叠加区：</strong>SVG 占位图内部不要在底部或四角绘制大字号文字，装饰几何图形集中在中部与上半区，防止与 DOM 文字重叠重影。</li>
+    <li><strong>紧凑标签防换行：</strong>对徽章、状态胶囊显式声明 <code>white-space: nowrap; flex-shrink: 0;</code>，防止窄列表下文字竖排折行。</li>
+  </ul>
+
+  <h3>课件剧本编写规范</h3>
+  <ul>
+    <li><strong>单步时长：</strong>默认 <code>stepIntervalMs: 3100</code>，鼠标滑行 680ms 加点击涟漪 520ms 加停留观察约 1900ms，节奏从容不眩晕。</li>
+    <li><strong>步骤解说气泡：</strong>控制在 10–22 个汉字，直接说明当前操作意图。</li>
+    <li><strong>流程型页面：</strong>在步骤的 <code>act(el)</code> 回调中先展示短暂的「正在扫描…」加载过渡态，再触发真实按钮点击，完整还原「发起扫描 → 进度推进 → 列表出结果 → 勾选处理」的视觉闭环。</li>
+    <li><strong>首屏预热：</strong>通过 <code>onInit()</code> 在页面首次打开后自动点选首项卡片或触发首轮预览，保证用户刚打开页面时每个区域都处于饱满状态。</li>
+  </ul>
+
+  <h3>零泄露脱敏边界</h3>
+  <p>任何进入公开目录的文件必须同时满足三条边界。</p>
+  <div class="grid3">
+    <div class="card">
+      <h4>业务内容脱敏</h4>
+      <p>替换真实站点域名、私有项目代号、真实人物与账号名、真实文件路径与敏感业务词汇为中性专业领域词汇。脱敏替换词表与引用私有源码路径的抽取脚本仅保存在本地临时工作目录，绝不提交进公开仓库。</p>
+    </div>
+    <div class="card">
+      <h4>路径与凭据零泄露</h4>
+      <p>禁止出现真实局域网 UNC 路径、本机用户目录、个人盘符真实目录路径、Cookie、Bearer Token、API Key。示例路径统一使用明显虚拟的占位路径，如 <code>D:\MediaVault\Library</code>。</p>
+    </div>
+    <div class="card">
+      <h4>离线零外链</h4>
+      <p>禁止出现外部 <code>&lt;script src&gt;</code>、<code>&lt;link href&gt;</code>、<code>&lt;img src&gt;</code>、<code>@import url()</code> 与 Google Fonts CDN。Mock 数据中展示「来源链接」时使用 <code>https://example.invalid/...</code> 或纯文本占位。</p>
+    </div>
+  </div>
+
+  <h3>自动化审计</h3>
+  <p>每次生成或修改模板后先执行审计脚本，通过标准为四项计数全为 0 且三个必需钩子全部检出。</p>
+  <div class="tree">python .agents/skills/designforge-real-template/scripts/sanitize_audit.py ^
+  content/page-patterns/real-projects/&lt;template&gt;.html ^
+  --blocklist-file &lt;本地脱敏词表.txt&gt;
+
+external_urls    : 0 处真实外部资源加载
+private_paths    : 0 处 UNC 或真实本机用户路径
+blocklist_hits   : 0 处敏感词命中
+required_hooks   : id="real-project-base-styles"
+                   id="designforge-style-transfer-slot"
+                   课件引擎挂载点</div>
+
+  <h3>浏览器实测 10 项验收清单</h3>
+  <p>通过预览服务启动，在桌面标准尺寸 <code>1440×900</code> 与较窄桌面尺寸 <code>1024×768</code> 下核对。</p>
+  <ol>
+    <li><strong>控制台 0 报错：</strong>全站逐页切换一遍，无 <code>Uncaught Error</code>、无 <code>Failed to fetch</code>、无 404 资源请求。</li>
+    <li><strong>首屏饱满无空白：</strong>首页、列表页、详情页、表格页首屏均有逼真虚拟数据。</li>
+    <li><strong>图文清晰无重影：</strong>封面海报、缩略图、状态徽章无文字重叠、无图标错位、无徽章折行。</li>
+    <li><strong>交互真实可用：</strong>搜索过滤、多选与区间勾选、卡片与表格视图切换、抽屉与弹窗开关、主题切换均真实响应。</li>
+    <li><strong>流程型页面自动闭环：</strong>需要扫描或校验的页面能完整演示「点击扫描 → 加载过渡 → 表格渲染 → 勾选操作」。</li>
+    <li><strong>悬浮胶囊不遮挡主操作：</strong>右下角胶囊清晰可读，点击可向上展开本页全部剧本，不破坏原页面布局。</li>
+    <li><strong>三种播放模式有效：</strong>本页连播、单剧本循环、跨页巡演均可正确流转。</li>
+    <li><strong>人工操作立即让位：</strong>用户点击页面任意元素或按键时，虚拟鼠标立刻隐藏并暂停演示，静置 7 秒后自动恢复。</li>
+    <li><strong>热更新生效：</strong>修改保存 HTML 后，已打开的预览页在 1 秒内自动刷新且不保留旧缓存。</li>
+    <li><strong>目录登记一致：</strong>目录 JSON 与目录页 HTML 已同步登记该模板。</li>
+  </ol>
+
+  <h3>常见避坑记录</h3>
+  <ul>
+    <li><strong>Windows Markdown 链接与图片路径：</strong>文档与回复中的 <code>file:///</code> 链接和图片路径一律使用正斜杠 <code>/</code>，禁止使用反斜杠，避免被转义为 <code>%5C</code> 导致加载失败。</li>
+    <li><strong>PowerShell 内联 Python 转义：</strong>执行单行脚本时使用单引号包裹代码，避免 <code>$</code> 变量被提前展开；复杂构建逻辑一律写为独立 <code>.py</code> 文件。</li>
+    <li><strong>异步 Tab 自动加载：</strong>若源项目某个子页依赖导航点击回调才拉取数据，可通过监听页面激活状态兜底触发首轮数据加载。</li>
+  </ul>
+</section>
+
+<section id="skill-files" aria-labelledby="skill-files-title">
+  <h2 id="skill-files-title">5 · 课件引擎 skill 全文</h2>
+  <p>以下为 <code>.agents/skills/designforge-real-template/</code> 的全部 6 个文件，原样内嵌，可逐份切换、复制和核对。合计 <code>41621</code> 字节。</p>
+
+  <div class="table-wrap">
+    <table>
+      <caption>文件清单</caption>
+      <thead><tr><th scope="col">文件</th><th scope="col">行数</th><th scope="col">大小</th><th scope="col">用途</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>SKILL.md</code></th><td>68</td><td>6,607 B</td><td>技能入口：六项硬指标、五阶段工作流与资源索引</td></tr>
+        <tr><th scope="row"><code>assets/courseware-engine.js</code></th><td>428</td><td>17,188 B</td><td>可复用悬浮多剧本课件引擎</td></tr>
+        <tr><th scope="row"><code>references/extraction-playbook.md</code></th><td>50</td><td>4,421 B</td><td>技术栈抽取手册与插槽规范</td></tr>
+        <tr><th scope="row"><code>references/sanitization-and-qa.md</code></th><td>52</td><td>4,066 B</td><td>脱敏边界与逐页验收清单</td></tr>
+        <tr><th scope="row"><code>scripts/live_preview_server.py</code></th><td>123</td><td>4,192 B</td><td>无侵入热更新预览服务</td></tr>
+        <tr><th scope="row"><code>scripts/sanitize_audit.py</code></th><td>140</td><td>5,147 B</td><td>自动化脱敏与离线审计脚本</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>mount 配置项</h3>
+  <p>引擎通过 <code>window.DesignForgeCourseware.mount(config)</code> 挂载，返回 <code>playNextStep</code>、<code>renderDockAndPopover</code> 与 <code>destroy</code>；也可直接调用 <code>window.DesignForgeCourseware.destroy()</code>。</p>
+  <div class="table-wrap">
+    <table>
+      <caption>config 字段与默认值</caption>
+      <thead><tr><th scope="col">字段</th><th scope="col">默认值</th><th scope="col">作用</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><code>getActivePageKey</code></th><td><code>() =&gt; document.body.dataset.page || 'home'</code></td><td>返回当前页面键，引擎据此取剧本</td></tr>
+        <tr><th scope="row"><code>pageLabels</code></th><td><code>{}</code></td><td>页面键到显示名的映射，用于抽屉标题与巡演提示</td></tr>
+        <tr><th scope="row"><code>pageNavOrder</code></th><td><code>[]</code></td><td>跨页巡演顺序，每项为 <code>{ key, sel }</code></td></tr>
+        <tr><th scope="row"><code>scenarios</code></th><td><code>{}</code></td><td>页面键到剧本数组的映射</td></tr>
+        <tr><th scope="row"><code>navSelector</code></th><td><code>'.nav'</code></td><td>监听导航点击的选择器，传 <code>null</code> 则不监听</td></tr>
+        <tr><th scope="row"><code>stepIntervalMs</code></th><td><code>3100</code></td><td>每步间隔，鼠标滑行 680ms 加涟漪 520ms 加停留</td></tr>
+        <tr><th scope="row"><code>idleResumeMs</code></th><td><code>7000</code></td><td>人工操作后静置多久自动恢复</td></tr>
+        <tr><th scope="row"><code>defaultMode</code></th><td><code>'page-all'</code></td><td>初始播放模式</td></tr>
+        <tr><th scope="row"><code>onInit</code></th><td><code>null</code></td><td>首屏预热钩子，首次挂载后约 450ms 执行</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>每个剧本为 <code>{ name, steps }</code>，每步为 <code>{ sel, tip, act }</code>：<code>sel</code> 可以是选择器、元素或返回元素的函数；<code>act</code> 省略时执行 <code>el.click()</code>。</p>
+
+  <h3>三种播放模式与人工接管</h3>
+  <div class="grid2">
+    <div class="card">
+      <h4>播放模式</h4>
+      <ul>
+        <li><strong>本页连播 <code>page-all</code>：</strong>播完当前剧本后切到本页下一个剧本。</li>
+        <li><strong>单剧本循环 <code>single</code>：</strong>始终重复当前剧本。</li>
+        <li><strong>跨页巡演 <code>tour</code>：</strong>播完本页全部剧本后点击 <code>pageNavOrder</code> 的下一个导航项。</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h4>人工接管</h4>
+      <ul>
+        <li>在 <code>window</code> 上以捕获阶段监听 <code>pointerdown</code> 与 <code>keydown</code>。</li>
+        <li>仅当 <code>e.isTrusted</code> 为真且目标不在胶囊内时触发，因此引擎自身的合成点击不会打断自己。</li>
+        <li>触发后立即隐藏虚拟鼠标、关闭抽屉并暂停，胶囊显示「手动操作中」，静置 <code>idleResumeMs</code> 后自动恢复。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3>源文件</h3>
+  <div class="tabs" id="fileTabs" role="tablist" aria-label="skill 源文件"></div>
+  <div class="code-block" id="fileViewer"></div>
+</section>
+
+<section id="demo" aria-labelledby="demo-title">
+  <h2 id="demo-title">6 · 可交互演示</h2>
+  <p>下面这个迷你工作台真实挂载了第 5 章的课件引擎，不是示意图。页面首次滚动到此处时引擎才会启动，避免你在阅读其他章节时被虚拟鼠标打扰。</p>
+
+  <ul class="obs">
+    <li><b>01</b><span>右下角出现悬浮胶囊，显示当前剧本序号与名称；点击胶囊可向上展开本页全部剧本。</span></li>
+    <li><b>02</b><span>虚拟鼠标平滑滑向目标元素，停顿后出现点击涟漪与按钮脉冲，气泡显示当前步骤意图。</span></li>
+    <li><b>03</b><span>展开抽屉后可切换本页连播、单剧本循环、跨页巡演；巡演会点击顶部导航进入另一页。</span></li>
+    <li><b>04</b><span>你在页面任意位置点击或按键，虚拟鼠标立即隐藏并暂停，胶囊变为「手动操作中」，静置 7 秒后自动恢复。</span></li>
+  </ul>
+
+  <div class="workbench" id="workbench" data-wb-theme="light">
+    <div class="wb-head">
+      <div class="wb-nav" role="tablist" aria-label="演示页面">
+        <button type="button" class="wb-nav-btn" data-page="library" role="tab" aria-selected="true">资料库</button>
+        <button type="button" class="wb-nav-btn" data-page="queue" role="tab" aria-selected="false">处理队列</button>
+      </div>
+      <div class="wb-tools">
+        <button type="button" class="wb-btn primary" id="wb-scan">扫描目录</button>
+        <button type="button" class="wb-btn" id="wb-theme">切换底色</button>
+      </div>
+    </div>
+
+    <p class="wb-status" id="wb-status" role="status">尚未扫描。点击「扫描目录」载入演示资料。</p>
+
+    <div class="wb-panel" data-panel="library">
+      <div class="wb-filters">
+        <button type="button" class="wb-chip" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" class="wb-chip" data-filter="todo" aria-pressed="false">待处理</button>
+        <button type="button" class="wb-chip" data-filter="done" aria-pressed="false">已完成</button>
+      </div>
+      <div class="wb-table-wrap">
+        <table class="wb-table">
+          <thead><tr><th scope="col">选择</th><th scope="col">资料</th><th scope="col">大小</th><th scope="col">状态</th></tr></thead>
+          <tbody id="wb-tbody"></tbody>
+        </table>
+      </div>
+      <div class="wb-actions">
+        <button type="button" class="wb-btn primary" id="wb-archive" disabled>批量归档</button>
+        <span class="wb-count" id="wb-count">未选择条目</span>
+      </div>
+    </div>
+
+    <div class="wb-panel" data-panel="queue" hidden>
+      <ul class="wb-queue" id="wb-queue"></ul>
+      <div class="wb-actions">
+        <button type="button" class="wb-btn" id="wb-retry">重试失败项</button>
+        <button type="button" class="wb-btn" id="wb-clear">清空已完成</button>
+      </div>
+    </div>
+
+    <p class="wb-note">演示数据为本地虚构内容，仅用于展示引擎行为。</p>
+  </div>
+</section>
+
+</article>
+</main>
+
+<footer>
+  <div>
+    本页由仓库内真实文件汇编生成，内容以源文件为准。样板样张以内嵌源码方式渲染，不引用外部文件；课件引擎源码同时用于第 6 章的实时演示。
+  </div>
+</footer>
+
+<script type="application/json" id="file-store">{"files": {"skill": {"path": ".agents/skills/designforge-real-template/SKILL.md", "name": "SKILL.md", "lang": "md", "desc": "技能入口：六项硬指标、五阶段工作流与资源索引", "content": "---\nname: designforge-real-template\ndescription: 将任意真实 WebUI 项目抽取为 1:1 高还原、100% 脱敏、离线可运行的单文件 HTML 真实项目模板，内置全页虚拟数据 Mock、悬浮多剧本课件级自动演示引擎、DesignForge 风格迁移插槽与热更新预览。当用户提到真实项目模板、去敏感 HTML 抽取、离线单文件模板、模拟鼠标/课件自动演示、多剧本功能轮播、风格迁移前置模板或热更新预览页面时务必使用本 Skill。\n---\n\n# 真实项目 1:1 脱敏 HTML 模板与课件演示规范\n\n本 Skill 用于将真实业务 WebUI（多页工作台、后台系统、媒体/文档管理端等）完整抽取为可归档到 DesignForge `content/page-patterns/real-projects/` 的**单文件离线 HTML 模板**，同时作为后续 **DesignForge 风格迁移**与**交互流程演示**的标准底座。\n\n> 核心原则：**真实源码 1:1 编译内联，严禁手写简化版骨架冒充真实项目。**\n\n## 交付物六项硬指标\n\n1. **1:1 真实前端还原**：直接提取源项目真实 DOM 结构、全部 CSS 层（保持原有加载顺序）与真实前端 JS 模块，保留所有真实页面、侧边栏、表单控件、表格、抽屉、弹窗与主题切换。\n2. **100% 脱敏与离线自包含**：\n   - 0 敏感词、0 真实内部站点/账号/人名、0 局域网 UNC 路径与本机私有路径、0 外部 CDN 链接。\n   - 所有封面/缩略图/媒体占位使用离线内联 `data:image/svg+xml` 或本地 Canvas 生成，确保断网双击即可完整运行且无文字重叠。\n3. **全页真实感虚拟数据（Mock `fetch` / SSE）**：\n   - 在真实前端脚本加载前注入 `window.fetch`（及必要的 `EventSource`）拦截器，覆盖项目全部 `/api/*` 接口。\n   - 每个页面首屏与交互态都有逼真的领域化演示数据，杜绝空白表格或空态死页；所有异步扫描/校验/队列接口均有可控状态流转。\n4. **悬浮多剧本课件自动演示引擎（方案 1 标准）**：\n   - 复用 [assets/courseware-engine.js](assets/courseware-engine.js)，在右下角提供不侵占原界面布局的悬浮状态胶囊与向上展开的多剧本抽屉。\n   - 每页配置 2–3 套核心功能剧本，支持 **本页连播 / 单剧本循环 / 跨页巡演** 三种模式，配备平滑移动的虚拟鼠标指针、步骤解说气泡与点击涟漪。\n   - 自动检测真实用户操作（`e.isTrusted`）：人工点击或按键立即让位暂停，静置 7 秒后自动恢复。\n5. **DesignForge 风格迁移标准插槽**：\n   - 在基础样式 `<style id=\"real-project-base-styles\">` 之后紧跟 `<style id=\"designforge-style-transfer-slot\">`，使后续应用任意 DesignForge 设计系统时只需向该插槽注入变量覆盖或主题样式，不破坏原业务 DOM 与 JS。\n6. **热更新本地预览与自动化验收**：\n   - 使用 [scripts/live_preview_server.py](scripts/live_preview_server.py) 拉起无侵入热更新预览服务（文件保存后 700ms 内浏览器自动刷新），并用 [scripts/sanitize_audit.py](scripts/sanitize_audit.py) 通过零泄露与离线自包含审计。\n\n## 标准工作流\n\n### 阶段 1：前端资产盘点与映射设计\n先梳理源项目技术栈（原生 HTML/CSS/JS、React/Vite 打包产物、Flask/Jinja 等），按 [references/extraction-playbook.md](references/extraction-playbook.md) 确定抽取策略：\n- 列出全部页面/子标签清单、CSS 加载顺序、JS 模块顺序和所有 `/api/*` 契约。\n- 设计一套**领域化、中性且专业**的脱敏替换词表（品牌名、项目编号、创作者/实体名、示例路径），将抽取脚本保存在临时工作区（**禁止**把引用私有源码路径的构建脚本提交到公开仓库）。\n\n### 阶段 2：编译内联与样式插槽注入\n- 编译源 HTML（若源后端有运行时壳层替换逻辑，先执行等价替换），剥离外部 `/static/` 或 CDN 标签。\n- 按运行顺序合并全部真实 CSS 到 `<style id=\"real-project-base-styles\">`，紧跟 `<style id=\"designforge-style-transfer-slot\">`。\n- 按运行顺序合并「Mock 拦截器 + 真实前端 JS + 课件演示引擎挂载代码」到 `<\/body>` 前。\n\n### 阶段 3：全页 Mock 数据与占位视觉补齐\n- 核对真实 JS 读取的每个响应字段名（如 `data.items`、`data.groups`、相对路径与 `data:` 协议放行），避免字段名偏差导致渲染空白。\n- 为卡片/列表/详情页生成高对比、构图干净的内联 SVG 海报或缩略图网格，避开真实 UI 叠加在卡片四角或底部的文字徽章区域。\n\n### 阶段 4：接入悬浮多剧本课件引擎\n引入 [assets/courseware-engine.js](assets/courseware-engine.js) 并调用 `window.DesignForgeCourseware.mount({ ... })`：\n- 传入 `getActivePageKey()`、`pageLabels`、`pageNavOrder`、`scenarios`（每页 2–3 套，涵盖扫描、筛选、批量勾选、预览、切换主题等真实高频流程）以及可选的 `onInit()` 首屏自动预热钩子。\n- 需要先扫描才有数据的流程页面（如下载归类、重命名预览、查重、缩略图生成），在剧本步骤中模拟「清空并展示扫描中过渡态 → 触发真实扫描按钮 → 勾选结果行」的闭环效果。\n\n### 阶段 5：热更新预览、脱敏审计与实测验收\n1. 启动热更新预览服务：\n   ```powershell\n   python .agents/skills/designforge-real-template/scripts/live_preview_server.py --root content/page-patterns/real-projects --port 28799\n   ```\n2. 运行零泄露与离线自包含审计：\n   ```powershell\n   python .agents/skills/designforge-real-template/scripts/sanitize_audit.py content/page-patterns/real-projects/<template>.html --blocklist-file <local-blocklist.txt>\n   ```\n3. 按 [references/sanitization-and-qa.md](references/sanitization-and-qa.md) 逐页在浏览器完成 0 报错、样式完整、自动演示流畅与人工接管验收，并登记到 `content/catalog/page-patterns.json` 与目录页 `content/page-patterns/real-projects/index.html`。\n\n## 资源索引\n\n- 技术栈抽取手册与插槽规范：[references/extraction-playbook.md](references/extraction-playbook.md)\n- 脱敏规则与逐页验收清单：[references/sanitization-and-qa.md](references/sanitization-and-qa.md)\n- 可复用悬浮多剧本课件引擎：[assets/courseware-engine.js](assets/courseware-engine.js)\n- 无侵入热更新预览服务：[scripts/live_preview_server.py](scripts/live_preview_server.py)\n- 自动化脱敏与离线审计脚本：[scripts/sanitize_audit.py](scripts/sanitize_audit.py)\n", "bytes": 6607, "lines": 68}, "engine": {"path": ".agents/skills/designforge-real-template/assets/courseware-engine.js", "name": "assets/courseware-engine.js", "lang": "js", "desc": "可复用悬浮多剧本课件引擎", "content": "/**\n * DesignForge Real-Project Template · Courseware Auto-Playback Engine (Proposal 1)\n * 悬浮多剧本胶囊 + 向上展开多剧本抽屉 + 虚拟鼠标指针 + 人工操作自动让位\n *\n * 用法：\n *   window.DesignForgeCourseware.mount({\n *     getActivePageKey: () => document.body.dataset.page || 'home',\n *     pageLabels: { home: '首页', list: '列表页' },\n *     pageNavOrder: [\n *       { key: 'home', sel: '.nav[data-page=\"home\"]' },\n *       { key: 'list', sel: '.nav[data-page=\"list\"]' },\n *     ],\n *     scenarios: {\n *       home: [\n *         { name: '主流程演示', steps: [{ sel: '#btnScan', tip: '点击执行扫描' }] },\n *       ],\n *     },\n *     navSelector: '.nav',\n *     stepIntervalMs: 3100,\n *     idleResumeMs: 7000,\n *     onInit: () => {},\n *   });\n */\n(() => {\n  const STYLE_ID = 'df-courseware-engine-styles';\n  const ENGINE_CSS = `\n    @keyframes dfDemoBtnPulse {\n      0% { box-shadow: 0 0 0 0 rgba(45, 212, 191, .55); }\n      70% { box-shadow: 0 0 0 9px rgba(45, 212, 191, 0); }\n      100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); }\n    }\n    @keyframes dfDemoRippleOut {\n      0% { transform: translate(-50%, -50%) scale(.25); opacity: .95; }\n      100% { transform: translate(-50%, -50%) scale(2.4); opacity: 0; }\n    }\n    .demo-scan-pulse {\n      animation: dfDemoBtnPulse 1.05s ease-out infinite !important;\n      border-color: var(--ui-accent, #2dd4bf) !important;\n    }\n    .demo-ghost-cursor {\n      position: fixed; left: 0; top: 0; z-index: 9999; pointer-events: none;\n      display: flex; align-items: flex-start; gap: 6px; opacity: 0;\n      transition: transform 680ms cubic-bezier(.22, 1, .36, 1), opacity 220ms ease;\n      will-change: transform, opacity;\n    }\n    .demo-ghost-cursor.visible { opacity: 1; }\n    .demo-ghost-cursor svg {\n      width: 22px; height: 22px;\n      filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .45));\n      transition: transform 130ms ease;\n    }\n    .demo-ghost-cursor.clicking svg { transform: scale(.82); }\n    .demo-cursor-tip {\n      margin-top: 16px; padding: 5px 10px; border-radius: 7px;\n      background: rgba(12, 17, 24, .92);\n      border: 1px solid var(--ui-accent, #2dd4bf);\n      color: #f0fdfa; font-size: 12px; font-weight: 600; white-space: nowrap;\n      box-shadow: 0 8px 22px rgba(0, 0, 0, .35);\n    }\n    .demo-click-ripple {\n      position: fixed; z-index: 9998; width: 22px; height: 22px; border-radius: 50%;\n      border: 2px solid var(--ui-accent, #2dd4bf); background: rgba(45, 212, 191, .22);\n      pointer-events: none;\n      animation: dfDemoRippleOut 520ms cubic-bezier(.16, 1, .3, 1) forwards;\n    }\n    .demo-dock-wrap {\n      position: fixed; right: 18px; bottom: 16px; z-index: 96;\n      display: flex; flex-direction: column; align-items: flex-end; gap: 8px;\n      font-family: system-ui, -apple-system, \"Segoe UI\", \"Microsoft YaHei UI\", sans-serif;\n    }\n    .demo-popover {\n      width: 344px; max-width: calc(100vw - 32px); padding: 12px; border-radius: 12px;\n      border: 1px solid var(--ui-accent-border, rgba(45, 212, 191, .42));\n      background: var(--ui-surface, #131a24); color: var(--ui-text, #eef3f8);\n      box-shadow: 0 18px 46px rgba(0, 0, 0, .42);\n      display: none; flex-direction: column; gap: 8px;\n    }\n    .demo-popover.open { display: flex; }\n    .demo-pop-head {\n      display: flex; align-items: center; justify-content: space-between;\n      padding-bottom: 8px;\n      border-bottom: 1px solid var(--ui-border-soft, #1d2736);\n      font-size: 13px; font-weight: 700;\n    }\n    .demo-pop-head small { font-weight: 500; font-size: 11px; color: var(--ui-muted, #8b9bb4); }\n    .demo-pop-list { display: flex; flex-direction: column; gap: 6px; max-height: 260px; overflow: auto; }\n    .demo-scen-btn {\n      width: 100%; height: auto !important; padding: 9px 11px !important; border-radius: 8px !important;\n      border: 1px solid var(--ui-border, #253142) !important;\n      background: var(--ui-surface-2, #18212e) !important;\n      display: flex !important; flex-direction: column !important; align-items: flex-start !important; gap: 2px !important;\n      text-align: left; cursor: pointer;\n    }\n    .demo-scen-btn.active {\n      border-color: var(--ui-accent, #2dd4bf) !important;\n      background: var(--ui-accent-soft, rgba(45, 212, 191, .13)) !important;\n    }\n    .demo-scen-btn b { font-size: 12px; color: var(--ui-text, #eef3f8); }\n    .demo-scen-btn small { font-size: 11px; color: var(--ui-muted, #8b9bb4); }\n    .demo-scen-btn.active small { color: var(--ui-accent, #2dd4bf); }\n    .demo-mode-bar {\n      display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;\n      padding-top: 8px; border-top: 1px solid var(--ui-border-soft, #1d2736);\n    }\n    .demo-mode-bar button {\n      height: 28px !important; padding: 0 4px !important; font-size: 11px !important;\n      border-radius: 6px !important; cursor: pointer;\n      border: 1px solid var(--ui-border, #253142);\n      background: var(--ui-surface-2, #18212e); color: var(--ui-text, #eef3f8);\n    }\n    .demo-mode-bar button.active {\n      background: var(--ui-accent-soft, rgba(45, 212, 191, .14)) !important;\n      border-color: var(--ui-accent-border, rgba(45, 212, 191, .45)) !important;\n      color: var(--ui-accent, #2dd4bf) !important; font-weight: 700;\n    }\n    .demo-cycle-dock {\n      display: flex; align-items: center; gap: 7px; padding: 5px 8px 5px 11px;\n      border-radius: 99px;\n      border: 1px solid var(--ui-accent-border, rgba(45, 212, 191, .42));\n      background: var(--ui-surface, #131a24); color: var(--ui-text, #eef3f8);\n      font-size: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, .32);\n    }\n    .demo-cycle-dot {\n      width: 8px; height: 8px; border-radius: 50%;\n      background: var(--ui-accent, #2dd4bf); flex: none;\n    }\n    .demo-cycle-dock.paused .demo-cycle-dot { background: var(--ui-muted, #8b9bb4); }\n    .demo-scen-trigger {\n      height: 26px !important; padding: 0 8px !important; border: 0 !important;\n      background: transparent !important; color: var(--ui-text, #eef3f8) !important;\n      font-size: 12px !important; font-weight: 600 !important; cursor: pointer;\n      white-space: nowrap;\n    }\n    .demo-scen-trigger:hover { background: var(--ui-surface-hover, rgba(255, 255, 255, .06)) !important; border-radius: 99px; }\n    .demo-cycle-dock .demo-mini-btn {\n      height: 26px !important; padding: 0 9px !important; font-size: 11px !important;\n      border-radius: 99px !important; cursor: pointer; white-space: nowrap;\n      border: 1px solid var(--ui-border, #253142);\n      background: var(--ui-surface-2, #18212e); color: var(--ui-text, #eef3f8);\n    }\n    @media (prefers-reduced-motion: reduce) {\n      .demo-ghost-cursor { transition: opacity 120ms ease; }\n      .demo-scan-pulse { animation: none !important; }\n    }\n  `;\n\n  let activeInstance = null;\n\n  function mount(config) {\n    if (activeInstance) activeInstance.destroy();\n    const cfg = Object.assign(\n      {\n        getActivePageKey: () => document.body.dataset.page || 'home',\n        pageLabels: {},\n        pageNavOrder: [],\n        scenarios: {},\n        navSelector: '.nav',\n        stepIntervalMs: 3100,\n        idleResumeMs: 7000,\n        defaultMode: 'page-all',\n        onInit: null,\n      },\n      config || {}\n    );\n\n    if (!document.getElementById(STYLE_ID)) {\n      const style = document.createElement('style');\n      style.id = STYLE_ID;\n      style.textContent = ENGINE_CSS;\n      document.head.appendChild(style);\n    }\n\n    const ghost = document.createElement('div');\n    ghost.className = 'demo-ghost-cursor';\n    ghost.innerHTML =\n      '<svg viewBox=\"0 0 24 24\"><path d=\"M4 3l14 9-6.2 1.4L9 20z\" fill=\"#ffffff\" stroke=\"#0c1118\" stroke-width=\"1.8\" stroke-linejoin=\"round\"/><\/svg>' +\n      '<span class=\"demo-cursor-tip\" id=\"dfDemoCursorTip\">自动演示中<\/span>';\n    document.body.appendChild(ghost);\n\n    const wrap = document.createElement('div');\n    wrap.className = 'demo-dock-wrap';\n    wrap.innerHTML = `\n      <div class=\"demo-popover\" id=\"dfDemoPopover\" role=\"dialog\" aria-label=\"本页演示剧本\">\n        <div class=\"demo-pop-head\"><span id=\"dfDemoPopTitle\">本页演示剧本<\/span><small id=\"dfDemoPopCount\"><\/small><\/div>\n        <div class=\"demo-pop-list\" id=\"dfDemoPopList\"><\/div>\n        <div class=\"demo-mode-bar\" role=\"group\" aria-label=\"演示模式\">\n          <button type=\"button\" data-demo-mode=\"page-all\">本页连播<\/button>\n          <button type=\"button\" data-demo-mode=\"single\">单剧本循环<\/button>\n          <button type=\"button\" data-demo-mode=\"tour\">跨页巡演<\/button>\n        <\/div>\n      <\/div>\n      <div class=\"demo-cycle-dock\" id=\"dfDemoDock\">\n        <span class=\"demo-cycle-dot\"><\/span>\n        <button type=\"button\" class=\"demo-scen-trigger\" id=\"dfDemoScenTrigger\">演示就绪 ▾<\/button>\n        <button type=\"button\" class=\"demo-mini-btn\" id=\"dfDemoCycleToggle\">暂停<\/button>\n        <button type=\"button\" class=\"demo-mini-btn\" id=\"dfDemoNextScen\">下个<\/button>\n      <\/div>`;\n    document.body.appendChild(wrap);\n\n    const popover = wrap.querySelector('#dfDemoPopover');\n    const dock = wrap.querySelector('#dfDemoDock');\n    let manualPaused = false;\n    let userIdleUntil = 0;\n    let playMode = cfg.defaultMode;\n    let activeKey = cfg.getActivePageKey();\n    let scenIdx = 0;\n    let stepIdx = 0;\n\n    function isPlaybackActive() {\n      return !manualPaused && Date.now() >= userIdleUntil;\n    }\n\n    function renderDockAndPopover() {\n      const key = cfg.getActivePageKey();\n      if (key !== activeKey) {\n        activeKey = key;\n        scenIdx = 0;\n        stepIdx = 0;\n      }\n      const list = cfg.scenarios[key] || [];\n      const curScen = list[scenIdx % Math.max(1, list.length)];\n      const waitingUser = !manualPaused && Date.now() < userIdleUntil;\n      dock.classList.toggle('paused', manualPaused || waitingUser);\n      wrap.querySelector('#dfDemoScenTrigger').textContent = curScen\n        ? (waitingUser\n            ? `手动操作中 · ${curScen.name} ▾`\n            : `剧本 ${(scenIdx % list.length) + 1}/${list.length} · ${curScen.name} ▾`)\n        : '本页无剧本';\n      wrap.querySelector('#dfDemoCycleToggle').textContent = manualPaused ? '继续' : '暂停';\n      wrap.querySelector('#dfDemoPopTitle').textContent = `${cfg.pageLabels[key] || key} · 功能剧本`;\n      wrap.querySelector('#dfDemoPopCount').textContent = `${list.length} 个剧本`;\n      wrap.querySelector('#dfDemoPopList').innerHTML = list\n        .map(\n          (s, i) => `\n          <button type=\"button\" class=\"demo-scen-btn ${i === scenIdx % list.length ? 'active' : ''}\" data-pick-scen=\"${i}\">\n            <b>0${i + 1} · ${s.name}<\/b>\n            <small>${s.steps.length} 步${i === scenIdx % list.length ? ' · 当前选中' : ' · 点击立即播放'}<\/small>\n          <\/button>`\n        )\n        .join('');\n      wrap.querySelectorAll('[data-pick-scen]').forEach((b) => {\n        b.onclick = (e) => {\n          e.stopPropagation();\n          scenIdx = Number(b.dataset.pickScen) || 0;\n          stepIdx = 0;\n          manualPaused = false;\n          userIdleUntil = 0;\n          popover.classList.remove('open');\n          renderDockAndPopover();\n          setTimeout(playNextStep, 180);\n        };\n      });\n      wrap.querySelectorAll('[data-demo-mode]').forEach((b) => {\n        b.classList.toggle('active', b.dataset.demoMode === playMode);\n      });\n    }\n\n    wrap.querySelector('#dfDemoScenTrigger').onclick = (e) => {\n      e.stopPropagation();\n      popover.classList.toggle('open');\n      renderDockAndPopover();\n    };\n    wrap.querySelector('#dfDemoCycleToggle').onclick = (e) => {\n      e.stopPropagation();\n      manualPaused = !manualPaused;\n      userIdleUntil = 0;\n      if (manualPaused) ghost.classList.remove('visible');\n      renderDockAndPopover();\n    };\n    wrap.querySelector('#dfDemoNextScen').onclick = (e) => {\n      e.stopPropagation();\n      const list = cfg.scenarios[cfg.getActivePageKey()] || [];\n      if (list.length) {\n        scenIdx = (scenIdx + 1) % list.length;\n        stepIdx = 0;\n      }\n      manualPaused = false;\n      userIdleUntil = 0;\n      renderDockAndPopover();\n      setTimeout(playNextStep, 160);\n    };\n    wrap.querySelectorAll('[data-demo-mode]').forEach((b) => {\n      b.onclick = (e) => {\n        e.stopPropagation();\n        playMode = b.dataset.demoMode;\n        renderDockAndPopover();\n      };\n    });\n\n    const onUserInteract = (e) => {\n      if (!e.isTrusted) return;\n      if (wrap.contains(e.target)) return;\n      popover.classList.remove('open');\n      userIdleUntil = Date.now() + cfg.idleResumeMs;\n      ghost.classList.remove('visible');\n      renderDockAndPopover();\n    };\n    window.addEventListener('pointerdown', onUserInteract, true);\n    window.addEventListener('keydown', onUserInteract, true);\n\n    function glideAndClick(selectorOrEl, tipText, action) {\n      if (!isPlaybackActive()) return;\n      const el =\n        typeof selectorOrEl === 'function'\n          ? selectorOrEl()\n          : typeof selectorOrEl === 'string'\n            ? document.querySelector(selectorOrEl)\n            : selectorOrEl;\n      if (!el) return;\n      const rect = el.getBoundingClientRect();\n      if (!rect.width || !rect.height) return;\n      const x = Math.round(rect.left + rect.width * 0.5);\n      const y = Math.round(rect.top + rect.height * 0.5);\n      const tip = document.getElementById('dfDemoCursorTip');\n      if (tip) {\n        tip.textContent = tipText || '点击操作';\n        tip.style.marginLeft = x > window.innerWidth - 280 ? '-210px' : '0';\n      }\n      ghost.classList.add('visible');\n      ghost.style.transform = `translate3d(${x}px, ${y}px, 0)`;\n      setTimeout(() => {\n        if (!isPlaybackActive()) return;\n        ghost.classList.add('clicking');\n        const ripple = document.createElement('span');\n        ripple.className = 'demo-click-ripple';\n        ripple.style.left = `${x}px`;\n        ripple.style.top = `${y}px`;\n        document.body.appendChild(ripple);\n        setTimeout(() => ripple.remove(), 550);\n        el.classList.add('demo-scan-pulse');\n        try {\n          if (action) action(el);\n          else el.click();\n        } catch (_) {}\n        setTimeout(() => {\n          ghost.classList.remove('clicking');\n          el.classList.remove('demo-scan-pulse');\n        }, 440);\n      }, 720);\n    }\n\n    function playNextStep() {\n      renderDockAndPopover();\n      if (!isPlaybackActive()) return;\n      const key = cfg.getActivePageKey();\n      const list = cfg.scenarios[key];\n      if (!list || !list.length) {\n        ghost.classList.remove('visible');\n        return;\n      }\n      const sIdx = scenIdx % list.length;\n      const scen = list[sIdx];\n      if (stepIdx >= scen.steps.length) {\n        stepIdx = 0;\n        if (playMode === 'page-all') {\n          scenIdx = (sIdx + 1) % list.length;\n        } else if (playMode === 'tour') {\n          if (sIdx + 1 < list.length) {\n            scenIdx = sIdx + 1;\n          } else if (cfg.pageNavOrder.length) {\n            const curNavIdx = cfg.pageNavOrder.findIndex((x) => x.key === key);\n            const nextNav = cfg.pageNavOrder[(curNavIdx + 1) % cfg.pageNavOrder.length];\n            const navBtn = nextNav && document.querySelector(nextNav.sel);\n            if (navBtn) {\n              glideAndClick(navBtn, `跨页巡演 · 进入「${cfg.pageLabels[nextNav.key] || nextNav.key}」`, (b) => b.click());\n              return;\n            }\n          }\n        }\n        renderDockAndPopover();\n      }\n      const nextScen = list[scenIdx % list.length];\n      const st = nextScen.steps[stepIdx];\n      stepIdx += 1;\n      glideAndClick(st.sel, `${nextScen.name}：${st.tip}`, st.act);\n    }\n\n    const navListeners = [];\n    if (cfg.navSelector) {\n      document.querySelectorAll(cfg.navSelector).forEach((nav) => {\n        const fn = (e) => {\n          if (e.isTrusted) userIdleUntil = 0;\n          popover.classList.remove('open');\n          ghost.classList.remove('visible');\n          setTimeout(() => {\n            renderDockAndPopover();\n            playNextStep();\n          }, 420);\n        };\n        nav.addEventListener('click', fn);\n        navListeners.push([nav, fn]);\n      });\n    }\n\n    const initTimer = setTimeout(() => {\n      try {\n        if (typeof cfg.onInit === 'function') cfg.onInit();\n      } catch (_) {}\n      setTimeout(() => {\n        renderDockAndPopover();\n        playNextStep();\n      }, 600);\n    }, 450);\n\n    const loopTimer = setInterval(playNextStep, cfg.stepIntervalMs);\n\n    activeInstance = {\n      playNextStep,\n      renderDockAndPopover,\n      destroy() {\n        clearTimeout(initTimer);\n        clearInterval(loopTimer);\n        window.removeEventListener('pointerdown', onUserInteract, true);\n        window.removeEventListener('keydown', onUserInteract, true);\n        navListeners.forEach(([nav, fn]) => nav.removeEventListener('click', fn));\n        ghost.remove();\n        wrap.remove();\n        activeInstance = null;\n      },\n    };\n    return activeInstance;\n  }\n\n  window.DesignForgeCourseware = {\n    mount,\n    destroy: () => activeInstance && activeInstance.destroy(),\n  };\n})();\n", "bytes": 17188, "lines": 428}, "playbook": {"path": ".agents/skills/designforge-real-template/references/extraction-playbook.md", "name": "references/extraction-playbook.md", "lang": "md", "desc": "技术栈抽取手册与插槽规范", "content": "# 真实项目 1:1 抽取手册\n\n## 1. 按前端技术栈选择抽取策略\n\n### A. 原生 HTML + CSS + JS（FastAPI / Flask 静态页）\n- 若后端包含模板渲染或运行时壳层（如 Jinja2 变量、`runtime_shell.py` 字符串注入），先执行同等编译得到最终 HTML 骨架。\n- 按页面实际 `<link>` 与 `<script>` 声明顺序，读取全部本地 CSS 与 JS 文件内容，脱敏后内联到单文件 HTML。\n- 剥离原 HTML 中指向 `/static/*`、`favicon` 或外部字体的 `<link>` / `<script>` 标签。\n- **Mock 顺序铁律**：Mock `window.fetch` / `EventSource` 脚本必须排在所有真实业务 JS **之前**执行，确保页面初始化请求全部命中本地 Mock。\n\n### B. React / Vue + Vite SPA\n- 优先使用 `npm run build` 产出的 `dist/index.html` 与 `dist/assets/*.css`、`dist/assets/*.js` 进行内联打包（或使用 `vite-plugin-singlefile` 等价内联）。\n- 将 `<script type=\"module\">` 中的打包入口内联前，在 `<head>` 顶部通过经典 `<script>` 率先挂载 `window.fetch` 拦截器与全局配置，确保 ES Module 顶层请求也能被拦截。\n- 若应用使用 `BrowserRouter`（依赖 `location.pathname`），离线双击 `file://` 打开时需在启动前将路由模式回退为 `HashRouter` 或补齐 `history.pushState` 兼容垫片，防止 `SecurityError`。\n\n### C. 服务端流式接口（SSE / WebSocket / 轮询任务）\n- 对日志流或任务进度接口，在离线模板中提供轻量 `EventSource` / 轮询 Mock，按步骤推送带时间戳的结构化日志与百分比进度，使任务面板呈现真实动态感。\n\n## 2. 内联样式结构与 DesignForge 风格迁移插槽\n\n每个真实项目模板的 `<head>` 末尾必须保持以下双 `<style>` 结构：\n\n```html\n<style id=\"real-project-base-styles\">\n  /* 源项目全部真实 CSS 层（已按运行顺序合并并脱敏） */\n<\/style>\n<style id=\"designforge-style-transfer-slot\">\n  /* === DESIGNFORGE STYLE TRANSFER SLOT === */\n  /* 在此处覆盖 :root / [data-theme] 变量或注入目标 DesignForge 设计系统样式 */\n<\/style>\n```\n\n风格迁移时：\n- **不改业务 DOM 结构与交互 JS**，仅向 `#designforge-style-transfer-slot` 注入目标设计系统的色彩词元、字体栈、圆角、边框、表面层级与组件微调样式。\n- 若源项目支持深/浅双主题（如 `[data-theme=\"light\"]`），风格迁移样式应同步声明对应主题选择器，避免切换主题后样式错乱。\n\n## 3. 离线视觉占位与图文防重叠规范\n\n- **零外部图片**：禁止引用任何 `http://` / `https://` 图片地址或本地磁盘绝对路径；全部封面、海报、头像、缩略图网格均通过 `data:image/svg+xml` 编码函数按条目 ID 确定性生成。\n- **放行 `data:` 协议**：若源项目前端 JS 会将图片地址包装为 `/api/proxy/image?url=...`，抽取时需补充判断：当 `url.startsWith('data:')` 时直接使用原值，避免离线预览触发无效代理请求。\n- **避让文字叠加区**：真实业务卡片往往在底部或四角叠加编号、标题、角标（如 `.card-code`、`badge`）。SVG 占位图内部**不要**在底部或四角绘制大字号文字，将装饰几何图形集中在中部与上半区，防止与 DOM 文字重叠重影。\n- **紧凑标签防换行**：对徽章、状态胶囊（如 `置顶`、`已完成`）显式声明 `white-space: nowrap; flex-shrink: 0;`，防止窄列表下文字竖排折行。\n\n## 4. 课件剧本编写规范\n\n使用 `assets/courseware-engine.js` 为每个页面配置 2–3 套有业务价值的剧本：\n- **单步时长**：默认 `stepIntervalMs: 3100`，鼠标滑行 680ms + 点击涟漪 520ms + 停留观察 ~1900ms，节奏从容不眩晕。\n- **步骤解说气泡**：控制在 10–22 个汉字，直接说明当前操作意图（例如 `筛选「已完成」条目`、`点击「扫描预览」识别待处理文件`）。\n- **流程型页面**：对于需要点击扫描/分析才出数据的页面，在步骤的 `act(el)` 回调中先展示短暂的「正在扫描…」加载过渡态，再触发真实按钮点击，完整还原「发起扫描 → 进度推进 → 列表出结果 → 勾选处理」的视觉闭环。\n- **首屏预热**：通过 `onInit()` 在页面首次打开后自动点选首项卡片/列表或触发首轮预览，保证用户刚打开页面时每个区域都处于饱满状态。\n", "bytes": 4421, "lines": 50}, "qa": {"path": ".agents/skills/designforge-real-template/references/sanitization-and-qa.md", "name": "references/sanitization-and-qa.md", "lang": "md", "desc": "脱敏边界与逐页验收清单", "content": "# 脱敏边界与交付验收清单\n\n## 1. 零泄露脱敏边界（公开仓库硬约束）\n\n任何进入 DesignForge 公开目录（`content/page-patterns/real-projects/`、`.agents/skills/` 等）的文件必须满足：\n\n1. **业务内容脱敏**：\n   - 替换真实站点域名、私有项目代号、真实人物/账号名、真实文件路径与敏感业务词汇为中性专业领域词汇（如影像资产库、文档归档、工程工作台等）。\n   - 脱敏替换词表与引用私有源码路径的抽取脚本**仅保存在本地临时工作目录**，绝不提交进公开仓库。\n2. **路径与凭据零泄露**：\n   - 禁止出现真实局域网 UNC 路径（如 `\\\\<host>\\<share>`）、本机用户目录（`<drive>:\\Users\\<name>\\...`）、个人盘符真实目录路径、Cookie、Bearer Token、API Key。\n   - 示例路径统一使用明显虚拟的占位路径（如 `D:\\MediaVault\\Library`、`D:\\MediaVault\\Downloads`）。\n3. **离线零外链**：\n   - 禁止出现外部 `<script src=\"http...\">`、`<link href=\"http...\">`、`<img src=\"http...\">`、`@import url(\"http...\")`、Google Fonts CDN 等。\n   - 如 Mock 数据中展示「来源链接」文本，使用 `https://example.invalid/...` 或纯文本占位，不发起真实网络请求。\n\n## 2. 自动化审计命令\n\n每次生成或修改模板后，先执行审计脚本：\n\n```powershell\npython .agents/skills/designforge-real-template/scripts/sanitize_audit.py ^\n  content/page-patterns/real-projects/<template>.html ^\n  --blocklist-file <本地脱敏词表.txt>\n```\n\n审计通过标准：\n- `external_urls`: 0 处真实外部资源加载；\n- `private_paths`: 0 处 UNC 或真实本机用户路径；\n- `blocklist_hits`: 0 处敏感词命中；\n- `required_hooks`: 检出 `id=\"real-project-base-styles\"`、`id=\"designforge-style-transfer-slot\"` 与课件引擎挂载点。\n\n## 3. 浏览器实测 10 项验收清单\n\n通过 `live_preview_server.py` 启动预览并在桌面标准尺寸（`1440×900`）与较窄桌面尺寸（`1024×768`）下核对：\n\n1. **控制台 0 报错**：全站逐页切换一遍，Console 无 `Uncaught Error`、无 `Failed to fetch`、无 404 资源请求。\n2. **首屏饱满无空白**：首页、列表页、详情页、表格页首屏均有逼真虚拟数据，无未填充空壳。\n3. **图文清晰无重影**：封面海报、缩略图、状态徽章无文字重叠、无图标错位、无徽章折行。\n4. **交互真实可用**：搜索过滤、多选/区间勾选、卡片/表格视图切换、抽屉/弹窗开关、主题切换均真实响应。\n5. **流程型页面自动闭环**：需要扫描/校验的页面能完整演示「点击扫描 → 加载过渡 → 表格渲染 → 勾选操作」。\n6. **悬浮胶囊不遮挡主操作**：右下角胶囊清晰可读，点击可向上展开本页全部剧本，不破坏原页面布局。\n7. **三种播放模式有效**：`本页连播`、`单剧本循环`、`跨页巡演` 均可正确流转。\n8. **人工操作立即让位**：用户点击页面任意元素或按键时，虚拟鼠标立刻隐藏并暂停演示；静置 7 秒后自动恢复。\n9. **热更新生效**：修改保存 HTML 后，已打开的预览页在 1 秒内自动刷新且不保留旧缓存。\n10. **目录登记一致**：`content/catalog/page-patterns.json` 与 `content/page-patterns/real-projects/index.html` 已同步登记该模板。\n\n## 4. 常见避坑记录\n\n- **Windows Markdown 链接与图片路径**：文档与回复中的 `file:///` 链接和图片路径一律使用正斜杠 `/`，禁止使用反斜杠 `\\`（避免被转义为 `%5C` 导致加载失败）。\n- **PowerShell 内联 Python 转义**：在 `pwsh` 中执行单行脚本时使用单引号包裹代码，避免 `$` 变量被 PowerShell 提前展开；复杂构建逻辑一律写为独立 `.py` 文件。\n- **异步 Tab 自动加载**：若源项目某个子页依赖导航点击回调才拉取数据，可在模板中通过监听页面激活状态（如 `MutationObserver` 观察 `body[data-page]`）兜底触发首轮数据加载。\n", "bytes": 4066, "lines": 52}, "server": {"path": ".agents/skills/designforge-real-template/scripts/live_preview_server.py", "name": "scripts/live_preview_server.py", "lang": "py", "desc": "无侵入热更新预览服务", "content": "#!/usr/bin/env python3\n\"\"\"无侵入热更新 HTML 预览服务（仅在 HTTP 响应时临时注入轮询脚本，不改动源文件）。\"\"\"\nfrom __future__ import annotations\n\nimport argparse\nimport http.server\nimport json\nimport socketserver\nfrom pathlib import Path\n\n\ndef make_reload_snippet(interval_ms: int) -> str:\n    return f\"\"\"\n<script data-live-reload=\"1\">\n(() => {{\n  let ver = null;\n  async function tick() {{\n    try {{\n      const r = await fetch('/__live_version', {{ cache: 'no-store' }});\n      const d = await r.json();\n      if (ver !== null && d.version !== ver) location.reload();\n      ver = d.version;\n    }} catch (_) {{}}\n  }}\n  tick();\n  setInterval(tick, {interval_ms});\n}})();\n<\/script>\n\"\"\"\n\n\ndef compute_version(root: Path) -> str:\n    parts = []\n    for p in sorted(root.rglob(\"*.html\")):\n        try:\n            st = p.stat()\n            rel = p.relative_to(root).as_posix()\n            parts.append(f\"{rel}:{st.st_mtime_ns}:{st.st_size}\")\n        except OSError:\n            pass\n    return \"|\".join(parts)\n\n\ndef create_handler(root: Path, reload_snippet: str):\n    root_resolved = root.resolve()\n\n    class LiveHandler(http.server.SimpleHTTPRequestHandler):\n        def __init__(self, *args, **kwargs):\n            super().__init__(*args, directory=str(root_resolved), **kwargs)\n\n        def end_headers(self):\n            self.send_header(\"Cache-Control\", \"no-store, must-revalidate\")\n            super().end_headers()\n\n        def do_GET(self):\n            path = self.path.split(\"?\", 1)[0]\n            if path == \"/__live_version\":\n                body = json.dumps({\"version\": compute_version(root_resolved)}).encode(\"utf-8\")\n                self.send_response(200)\n                self.send_header(\"Content-Type\", \"application/json; charset=utf-8\")\n                self.send_header(\"Content-Length\", str(len(body)))\n                self.end_headers()\n                self.wfile.write(body)\n                return\n\n            rel = \"index.html\" if path in (\"\", \"/\") else path.lstrip(\"/\")\n            target = (root_resolved / rel).resolve()\n            if (\n                target.is_file()\n                and target.suffix.lower() == \".html\"\n                and root_resolved in target.parents\n            ):\n                html = target.read_text(encoding=\"utf-8\")\n                if \"<\/body>\" in html:\n                    html = html.replace(\"<\/body>\", reload_snippet + \"<\/body>\", 1)\n                else:\n                    html += reload_snippet\n                body = html.encode(\"utf-8\")\n                self.send_response(200)\n                self.send_header(\"Content-Type\", \"text/html; charset=utf-8\")\n                self.send_header(\"Content-Length\", str(len(body)))\n                self.end_headers()\n                self.wfile.write(body)\n                return\n\n            super().do_GET()\n\n        def log_message(self, fmt, *args):\n            pass\n\n    return LiveHandler\n\n\nclass ThreadedServer(socketserver.ThreadingMixIn, socketserver.TCPServer):\n    allow_reuse_address = True\n    daemon_threads = True\n\n\ndef main() -> None:\n    parser = argparse.ArgumentParser(description=\"DesignForge 真实项目 HTML 模板热更新预览服务\")\n    parser.add_argument(\n        \"--root\",\n        type=Path,\n        default=Path(\"content/page-patterns/real-projects\"),\n        help=\"要预览的 HTML 目录（默认: content/page-patterns/real-projects）\",\n    )\n    parser.add_argument(\"--host\", default=\"127.0.0.1\", help=\"监听地址（默认: 127.0.0.1）\")\n    parser.add_argument(\"--port\", type=int, default=28799, help=\"监听端口（默认: 28799）\")\n    parser.add_argument(\"--interval-ms\", type=int, default=700, help=\"热更新轮询间隔毫秒（默认: 700）\")\n    args = parser.parse_args()\n\n    root = args.root.resolve()\n    if not root.is_dir():\n        raise SystemExit(f\"目录不存在: {root}\")\n\n    handler = create_handler(root, make_reload_snippet(args.interval_ms))\n    with ThreadedServer((args.host, args.port), handler) as httpd:\n        print(f\"Live-reload HTML preview serving {root} at http://{args.host}:{args.port}/\", flush=True)\n        httpd.serve_forever()\n\n\nif __name__ == \"__main__\":\n    main()\n", "bytes": 4192, "lines": 123}, "audit": {"path": ".agents/skills/designforge-real-template/scripts/sanitize_audit.py", "name": "scripts/sanitize_audit.py", "lang": "py", "desc": "自动化脱敏与离线审计脚本", "content": "#!/usr/bin/env python3\n\"\"\"DesignForge 真实项目 HTML 模板零泄露与离线自包含审计脚本。\"\"\"\nfrom __future__ import annotations\n\nimport argparse\nimport json\nimport re\nimport sys\nfrom pathlib import Path\n\nALLOWED_URL_HOSTS = (\n    \"www.w3.org\",\n    \"example.invalid\",\n    \"example.com\",\n    \"127.0.0.1\",\n    \"localhost\",\n)\n\nEXTERNAL_RESOURCE_RE = re.compile(\n    r\"\"\"(?:src|href)\\s*=\\s*[\"'](https?://[^\"']+)[\"']|url\\(\\s*[\"']?(https?://[^\"')]+)[\"']?\\s*\\)\"\"\",\n    re.IGNORECASE,\n)\n\nPRIVATE_PATH_PATTERNS = [\n    (\"unc_path\", re.compile(r\"\\\\\\\\[A-Za-z0-9_.-]+\\\\[A-Za-z0-9_.$ -]+\")),\n    (\"windows_user_home\", re.compile(r\"[A-Za-z]:\\\\Users\\\\[^\\\\/\\s\\\"'<>]+\", re.IGNORECASE)),\n    (\"private_repo_path\", re.compile(r\"modules[/\\\\]apps[/\\\\]private[/\\\\]\", re.IGNORECASE)),\n]\n\nSECRET_PATTERNS = [\n    (\"openai_or_sk_key\", re.compile(r\"\\bsk-[A-Za-z0-9]{20,}\\b\")),\n    (\"github_pat\", re.compile(r\"\\bghp_[A-Za-z0-9]{30,}\\b\")),\n    (\"google_api_key\", re.compile(r\"\\bAIza[0-9A-Za-z_-]{35}\\b\")),\n    (\"bearer_token\", re.compile(r\"\\bBearer\\s+[A-Za-z0-9._-]{24,}\\b\")),\n]\n\nREQUIRED_TEMPLATE_HOOKS = [\n    (\"base_styles_slot\", 'id=\"real-project-base-styles\"'),\n    (\"style_transfer_slot\", 'id=\"designforge-style-transfer-slot\"'),\n    (\"courseware_dock\", \"demo-dock-wrap\"),\n]\n\n\ndef is_allowed_url(url: str) -> bool:\n    lower = url.lower()\n    return any(f\"://{host}\" in lower for host in ALLOWED_URL_HOSTS)\n\n\ndef load_blocklist(path: Path | None, extra_terms: list[str]) -> list[str]:\n    terms: list[str] = []\n    if path is not None:\n        for line in path.read_text(encoding=\"utf-8\").splitlines():\n            item = line.strip()\n            if item and not item.startswith(\"#\"):\n                terms.append(item)\n    terms.extend(t.strip() for t in extra_terms if t.strip())\n    return terms\n\n\ndef audit_file(target: Path, blocklist: list[str], check_hooks: bool) -> dict:\n    text = target.read_text(encoding=\"utf-8\", errors=\"replace\")\n    findings: dict[str, list[str]] = {\n        \"external_resources\": [],\n        \"private_paths\": [],\n        \"secrets\": [],\n        \"blocklist_hits\": [],\n        \"missing_hooks\": [],\n    }\n\n    for m in EXTERNAL_RESOURCE_RE.finditer(text):\n        url = m.group(1) or m.group(2) or \"\"\n        if url and not is_allowed_url(url):\n            findings[\"external_resources\"].append(url)\n\n    for label, pat in PRIVATE_PATH_PATTERNS:\n        for m in pat.finditer(text):\n            findings[\"private_paths\"].append(f\"{label}: {m.group(0)}\")\n\n    for label, pat in SECRET_PATTERNS:\n        for m in pat.finditer(text):\n            findings[\"secrets\"].append(f\"{label}: {m.group(0)[:18]}...\")\n\n    for term in blocklist:\n        if re.search(re.escape(term), text, re.IGNORECASE):\n            findings[\"blocklist_hits\"].append(term)\n\n    if check_hooks and target.suffix.lower() == \".html\":\n        for label, needle in REQUIRED_TEMPLATE_HOOKS:\n            if needle not in text:\n                findings[\"missing_hooks\"].append(f\"{label} ({needle})\")\n\n    passed = all(len(v) == 0 for v in findings.values())\n    return {\n        \"file\": target.as_posix(),\n        \"size_bytes\": target.stat().st_size,\n        \"passed\": passed,\n        \"findings\": findings,\n    }\n\n\ndef main() -> int:\n    parser = argparse.ArgumentParser(description=\"审计真实项目 HTML 模板的脱敏、离线自包含与标准插槽\")\n    parser.add_argument(\"targets\", nargs=\"+\", type=Path, help=\"待审计文件或目录\")\n    parser.add_argument(\"--blocklist-file\", type=Path, default=None, help=\"本地敏感词表路径（每行一词，不入公开仓）\")\n    parser.add_argument(\"--extra-term\", action=\"append\", default=[], help=\"临时追加检查词（可多次传入）\")\n    parser.add_argument(\"--skip-hooks\", action=\"store_true\", help=\"跳过 HTML 模板必需插槽检查\")\n    parser.add_argument(\"--json\", action=\"store_true\", help=\"以 JSON 格式输出结果\")\n    args = parser.parse_args()\n\n    blocklist = load_blocklist(args.blocklist_file, args.extra_term)\n    files: list[Path] = []\n    for t in args.targets:\n        if t.is_dir():\n            files.extend(sorted(p for p in t.rglob(\"*\") if p.is_file() and p.suffix.lower() in {\".html\", \".js\", \".py\", \".md\"}))\n        elif t.is_file():\n            files.append(t)\n        else:\n            print(f\"[ERROR] 路径不存在: {t}\", file=sys.stderr)\n            return 2\n\n    results = [audit_file(f, blocklist, check_hooks=not args.skip_hooks) for f in files]\n    all_passed = all(r[\"passed\"] for r in results)\n\n    if args.json:\n        print(json.dumps({\"passed\": all_passed, \"results\": results}, ensure_ascii=False, indent=2))\n    else:\n        for r in results:\n            status = \"PASS\" if r[\"passed\"] else \"FAIL\"\n            print(f\"[{status}] {r['file']} ({r['size_bytes']:,} bytes)\")\n            for category, items in r[\"findings\"].items():\n                if items:\n                    preview = \", \".join(items[:5])\n                    more = f\" (+{len(items) - 5} more)\" if len(items) > 5 else \"\"\n                    print(f\"  - {category}: {preview}{more}\")\n\n    return 0 if all_passed else 1\n\n\nif __name__ == \"__main__\":\n    raise SystemExit(main())\n", "bytes": 5147, "lines": 140}, "preview": {"path": ".agents/skills/designforge-authoring/assets/preview.html", "name": "assets/preview.html", "lang": "html", "desc": "纸页设计规范样张 · 上方内嵌渲染的源码", "content": "<!doctype html>\n<html lang=\"zh-CN\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>纸页 · 设计规范样张<\/title>\n  <style>\n    :root {\n      --canvas: #f6f3eb;\n      --surface: #fffcf6;\n      --ink: #222720;\n      --muted: #4e5b50;\n      --primary: #244c3c;\n      --pressed: #17352a;\n      --border: #cbc8ba;\n      --on-primary: #ffffff;\n      --section-gap: 48px;\n      --card-radius: 12px;\n      --serif: Georgia, \"Songti SC\", SimSun, serif;\n      --sans: system-ui, \"Microsoft YaHei\", sans-serif;\n    }\n\n    * { box-sizing: border-box; }\n    body { margin: 0; background: var(--canvas); color: var(--ink); font: 400 16px/1.65 var(--sans); }\n    a { color: var(--primary); text-underline-offset: 0.2em; }\n    :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }\n    .wrap { width: min(100% - 40px, 960px); margin-inline: auto; }\n    header { border-bottom: 1px solid var(--border); }\n    nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; padding-block: 14px; }\n    nav a { min-height: 44px; display: flex; align-items: center; }\n    nav .wordmark { font-family: var(--serif); font-size: 22px; font-weight: 700; margin-inline-end: auto; text-decoration: none; }\n    main { padding: var(--section-gap) 0; }\n    section + section { margin-top: var(--section-gap); }\n    section[id] { scroll-margin-top: 20px; }\n    .hero { padding-block: 12px 24px; border-bottom: 1px solid var(--border); }\n    h1, h2, h3, p { margin: 0; }\n    h1 { font: 700 56px/1.15 var(--serif); letter-spacing: 0; }\n    h2 { font: 700 30px/1.3 var(--serif); margin-bottom: 14px; }\n    h3 { font-size: 17px; }\n    .lead { max-width: 38em; margin-block: 16px; color: var(--muted); }\n    .palette { list-style: none; display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; padding: 0; margin: 0 0 16px; }\n    .palette li, .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--card-radius); }\n    .palette li { overflow: hidden; }\n    .swatch { background: var(--swatch); display: block; height: 44px; border-bottom: 1px solid var(--border); }\n    .swatch-copy { display: grid; gap: 2px; padding: 9px 12px; }\n    .swatch-copy code { color: var(--muted); }\n    .card { padding: 20px; min-width: 0; }\n    .card p { color: var(--muted); }\n    .type { display: grid; gap: 8px; }\n    .type-title { font-family: var(--serif); font-size: 56px; font-weight: 700; line-height: 1.15; }\n    .type-demo { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; }\n    .state-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }\n    .states { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 10px; }\n    button { min-height: 44px; padding: 6px 14px; font: 600 16px/1.65 var(--sans); border: 1px solid var(--border); border-radius: 8px; cursor: pointer; }\n    .primary { background: var(--primary); color: var(--on-primary); border-color: var(--primary); }\n    .primary:is(:hover, :active):enabled { background: var(--pressed); border-color: var(--pressed); }\n    .secondary { background: var(--surface); color: var(--ink); }\n    button:disabled { opacity: 0.5; cursor: default; }\n    .list { overflow-x: auto; }\n    table { width: 100%; border-collapse: collapse; }\n    caption { text-align: left; color: var(--muted); margin-bottom: 8px; }\n    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); }\n    th:first-child, td:first-child { padding-inline-start: 0; }\n    [role=\"status\"] { margin-top: 10px; min-height: 1.65em; }\n    @media (max-width: 767px) {\n      :root { --section-gap: 32px; }\n      h1, .type-title { font-size: 36px; }\n      .state-grid { grid-template-columns: 1fr; }\n      .palette { grid-template-columns: repeat(2,minmax(0,1fr)); }\n    }\n  <\/style>\n<\/head>\n<body>\n  <header>\n    <nav class=\"wrap\" aria-label=\"样张章节\">\n      <a class=\"wordmark\" href=\"#overview\">纸页<\/a>\n      <a href=\"#tokens\">基础词元<\/a>\n      <a href=\"#components\">组件状态<\/a>\n      <a href=\"#scene\">文档列表<\/a>\n      <a href=\"DESIGN.md\">规范原文<\/a>\n    <\/nav>\n  <\/header>\n  <main class=\"wrap\">\n    <section class=\"hero\" id=\"overview\">\n      <h1>暖纸底与深绿操作<\/h1>\n      <p class=\"lead\">暖白用于大面积阅读，深绿标记主要操作。衬线标题和浅底卡片划分文档层级。<\/p>\n      <a href=\"#scene\">查看文档列表演示<\/a>\n    <\/section>\n\n    <section id=\"tokens\" aria-labelledby=\"tokens-title\">\n      <h2 id=\"tokens-title\">基础词元<\/h2>\n      <ul class=\"palette\" aria-label=\"配色色板\">\n        <li><span class=\"swatch\" style=\"--swatch:var(--canvas)\"><\/span><span class=\"swatch-copy\">页面背景<code>#f6f3eb<\/code><\/span><\/li>\n        <li><span class=\"swatch\" style=\"--swatch:var(--surface)\"><\/span><span class=\"swatch-copy\">卡片表面<code>#fffcf6<\/code><\/span><\/li>\n        <li><span class=\"swatch\" style=\"--swatch:var(--ink)\"><\/span><span class=\"swatch-copy\">标题及正文<code>#222720<\/code><\/span><\/li>\n        <li><span class=\"swatch\" style=\"--swatch:var(--muted)\"><\/span><span class=\"swatch-copy\">辅助说明<code>#4e5b50<\/code><\/span><\/li>\n        <li><span class=\"swatch\" style=\"--swatch:var(--primary)\"><\/span><span class=\"swatch-copy\">主要操作<code>#244c3c<\/code><\/span><\/li>\n        <li><span class=\"swatch\" style=\"--swatch:var(--pressed)\"><\/span><span class=\"swatch-copy\">悬停及按下<code>#17352a<\/code><\/span><\/li>\n        <li><span class=\"swatch\" style=\"--swatch:var(--border)\"><\/span><span class=\"swatch-copy\">边框和分隔线<code>#cbc8ba<\/code><\/span><\/li>\n        <li><span class=\"swatch\" style=\"--swatch:var(--on-primary)\"><\/span><span class=\"swatch-copy\">主按钮文字<code>#ffffff<\/code><\/span><\/li>\n      <\/ul>\n      <div class=\"card type\">\n        <p class=\"type-title\">设计记录<\/p>\n        <p class=\"type-demo\">标题字重 <code>700<\/code>，行高 <code>1.15<\/code>。正文 <code>16px<\/code>，行高 <code>1.65<\/code>。<\/p>\n      <\/div>\n    <\/section>\n\n    <section id=\"components\" aria-labelledby=\"components-title\">\n      <h2 id=\"components-title\">组件状态<\/h2>\n      <div class=\"state-grid\">\n        <div class=\"card\">\n          <h3>主按钮<\/h3>\n          <p>悬停或按下时底色加深。用 Tab 可查看焦点轮廓。<\/p>\n          <div class=\"states\">\n            <button class=\"primary\" id=\"sample-button\" type=\"button\">试用主按钮<\/button>\n            <button class=\"primary\" type=\"button\" disabled>禁用<\/button>\n          <\/div>\n          <p id=\"sample-feedback\" role=\"status\"><\/p>\n        <\/div>\n        <div class=\"card\">\n          <h3>响应式卡片<\/h3>\n          <p>卡片圆角为 <code>12px<\/code>。视口宽度不超过 <code>767px<\/code> 时，试样从双列改为单列。<\/p>\n        <\/div>\n      <\/div>\n    <\/section>\n\n    <section id=\"scene\" aria-labelledby=\"scene-title\">\n      <h2 id=\"scene-title\">文档列表<\/h2>\n      <div class=\"card list\">\n        <table>\n          <caption>组件演示。操作仅更新当前样张。<\/caption>\n          <thead><tr><th scope=\"col\">文档<\/th><th scope=\"col\">状态<\/th><th scope=\"col\">操作<\/th><\/tr><\/thead>\n          <tbody>\n            <tr><th scope=\"row\">排版走查<\/th><td id=\"document-state\">未读<\/td><td><button class=\"secondary\" id=\"mark-read\" type=\"button\">标记为已读<\/button><\/td><\/tr>\n          <\/tbody>\n        <\/table>\n        <p id=\"scene-feedback\" role=\"status\"><\/p>\n      <\/div>\n    <\/section>\n  <\/main>\n  <script>\n    document.querySelector('#sample-button').addEventListener('click', () => {\n      document.querySelector('#sample-feedback').textContent = '主按钮已触发。';\n    });\n\n    const markRead = document.querySelector('#mark-read');\n    const documentState = document.querySelector('#document-state');\n    const sceneFeedback = document.querySelector('#scene-feedback');\n    let isRead = false;\n\n    markRead.addEventListener('click', () => {\n      isRead = !isRead;\n      documentState.textContent = isRead ? '已读' : '未读';\n      markRead.textContent = isRead ? '标记为未读' : '标记为已读';\n      sceneFeedback.textContent = isRead ? '排版走查已标记为已读。' : '排版走查已标记为未读。';\n    });\n  <\/script>\n<\/body>\n<\/html>\n", "bytes": 8321, "lines": 159}, "skeleton": {"path": "docs/sources/research/getdesign-home/HTML预览编写指南.md", "name": "preview.html（原创骨架）", "lang": "html", "desc": "原创离线 HTML 骨架 · 演示词元", "content": "<!doctype html>\n<html lang=\"zh-CN\">\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n<title>研究工作区 · 设计样张<\/title>\n<style>\n  /* 演示词元。接入规范时记录每个变量对应的原文词元。 */\n  :root {\n    color-scheme: light;\n    --canvas: #fbfaf8; --surface: #fff; --ink: #202728;\n    --primary: #24564e; --on-primary: #fff; --line: #c8d0cb;\n    --step: 8px; --radius: 10px; --lift: 0 6px 18px #0002;\n  }\n  [data-theme=\"dark\"] {\n    color-scheme: dark;\n    --canvas: #16211f; --surface: #21312d; --ink: #eaf1ed;\n    --primary: #a9d7c8; --on-primary: #172822; --line: #5c746c;\n    --lift: 0 6px 18px #0008;\n  }\n  * { box-sizing: border-box; }\n  body { margin: 0; background: var(--canvas); color: var(--ink);\n         font: 1rem/1.6 system-ui, sans-serif; }\n  main { width: min(62rem, calc(100% - 32px)); margin: 32px auto; }\n  header, section { margin-bottom: calc(var(--step) * 4); }\n  h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; }\n  .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }\n  article, dialog { padding: 16px; border: 1px solid var(--line);\n    border-radius: var(--radius); background: var(--surface); color: var(--ink); }\n  dialog { width: min(28rem, calc(100% - 32px)); box-shadow: var(--lift); }\n  dialog::backdrop { background: #1119; }\n  button { padding: 8px 14px; min-height: 44px; border: 1px solid var(--line);\n    border-radius: var(--radius); color: var(--ink); background: var(--surface); font: inherit; }\n  .primary { background: var(--primary); color: var(--on-primary); }\n  .primary:active { box-shadow: inset 0 0 0 2px currentColor; }\n  button:disabled { opacity: .55; }\n  :focus-visible { outline: 2px solid var(--primary); outline-offset: 3px; }\n  .swatch { background: var(--primary); height: 32px; border-radius: var(--radius); }\n  @media (max-width: 600px) { .grid { grid-template-columns: 1fr; } }\n<\/style>\n<main>\n  <header>\n    <button type=\"button\" id=\"theme\" aria-pressed=\"false\">深色样张<\/button>\n    <h1>研究工作区<\/h1>\n    <p>用同一套词元组织资料卡与操作状态。样式和内容均为演示。<\/p>\n  <\/header>\n  <section aria-labelledby=\"foundation\">\n    <h2 id=\"foundation\">基础词元<\/h2>\n    <div class=\"grid\">\n      <article><div class=\"swatch\" aria-hidden=\"true\"><\/div>\n        <p>主要操作色 <code id=\"color\">#24564e<\/code><\/p><\/article>\n      <article><strong>排版、间距和圆角<\/strong>\n        <p>正文 16px / 1.6，间距基准 8px，卡片圆角 10px。<\/p><\/article>\n    <\/div>\n  <\/section>\n  <section aria-labelledby=\"scene\">\n    <h2 id=\"scene\">场景与状态<\/h2>\n    <div class=\"grid\">\n      <article><h3>资料待归档<\/h3><button type=\"button\" class=\"primary\" id=\"open\">归档资料<\/button><\/article>\n      <article><h3>暂无可整理资料<\/h3><button type=\"button\" disabled>归档资料<\/button><\/article>\n    <\/div>\n    <p id=\"result\" role=\"status\"><\/p>\n  <\/section>\n  <dialog id=\"confirm\" aria-labelledby=\"confirm-title\">\n    <h2 id=\"confirm-title\">确认归档这份示例资料？<\/h2>\n    <form method=\"dialog\"><button value=\"cancel\" autofocus>取消<\/button>\n      <button value=\"confirm\" class=\"primary\">确认归档<\/button><\/form>\n  <\/dialog>\n<\/main>\n<script>\n  const page = document.documentElement;\n  const theme = document.querySelector('#theme');\n  const color = document.querySelector('#color');\n  const dialog = document.querySelector('#confirm');\n  const openButton = document.querySelector('#open');\n  const result = document.querySelector('#result');\n  theme.onclick = () => {\n    const dark = page.dataset.theme !== 'dark';\n    page.dataset.theme = dark ? 'dark' : 'light';\n    theme.setAttribute('aria-pressed', String(dark));\n    color.textContent = getComputedStyle(page).getPropertyValue('--primary').trim();\n  };\n  openButton.onclick = () => { dialog.returnValue = 'cancel'; dialog.showModal(); };\n  dialog.onclose = () => {\n    result.textContent = dialog.returnValue === 'confirm' ? '示例已归档。' : '已取消。';\n    openButton.focus();\n  };\n<\/script>\n<\/html>\n", "bytes": 4117, "lines": 88}, "slot": {"path": ".agents/skills/designforge-real-template/references/extraction-playbook.md", "name": "双 style 插槽结构", "lang": "html", "desc": "基础样式与风格迁移插槽", "content": "<style id=\"real-project-base-styles\">\n  /* 源项目全部真实 CSS 层（已按运行顺序合并并脱敏） */\n<\/style>\n<style id=\"designforge-style-transfer-slot\">\n  /* === DESIGNFORGE STYLE TRANSFER SLOT === */\n  /* 在此处覆盖 :root / [data-theme] 变量或注入目标 DesignForge 设计系统样式 */\n<\/style>\n", "bytes": 324, "lines": 7}}, "skillOrder": ["skill", "engine", "playbook", "qa", "server", "audit"]}</script>
+<script>
+/**
+ * DesignForge Real-Project Template · Courseware Auto-Playback Engine (Proposal 1)
+ * 悬浮多剧本胶囊 + 向上展开多剧本抽屉 + 虚拟鼠标指针 + 人工操作自动让位
+ *
+ * 用法：
+ *   window.DesignForgeCourseware.mount({
+ *     getActivePageKey: () => document.body.dataset.page || 'home',
+ *     pageLabels: { home: '首页', list: '列表页' },
+ *     pageNavOrder: [
+ *       { key: 'home', sel: '.nav[data-page="home"]' },
+ *       { key: 'list', sel: '.nav[data-page="list"]' },
+ *     ],
+ *     scenarios: {
+ *       home: [
+ *         { name: '主流程演示', steps: [{ sel: '#btnScan', tip: '点击执行扫描' }] },
+ *       ],
+ *     },
+ *     navSelector: '.nav',
+ *     stepIntervalMs: 3100,
+ *     idleResumeMs: 7000,
+ *     onInit: () => {},
+ *   });
+ */
+(() => {
+  const STYLE_ID = 'df-courseware-engine-styles';
+  const ENGINE_CSS = `
+    @keyframes dfDemoBtnPulse {
+      0% { box-shadow: 0 0 0 0 rgba(45, 212, 191, .55); }
+      70% { box-shadow: 0 0 0 9px rgba(45, 212, 191, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(45, 212, 191, 0); }
+    }
+    @keyframes dfDemoRippleOut {
+      0% { transform: translate(-50%, -50%) scale(.25); opacity: .95; }
+      100% { transform: translate(-50%, -50%) scale(2.4); opacity: 0; }
+    }
+    .demo-scan-pulse {
+      animation: dfDemoBtnPulse 1.05s ease-out infinite !important;
+      border-color: var(--ui-accent, #2dd4bf) !important;
+    }
+    .demo-ghost-cursor {
+      position: fixed; left: 0; top: 0; z-index: 9999; pointer-events: none;
+      display: flex; align-items: flex-start; gap: 6px; opacity: 0;
+      transition: transform 680ms cubic-bezier(.22, 1, .36, 1), opacity 220ms ease;
+      will-change: transform, opacity;
+    }
+    .demo-ghost-cursor.visible { opacity: 1; }
+    .demo-ghost-cursor svg {
+      width: 22px; height: 22px;
+      filter: drop-shadow(0 3px 6px rgba(0, 0, 0, .45));
+      transition: transform 130ms ease;
+    }
+    .demo-ghost-cursor.clicking svg { transform: scale(.82); }
+    .demo-cursor-tip {
+      margin-top: 16px; padding: 5px 10px; border-radius: 7px;
+      background: rgba(12, 17, 24, .92);
+      border: 1px solid var(--ui-accent, #2dd4bf);
+      color: #f0fdfa; font-size: 12px; font-weight: 600; white-space: nowrap;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, .35);
+    }
+    .demo-click-ripple {
+      position: fixed; z-index: 9998; width: 22px; height: 22px; border-radius: 50%;
+      border: 2px solid var(--ui-accent, #2dd4bf); background: rgba(45, 212, 191, .22);
+      pointer-events: none;
+      animation: dfDemoRippleOut 520ms cubic-bezier(.16, 1, .3, 1) forwards;
+    }
+    .demo-dock-wrap {
+      position: fixed; right: 18px; bottom: 16px; z-index: 96;
+      display: flex; flex-direction: column; align-items: flex-end; gap: 8px;
+      font-family: system-ui, -apple-system, "Segoe UI", "Microsoft YaHei UI", sans-serif;
+    }
+    .demo-popover {
+      width: 344px; max-width: calc(100vw - 32px); padding: 12px; border-radius: 12px;
+      border: 1px solid var(--ui-accent-border, rgba(45, 212, 191, .42));
+      background: var(--ui-surface, #131a24); color: var(--ui-text, #eef3f8);
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .42);
+      display: none; flex-direction: column; gap: 8px;
+    }
+    .demo-popover.open { display: flex; }
+    .demo-pop-head {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--ui-border-soft, #1d2736);
+      font-size: 13px; font-weight: 700;
+    }
+    .demo-pop-head small { font-weight: 500; font-size: 11px; color: var(--ui-muted, #8b9bb4); }
+    .demo-pop-list { display: flex; flex-direction: column; gap: 6px; max-height: 260px; overflow: auto; }
+    .demo-scen-btn {
+      width: 100%; height: auto !important; padding: 9px 11px !important; border-radius: 8px !important;
+      border: 1px solid var(--ui-border, #253142) !important;
+      background: var(--ui-surface-2, #18212e) !important;
+      display: flex !important; flex-direction: column !important; align-items: flex-start !important; gap: 2px !important;
+      text-align: left; cursor: pointer;
+    }
+    .demo-scen-btn.active {
+      border-color: var(--ui-accent, #2dd4bf) !important;
+      background: var(--ui-accent-soft, rgba(45, 212, 191, .13)) !important;
+    }
+    .demo-scen-btn b { font-size: 12px; color: var(--ui-text, #eef3f8); }
+    .demo-scen-btn small { font-size: 11px; color: var(--ui-muted, #8b9bb4); }
+    .demo-scen-btn.active small { color: var(--ui-accent, #2dd4bf); }
+    .demo-mode-bar {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px;
+      padding-top: 8px; border-top: 1px solid var(--ui-border-soft, #1d2736);
+    }
+    .demo-mode-bar button {
+      height: 28px !important; padding: 0 4px !important; font-size: 11px !important;
+      border-radius: 6px !important; cursor: pointer;
+      border: 1px solid var(--ui-border, #253142);
+      background: var(--ui-surface-2, #18212e); color: var(--ui-text, #eef3f8);
+    }
+    .demo-mode-bar button.active {
+      background: var(--ui-accent-soft, rgba(45, 212, 191, .14)) !important;
+      border-color: var(--ui-accent-border, rgba(45, 212, 191, .45)) !important;
+      color: var(--ui-accent, #2dd4bf) !important; font-weight: 700;
+    }
+    .demo-cycle-dock {
+      display: flex; align-items: center; gap: 7px; padding: 5px 8px 5px 11px;
+      border-radius: 99px;
+      border: 1px solid var(--ui-accent-border, rgba(45, 212, 191, .42));
+      background: var(--ui-surface, #131a24); color: var(--ui-text, #eef3f8);
+      font-size: 12px; box-shadow: 0 8px 24px rgba(0, 0, 0, .32);
+    }
+    .demo-cycle-dot {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: var(--ui-accent, #2dd4bf); flex: none;
+    }
+    .demo-cycle-dock.paused .demo-cycle-dot { background: var(--ui-muted, #8b9bb4); }
+    .demo-scen-trigger {
+      height: 26px !important; padding: 0 8px !important; border: 0 !important;
+      background: transparent !important; color: var(--ui-text, #eef3f8) !important;
+      font-size: 12px !important; font-weight: 600 !important; cursor: pointer;
+      white-space: nowrap;
+    }
+    .demo-scen-trigger:hover { background: var(--ui-surface-hover, rgba(255, 255, 255, .06)) !important; border-radius: 99px; }
+    .demo-cycle-dock .demo-mini-btn {
+      height: 26px !important; padding: 0 9px !important; font-size: 11px !important;
+      border-radius: 99px !important; cursor: pointer; white-space: nowrap;
+      border: 1px solid var(--ui-border, #253142);
+      background: var(--ui-surface-2, #18212e); color: var(--ui-text, #eef3f8);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .demo-ghost-cursor { transition: opacity 120ms ease; }
+      .demo-scan-pulse { animation: none !important; }
+    }
+  `;
+
+  let activeInstance = null;
+
+  function mount(config) {
+    if (activeInstance) activeInstance.destroy();
+    const cfg = Object.assign(
+      {
+        getActivePageKey: () => document.body.dataset.page || 'home',
+        pageLabels: {},
+        pageNavOrder: [],
+        scenarios: {},
+        navSelector: '.nav',
+        stepIntervalMs: 3100,
+        idleResumeMs: 7000,
+        defaultMode: 'page-all',
+        onInit: null,
+      },
+      config || {}
+    );
+
+    if (!document.getElementById(STYLE_ID)) {
+      const style = document.createElement('style');
+      style.id = STYLE_ID;
+      style.textContent = ENGINE_CSS;
+      document.head.appendChild(style);
+    }
+
+    const ghost = document.createElement('div');
+    ghost.className = 'demo-ghost-cursor';
+    ghost.innerHTML =
+      '<svg viewBox="0 0 24 24"><path d="M4 3l14 9-6.2 1.4L9 20z" fill="#ffffff" stroke="#0c1118" stroke-width="1.8" stroke-linejoin="round"/></svg>' +
+      '<span class="demo-cursor-tip" id="dfDemoCursorTip">自动演示中</span>';
+    document.body.appendChild(ghost);
+
+    const wrap = document.createElement('div');
+    wrap.className = 'demo-dock-wrap';
+    wrap.innerHTML = `
+      <div class="demo-popover" id="dfDemoPopover" role="dialog" aria-label="本页演示剧本">
+        <div class="demo-pop-head"><span id="dfDemoPopTitle">本页演示剧本</span><small id="dfDemoPopCount"></small></div>
+        <div class="demo-pop-list" id="dfDemoPopList"></div>
+        <div class="demo-mode-bar" role="group" aria-label="演示模式">
+          <button type="button" data-demo-mode="page-all">本页连播</button>
+          <button type="button" data-demo-mode="single">单剧本循环</button>
+          <button type="button" data-demo-mode="tour">跨页巡演</button>
+        </div>
+      </div>
+      <div class="demo-cycle-dock" id="dfDemoDock">
+        <span class="demo-cycle-dot"></span>
+        <button type="button" class="demo-scen-trigger" id="dfDemoScenTrigger">演示就绪 ▾</button>
+        <button type="button" class="demo-mini-btn" id="dfDemoCycleToggle">暂停</button>
+        <button type="button" class="demo-mini-btn" id="dfDemoNextScen">下个</button>
+      </div>`;
+    document.body.appendChild(wrap);
+
+    const popover = wrap.querySelector('#dfDemoPopover');
+    const dock = wrap.querySelector('#dfDemoDock');
+    let manualPaused = false;
+    let userIdleUntil = 0;
+    let playMode = cfg.defaultMode;
+    let activeKey = cfg.getActivePageKey();
+    let scenIdx = 0;
+    let stepIdx = 0;
+
+    function isPlaybackActive() {
+      return !manualPaused && Date.now() >= userIdleUntil;
+    }
+
+    function renderDockAndPopover() {
+      const key = cfg.getActivePageKey();
+      if (key !== activeKey) {
+        activeKey = key;
+        scenIdx = 0;
+        stepIdx = 0;
+      }
+      const list = cfg.scenarios[key] || [];
+      const curScen = list[scenIdx % Math.max(1, list.length)];
+      const waitingUser = !manualPaused && Date.now() < userIdleUntil;
+      dock.classList.toggle('paused', manualPaused || waitingUser);
+      wrap.querySelector('#dfDemoScenTrigger').textContent = curScen
+        ? (waitingUser
+            ? `手动操作中 · ${curScen.name} ▾`
+            : `剧本 ${(scenIdx % list.length) + 1}/${list.length} · ${curScen.name} ▾`)
+        : '本页无剧本';
+      wrap.querySelector('#dfDemoCycleToggle').textContent = manualPaused ? '继续' : '暂停';
+      wrap.querySelector('#dfDemoPopTitle').textContent = `${cfg.pageLabels[key] || key} · 功能剧本`;
+      wrap.querySelector('#dfDemoPopCount').textContent = `${list.length} 个剧本`;
+      wrap.querySelector('#dfDemoPopList').innerHTML = list
+        .map(
+          (s, i) => `
+          <button type="button" class="demo-scen-btn ${i === scenIdx % list.length ? 'active' : ''}" data-pick-scen="${i}">
+            <b>0${i + 1} · ${s.name}</b>
+            <small>${s.steps.length} 步${i === scenIdx % list.length ? ' · 当前选中' : ' · 点击立即播放'}</small>
+          </button>`
+        )
+        .join('');
+      wrap.querySelectorAll('[data-pick-scen]').forEach((b) => {
+        b.onclick = (e) => {
+          e.stopPropagation();
+          scenIdx = Number(b.dataset.pickScen) || 0;
+          stepIdx = 0;
+          manualPaused = false;
+          userIdleUntil = 0;
+          popover.classList.remove('open');
+          renderDockAndPopover();
+          setTimeout(playNextStep, 180);
+        };
+      });
+      wrap.querySelectorAll('[data-demo-mode]').forEach((b) => {
+        b.classList.toggle('active', b.dataset.demoMode === playMode);
+      });
+    }
+
+    wrap.querySelector('#dfDemoScenTrigger').onclick = (e) => {
+      e.stopPropagation();
+      popover.classList.toggle('open');
+      renderDockAndPopover();
+    };
+    wrap.querySelector('#dfDemoCycleToggle').onclick = (e) => {
+      e.stopPropagation();
+      manualPaused = !manualPaused;
+      userIdleUntil = 0;
+      if (manualPaused) ghost.classList.remove('visible');
+      renderDockAndPopover();
+    };
+    wrap.querySelector('#dfDemoNextScen').onclick = (e) => {
+      e.stopPropagation();
+      const list = cfg.scenarios[cfg.getActivePageKey()] || [];
+      if (list.length) {
+        scenIdx = (scenIdx + 1) % list.length;
+        stepIdx = 0;
+      }
+      manualPaused = false;
+      userIdleUntil = 0;
+      renderDockAndPopover();
+      setTimeout(playNextStep, 160);
+    };
+    wrap.querySelectorAll('[data-demo-mode]').forEach((b) => {
+      b.onclick = (e) => {
+        e.stopPropagation();
+        playMode = b.dataset.demoMode;
+        renderDockAndPopover();
+      };
+    });
+
+    const onUserInteract = (e) => {
+      if (!e.isTrusted) return;
+      if (wrap.contains(e.target)) return;
+      popover.classList.remove('open');
+      userIdleUntil = Date.now() + cfg.idleResumeMs;
+      ghost.classList.remove('visible');
+      renderDockAndPopover();
+    };
+    window.addEventListener('pointerdown', onUserInteract, true);
+    window.addEventListener('keydown', onUserInteract, true);
+
+    function glideAndClick(selectorOrEl, tipText, action) {
+      if (!isPlaybackActive()) return;
+      const el =
+        typeof selectorOrEl === 'function'
+          ? selectorOrEl()
+          : typeof selectorOrEl === 'string'
+            ? document.querySelector(selectorOrEl)
+            : selectorOrEl;
+      if (!el) return;
+      const rect = el.getBoundingClientRect();
+      if (!rect.width || !rect.height) return;
+      const x = Math.round(rect.left + rect.width * 0.5);
+      const y = Math.round(rect.top + rect.height * 0.5);
+      const tip = document.getElementById('dfDemoCursorTip');
+      if (tip) {
+        tip.textContent = tipText || '点击操作';
+        tip.style.marginLeft = x > window.innerWidth - 280 ? '-210px' : '0';
+      }
+      ghost.classList.add('visible');
+      ghost.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+      setTimeout(() => {
+        if (!isPlaybackActive()) return;
+        ghost.classList.add('clicking');
+        const ripple = document.createElement('span');
+        ripple.className = 'demo-click-ripple';
+        ripple.style.left = `${x}px`;
+        ripple.style.top = `${y}px`;
+        document.body.appendChild(ripple);
+        setTimeout(() => ripple.remove(), 550);
+        el.classList.add('demo-scan-pulse');
+        try {
+          if (action) action(el);
+          else el.click();
+        } catch (_) {}
+        setTimeout(() => {
+          ghost.classList.remove('clicking');
+          el.classList.remove('demo-scan-pulse');
+        }, 440);
+      }, 720);
+    }
+
+    function playNextStep() {
+      renderDockAndPopover();
+      if (!isPlaybackActive()) return;
+      const key = cfg.getActivePageKey();
+      const list = cfg.scenarios[key];
+      if (!list || !list.length) {
+        ghost.classList.remove('visible');
+        return;
+      }
+      const sIdx = scenIdx % list.length;
+      const scen = list[sIdx];
+      if (stepIdx >= scen.steps.length) {
+        stepIdx = 0;
+        if (playMode === 'page-all') {
+          scenIdx = (sIdx + 1) % list.length;
+        } else if (playMode === 'tour') {
+          if (sIdx + 1 < list.length) {
+            scenIdx = sIdx + 1;
+          } else if (cfg.pageNavOrder.length) {
+            const curNavIdx = cfg.pageNavOrder.findIndex((x) => x.key === key);
+            const nextNav = cfg.pageNavOrder[(curNavIdx + 1) % cfg.pageNavOrder.length];
+            const navBtn = nextNav && document.querySelector(nextNav.sel);
+            if (navBtn) {
+              glideAndClick(navBtn, `跨页巡演 · 进入「${cfg.pageLabels[nextNav.key] || nextNav.key}」`, (b) => b.click());
+              return;
+            }
+          }
+        }
+        renderDockAndPopover();
+      }
+      const nextScen = list[scenIdx % list.length];
+      const st = nextScen.steps[stepIdx];
+      stepIdx += 1;
+      glideAndClick(st.sel, `${nextScen.name}：${st.tip}`, st.act);
+    }
+
+    const navListeners = [];
+    if (cfg.navSelector) {
+      document.querySelectorAll(cfg.navSelector).forEach((nav) => {
+        const fn = (e) => {
+          if (e.isTrusted) userIdleUntil = 0;
+          popover.classList.remove('open');
+          ghost.classList.remove('visible');
+          setTimeout(() => {
+            renderDockAndPopover();
+            playNextStep();
+          }, 420);
+        };
+        nav.addEventListener('click', fn);
+        navListeners.push([nav, fn]);
+      });
+    }
+
+    const initTimer = setTimeout(() => {
+      try {
+        if (typeof cfg.onInit === 'function') cfg.onInit();
+      } catch (_) {}
+      setTimeout(() => {
+        renderDockAndPopover();
+        playNextStep();
+      }, 600);
+    }, 450);
+
+    const loopTimer = setInterval(playNextStep, cfg.stepIntervalMs);
+
+    activeInstance = {
+      playNextStep,
+      renderDockAndPopover,
+      destroy() {
+        clearTimeout(initTimer);
+        clearInterval(loopTimer);
+        window.removeEventListener('pointerdown', onUserInteract, true);
+        window.removeEventListener('keydown', onUserInteract, true);
+        navListeners.forEach(([nav, fn]) => nav.removeEventListener('click', fn));
+        ghost.remove();
+        wrap.remove();
+        activeInstance = null;
+      },
+    };
+    return activeInstance;
+  }
+
+  window.DesignForgeCourseware = {
+    mount,
+    destroy: () => activeInstance && activeInstance.destroy(),
+  };
+})();
+</script>
+<script>
+
+(function () {
+  'use strict';
+
+  var storeEl = document.getElementById('file-store');
+  var STORE = JSON.parse(storeEl.textContent);
+  var FILES = STORE.files;
+
+  function fmtBytes(n) {
+    return n < 1024 ? n + ' B' : (n / 1024).toFixed(1) + ' KB';
+  }
+
+  function copyText(text, btn) {
+    var original = btn.textContent;
+    function done() {
+      btn.textContent = '已复制';
+      setTimeout(function () { btn.textContent = original; }, 1400);
+    }
+    function fallback() {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch (e) { btn.textContent = '复制失败'; }
+      ta.remove();
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(done, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  function lineClass(line, lang) {
+    var t = line.trim();
+    if (!t) return '';
+    if (lang === 'js' && (t.indexOf('//') === 0 || t.indexOf('*') === 0 || t.indexOf('/*') === 0)) return ' cm';
+    if (lang === 'py' && t.charAt(0) === '#') return ' cm';
+    if (lang === 'md' && t.charAt(0) === '#') return ' hd';
+    return '';
+  }
+
+  function renderCode(block, file) {
+    block.textContent = '';
+
+    var head = document.createElement('div');
+    head.className = 'code-head';
+
+    var name = document.createElement('span');
+    name.className = 'name';
+    name.textContent = file.name;
+    head.appendChild(name);
+
+    if (file.desc) {
+      var desc = document.createElement('span');
+      desc.className = 'desc';
+      desc.textContent = file.desc;
+      head.appendChild(desc);
+    }
+
+    var meta = document.createElement('span');
+    meta.className = 'meta';
+    meta.textContent = file.lines + ' 行 · ' + fmtBytes(file.bytes);
+    head.appendChild(meta);
+
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.textContent = '复制全文';
+    btn.addEventListener('click', function () { copyText(file.content, btn); });
+    head.appendChild(btn);
+
+    var scroll = document.createElement('div');
+    scroll.className = 'code-scroll';
+
+    var lines = file.content.replace(/\r\n/g, '\n').split('\n');
+    if (lines.length && lines[lines.length - 1] === '') lines.pop();
+
+    var frag = document.createDocumentFragment();
+    for (var i = 0; i < lines.length; i++) {
+      var row = document.createElement('div');
+      row.className = 'code-line' + lineClass(lines[i], file.lang);
+      var no = document.createElement('span');
+      no.className = 'no';
+      no.textContent = String(i + 1);
+      var tx = document.createElement('span');
+      tx.className = 'tx';
+      tx.textContent = lines[i];
+      row.appendChild(no);
+      row.appendChild(tx);
+      frag.appendChild(row);
+    }
+    scroll.appendChild(frag);
+
+    block.appendChild(head);
+    block.appendChild(scroll);
+  }
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-file]'), function (block) {
+    var key = block.getAttribute('data-file');
+    if (FILES[key]) renderCode(block, FILES[key]);
+  });
+
+  var tabsEl = document.getElementById('fileTabs');
+  var viewerEl = document.getElementById('fileViewer');
+  if (tabsEl && viewerEl) {
+    STORE.skillOrder.forEach(function (key, idx) {
+      var file = FILES[key];
+      var tab = document.createElement('button');
+      tab.type = 'button';
+      tab.className = 'tab';
+      tab.setAttribute('role', 'tab');
+      tab.setAttribute('aria-selected', idx === 0 ? 'true' : 'false');
+      tab.appendChild(document.createTextNode(file.name));
+      var small = document.createElement('small');
+      small.textContent = file.lines + ' 行 · ' + fmtBytes(file.bytes);
+      tab.appendChild(small);
+      tab.addEventListener('click', function () {
+        Array.prototype.forEach.call(tabsEl.querySelectorAll('.tab'), function (t) {
+          t.setAttribute('aria-selected', 'false');
+        });
+        tab.setAttribute('aria-selected', 'true');
+        renderCode(viewerEl, file);
+      });
+      tabsEl.appendChild(tab);
+    });
+    renderCode(viewerEl, FILES[STORE.skillOrder[0]]);
+  }
+
+  var frame = document.getElementById('previewFrame');
+  if (frame && FILES.preview) {
+    frame.srcdoc = FILES.preview.content;
+    var frameToggle = document.getElementById('frameToggle');
+    if (frameToggle) {
+      frameToggle.addEventListener('click', function () {
+        var tall = frame.classList.toggle('tall');
+        frameToggle.textContent = tall ? '收起' : '展开全页';
+      });
+    }
+  }
+
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('aside nav a'));
+  if ('IntersectionObserver' in window && navLinks.length) {
+    var secObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        navLinks.forEach(function (a) {
+          a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'true' : 'false');
+        });
+      });
+    }, { rootMargin: '-12% 0px -72% 0px', threshold: 0 });
+    navLinks.forEach(function (a) {
+      var sec = document.querySelector(a.getAttribute('href'));
+      if (sec) secObserver.observe(sec);
+    });
+  }
+
+  var wb = {
+    page: 'library',
+    filter: 'all',
+    scanned: false,
+    rows: [],
+    queue: [
+      { id: 1, name: '归档 · 排版走查记录', p: 100, state: 'done' },
+      { id: 2, name: '归档 · 组件状态快照', p: 42, state: 'running' },
+      { id: 3, name: '归档 · 色板对照表', p: 0, state: 'failed' }
+    ]
+  };
+
+  var DATA = [
+    { id: 1, title: '排版走查记录', size: '2.4 MB', state: 'todo' },
+    { id: 2, title: '组件状态快照', size: '1.1 MB', state: 'todo' },
+    { id: 3, title: '色板对照表', size: '860 KB', state: 'done' },
+    { id: 4, title: '响应式断点说明', size: '1.9 MB', state: 'todo' },
+    { id: 5, title: '图标栅格样张', size: '3.2 MB', state: 'done' }
+  ];
+
+  var statusEl = document.getElementById('wb-status');
+  var tbody = document.getElementById('wb-tbody');
+  var countEl = document.getElementById('wb-count');
+  var archiveBtn = document.getElementById('wb-archive');
+  var queueEl = document.getElementById('wb-queue');
+
+  function setStatus(text) { statusEl.textContent = text; }
+
+  function visibleRows() {
+    return wb.rows.filter(function (r) {
+      return wb.filter === 'all' || r.state === wb.filter;
+    });
+  }
+
+  function renderRows() {
+    tbody.textContent = '';
+    if (!wb.scanned) {
+      var tr = document.createElement('tr');
+      var td = document.createElement('td');
+      td.colSpan = 4;
+      td.textContent = '尚未扫描，列表为空。';
+      tr.appendChild(td);
+      tbody.appendChild(tr);
+      countEl.textContent = '未选择条目';
+      archiveBtn.disabled = true;
+      return;
+    }
+    var list = visibleRows();
+    if (!list.length) {
+      var empty = document.createElement('tr');
+      var cell = document.createElement('td');
+      cell.colSpan = 4;
+      cell.textContent = '当前筛选条件下没有条目。';
+      empty.appendChild(cell);
+      tbody.appendChild(empty);
+    }
+    list.forEach(function (r) {
+      var tr = document.createElement('tr');
+      tr.setAttribute('data-id', String(r.id));
+
+      var tdCheck = document.createElement('td');
+      var box = document.createElement('input');
+      box.type = 'checkbox';
+      box.setAttribute('aria-label', '选择 ' + r.title);
+      box.addEventListener('change', updateSelection);
+      tdCheck.appendChild(box);
+
+      var th = document.createElement('th');
+      th.scope = 'row';
+      th.className = 'wb-title';
+      th.textContent = r.title;
+
+      var tdSize = document.createElement('td');
+      tdSize.className = 'wb-num';
+      tdSize.textContent = r.size;
+
+      var tdState = document.createElement('td');
+      var badge = document.createElement('span');
+      badge.className = 'wb-state' + (r.state === 'done' ? ' done' : '');
+      badge.textContent = r.state === 'done' ? '已完成' : '待处理';
+      tdState.appendChild(badge);
+
+      tr.appendChild(tdCheck);
+      tr.appendChild(th);
+      tr.appendChild(tdSize);
+      tr.appendChild(tdState);
+      tbody.appendChild(tr);
+    });
+    updateSelection();
+  }
+
+  function updateSelection() {
+    var boxes = Array.prototype.slice.call(tbody.querySelectorAll('input[type="checkbox"]'));
+    var picked = boxes.filter(function (b) { return b.checked; }).length;
+    archiveBtn.disabled = picked === 0;
+    countEl.textContent = picked ? '已选择 ' + picked + ' 项' : '未选择条目';
+  }
+
+  function renderQueue() {
+    queueEl.textContent = '';
+    wb.queue.forEach(function (q) {
+      var li = document.createElement('li');
+      li.setAttribute('data-id', String(q.id));
+
+      var name = document.createElement('span');
+      name.className = 'q-name';
+      name.textContent = q.name;
+
+      var btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'q-btn';
+      btn.textContent = q.state === 'failed' ? '重试' : (q.state === 'done' ? '详情' : '查看');
+      btn.addEventListener('click', function () {
+        setStatus(q.name + '：' + (q.state === 'failed' ? '等待重试。' : (q.state === 'done' ? '任务已完成。' : '正在归档，进度 ' + q.p + '%。')));
+      });
+
+      var bar = document.createElement('span');
+      bar.className = 'q-bar';
+      var fill = document.createElement('span');
+      fill.className = 'q-fill';
+      fill.style.width = q.p + '%';
+      bar.appendChild(fill);
+
+      li.appendChild(name);
+      li.appendChild(btn);
+      li.appendChild(bar);
+      queueEl.appendChild(li);
+    });
+  }
+
+  function scan() {
+    wb.scanned = false;
+    wb.rows = [];
+    renderRows();
+    setStatus('正在扫描目录…');
+    setTimeout(function () {
+      wb.rows = DATA.map(function (d) { return { id: d.id, title: d.title, size: d.size, state: d.state }; });
+      wb.scanned = true;
+      renderRows();
+      setStatus('扫描完成：共 ' + wb.rows.length + ' 项资料，其中 ' + wb.rows.filter(function (r) { return r.state === 'todo'; }).length + ' 项待处理。');
+    }, 900);
+  }
+
+  function switchPage(page) {
+    wb.page = page;
+    Array.prototype.forEach.call(document.querySelectorAll('.wb-nav-btn'), function (b) {
+      b.setAttribute('aria-selected', b.getAttribute('data-page') === page ? 'true' : 'false');
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('.wb-panel'), function (p) {
+      p.hidden = p.getAttribute('data-panel') !== page;
+    });
+    setStatus(page === 'library' ? '资料库：可扫描、筛选并批量归档。' : '处理队列：可重试失败项或清空已完成任务。');
+  }
+
+  document.getElementById('wb-scan').addEventListener('click', scan);
+  document.getElementById('wb-theme').addEventListener('click', function () {
+    var el = document.getElementById('workbench');
+    el.setAttribute('data-wb-theme', el.getAttribute('data-wb-theme') === 'dark' ? 'light' : 'dark');
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.wb-chip'), function (chip) {
+    chip.addEventListener('click', function () {
+      wb.filter = chip.getAttribute('data-filter');
+      Array.prototype.forEach.call(document.querySelectorAll('.wb-chip'), function (c) {
+        c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
+      });
+      renderRows();
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('.wb-nav-btn'), function (b) {
+    b.addEventListener('click', function () { switchPage(b.getAttribute('data-page')); });
+  });
+  archiveBtn.addEventListener('click', function () {
+    var picked = Array.prototype.slice.call(tbody.querySelectorAll('input[type="checkbox"]'))
+      .filter(function (b) { return b.checked; })
+      .map(function (b) { return Number(b.closest('tr').getAttribute('data-id')); });
+    if (!picked.length) return;
+    wb.rows.forEach(function (r) {
+      if (picked.indexOf(r.id) !== -1) r.state = 'done';
+    });
+    renderRows();
+    setStatus('已归档 ' + picked.length + ' 项资料。');
+  });
+  document.getElementById('wb-retry').addEventListener('click', function () {
+    var failed = wb.queue.filter(function (q) { return q.state === 'failed'; });
+    if (!failed.length) { setStatus('队列中没有失败项。'); return; }
+    failed.forEach(function (q) { q.state = 'running'; q.p = 20; });
+    renderQueue();
+    setStatus('正在重试 ' + failed.length + ' 个失败任务…');
+    var timer = setInterval(function () {
+      var running = wb.queue.filter(function (q) { return q.state === 'running'; });
+      if (!running.length) { clearInterval(timer); return; }
+      running.forEach(function (q) {
+        q.p = Math.min(100, q.p + 26);
+        if (q.p >= 100) q.state = 'done';
+      });
+      renderQueue();
+      if (!wb.queue.some(function (q) { return q.state === 'running'; })) {
+        clearInterval(timer);
+        setStatus('重试完成，队列中已无失败项。');
+      }
+    }, 520);
+  });
+  document.getElementById('wb-clear').addEventListener('click', function () {
+    var before = wb.queue.length;
+    wb.queue = wb.queue.filter(function (q) { return q.state !== 'done'; });
+    renderQueue();
+    setStatus('已清空 ' + (before - wb.queue.length) + ' 个已完成任务。');
+  });
+
+  renderRows();
+  renderQueue();
+
+  function mountEngine() {
+    if (!window.DesignForgeCourseware) return;
+    window.DesignForgeCourseware.mount({
+      getActivePageKey: function () { return wb.page; },
+      pageLabels: { library: '资料库', queue: '处理队列' },
+      pageNavOrder: [
+        { key: 'library', sel: '.wb-nav-btn[data-page="library"]' },
+        { key: 'queue', sel: '.wb-nav-btn[data-page="queue"]' }
+      ],
+      navSelector: '.wb-nav-btn',
+      stepIntervalMs: 3100,
+      idleResumeMs: 7000,
+      defaultMode: 'page-all',
+      onInit: function () { if (!wb.scanned) scan(); },
+      scenarios: {
+        library: [
+          {
+            name: '扫描目录并筛选待处理',
+            steps: [
+              { sel: '#wb-scan', tip: '扫描目录并载入资料列表' },
+              { sel: '.wb-chip[data-filter="todo"]', tip: '筛选「待处理」条目' },
+              { sel: '#wb-tbody tr:nth-child(1) input[type="checkbox"]', tip: '勾选第一项资料' },
+              { sel: '#wb-archive', tip: '批量归档所选条目' }
+            ]
+          },
+          {
+            name: '切换底色并查看全部',
+            steps: [
+              { sel: '#wb-theme', tip: '切换工作台底色' },
+              { sel: '.wb-chip[data-filter="all"]', tip: '恢复显示全部条目' },
+              { sel: '#wb-tbody tr:nth-child(2) .wb-title', tip: '查看第二项资料' }
+            ]
+          }
+        ],
+        queue: [
+          {
+            name: '重试失败项',
+            steps: [
+              { sel: '#wb-retry', tip: '重试失败的归档任务' },
+              { sel: '#wb-queue li:nth-child(1) .q-btn', tip: '查看首个任务状态' }
+            ]
+          },
+          {
+            name: '清空已完成任务',
+            steps: [
+              { sel: '#wb-clear', tip: '清空已完成任务' },
+              { sel: '#wb-retry', tip: '再次重试剩余失败项' }
+            ]
+          }
+        ]
+      }
+    });
+  }
+
+  var demoSection = document.getElementById('demo');
+  if ('IntersectionObserver' in window && demoSection) {
+    var demoObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          mountEngine();
+          demoObserver.disconnect();
+        }
+      });
+    }, { threshold: 0.12 });
+    demoObserver.observe(demoSection);
+  } else {
+    mountEngine();
+  }
+})();
+</script>
+</body>
+</html>

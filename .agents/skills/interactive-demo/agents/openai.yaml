@@ -1,0 +1,3 @@
+interface:
+  display_name: "交互演示"
+  short_description: "把功能流程、组件和设计参数做成可操作可重播的离线交互演示"

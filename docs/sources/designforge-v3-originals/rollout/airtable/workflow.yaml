@@ -1,0 +1,24 @@
+asset: airtable
+mode: compare
+status: draft
+inputs:
+  content/design-systems/airtable/specification/DESIGN.md: 7b32869de7c2ab3829f9b9defa43032672b17065ea15d099fd71d9eaf71f6368
+  content/design-systems/airtable/localized/preview.html: fdb0245a25f1f92116f20cd658fed87391d1553c49e105a13902af84a0a1f1d4
+  content/design-systems/airtable/localized/DESIGN.zh.md: 33fc23cebc17000b722e7677000ead17ac2faa96c7da65d5a16a55eab2f8431f
+  content/design-systems/airtable/style.yaml: 18b265a974b5e1121c0fafdbfa13e8b6d271d2a65139d287caa7b7a709d41355
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

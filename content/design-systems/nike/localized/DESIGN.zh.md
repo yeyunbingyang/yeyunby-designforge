@@ -15,7 +15,7 @@ The result is a layout that feels physical — campaign hero, product grid, spor
 **关键特征 :**
 - 编辑活动首屏 `{typography.display-campaign}` (Nike Futura ND, 96px, line-height 0.9,大写)直接烧成全血摄影
 - 纯黑/白/单灰色UI调色板 : `{colors.ink}`, `{colors.canvas}`,以及 `{colors.soft-cloud}` 携带 ~95% 界面框架表面面积
-- Pill geometry everywhere: every CTA, search field, filter chip, and badge uses `{rounded.full}` (30px) or `{rounded.md}` (24px) — there are no sharp-cornered buttons in the system
+- Pill geometry everywhere: every CTA, search field, filter chip, and badge uses `{rounded.lg}` (30px) or `{rounded.md}` (24px) — there are no sharp-cornered buttons in the system
 - 产品卡片半径为零,阴影为零,直接坐上 `{colors.soft-cloud}` 监视背景——照片是卡片
 - Two-tone CTA hierarchy: `{component.button-primary}` (black on anything light) versus `{component.button-secondary}` (`{colors.soft-cloud}` on anything bright) — never both at once on the same surface
 - 8px spacing system with section rhythm at `{spacing.section}` (48px) creating consistent vertical breathing across PLP, PDP, and editorial pages
@@ -331,8 +331,6 @@ All interactive elements meet WCAG AAA (44×44px minimum). Pills (`{component.bu
 - **袋和许愿名单** 图标状态变体(填充的计数徽章)在捕获的页面中不可见。
 
 ## 设计词元原值
-
-以极强的排版对比为基础的第一摄影商业系统——高高的大写Futura 显示的锁被烧成编辑运动图像,坐在密集、中立、近乎单一的迷你零售胶囊形黑色CTA的染色体上,灰色搜索和标签胶囊形,以及紧凑的 8px品牌的声音是运动、动力学和 absolute:纯黑色,纯白色,单软表面灰色,以及故意的一小组语义强调色(销售红,成功绿,受约束的类别锡)——每个色调瞬间都保留给编辑摄影或定价信号,从不装饰界面框架.
 
 ```yaml
 ---

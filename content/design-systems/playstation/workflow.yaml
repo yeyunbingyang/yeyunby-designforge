@@ -1,0 +1,24 @@
+asset: playstation
+mode: compare
+status: draft
+inputs:
+  content/design-systems/playstation/specification/DESIGN.md: f6217bf5ec7ee2fc0c1194bc167ef46e0b4af3587653cc6fd50da4d360e562aa
+  content/design-systems/playstation/localized/preview.html: db49d866156080f8331f2d65a6cb775c5fe1b5ddd871d8ec48c7ab9d0e2a73ae
+  content/design-systems/playstation/localized/DESIGN.zh.md: 13c51146fb15495c4564bee295dca667922df8d4f27b2d970b78d8d49f830eab
+  content/design-systems/playstation/style.yaml: 5971dbd9bcb09f5e04194cb8ebddd905bb555774d81249413d6e9375cc331075
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

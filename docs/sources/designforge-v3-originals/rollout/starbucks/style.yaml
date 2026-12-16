@@ -1,0 +1,18 @@
+status: draft
+brand: Starbucks
+styleName: 米白阶梯绿菜单风
+summary: 多档深浅绿和米白交替，让饮品与点单入口保持统一层次。适合饮品菜单，不适合科技终端。
+aliases:
+- 暖米白与四阶品牌绿
+- Layered green cafe
+tags:
+- 暖色
+- 绿色
+- 餐饮
+- 饮品菜单
+overview: Layered green cafe · Starbucks
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖米白与四阶品牌绿」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

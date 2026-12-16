@@ -1,0 +1,131 @@
+schemaVersion: 3
+id: tesla
+type: design-system
+brand: Tesla
+status: review
+style:
+  name: 全屏摄影极简浮控
+  nameEn: Fullscreen minimal
+  summary: 大幅汽车照片主导整屏，少量悬浮控件让用户直接选购。适合车型展示，不适合多列报表。
+  overview: Fullscreen minimal · Tesla
+  aliases:
+  - 全屏摄影与精简控件
+  - Fullscreen minimal
+  tags:
+  - 极简
+  - 摄影
+  - 留白
+  - 车型展示
+  suitableFor:
+  - 车型展示
+  unsuitableFor:
+  - 多列报表
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 让整幅汽车摄影承担页面背景，悬浮的精简配置控件随选择更新金额。
+source:
+  url: https://getdesign.md/tesla/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/tesla
+  originalHash: 5f70acb060ddaa778a1e70eb6e787684e272dc6a84072e1a6bdedb949e32e4b0
+  photograph:
+    title: Tesla Model 3 (2023) Autofrühling Ulm IMG 9282.jpg
+    url: https://commons.wikimedia.org/wiki/File:Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg
+    author: Alexander-93
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg/1280px-Tesla_Model_3_%282023%29_Autofr%C3%BChling_Ulm_IMG_9282.jpg
+    sha256: 76b8d045f8f96805ff00ba825b3b9c9297a88889af3336a0bd54663a251d2256
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: d613122027ddac9857af315926a013645aa63a0017400718220033dfaec1dd3f
+  specificationHash: d847faf6bf98dd89dffbb1e80eca56d0c3e9a50f5920d37893d32a425df2a900
+  translationHash: 812dc8399f900cac669453a0293af046e191e4bfb17849281b1a2c8e14b464b1
+  coverSourceHash: d613122027ddac9857af315926a013645aa63a0017400718220033dfaec1dd3f
+cover:
+  source: index.html
+  hash: 0cacfc16810c36b9d1d5e5e3c8e7c7a4178ef83a898bfb14cf3a89af73412632
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:37+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: tesla
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/tesla/specification/DESIGN.md: 5f70acb060ddaa778a1e70eb6e787684e272dc6a84072e1a6bdedb949e32e4b0
+      content/design-systems/tesla/localized/preview.html: 3e2c9d76a4ba73dcd4459f869e2537d9a58c15de92a88efd1dfca7c7ae30b7f9
+      content/design-systems/tesla/localized/DESIGN.zh.md: 2e20334fd77eff6031d4f0aea3ed3e486e7ad78c6ee358873365e319d914950c
+      content/design-systems/tesla/style.yaml: 80f1a9f8dc751240963e55861bffaa2679cc76b3c74b1a6c470b6febd7928477
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/tesla
+  batch: 7
+experience:
+  id: tesla-lab
+  title: 车款与选装报价
+  type: local-teaching
+  parameter: 轮毂尺寸
+  action: 保存配置
+  engine: DesignForgeDemo
+  motion: 车灯掠光

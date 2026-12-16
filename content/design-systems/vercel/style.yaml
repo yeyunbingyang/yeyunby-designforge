@@ -1,0 +1,19 @@
+status: draft
+brand: Vercel
+styleName: 黑白细线工程网格
+summary: 细灰线在黑白表面划出技术网格，产品模块沿统一轴线排列。适合部署服务，不适合手作市集。
+aliases:
+- 黑白细线技术网格
+- Technical grid
+tags:
+- 黑白
+- 网格
+- 极简
+- 开发者
+- 部署服务
+overview: Technical grid · Vercel
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑白细线技术网格」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #171717、ink #171717'

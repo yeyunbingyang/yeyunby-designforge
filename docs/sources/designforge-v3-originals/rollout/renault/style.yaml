@@ -1,0 +1,18 @@
+status: draft
+brand: Renault
+styleName: 黑白亮黄汽车图录
+summary: 黑白排版稳定车型图录的节奏，亮黄把配置入口从照片中分离。适合汽车选购，不适合低刺激阅读。
+aliases:
+- 黑白汽车版式与亮黄
+- Yellow automotive
+tags:
+- 明亮
+- 黄色
+- 摄影
+- 汽车选购
+overview: Yellow automotive · Renault
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑白汽车版式与亮黄」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #ffed00、ink #000000'

@@ -1,0 +1,24 @@
+asset: dell-1996
+mode: compare
+status: draft
+inputs:
+  content/design-systems/dell-1996/specification/DESIGN.md: 3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca
+  content/design-systems/dell-1996/localized/preview.html: 79ccfc678de59d6a5a1a627ebf503d5ee2896e757321af72069c78b250c62a57
+  content/design-systems/dell-1996/localized/DESIGN.zh.md: f0c01b505606d3d49c23ffa6361abea54f5f9cc880fba906025b5df631c3dbf5
+  content/design-systems/dell-1996/style.yaml: 7aa6fdfe2e016da2603847b565a4b82c0b7602ff8c436e8275875fac683c4934
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 与 docs/product/design-system-style-drafts.yaml 归纳字段一致，待人工确认。
+issues: []
+nextAction: 核对来源许可与英文规范，复查 dell-1996 的词元、中文初译及样张差异。

@@ -52,7 +52,7 @@ Renault举手展示家庭, 强烈的偏重字重 700 时 间
 <!-- source:body -->
 ## Overview
 
-Renault's marketing surfaces are unapologetically high-contrast: a
+Renault's Turkish marketing surfaces are unapologetically high-contrast: a
 white canvas for browsing, a black canvas for product storytelling, and a
 single Sunlight Yellow accent (`{colors.primary}` — `#ffed00`) reserved for
 the most consequential actions. The brand's modernised flat diamond logo sets
@@ -771,8 +771,6 @@ and used on floating elements like the configurator's sticky summary bar.
 </details>
 
 ## 设计词元原值
-
-Renault网络存在对齐了新现代 Renault 钻石(钻石) 2021 平线的rhombus mark),带有鲜明的黑白页面底色,标志的太阳光黄色强调色,以及专有的 NouvelR 显示类型面。 系统读作自信,摄影-第一汽车——在中性或大气背景上装有大型首屏汽车,平面或圆形的容器,以及一个小型的纪律调色板,每个有色元素都是故意的. 铺设网格,满腔横幅,并反复出现"配置"的表面(白牌,黄牌强调色点,中性产品铬),搭载大众市场经销商的语气,不进入奢侈品.
 
 ```yaml
 ---

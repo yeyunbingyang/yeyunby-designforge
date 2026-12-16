@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "expo",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "f3660ec8bc207fee491f0fe6cc21573dadb75947f12aba928090d0758391ab6e",
+        "DESIGN.zh.md": "fea352077865e711773e4d15c96341fd7bb2cb8042e3c02520739ab5503fdcc6",
+        "index.html": "61599fc991b67877d3e41235ed7921e34da342d5a880bddec5cfb9baac732800",
+        "cover.webp": "587a9afe473b349cfb4e40c074a411a9fbf2763cde413540bf10bb4e9cc0f288",
+        "metadata.yaml": "74e70c58b6ddab5c4370273c99fee650a5145a3b1cfe8b05a60ff8a3f257b522"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 214 个字段，例如 colors.accent-link-bright, colors.accent-preview, colors.accent-warning",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 217 项，差异 0 项",
+        "content\\design-systems\\expo\\DESIGN.md SHA256=f3660ec8bc207fee491f0fe6cc21573dadb75947f12aba928090d0758391ab6e",
+        "content\\design-systems\\expo\\index.html SHA256=61599fc991b67877d3e41235ed7921e34da342d5a880bddec5cfb9baac732800",
+        "content\\design-systems\\expo\\DESIGN.zh.md SHA256=fea352077865e711773e4d15c96341fd7bb2cb8042e3c02520739ab5503fdcc6",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 60 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "e69d42f81577f4da3fbebd5dcc07e049c4f8664113af05fa283e66a26332fd71",
+        "workflow.yaml": "ca04c6bc581003da47788ed1b29419d7960e5598ecde4cd0b5f37385d7ffb20f",
+        "specification/DESIGN.md": "f3660ec8bc207fee491f0fe6cc21573dadb75947f12aba928090d0758391ab6e",
+        "localized/DESIGN.zh-en.md": "abbd77c3989c20845d452e5e0a04df8f8783334a5c0056d8bacbfdcf6a352c1e",
+        "localized/DESIGN.zh.md": "fea352077865e711773e4d15c96341fd7bb2cb8042e3c02520739ab5503fdcc6",
+        "localized/directory-hero.webp": "a12e0427c2701a41d570b8c1cce1e654263591d0e70bd3365a2382e0d9e1b3c9",
+        "localized/preview-dark.html": "4cbd0b80393a45e066d489ad456bd6d772e697fbcd0d50220487545b915080a2",
+        "localized/preview.html": "99c98a8147029d8eaf9fa06602df563cd6ad067293b84633f847a93de8a44fa1"
+      },
+      "missing": [],
+      "id": "expo",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

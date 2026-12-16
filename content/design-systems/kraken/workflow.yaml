@@ -1,0 +1,24 @@
+asset: kraken
+mode: compare
+status: draft
+inputs:
+  content/design-systems/kraken/specification/DESIGN.md: 935b1c8cad0bebe2c357d0004cb58db7b25aad15e6e489cbeb65af8b4f65f1b4
+  content/design-systems/kraken/localized/preview.html: 14f51cc31d516016e8077391ccb41b9235d340771d6971e5339702cf21bf8976
+  content/design-systems/kraken/localized/DESIGN.zh.md: 4b2950a70219b21cd9349946b25ecef5bdd96d9287e4898aff2af45b969f5204
+  content/design-systems/kraken/style.yaml: 6f3873addf1fcb905816ab3b09f135bd30e053644932ed74f6d8941afc2fb154
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

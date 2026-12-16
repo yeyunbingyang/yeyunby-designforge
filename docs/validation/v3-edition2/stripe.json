@@ -1,0 +1,90 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "stripe",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "bfa168997e37c23571aeaeb8ace2deb4ff19c5d84c6b28897d0d976292556039",
+        "DESIGN.zh.md": "ed6d4bf2e41f55902e347b3cac5c7be200d6f643316c82554697bed7d6f65493",
+        "index.html": "d888b9a06350badfc086775454b7313978c62f52e55afe3be6244781d3ca5b0f",
+        "cover.webp": "f5cb4a83379236221846e91a31f63bf6005bdab1963dd4b4d3d9b769a2f33c37",
+        "metadata.yaml": "7cc35bac9efae6aa265f520576a806fce20442b325b1bcbcf265b7487fb8532c"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 199 个字段，例如 colors.brand-dark-900, colors.canvas, colors.canvas-cream",
+        "没有可核对的静态参数，需检查渲染后的页面",
+        "封面与实测首页存在像素差异，需复核压缩及画面内容"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 202 项，差异 0 项",
+        "content\\design-systems\\stripe\\DESIGN.md SHA256=bfa168997e37c23571aeaeb8ace2deb4ff19c5d84c6b28897d0d976292556039",
+        "content\\design-systems\\stripe\\index.html SHA256=d888b9a06350badfc086775454b7313978c62f52e55afe3be6244781d3ca5b0f",
+        "content\\design-systems\\stripe\\DESIGN.zh.md SHA256=ed6d4bf2e41f55902e347b3cac5c7be200d6f643316c82554697bed7d6f65493",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 49 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "c331cb226d0e7c7dc429c17758bfb852a7006322f95d505743f538b376bcfd6a",
+        "workflow.yaml": "ddfea02bb29078e116d4e6d675c51761836b7d64f1eeeed6c2798f083a531308",
+        "specification/DESIGN.md": "bfa168997e37c23571aeaeb8ace2deb4ff19c5d84c6b28897d0d976292556039",
+        "localized/DESIGN.zh-en.md": "01643a13a70b34798340a215fbd8f12045a80a9835d07ad4dde17821ff5bff4c",
+        "localized/DESIGN.zh.md": "254f1c3ed406d3f4e6b58b28d16de1c69a2ee06f3abb71fe916d7c1ccf5968f0",
+        "localized/directory-hero.webp": "abe468ab0d9de866bf3a754259fb38bdf4976875e38e51d8c5eb1dae861a7da2",
+        "localized/preview-dark.html": "7eba7b8f717fe845dda323f555d1864c42e526116fcdd94a1db1c44d7ab559e5",
+        "localized/preview.html": "0ac46c164996f4a0ddb14d08583ba830c90c7e2b1e453f72150a0cff7c13bba9"
+      },
+      "missing": [],
+      "id": "stripe",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

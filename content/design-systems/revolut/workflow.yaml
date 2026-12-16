@@ -1,0 +1,24 @@
+asset: revolut
+mode: compare
+status: draft
+inputs:
+  content/design-systems/revolut/specification/DESIGN.md: 83612891b690e4f50ebfd291ad608d085c97c5d18bc379abc84c12676b4b50d0
+  content/design-systems/revolut/localized/preview.html: eb1937162a171b03b6534d73b4e7ad6d9508e407004c69908c786971bab3bbee
+  content/design-systems/revolut/localized/DESIGN.zh.md: e040d9bd8ddd12d061e8794f209fcd8ff5930dfce22c93366e12c124af5b0318
+  content/design-systems/revolut/style.yaml: 08151a680957090e3bf645f3a0ef40bf94e8a777bb6b0fa2bb299e6599492c53
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

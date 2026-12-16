@@ -1,0 +1,18 @@
+status: draft
+brand: Together AI
+styleName: 近黑暖光模型展台
+summary: 暖色光效在近黑背景里圈出视觉中心，让技术能力有明确展示区。适合模型服务，不适合办公表格。
+aliases:
+- 近黑底与暖色光效
+- Warm glow AI
+tags:
+- 深色
+- 暖色
+- AI
+- 模型服务
+overview: Warm glow AI · Together AI
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「近黑底与暖色光效」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #000000、ink #000000'

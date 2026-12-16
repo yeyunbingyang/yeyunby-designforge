@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: cal
+type: design-system
+brand: Cal.com
+status: review
+style:
+  name: 白底黑键极简日历
+  nameEn: Monochrome scheduling
+  summary: 黑白对照减少日历格的干扰，黑色操作键提示下一步。适合预约排期，不适合沉浸影展。
+  overview: Monochrome scheduling · Cal.com
+  aliases:
+  - 黑白极简预约
+  - Monochrome scheduling
+  tags:
+  - 明亮
+  - 黑白
+  - 极简
+  - SaaS
+  - 预约排期
+  suitableFor:
+  - 预约排期
+  unsuitableFor:
+  - 沉浸影展
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 日历用等宽格线对齐日期，白底黑键突出可用时段，选中态保持高反差。
+source:
+  url: https://getdesign.md/cal/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/cal
+  originalHash: ac36710e4847cf378c868ac6b126cf5bf8f8f706011bfdbcfdb08867b8586096
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 55ae3ae2b18831c8321bb91d4b69cedda5a9b38cd8d8539b8c7d2ec4664bb11d
+  specificationHash: ac36710e4847cf378c868ac6b126cf5bf8f8f706011bfdbcfdb08867b8586096
+  translationHash: 310748eb110acdf84dbb5e03c4d57020a228ed9202ce6a2206c986b6e20bca9c
+  coverSourceHash: 55ae3ae2b18831c8321bb91d4b69cedda5a9b38cd8d8539b8c7d2ec4664bb11d
+cover:
+  source: index.html
+  hash: 70bcd0c794e5ea8156174a8b6838ce8c6d04eb860319b4ed73411efd0bf3f331
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:07+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: cal
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/cal/specification/DESIGN.md: ac36710e4847cf378c868ac6b126cf5bf8f8f706011bfdbcfdb08867b8586096
+      content/design-systems/cal/localized/preview.html: bab84cba90f14e0158fb0b594c86827aa21b044a0d011de2f5b136471775a8d1
+      content/design-systems/cal/localized/DESIGN.zh.md: af3bd906e9776d3d2a6b3766c0988451e99bc0ff27df4c4f24b5173abc52fac2
+      content/design-systems/cal/style.yaml: cd7d5781c941eafb4460254e05a56fcfb5aa21f1b701aa6be909f48de66d1f6d
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/cal
+  batch: 1
+experience:
+  id: cal-lab
+  title: 跨时区会议预约
+  type: local-teaching
+  parameter: 会议时长
+  action: 锁定时段
+  engine: DesignForgeDemo
+  motion: 日历选期

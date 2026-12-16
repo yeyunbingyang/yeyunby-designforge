@@ -1,0 +1,24 @@
+asset: oura
+mode: compare
+status: draft
+inputs:
+  content/design-systems/oura/specification/DESIGN.md: 55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12
+  content/design-systems/oura/localized/preview.html: 6c76c8efae96a9f58318e39863e59e33d819deb1dbf3cc7f9a7098c9d60f6e70
+  content/design-systems/oura/localized/DESIGN.zh.md: 4684ad51871c68fd84b50e0d7902e31ce388adb74f6bc0861ad5be68f3f0e421
+  content/design-systems/oura/style.yaml: 6187a2178ff17da6299b6144e51e40d2f40b861336023990744014dae05a528e
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

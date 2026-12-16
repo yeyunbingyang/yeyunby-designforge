@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: mercury
+type: design-system
+brand: Mercury
+status: review
+style:
+  name: 墨紫与浅灰金融分层
+  nameEn: Ink violet banking
+  summary: 墨紫深面和浅灰内容区形成明暗层次，蓝紫操作贯穿两种表面。适合企业银行，不适合儿童游戏。
+  overview: Ink violet banking · Mercury
+  aliases:
+  - 深墨紫金融界面
+  - Ink violet banking
+  tags:
+  - 紫色
+  - 金融
+  - 留白
+  - 企业银行
+  suitableFor:
+  - 企业银行
+  unsuitableFor:
+  - 儿童游戏
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 墨紫与浅灰区分总览和明细。币种、金额和审批状态保持一致的阅读顺序。
+source:
+  url: https://getdesign.md/mercury/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/mercury
+  originalHash: 6c75643d30f70102765b9e533dd155e104e543cf4663ed970199b4239757c6f4
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: c54a4a22a44f0fdf9f6e81a7d1f3b99f14d327b716dc39614fef8c9a15760818
+  specificationHash: 6c75643d30f70102765b9e533dd155e104e543cf4663ed970199b4239757c6f4
+  translationHash: b5714a5706400f6774bac86eb3f81e72f93ef48e116e15a1b98c4c2af615bc39
+  coverSourceHash: c54a4a22a44f0fdf9f6e81a7d1f3b99f14d327b716dc39614fef8c9a15760818
+cover:
+  source: index.html
+  hash: 3d5efd7fed7e183597bb2ea9e139a8710b3f46bfb4ed539a1048b07332d178b2
+  dependencies: {}
+  generatedAt: '2026-12-14T15:22:09+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: mercury
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/mercury/specification/DESIGN.md: 6c75643d30f70102765b9e533dd155e104e543cf4663ed970199b4239757c6f4
+      content/design-systems/mercury/localized/preview.html: 3bc994aff482cae661705ecf8a8bdf8dea5d4350d5df4028bb74c455bf4a79e8
+      content/design-systems/mercury/localized/DESIGN.zh.md: af7a2aba58ed6425c9fbe53bcfb2306957fc5abac04e8b118488b317fbc0cc17
+      content/design-systems/mercury/style.yaml: 6cfdebb6b3b6286dcba9b6261904c9d14aaaa44be5dac13c5d13434a566ded84
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/mercury
+  batch: 3
+experience:
+  id: mercury-lab
+  title: 审核企业预算
+  type: local-teaching
+  parameter: 预算金额
+  action: 提交模拟审核
+  engine: DesignForgeDemo
+  motion: 账单逐行入账

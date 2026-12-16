@@ -8,10 +8,11 @@ colors:
   on-primary: "#ffffff"
   ink: "#000000"
   body: "#959494"
-  hairline: "#959494"
+  hairline: "#ebebeb"
   canvas: "#ffffff"
   canvas-dark: "#010120"
   surface-dark-soft: "#313641"
+  hairline-on-dark: "#26263a"
   on-dark: "#ffffff"
   accent-orange: "#fc4c02"
   accent-magenta: "#ef2cc1"
@@ -358,13 +359,13 @@ Surfaces alternate aggressively: a `{colors.canvas-dark}` (`#010120`) band for h
 - **Hairline / Canvas Soft** (`{colors.hairline}` — `#ebebeb`): The brand's single soft surface tone — used for data-table header rows, toggle-pill rails, and 1 px dividers between table rows.
 - **Canvas Dark** (`{colors.canvas-dark}` — `#010120`): The brand's dark hero surface; appears on `hero-band-dark` and `research-band-dark`.
 - **Hairline** (`{colors.hairline}` — `#ebebeb`): 1 px dividers on light surfaces — table rows, card chrome, badge borders.
-- **Hairline on Dark** (`{colors.surface-dark-soft}` — `#26263a`): 1 px dividers and badge backgrounds on `{colors.canvas-dark}` surfaces; pre-blended from the brand's translucent-white-on-dark hairline.
+- **Hairline on Dark** (`{colors.hairline-on-dark}` — `#26263a`): 1 px dividers and badge backgrounds on `{colors.canvas-dark}` surfaces; pre-blended from the brand's translucent-white-on-dark hairline.
 - **Surface Dark Soft** (`{colors.surface-dark-soft}` — `#313641`): A slightly lighter dark fill used inside dark-band cards.
 
 ### Text
 - **Ink** (`{colors.ink}` — `#000000`): Every heading and body paragraph on light surfaces.
-- **Body** (`{colors.body}` — `#999999`): Secondary text — captions, table cell secondary values, footer link text. Pre-blended from the brand's translucent-black 40 % body color.
-- **Body Muted** (`{colors.body}` — `#999999`): The all-caps mono-eyebrow text color on light surfaces also rides on this token — there is no separate "mute" tone, the brand keeps secondary text consistent with caption text.
+- **Body** (`{colors.body}` — `#959494`): Secondary text — captions, table cell secondary values, footer link text. Pre-blended from the brand's translucent-black 40 % body color.
+- **Body Muted** (`{colors.body}` — `#959494`): The all-caps mono-eyebrow text color on light surfaces also rides on this token — there is no separate "mute" tone, the brand keeps secondary text consistent with caption text.
 - **On Dark** (`{colors.on-dark}` — `#ffffff`): All text on `{colors.canvas-dark}` surfaces.
 
 ### Semantic

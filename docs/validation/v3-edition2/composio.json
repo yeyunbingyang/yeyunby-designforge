@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "composio",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "47e99b1f98c243fce4bff230287b15df9aa87f070587a7d3529ec60a697317ef",
+        "DESIGN.zh.md": "2b7ba2b0f6699bbfea96b1abdaba105291b359a3f4d18866b3f304a259410e8f",
+        "index.html": "a003079168b0fe9aa9c576296d2f7b05ef34b241445864425f286c35d6fc0b0d",
+        "cover.webp": "4a56fd823291a65706a9830e8f2858b6d83213b7815da43de1a9a630e26e0a8f",
+        "metadata.yaml": "16f75cd81c97263ec82f5eefb9f7d55fc76c3375b0358de4914d1a0b0760b5bc"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 208 个字段，例如 colors.accent-cyan, colors.accent-violet, colors.body",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 211 项，差异 0 项",
+        "content\\design-systems\\composio\\DESIGN.md SHA256=47e99b1f98c243fce4bff230287b15df9aa87f070587a7d3529ec60a697317ef",
+        "content\\design-systems\\composio\\index.html SHA256=a003079168b0fe9aa9c576296d2f7b05ef34b241445864425f286c35d6fc0b0d",
+        "content\\design-systems\\composio\\DESIGN.zh.md SHA256=2b7ba2b0f6699bbfea96b1abdaba105291b359a3f4d18866b3f304a259410e8f",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 53 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "be806287220bb69483c18c82481caffca997445a14d0f2c75beffcf60d72f420",
+        "workflow.yaml": "27a622c98591cb9a6532a0dec134d3b85dd647502845cebcc43eedcedf504843",
+        "specification/DESIGN.md": "47e99b1f98c243fce4bff230287b15df9aa87f070587a7d3529ec60a697317ef",
+        "localized/DESIGN.zh-en.md": "8cd6ab8dab3e9cc2498d1cdeb7c97c9c9cb7683979aca615c54341b3dc0df4e5",
+        "localized/DESIGN.zh.md": "c47a3a44398d778fe49a1692157b4829d032d51d2df7587152b704d4a34bfebc",
+        "localized/directory-hero.webp": "aac14c90d238521fb292d0ad4bef1c5075ed2932a873094eb92cc2e129af5c3f",
+        "localized/preview-dark.html": "f3a354b7f1779735b20da57681279ddba8fe1caaca5ea5420ebb607b56622f4f",
+        "localized/preview.html": "ac2669d3f0ee2f17d6d7a214d5fcc0c53b41b6833e1329561ec2fdd0ee6a5fa4"
+      },
+      "missing": [],
+      "id": "composio",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

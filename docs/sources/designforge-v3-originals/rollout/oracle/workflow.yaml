@@ -1,0 +1,24 @@
+asset: oracle
+mode: compare
+status: draft
+inputs:
+  content/design-systems/oracle/specification/DESIGN.md: c608db1cbc44c5d6a6409be82340c28fed83863fd3f0a1d4f57327a964ac8938
+  content/design-systems/oracle/localized/preview.html: 560eca1cd803ddcb7522b138cec2c0ab314c559e47604d042269eaf7cf5884c3
+  content/design-systems/oracle/localized/DESIGN.zh.md: 814d97601287bc6008bb3f3ba3f7ae3b445d79d69f257dd62c5d8520ee456e27
+  content/design-systems/oracle/style.yaml: fdff96429ae5d2a192210bfb744da79279515d65eca0121f428a1ebcf7d00fc3
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

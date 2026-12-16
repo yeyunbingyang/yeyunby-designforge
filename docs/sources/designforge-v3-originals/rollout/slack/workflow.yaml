@@ -1,0 +1,25 @@
+asset: slack
+mode: compare
+status: draft
+inputs:
+  content/design-systems/slack/specification/DESIGN.md: ba4b0ec9b2816043ce840b76d3cdd61967bbc6561101cc901bf67def3d4b9e2f
+  content/design-systems/slack/localized/preview.html: 2e6d5cfec22f1f6bfb972d112354b6a3a1c9cfe128f473b5eb7ac0e7abb7a7af
+  content/design-systems/slack/localized/DESIGN.zh.md: 7b37005dbc63215863f6aa21b4995991247da64f3d79a61c868d355294b33c6d
+  content/design-systems/slack/style.yaml: 588af2782fd096f235da1d1228fffdc6ff39fb986fbc0cb804697bae4c4660c6
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

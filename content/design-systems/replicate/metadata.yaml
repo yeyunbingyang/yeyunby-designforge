@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: replicate
+type: design-system
+brand: Replicate
+status: review
+style:
+  name: 暖白橙标模型目录
+  nameEn: Orange model gallery
+  summary: 暖白页面用橙色标出可执行操作，模型示例保持主角地位。适合模型试用，不适合奢华展厅。
+  overview: Orange model gallery · Replicate
+  aliases:
+  - 暖底亮橙开发者风
+  - Orange model gallery
+  tags:
+  - 暖色
+  - 橙色
+  - 开发者
+  - 模型试用
+  suitableFor:
+  - 模型试用
+  unsuitableFor:
+  - 奢华展厅
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 暖白底给模型输出预留空间，橙色标明运行状态。输入与结果使用可比的尺寸标签。
+source:
+  url: https://getdesign.md/replicate/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/replicate
+  originalHash: 1c543fcf279a197cc42cb8baaa48fed33129a7a0b1470f59f8ee2de59540acc1
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 269fdddd217370d71adaf49f83851b034573649e2e4fec6b5842e5d5df0f1c7d
+  specificationHash: 1c543fcf279a197cc42cb8baaa48fed33129a7a0b1470f59f8ee2de59540acc1
+  translationHash: 6ce63fc2cdebd30c7e1fb0c5a1fae99be188688c957001c969d2815ed6573c0e
+  coverSourceHash: 269fdddd217370d71adaf49f83851b034573649e2e4fec6b5842e5d5df0f1c7d
+cover:
+  source: index.html
+  hash: a4fe3bb552de8658c8d15c65a9dd20fb9889ae3f10e2f008eb17a697076b60c1
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:15+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: replicate
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/replicate/specification/DESIGN.md: 1c543fcf279a197cc42cb8baaa48fed33129a7a0b1470f59f8ee2de59540acc1
+      content/design-systems/replicate/localized/preview.html: 70168e579954dfce1b1d4044ffeba7b37bb4f43f1c6f66b955657a39ce4f0fbc
+      content/design-systems/replicate/localized/DESIGN.zh.md: 21e778ba4d64ab2e0d3c7b33976047dce7c57f215c72bff47259bcad1b4a9112
+      content/design-systems/replicate/style.yaml: 28e292118365753c85ddd9ea3fd2661858e844841476918aadd05cf9bb68475c
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/replicate
+  batch: 5
+experience:
+  id: replicate-lab
+  title: 比较图像处理倍率
+  type: local-teaching
+  parameter: 输出倍率
+  action: 生成尺寸预览
+  engine: DesignForgeDemo
+  motion: 分辨率递进

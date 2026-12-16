@@ -1,0 +1,18 @@
+status: draft
+brand: Supabase
+styleName: 黑白分层翠绿操作
+summary: 黑白表面切换时保留翠绿操作色，用户能快速辨认入口。适合开发后台，不适合复古纸刊。
+aliases:
+- 黑白表面与翠绿操作
+- Emerald developer
+tags:
+- 明暗
+- 绿色
+- 开发者
+- 开发后台
+overview: Emerald developer · Supabase
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑白表面与翠绿操作」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #3ecf8e、ink #171717'

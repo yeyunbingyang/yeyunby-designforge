@@ -1,0 +1,18 @@
+status: draft
+brand: Tesla
+styleName: 全屏摄影极简浮控
+summary: 大幅汽车照片主导整屏，少量悬浮控件让用户直接选购。适合车型展示，不适合多列报表。
+aliases:
+- 全屏摄影与精简控件
+- Fullscreen minimal
+tags:
+- 极简
+- 摄影
+- 留白
+- 车型展示
+overview: Fullscreen minimal · Tesla
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「全屏摄影与精简控件」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

@@ -1,0 +1,131 @@
+schemaVersion: 3
+id: renault
+type: design-system
+brand: Renault
+status: review
+style:
+  name: 黑白亮黄汽车图录
+  nameEn: Yellow automotive
+  summary: 黑白排版稳定车型图录的节奏，亮黄把配置入口从照片中分离。适合汽车选购，不适合低刺激阅读。
+  overview: Yellow automotive · Renault
+  aliases:
+  - 黑白汽车版式与亮黄
+  - Yellow automotive
+  tags:
+  - 明亮
+  - 黄色
+  - 摄影
+  - 汽车选购
+  suitableFor:
+  - 汽车选购
+  unsuitableFor:
+  - 低刺激阅读
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 黑白车型图录使用一条明黄强调线提示当前选项，续航信息按对齐的数字列显示。
+source:
+  url: https://getdesign.md/renault/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/renault
+  originalHash: d1dfb43d9ee268a113c3047f25c9a844fabdea17aa6dad2d9c9d7125b68445cb
+  photograph:
+    title: Renault 5 E-Tech Electric DSC 7279.jpg
+    url: https://commons.wikimedia.org/wiki/File:Renault_5_E-Tech_Electric_DSC_7279.jpg
+    author: Alexander Migl
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Renault_5_E-Tech_Electric_DSC_7279.jpg/1280px-Renault_5_E-Tech_Electric_DSC_7279.jpg
+    sha256: 6324a4180d0d7b71cf1449aaa4266b8ec61b57d63451e1ed1987b2b94c368090
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 816fd92b17238faa0914b1c76790da11ad8296a063893ad2e3e7ef5836f7d60a
+  specificationHash: d1dfb43d9ee268a113c3047f25c9a844fabdea17aa6dad2d9c9d7125b68445cb
+  translationHash: 24010fda84b7f014b007da9d9a59bbaad641420a24c1ca6c12694d8e5277275b
+  coverSourceHash: 816fd92b17238faa0914b1c76790da11ad8296a063893ad2e3e7ef5836f7d60a
+cover:
+  source: index.html
+  hash: 577dc71e796c3f2f65575ce607dc8e0055e7ee5f716897ebca65515b542bf464
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:14+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: renault
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/renault/specification/DESIGN.md: d1dfb43d9ee268a113c3047f25c9a844fabdea17aa6dad2d9c9d7125b68445cb
+      content/design-systems/renault/localized/preview.html: 8f8655bf49d7a855789ef101ab6a92b44bd8276186151b68af55cf854f97b159
+      content/design-systems/renault/localized/DESIGN.zh.md: e48256fefe8841672c6a81dac21ce6720d7269df7ae04495e2bb46aacd79e873
+      content/design-systems/renault/style.yaml: 2945563eedb46b2bad481fd48320d8ca61e8d4e79b341291e77815daf4e148a4
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/renault
+  batch: 5
+experience:
+  id: renault-lab
+  title: 规划电动车补能
+  type: local-teaching
+  parameter: 出行里程
+  action: 估算充电次数
+  engine: DesignForgeDemo
+  motion: 补能进度

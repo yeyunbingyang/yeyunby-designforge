@@ -1,0 +1,132 @@
+schemaVersion: 3
+id: runwayml
+type: design-system
+brand: Runway
+status: review
+style:
+  name: 黑白电影编辑风
+  nameEn: Film editorial
+  summary: 黑白文字退到画面边缘，用电影画幅组织作品观看顺序。适合影像作品，不适合复杂表单。
+  overview: Film editorial · Runway
+  aliases:
+  - 电影摄影与编辑式黑白
+  - Film editorial
+  tags:
+  - 黑白
+  - 摄影
+  - AI
+  - 影像作品
+  suitableFor:
+  - 影像作品
+  unsuitableFor:
+  - 复杂表单
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 让电影画幅占据主视野，黑白工具贴近边缘，时间码使用稳定的数字宽度。
+source:
+  url: https://getdesign.md/runwayml/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/runwayml
+  originalHash: a3129955facd3b77b7acac6fe9a8ded6cda6c4b58b6229c5fc7cb23527651370
+  photograph:
+    title: Tunnel View, Yosemite Valley, Yosemite NP - Diliff.jpg
+    url: https://commons.wikimedia.org/wiki/File:Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg
+    author: Diliff
+    license: CC BY-SA 3.0
+    terms: https://creativecommons.org/licenses/by-sa/3.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg/1280px-Tunnel_View%2C_Yosemite_Valley%2C_Yosemite_NP_-_Diliff.jpg
+    sha256: 0ae8a7e693cd5da48355d3fcbe9d829b682f0f7dbde8573ec53a914a20edfd7f
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 8531be796b74db1922cff19fe5451ad453806b590b9ed2f79be7df726dce1da9
+  specificationHash: f0d46bc29c491ddf0fe00067d8d13845dcb505001073f3f2f264ddd7c6d99c28
+  translationHash: 1760e54419112a7236dbd91f078b178c386b236c40513b34af26454c466c4ff6
+  coverSourceHash: 8531be796b74db1922cff19fe5451ad453806b590b9ed2f79be7df726dce1da9
+cover:
+  source: index.html
+  hash: 236cfaec63c13bbc558370439a088bf3eaa849ee627fdde67b8bd4f70e3c85f5
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:33+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: runwayml
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/runwayml/specification/DESIGN.md: a3129955facd3b77b7acac6fe9a8ded6cda6c4b58b6229c5fc7cb23527651370
+      content/design-systems/runwayml/localized/preview.html: 119b91f531bd30a69c41cde20186699bd8a0a87111df44d988b813faa81a5dfe
+      content/design-systems/runwayml/localized/DESIGN.zh.md: 629db5537a287d1c025ca0595e560ec4fc67248c001ac99f58dfba1acdea70f7
+      content/design-systems/runwayml/style.yaml: 5184824b06b56bd056a0f50d06f9ab92ab9a06006e0510991b2525725a347893
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/runwayml
+  batch: 7
+experience:
+  id: runwayml-lab
+  title: 裁剪镜头并设定时长
+  type: local-teaching
+  parameter: 入点
+  action: 预览剪辑
+  engine: DesignForgeDemo
+  motion: 剪辑游标

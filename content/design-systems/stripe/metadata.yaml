@@ -1,0 +1,122 @@
+schemaVersion: 3
+id: stripe
+type: design-system
+brand: Stripe
+status: review
+style:
+  name: 紫色渐变轻字排版
+  nameEn: Purple gradient
+  summary: 彩色渐变提供视觉重量，较轻的文字让支付服务说明保持通透。适合支付平台，不适合纯文字公告。
+  overview: Purple gradient · Stripe
+  aliases:
+  - 紫色渐变与轻字重
+  - Purple gradient
+  tags:
+  - 明亮
+  - 紫色
+  - 渐变
+  - 金融
+  - 支付平台
+  suitableFor:
+  - 支付平台
+  unsuitableFor:
+  - 纯文字公告
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 紫色渐变与轻字重标题建立支付页面的视觉节奏。订单摘要用深色文字区分费用与合计。
+source:
+  url: https://getdesign.md/stripe/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/stripe
+  originalHash: bfa168997e37c23571aeaeb8ace2deb4ff19c5d84c6b28897d0d976292556039
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: d888b9a06350badfc086775454b7313978c62f52e55afe3be6244781d3ca5b0f
+  specificationHash: bfa168997e37c23571aeaeb8ace2deb4ff19c5d84c6b28897d0d976292556039
+  translationHash: ed6d4bf2e41f55902e347b3cac5c7be200d6f643316c82554697bed7d6f65493
+  coverSourceHash: d888b9a06350badfc086775454b7313978c62f52e55afe3be6244781d3ca5b0f
+cover:
+  source: index.html
+  hash: f5cb4a83379236221846e91a31f63bf6005bdab1963dd4b4d3d9b769a2f33c37
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:24+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: stripe
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/stripe/specification/DESIGN.md: bfa168997e37c23571aeaeb8ace2deb4ff19c5d84c6b28897d0d976292556039
+      content/design-systems/stripe/localized/preview.html: 0ac46c164996f4a0ddb14d08583ba830c90c7e2b1e453f72150a0cff7c13bba9
+      content/design-systems/stripe/localized/DESIGN.zh.md: 254f1c3ed406d3f4e6b58b28d16de1c69a2ee06f3abb71fe916d7c1ccf5968f0
+      content/design-systems/stripe/style.yaml: c331cb226d0e7c7dc429c17758bfb852a7006322f95d505743f538b376bcfd6a
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/stripe
+  batch: 5
+experience:
+  id: stripe-lab
+  title: 试算结账页总额
+  type: local-teaching
+  parameter: 订单金额
+  action: 模拟结账
+  engine: DesignForgeDemo
+  motion: 光谱斜切

@@ -1,0 +1,122 @@
+schemaVersion: 3
+id: sanity
+type: design-system
+brand: Sanity
+status: review
+style:
+  name: 深色红标内容编辑风
+  nameEn: Red editorial
+  summary: 深色版式上少量红色打断长段信息，强调内容编辑的操作节点。适合内容平台，不适合亲子绘本。
+  overview: Red editorial · Sanity
+  aliases:
+  - 红色强调的内容版式
+  - Red editorial
+  tags:
+  - 深色
+  - 红色
+  - 阅读
+  - 内容平台
+  suitableFor:
+  - 内容平台
+  unsuitableFor:
+  - 亲子绘本
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 深色编辑区用红色提示发布动作。草稿和预览并排，变更状态独立显示。
+source:
+  url: https://getdesign.md/sanity/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/sanity
+  originalHash: 56d6de7be296286a8d3ff4e2325e713fcba4439fd60f432a689c6d7387744040
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 22fdf202fd1d61cd7df12d9a6f9812984a15352f822a4d0f5618151bbc2ce436
+  specificationHash: cc1b6fc9ec06ab8185735a73e2563f1fd68889aab5e62551f0479eb304ce0fa8
+  translationHash: 950eff181a5a209b9813422c908fe93eeb73c50aff7580b92c352fc9ad26ea62
+  coverSourceHash: 22fdf202fd1d61cd7df12d9a6f9812984a15352f822a4d0f5618151bbc2ce436
+cover:
+  source: index.html
+  hash: c1363006fdb894a0275cf75217cfa499ee916f717fbf9e980a2b9ff97b96e409
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:33+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: sanity
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/sanity/specification/DESIGN.md: 56d6de7be296286a8d3ff4e2325e713fcba4439fd60f432a689c6d7387744040
+      content/design-systems/sanity/localized/preview.html: 0974ff3d8a935a24c0bd899cf5d36849bed3338403a4e226eee5d1a8ce304f68
+      content/design-systems/sanity/localized/DESIGN.zh.md: de7f430c84f1dea9d542ca893a06c888606cbb941b47e9b0469d3ac88afc6b00
+      content/design-systems/sanity/style.yaml: 56f7013166df8d0581c9973228ac39c66218c4d6a18e35001f4be4b4561de30a
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/sanity
+  batch: 7
+experience:
+  id: sanity-lab
+  title: 预览文章发布版本
+  type: local-teaching
+  parameter: 摘要行数
+  action: 模拟发布
+  engine: DesignForgeDemo
+  motion: 文章校样

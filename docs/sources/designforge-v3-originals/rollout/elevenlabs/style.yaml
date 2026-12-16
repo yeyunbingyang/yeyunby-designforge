@@ -1,0 +1,18 @@
+status: draft
+brand: ElevenLabs
+styleName: 浅灰柔光渐变球体
+summary: 克制的灰白文字区衬托柔和彩色球体，给抽象声音一个视觉焦点。适合音频工具，不适合密集表格。
+aliases:
+- 暖白与柔和渐变球体
+- Gradient orb
+tags:
+- 明亮
+- 渐变
+- AI
+- 音频工具
+overview: Gradient orb · ElevenLabs
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖白与柔和渐变球体」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #f5f5f5、primary #292524、ink #0c0a09'

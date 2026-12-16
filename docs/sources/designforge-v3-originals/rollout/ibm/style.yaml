@@ -1,0 +1,18 @@
+status: draft
+brand: IBM
+styleName: 企业蓝直角网格
+summary: 严谨的纵横网格对齐标题和信息块，企业蓝统一行动入口。适合企业软件，不适合自由拼贴。
+aliases:
+- 企业蓝与结构网格
+- Carbon grid
+tags:
+- 明亮
+- 蓝色
+- 网格
+- 企业软件
+overview: Carbon grid · IBM
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「企业蓝与结构网格」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #0f62fe、ink #161616'

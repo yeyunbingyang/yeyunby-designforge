@@ -1,0 +1,24 @@
+asset: resend
+mode: compare
+status: draft
+inputs:
+  content/design-systems/resend/specification/DESIGN.md: 7e3db0fba54006e97ef2cb828eac6df22df0a804a45992c102584ef366b83d1a
+  content/design-systems/resend/localized/preview.html: f5defa3bfcc9969c930c105005b8018dd863d266a6c186c090d09570586e9ea9
+  content/design-systems/resend/localized/DESIGN.zh.md: 8e6b88fc82eb17225fb446c0248acd155c65f04c01231a6d969ebf8bf7073f26
+  content/design-systems/resend/style.yaml: 81ec1a1c54ff89e4c8098853180fa982f2575eb106f527e077e477ce2a298e32
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

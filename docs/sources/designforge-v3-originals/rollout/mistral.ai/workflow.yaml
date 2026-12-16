@@ -1,0 +1,24 @@
+asset: mistral.ai
+mode: compare
+status: draft
+inputs:
+  content/design-systems/mistral.ai/specification/DESIGN.md: ce3f0bba49b1f067c0dc9309f85f581de446f66015fc388a4fe38909211ba19c
+  content/design-systems/mistral.ai/localized/preview.html: c4e928cb6856a230358af5488617068a2ba70dfa1fac478195c4781243f0d86d
+  content/design-systems/mistral.ai/localized/DESIGN.zh.md: af07715a0aa21f99aa2fcf9649a03ca18de0be8e72cff7a2b5a036efb43b5a90
+  content/design-systems/mistral.ai/style.yaml: a22da4995dc5dd3219753fc3897ec22138cb1ee95bba71849bdd6508be09678f
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

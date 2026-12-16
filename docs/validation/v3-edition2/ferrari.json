@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "ferrari",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "05678e98b32ff14b2ba6b50c70a9c3c9ec11d4b1f63de165dfe5a7feed204403",
+        "DESIGN.zh.md": "b180132d7267a83e2a7199e8196b2dfb64666627a82f5d9aa355c9f7d4cf6cd8",
+        "index.html": "93fec6523af02f67278d2455fb399fa279b6f65cee3624536675fb5ab5ad8bc2",
+        "cover.webp": "77fa6a3d7880d832e8e183bf4a9526fa4782d00a731babb6fb70078e249e393f",
+        "metadata.yaml": "b460aee1217b831e6c478f09cbe518d39c9205021e9dc27671b457a297502754"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 218 个字段，例如 colors.accent-yellow, colors.accent-yellow-hypersail, colors.body",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 221 项，差异 0 项",
+        "content\\design-systems\\ferrari\\DESIGN.md SHA256=05678e98b32ff14b2ba6b50c70a9c3c9ec11d4b1f63de165dfe5a7feed204403",
+        "content\\design-systems\\ferrari\\index.html SHA256=93fec6523af02f67278d2455fb399fa279b6f65cee3624536675fb5ab5ad8bc2",
+        "content\\design-systems\\ferrari\\DESIGN.zh.md SHA256=b180132d7267a83e2a7199e8196b2dfb64666627a82f5d9aa355c9f7d4cf6cd8",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 55 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "14fe5e9f3f3c0dab2734fef4db447630b2e108b7be0ce912f49b4251379a0d4d",
+        "workflow.yaml": "9e44934d98e8393160cdf9e5996a762cdaeac6f0ec783e7730321382d97f10a4",
+        "specification/DESIGN.md": "05678e98b32ff14b2ba6b50c70a9c3c9ec11d4b1f63de165dfe5a7feed204403",
+        "localized/DESIGN.zh-en.md": "5e623eae0599a691b5d1fa892d32d310aad706570d322d022d60e91d11c8d121",
+        "localized/DESIGN.zh.md": "1719f50f1dccedfa96befbc2a84593ca8536bbaa0261ed46eda8e1c040ec1abd",
+        "localized/directory-hero.webp": "845b65dc0a16051613413143ac43f1b56c6fe2c85eebe3b7b71dedfbc5025555",
+        "localized/preview-dark.html": "3e2647e09e2caf875a3a89d0386cd81a3044709270149d1a96bd005b32639dc2",
+        "localized/preview.html": "7b4fafbf83b6e0184c18adba9ece2c9be9ca357bdef82da8dd826e050510550b"
+      },
+      "missing": [],
+      "id": "ferrari",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

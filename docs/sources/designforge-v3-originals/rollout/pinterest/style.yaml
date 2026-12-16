@@ -1,0 +1,18 @@
+status: draft
+brand: Pinterest
+styleName: 红色操作图片瀑布流
+summary: 错落的图片列保留不同画幅，红色标记收藏动作。适合灵感图库，不适合逐列数据比较。
+aliases:
+- 红色强调的图片瀑布流
+- Masonry feed
+tags:
+- 明亮
+- 红色
+- 摄影
+- 灵感图库
+overview: Masonry feed · Pinterest
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「红色强调的图片瀑布流」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #e60023、ink #000000'

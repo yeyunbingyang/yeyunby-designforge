@@ -1,0 +1,24 @@
+asset: nerdwallet
+mode: compare
+status: draft
+inputs:
+  content/design-systems/nerdwallet/specification/DESIGN.md: b9edc88be752b09a7fa278619c3f4ea3c10b176720886b7c98835953dc0e001b
+  content/design-systems/nerdwallet/localized/preview.html: 1edbdaa068a5a636177766688f4e76af68d4b9a906e3a7be5b4b80e9b16d81b2
+  content/design-systems/nerdwallet/localized/DESIGN.zh.md: 8312c099d807f3186a3a3c274772c684435cac5639ccd272467a39def3f47d6d
+  content/design-systems/nerdwallet/style.yaml: ef972825a7f3e84e54eefd68f487e569a9702f0c6a9cdcb90e85c908b74167f7
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';style-src 'unsafe-inline';script-src 'unsafe-inline'">
+<title>DesignForge · 交互演示工坊</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f6f0;color:#172e28;font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;--ui-surface:#123e34;--ui-accent:#daff8b;--ui-border:#568076;--ui-muted:#bccec8;--ui-surface-2:#204c42;--ui-text:white}
+main,header{width:min(1060px,90%);margin:auto}header,.row,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{padding:23px 0;border-bottom:1px solid #d5ddd6}header strong{letter-spacing:-.6px;font-size:21px}main{padding:48px 0 145px}
+button{font:inherit;color:inherit;border-radius:9px;border:1px solid #becfc5;background:transparent;cursor:pointer;padding:8px 15px}button:hover{border-color:#85a299}button:focus-visible,input:focus-visible{outline:3px solid #cb7200;outline-offset:3px}
+nav button{border:none}button[aria-pressed=true],.primary{background:#123e34;color:white}
+h1,h2,p{margin:0 0 12px}h1{font-size:clamp(30px,4.2vw,52px);letter-spacing:-.05em;line-height:1.2}small,.hint{color:#536d63}small{letter-spacing:1px}.work{display:grid;grid-template-columns:1.55fr 1fr;margin-top:28px;border-radius:23px;border:1px solid #d4ddd5;background:white;overflow:hidden}
+.canvas{display:grid;place-items:center;min-height:374px;background-color:#dfe9de;background-image:radial-gradient(#b1c7b8 1px,transparent 1px);background-size:15px 15px;padding:24px}.tools{padding:30px}label{display:block;font-weight:600;margin:18px 0}input{width:100%;accent-color:#18634c;display:block;margin-top:12px}output{float:right;font-family:Consolas,monospace}
+#sample{width:min(100%,310px);background:white;box-shadow:0 8px 28px #2140321a;overflow:hidden}
+#sample svg{display:block;width:100%;border-radius:inherit}#sample b{font-size:21px}#sample .row{margin-top:12px}#badge{background:#dfff99;color:#143d33;border-radius:24px;padding:3px 9px;font-size:12px}
+#guide{margin-top:25px;max-width:720px}.flow{width:min(100%,355px);padding:24px;background:white;border-radius:18px}.flow button{margin:3px}.flow p{margin:16px 0}.flow button[hidden],[hidden]{display:none!important}
+@media(max-width:730px){main{padding-top:25px}.work{grid-template-columns:1fr}.canvas{min-height:235px;padding:14px}.tools{padding:18px}#sample{max-width:240px}header{padding:12px 0}button{padding:7px 10px}}
+</style>
+<body data-page="shape">
+<header><strong>DesignForge　/　交互演示</strong><nav><button id="tabShape" onclick="show('shape')">01　参数试验</button><button id="tabSearch" onclick="show('search')">02　搜索恢复</button></nav></header>
+<main id="lab">
+<div id="shape">
+<h1>一张卡片，两种距离</h1>
+<p class="hint">圆角改变轮廓，内边距决定内容与边缘的距离。拖动滑块，看看两者如何配合。</p>
+<div class="work">
+<div class="canvas"><div id="sample">
+<svg viewBox="0 0 300 144" role="img" aria-label="落日下的松林与山丘"><rect width="300" height="144" fill="#fed698"/><circle cx="204" cy="65" r="40" fill="#ff8353"/><path d="M0 104L100 40L205 113L300 60V144H0Z" fill="#7c9a79"/><path d="M0 100Q80 158 226 83L300 114V144H0Z" fill="#38624f"/><path d="M0 115L33 118L53 40L73 119L90 78L105 127Q150 144 300 98V144H0Z" fill="#173e33"/></svg>
+<div class="row"><b>山间日落</b><span id="badge">示例</span></div><small>自然景观　/　插画</small>
+</div></div>
+<div class="tools"><small>01　视觉参数</small><h2>卡片样式</h2>
+<label>圆角半径 <output id="radiusVal"></output><input type="range" id="radius" min="0" max="44" value="14"></label>
+<label>内边距 <output id="spaceVal"></output><input type="range" id="space" min="4" max="36" value="16"></label>
+<button onclick="defaults()">恢复初始值</button></div>
+</div></div>
+<div id="search" hidden>
+<h1>没有结果，怎么继续？</h1><p class="hint">试着找一间可住六人的小屋。放宽人数时，目的地与日期仍会保留。</p>
+<div class="work"><div class="canvas"><div class="flow">
+<small>湖畔　/　本周末</small><h2>入住人数</h2>
+<button id="four" onclick="choose(4)">4 人</button><button id="six" onclick="choose(6)">6 人</button><button class="primary" id="find" onclick="search()">搜索</button>
+<p id="result" role="status"></p><button id="recover" hidden onclick="choose(4);search()">改为 4 人重新搜索</button>
+</div></div><div class="tools"><small>02　功能组织</small><h2>保留已选条件</h2><p>这里演示“空状态恢复”。只改动导致无结果的条件，用户就不用重新填写整份表单。</p><p class="hint">房源数量为本地模拟，无真实预订。</p><button onclick="defaults()">重置条件</button></div></div>
+</div>
+<p class="hint" id="guide">右下角可选剧本、单步、重播或重置。手动操作会暂停演示，静置 7 秒后继续。点“暂停”可保持手动模式。所有数值仅用于教学。</p>
+</main>
+<!-- DESIGNFORGE_DEMO_ENGINE -->
+<script>
+const byId=id=>document.getElementById(id);
+let count=4;
+function draw(){
+ for(const [id,prop] of [['radius','borderRadius'],['space','padding']]){
+  const value=byId(id).value+'px';
+  byId('sample').style[prop]=value;
+  byId(id+'Val').value=value;
+ }
+}
+function choose(n){
+ count=n;
+ byId('four').setAttribute('aria-pressed',n===4);
+ byId('six').setAttribute('aria-pressed',n===6);
+ byId('result').textContent='已选 '+n+' 人，等待搜索';
+ byId('recover').hidden=true;
+}
+function search(){
+ byId('result').textContent=count>4?'没有适合 6 人的房源':'找到 1 间小屋 · 湖畔 · 本周末 · 4 人';
+ byId('recover').hidden=count<=4;
+}
+function defaults(){byId('radius').value=14;byId('space').value=16;draw();choose(4)}
+function show(key){
+ document.body.dataset.page=key;
+ byId('shape').hidden=key!=='shape';byId('search').hidden=key!=='search';
+ byId('tabShape').setAttribute('aria-pressed',key==='shape');
+ byId('tabSearch').setAttribute('aria-pressed',key==='search');defaults()
+}
+byId('radius').oninput=byId('space').oninput=draw;
+show('shape');
+window.DesignForgeDemo.mount({
+ root:document.body,navSelector:'nav button',defaultMode:'tour',
+ pageLabels:{shape:'参数试验',search:'搜索恢复'},
+ pageNavOrder:[{key:'shape',sel:'#tabShape'},{key:'search',sel:'#tabSearch'}],
+ onReset:defaults,scrollIntoView:true,
+ scenarios:{
+  shape:[
+   {name:'圆角对比',steps:[{sel:'#radius',value:0,tip:'先观察直角轮廓'},{sel:'#radius',value:34,tip:'加大半径，注意卡片四角的变化'}]},
+   {name:'留白对比',steps:[{sel:'#space',value:6,tip:'内边距缩小，内容更贴近边缘'},{sel:'#space',value:32,tip:'加大内边距，卡片内部空间更宽松'}]}
+  ],
+  search:[
+   {name:'恢复搜索',steps:[{sel:'#six',tip:'将入住条件改为六人'},{sel:'#find',tip:'提交条件，观察空状态'},{sel:'#recover',tip:'放宽人数并保留日期和目的地'}]},
+   {name:'直接搜索',steps:[{sel:'#four',tip:'选择四人入住'},{sel:'#find',tip:'找到符合全部条件的小屋'}]}
+  ]
+ }
+});
+</script></body></html>

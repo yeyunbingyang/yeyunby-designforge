@@ -1,0 +1,19 @@
+status: draft
+brand: Stripe
+styleName: 紫色渐变轻字排版
+summary: 彩色渐变提供视觉重量，较轻的文字让支付服务说明保持通透。适合支付平台，不适合纯文字公告。
+aliases:
+- 紫色渐变与轻字重
+- Purple gradient
+tags:
+- 明亮
+- 紫色
+- 渐变
+- 金融
+- 支付平台
+overview: Purple gradient · Stripe
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「紫色渐变与轻字重」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #533afd、ink #0d253d'

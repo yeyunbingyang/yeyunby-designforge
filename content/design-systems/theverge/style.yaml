@@ -1,0 +1,18 @@
+status: draft
+brand: The Verge
+styleName: 荧光撞色杂志版
+summary: 荧光色打破常规新闻层级，强烈对照让头条从密集版面跳出。适合科技媒体，不适合法律资料。
+aliases:
+- 荧光配色的杂志版式
+- Neon magazine
+tags:
+- 深色
+- 多彩
+- 阅读
+- 科技媒体
+overview: Neon magazine · The Verge
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「荧光配色的杂志版式」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

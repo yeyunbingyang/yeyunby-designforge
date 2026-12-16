@@ -1,0 +1,18 @@
+status: draft
+brand: Kraken
+styleName: 白底紫键轻阴影
+summary: 紫色圆角按钮聚焦交易入口，极浅阴影只提示层级。适合数字资产，不适合重装饰海报。
+aliases:
+- 白底品牌紫交易界面
+- Purple soft shadow
+tags:
+- 明亮
+- 紫色
+- 金融
+- 数字资产
+overview: Purple soft shadow · Kraken
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「白底品牌紫交易界面」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

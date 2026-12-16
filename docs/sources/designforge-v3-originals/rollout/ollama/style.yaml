@@ -1,0 +1,19 @@
+status: draft
+brand: Ollama
+styleName: 白底单色等宽终端
+summary: 黑白等宽文字把操作步骤排得像终端命令，装饰退到最少。适合本地模型，不适合摄影杂志。
+aliases:
+- 单色等宽终端
+- Monochrome terminal
+tags:
+- 明亮
+- 黑白
+- 等宽
+- 开发者
+- 本地模型
+overview: Monochrome terminal · Ollama
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「单色等宽终端」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #000000、ink #000000'

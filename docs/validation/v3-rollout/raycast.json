@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "raycast",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "1b409535ba29a8726dabd5e0747dd7c316eb51d4d8e81122c8e588e20730b5b9",
+        "DESIGN.zh.md": "4e2cb5fa88ce1c3fd8c650a66063c38b66740ca1d47b7c354c0803280e52a7f9",
+        "index.html": "5e396553a282317868fb7e033bc13f9fd7ebec52531f4b7675308c434cab7ce5",
+        "cover.webp": "9b4e4d95b812ac5bfbd1b9351f24a6a1c78b33d49611b7cb280c51f3f16a0541",
+        "metadata.yaml": "81e7ebe02e4719a49252048dc72972282b352b6730ffa106b46d0f59173faab0"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 268 个字段，例如 colors.accent-blue, colors.accent-blue-soft, colors.accent-green",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 272 项，差异 0 项",
+        "content\\design-systems\\raycast\\DESIGN.md SHA256=1b409535ba29a8726dabd5e0747dd7c316eb51d4d8e81122c8e588e20730b5b9",
+        "content\\design-systems\\raycast\\index.html SHA256=5e396553a282317868fb7e033bc13f9fd7ebec52531f4b7675308c434cab7ce5",
+        "content\\design-systems\\raycast\\DESIGN.zh.md SHA256=4e2cb5fa88ce1c3fd8c650a66063c38b66740ca1d47b7c354c0803280e52a7f9",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 61 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "bab470461198e87f11e9444ae0ebbcd29d1d11abf809df2407e8276c8ad351f6",
+        "workflow.yaml": "b1b2540d8c761e6c75495f3d113ceaffd77e5796351255b29729041745c0d036",
+        "specification/DESIGN.md": "1b409535ba29a8726dabd5e0747dd7c316eb51d4d8e81122c8e588e20730b5b9",
+        "localized/DESIGN.zh-en.md": "fa491cb237567c2a58f7768a1be96dab5297600e47a3ad98e95adb630b5f663a",
+        "localized/DESIGN.zh.md": "4e2cb5fa88ce1c3fd8c650a66063c38b66740ca1d47b7c354c0803280e52a7f9",
+        "localized/directory-hero.webp": "8e32e6d62105f2b4f96e134471e97221e611f5257f4a86550108b46fc9f689ff",
+        "localized/preview-dark.html": "46578a2afc81adbf86eb6b9ae205eaa85097dde20db04613a5244bde497c3227",
+        "localized/preview.html": "759665423139914af693fe034474df56bd3651b9a4c23dbc8589ebc367b56838"
+      },
+      "missing": [],
+      "id": "raycast",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

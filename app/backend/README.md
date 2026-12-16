@@ -10,7 +10,11 @@
     pip install -e ".[dev]"
     # Windows PowerShell: Copy-Item .env.example .env
     # macOS / Linux: cp .env.example .env
+    python -m alembic upgrade head
+    python -m app.modules.resources.service
     uvicorn app.main:app --reload --host 127.0.0.1 --port 28717
+
+首次启动先迁移再索引，升级前备份 SQLite。服务运行时用 `POST /api/v1/catalog/reindex` 重扫，停服后才能使用上述命令行导入。只运行一个服务进程。通过 `GET /api/v1/catalog/counts` 查看统计。
 
 健康检查：http://127.0.0.1:28717/health
 API 文档：http://127.0.0.1:28717/docs

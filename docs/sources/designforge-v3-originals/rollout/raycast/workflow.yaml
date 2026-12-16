@@ -1,0 +1,25 @@
+asset: raycast
+mode: compare
+status: draft
+inputs:
+  content/design-systems/raycast/specification/DESIGN.md: 1b409535ba29a8726dabd5e0747dd7c316eb51d4d8e81122c8e588e20730b5b9
+  content/design-systems/raycast/localized/preview.html: 759665423139914af693fe034474df56bd3651b9a4c23dbc8589ebc367b56838
+  content/design-systems/raycast/localized/DESIGN.zh.md: 4e2cb5fa88ce1c3fd8c650a66063c38b66740ca1d47b7c354c0803280e52a7f9
+  content/design-systems/raycast/style.yaml: bab470461198e87f11e9444ae0ebbcd29d1d11abf809df2407e8276c8ad351f6
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

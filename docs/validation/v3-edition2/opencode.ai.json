@@ -1,0 +1,90 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "opencode.ai",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "faaec3b3467aa495987d426ca5492cc06d56b27a4a5c79304732e9e018f57eec",
+        "DESIGN.zh.md": "fafa05b8fefa36fbd8ca1042830b7fdb0df6fbbd277a406bb10717e9a16ed0bc",
+        "index.html": "dc2044241072392b8dcdbb3315efd48758d969521087b18a613c2d13489ab630",
+        "cover.webp": "cf22a21a7735e5323ff0186247730aea7b9579852a8f9a0414d8486493184310",
+        "metadata.yaml": "488e906b48a716fa05cdc26ca02b316ddf6377df7cd16402b99f1ad83ea42f8e"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "描述 colors.hairline 邻近 1px，定义为 rgba(15,0,0,0.12)",
+        "未静态核对 176 个字段，例如 colors.accent, colors.accent-active, colors.accent-hover",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 179 项，差异 0 项",
+        "content\\design-systems\\opencode.ai\\DESIGN.md SHA256=faaec3b3467aa495987d426ca5492cc06d56b27a4a5c79304732e9e018f57eec",
+        "content\\design-systems\\opencode.ai\\index.html SHA256=dc2044241072392b8dcdbb3315efd48758d969521087b18a613c2d13489ab630",
+        "content\\design-systems\\opencode.ai\\DESIGN.zh.md SHA256=fafa05b8fefa36fbd8ca1042830b7fdb0df6fbbd277a406bb10717e9a16ed0bc",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 47 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "35bc01160e4f2af22ceb84749f1a95fd2bfd98540dba32be71339188326432f1",
+        "workflow.yaml": "2474ab3b85ff01d50e86cac97a71305653acaed3e8a7f6561947ad21ecf97e22",
+        "specification/DESIGN.md": "faaec3b3467aa495987d426ca5492cc06d56b27a4a5c79304732e9e018f57eec",
+        "localized/DESIGN.zh-en.md": "c1cc6393ab6b02b36e54e7fe9b045153464de96b5f36bdf0bbca3862475f9860",
+        "localized/DESIGN.zh.md": "6cb22e3a0e636c78e6d227545ea3aa97f24bad6911d94fc8784457fb85b094fd",
+        "localized/directory-hero.webp": "ef97230f4bbe9897db43728cc18514ce10e3330109950a0d711af72a641d84ec",
+        "localized/preview-dark.html": "66e324552e34bb188e79190f8bec8fd9a5f175314e1c8fc5d0adeb14aae8dd40",
+        "localized/preview.html": "e9813e148d366f0bcf638f03944c05f3bab1e934cc53d19bb0e944a1ce57c195"
+      },
+      "missing": [],
+      "id": "opencode.ai",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

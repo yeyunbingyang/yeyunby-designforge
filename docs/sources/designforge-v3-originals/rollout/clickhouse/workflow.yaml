@@ -1,0 +1,24 @@
+asset: clickhouse
+mode: compare
+status: draft
+inputs:
+  content/design-systems/clickhouse/specification/DESIGN.md: 4aafbc64048dbdae82db2ff15937c456bd63ff5223795efa13581a6414061a6a
+  content/design-systems/clickhouse/localized/preview.html: 53108ea83da0a65770d06c22fd9c7c10513b9422d93d42055c55d89ff9b9b690
+  content/design-systems/clickhouse/localized/DESIGN.zh.md: 67d57705e7cb1869ee46207616c285d9dfbcfc09297500668c5b5ee3aa7d1ea2
+  content/design-systems/clickhouse/style.yaml: 569717419da9bc53e3d35edcdfe7d8cba5351ab443ef02bd70b3d3b03a35a9fa
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: wise
+type: design-system
+brand: Wise
+status: review
+style:
+  name: 鼠尾草底亮绿操作
+  nameEn: Sage finance
+  summary: 柔和灰绿底降低大色块刺激，亮绿操作让汇款入口更明确。适合跨境支付，不适合深夜影音。
+  overview: Sage finance · Wise
+  aliases:
+  - 鼠尾草浅底与亮绿操作
+  - Sage finance
+  tags:
+  - 明亮
+  - 绿色
+  - 金融
+  - 跨境支付
+  suitableFor:
+  - 跨境支付
+  unsuitableFor:
+  - 深夜影音
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 鼠尾草绿提供柔和背景，亮绿色标出换算操作。费用与到账数值拆行显示。
+source:
+  url: https://getdesign.md/wise/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/wise
+  originalHash: dfa523b684c37c3b554cd3942d4f0635abb910991c243aef79ec71cb58151a9f
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 66f8b21bb5669fdb0c17d96495a9262b5a0d5e2315c4ae2dd5487e1b1de16598
+  specificationHash: dfa523b684c37c3b554cd3942d4f0635abb910991c243aef79ec71cb58151a9f
+  translationHash: 4d4a74cf6b6a6b31b1fca90fe78a6d78e6a8b65de47bc38537bd16eb49457013
+  coverSourceHash: 66f8b21bb5669fdb0c17d96495a9262b5a0d5e2315c4ae2dd5487e1b1de16598
+cover:
+  source: index.html
+  hash: 383a2d3cd64591da2f07a72dd5c498d8028860ea72b8a5556cbcf42cf0215197
+  dependencies: {}
+  generatedAt: '2026-12-14T15:14:00+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: wise
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/wise/specification/DESIGN.md: dfa523b684c37c3b554cd3942d4f0635abb910991c243aef79ec71cb58151a9f
+      content/design-systems/wise/localized/preview.html: 538d510fed0524c8f0b6f71d2b11b7ab71a45df8829f00796b1830a0beab29e8
+      content/design-systems/wise/localized/DESIGN.zh.md: 1d40e36ad8585044cc8ca6ce1d282a3eb71f926ef459c930044783cfa9912314
+      content/design-systems/wise/style.yaml: 967631f8ae53d39f59bc76df73cca94e9edc3bd562a214215e085f576bddf1e9
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/wise
+  batch: 6
+experience:
+  id: wise-lab
+  title: 比较两种换算方向
+  type: local-teaching
+  parameter: 转出金额
+  action: 试算到账
+  engine: DesignForgeDemo
+  motion: 双向汇兑

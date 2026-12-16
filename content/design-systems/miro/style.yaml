@@ -1,0 +1,18 @@
+status: draft
+brand: Miro
+styleName: 亮黄协作白板风
+summary: 亮黄色在白色画布上建立识别点，深色文字保持多人内容易读。适合协作白板，不适合严肃报告。
+aliases:
+- 亮黄协作画布
+- Yellow whiteboard
+tags:
+- 明亮
+- 黄色
+- 协作
+- 协作白板
+overview: Yellow whiteboard · Miro
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「亮黄协作画布」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #1c1c1e、ink #1c1c1e'

@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "nvidia",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "019a8832676046d51c5700e576f3eaaff8f1c540f47c9acf19e2e28143bd843d",
+        "DESIGN.zh.md": "1619b63d976969fb7b0546ad9af00ed3db6a6747cf1d78c8fb2ab24d111f276e",
+        "index.html": "e877707fe28167ea8accb2fc71c0ac6dd6fdea33654b0e6e344af8ac6472ddff",
+        "cover.webp": "522ab7b046fbb05c6c240a55c79beb7435b0d3a8eb7e842a1c8fb756f97b476f",
+        "metadata.yaml": "7f1f2b1171152394346f75d4e4c119289d019aad8d04d171345381b22dcd853c"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 246 个字段，例如 colors.accent-green-pale, colors.accent-purple, colors.accent-purple-deep",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 249 项，差异 0 项",
+        "content\\design-systems\\nvidia\\DESIGN.md SHA256=019a8832676046d51c5700e576f3eaaff8f1c540f47c9acf19e2e28143bd843d",
+        "content\\design-systems\\nvidia\\index.html SHA256=e877707fe28167ea8accb2fc71c0ac6dd6fdea33654b0e6e344af8ac6472ddff",
+        "content\\design-systems\\nvidia\\DESIGN.zh.md SHA256=1619b63d976969fb7b0546ad9af00ed3db6a6747cf1d78c8fb2ab24d111f276e",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 58 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "a078ae2782bc3fe9db28c64735f466c7096b1556be280a4115bffc74f45bd677",
+        "workflow.yaml": "37ce2b75cf9bbf152683cd7252d29ba67924daba73e0d88b04461a47d2618a85",
+        "specification/DESIGN.md": "019a8832676046d51c5700e576f3eaaff8f1c540f47c9acf19e2e28143bd843d",
+        "localized/DESIGN.zh-en.md": "743bd6b0405816a397b60e180a5c6355c726b81c02a870c61d00f206690a1445",
+        "localized/DESIGN.zh.md": "1619b63d976969fb7b0546ad9af00ed3db6a6747cf1d78c8fb2ab24d111f276e",
+        "localized/directory-hero.webp": "9eb2787210d0e81b02e1d94783b2ee39fcbf4cd0419b35d5a52f36058660d3bf",
+        "localized/preview-dark.html": "3a2a828c1cfe11e53845b559537bb8d7b78361127888e16ad1851a11d37468f1",
+        "localized/preview.html": "d6d6c1f2adaa023f32a85380064f61bee72fa1345cebadc52d88850590d65638"
+      },
+      "missing": [],
+      "id": "nvidia",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

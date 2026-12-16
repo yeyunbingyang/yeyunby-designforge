@@ -1,0 +1,18 @@
+status: draft
+brand: Jobright
+styleName: 薄荷绿黑色胶囊风
+summary: 薄荷绿铺出轻松的求职氛围，黑色胶囊把主要操作从背景中分离。适合职位匹配，不适合档案目录。
+aliases:
+- 薄荷色底与黑色胶囊
+- Mint pill
+tags:
+- 明亮
+- 绿色
+- 胶囊
+- 职位匹配
+overview: Mint pill · Jobright
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「薄荷色底与黑色胶囊」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #00f0a0、ink #000000'

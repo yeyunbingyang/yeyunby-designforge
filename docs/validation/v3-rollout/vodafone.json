@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "vodafone",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "0f5a1811b2fdbeae8920f88365b719460995d4264151417a643055ecb5ef7b41",
+        "DESIGN.zh.md": "71a6d2814cfa56a3974032f8a5ab279c2ca54f7f7c8d736f3a660b180c75a39a",
+        "index.html": "63a95731bed2be96dfc79967566ca6ef7d3dfa876e154dd815dfb4a75abf7e79",
+        "cover.webp": "02c3f95efb4ed83c6f4e92cd2d809145a46538b4c2afbd13cc4186b4b9947404",
+        "metadata.yaml": "65299138dfe25f1fced9305bb83165b3c635c1e95a33136de6a5b98180361a0d"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 212 个字段，例如 colors.body, colors.canvas, colors.canvas-soft",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 215 项，差异 0 项",
+        "content\\design-systems\\vodafone\\DESIGN.md SHA256=0f5a1811b2fdbeae8920f88365b719460995d4264151417a643055ecb5ef7b41",
+        "content\\design-systems\\vodafone\\index.html SHA256=63a95731bed2be96dfc79967566ca6ef7d3dfa876e154dd815dfb4a75abf7e79",
+        "content\\design-systems\\vodafone\\DESIGN.zh.md SHA256=71a6d2814cfa56a3974032f8a5ab279c2ca54f7f7c8d736f3a660b180c75a39a",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 40 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "9e328a34a27d95a96664a0fff4913329d4958c8577139c4361721772f83b3325",
+        "workflow.yaml": "4eadae61d61275a1f157224ee17c27576e2a73d26be69988fb0d1f2aaa9cd53f",
+        "specification/DESIGN.md": "0f5a1811b2fdbeae8920f88365b719460995d4264151417a643055ecb5ef7b41",
+        "localized/DESIGN.zh-en.md": "0f45ef4fe7b6fa9bf49dc2f8d299b43156230addd6933540b71f8d75331aab8f",
+        "localized/DESIGN.zh.md": "71a6d2814cfa56a3974032f8a5ab279c2ca54f7f7c8d736f3a660b180c75a39a",
+        "localized/directory-hero.webp": "aee3cc45fbec446c758dfaea2a5db3d0ff5ea2d58d6d2b75720eecbf13de12df",
+        "localized/preview-dark.html": "9107ee583034fe85856f7722512155813c12dfad637da6fe5e0856188536bcdf",
+        "localized/preview.html": "a8c049136a434132d0e16c37f4d55123613920d10c08b84cf901c1c368bad285"
+      },
+      "missing": [],
+      "id": "vodafone",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

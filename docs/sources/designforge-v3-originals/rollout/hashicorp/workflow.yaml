@@ -1,0 +1,24 @@
+asset: hashicorp
+mode: compare
+status: draft
+inputs:
+  content/design-systems/hashicorp/specification/DESIGN.md: 0d9c700ddb27beb9682ff149cde490ea78e9b012bd63b13e95371e61e8e2681e
+  content/design-systems/hashicorp/localized/preview.html: 1b49fee558bb4e7ab09cfa641c30c792143f4cd1945b932332910f3ccf77276b
+  content/design-systems/hashicorp/localized/DESIGN.zh.md: 5ea4d6bc216f1339df6ba105a5d7d8b1a7522e966d9a23699a66e6e7e0ca0ea9
+  content/design-systems/hashicorp/style.yaml: 501559452c4672993dc69cda4dd23f3fc8afdb0d65dbe8e4926cba5a73c24dcb
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

@@ -1,0 +1,24 @@
+asset: pinterest
+mode: compare
+status: draft
+inputs:
+  content/design-systems/pinterest/specification/DESIGN.md: fe00554e380e6d004ed94e742c2ad79d7c9bf6c3920295eff6ce6c4cb8e6e132
+  content/design-systems/pinterest/localized/preview.html: c170d0609b4a8897dfc3204d8847d3371af2ef7813c55a0fbf7755f640b28e44
+  content/design-systems/pinterest/localized/DESIGN.zh.md: 56dd141ee7e02fa63cd472e7a4397677ffdd46a5fe28f166bb16dd0e38915429
+  content/design-systems/pinterest/style.yaml: 729fe42d38c12f0ee5c5e76177a6e601744d4ed608c2f524e405e5dd570036f7
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

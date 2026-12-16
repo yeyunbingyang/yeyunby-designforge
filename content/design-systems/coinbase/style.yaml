@@ -1,0 +1,18 @@
+status: draft
+brand: Coinbase
+styleName: 亮蓝白底金融简报
+summary: 白底减少数字周围的杂色，高饱和蓝明确可操作区域。适合资产概览，不适合复古收藏展。
+aliases:
+- 清晰蓝白金融界面
+- Blue finance
+tags:
+- 明亮
+- 蓝色
+- 金融
+- 资产概览
+overview: Blue finance · Coinbase
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「清晰蓝白金融界面」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #0052ff、ink #0a0b0d'

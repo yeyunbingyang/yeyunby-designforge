@@ -1,0 +1,18 @@
+status: draft
+brand: SpaceX
+styleName: 黑白通栏航天摄影
+summary: 通栏任务照片占据主视野，简短白字保留影像的空间尺度。适合航天任务，不适合商品比价。
+aliases:
+- 黑白通栏航天摄影
+- Full bleed space
+tags:
+- 深色
+- 黑白
+- 摄影
+- 航天任务
+overview: Full bleed space · SpaceX
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑白通栏航天摄影」
+- source: specification/DESIGN.md
+  observation: 'Overview、primary #000000、ink #000000'

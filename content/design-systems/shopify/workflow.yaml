@@ -1,0 +1,25 @@
+asset: shopify
+mode: compare
+status: draft
+inputs:
+  content/design-systems/shopify/specification/DESIGN.md: 6ffd39973d44ec9ce6496b7c057b635f86a35b918be3c25d4b54738623c5c7a4
+  content/design-systems/shopify/localized/preview.html: 4a3825673b63839346ab9715637a86699114d52cfdbbe5b9e45b02fe03ee1b86
+  content/design-systems/shopify/localized/DESIGN.zh.md: 89eabc4cb88c222a516b912e32b2ef57b5fb88b4c6b48f409215822e30503e34
+  content/design-systems/shopify/style.yaml: b790aab79a8a549a23ea205dbd4c129b32aa58574ee215d83765a18816f2c764
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

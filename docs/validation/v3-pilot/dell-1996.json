@@ -1,0 +1,88 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "dell-1996",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca",
+        "DESIGN.zh.md": "f0c01b505606d3d49c23ffa6361abea54f5f9cc880fba906025b5df631c3dbf5",
+        "index.html": "f1ba6f70c52c017a466d44de686d00b2dc2845546d33ab38f3a3e0e467d23539",
+        "cover.webp": "4f875ce68b186444bbefa71631991c9812ffd92b852ef775b88bef2acf97429c",
+        "metadata.yaml": "d3ffe9a782b68e0240d8a4edd0f36fd7674af15585bf8d42617cd49c62a88494"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 256 个字段，例如 colors.canvas, colors.frame-ink, colors.ink",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 259 项，差异 0 项",
+        "content\\design-systems\\dell-1996\\DESIGN.md SHA256=3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca",
+        "content\\design-systems\\dell-1996\\index.html SHA256=f1ba6f70c52c017a466d44de686d00b2dc2845546d33ab38f3a3e0e467d23539",
+        "content\\design-systems\\dell-1996\\DESIGN.zh.md SHA256=f0c01b505606d3d49c23ffa6361abea54f5f9cc880fba906025b5df631c3dbf5",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 41 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "7aa6fdfe2e016da2603847b565a4b82c0b7602ff8c436e8275875fac683c4934",
+        "workflow.yaml": "b7e38ffdacbb29abf8c99681dfaa29d3cb19361d0add8dc216020f1778004b72",
+        "specification/DESIGN.md": "3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca",
+        "localized/DESIGN.zh-en.md": "7d542cdfa2e2a56fa752cb005b91e2c7516a42236813205374d426d5625fb79f",
+        "localized/DESIGN.zh.md": "f0c01b505606d3d49c23ffa6361abea54f5f9cc880fba906025b5df631c3dbf5",
+        "localized/directory-hero.webp": "57d98144d4ccaf339be58f3bf1e2a34f0e41b1dbfdf12eeaa067bd157cce637b",
+        "localized/preview-dark.html": "7171e321e07d612f726fc39a50641861bb052949f30addda2b6429ac7a30f67e",
+        "localized/preview.html": "79ccfc678de59d6a5a1a627ebf503d5ee2896e757321af72069c78b250c62a57"
+      },
+      "missing": [],
+      "id": "dell-1996",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  }
+}

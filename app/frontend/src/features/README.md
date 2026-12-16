@@ -4,8 +4,7 @@
 
 规划模块：
 - dashboard：工作台概览。
-- style-explorer：视觉风格发现、筛选和比较。
-- design-systems：DESIGN.md、Token、版本和预览。
+- design-systems 同一入口提供风格视图和资源视图，支持筛选、规范和预览。
 - page-library：页面案例和布局模式。
 - component-library：组件目录、源码和交互演示。
 - motion-library：动效目录和预览。

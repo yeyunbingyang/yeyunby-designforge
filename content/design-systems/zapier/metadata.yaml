@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: zapier
+type: design-system
+brand: Zapier
+status: review
+style:
+  name: 暖白亮橙流程插画
+  nameEn: Orange workflow
+  summary: 亮橙插画在暖白背景上串起工具与动作，便于理解自动化步骤。适合自动化流程，不适合正式财报。
+  overview: Orange workflow · Zapier
+  aliases:
+  - 暖白底与亮橙插画
+  - Orange workflow
+  tags:
+  - 暖色
+  - 橙色
+  - 插画
+  - SaaS
+  - 自动化流程
+  suitableFor:
+  - 自动化流程
+  unsuitableFor:
+  - 正式财报
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 用橙色连接暖白底上的流程卡片。每步只展示一个触发器或动作，方便检查数据流向。
+source:
+  url: https://getdesign.md/zapier/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/zapier
+  originalHash: 8970cac5635585f8ad339ed0ebe7690221081aade7af56231fe148b4baa8fda2
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 0a16fcf9e1d2f2f839602c5a75a1ddcfe8ad49a8a462f815b091e126396131b6
+  specificationHash: 8970cac5635585f8ad339ed0ebe7690221081aade7af56231fe148b4baa8fda2
+  translationHash: 0d7c577e08ba4a85a41998aaa2620ca1c6846c3cb5e8ca6d4b6ddacf94c63781
+  coverSourceHash: 0a16fcf9e1d2f2f839602c5a75a1ddcfe8ad49a8a462f815b091e126396131b6
+cover:
+  source: index.html
+  hash: c666704583c7bf943a7f4d8633414cf943369fd0438c59f1770929867789d5ee
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:23+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: zapier
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/zapier/specification/DESIGN.md: 8970cac5635585f8ad339ed0ebe7690221081aade7af56231fe148b4baa8fda2
+      content/design-systems/zapier/localized/preview.html: ccbd36d70affe9f5c5422d498388ecde97db3438d55899da719ed0dca3785ae5
+      content/design-systems/zapier/localized/DESIGN.zh.md: df963aa4855a5e75ef9d4ac306ea35e47d9ad6638a6187b6cc784df8df0a4735
+      content/design-systems/zapier/style.yaml: 2dc03d4ad14b6e1d15c44858dbf17a22367e5093e0136aa9eb820bb7a8b3351a
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/zapier
+  batch: 6
+experience:
+  id: zapier-lab
+  title: 连接触发条件与动作
+  type: local-teaching
+  parameter: 记录数
+  action: 模拟工作流
+  engine: DesignForgeDemo
+  motion: 触发连锁

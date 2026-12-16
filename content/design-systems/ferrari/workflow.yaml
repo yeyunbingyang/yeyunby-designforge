@@ -1,0 +1,24 @@
+asset: ferrari
+mode: compare
+status: draft
+inputs:
+  content/design-systems/ferrari/specification/DESIGN.md: 05678e98b32ff14b2ba6b50c70a9c3c9ec11d4b1f63de165dfe5a7feed204403
+  content/design-systems/ferrari/localized/preview.html: 7b4fafbf83b6e0184c18adba9ece2c9be9ca357bdef82da8dd826e050510550b
+  content/design-systems/ferrari/localized/DESIGN.zh.md: 1719f50f1dccedfa96befbc2a84593ca8536bbaa0261ed46eda8e1c040ec1abd
+  content/design-systems/ferrari/style.yaml: 14fe5e9f3f3c0dab2734fef4db447630b2e108b7be0ce912f49b4251379a0d4d
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

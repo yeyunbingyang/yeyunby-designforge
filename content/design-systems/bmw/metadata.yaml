@@ -1,0 +1,130 @@
+schemaVersion: 3
+id: bmw
+type: design-system
+brand: BMW
+status: review
+style:
+  name: 蓝白分栏汽车画册
+  nameEn: Corporate vehicle catalog
+  summary: 白底图文分区让车型容易比较，企业蓝指向配置入口。适合车型目录，不适合密集日志。
+  overview: Corporate vehicle catalog · BMW
+  aliases:
+  - 企业蓝汽车图册
+  - Corporate vehicle catalog
+  tags:
+  - 明亮
+  - 蓝色
+  - 摄影
+  - 车型目录
+  suitableFor:
+  - 车型目录
+  unsuitableFor:
+  - 密集日志
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 白底车型信息与实景图分栏排列，用蓝色操作键引导比较和预约。
+source:
+  url: https://getdesign.md/bmw/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/bmw
+  originalHash: 177c8ba82a48e831253c507bec0171026aa01123e5c91cd74248d8ffd8dee85a
+  photograph:
+    title: 2019 BMW 318d SE Automatic 2.0 Front.jpg
+    url: https://commons.wikimedia.org/wiki/File:2019_BMW_318d_SE_Automatic_2.0_Front.jpg
+    author: Vauxford
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/2019_BMW_318d_SE_Automatic_2.0_Front.jpg/1280px-2019_BMW_318d_SE_Automatic_2.0_Front.jpg
+    sha256: bbe17239ccaac0cab5f1ad71f8b421983dfbb7f4135d19f10dc2166f8f9405c9
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 62cc3a20721b10ace1b6529d72a2e2b72c36994c68a808e29274d9f1dc175c3e
+  specificationHash: 177c8ba82a48e831253c507bec0171026aa01123e5c91cd74248d8ffd8dee85a
+  translationHash: 33b155cf963838c67543e5c1ed7a2d0d86b7c56f4c46dd2788cf88c66cf48c65
+  coverSourceHash: 62cc3a20721b10ace1b6529d72a2e2b72c36994c68a808e29274d9f1dc175c3e
+cover:
+  source: index.html
+  hash: ad6b5774901b9373dd1af868aca611898ef7593636a122f9c4c45cf9122e7447
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:03+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: bmw
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/bmw/specification/DESIGN.md: 177c8ba82a48e831253c507bec0171026aa01123e5c91cd74248d8ffd8dee85a
+      content/design-systems/bmw/localized/preview.html: 4027e5eac9f8af9b30b4910740172b10b00f09ba8848ad78c0c6dea745aabc59
+      content/design-systems/bmw/localized/DESIGN.zh.md: de11221762b848643304dace8786c2a301d110c1a6c93f9efc0948a0d34f6e94
+      content/design-systems/bmw/style.yaml: 791637c173889477865c5bf6a85f5ac4a604f935c1734aa6722cab45446c8a18
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/bmw
+  batch: 1
+experience:
+  id: bmw-lab
+  title: 预约试驾
+  type: local-teaching
+  parameter: 试驾人数
+  action: 确认时段
+  engine: DesignForgeDemo
+  motion: 转速指针

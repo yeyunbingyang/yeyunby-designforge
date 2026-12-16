@@ -1,0 +1,18 @@
+status: draft
+brand: BMW
+styleName: 蓝白分栏汽车画册
+summary: 白底图文分区让车型容易比较，企业蓝指向配置入口。适合车型目录，不适合密集日志。
+aliases:
+- 企业蓝汽车图册
+- Corporate vehicle catalog
+tags:
+- 明亮
+- 蓝色
+- 摄影
+- 车型目录
+overview: Corporate vehicle catalog · BMW
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「企业蓝汽车图册」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #1c69d4、ink #262626'

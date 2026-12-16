@@ -1,0 +1,19 @@
+status: draft
+brand: VoltAgent
+styleName: 黑底翠绿终端风
+summary: 翠绿高亮在黑底上模拟终端反馈，突出开发操作。适合智能体工具，不适合生活摄影。
+aliases:
+- 纯黑底与翠绿终端风
+- Emerald terminal
+tags:
+- 深色
+- 绿色
+- 等宽
+- 开发者
+- 智能体工具
+overview: Emerald terminal · VoltAgent
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「纯黑底与翠绿终端风」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #101010、primary #00d992、ink #f2f2f2'

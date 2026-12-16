@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: hashicorp
+type: design-system
+brand: HashiCorp
+status: review
+style:
+  name: 黑底多色技术分区
+  nameEn: Multicolor infrastructure
+  summary: 多种强调色在统一黑底上区分产品线，方便识别基础设施工具。适合多产品平台，不适合单品画廊。
+  overview: Multicolor infrastructure · HashiCorp
+  aliases:
+  - 深色多强调色技术界面
+  - Multicolor infrastructure
+  tags:
+  - 深色
+  - 多彩
+  - 开发者
+  - 多产品平台
+  suitableFor:
+  - 多产品平台
+  unsuitableFor:
+  - 单品画廊
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 黑色底板上用不同强调色区分产品和资源。先列变化数量，再说明受影响的节点。
+source:
+  url: https://getdesign.md/hashicorp/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/hashicorp
+  originalHash: 0d9c700ddb27beb9682ff149cde490ea78e9b012bd63b13e95371e61e8e2681e
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 4db042f9544f283e6f48417adfb1a3d20dad165af06e1ea818d28774f9aec4f4
+  specificationHash: 0d9c700ddb27beb9682ff149cde490ea78e9b012bd63b13e95371e61e8e2681e
+  translationHash: ca94762ec78de26e528f923d67eb24ae99a0f08d7374c13f342f629307de30e3
+  coverSourceHash: 4db042f9544f283e6f48417adfb1a3d20dad165af06e1ea818d28774f9aec4f4
+cover:
+  source: index.html
+  hash: 5140bfde22c27a5c9989b84f62118b3a50d3650c10811e2bfb6feb82db81cc92
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:09+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: hashicorp
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/hashicorp/specification/DESIGN.md: 0d9c700ddb27beb9682ff149cde490ea78e9b012bd63b13e95371e61e8e2681e
+      content/design-systems/hashicorp/localized/preview.html: 1b49fee558bb4e7ab09cfa641c30c792143f4cd1945b932332910f3ccf77276b
+      content/design-systems/hashicorp/localized/DESIGN.zh.md: 5ea4d6bc216f1339df6ba105a5d7d8b1a7522e966d9a23699a66e6e7e0ca0ea9
+      content/design-systems/hashicorp/style.yaml: 501559452c4672993dc69cda4dd23f3fc8afdb0d65dbe8e4926cba5a73c24dcb
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/hashicorp
+  batch: 2
+experience:
+  id: hashicorp-lab
+  title: 预览基础设施计划
+  type: local-teaching
+  parameter: 节点数
+  action: 模拟部署
+  engine: DesignForgeDemo
+  motion: 资源堆栈

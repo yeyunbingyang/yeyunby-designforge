@@ -1,0 +1,18 @@
+status: draft
+brand: Al Jazeera
+styleName: 橙色点题的多栏新闻版
+summary: 多栏图文用标题粗细拉开新闻主次，橙色标记栏目。适合资讯门户，不适合单步骤表单。
+aliases:
+- 高密度新闻版式
+- News grid
+tags:
+- 明亮
+- 橙色
+- 高密度
+- 资讯门户
+overview: News grid · Al Jazeera
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「高密度新闻版式」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #fa9000、ink #000000'

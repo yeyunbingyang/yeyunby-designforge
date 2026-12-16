@@ -1,0 +1,24 @@
+asset: wise
+mode: compare
+status: draft
+inputs:
+  content/design-systems/wise/specification/DESIGN.md: dfa523b684c37c3b554cd3942d4f0635abb910991c243aef79ec71cb58151a9f
+  content/design-systems/wise/localized/preview.html: 538d510fed0524c8f0b6f71d2b11b7ab71a45df8829f00796b1830a0beab29e8
+  content/design-systems/wise/localized/DESIGN.zh.md: 1d40e36ad8585044cc8ca6ce1d282a3eb71f926ef459c930044783cfa9912314
+  content/design-systems/wise/style.yaml: 967631f8ae53d39f59bc76df73cca94e9edc3bd562a214215e085f576bddf1e9
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

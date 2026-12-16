@@ -1,0 +1,24 @@
+asset: nvidia
+mode: compare
+status: draft
+inputs:
+  content/design-systems/nvidia/specification/DESIGN.md: 019a8832676046d51c5700e576f3eaaff8f1c540f47c9acf19e2e28143bd843d
+  content/design-systems/nvidia/localized/preview.html: d6d6c1f2adaa023f32a85380064f61bee72fa1345cebadc52d88850590d65638
+  content/design-systems/nvidia/localized/DESIGN.zh.md: 1619b63d976969fb7b0546ad9af00ed3db6a6747cf1d78c8fb2ab24d111f276e
+  content/design-systems/nvidia/style.yaml: a078ae2782bc3fe9db28c64735f466c7096b1556be280a4115bffc74f45bd677
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

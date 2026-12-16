@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "aljazeera",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "e2f077c2dec150402f153640a75d4403182b3bfe3c754550d594def0052301fc",
+        "DESIGN.zh.md": "40629f7e9c6093cf55e0bc81263d02c0aab9a2c319d18082aa141a2970989beb",
+        "index.html": "e3e2e5f5fcfb57f56c8b5d5d14f6f52a24442188633d42c23b697b7c9ef14b2c",
+        "cover.webp": "227c75cb8ce3d1e4c8accccd0df93b3e6f8a09e3d7618e9cfa491bb9d45b56a1",
+        "metadata.yaml": "35ed9d42be19deb75855859824f6a79e699e9b65247c87b1d56d59b2a009ea38"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 223 个字段，例如 colors.amber, colors.canvas, colors.charcoal",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 226 项，差异 0 项",
+        "content\\design-systems\\aljazeera\\DESIGN.md SHA256=e2f077c2dec150402f153640a75d4403182b3bfe3c754550d594def0052301fc",
+        "content\\design-systems\\aljazeera\\index.html SHA256=e3e2e5f5fcfb57f56c8b5d5d14f6f52a24442188633d42c23b697b7c9ef14b2c",
+        "content\\design-systems\\aljazeera\\DESIGN.zh.md SHA256=40629f7e9c6093cf55e0bc81263d02c0aab9a2c319d18082aa141a2970989beb",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 45 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "ee61e2a6d1670abd70fc534f7993e0b0071b5146e5af303559711b2a4945b038",
+        "workflow.yaml": "1295d66198d15e78218e441420f1e32e9de4cfc34d1430d01e5aa61f0a9304f5",
+        "specification/DESIGN.md": "e2f077c2dec150402f153640a75d4403182b3bfe3c754550d594def0052301fc",
+        "localized/DESIGN.zh-en.md": "affd35b6afd071d9e77babc62698584a20ab00608ce20cd375890c9e1017f9a5",
+        "localized/DESIGN.zh.md": "c4c8aaecf37784f6f981a06e227b945de6cc796114811c008e5aea8c90112e99",
+        "localized/directory-hero.webp": "5a52d2782ee8bc7256dcd8df8d2363f9c30055b5af89157c2df0741cd268a8c4",
+        "localized/preview-dark.html": "4695aa73b9aa58fdd219a3681a78db0332577d02678f5f7b3c59572569c8ea6a",
+        "localized/preview.html": "99b397838bbe0d1dca0a6182f50581127871a0db546585ce92300227746d9924"
+      },
+      "missing": [],
+      "id": "aljazeera",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

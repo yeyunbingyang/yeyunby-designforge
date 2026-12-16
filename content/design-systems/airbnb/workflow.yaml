@@ -1,0 +1,24 @@
+asset: airbnb
+mode: compare
+status: draft
+inputs:
+  content/design-systems/airbnb/specification/DESIGN.md: 8f83ab6a99d512ddbbfdfd33fc6c5e8257336201ebbbfab447f8d38b840d895d
+  content/design-systems/airbnb/localized/preview.html: 27187c911c25a6f943873393a0056f066d0629ef21f3d5085a0876f016204deb
+  content/design-systems/airbnb/localized/DESIGN.zh.md: d5d6bc265841022029f6adde77edaee41906b6fd752ba57ff1506d174cfa569d
+  content/design-systems/airbnb/style.yaml: 832c9184bf4ad4f746f5c9b88bab10eb9442289f588e2ba72558e44d515da08f
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 与 docs/product/design-system-style-drafts.yaml 归纳字段一致，待人工确认。
+issues: []
+nextAction: 核对来源许可与英文规范，复查 airbnb 的词元、中文初译及样张差异。

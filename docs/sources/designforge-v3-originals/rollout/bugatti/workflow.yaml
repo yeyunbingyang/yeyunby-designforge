@@ -1,0 +1,24 @@
+asset: bugatti
+mode: compare
+status: draft
+inputs:
+  content/design-systems/bugatti/specification/DESIGN.md: 324ca5c176eead9d36fe793bcf28b43ae11a0b70acc278c9e65432f1964deaa3
+  content/design-systems/bugatti/localized/preview.html: 0a0620853a9eb704e065513d0cfe32ab8d70efb169a9239b6ba5c25d6ae6f368
+  content/design-systems/bugatti/localized/DESIGN.zh.md: 41faeffbbce7ba5603ee4ec1fb1d4339dc3430fdc646f4600f3b6a89c8dc6e67
+  content/design-systems/bugatti/style.yaml: 88d68309a66178127ed2e9e92baafaa3709e4a211b657c6da3dee1c19ac39c4c
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

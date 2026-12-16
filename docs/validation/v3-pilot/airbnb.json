@@ -1,0 +1,88 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "airbnb",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "db33bcc347660884410855f4d479f9cb15eb66be53d52e5b6b130cf7a4ea3aa3",
+        "DESIGN.zh.md": "6a74e9c574bf84dcc928bfe4f3f8cb16febe7fde565f4d9bb8f043ebada3c267",
+        "index.html": "9242d49815bd15ca67cba8d5d31b94dc198779f740d89e8ad5ad4d24382a02b6",
+        "cover.webp": "8dd602899eb78ee7820733471662087e9c0cf755d9e8f7384860d8968ad5febe",
+        "metadata.yaml": "5a3376b613886364b11031f465a1774c1b0a3b55817acfc898657025048a1d43"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 261 个字段，例如 colors.body, colors.border-strong, colors.canvas",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 264 项，差异 0 项",
+        "content\\design-systems\\airbnb\\DESIGN.md SHA256=db33bcc347660884410855f4d479f9cb15eb66be53d52e5b6b130cf7a4ea3aa3",
+        "content\\design-systems\\airbnb\\index.html SHA256=9242d49815bd15ca67cba8d5d31b94dc198779f740d89e8ad5ad4d24382a02b6",
+        "content\\design-systems\\airbnb\\DESIGN.zh.md SHA256=6a74e9c574bf84dcc928bfe4f3f8cb16febe7fde565f4d9bb8f043ebada3c267",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 57 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "832c9184bf4ad4f746f5c9b88bab10eb9442289f588e2ba72558e44d515da08f",
+        "workflow.yaml": "d2b055b726a3c0ebde629388f69069674d1868766b09a8dbe4d882b49bd211ec",
+        "specification/DESIGN.md": "8f83ab6a99d512ddbbfdfd33fc6c5e8257336201ebbbfab447f8d38b840d895d",
+        "localized/DESIGN.zh-en.md": "00e4887f2419f9a887586522bbdd26027de649f1df4ddfb41fbf59ddd30cf51f",
+        "localized/DESIGN.zh.md": "d5d6bc265841022029f6adde77edaee41906b6fd752ba57ff1506d174cfa569d",
+        "localized/directory-hero.webp": "e0f7a8eedd0410f8a914c6c49029a02eed3c8a0ac4283b7f8d163ffdd4416555",
+        "localized/preview-dark.html": "2059e3f7b71b21c4d1d435d6262739cba00b13a47e5cac8020f1133dab0cc49e",
+        "localized/preview.html": "27187c911c25a6f943873393a0056f066d0629ef21f3d5085a0876f016204deb"
+      },
+      "missing": [],
+      "id": "airbnb",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  }
+}

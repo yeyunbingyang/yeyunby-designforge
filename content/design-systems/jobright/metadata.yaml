@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: jobright
+type: design-system
+brand: Jobright
+status: review
+style:
+  name: 薄荷绿黑色胶囊风
+  nameEn: Mint pill
+  summary: 薄荷绿铺出轻松的求职氛围，黑色胶囊把主要操作从背景中分离。适合职位匹配，不适合档案目录。
+  overview: Mint pill · Jobright
+  aliases:
+  - 薄荷色底与黑色胶囊
+  - Mint pill
+  tags:
+  - 明亮
+  - 绿色
+  - 胶囊
+  - 职位匹配
+  suitableFor:
+  - 职位匹配
+  unsuitableFor:
+  - 档案目录
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 薄荷绿突出匹配分数，黑色胶囊承载主要动作。职位信息沿同一左边界排列。
+source:
+  url: https://getdesign.md/jobright/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/jobright
+  originalHash: e5b5881d6ee72250ed13790b1043295884a848022ac411b78a79abe87ca40051
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 307456b57ae01090d081e087dcc39e2b4d5d1492f6a7b3155a3900c4d4a3dbc8
+  specificationHash: e5b5881d6ee72250ed13790b1043295884a848022ac411b78a79abe87ca40051
+  translationHash: 6fc4ad39265b4f642abe0684bfe0802854f6bb57da628e121e959dd63b330fb6
+  coverSourceHash: 307456b57ae01090d081e087dcc39e2b4d5d1492f6a7b3155a3900c4d4a3dbc8
+cover:
+  source: index.html
+  hash: 31fc29294ee2effc3be5ff921989c1206e407abb309a4c11c4e2d91d3add45d3
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:00+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: jobright
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/jobright/specification/DESIGN.md: e5b5881d6ee72250ed13790b1043295884a848022ac411b78a79abe87ca40051
+      content/design-systems/jobright/localized/preview.html: 351d7929ded44099ea292e82b553eefc145d3681716e70c589c4c447c43cfde5
+      content/design-systems/jobright/localized/DESIGN.zh.md: 6dbb57257bae5cfd0f629eaf47a597fe985796649854fdb26105cd34ab3dd6d8
+      content/design-systems/jobright/style.yaml: 32697c78dac0c3ecb7f7cbeafbfe346c0da0b068382efab36a1aec9393d0b2f6
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/jobright
+  batch: 3
+experience:
+  id: jobright-lab
+  title: 按技能匹配职位
+  type: local-teaching
+  parameter: 匹配分数
+  action: 生成候选清单
+  engine: DesignForgeDemo
+  motion: 匹配度筛选

@@ -1,0 +1,24 @@
+asset: cohere
+mode: compare
+status: draft
+inputs:
+  content/design-systems/cohere/specification/DESIGN.md: cca2fc9a59a893424562569dfed4f22ddeac29911314e078379f6631f77da357
+  content/design-systems/cohere/localized/preview.html: 49b3eeaabdcf2332b508c3b237d33e93b1d516ef26794d40da5ee73e997c0e3c
+  content/design-systems/cohere/localized/DESIGN.zh.md: 8f97fb3eec1ea89917d30714deb342ef8a0eeed89494a7f1e66a6641467acefa
+  content/design-systems/cohere/style.yaml: cf0e0aabd93a6def2fb8ed3cc5e3092e0c9adc8854e7457413bc6054bac6e2fc
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

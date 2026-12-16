@@ -1,0 +1,132 @@
+schemaVersion: 3
+id: nike
+type: design-system
+brand: Nike
+status: review
+style:
+  name: 重黑字通栏运动摄影
+  nameEn: Bold sport photography
+  summary: 粗重标题压住大幅运动照片，极少的辅助颜色让动作成为主体。适合运动新品，不适合研究文献。
+  overview: Bold sport photography · Nike
+  aliases:
+  - 重字与通栏运动摄影
+  - Bold sport photography
+  tags:
+  - 明亮
+  - 黑白
+  - 摄影
+  - 运动新品
+  suitableFor:
+  - 运动新品
+  unsuitableFor:
+  - 研究文献
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 让通栏运动照片承接重黑标题。选择尺码时保持白底、清晰边框和大点击区域。
+source:
+  url: https://getdesign.md/nike/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/nike
+  originalHash: 280df042b18b03ae3c6bb9e473de0b32ba7678cf5be3e56b1e93226273f08259
+  photograph:
+    title: A closeup of Sylvia Fowles (34) shoes in the Minnesota Lynx vs Seattle Storm game at Target Center, the Storm won
+      the game 81-72. It was Breast Health Awareness Night.jpg
+    url: https://commons.wikimedia.org/wiki/File:A_closeup_of_Sylvia_Fowles_%2834%29_shoes_in_the_Minnesota_Lynx_vs_Seattle_Storm_game_at_Target_Center%2C_the_Storm_won_the_game_81-72._It_was_Breast_Health_Awareness_Night.jpg
+    author: Lorie Shaull
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/A_closeup_of_Sylvia_Fowles_%2834%29_shoes_in_the_Minnesota_Lynx_vs_Seattle_Storm_game_at_Target_Center%2C_the_Storm_won_the_game_81-72._It_was_Breast_Health_Awareness_Night.jpg/1280px-thumbnail.jpg
+    sha256: a52332c66a9a3ea80acde83665187381ff3279d0abdfb204fba5fc7d1559c26a
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 739d94a178c796bab0f825f83554530f8403214cd98eecacbeaddd8c7c21c265
+  specificationHash: 280df042b18b03ae3c6bb9e473de0b32ba7678cf5be3e56b1e93226273f08259
+  translationHash: 133a93c276fa31ee8d97bb65d49b76d946d30f797b2ee23ab27aaf03f7d37ebc
+  coverSourceHash: 739d94a178c796bab0f825f83554530f8403214cd98eecacbeaddd8c7c21c265
+cover:
+  source: index.html
+  hash: b8399375a9d748b093771b899787a9bbd31e2613582ad807eba62a1c18216da2
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:14+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: nike
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/nike/specification/DESIGN.md: 280df042b18b03ae3c6bb9e473de0b32ba7678cf5be3e56b1e93226273f08259
+      content/design-systems/nike/localized/preview.html: ad5e6f69ab2565ef8f8fee7ee6578132f7dee10bd0bf429ce13a4f0b3568aa51
+      content/design-systems/nike/localized/DESIGN.zh.md: e1f5e252846292b71494470f2f705c48b266d5eceb6fcddbf15d0826e7c930c0
+      content/design-systems/nike/style.yaml: 197639bc2a34d9a5a9fed5e5a14658ad72ec95a44a15b3dd25648079e56d420a
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/nike
+  batch: 4
+experience:
+  id: nike-lab
+  title: 搭配鞋码与配色
+  type: local-teaching
+  parameter: 双数
+  action: 加入试穿单
+  engine: DesignForgeDemo
+  motion: 速度拖影

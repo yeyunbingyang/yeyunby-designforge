@@ -1,0 +1,24 @@
+asset: voltagent
+mode: compare
+status: draft
+inputs:
+  content/design-systems/voltagent/specification/DESIGN.md: 59f2785632f26fbd0ab1cbaf3f84adb99e94b0c94c66d355b072fdaa1499d99e
+  content/design-systems/voltagent/localized/preview.html: 9e0078610526d2dbb31ea60528aa8b15fa303940f326fef9b81f7d9effb81401
+  content/design-systems/voltagent/localized/DESIGN.zh.md: b1f409f1a786047b5b6427487db596793710f505ed3de62d39d419f10d380095
+  content/design-systems/voltagent/style.yaml: 101a77a4b105fcc4a91dc857c507b31a0231b6792f7c7787c9ba9fe847ef12d2
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

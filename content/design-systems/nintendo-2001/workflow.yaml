@@ -1,0 +1,24 @@
+asset: nintendo-2001
+mode: compare
+status: draft
+inputs:
+  content/design-systems/nintendo-2001/specification/DESIGN.md: 498fde164afb8ccc8211f3b3546c5b4a48566a1493c7babfe561da3e7e396bd3
+  content/design-systems/nintendo-2001/localized/preview.html: 9c26062664e40f06a460295eb978f54ba57f3d37ba7d1aa60545a01e4073afa7
+  content/design-systems/nintendo-2001/localized/DESIGN.zh.md: 3bfcf103cbe6d9ec679dadf7b64e934c59ac43df7b26475fe626dd3fc2146499
+  content/design-systems/nintendo-2001/style.yaml: 87bc61d93b1cc939f4cde6828d4f7c454dcac47d22f3fb85ea07798bfc254019
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

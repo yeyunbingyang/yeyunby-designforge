@@ -1,0 +1,25 @@
+asset: supabase
+mode: compare
+status: draft
+inputs:
+  content/design-systems/supabase/specification/DESIGN.md: 663c67f77c950a16f6d2e9b69b309763d75a43ce863e1cb1c3f77661d43c8cd0
+  content/design-systems/supabase/localized/preview.html: 6437caed4544d84d9a730b585e4f3b3b7c569db06ce84ec2e1a171fbd065ea19
+  content/design-systems/supabase/localized/DESIGN.zh.md: 686ac7ea56a09ff60139e828c04a59763d93e4e79a0fe7171dfc8996e48781cb
+  content/design-systems/supabase/style.yaml: fe21537972937a22afaa11d7c329f00ffb9e08a8f249b1c023f97b43dae2a5a8
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

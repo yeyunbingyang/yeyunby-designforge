@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: minimax
+type: design-system
+brand: MiniMax
+status: review
+style:
+  name: 白底高彩渐变卡片
+  nameEn: Vivid gradient cards
+  summary: 大面积白底隔开高彩渐变卡片，使每个模型入口都有独立视觉焦点。适合模型目录，不适合审计清单。
+  overview: Vivid gradient cards · MiniMax
+  aliases:
+  - 白底与鲜亮渐变卡
+  - Vivid gradient cards
+  tags:
+  - 明亮
+  - 多彩
+  - 渐变
+  - AI
+  - 模型目录
+  suitableFor:
+  - 模型目录
+  unsuitableFor:
+  - 审计清单
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 在白底上按模态设置高彩渐变，每张模型卡只保留一个试用入口。
+source:
+  url: https://getdesign.md/minimax/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/minimax
+  originalHash: 510f797e730a8dc439820bcc2a6080f32e887c8d7ce4d6cc1bb09951aad9457e
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 498ad492f4bb3a87de714cd1680f2939f7994f4174b3b8ced5771bb7124d04e7
+  specificationHash: 510f797e730a8dc439820bcc2a6080f32e887c8d7ce4d6cc1bb09951aad9457e
+  translationHash: eecd9e9c2440a2360ee6718a12a708066872a13f5e3101ecf58ddcdb48525990
+  coverSourceHash: 498ad492f4bb3a87de714cd1680f2939f7994f4174b3b8ced5771bb7124d04e7
+cover:
+  source: index.html
+  hash: a63007cf8895a0d6718f484e59d928b3078e1d24bf4445aa0e422a2a63c582a2
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:04+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: minimax
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/minimax/specification/DESIGN.md: 510f797e730a8dc439820bcc2a6080f32e887c8d7ce4d6cc1bb09951aad9457e
+      content/design-systems/minimax/localized/preview.html: 57bbe5fc9a3bbd32d5bf75a9e66b4fa9451fc3f13d78587b31885c4bd795d30f
+      content/design-systems/minimax/localized/DESIGN.zh.md: 3a670741828770f25b8043f9b791119c251fdf5c842ea3ce655ddbb4897f6fd4
+      content/design-systems/minimax/style.yaml: cd3dffb72f4f5b5c625af3ea5ab1c1e15342a0f0b20580cd01118586201bf764
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/minimax
+  batch: 3
+experience:
+  id: minimax-lab
+  title: 编排多模态任务
+  type: local-teaching
+  parameter: 生成份数
+  action: 模拟生成
+  engine: DesignForgeDemo
+  motion: 多轨混合

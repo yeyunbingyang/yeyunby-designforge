@@ -1,0 +1,13 @@
+title: 搜索无结果时保留条件
+summary: 只放宽人数，保留目的地和日期，让用户无需重新填写整份表单。
+category: 搜索与筛选
+status: draft
+tags: [空状态, 条件恢复, 分段搜索]
+files:
+  - {path: case.md, role: guide, language: zh}
+relations:
+  - {target: "instance:interaction-workshop", relation: demonstrated_by}
+  - {target: "design_system:airbnb", relation: references}
+source:
+  owner: DesignForge
+  origin: docs/product/design-systems-preview.md

@@ -1,0 +1,25 @@
+asset: runwayml
+mode: compare
+status: draft
+inputs:
+  content/design-systems/runwayml/specification/DESIGN.md: a3129955facd3b77b7acac6fe9a8ded6cda6c4b58b6229c5fc7cb23527651370
+  content/design-systems/runwayml/localized/preview.html: 119b91f531bd30a69c41cde20186699bd8a0a87111df44d988b813faa81a5dfe
+  content/design-systems/runwayml/localized/DESIGN.zh.md: 629db5537a287d1c025ca0595e560ec4fc67248c001ac99f58dfba1acdea70f7
+  content/design-systems/runwayml/style.yaml: 5184824b06b56bd056a0f50d06f9ab92ab9a06006e0510991b2525725a347893
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

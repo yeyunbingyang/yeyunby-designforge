@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "mistral.ai",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "ce3f0bba49b1f067c0dc9309f85f581de446f66015fc388a4fe38909211ba19c",
+        "DESIGN.zh.md": "af07715a0aa21f99aa2fcf9649a03ca18de0be8e72cff7a2b5a036efb43b5a90",
+        "index.html": "e4cbb1bdee0f0ae7e58733efe40b76de8dd18d03e43a5136964e524f2fba75ae",
+        "cover.webp": "db950732f5a4a00922161378d8d449fffa1b8c26aaf5d97d15fe607130e44c49",
+        "metadata.yaml": "a5b0b2903e4dc133f83eb04e086d971d42b4fa6070782d31b35277ed7e8911e0"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 324 个字段，例如 colors.beige-deep, colors.block-5, colors.block-6",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 327 项，差异 0 项",
+        "content\\design-systems\\mistral.ai\\DESIGN.md SHA256=ce3f0bba49b1f067c0dc9309f85f581de446f66015fc388a4fe38909211ba19c",
+        "content\\design-systems\\mistral.ai\\index.html SHA256=e4cbb1bdee0f0ae7e58733efe40b76de8dd18d03e43a5136964e524f2fba75ae",
+        "content\\design-systems\\mistral.ai\\DESIGN.zh.md SHA256=af07715a0aa21f99aa2fcf9649a03ca18de0be8e72cff7a2b5a036efb43b5a90",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 74 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "a22da4995dc5dd3219753fc3897ec22138cb1ee95bba71849bdd6508be09678f",
+        "workflow.yaml": "f451b8abef34b6cd1188fa9648bbd79f0969b56078cb9a4b85e409f53c517d51",
+        "specification/DESIGN.md": "ce3f0bba49b1f067c0dc9309f85f581de446f66015fc388a4fe38909211ba19c",
+        "localized/DESIGN.zh-en.md": "0588ee50346b5f778bab240106b3d822b3ca36fa0d0b3f0956d08a2927e945c2",
+        "localized/DESIGN.zh.md": "af07715a0aa21f99aa2fcf9649a03ca18de0be8e72cff7a2b5a036efb43b5a90",
+        "localized/directory-hero.webp": "311a1d4740d08e520eb625892f712d49033f4ed6ee3237a7a2ca5b6efafb05d2",
+        "localized/preview-dark.html": "18d5a05518dd392c491103d78e4b6cd39007e57eb169a68e6bd857ea2b496279",
+        "localized/preview.html": "c4e928cb6856a230358af5488617068a2ba70dfa1fac478195c4781243f0d86d"
+      },
+      "missing": [],
+      "id": "mistral.ai",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

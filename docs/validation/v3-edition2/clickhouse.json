@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "clickhouse",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "4aafbc64048dbdae82db2ff15937c456bd63ff5223795efa13581a6414061a6a",
+        "DESIGN.zh.md": "1ab69b559b5e5cedf60bbbf33d16cae6a5861d9785ba5ecbc51f4c5cbebaea58",
+        "index.html": "d9dc0d902c27356edc8e7a1d80b6b16dfbbc2f2a452fcded645f052386caba2a",
+        "cover.webp": "95b5a9e65252a6d436fc13b84de36f5cad5ecbdb853e52e155953a9bce222b04",
+        "metadata.yaml": "8af359cb6fca43faf1d0fda114b37135b60cc6d8162e58993fae34f632c7df5e"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 231 个字段，例如 colors.accent-blue, colors.accent-emerald, colors.accent-rose",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 234 项，差异 0 项",
+        "content\\design-systems\\clickhouse\\DESIGN.md SHA256=4aafbc64048dbdae82db2ff15937c456bd63ff5223795efa13581a6414061a6a",
+        "content\\design-systems\\clickhouse\\index.html SHA256=d9dc0d902c27356edc8e7a1d80b6b16dfbbc2f2a452fcded645f052386caba2a",
+        "content\\design-systems\\clickhouse\\DESIGN.zh.md SHA256=1ab69b559b5e5cedf60bbbf33d16cae6a5861d9785ba5ecbc51f4c5cbebaea58",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 53 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "569717419da9bc53e3d35edcdfe7d8cba5351ab443ef02bd70b3d3b03a35a9fa",
+        "workflow.yaml": "21a6256181ea060d564b94bc312c45144374096cafea83e669e6793eb402c127",
+        "specification/DESIGN.md": "4aafbc64048dbdae82db2ff15937c456bd63ff5223795efa13581a6414061a6a",
+        "localized/DESIGN.zh-en.md": "c03279e5d6259f158d56e4821c27014c97fade250b019c51e46f5d87eeaaf6a2",
+        "localized/DESIGN.zh.md": "67d57705e7cb1869ee46207616c285d9dfbcfc09297500668c5b5ee3aa7d1ea2",
+        "localized/directory-hero.webp": "c289240e6f2c4deb61f88e9718d7f65acc44cd02623ba6769749af7dfdba635d",
+        "localized/preview-dark.html": "db092723dc289259ddbb75377b7b8f0dd2b417deb310ace14eefe0e970ba67fe",
+        "localized/preview.html": "53108ea83da0a65770d06c22fd9c7c10513b9422d93d42055c55d89ff9b9b690"
+      },
+      "missing": [],
+      "id": "clickhouse",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

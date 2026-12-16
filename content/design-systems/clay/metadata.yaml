@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: clay
+type: design-system
+brand: Clay
+status: review
+style:
+  name: 奶油底黏土插画风
+  nameEn: Clay illustration
+  summary: 彩色立体插画给抽象数据流程提供具象记忆点，奶油底缓和色差。适合工具导览，不适合高频交易。
+  overview: Clay illustration · Clay
+  aliases:
+  - 彩色黏土插画
+  - Clay illustration
+  tags:
+  - 暖色
+  - 多彩
+  - 插画
+  - SaaS
+  - 工具导览
+  suitableFor:
+  - 工具导览
+  unsuitableFor:
+  - 高频交易
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 奶油底色和柔软的几何图形弱化工具感。公司名称与状态分层，让补全结果容易识别。
+source:
+  url: https://getdesign.md/clay/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/clay
+  originalHash: bd98d2b1884cf88290c160e3263e24f4180adfdfa812570280dc2384ed2466ce
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: a0aa6d641d6564c8a6473a446dd014e15dab41e9814ceb99867899dd8a89be71
+  specificationHash: bd98d2b1884cf88290c160e3263e24f4180adfdfa812570280dc2384ed2466ce
+  translationHash: 7951d2d88a4e80ba687ab330a9c12c0dde248a8cbd32abe5eeda48bc5e47fdf9
+  coverSourceHash: a0aa6d641d6564c8a6473a446dd014e15dab41e9814ceb99867899dd8a89be71
+cover:
+  source: index.html
+  hash: b55ba0f178cbf0cefaabd9cc15ac2d2643f0048d15cc81c356252507e2ee6051
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:09+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: clay
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/clay/specification/DESIGN.md: bd98d2b1884cf88290c160e3263e24f4180adfdfa812570280dc2384ed2466ce
+      content/design-systems/clay/localized/preview.html: cb8b2a1d0c09a370ec44dc6b4002ffeb4f73da6c0c7c9545b1e18d1a763c867f
+      content/design-systems/clay/localized/DESIGN.zh.md: d1a9b72ff47f394272df49082ddd70f5542a9071b93609b2005d916f6bf24b4d
+      content/design-systems/clay/style.yaml: 83dbc3745ea056441f8bb38be449e02e5e614bcad5a654ec563373d8490739d9
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/clay
+  batch: 1
+experience:
+  id: clay-lab
+  title: 补全线索并分组
+  type: local-teaching
+  parameter: 匹配阈值
+  action: 补全公司资料
+  engine: DesignForgeDemo
+  motion: 资料卡补全

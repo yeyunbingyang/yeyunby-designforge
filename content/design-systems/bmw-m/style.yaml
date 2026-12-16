@@ -1,0 +1,18 @@
+status: draft
+brand: BMW M
+styleName: 黑底三色赛道海报
+summary: 近黑背景衬出车身轮廓，三色条纹强化运动方向。适合赛事专题，不适合财务报表。
+aliases:
+- 黑底三色赛车风
+- Motorsport poster
+tags:
+- 深色
+- 多彩
+- 摄影
+- 赛事专题
+overview: Motorsport poster · BMW M
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑底三色赛车风」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #000000、primary #ffffff、ink #ffffff'

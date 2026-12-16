@@ -1,0 +1,18 @@
+status: draft
+brand: HashiCorp
+styleName: 黑底多色技术分区
+summary: 多种强调色在统一黑底上区分产品线，方便识别基础设施工具。适合多产品平台，不适合单品画廊。
+aliases:
+- 深色多强调色技术界面
+- Multicolor infrastructure
+tags:
+- 深色
+- 多彩
+- 开发者
+- 多产品平台
+overview: Multicolor infrastructure · HashiCorp
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深色多强调色技术界面」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #000000、primary #000000、ink #ffffff'

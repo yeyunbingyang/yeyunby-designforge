@@ -1,0 +1,18 @@
+status: draft
+brand: Binance
+styleName: 黑金高对比行情台
+summary: 暗色表面压低辅助信息，亮黄让关键操作从行情中跳出。适合金融行情，不适合儿童绘本。
+aliases:
+- 黑底金黄交易台
+- Black gold trading
+tags:
+- 深色
+- 黄色
+- 高密度
+- 金融行情
+overview: Black gold trading · Binance
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑底金黄交易台」
+- source: specification/DESIGN.md
+  observation: 'Overview、primary #fcd535、ink #181a20'

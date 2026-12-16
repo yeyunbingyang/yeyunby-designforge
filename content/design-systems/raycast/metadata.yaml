@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: raycast
+type: design-system
+brand: Raycast
+status: review
+style:
+  name: 近黑细线命令面板
+  nameEn: Dark command palette
+  summary: 细线把近黑面板分出层次，浅色命令文字保持第一阅读顺序。适合快捷启动，不适合海报画廊。
+  overview: Dark command palette · Raycast
+  aliases:
+  - 深底细线命令面板
+  - Dark command palette
+  tags:
+  - 深色
+  - 极简
+  - 细描边
+  - 快捷启动
+  suitableFor:
+  - 快捷启动
+  unsuitableFor:
+  - 海报画廊
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 近黑底板用细分隔线归类命令。选中行和快捷键提示保持在视线范围内。
+source:
+  url: https://getdesign.md/raycast/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/raycast
+  originalHash: 1b409535ba29a8726dabd5e0747dd7c316eb51d4d8e81122c8e588e20730b5b9
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: ed86ce67848111a3b910b2670ba89c1aa479881c340497e8855927ceb70530b2
+  specificationHash: 1b409535ba29a8726dabd5e0747dd7c316eb51d4d8e81122c8e588e20730b5b9
+  translationHash: 16178ecbef7abf781f332f4e7f2065aff689315219ede303ec8c3de92af5e97a
+  coverSourceHash: ed86ce67848111a3b910b2670ba89c1aa479881c340497e8855927ceb70530b2
+cover:
+  source: index.html
+  hash: e413baf73843868ab5e5c0b72100f4c7483d2bc3d9250550221e7e0fb8613510
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:13+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: raycast
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/raycast/specification/DESIGN.md: 1b409535ba29a8726dabd5e0747dd7c316eb51d4d8e81122c8e588e20730b5b9
+      content/design-systems/raycast/localized/preview.html: 759665423139914af693fe034474df56bd3651b9a4c23dbc8589ebc367b56838
+      content/design-systems/raycast/localized/DESIGN.zh.md: 4e2cb5fa88ce1c3fd8c650a66063c38b66740ca1d47b7c354c0803280e52a7f9
+      content/design-systems/raycast/style.yaml: bab470461198e87f11e9444ae0ebbcd29d1d11abf809df2407e8276c8ad351f6
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/raycast
+  batch: 5
+experience:
+  id: raycast-lab
+  title: 搜索并执行本地命令
+  type: local-teaching
+  parameter: 结果条数
+  action: 运行快捷动作
+  engine: DesignForgeDemo
+  motion: 命令跳选

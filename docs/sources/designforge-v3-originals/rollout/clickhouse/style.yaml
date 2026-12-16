@@ -1,0 +1,18 @@
+status: draft
+brand: ClickHouse
+styleName: 黑底酸黄技术排版
+summary: 近黑画布上用酸黄标记重点，紧凑的技术文字保留信息密度。适合数据库产品，不适合生活方式杂志。
+aliases:
+- 亮黄与技术排版
+- Acid yellow tech
+tags:
+- 深色
+- 黄色
+- 开发者
+- 数据库产品
+overview: Acid yellow tech · ClickHouse
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「亮黄与技术排版」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #0a0a0a、primary #faff69、ink #ffffff'

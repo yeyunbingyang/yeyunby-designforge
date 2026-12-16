@@ -1,0 +1,18 @@
+status: draft
+brand: Bugatti
+styleName: 纯黑疏字奢华展厅
+summary: 黑色大留白配合拉开字距的标题，让每辆车独占视野。适合奢侈品展陈，不适合多品比价。
+aliases:
+- 近黑底与疏排大字
+- Luxury black showcase
+tags:
+- 深色
+- 黑白
+- 摄影
+- 奢侈品展陈
+overview: Luxury black showcase · Bugatti
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「近黑底与疏排大字」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #000000、primary #ffffff、ink #ffffff'

@@ -1,0 +1,18 @@
+status: draft
+brand: Ferrari
+styleName: 赛车红电影式暗场
+summary: 高反差暗场照片保留车身高光，赛车红把动作和品牌联系起来。适合跑车发布，不适合文档检索。
+aliases:
+- 高反差摄影与赛车红
+- Cinematic racing
+tags:
+- 深色
+- 红色
+- 摄影
+- 跑车发布
+overview: Cinematic racing · Ferrari
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「高反差摄影与赛车红」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #181818、primary #da291c、ink #ffffff'

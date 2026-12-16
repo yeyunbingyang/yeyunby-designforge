@@ -1,0 +1,24 @@
+asset: cal
+mode: compare
+status: draft
+inputs:
+  content/design-systems/cal/specification/DESIGN.md: ac36710e4847cf378c868ac6b126cf5bf8f8f706011bfdbcfdb08867b8586096
+  content/design-systems/cal/localized/preview.html: bab84cba90f14e0158fb0b594c86827aa21b044a0d011de2f5b136471775a8d1
+  content/design-systems/cal/localized/DESIGN.zh.md: af3bd906e9776d3d2a6b3766c0988451e99bc0ff27df4c4f24b5173abc52fac2
+  content/design-systems/cal/style.yaml: cd7d5781c941eafb4460254e05a56fcfb5aa21f1b701aa6be909f48de66d1f6d
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

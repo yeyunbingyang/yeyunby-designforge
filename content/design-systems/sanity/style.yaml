@@ -1,0 +1,18 @@
+status: draft
+brand: Sanity
+styleName: 深色红标内容编辑风
+summary: 深色版式上少量红色打断长段信息，强调内容编辑的操作节点。适合内容平台，不适合亲子绘本。
+aliases:
+- 红色强调的内容版式
+- Red editorial
+tags:
+- 深色
+- 红色
+- 阅读
+- 内容平台
+overview: Red editorial · Sanity
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「红色强调的内容版式」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

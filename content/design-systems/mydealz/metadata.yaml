@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: mydealz
+type: design-system
+brand: mydealz
+status: review
+style:
+  name: 灰底绿标折扣信息流
+  nameEn: Dense deals feed
+  summary: 浅灰底分隔紧凑商品行，绿色帮助快速扫到优惠操作。适合折扣社区，不适合奢侈品展示。
+  overview: Dense deals feed · mydealz
+  aliases:
+  - 密集折扣信息流
+  - Dense deals feed
+  tags:
+  - 明亮
+  - 绿色
+  - 高密度
+  - 折扣社区
+  suitableFor:
+  - 折扣社区
+  unsuitableFor:
+  - 奢侈品展示
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 灰色信息流用绿色标出优惠信息。折后价、原价和优惠门槛放在同一区域。
+source:
+  url: https://getdesign.md/mydealz/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/mydealz
+  originalHash: dad6819f7d7812153c516f19e6abd7a894009173a25c08e81ed2192dd806079d
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: e236f8c9fe38042ab00811ff46f0f76e45248e1ba0363bd37add41b93619f213
+  specificationHash: dad6819f7d7812153c516f19e6abd7a894009173a25c08e81ed2192dd806079d
+  translationHash: 9522d85a7508e38e43e1fb06c30a4756b68f55ea78ae3f03bc87009c15b81b53
+  coverSourceHash: e236f8c9fe38042ab00811ff46f0f76e45248e1ba0363bd37add41b93619f213
+cover:
+  source: index.html
+  hash: 018957853b14b8813c9ec3d2c24fa09378d2000677bb1b58b59912034d0d8d66
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:09+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: mydealz
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/mydealz/specification/DESIGN.md: dad6819f7d7812153c516f19e6abd7a894009173a25c08e81ed2192dd806079d
+      content/design-systems/mydealz/localized/preview.html: 01904c76145b2bdef1c8d401f53cf46996696c120f6f137c4485103352a58ec5
+      content/design-systems/mydealz/localized/DESIGN.zh.md: a8aa265df74eee22048fbebecb3df0b299b1ee03bfa87d15d61b19c6867cbf9d
+      content/design-systems/mydealz/style.yaml: 98a23aceb53d69f2808fc6294eb75b0e280f555886885e1c398ac5a718a6c90f
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/mydealz
+  batch: 3
+experience:
+  id: mydealz-lab
+  title: 计算组合优惠
+  type: local-teaching
+  parameter: 数量
+  action: 应用优惠券
+  engine: DesignForgeDemo
+  motion: 折扣撕票

@@ -563,7 +563,7 @@ There is no photography. Visual elements are limited to:
 - Carries article body sections, code blocks, callout banners, and tables inside doc pages.
 
 **`feature-tile`** — small marketing feature tile
-- Container: background `{colors.surface-card}`, 1px solid `{colors.hairline}`, padding `{spacing.lg}` (20px), rounded `{rounded.md}`.
+- Container: background `{colors.surface-card}`, 1px solid `{colors.hairline}`, padding `components.feature-tile.padding` (20px), rounded `{rounded.md}`.
 - Used in 3-up or 4-up grids on home and workflows pages — paired with a small icon and a 1-line description.
 
 **`pricing-tier-card`** — pricing plan card

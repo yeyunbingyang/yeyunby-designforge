@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "mercury",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "6c75643d30f70102765b9e533dd155e104e543cf4663ed970199b4239757c6f4",
+        "DESIGN.zh.md": "b5714a5706400f6774bac86eb3f81e72f93ef48e116e15a1b98c4c2af615bc39",
+        "index.html": "c54a4a22a44f0fdf9f6e81a7d1f3b99f14d327b716dc39614fef8c9a15760818",
+        "cover.webp": "3d5efd7fed7e183597bb2ea9e139a8710b3f46bfb4ed539a1048b07332d178b2",
+        "metadata.yaml": "221a52d6224ddb1c5d078f0815d8de03f09143effe47289e9178eb9cb058e319"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 234 个字段，例如 colors.canvas, colors.fog, colors.ink",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 237 项，差异 0 项",
+        "content\\design-systems\\mercury\\DESIGN.md SHA256=6c75643d30f70102765b9e533dd155e104e543cf4663ed970199b4239757c6f4",
+        "content\\design-systems\\mercury\\index.html SHA256=c54a4a22a44f0fdf9f6e81a7d1f3b99f14d327b716dc39614fef8c9a15760818",
+        "content\\design-systems\\mercury\\DESIGN.zh.md SHA256=b5714a5706400f6774bac86eb3f81e72f93ef48e116e15a1b98c4c2af615bc39",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 42 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "6cfdebb6b3b6286dcba9b6261904c9d14aaaa44be5dac13c5d13434a566ded84",
+        "workflow.yaml": "97110e1ff0a0b7b331c8f2c5da868ed9a5af8e8edc91ca8e6293fc06f468ddd1",
+        "specification/DESIGN.md": "6c75643d30f70102765b9e533dd155e104e543cf4663ed970199b4239757c6f4",
+        "localized/DESIGN.zh-en.md": "ba61474997c02eff7f8afa929bd5ed6d6a61d9d91263463690359087be0f98aa",
+        "localized/DESIGN.zh.md": "af7a2aba58ed6425c9fbe53bcfb2306957fc5abac04e8b118488b317fbc0cc17",
+        "localized/directory-hero.webp": "9e220f30beea9f86a52480bc6ea3b2429c9897ec3f89650fae2ab94dc0913dff",
+        "localized/preview-dark.html": "b4b4b000822fe08b28e3134a7774c351a0f84c5f5f7c813925ad360942e1546e",
+        "localized/preview.html": "3bc994aff482cae661705ecf8a8bdf8dea5d4350d5df4028bb74c455bf4a79e8"
+      },
+      "missing": [],
+      "id": "mercury",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: aljazeera
+type: design-system
+brand: Al Jazeera
+status: review
+style:
+  name: 橙色点题的多栏新闻版
+  nameEn: News grid
+  summary: 多栏图文用标题粗细拉开新闻主次，橙色标记栏目。适合资讯门户，不适合单步骤表单。
+  overview: News grid · Al Jazeera
+  aliases:
+  - 高密度新闻版式
+  - News grid
+  tags:
+  - 明亮
+  - 橙色
+  - 高密度
+  - 资讯门户
+  suitableFor:
+  - 资讯门户
+  unsuitableFor:
+  - 单步骤表单
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 让黑色标题承担层次。橙色用于栏目和导读，多栏之间用细线分开。
+source:
+  url: https://getdesign.md/aljazeera/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/aljazeera
+  originalHash: e2f077c2dec150402f153640a75d4403182b3bfe3c754550d594def0052301fc
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: e3e2e5f5fcfb57f56c8b5d5d14f6f52a24442188633d42c23b697b7c9ef14b2c
+  specificationHash: e2f077c2dec150402f153640a75d4403182b3bfe3c754550d594def0052301fc
+  translationHash: 40629f7e9c6093cf55e0bc81263d02c0aab9a2c319d18082aa141a2970989beb
+  coverSourceHash: e3e2e5f5fcfb57f56c8b5d5d14f6f52a24442188633d42c23b697b7c9ef14b2c
+cover:
+  source: index.html
+  hash: 227c75cb8ce3d1e4c8accccd0df93b3e6f8a09e3d7618e9cfa491bb9d45b56a1
+  dependencies: {}
+  generatedAt: '2026-12-14T15:12:59+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: aljazeera
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/aljazeera/specification/DESIGN.md: e2f077c2dec150402f153640a75d4403182b3bfe3c754550d594def0052301fc
+      content/design-systems/aljazeera/localized/preview.html: 99b397838bbe0d1dca0a6182f50581127871a0db546585ce92300227746d9924
+      content/design-systems/aljazeera/localized/DESIGN.zh.md: c4c8aaecf37784f6f981a06e227b945de6cc796114811c008e5aea8c90112e99
+      content/design-systems/aljazeera/style.yaml: ee61e2a6d1670abd70fc534f7993e0b0071b5146e5af303559711b2a4945b038
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/aljazeera
+  batch: 1
+experience:
+  id: aljazeera-lab
+  title: 编排新闻头版
+  type: local-teaching
+  parameter: 标题字号
+  action: 置顶头条
+  engine: DesignForgeDemo
+  motion: 经线播报

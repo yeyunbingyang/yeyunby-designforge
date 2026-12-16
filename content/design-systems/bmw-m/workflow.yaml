@@ -1,0 +1,24 @@
+asset: bmw-m
+mode: compare
+status: draft
+inputs:
+  content/design-systems/bmw-m/specification/DESIGN.md: 67961d8e1ea2acace102df2053b27946c6e396e8edab01e6fc6a95876272344c
+  content/design-systems/bmw-m/localized/preview.html: bcf78a770bc6b869353df3049a1f99b6a8f07f5024186cb6b627dddd37b633f5
+  content/design-systems/bmw-m/localized/DESIGN.zh.md: 8d8b604e2dad1734a5841faade2b2f351c5d5f8d4f7691b8c43b14bee824f0e8
+  content/design-systems/bmw-m/style.yaml: 1cdeb88f5866ca137f435090a1b0f374c75c1558fc1d58cddb9d84427ed8a730
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

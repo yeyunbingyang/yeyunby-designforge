@@ -1,0 +1,122 @@
+schemaVersion: 3
+id: notion
+type: design-system
+brand: Notion
+status: review
+style:
+  name: 白纸彩色贴纸风
+  nameEn: Paper stickers
+  summary: 纸白底上点缀小幅彩色图形，让工作区不同能力容易辨认。适合知识工作台，不适合工控监测。
+  overview: Paper stickers · Notion
+  aliases:
+  - 纸白与多彩贴纸
+  - Paper stickers
+  tags:
+  - 明亮
+  - 多彩
+  - 插画
+  - SaaS
+  - 知识工作台
+  suitableFor:
+  - 知识工作台
+  unsuitableFor:
+  - 工控监测
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 纸白背景与黑色正文保持内容优先，少量彩色贴纸标记文档类型和状态。
+source:
+  url: https://getdesign.md/notion/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/notion
+  originalHash: 34be1727ab1765f211b53e2ee5f316c92b600d624e53e4d335776d186c3e8435
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: b6249989ca3ac51232ea1c4a65e017f69c6d4f09303f2c094ff888f32071b385
+  specificationHash: 34be1727ab1765f211b53e2ee5f316c92b600d624e53e4d335776d186c3e8435
+  translationHash: a8f978bf850a8f81a81fd900fb486937fa5518bdfeba55a483008146b8838906
+  coverSourceHash: b6249989ca3ac51232ea1c4a65e017f69c6d4f09303f2c094ff888f32071b385
+cover:
+  source: index.html
+  hash: 6c6fc40ea17b45d3fe0a77a8e4fdd3b5711311c661b923d1e5414d2c24f3c8b7
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:17+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: notion
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/notion/specification/DESIGN.md: 34be1727ab1765f211b53e2ee5f316c92b600d624e53e4d335776d186c3e8435
+      content/design-systems/notion/localized/preview.html: f3aab5765435f5105c87baf990ec8176ef399fbbf1f6d0da36a5a17faceb707b
+      content/design-systems/notion/localized/DESIGN.zh.md: 1d91c7fcd30da7e47cfbdefbd38cbbdd29c37faeaff04f0aece78f7b46613370
+      content/design-systems/notion/style.yaml: ac1c8665079d903940e2c06498f2c7007b021aa16683769b790942312fc43bcc
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/notion
+  batch: 4
+experience:
+  id: notion-lab
+  title: 把笔记变成任务块
+  type: local-teaching
+  parameter: 显示条数
+  action: 转换区块
+  engine: DesignForgeDemo
+  motion: 任务勾选

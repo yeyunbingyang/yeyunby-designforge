@@ -1,0 +1,25 @@
+asset: together.ai
+mode: compare
+status: draft
+inputs:
+  content/design-systems/together.ai/specification/DESIGN.md: 1523b9aaece6164a92a03e974961c9f0a6cd44798f158975f028f32638687832
+  content/design-systems/together.ai/localized/preview.html: 85d280ae9a55c60c9bddcd045cd189c322ff5c38cc3cf219c82e6cdb4bc79686
+  content/design-systems/together.ai/localized/DESIGN.zh.md: 85c42c0671acce532c975d4908a78ce18be32e32c0617f28fcf85edd76d79fc8
+  content/design-systems/together.ai/style.yaml: e52355ed6114a2202e5d63c22cc33967b82a2df6b39014739d3f94dfda67c1ee
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

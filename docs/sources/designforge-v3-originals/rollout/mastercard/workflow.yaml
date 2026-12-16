@@ -1,0 +1,24 @@
+asset: mastercard
+mode: compare
+status: draft
+inputs:
+  content/design-systems/mastercard/specification/DESIGN.md: e748234747dafec0050793eb6776690b3b7571a8c36a8819324829c643aba36c
+  content/design-systems/mastercard/localized/preview.html: 74b0e0e2588a447963bc9e957d182b0d0ac72eb78ebdb6ea048ad77bf89260aa
+  content/design-systems/mastercard/localized/DESIGN.zh.md: 61ccfe62884d1212481cdb5f74c19ee05bcedc5cad31e1426071c7e6eaeb3888
+  content/design-systems/mastercard/style.yaml: 4a0a103350d6e71b0e06e939037645882e7ea6083c87b598e01b886baeb0f1ea
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

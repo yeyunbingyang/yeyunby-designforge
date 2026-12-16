@@ -1,0 +1,131 @@
+schemaVersion: 3
+id: starbucks
+type: design-system
+brand: Starbucks
+status: review
+style:
+  name: 米白阶梯绿菜单风
+  nameEn: Layered green cafe
+  summary: 多档深浅绿和米白交替，让饮品与点单入口保持统一层次。适合饮品菜单，不适合科技终端。
+  overview: Layered green cafe · Starbucks
+  aliases:
+  - 暖米白与四阶品牌绿
+  - Layered green cafe
+  tags:
+  - 暖色
+  - 绿色
+  - 餐饮
+  - 饮品菜单
+  suitableFor:
+  - 饮品菜单
+  unsuitableFor:
+  - 科技终端
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 米白与层次丰富的绿色交替铺底。咖啡实拍旁保留足够空间呈现杯型与口味选项。
+source:
+  url: https://getdesign.md/starbucks/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/starbucks
+  originalHash: 945ec3083aec2c710c70d5c8b3db68b0ceb6dc4e5e80887a70de25e697b45280
+  photograph:
+    title: Caffe Latte at Pulse Cafe.jpg
+    url: https://commons.wikimedia.org/wiki/File:Caffe_Latte_at_Pulse_Cafe.jpg
+    author: B adger1
+    license: CC0
+    terms: https://creativecommons.org/publicdomain/zero/1.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Caffe_Latte_at_Pulse_Cafe.jpg/1280px-Caffe_Latte_at_Pulse_Cafe.jpg
+    sha256: 83b2e37ca3f1c9c53ec989011496716452dade7b5db2d168f34e382ed9022707
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: ef9b426ae69bdd105b5e66dfe0368f5a85fd4184ac11f82a9214eb6d46b5afb4
+  specificationHash: 111fbf3b5cd4f1c89a82a2452e290331b50094d30dc38e92e6ea85ffd2a1bc4f
+  translationHash: dfc8b68c0c2629818fca937ea0f9c35be275984d0b2ea62cbe3e445fad3dee4f
+  coverSourceHash: ef9b426ae69bdd105b5e66dfe0368f5a85fd4184ac11f82a9214eb6d46b5afb4
+cover:
+  source: index.html
+  hash: bb280e742ed796e5f0fade704f0364122d2ad289474c1ed731cf4267e7bf2b3b
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:36+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: starbucks
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/starbucks/specification/DESIGN.md: 945ec3083aec2c710c70d5c8b3db68b0ceb6dc4e5e80887a70de25e697b45280
+      content/design-systems/starbucks/localized/preview.html: 1bd31706611c01d0ad77c7a2b0277cc3d1a05f44f07332731b557d347aca0db0
+      content/design-systems/starbucks/localized/DESIGN.zh.md: 0f7a067c3df7f166536b8bb0aef50f40fb4dbe285600c83775188fad463b3343
+      content/design-systems/starbucks/style.yaml: 0bb277341d29589e67fbdb73edee404787903eecd7c1bba52b519b01dbead597
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/starbucks
+  batch: 7
+experience:
+  id: starbucks-lab
+  title: 定制饮品
+  type: local-teaching
+  parameter: 浓缩份数
+  action: 加入点单篮
+  engine: DesignForgeDemo
+  motion: 热气上升

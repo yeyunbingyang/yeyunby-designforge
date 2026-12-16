@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "wired",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "31515abe6c3763b2019e0b6630c4a28e79f54e9f6191c60c1101c5805ad67014",
+        "DESIGN.zh.md": "9f6166cbd57d73ba659e933d9278fde55ac4c43a5095b355b517b0b15776b40b",
+        "index.html": "bcc0fee7a2d69edf6f3f0afede7948022abf5a9f526167fcd9502499689aaa2b",
+        "cover.webp": "70a757e6bd2b68f999bc7167443fb3af2f687c4d882aa06e88d55bd3e48d1b9e",
+        "metadata.yaml": "998b39b97123f7872aab58169877c94d368f1d3f003851b9c0950f65b2477636"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 194 个字段，例如 colors.body, colors.canvas, colors.canvas-soft",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 197 项，差异 0 项",
+        "content\\design-systems\\wired\\DESIGN.md SHA256=31515abe6c3763b2019e0b6630c4a28e79f54e9f6191c60c1101c5805ad67014",
+        "content\\design-systems\\wired\\index.html SHA256=bcc0fee7a2d69edf6f3f0afede7948022abf5a9f526167fcd9502499689aaa2b",
+        "content\\design-systems\\wired\\DESIGN.zh.md SHA256=9f6166cbd57d73ba659e933d9278fde55ac4c43a5095b355b517b0b15776b40b",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 34 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "e8497a7d4cee0a1fe882a37ead6cbcb81f8299039905fc16b1d510688a8f0103",
+        "workflow.yaml": "014cd25c1c445dc7893c7a0ff93363cee6493579355ac14272e25f1af8f45159",
+        "specification/DESIGN.md": "31515abe6c3763b2019e0b6630c4a28e79f54e9f6191c60c1101c5805ad67014",
+        "localized/DESIGN.zh-en.md": "18f6889e504e76fe41e20ebc18b81907d86130c8ec944aa230b2023efc086199",
+        "localized/DESIGN.zh.md": "9f6166cbd57d73ba659e933d9278fde55ac4c43a5095b355b517b0b15776b40b",
+        "localized/directory-hero.webp": "d76eef2776e99daaf56d85c9ba89e8ee5b50fd0fd47927a23d0c3992393d8d53",
+        "localized/preview-dark.html": "77dcb1a3e2caeee75db7467945f5fa1fa3d197172519425ed530761da3dfaa62",
+        "localized/preview.html": "e3da22d0dc7fbe09140d1f3c39f1be3ec0d24abd9abedc71dffe51d175d7ea87"
+      },
+      "missing": [],
+      "id": "wired",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

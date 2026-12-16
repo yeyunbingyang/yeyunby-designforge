@@ -1,0 +1,18 @@
+status: draft
+brand: Spotify
+styleName: 炭黑绿键封面墙
+summary: 多层炭黑表面托起彩色专辑，亮绿圆形播放键提示可立即试听。适合音乐播放，不适合长文档案。
+aliases:
+- 黑绿对比与专辑封面
+- Album wall
+tags:
+- 深色
+- 绿色
+- 音乐
+- 音乐播放
+overview: Album wall · Spotify
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑绿对比与专辑封面」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

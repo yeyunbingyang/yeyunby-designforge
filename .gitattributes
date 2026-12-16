@@ -2,3 +2,42 @@
 docs/sources/research/getdesign-home/** -text
 localized/**/DESIGN*.md -text
 /DesignForge系统分析.md -text
+
+# 五文件、来源与交互演示保留哈希校验使用的原始字节
+/docs/sources/designforge-v3-originals/** -text
+/content/design-systems/*/* -text
+/content/instances/*/index.html -text
+/.agents/skills/interactive-demo/assets/workshop.html -text
+/docs/prototypes/interaction-workshop.html -text
+
+# 旧版原件按归档时的换行符签出，保留原 Git 对象
+/content/design-systems/*/localized/*.md text eol=crlf
+/content/design-systems/*/localized/*.html text eol=crlf
+/content/design-systems/*/specification/* text eol=crlf
+/content/design-systems/discord/localized/*.md text eol=lf
+/content/design-systems/elevenlabs/localized/*.md text eol=lf
+/content/design-systems/nike/localized/*.md text eol=lf
+/content/design-systems/notion/localized/*.md text eol=lf
+/content/design-systems/posthog/localized/*.md text eol=lf
+/content/design-systems/raycast/localized/*.md text eol=lf
+/content/design-systems/renault/localized/*.md text eol=lf
+/content/design-systems/runwayml/localized/*.md text eol=lf
+/content/design-systems/sanity/localized/*.md text eol=lf
+/content/design-systems/sentry/localized/*.md text eol=lf
+/content/design-systems/shopify/localized/*.md text eol=lf
+/content/design-systems/slack/localized/*.md text eol=lf
+/content/design-systems/spacex/localized/*.md text eol=lf
+/content/design-systems/stripe/localized/*.md text eol=lf
+/content/design-systems/supabase/localized/*.md text eol=lf
+/content/design-systems/superhuman/localized/*.md text eol=lf
+/content/design-systems/together.ai/localized/*.md text eol=lf
+/content/design-systems/vercel/localized/*.md text eol=lf
+/content/design-systems/discord/specification/DESIGN.md text eol=lf
+/content/design-systems/elevenlabs/specification/DESIGN.md text eol=lf
+/content/design-systems/nike/specification/DESIGN.md text eol=lf
+/content/design-systems/notion/specification/DESIGN.md text eol=lf
+/content/design-systems/posthog/specification/DESIGN.md text eol=lf
+/content/design-systems/raycast/specification/DESIGN.md text eol=lf
+/content/design-systems/spacex/localized/preview.html text eol=lf
+/content/design-systems/supabase/specification/DESIGN.md text eol=lf
+/content/design-systems/together.ai/specification/DESIGN.md text eol=lf

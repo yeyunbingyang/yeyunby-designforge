@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "claude",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "64bb619392894ea804b261db7732cb56d0225c9ac63a297807290a4adbb3b194",
+        "DESIGN.zh.md": "bf9246422fddfc731afc005edc2bfa7b0e3e0fd84474e59a75fd6bdc05ad1c0f",
+        "index.html": "847ef78e8e83b0ccece6d1aa3fc9a86efa8c6b9b9d57e5ba944a873982b4367f",
+        "cover.webp": "088965d10f6a745d9a22b85802c1f63cba735e55b4f86e5fd88bdc642014c707",
+        "metadata.yaml": "7e02c52e5850d8e6b2ba3a9df71c54affba12d754beeb67da44da5bcc74ec41d"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 241 个字段，例如 colors.accent-amber, colors.accent-teal, colors.body",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 244 项，差异 0 项",
+        "content\\design-systems\\claude\\DESIGN.md SHA256=64bb619392894ea804b261db7732cb56d0225c9ac63a297807290a4adbb3b194",
+        "content\\design-systems\\claude\\index.html SHA256=847ef78e8e83b0ccece6d1aa3fc9a86efa8c6b9b9d57e5ba944a873982b4367f",
+        "content\\design-systems\\claude\\DESIGN.zh.md SHA256=bf9246422fddfc731afc005edc2bfa7b0e3e0fd84474e59a75fd6bdc05ad1c0f",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 54 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "c4701df5919faf0691c0c69fd1837d7e1172e396b4b812e29cd07c14acd2dfe8",
+        "workflow.yaml": "056d7945d501fbf04f24f3e4ccacba3e52e594f5647facd04d8b0c4380a5e941",
+        "specification/DESIGN.md": "64bb619392894ea804b261db7732cb56d0225c9ac63a297807290a4adbb3b194",
+        "localized/DESIGN.zh-en.md": "00770a4290cfd3ae34f087ee1e441815cf4123a4ad1c91fae1893f8d1887594a",
+        "localized/DESIGN.zh.md": "6002c33356c638712df01120faa40cd3e56eb54284d989c45219b08ec96b0e13",
+        "localized/directory-hero.webp": "ebbcfaf54b46f2c8470a6f5ce76ea440709147e76f4dfacf52ed46d12352649b",
+        "localized/preview-dark.html": "a1c02b54bc2d1f65a00961c3f9444312f6ff57d80e2e455877bc3f5ae2e0a327",
+        "localized/preview.html": "d0d1e247a0f81fe5e53863699c18821e9c5e21ba95a295c5390620b98f51defe"
+      },
+      "missing": [],
+      "id": "claude",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

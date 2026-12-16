@@ -1,0 +1,18 @@
+status: draft
+brand: mydealz
+styleName: 灰底绿标折扣信息流
+summary: 浅灰底分隔紧凑商品行，绿色帮助快速扫到优惠操作。适合折扣社区，不适合奢侈品展示。
+aliases:
+- 密集折扣信息流
+- Dense deals feed
+tags:
+- 明亮
+- 绿色
+- 高密度
+- 折扣社区
+overview: Dense deals feed · mydealz
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「密集折扣信息流」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #f3f5f7、primary #30a83c、ink #000000'

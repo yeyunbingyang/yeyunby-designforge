@@ -1,0 +1,18 @@
+status: draft
+brand: Shopify
+styleName: 电影暗场亮绿电商
+summary: 暗调影像建立商家故事背景，亮绿色把视线带回开店操作。适合电商服务，不适合账务明细。
+aliases:
+- 电影感深色与亮绿
+- Cinematic commerce
+tags:
+- 深色
+- 绿色
+- 摄影
+- 电商服务
+overview: Cinematic commerce · Shopify
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「电影感深色与亮绿」
+- source: specification/DESIGN.md
+  observation: 'Overview、primary #000000、ink #000000'

@@ -1,0 +1,27 @@
+status: draft
+styleName: 明亮留白的圆润卡片风
+aliases:
+- 白底圆角风
+- 清新旅行风
+- 轻盈卡片风
+- Light rounded cards
+tags:
+- 明亮
+- 照片主导
+- 西瓜红
+- 胶囊搜索
+- 柔和阴影
+- 旅行
+- 预订
+- 民宿
+- 爱彼迎
+summary: 白底和宽松留白让照片成为焦点，圆角卡片把房源分组。西瓜红集中在搜索、收藏和预订等关键操作上。
+overview: A bright, photography-led layout uses generous whitespace, rounded listing cards and a single
+  vivid accent for key actions.
+brand: Airbnb
+evidence:
+- source: specification/DESIGN.md
+  sections:
+  - Overview
+  - Colors
+  - Layout

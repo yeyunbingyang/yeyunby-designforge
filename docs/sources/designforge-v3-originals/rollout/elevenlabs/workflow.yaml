@@ -1,0 +1,25 @@
+asset: elevenlabs
+mode: compare
+status: draft
+inputs:
+  content/design-systems/elevenlabs/specification/DESIGN.md: 60ba6b6dd588f1ccde8273cfe2b28bb69dde8769eff0e904eee7e9d8a187493b
+  content/design-systems/elevenlabs/localized/preview.html: e13232453c4d388aba7d57146416776d4a33b12dc64dd1c8083037e479a02732
+  content/design-systems/elevenlabs/localized/DESIGN.zh.md: fb4fc6ba9cfb8bbe97e2b69353b2ad08e440fcc84567919e6303e7fb876ed0d6
+  content/design-systems/elevenlabs/style.yaml: c2da6b68ebac20e8dbe8aa2e134b16f3735af7624edde0887dfaf169f874af35
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

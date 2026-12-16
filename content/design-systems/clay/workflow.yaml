@@ -1,0 +1,24 @@
+asset: clay
+mode: compare
+status: draft
+inputs:
+  content/design-systems/clay/specification/DESIGN.md: bd98d2b1884cf88290c160e3263e24f4180adfdfa812570280dc2384ed2466ce
+  content/design-systems/clay/localized/preview.html: cb8b2a1d0c09a370ec44dc6b4002ffeb4f73da6c0c7c9545b1e18d1a763c867f
+  content/design-systems/clay/localized/DESIGN.zh.md: d1a9b72ff47f394272df49082ddd70f5542a9071b93609b2005d916f6bf24b4d
+  content/design-systems/clay/style.yaml: 83dbc3745ea056441f8bb38be449e02e5e614bcad5a654ec563373d8490739d9
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

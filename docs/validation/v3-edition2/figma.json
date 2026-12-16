@@ -1,0 +1,90 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "figma",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "fd94d345dd976e5c8cf5bb4ce2017cb21c5348f9e69e327403235df0788591fe",
+        "DESIGN.zh.md": "3a962084a7ab47560b1f9d77a5374c8bd7212215c219c349bd81a2f75400ac1e",
+        "index.html": "afec752ad78ee090b3a35e58e90d36bb9d986253992a9b86f89b7587add38059",
+        "cover.webp": "33b57749126c93707d33c92efdbbb0e86f6f484bdbc93ecb3f43f81ceb618d3f",
+        "metadata.yaml": "3e01fa4558410a5cd37317cf753e8bdf018cb6926d90214c98a269ab2d74406e"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 221 个字段，例如 colors.accent-magenta, colors.block-coral, colors.block-cream",
+        "没有可核对的静态参数，需检查渲染后的页面",
+        "封面与实测首页存在像素差异，需复核压缩及画面内容"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 224 项，差异 0 项",
+        "content\\design-systems\\figma\\DESIGN.md SHA256=fd94d345dd976e5c8cf5bb4ce2017cb21c5348f9e69e327403235df0788591fe",
+        "content\\design-systems\\figma\\index.html SHA256=afec752ad78ee090b3a35e58e90d36bb9d986253992a9b86f89b7587add38059",
+        "content\\design-systems\\figma\\DESIGN.zh.md SHA256=3a962084a7ab47560b1f9d77a5374c8bd7212215c219c349bd81a2f75400ac1e",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 48 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "949ae113c650a3a2c713053fbd3b41f11d248794f040adf1f8aeaab08f88d81f",
+        "workflow.yaml": "a69b4d138f7268c61d287473ffcbf5b5d8a9ca2fc1d3d7f71e370aed965c332e",
+        "specification/DESIGN.md": "fd94d345dd976e5c8cf5bb4ce2017cb21c5348f9e69e327403235df0788591fe",
+        "localized/DESIGN.zh-en.md": "d0e9812a7525fba76fea29f8b2716e43ccfbf1f404fb2eeb232ccbc4973024c0",
+        "localized/DESIGN.zh.md": "d36d11114888da93b950ed9f905cf1e60bd5f53c21f4c94f64d9f247f6e1b185",
+        "localized/directory-hero.webp": "74c7cbac9b95ac668eef8ee764a3770b455e4a810d30ddd481781472265ef212",
+        "localized/preview-dark.html": "fa7a52642870cebc114b0da756ea1aa8a6099f65faa4b0047a784fef683506f9",
+        "localized/preview.html": "813011be05dcc5a81d69c3d3dab29be06aa5661f4543f53aec76cd8f18adf046"
+      },
+      "missing": [],
+      "id": "figma",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

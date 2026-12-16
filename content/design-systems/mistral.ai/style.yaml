@@ -1,0 +1,19 @@
+status: draft
+brand: Mistral AI
+styleName: 暖米落日渐变风
+summary: 落日色带把暖白页面分出远近，橙色延续到主要操作。适合模型发布，不适合紧凑工单。
+aliases:
+- 落日渐变与暖米白
+- Sunset gradient
+tags:
+- 暖色
+- 橙色
+- 渐变
+- AI
+- 模型发布
+overview: Sunset gradient · Mistral AI
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「落日渐变与暖米白」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #fa520f、ink #1f1f1f'

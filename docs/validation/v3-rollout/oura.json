@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "oura",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12",
+        "DESIGN.zh.md": "4684ad51871c68fd84b50e0d7902e31ce388adb74f6bc0861ad5be68f3f0e421",
+        "index.html": "6050ed25d3cfae0a8048d6c9715788d9848c512902e3eae4947f1b903d22d2bd",
+        "cover.webp": "01d70ce04f09ecd46fd66b0368205a17618fd639c7e9b7d864fa1f394ee84184",
+        "metadata.yaml": "6b4e56fa617522497d7c79e086614a4d6fb8681bbff601e176c738eb0143b4af"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 248 个字段，例如 colors.ash, colors.canvas, colors.clay",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 251 项，差异 0 项",
+        "content\\design-systems\\oura\\DESIGN.md SHA256=55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12",
+        "content\\design-systems\\oura\\index.html SHA256=6050ed25d3cfae0a8048d6c9715788d9848c512902e3eae4947f1b903d22d2bd",
+        "content\\design-systems\\oura\\DESIGN.zh.md SHA256=4684ad51871c68fd84b50e0d7902e31ce388adb74f6bc0861ad5be68f3f0e421",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 55 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "6187a2178ff17da6299b6144e51e40d2f40b861336023990744014dae05a528e",
+        "workflow.yaml": "e47b00077aa6a8137c1a9003814c1992a392f43785fb16d2aa2c09c2ef244be7",
+        "specification/DESIGN.md": "55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12",
+        "localized/DESIGN.zh-en.md": "83763fea8554800dfb693b56e758de7eaaea14e1745348e085250fb048b42b16",
+        "localized/DESIGN.zh.md": "4684ad51871c68fd84b50e0d7902e31ce388adb74f6bc0861ad5be68f3f0e421",
+        "localized/directory-hero.webp": "9ff618ebb26a4a47f2fc0c594113ecfb7e9f1452a3c431dfbf94aa1d9e94cbd0",
+        "localized/preview-dark.html": "61e1fa8fc7c68a273a19c418d74551d20ff2b4a3c2f72f695d4abb6910ea3439",
+        "localized/preview.html": "6c76c8efae96a9f58318e39863e59e33d819deb1dbf3cc7f9a7098c9d60f6e70"
+      },
+      "missing": [],
+      "id": "oura",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

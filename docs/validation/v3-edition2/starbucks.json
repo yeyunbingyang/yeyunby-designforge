@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "starbucks",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "111fbf3b5cd4f1c89a82a2452e290331b50094d30dc38e92e6ea85ffd2a1bc4f",
+        "DESIGN.zh.md": "dfc8b68c0c2629818fca937ea0f9c35be275984d0b2ea62cbe3e445fad3dee4f",
+        "index.html": "ef9b426ae69bdd105b5e66dfe0368f5a85fd4184ac11f82a9214eb6d46b5afb4",
+        "cover.webp": "bb280e742ed796e5f0fade704f0364122d2ad289474c1ed731cf4267e7bf2b3b",
+        "metadata.yaml": "ad6417593935328d49451d0a6a326da0383b2b4130be6ca9a5c9220837c53498"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 36 个字段，例如 colors.canvas, colors.ink, colors.palette-10",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 39 项，差异 0 项",
+        "content\\design-systems\\starbucks\\DESIGN.md SHA256=111fbf3b5cd4f1c89a82a2452e290331b50094d30dc38e92e6ea85ffd2a1bc4f",
+        "content\\design-systems\\starbucks\\index.html SHA256=ef9b426ae69bdd105b5e66dfe0368f5a85fd4184ac11f82a9214eb6d46b5afb4",
+        "content\\design-systems\\starbucks\\DESIGN.zh.md SHA256=dfc8b68c0c2629818fca937ea0f9c35be275984d0b2ea62cbe3e445fad3dee4f",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 28 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "0bb277341d29589e67fbdb73edee404787903eecd7c1bba52b519b01dbead597",
+        "workflow.yaml": "addb024ec12b9061a6eaa8549606f2b5a9f4b97792c2c5e9a91ab06f10c53bc7",
+        "specification/DESIGN.md": "945ec3083aec2c710c70d5c8b3db68b0ceb6dc4e5e80887a70de25e697b45280",
+        "localized/DESIGN.zh-en.md": "de4e45053b31a8162d2d3b2bf337ca329fc7b9f972f424b0fd2ee5f2dc734f9f",
+        "localized/DESIGN.zh.md": "0f7a067c3df7f166536b8bb0aef50f40fb4dbe285600c83775188fad463b3343",
+        "localized/directory-hero.webp": "ccf1a9f61ec462c2ad68e050faf88359f325219a3d3f9c26295a34662f5c7fac",
+        "localized/preview-dark.html": "09e6239ade96ade23d0f661852c85605ffdabd49c89980bca31b179321eb7758",
+        "localized/preview.html": "1bd31706611c01d0ad77c7a2b0277cc3d1a05f44f07332731b557d347aca0db0"
+      },
+      "missing": [],
+      "id": "starbucks",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

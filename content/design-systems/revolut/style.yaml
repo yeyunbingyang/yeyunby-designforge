@@ -1,0 +1,19 @@
+status: draft
+brand: Revolut
+styleName: 暗场钴蓝紫金融风
+summary: 钴蓝和紫色在暗底形成焦点，金融服务入口呈现舞台感。适合金融应用，不适合印刷新闻。
+aliases:
+- 黑底钴蓝紫金融风
+- Cobalt fintech
+tags:
+- 深色
+- 蓝色
+- 紫色
+- 金融
+- 金融应用
+overview: Cobalt fintech · Revolut
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑底钴蓝紫金融风」
+- source: specification/DESIGN.md
+  observation: 'Overview、primary #494fdf、ink #191c1f'

@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: coinbase
+type: design-system
+brand: Coinbase
+status: review
+style:
+  name: 亮蓝白底金融简报
+  nameEn: Blue finance
+  summary: 白底减少数字周围的杂色，高饱和蓝明确可操作区域。适合资产概览，不适合复古收藏展。
+  overview: Blue finance · Coinbase
+  aliases:
+  - 清晰蓝白金融界面
+  - Blue finance
+  tags:
+  - 明亮
+  - 蓝色
+  - 金融
+  - 资产概览
+  suitableFor:
+  - 资产概览
+  unsuitableFor:
+  - 复古收藏展
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 蓝色曲线从白色底板中浮现。总额优先，细节放在较小的数值行中。
+source:
+  url: https://getdesign.md/coinbase/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/coinbase
+  originalHash: cafa76255876efe759e0bf1d4c339a11e056666f533f13b3fd0f1a84870ed25e
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 951c317d90cc5871169d43abaf4f94afecd40be5ae4214e68af59c94da9e1af1
+  specificationHash: cafa76255876efe759e0bf1d4c339a11e056666f533f13b3fd0f1a84870ed25e
+  translationHash: a651a63b690c37d8480a07c353aaa48268fa3101796f2548e7282b9353e8bb6c
+  coverSourceHash: 951c317d90cc5871169d43abaf4f94afecd40be5ae4214e68af59c94da9e1af1
+cover:
+  source: index.html
+  hash: 773ef1adaa5efe3a502f4c1f960ef7ddecefa44d2ed7dd67c12a563b6964d745
+  dependencies: {}
+  generatedAt: '2026-12-14T15:12:58+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: coinbase
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/coinbase/specification/DESIGN.md: cafa76255876efe759e0bf1d4c339a11e056666f533f13b3fd0f1a84870ed25e
+      content/design-systems/coinbase/localized/preview.html: 4b5c993bdb0d5649dc73a61323463ca7aa42038c9b271dff3b2ec461a5f1c390
+      content/design-systems/coinbase/localized/DESIGN.zh.md: 41ba8140ffc0bad58555305114cb958e18d34d30a6a601a348a1a84fea392a88
+      content/design-systems/coinbase/style.yaml: bed2ee8a3046b0ca210ac902097cb49f3a089e10637884235094c83b1200376c
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/coinbase
+  batch: 2
+experience:
+  id: coinbase-lab
+  title: 资产组合回看
+  type: local-teaching
+  parameter: 时间窗口
+  action: 比较走势
+  engine: DesignForgeDemo
+  motion: 持仓环展开

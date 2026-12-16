@@ -1,0 +1,18 @@
+status: draft
+brand: Lovable
+styleName: 奶油纸感轻界面
+summary: 奶油色纸面弱化边界，使用户先注意内容和创作入口。适合创意生成，不适合监控大屏。
+aliases:
+- 奶油色纸感
+- Cream paper
+tags:
+- 暖色
+- 留白
+- AI
+- 创意生成
+overview: Cream paper · Lovable
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「奶油色纸感」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

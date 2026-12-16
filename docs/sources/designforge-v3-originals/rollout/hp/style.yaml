@@ -1,0 +1,18 @@
+status: draft
+brand: HP
+styleName: 蓝白棱角设备目录
+summary: 蓝白硬边区块明确分开设备系列，规整边缘方便沿列对齐。适合设备采购，不适合有机手绘。
+aliases:
+- 蓝白棱角设备目录
+- Angular catalog
+tags:
+- 明亮
+- 蓝色
+- 直角
+- 设备采购
+overview: Angular catalog · HP
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「蓝白棱角设备目录」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #024ad8、ink #1a1a1a'

@@ -1,0 +1,18 @@
+status: draft
+brand: Intercom
+styleName: 暖白橙色客服叙事
+summary: 柔和米色让说明更像对话，橙色强调智能客服相关信息。适合客服产品，不适合证券交易。
+aliases:
+- 暖白底与 Fin 橙
+- Cream support
+tags:
+- 暖色
+- 橙色
+- SaaS
+- 客服产品
+overview: Cream support · Intercom
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖白底与 Fin 橙」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #f5f1ec、primary #111111、ink #111111'

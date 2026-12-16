@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: nerdwallet
+type: design-system
+brand: NerdWallet
+status: review
+style:
+  name: 云杉绿金融对照版
+  nameEn: Spruce comparison
+  summary: 云杉绿统一对照项目的视觉重点，白底使数字与说明便于横向比较。适合理财比较，不适合音乐播放器。
+  overview: Spruce comparison · NerdWallet
+  aliases:
+  - 云杉绿与金融对照
+  - Spruce comparison
+  tags:
+  - 明亮
+  - 绿色
+  - 金融
+  - 理财比较
+  suitableFor:
+  - 理财比较
+  unsuitableFor:
+  - 音乐播放器
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 云杉绿区分标题与关键数值。用水平对照条呈现预算比例，避免只凭颜色判断。
+source:
+  url: https://getdesign.md/nerdwallet/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/nerdwallet
+  originalHash: b9edc88be752b09a7fa278619c3f4ea3c10b176720886b7c98835953dc0e001b
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 209caa80391ed8f45c75cbe33afeacc00c7d9d6c519b7f87114f5238bfd545b1
+  specificationHash: b9edc88be752b09a7fa278619c3f4ea3c10b176720886b7c98835953dc0e001b
+  translationHash: dce1c1ec36ec4f0f6e37f54a4f8056f5d772056d5cb5a86cdf91849bc6aa06f9
+  coverSourceHash: 209caa80391ed8f45c75cbe33afeacc00c7d9d6c519b7f87114f5238bfd545b1
+cover:
+  source: index.html
+  hash: 28cf918890108cfe9f74cd7f1fdf9d6872eb350a54f8065653815337bf2233d2
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:13+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: nerdwallet
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/nerdwallet/specification/DESIGN.md: b9edc88be752b09a7fa278619c3f4ea3c10b176720886b7c98835953dc0e001b
+      content/design-systems/nerdwallet/localized/preview.html: 1edbdaa068a5a636177766688f4e76af68d4b9a906e3a7be5b4b80e9b16d81b2
+      content/design-systems/nerdwallet/localized/DESIGN.zh.md: 8312c099d807f3186a3a3c274772c684435cac5639ccd272467a39def3f47d6d
+      content/design-systems/nerdwallet/style.yaml: ef972825a7f3e84e54eefd68f487e569a9702f0c6a9cdcb90e85c908b74167f7
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/nerdwallet
+  batch: 4
+experience:
+  id: nerdwallet-lab
+  title: 拆分月度预算
+  type: local-teaching
+  parameter: 分配金额
+  action: 记入预算
+  engine: DesignForgeDemo
+  motion: 预算分桶

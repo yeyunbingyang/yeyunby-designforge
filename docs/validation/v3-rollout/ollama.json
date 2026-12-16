@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "ollama",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "a6f825214e49adbba75fa5be4d130a3c3662142958e7e3990037ece629ce5040",
+        "DESIGN.zh.md": "aebe65448233d160988b3e182d7d117eea4c57bb675dc5c6e46ff70b2441abb6",
+        "index.html": "500130a5a68de0677b8b764385a7a542b7301f1a800ce2baecdb96a1894f3d60",
+        "cover.webp": "c1de75d9706de041f1ebb0edf79b114fe2c4c9f14dc1fdbfb534770a30d49df6",
+        "metadata.yaml": "bc253039f519ac60a03d8815619af21baca5d5f3294f597896afb454655264eb"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 195 个字段，例如 colors.body, colors.canvas, colors.charcoal",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 198 项，差异 0 项",
+        "content\\design-systems\\ollama\\DESIGN.md SHA256=a6f825214e49adbba75fa5be4d130a3c3662142958e7e3990037ece629ce5040",
+        "content\\design-systems\\ollama\\index.html SHA256=500130a5a68de0677b8b764385a7a542b7301f1a800ce2baecdb96a1894f3d60",
+        "content\\design-systems\\ollama\\DESIGN.zh.md SHA256=aebe65448233d160988b3e182d7d117eea4c57bb675dc5c6e46ff70b2441abb6",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 47 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "f4f14b31bae0629293a9932fe971451ecce1904cb77fe135825abaca78ae669d",
+        "workflow.yaml": "bfc26cee3231bd22be962e3820b8cfa8046f685b3c70246f9014ad57f9a8a1a0",
+        "specification/DESIGN.md": "a6f825214e49adbba75fa5be4d130a3c3662142958e7e3990037ece629ce5040",
+        "localized/DESIGN.zh-en.md": "05b2d3d3051cb674081f364df305efa217c844aedea1b58bf5af018f2b012a0a",
+        "localized/DESIGN.zh.md": "aebe65448233d160988b3e182d7d117eea4c57bb675dc5c6e46ff70b2441abb6",
+        "localized/directory-hero.webp": "53d395f3e155211e4b9795ff0bbc0a7b088366bc9cee06e389b926058ea88217",
+        "localized/preview-dark.html": "e629026e21b2fb152e5e96d4869c2b9376afdd1b9523ef67a35f1d244c293621",
+        "localized/preview.html": "b4cac88dd587426d1adb2a935942f6d357f410959687aac18e40e19d7357ddab"
+      },
+      "missing": [],
+      "id": "ollama",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

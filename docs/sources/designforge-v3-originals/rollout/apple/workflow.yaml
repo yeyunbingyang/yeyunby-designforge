@@ -1,0 +1,24 @@
+asset: apple
+mode: compare
+status: draft
+inputs:
+  content/design-systems/apple/specification/DESIGN.md: 3557249da1dfed62898fef8847e4f8a970d7c44bde95930b7a23b64170fb7608
+  content/design-systems/apple/localized/preview.html: e30584fae47c95234115b4bcffd0b26ef7892529c1b230d712adfa3f1a150fad
+  content/design-systems/apple/localized/DESIGN.zh.md: 51129867bc1aeeea2ba3ae6dc8b8949eebc431bff85eb56fd0b6a36be17397ee
+  content/design-systems/apple/style.yaml: 506a1a56400dc5daf8ee83efb250c337a65939809c5b3d9a79f276d24e996775
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

@@ -1,0 +1,19 @@
+status: draft
+brand: Warp
+styleName: 深棕细线终端风
+summary: 棕黑界面用细线分隔命令区，浅色文字维持连续阅读。适合终端工具，不适合童趣插画。
+aliases:
+- 深色细线终端
+- Warm dark terminal
+tags:
+- 深色
+- 暖色
+- 细描边
+- 开发者
+- 终端工具
+overview: Warm dark terminal · Warp
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深色细线终端」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #2b2622、primary #f7f5f0、ink #f7f5f0'

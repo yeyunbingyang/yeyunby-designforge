@@ -1,0 +1,24 @@
+asset: figma
+mode: compare
+status: draft
+inputs:
+  content/design-systems/figma/specification/DESIGN.md: fd94d345dd976e5c8cf5bb4ce2017cb21c5348f9e69e327403235df0788591fe
+  content/design-systems/figma/localized/preview.html: 813011be05dcc5a81d69c3d3dab29be06aa5661f4543f53aec76cd8f18adf046
+  content/design-systems/figma/localized/DESIGN.zh.md: d36d11114888da93b950ed9f905cf1e60bd5f53c21f4c94f64d9f247f6e1b185
+  content/design-systems/figma/style.yaml: 949ae113c650a3a2c713053fbd3b41f11d248794f040adf1f8aeaab08f88d81f
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

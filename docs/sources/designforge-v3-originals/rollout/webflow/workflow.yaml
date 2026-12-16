@@ -1,0 +1,24 @@
+asset: webflow
+mode: compare
+status: draft
+inputs:
+  content/design-systems/webflow/specification/DESIGN.md: 5999263b6a568bb776cc4c7916ba6fd585c4d994070e95c606b1bc77888910f7
+  content/design-systems/webflow/localized/preview.html: 156d3f098c84b04f90d92aacdf797d59e7d4037a15c616689023c77e1f82a224
+  content/design-systems/webflow/localized/DESIGN.zh.md: fdc6c6948c245e07ccf6170eaf80b9ad4043d4f069c63bbfd7bdbd412d19e4c6
+  content/design-systems/webflow/style.yaml: 01f383ac6d6e31d43b7ee7762b6bf4dd814cb5111d829673ac4dab1adc698df4
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

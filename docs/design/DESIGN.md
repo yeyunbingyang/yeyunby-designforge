@@ -1,5 +1,11 @@
 # Yeyunby DesignForge — Product UI Design System
 
+## 设计系统详情
+
+风格名为列表与首页主标题，品牌次之。封面完整展示 1440 × 900 的独立首页。平台工具栏承载收藏、手机宽度、全屏、独立打开与下载，页面内部只保留首页、HTML 参数化说明、HTML 化 MD、相关实例四个入口。英文规范默认显示，可切换中文或中英对照。参数和正文按章节双向定位。
+
+七批新增副本保持同一阅读结构。场景示意使用对应配色绘制本地 SVG，商业字体缺失时回退到系统字体。品牌摄影、精确动效及缺少依据的响应式方案仍需人工核验。教学布局、阴影、动效和 3D 值不写入品牌主稿。
+
 ## Product character
 
 DesignForge is a professional research workspace for discovering, comparing and managing UI design knowledge. The interface uses a focused dark workspace rather than a promotional landing-page aesthetic. Information hierarchy, resource previews and research context take priority over decoration.
@@ -62,3 +68,27 @@ Use Inter where installed, with Noto Sans SC and system sans-serif fallbacks. He
 - Resource metadata must distinguish original source, translated copy and generated preview.
 - Do not fabricate resource counts, live status or research results.
 - External HTML and code examples must be isolated from the host application.
+
+## 品牌预览（评审稿）
+
+[设计系统预览](../product/design-systems-preview.md)延续工作区外的品牌视觉。首页以主视觉为主，内容页采用章节目录和阅读区。
+
+英文规范为阅读主体，宽屏对照左英右中，窄屏逐章先英后中。
+
+风格名作为品牌预览主标题，品牌退为来源标识。参数与英文规范共用风格摘要和对应说明，保留原文与评审建议的区分。
+
+[交互演示工坊](../prototypes/interaction-workshop.html)以浅色画布区分样张和操作区，窄屏按观察对象、参数、操作提示顺序堆叠。浮动剧本面板在用户操作时暂停，不修改宿主主题。
+
+## 第四阶段统一平台
+
+保留深蓝底、薄荷色选中态和层级面板。桌面侧栏 226px，可收至 74px，900px 以下改抽屉。工作台以四个真实指标、三张风格插画和样张目录为主。插画只用于风格导览，独立设计系统列表使用归档的 WebP 封面。小屏精选卡单列，系统卡双列。详情内只有四个导航项，复制操作在标题旁。规范阅读区沿用英文前置字段中的画布色、文字色和主色，缺值回退到平台配色。
+
+
+### 设计系统图鉴 · 首屏
+
+首页以风格名为主标题，品牌为辅助索引。根据内容选择摄影全幅、左侧画板、上下横幅、网格、报刊或居中产品等构图。缩小至列表卡片仍须分辨主体。优先画出场景中的工作对象与状态，例如预算分桶、持仓占比或账单行。金融类避免共用同一折线，同类品牌并排检查。将摄影主体保留在文字安全区外，深底叠文使用遮罩。封面由离线首页在 1440 × 900、像素比 1、初始静帧截取。
+
+
+### 设计系统统一入口
+
+侧栏保留一个设计系统计数。标题旁使用分段按钮切换风格与资源，排列方式位于右侧。窄屏下把分段按钮移到标题下方并等宽展示。两种视图保持封面和详情一致，风格视图显示标签与总结。

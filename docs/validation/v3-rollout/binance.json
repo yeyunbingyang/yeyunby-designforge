@@ -1,0 +1,90 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "binance",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "562884b026861862a69079e91eeafbccd5a0afa0fdf0f29a55ca2e698a32583f",
+        "DESIGN.zh.md": "fc5a6598c7b8e8f9c07f3819f480361be47b554f16ce14d987a6db52a089e992",
+        "index.html": "c0a658cb2a1fcbbd27601a0eb6395fb1136873d5cd5ad1f408a069dac7e0cd48",
+        "cover.webp": "2872110e58c5fb104a51c462b20b343ea23f286572ee67757bb69489e735f79c",
+        "metadata.yaml": "c3517fb010e485c6e3dd0786ce4ec8bd7fe0209bc0d406355f411b4d96691e4c"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "描述 colors.hairline-on-light 邻近 1px，定义为 #eaecef",
+        "未静态核对 267 个字段，例如 colors.accent-turquoise, colors.body, colors.body-on-light",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 270 项，差异 0 项",
+        "content\\design-systems\\binance\\DESIGN.md SHA256=562884b026861862a69079e91eeafbccd5a0afa0fdf0f29a55ca2e698a32583f",
+        "content\\design-systems\\binance\\index.html SHA256=c0a658cb2a1fcbbd27601a0eb6395fb1136873d5cd5ad1f408a069dac7e0cd48",
+        "content\\design-systems\\binance\\DESIGN.zh.md SHA256=fc5a6598c7b8e8f9c07f3819f480361be47b554f16ce14d987a6db52a089e992",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 54 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "0739f8867e79ca4ed95467fb23d6ca3bc6bc676da60d1261d005b8a7ad9add20",
+        "workflow.yaml": "7c8a75d9481bc1ed0d5fdbc8a9b6931892571301cb691b3e203bbe11e073a9b3",
+        "specification/DESIGN.md": "562884b026861862a69079e91eeafbccd5a0afa0fdf0f29a55ca2e698a32583f",
+        "localized/DESIGN.zh-en.md": "b5a436b0d5ffdb37e205d0c8ce7972783d25936904c51e3aa5b43ec3eff07517",
+        "localized/DESIGN.zh.md": "fc5a6598c7b8e8f9c07f3819f480361be47b554f16ce14d987a6db52a089e992",
+        "localized/directory-hero.webp": "65661ccb040524a6a189d9d5fe5462fadaef38f89ba4092f7346caf27b042785",
+        "localized/preview-dark.html": "388e78db902b1ac6a6bba543e8d00838da00b69a9830cb271fff3bc35fb1ec5c",
+        "localized/preview.html": "9668b6d7a85a9ea7725a735b11fe7b731fcf5c83d921b5411e30396f3d27202b"
+      },
+      "missing": [],
+      "id": "binance",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

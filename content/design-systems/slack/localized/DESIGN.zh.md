@@ -263,13 +263,11 @@ Use **Inter** (open-source Google Fonts) for both display and UI tiers — Inter
 
 ## 设计词元原值
 
-启发人们理解 Slack其设计语言——一个基于深奥素的初级的工作场所信息品牌,其上带有奶油-薰衣草首屏梯度,蓝色内线链接,以及丸CTAs. 该系统将一个专有的人文主义的圣物配对,用于展示,并配有单独的身体用物圣物,在软面-mesh首屏复合材料中配有级产品UI模型,既可以起到装饰作用,也可以起到特征解释作用.
-
 ```yaml
 ---
 version: alpha
-name: Slack-design-analysis
-description: An inspired interpretation of Slack's design language — a workplace messaging brand built on a deep aubergine primary, with cream-lavender hero gradients, blue inline links, and pill CTAs. The system pairs a proprietary humanist sans for display with a separate utility sans for body, and stages product UI mockups inside soft pastel-mesh hero composites that act as both decoration and feature explanation.
+name: Slacc-Inspired-design-analysis
+description: An inspired interpretation of Slacc's design language — a workplace messaging brand built on a deep aubergine primary, with cream-lavender hero gradients, blue inline links, and pill CTAs. The system pairs a proprietary humanist sans for display with a separate utility sans for body, and stages product UI mockups inside soft pastel-mesh hero composites that act as both decoration and feature explanation.
 
 colors:
   primary: "#4a154b"

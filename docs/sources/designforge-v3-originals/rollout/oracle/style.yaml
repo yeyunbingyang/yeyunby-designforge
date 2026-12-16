@@ -1,0 +1,18 @@
+status: draft
+brand: Oracle
+styleName: 暖灰中性企业画册
+summary: 深灰标题配暖中性色块，长篇解决方案在分区后更易浏览。适合企业方案，不适合潮流海报。
+aliases:
+- 暖中性色企业界面
+- Warm enterprise
+tags:
+- 暖色
+- 企业
+- 阅读
+- 企业方案
+overview: Warm enterprise · Oracle
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖中性色企业界面」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #312d2a、ink #161513'

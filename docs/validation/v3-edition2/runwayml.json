@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "runwayml",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "f0d46bc29c491ddf0fe00067d8d13845dcb505001073f3f2f264ddd7c6d99c28",
+        "DESIGN.zh.md": "1760e54419112a7236dbd91f078b178c386b236c40513b34af26454c466c4ff6",
+        "index.html": "8531be796b74db1922cff19fe5451ad453806b590b9ed2f79be7df726dce1da9",
+        "cover.webp": "236cfaec63c13bbc558370439a088bf3eaa849ee627fdde67b8bd4f70e3c85f5",
+        "metadata.yaml": "b2571501fd7d7d4f70a58b52c5948d181db969685c41366116129c389756b3c5"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 35 个字段，例如 colors.canvas, colors.ink, colors.palette-10",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 38 项，差异 0 项",
+        "content\\design-systems\\runwayml\\DESIGN.md SHA256=f0d46bc29c491ddf0fe00067d8d13845dcb505001073f3f2f264ddd7c6d99c28",
+        "content\\design-systems\\runwayml\\index.html SHA256=8531be796b74db1922cff19fe5451ad453806b590b9ed2f79be7df726dce1da9",
+        "content\\design-systems\\runwayml\\DESIGN.zh.md SHA256=1760e54419112a7236dbd91f078b178c386b236c40513b34af26454c466c4ff6",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 30 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "5184824b06b56bd056a0f50d06f9ab92ab9a06006e0510991b2525725a347893",
+        "workflow.yaml": "b8b342c948a4f7a60f3ec6902561a98639cd12487528d59593837982b7288545",
+        "specification/DESIGN.md": "a3129955facd3b77b7acac6fe9a8ded6cda6c4b58b6229c5fc7cb23527651370",
+        "localized/DESIGN.zh-en.md": "c163563e658655bb61b7afabb51faf886451d62e09754ed0b3fa37dd07fd880f",
+        "localized/DESIGN.zh.md": "629db5537a287d1c025ca0595e560ec4fc67248c001ac99f58dfba1acdea70f7",
+        "localized/directory-hero.webp": "0aa29eac66231f11cad9ced5413c64ad6e985cf959da793d2bdef5d0b35f9805",
+        "localized/preview-dark.html": "ffadb79336284de96ca1f2aea8e2663ce037fdaa3db5b4ab451bf900c4e66273",
+        "localized/preview.html": "119b91f531bd30a69c41cde20186699bd8a0a87111df44d988b813faa81a5dfe"
+      },
+      "missing": [],
+      "id": "runwayml",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

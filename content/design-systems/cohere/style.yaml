@@ -1,0 +1,18 @@
+status: draft
+brand: Cohere
+styleName: 白场深绿企业分区
+summary: 白色阅读区和深绿产品块交替，帮助读者在介绍和功能间切换。适合企业方案，不适合娱乐社区。
+aliases:
+- 白底与深绿产品块
+- Green enterprise
+tags:
+- 明亮
+- 绿色
+- AI
+- 企业方案
+overview: Green enterprise · Cohere
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「白底与深绿产品块」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #17171c、ink #212121'

@@ -1,0 +1,18 @@
+status: draft
+brand: Claude
+styleName: 暖纸陶橙编辑风
+summary: 暖白底模拟纸面，陶土橙在大段文字之间标出重点。适合对话与写作，不适合告警大屏。
+aliases:
+- 暖纸色编辑风
+- Warm editorial
+tags:
+- 暖色
+- 橙色
+- 阅读
+- 对话与写作
+overview: Warm editorial · Claude
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖纸色编辑风」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #faf9f5、primary #cc785c、ink #141413'

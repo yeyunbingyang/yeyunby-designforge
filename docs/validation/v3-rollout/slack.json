@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "slack",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "ba4b0ec9b2816043ce840b76d3cdd61967bbc6561101cc901bf67def3d4b9e2f",
+        "DESIGN.zh.md": "7b37005dbc63215863f6aa21b4995991247da64f3d79a61c868d355294b33c6d",
+        "index.html": "14a795e082e1ba3beb9539be2f3af74ee786d67579c2c74ea9a1027ee6ec285d",
+        "cover.webp": "835e563031506c278b59d050abf0bea7251b9434df372134f0fa572699b65af5",
+        "metadata.yaml": "74720625f8a0158800d2b42793e47c35a7faff20d861b7aabe06c9c45ac4301d"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 188 个字段，例如 colors.canvas, colors.canvas-cream, colors.canvas-lavender",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 191 项，差异 0 项",
+        "content\\design-systems\\slack\\DESIGN.md SHA256=ba4b0ec9b2816043ce840b76d3cdd61967bbc6561101cc901bf67def3d4b9e2f",
+        "content\\design-systems\\slack\\index.html SHA256=14a795e082e1ba3beb9539be2f3af74ee786d67579c2c74ea9a1027ee6ec285d",
+        "content\\design-systems\\slack\\DESIGN.zh.md SHA256=7b37005dbc63215863f6aa21b4995991247da64f3d79a61c868d355294b33c6d",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 48 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "588af2782fd096f235da1d1228fffdc6ff39fb986fbc0cb804697bae4c4660c6",
+        "workflow.yaml": "670a25bb2689e4bb84bd3b0bf585c41444921dccd674dc0f4613cb34519f0645",
+        "specification/DESIGN.md": "ba4b0ec9b2816043ce840b76d3cdd61967bbc6561101cc901bf67def3d4b9e2f",
+        "localized/DESIGN.zh-en.md": "014abf7a72949bb4606766584458eba9b145bd207ad79574426eb81dc8db46d8",
+        "localized/DESIGN.zh.md": "7b37005dbc63215863f6aa21b4995991247da64f3d79a61c868d355294b33c6d",
+        "localized/directory-hero.webp": "5e042f26d31ce566d161f8055848238ee98152f10e6c98c039ba9b7cd09ab2ba",
+        "localized/preview-dark.html": "be1054a6c9294392fe531d6c16942fde6290b6ca90d313cdc4c407725aa69f0d",
+        "localized/preview.html": "2e6d5cfec22f1f6bfb972d112354b6a3a1c9cfe128f473b5eb7ac0e7abb7a7af"
+      },
+      "missing": [],
+      "id": "slack",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

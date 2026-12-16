@@ -2,6 +2,9 @@
 
 | Component | Purpose | States / behavior |
 | --- | --- | --- |
+| 五文件详情 .packageViewer | 隔离展示同版 index.html | 加载、出错、390px 手机预览、全屏、收藏及下载。沙箱仅允许脚本 |
+| 真实封面 .homeCover | 工作台和两类列表共用 cover.webp | 保持首屏宽高比，以风格名标识资源 |
+| 副本教学实例 .case | 分类及收藏筛选 | 保留分类、空结果恢复、筛选收藏、重置。页面内示例独立于平台收藏 |
 | App Shell | Shared application frame | Sidebar, top bar, content region |
 | Sidebar | Global navigation | Default, hover, active, keyboard focus, compact |
 | Top Bar | Breadcrumb and global actions | Default, search action, responsive |
@@ -29,3 +32,25 @@
 - Provide a clear source label and license information near code or asset previews.
 - Preview errors must not hide the original resource file or download action.
 - Never treat a static screenshot as proof that an interactive example works.
+
+## 预览控件（评审稿）
+
+[控件与验收](../product/design-systems-preview.md)涵盖四项导航、全局复制、术语解释、可调样张和分段搜索。
+
+动效进入视区自动循环，可暂停、继续和重播。双语切换保留英文目录与原文复制。
+
+风格查找支持多词检索。章节与样张互跳，修订说明仅改变会话草稿，导出与原文复制分开。
+
+交互演示控制台支持本页连播、单剧本循环、跨页巡演。单步执行后保持暂停，手动暂停优先于静置恢复。重置回调恢复本地场景。演示失败需要明确反馈并停在当前步骤。接口与示例见[交互演示技能](../../.agents/skills/interactive-demo/SKILL.md)。
+
+## 第四阶段组件
+
+- 全局搜索支持 Ctrl / Command + K，回车查询。书签使用独立按钮，写入时锁定，失败时保留原值。
+- 设计系统标题旁切换风格与资源视图，网格与列表独立切换。两种视图共享收藏和详情路由。AI 归纳标明待复核。风格入口对应的系统缺失时仍可进入独立资料。
+- 参数与阅读目录桌面吸顶、窄屏横向滚动。用户偏好减少动态效果时教学动画默认暂停。
+- 交互样张使用沙箱内嵌文档，可重置、切换手机宽度和全屏。英文缺失时禁用复制，剪贴板被拒绝时可手动选取。
+
+
+### 风格主视觉与参数演示
+
+首页主视觉可点击、按回车或空格进入对应实例。暂停按钮在主视觉外，避免触发实例。进入视区启动，离开、切换页面或隐藏标签时暂停或释放资源。系统要求减少动态效果时显示静帧。参数页复用同一场景，可试调时长、缓动和重新播放。实例独立维护选项、调节、校验、恢复、提交、撤销和重置。演示中的数值为本地教学数据。

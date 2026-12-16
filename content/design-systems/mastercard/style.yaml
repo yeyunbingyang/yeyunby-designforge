@@ -1,0 +1,18 @@
+status: draft
+brand: Mastercard
+styleName: 暖底圆环几何构图
+summary: 暖色底上重复圆环轮廓，让不同版块保持一致的品牌线索。适合支付品牌，不适合代码阅读。
+aliases:
+- 暖底与圆环形构图
+- Circular geometry
+tags:
+- 暖色
+- 圆形
+- 金融
+- 支付品牌
+overview: Circular geometry · Mastercard
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖底与圆环形构图」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

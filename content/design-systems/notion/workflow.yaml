@@ -1,0 +1,25 @@
+asset: notion
+mode: compare
+status: draft
+inputs:
+  content/design-systems/notion/specification/DESIGN.md: 34be1727ab1765f211b53e2ee5f316c92b600d624e53e4d335776d186c3e8435
+  content/design-systems/notion/localized/preview.html: f3aab5765435f5105c87baf990ec8176ef399fbbf1f6d0da36a5a17faceb707b
+  content/design-systems/notion/localized/DESIGN.zh.md: 1d91c7fcd30da7e47cfbdefbd38cbbdd29c37faeaff04f0aece78f7b46613370
+  content/design-systems/notion/style.yaml: ac1c8665079d903940e2c06498f2c7007b021aa16683769b790942312fc43bcc
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

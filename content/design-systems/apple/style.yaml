@@ -1,0 +1,19 @@
+status: draft
+brand: Apple
+styleName: 白场留白产品画廊
+summary: 大面积留白围住产品照片，简短标题与蓝色链接收束视线。适合硬件展示，不适合数据监控。
+aliases:
+- 留白与产品摄影
+- Minimal product gallery
+tags:
+- 明亮
+- 蓝色
+- 摄影
+- 极简
+- 硬件展示
+overview: Minimal product gallery · Apple
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「留白与产品摄影」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #0066cc、ink #1d1d1f'

@@ -38,7 +38,7 @@ Slack设计语言中心在深层的aubergine初级(`{colors.primary}`)——该�
 <!-- source:body -->
 ## Overview
 
-Slack's design language centers on a deep aubergine primary (`{colors.primary}`) — the brand's most enduring visual asset — applied as the dominant button color, the footer band, the featured pricing tier, and the brand wordmark. Around that aubergine the system stages an unusually delicate ecosystem: cream-lavender hero canvases with soft pastel-mesh gradients (peachy oranges, lavenders, dusty greens) that pulse behind floating product UI mockups, with the actual interface chrome rendered in fine detail at 3:2 aspect.
+Slacc's design language centers on a deep aubergine primary (`{colors.primary}`) — the brand's most enduring visual asset — applied as the dominant button color, the footer band, the featured pricing tier, and the brand wordmark. Around that aubergine the system stages an unusually delicate ecosystem: cream-lavender hero canvases with soft pastel-mesh gradients (peachy oranges, lavenders, dusty greens) that pulse behind floating product UI mockups, with the actual interface chrome rendered in fine detail at 3:2 aspect.
 
 Typography splits between two proprietary humanist sans families. The display tier runs at 700 weight at sizes 32–64px with negative letter-spacing for tight optical density on hero headlines. The UI tier uses the second family at 400–700 with slightly relaxed leading (1.55) — the brand's body copy reads quietly without competing with the aubergine moments.
 
@@ -610,13 +610,11 @@ Product UI mockups use `srcset` for desktop / tablet / mobile crops; the mobile 
 
 ## 设计词元原值
 
-启发人们理解 Slack其设计语言——一个基于深奥素的初级的工作场所信息品牌,其上带有奶油-薰衣草首屏梯度,蓝色内线链接,以及丸CTAs. 该系统将一个专有的人文主义的圣物配对,用于展示,并配有单独的身体用物圣物,在软面-mesh首屏复合材料中配有级产品UI模型,既可以起到装饰作用,也可以起到特征解释作用.
-
 ```yaml
 ---
 version: alpha
-name: Slack-design-analysis
-description: An inspired interpretation of Slack's design language — a workplace messaging brand built on a deep aubergine primary, with cream-lavender hero gradients, blue inline links, and pill CTAs. The system pairs a proprietary humanist sans for display with a separate utility sans for body, and stages product UI mockups inside soft pastel-mesh hero composites that act as both decoration and feature explanation.
+name: Slacc-Inspired-design-analysis
+description: An inspired interpretation of Slacc's design language — a workplace messaging brand built on a deep aubergine primary, with cream-lavender hero gradients, blue inline links, and pill CTAs. The system pairs a proprietary humanist sans for display with a separate utility sans for body, and stages product UI mockups inside soft pastel-mesh hero composites that act as both decoration and feature explanation.
 
 colors:
   primary: "#4a154b"

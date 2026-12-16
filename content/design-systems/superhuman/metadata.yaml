@@ -1,0 +1,122 @@
+schemaVersion: 3
+id: superhuman
+type: design-system
+brand: Superhuman
+status: review
+style:
+  name: 深色紫光快捷键界面
+  nameEn: Violet keyboard
+  summary: 紫色光感强调深色产品画面，键盘提示将效率感落实到操作。适合邮件客户端，不适合触摸式展板。
+  overview: Violet keyboard · Superhuman
+  aliases:
+  - 深色紫光与键盘导向
+  - Violet keyboard
+  tags:
+  - 深色
+  - 紫色
+  - 键盘
+  - SaaS
+  - 邮件客户端
+  suitableFor:
+  - 邮件客户端
+  unsuitableFor:
+  - 触摸式展板
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 紫色光晕集中在暗色快捷操作区，发件人和标题采用清晰的双层信息结构。
+source:
+  url: https://getdesign.md/superhuman/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/superhuman
+  originalHash: 89f4ce01718f7b4f674b1cb6f57352a74455479889b67647be2ff2c473fa1805
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 9879c198f3f4efdb7deebac0597d5a561e0ab3a963d124c8f559d7b3672e413a
+  specificationHash: 89f4ce01718f7b4f674b1cb6f57352a74455479889b67647be2ff2c473fa1805
+  translationHash: af2179b17baa4cc59150efae90a5133e5b888e138e329b7516cf9957510f2cbe
+  coverSourceHash: 9879c198f3f4efdb7deebac0597d5a561e0ab3a963d124c8f559d7b3672e413a
+cover:
+  source: index.html
+  hash: 27f3d9c5733beb257400ad61f24585b8d9271e71afed6970def113b405f950c2
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:13+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: superhuman
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/superhuman/specification/DESIGN.md: 89f4ce01718f7b4f674b1cb6f57352a74455479889b67647be2ff2c473fa1805
+      content/design-systems/superhuman/localized/preview.html: 0521fe1256a9ebbd491c594b4ca220a037b3a64d6edc088ce00ce77274326502
+      content/design-systems/superhuman/localized/DESIGN.zh.md: db95e3962f6ed296dd40ab15f105ddd24eea96c111fa1300ed35df475b06ca04
+      content/design-systems/superhuman/style.yaml: 120064f3fd0950cb79ad457500fc9a19d03980b399b2cc2ed0daf94c6cb7a18b
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/superhuman
+  batch: 6
+experience:
+  id: superhuman-lab
+  title: 将邮件稍后提醒
+  type: local-teaching
+  parameter: 提醒间隔
+  action: 安排提醒
+  engine: DesignForgeDemo
+  motion: 稍后提醒

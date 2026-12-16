@@ -1,0 +1,27 @@
+status: draft
+styleName: 复古硬边的彩色目录风
+aliases:
+- 九十年代网页风
+- 复古电商风
+- 彩色拼贴风
+- Retro catalog
+- 90s
+tags:
+- 怀旧
+- 早期网页
+- 黑色粗框
+- 色块
+- 直角
+- 贴纸
+- 产品目录
+- 戴尔
+summary: 粗黑外框和直角横幅把页面分成彩色栏目。粗标题、衬线正文与促销贴纸共同营造九十年代电脑目录的印刷感。
+overview: A heavy black frame, square-edged color bands, bold headings and sticker-like accents recall
+  a 1990s computer catalog.
+brand: Dell 1996
+evidence:
+- source: specification/DESIGN.md
+  sections:
+  - Overview
+  - Colors
+  - Layout

@@ -1,0 +1,18 @@
+status: draft
+brand: Runway
+styleName: 黑白电影编辑风
+summary: 黑白文字退到画面边缘，用电影画幅组织作品观看顺序。适合影像作品，不适合复杂表单。
+aliases:
+- 电影摄影与编辑式黑白
+- Film editorial
+tags:
+- 黑白
+- 摄影
+- AI
+- 影像作品
+overview: Film editorial · Runway
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「电影摄影与编辑式黑白」
+- source: specification/DESIGN.md
+  observation: 1. Visual Theme & Atmosphere

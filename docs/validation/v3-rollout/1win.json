@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "1win",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "33d539e3ab40e9a507f38f73bad4541ad18c2f4f35be9ae8941d522758e34b5d",
+        "DESIGN.zh.md": "abe2f96e2339d31850c210f4f5d6def4d0a4c8fa288753751244d89e8bea0d98",
+        "index.html": "ab3a59e28dd2ea3c426c7439d355cf14f39af6f63dcd4a0c8589d0aac576165d",
+        "cover.webp": "73510ca05767a9491fef1da2cd7891d3410a08d2b894c4dea119a1f1727ca86f",
+        "metadata.yaml": "11f5b67af2ac1119fceee38c6d5b8772fa67a05e4dc1bb5c9b7e2545875a8efb"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 174 个字段，例如 colors.black, colors.canvas, colors.faint",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 177 项，差异 0 项",
+        "content\\design-systems\\1win\\DESIGN.md SHA256=33d539e3ab40e9a507f38f73bad4541ad18c2f4f35be9ae8941d522758e34b5d",
+        "content\\design-systems\\1win\\index.html SHA256=ab3a59e28dd2ea3c426c7439d355cf14f39af6f63dcd4a0c8589d0aac576165d",
+        "content\\design-systems\\1win\\DESIGN.zh.md SHA256=abe2f96e2339d31850c210f4f5d6def4d0a4c8fa288753751244d89e8bea0d98",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 31 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "0927a6b46ed4c1b04629efe832787332ed272ded79cd624180a3ee7a6486e85b",
+        "workflow.yaml": "012983d74460505290a1f176fa959fb41092d205b4efae71fb0ffb2e4e52febb",
+        "specification/DESIGN.md": "33d539e3ab40e9a507f38f73bad4541ad18c2f4f35be9ae8941d522758e34b5d",
+        "localized/DESIGN.zh-en.md": "c026fe9bfad52ae542828955e40dac48cd945ae663ff86e11dbe91360dcb274d",
+        "localized/DESIGN.zh.md": "abe2f96e2339d31850c210f4f5d6def4d0a4c8fa288753751244d89e8bea0d98",
+        "localized/directory-hero.webp": "c5fc0e07610a758b6c8189f090cda98edab3e072ef1c9529ff4384c9f09e3247",
+        "localized/preview-dark.html": "887353a28215a6e9e92342515bafd3afd438db1371c93e2c64667e22bd58e087",
+        "localized/preview.html": "04bb5a45777668737d6327918dd48c2cda71485c2800f79a57c10e3f6e73e3a9"
+      },
+      "missing": [],
+      "id": "1win",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

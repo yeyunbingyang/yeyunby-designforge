@@ -1,0 +1,24 @@
+asset: warp
+mode: compare
+status: draft
+inputs:
+  content/design-systems/warp/specification/DESIGN.md: 44aee091e778aa3bba5c3cf6feaf1ae75d4cf38b5ee1791536f513a92c93dbf9
+  content/design-systems/warp/localized/preview.html: 0603521098d954cbb8e798f8efb9345f8115b52383511fb1a135b94082df0850
+  content/design-systems/warp/localized/DESIGN.zh.md: c200529e8426ff430c057fd852a7d6562ef9e6b81ad0950addfedca7b87d602d
+  content/design-systems/warp/style.yaml: ca3ebdf24f920f7841a1361a7fffe0dc352152a4ad75fb8cef200290c2573e88
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

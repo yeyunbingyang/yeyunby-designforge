@@ -1,0 +1,24 @@
+asset: wired
+mode: compare
+status: draft
+inputs:
+  content/design-systems/wired/specification/DESIGN.md: 31515abe6c3763b2019e0b6630c4a28e79f54e9f6191c60c1101c5805ad67014
+  content/design-systems/wired/localized/preview.html: e3da22d0dc7fbe09140d1f3c39f1be3ec0d24abd9abedc71dffe51d175d7ea87
+  content/design-systems/wired/localized/DESIGN.zh.md: 9f6166cbd57d73ba659e933d9278fde55ac4c43a5095b355b517b0b15776b40b
+  content/design-systems/wired/style.yaml: e8497a7d4cee0a1fe882a37ead6cbcb81f8299039905fc16b1d510688a8f0103
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

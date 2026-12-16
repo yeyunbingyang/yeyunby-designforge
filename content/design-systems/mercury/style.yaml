@@ -1,0 +1,18 @@
+status: draft
+brand: Mercury
+styleName: 墨紫与浅灰金融分层
+summary: 墨紫深面和浅灰内容区形成明暗层次，蓝紫操作贯穿两种表面。适合企业银行，不适合儿童游戏。
+aliases:
+- 深墨紫金融界面
+- Ink violet banking
+tags:
+- 紫色
+- 金融
+- 留白
+- 企业银行
+overview: Ink violet banking · Mercury
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深墨紫金融界面」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #fbfcfd、primary #5266eb、ink #28253b'

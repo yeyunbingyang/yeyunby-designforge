@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "spotify",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "cea50434e5a96e9af5e43bcacf6ddc812f51bb8908e1f5d342b9a555535f9120",
+        "DESIGN.zh.md": "f1c55909747097ba3d8eb94ffee3b6674c52121346e4baaf1b7fc993139acd14",
+        "index.html": "169634c9f88be8e4ef7360574a5f2037b2864cdb6a1f54edbbc3b3e367d62351",
+        "cover.webp": "bfa8e970ac82fc7059ca34b964223492745307d016387c4e32792839e43bafc3",
+        "metadata.yaml": "560b686ef8839514ea1a1b3c3e2605a7e58c0c6747e7d237c556b16147538e67"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 33 个字段，例如 colors.canvas, colors.ink, colors.palette-10",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 36 项，差异 0 项",
+        "content\\design-systems\\spotify\\DESIGN.md SHA256=cea50434e5a96e9af5e43bcacf6ddc812f51bb8908e1f5d342b9a555535f9120",
+        "content\\design-systems\\spotify\\index.html SHA256=169634c9f88be8e4ef7360574a5f2037b2864cdb6a1f54edbbc3b3e367d62351",
+        "content\\design-systems\\spotify\\DESIGN.zh.md SHA256=f1c55909747097ba3d8eb94ffee3b6674c52121346e4baaf1b7fc993139acd14",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 25 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "230a25149d190a54a7a9904b508c702ab018bed23345a3b6e02e9071bd648aad",
+        "workflow.yaml": "ee876869e8bf5861fe41fafd2c529c876abacc36be76f377d52069f861d34051",
+        "specification/DESIGN.md": "70b9f126c31b49002a043a0b92b39289e3c4ef79a28c6f64cb5eace3b4af200b",
+        "localized/DESIGN.zh-en.md": "982067441d7785df5dd26905869ed9c310d3bb29669848cd9164f8edbe345561",
+        "localized/DESIGN.zh.md": "a5393484f5a3ae7c3e5d0eec199a35c4c612ab2c5977f371f03be3ec99a036fa",
+        "localized/directory-hero.webp": "9ce9d70d8c17d63deb88e16f2bbde84b765825e23abb07ce098081795c5f83a9",
+        "localized/preview-dark.html": "cfd0c8f4d563b26f2862b36882eab75dd14511af455095d804b8110d564ecf93",
+        "localized/preview.html": "311428190ef7b3513950d1da3b318ed6e80e150b5447909b9f7be0f77506064a"
+      },
+      "missing": [],
+      "id": "spotify",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

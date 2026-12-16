@@ -1,0 +1,131 @@
+schemaVersion: 3
+id: lamborghini
+type: design-system
+brand: Lamborghini
+status: review
+style:
+  name: 黑金高反差超跑风
+  nameEn: Black gold luxury
+  summary: 金色细节打破黑色大底，强明暗对比强化跑车的雕塑感。适合高端车展，不适合日常办公。
+  overview: Black gold luxury · Lamborghini
+  aliases:
+  - 纯黑与金色奢华
+  - Black gold luxury
+  tags:
+  - 深色
+  - 金色
+  - 摄影
+  - 高端车展
+  suitableFor:
+  - 高端车展
+  unsuitableFor:
+  - 日常办公
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 以黑色大底和金色直角按钮衬托楔形车身。高反差标题与车身锐边保持一致。
+source:
+  url: https://getdesign.md/lamborghini/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/lamborghini
+  originalHash: 48ade727a4ffb3d4edf279441426ffc300f47390dcd35ed09be46bc24400d4ad
+  photograph:
+    title: 2017 Lamborghini Huracan LP610.jpg
+    url: https://commons.wikimedia.org/wiki/File:2017_Lamborghini_Huracan_LP610.jpg
+    author: MrWalkr
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/2017_Lamborghini_Huracan_LP610.jpg/1280px-2017_Lamborghini_Huracan_LP610.jpg
+    sha256: d7b3b14700cfb19d5204ebf2155f05a756f60834de98da5beff9d8d18815235b
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 1a199be2187dad726ed279aa2c243d815b54d4da4ca61013f34186d6fb87a9fc
+  specificationHash: c79cf8c501703c4c13f15453f986e86944281d3c17057eb29b435cb886d08ba9
+  translationHash: 82f35dbd73b008a49b4278540732e409e4c0d23858c6391af6ebccfdce8b3b29
+  coverSourceHash: 1a199be2187dad726ed279aa2c243d815b54d4da4ca61013f34186d6fb87a9fc
+cover:
+  source: index.html
+  hash: b83d4e50688f7079f155781fb47c36504fe13ff1d416ec55c38eabda40a3c11b
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:29+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: lamborghini
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/lamborghini/specification/DESIGN.md: 48ade727a4ffb3d4edf279441426ffc300f47390dcd35ed09be46bc24400d4ad
+      content/design-systems/lamborghini/localized/preview.html: 67c3836ce0e4e4d92a025111d8e40771e8d0c55282f82c97ff01ba4de4f2ba6a
+      content/design-systems/lamborghini/localized/DESIGN.zh.md: 8b7ed62ee5daf6b58fadd3df39342142ac6f06528a3fd47aab73db87b9357f34
+      content/design-systems/lamborghini/style.yaml: 21c6f64aa66f243176fc2115fa3883f6d88b5119fa02aa73c1cd3fcb9116c7e5
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/lamborghini
+  batch: 7
+experience:
+  id: lamborghini-lab
+  title: 选择内饰材质
+  type: local-teaching
+  parameter: 饰板反光
+  action: 确认内饰
+  engine: DesignForgeDemo
+  motion: 六角缝线

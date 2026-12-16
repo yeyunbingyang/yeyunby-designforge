@@ -1,0 +1,18 @@
+status: draft
+brand: Figma
+styleName: 黑框浅彩拼贴风
+summary: 大块粉彩打断黑白排版，用鲜明的色区区分设计工具和场景。适合创意协作，不适合财务对账。
+aliases:
+- 黑白框架与浅彩色块
+- Pastel blocks
+tags:
+- 明亮
+- 多彩
+- 色块
+- 创意协作
+overview: Pastel blocks · Figma
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑白框架与浅彩色块」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #000000、ink #000000'

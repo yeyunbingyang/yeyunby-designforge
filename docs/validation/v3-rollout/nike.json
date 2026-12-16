@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "nike",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "280df042b18b03ae3c6bb9e473de0b32ba7678cf5be3e56b1e93226273f08259",
+        "DESIGN.zh.md": "e1f5e252846292b71494470f2f705c48b266d5eceb6fcddbf15d0826e7c930c0",
+        "index.html": "6f0b2b76023809b63e98e3e6345cf070dd9d353c494b95d20af7bc65ae05898e",
+        "cover.webp": "20337a48d033a8b72515720e57ad713c68cdc5c93f59e449f732e982fd50bb6b",
+        "metadata.yaml": "ba158a69f4b7f9b1dc8b75f0c3a304e4b833659d6fa02d40a5446795654baddf"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 206 个字段，例如 colors.accent-pink, colors.accent-pink-deep, colors.accent-pink-soft",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 209 项，差异 0 项",
+        "content\\design-systems\\nike\\DESIGN.md SHA256=280df042b18b03ae3c6bb9e473de0b32ba7678cf5be3e56b1e93226273f08259",
+        "content\\design-systems\\nike\\index.html SHA256=6f0b2b76023809b63e98e3e6345cf070dd9d353c494b95d20af7bc65ae05898e",
+        "content\\design-systems\\nike\\DESIGN.zh.md SHA256=e1f5e252846292b71494470f2f705c48b266d5eceb6fcddbf15d0826e7c930c0",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 49 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "197639bc2a34d9a5a9fed5e5a14658ad72ec95a44a15b3dd25648079e56d420a",
+        "workflow.yaml": "c0e2f0342e8d0676b41bdc56405b8384e66d61035b0813fe37242b3cd2f648b7",
+        "specification/DESIGN.md": "280df042b18b03ae3c6bb9e473de0b32ba7678cf5be3e56b1e93226273f08259",
+        "localized/DESIGN.zh-en.md": "34b43d858e2bb3431cf82ea73ce0e86224622f7c9a5439062f114bf03b4eb8d4",
+        "localized/DESIGN.zh.md": "e1f5e252846292b71494470f2f705c48b266d5eceb6fcddbf15d0826e7c930c0",
+        "localized/directory-hero.webp": "282f52ba6dc0e6d017d2e660c6416c35bde4fd8b34fe2e3e6b4561a93dcb097c",
+        "localized/preview-dark.html": "53b9faebf27ec9a17a8c170f91c5815abbc08fa4802d3f7bf626216d1d837a35",
+        "localized/preview.html": "ad5e6f69ab2565ef8f8fee7ee6578132f7dee10bd0bf429ce13a4f0b3568aa51"
+      },
+      "missing": [],
+      "id": "nike",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

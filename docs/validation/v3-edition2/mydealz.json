@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "mydealz",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "dad6819f7d7812153c516f19e6abd7a894009173a25c08e81ed2192dd806079d",
+        "DESIGN.zh.md": "9522d85a7508e38e43e1fb06c30a4756b68f55ea78ae3f03bc87009c15b81b53",
+        "index.html": "e236f8c9fe38042ab00811ff46f0f76e45248e1ba0363bd37add41b93619f213",
+        "cover.webp": "018957853b14b8813c9ec3d2c24fa09378d2000677bb1b58b59912034d0d8d66",
+        "metadata.yaml": "41a0e2cb95756f4bb9454ed70338717efb20623ffdd9a3af085654ecef1609a6"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 230 个字段，例如 colors.body, colors.canvas, colors.cold",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 233 项，差异 0 项",
+        "content\\design-systems\\mydealz\\DESIGN.md SHA256=dad6819f7d7812153c516f19e6abd7a894009173a25c08e81ed2192dd806079d",
+        "content\\design-systems\\mydealz\\index.html SHA256=e236f8c9fe38042ab00811ff46f0f76e45248e1ba0363bd37add41b93619f213",
+        "content\\design-systems\\mydealz\\DESIGN.zh.md SHA256=9522d85a7508e38e43e1fb06c30a4756b68f55ea78ae3f03bc87009c15b81b53",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 37 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "98a23aceb53d69f2808fc6294eb75b0e280f555886885e1c398ac5a718a6c90f",
+        "workflow.yaml": "7af823cd1c6fdbb91a91cf848032c3d1df5338598ecb6a03d53c024b27264f47",
+        "specification/DESIGN.md": "dad6819f7d7812153c516f19e6abd7a894009173a25c08e81ed2192dd806079d",
+        "localized/DESIGN.zh-en.md": "747bb077deb18fb21cf50ea0004c8c68464665fe211dc97e0a46fe824c075ec3",
+        "localized/DESIGN.zh.md": "a8aa265df74eee22048fbebecb3df0b299b1ee03bfa87d15d61b19c6867cbf9d",
+        "localized/directory-hero.webp": "564b85c5c62892fbfe6455eda34d9a14b9c6021448aeccd844e5f503fdd90f59",
+        "localized/preview-dark.html": "decb3dc3c57dade741ef3d6e9b86a355c0b53526a45678fd9aa94940d4ae4a18",
+        "localized/preview.html": "01904c76145b2bdef1c8d401f53cf46996696c120f6f137c4485103352a58ec5"
+      },
+      "missing": [],
+      "id": "mydealz",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: together.ai
+type: design-system
+brand: Together AI
+status: review
+style:
+  name: 近黑暖光模型展台
+  nameEn: Warm glow AI
+  summary: 暖色光效在近黑背景里圈出视觉中心，让技术能力有明确展示区。适合模型服务，不适合办公表格。
+  overview: Warm glow AI · Together AI
+  aliases:
+  - 近黑底与暖色光效
+  - Warm glow AI
+  tags:
+  - 深色
+  - 暖色
+  - AI
+  - 模型服务
+  suitableFor:
+  - 模型服务
+  unsuitableFor:
+  - 办公表格
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 近黑背景中的暖色光晕衬托模型名称。吞吐与延迟分列，便于权衡。
+source:
+  url: https://getdesign.md/together.ai/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/together.ai
+  originalHash: 1523b9aaece6164a92a03e974961c9f0a6cd44798f158975f028f32638687832
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 80111e9d9f6b859789db964ccd80ad31653344e581c88b1fcf0ecdef14535b04
+  specificationHash: 1523b9aaece6164a92a03e974961c9f0a6cd44798f158975f028f32638687832
+  translationHash: 847f783ff149f98c8efbb170cc8574dee2e3b717af3f08d0c1343508ba11d68b
+  coverSourceHash: 80111e9d9f6b859789db964ccd80ad31653344e581c88b1fcf0ecdef14535b04
+cover:
+  source: index.html
+  hash: 2619c2c0f27f66502ec327b205e1bdbc3076ae41aa0e35a409d2c918fb26de67
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:14+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: together.ai
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/together.ai/specification/DESIGN.md: 1523b9aaece6164a92a03e974961c9f0a6cd44798f158975f028f32638687832
+      content/design-systems/together.ai/localized/preview.html: 85d280ae9a55c60c9bddcd045cd189c322ff5c38cc3cf219c82e6cdb4bc79686
+      content/design-systems/together.ai/localized/DESIGN.zh.md: 85c42c0671acce532c975d4908a78ce18be32e32c0617f28fcf85edd76d79fc8
+      content/design-systems/together.ai/style.yaml: e52355ed6114a2202e5d63c22cc33967b82a2df6b39014739d3f94dfda67c1ee
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/together.ai
+  batch: 6
+experience:
+  id: together.ai-lab
+  title: 比较推理吞吐
+  type: local-teaching
+  parameter: 并发数
+  action: 运行吞吐模拟
+  engine: DesignForgeDemo
+  motion: 并行汇流

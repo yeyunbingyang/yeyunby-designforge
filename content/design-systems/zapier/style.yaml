@@ -1,0 +1,19 @@
+status: draft
+brand: Zapier
+styleName: 暖白亮橙流程插画
+summary: 亮橙插画在暖白背景上串起工具与动作，便于理解自动化步骤。适合自动化流程，不适合正式财报。
+aliases:
+- 暖白底与亮橙插画
+- Orange workflow
+tags:
+- 暖色
+- 橙色
+- 插画
+- SaaS
+- 自动化流程
+overview: Orange workflow · Zapier
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖白底与亮橙插画」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #fffefb、primary #ff4f00、ink #201515'

@@ -1,0 +1,24 @@
+asset: ibm
+mode: compare
+status: draft
+inputs:
+  content/design-systems/ibm/specification/DESIGN.md: 435881f55ac62cd0adbf9b1f27e78da42d7e6d5b8a4e742626c19a50ff558e3b
+  content/design-systems/ibm/localized/preview.html: 3b2c4673d7c28ac3e351a7f5939e3317658db77554724124f4f48d707eddca55
+  content/design-systems/ibm/localized/DESIGN.zh.md: d1dbaeca3738b204a0f2c6d33b968e7ef2477bef40d41ea4cd5844de765dfd7a
+  content/design-systems/ibm/style.yaml: 04f2e4c1d71b59bc5a650d0f7702d5746ca298b5f6fb3409ad14a58f3b3a29ba
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

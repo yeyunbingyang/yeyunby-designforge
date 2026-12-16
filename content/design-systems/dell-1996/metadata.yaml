@@ -1,0 +1,127 @@
+schemaVersion: 3
+id: dell-1996
+type: design-system
+brand: Dell 1996
+status: review
+style:
+  name: 复古硬边的彩色目录风
+  nameEn: Retro Hard-Edge Color Catalog
+  summary: 粗黑外框和直角横幅把页面分成彩色栏目。粗标题、衬线正文与促销贴纸共同营造九十年代电脑目录的印刷感。
+  overview: A heavy black frame, square-edged color bands, bold headings and sticker-like accents recall a 1990s computer
+    catalog.
+  aliases:
+  - 九十年代网页风
+  - 复古电商风
+  - 彩色拼贴风
+  - Retro catalog
+  - 90s
+  tags:
+  - 怀旧
+  - 早期网页
+  - 黑色粗框
+  - 色块
+  - 直角
+  - 贴纸
+  - 产品目录
+  - 戴尔
+  suitableFor:
+  - 怀旧专题
+  - 产品目录
+  unsuitableFor:
+  - 低干扰长文阅读
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Layout
+  - source: index.html
+    observation: 独立首页与参数样张
+source:
+  url: https://getdesign.md/dell-1996/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/dell-1996
+  originalHash: 29514040aedcab4b1035f6e398f25638d47018dccfd50d683a18f7fbbf859d53
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 1
+  template: 3
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: f1ba6f70c52c017a466d44de686d00b2dc2845546d33ab38f3a3e0e467d23539
+  specificationHash: 3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca
+  translationHash: f0c01b505606d3d49c23ffa6361abea54f5f9cc880fba906025b5df631c3dbf5
+  coverSourceHash: f1ba6f70c52c017a466d44de686d00b2dc2845546d33ab38f3a3e0e467d23539
+cover:
+  source: index.html
+  hash: 4f875ce68b186444bbefa71631991c9812ffd92b852ef775b88bef2acf97429c
+  dependencies: {}
+  generatedAt: '2026-12-14T07:13:34+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: compare
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - browser
+  - package
+  issues:
+  - 中文初译与再分发许可待人工核验
+  nextAction: 逐章复核翻译和版本，确认授权后再发布
+  originalRecord:
+    asset: dell-1996
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/dell-1996/specification/DESIGN.md: 3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca
+      content/design-systems/dell-1996/localized/preview.html: 79ccfc678de59d6a5a1a627ebf503d5ee2896e757321af72069c78b250c62a57
+      content/design-systems/dell-1996/localized/DESIGN.zh.md: f0c01b505606d3d49c23ffa6361abea54f5f9cc880fba906025b5df631c3dbf5
+      content/design-systems/dell-1996/style.yaml: 7aa6fdfe2e016da2603847b565a4b82c0b7602ff8c436e8275875fac683c4934
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 与 docs/product/design-system-style-drafts.yaml 归纳字段一致，待人工确认。
+    issues: []
+    nextAction: 核对来源许可与英文规范，复查 dell-1996 的词元、中文初译及样张差异。
+  lastProcessedAt: '2026-12-14T07:14:52+08:00'
+validation:
+  status: review
+  checkedAt: '2026-12-14T07:14:52+08:00'
+  reportId: v3-pilot/dell-1996
+  platformEvidence: 44e7b7ffd2c5
+  verified:
+  - 文件完整性
+  - 平台同版展示
+  - 实例交互
+  - ZIP 字节核对

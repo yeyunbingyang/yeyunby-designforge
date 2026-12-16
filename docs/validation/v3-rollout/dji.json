@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "dji",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "09305f2fbccbffd250fdc7760b992142cf5b34fbf333904fe664620188ac9ed7",
+        "DESIGN.zh.md": "1e0486cbd0e8609c46f63cbeb957b9169a3677074e3e2fe2e369f5ee584d1ad2",
+        "index.html": "7a605cba59c0cfb5c2e2cb0cc76248645768b4a5d8bd6fc9063fb88afe3f4072",
+        "cover.webp": "08da78a3ad483ead03840538bb97640c47783189b418a3ab1d7ba14ed7e20cc0",
+        "metadata.yaml": "0298738f8dc42b933229b2c29e0121f3d639f02c19d135c2ea531967e83da5b9"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 417 个字段，例如 colors.announce, colors.badge-orange, colors.canvas",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 420 项，差异 0 项",
+        "content\\design-systems\\dji\\DESIGN.md SHA256=09305f2fbccbffd250fdc7760b992142cf5b34fbf333904fe664620188ac9ed7",
+        "content\\design-systems\\dji\\index.html SHA256=7a605cba59c0cfb5c2e2cb0cc76248645768b4a5d8bd6fc9063fb88afe3f4072",
+        "content\\design-systems\\dji\\DESIGN.zh.md SHA256=1e0486cbd0e8609c46f63cbeb957b9169a3677074e3e2fe2e369f5ee584d1ad2",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 70 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "b8d2c0105e2ed9990722b5aafde0ddb23110b612250a758c394d4770e0d59ed9",
+        "workflow.yaml": "5e3fc6fd36f630b08975f97ae909a14282dc068128088011b6c72dae7675bbd3",
+        "specification/DESIGN.md": "09305f2fbccbffd250fdc7760b992142cf5b34fbf333904fe664620188ac9ed7",
+        "localized/DESIGN.zh-en.md": "c93d20f936e1eacfe25a06fd2fd2feaf07c1b847e8d13a59f1130b88d1926f99",
+        "localized/DESIGN.zh.md": "1e0486cbd0e8609c46f63cbeb957b9169a3677074e3e2fe2e369f5ee584d1ad2",
+        "localized/directory-hero.webp": "69f6b657a31f68e4729e7c9e5600bed3e6429150e88dac55b52029c860bf465a",
+        "localized/preview-dark.html": "8e880b39a098ca27f4e8bad0a1eb046ee7be6f7427e0f5e57fcfb494bc89b37a",
+        "localized/preview.html": "50c815dc7e2615fabe6ab0da418be4eaa0942da8cddf8aa8de5dd434aeec67b2"
+      },
+      "missing": [],
+      "id": "dji",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

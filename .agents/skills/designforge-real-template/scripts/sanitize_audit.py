@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""DesignForge 真实项目 HTML 模板零泄露与离线自包含审计脚本。"""
+"""DesignForge 真实项目 HTML 模板脱敏与离线资源静态审计脚本。"""
 from __future__ import annotations
 
 import argparse
@@ -8,17 +8,11 @@ import re
 import sys
 from pathlib import Path
 
-ALLOWED_URL_HOSTS = (
-    "www.w3.org",
-    "example.invalid",
-    "example.com",
-    "127.0.0.1",
-    "localhost",
-)
+from bs4 import BeautifulSoup
 
-EXTERNAL_RESOURCE_RE = re.compile(
-    r"""(?:src|href)\s*=\s*["'](https?://[^"']+)["']|url\(\s*["']?(https?://[^"')]+)["']?\s*\)""",
-    re.IGNORECASE,
+# 禁止把演示占位域名当成可以加载的资源。
+CSS_RESOURCE_RE = re.compile(
+    r"""(?:url\(\s*|@import\s+)["']?([^\s"')]+)""", re.I,
 )
 
 PRIVATE_PATH_PATTERNS = [
@@ -34,16 +28,20 @@ SECRET_PATTERNS = [
     ("bearer_token", re.compile(r"\bBearer\s+[A-Za-z0-9._-]{24,}\b")),
 ]
 
-REQUIRED_TEMPLATE_HOOKS = [
-    ("base_styles_slot", 'id="real-project-base-styles"'),
-    ("style_transfer_slot", 'id="designforge-style-transfer-slot"'),
-    ("courseware_dock", "demo-dock-wrap"),
-]
-
-
-def is_allowed_url(url: str) -> bool:
-    lower = url.lower()
-    return any(f"://{host}" in lower for host in ALLOWED_URL_HOSTS)
+def external_resources(soup):
+    for node in soup.find_all(True):
+        for key in ('src', 'srcset', 'href', 'poster', 'action', 'formaction', 'xlink:href', 'background', 'data-src'):
+            value = node.get(key, '').strip()
+            if value and not value.lower().startswith(('data:', '#', 'blob:')):
+                yield f'{node.name}[{key}]'
+        if node.name == 'object' and node.has_attr('data'):
+            yield 'object[data]'
+        if node.name == 'meta' and node.get('http-equiv', '').lower() == 'refresh':
+            yield 'meta[refresh]'
+        css = node.get_text() if node.name == 'style' else node.get('style', '')
+        for url in CSS_RESOURCE_RE.findall(css):
+            if not url.lower().startswith(('data:', '#', 'blob:')):
+                yield 'CSS 外部引用'
 
 
 def load_blocklist(path: Path | None, extra_terms: list[str]) -> list[str]:
@@ -67,31 +65,33 @@ def audit_file(target: Path, blocklist: list[str], check_hooks: bool) -> dict:
         "missing_hooks": [],
     }
 
-    for m in EXTERNAL_RESOURCE_RE.finditer(text):
-        url = m.group(1) or m.group(2) or ""
-        if url and not is_allowed_url(url):
-            findings["external_resources"].append(url)
+    soup = BeautifulSoup(text, 'html.parser') if target.suffix.lower() == '.html' else None
+    if soup is not None:
+        findings["external_resources"].extend(external_resources(soup))
+    # 同时核对生成 HTML 的字符串。日志不输出任何匹配原文。
+    for match in re.finditer(r"""(?:src|href)\s*=\s*["'](?:https?:)?//|(?:url\(\s*|@import\s+)["']?(?:https?:)?//""", text, re.I):
+        findings["external_resources"].append('外部地址')
+    for category, patterns in [('private_paths', PRIVATE_PATH_PATTERNS), ('secrets', SECRET_PATTERNS)]:
+        for label, pattern in patterns:
+            for m in pattern.finditer(text):
+                line = text.count('\\n', 0, m.start()) + 1
+                findings[category].append(f'{label} 第 {line} 行')
 
-    for label, pat in PRIVATE_PATH_PATTERNS:
-        for m in pat.finditer(text):
-            findings["private_paths"].append(f"{label}: {m.group(0)}")
-
-    for label, pat in SECRET_PATTERNS:
-        for m in pat.finditer(text):
-            findings["secrets"].append(f"{label}: {m.group(0)[:18]}...")
-
-    for term in blocklist:
+    for i, term in enumerate(blocklist, 1):
         if re.search(re.escape(term), text, re.IGNORECASE):
-            findings["blocklist_hits"].append(term)
+            findings["blocklist_hits"].append(f'词条 {i}')
 
-    if check_hooks and target.suffix.lower() == ".html":
-        for label, needle in REQUIRED_TEMPLATE_HOOKS:
-            if needle not in text:
-                findings["missing_hooks"].append(f"{label} ({needle})")
+    if check_hooks and soup is not None:
+        base = soup.select('style#real-project-base-styles')
+        slot = soup.select('style#designforge-style-transfer-slot')
+        if len(base) != 1 or len(slot) != 1 or base[0].find_next_sibling() is not slot[0]:
+            findings['missing_hooks'].append('基础样式与迁移插槽需唯一且相邻')
+        if not any('demo-dock-wrap' in str(tag) for tag in soup.select('script')):
+            findings['missing_hooks'].append('缺少内嵌演示控制台')
 
     passed = all(len(v) == 0 for v in findings.values())
     return {
-        "file": target.as_posix(),
+        "file": target.name,
         "size_bytes": target.stat().st_size,
         "passed": passed,
         "findings": findings,
@@ -118,6 +118,8 @@ def main() -> int:
             print(f"[ERROR] 路径不存在: {t}", file=sys.stderr)
             return 2
 
+    if not files:
+        parser.error("没有可检查的文件")
     results = [audit_file(f, blocklist, check_hooks=not args.skip_hooks) for f in files]
     all_passed = all(r["passed"] for r in results)
 

@@ -1,0 +1,28 @@
+status: draft
+styleName: 暗色极简的分层界面风
+aliases:
+- 暗黑科技风
+- 深色极简风
+- 暗色工具风
+- Dark minimal
+- SaaS
+tags:
+- 深色
+- 低对比边框
+- 冷色
+- 黑底
+- 蓝紫
+- 产品展示
+- 效率工具
+- 面板
+- 细描边
+summary: 近黑画布上，面板靠细描边和逐级提亮的底色区分。紧凑的大标题建立层级，蓝紫色标出主要操作。
+overview: A near-black canvas separates panels with fine borders and stepped surface tones. Tight display
+  type and a violet accent guide attention.
+brand: Linear
+evidence:
+- source: specification/DESIGN.md
+  sections:
+  - Overview
+  - Colors
+  - Layout

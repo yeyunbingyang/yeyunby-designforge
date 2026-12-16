@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: sap
+type: design-system
+brand: SAP
+status: review
+style:
+  name: 白底企业蓝区块
+  nameEn: Blue enterprise blocks
+  summary: 蓝色区块在白底上划分业务入口，便于逐层查找解决方案。适合企业门户，不适合个人影展。
+  overview: Blue enterprise blocks · SAP
+  aliases:
+  - 白底与企业蓝区块
+  - Blue enterprise blocks
+  tags:
+  - 明亮
+  - 蓝色
+  - 企业
+  - 企业门户
+  suitableFor:
+  - 企业门户
+  unsuitableFor:
+  - 个人影展
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 白色工作台使用企业蓝区分主操作和导航，审批状态与单据名称保持对齐。
+source:
+  url: https://getdesign.md/sap/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/sap
+  originalHash: c53bee0a4c18633fa323ab6486c5e1fcb125666538b5377831b34beff1d2c3fd
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: f706f36f30306e7b78ba9543316e25a62d4f6c722a25f62db6c5e82e489129bb
+  specificationHash: c53bee0a4c18633fa323ab6486c5e1fcb125666538b5377831b34beff1d2c3fd
+  translationHash: 356b565c1e387b496fb9ba6448667381382973dbb9a65c983e4b2a77c6dbbcfc
+  coverSourceHash: f706f36f30306e7b78ba9543316e25a62d4f6c722a25f62db6c5e82e489129bb
+cover:
+  source: index.html
+  hash: 0c96ef9b36cf626107c0ec056b7fed334292def34224da982a6201e4e82d5d6c
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:18+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: sap
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/sap/specification/DESIGN.md: c53bee0a4c18633fa323ab6486c5e1fcb125666538b5377831b34beff1d2c3fd
+      content/design-systems/sap/localized/preview.html: 0e0889ebe68b675b68ebf0fb09ea18fdc99895c62175019324bae3f1c0596cd7
+      content/design-systems/sap/localized/DESIGN.zh.md: 2986133d4c691c110a5bf84ec60b19498d3e4c8885c27463ae09bb898772b952
+      content/design-systems/sap/style.yaml: 042706ddde454b7f2ff658c56057f6c8b0507de1b99beaabcdd0b355312285ae
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/sap
+  batch: 5
+experience:
+  id: sap-lab
+  title: 分配采购审批
+  type: local-teaching
+  parameter: 加急等级
+  action: 进入审批队列
+  engine: DesignForgeDemo
+  motion: 审批印章

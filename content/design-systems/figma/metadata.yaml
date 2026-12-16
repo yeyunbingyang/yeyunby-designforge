@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: figma
+type: design-system
+brand: Figma
+status: review
+style:
+  name: 黑框浅彩拼贴风
+  nameEn: Pastel blocks
+  summary: 大块粉彩打断黑白排版，用鲜明的色区区分设计工具和场景。适合创意协作，不适合财务对账。
+  overview: Pastel blocks · Figma
+  aliases:
+  - 黑白框架与浅彩色块
+  - Pastel blocks
+  tags:
+  - 明亮
+  - 多彩
+  - 色块
+  - 创意协作
+  suitableFor:
+  - 创意协作
+  unsuitableFor:
+  - 财务对账
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 黑色边框和粉彩几何块交替出现。选框、间距与深色文字共同解释对象之间的关系。
+source:
+  url: https://getdesign.md/figma/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/figma
+  originalHash: fd94d345dd976e5c8cf5bb4ce2017cb21c5348f9e69e327403235df0788591fe
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: afec752ad78ee090b3a35e58e90d36bb9d986253992a9b86f89b7587add38059
+  specificationHash: fd94d345dd976e5c8cf5bb4ce2017cb21c5348f9e69e327403235df0788591fe
+  translationHash: 3a962084a7ab47560b1f9d77a5374c8bd7212215c219c349bd81a2f75400ac1e
+  coverSourceHash: afec752ad78ee090b3a35e58e90d36bb9d986253992a9b86f89b7587add38059
+cover:
+  source: index.html
+  hash: 33b57749126c93707d33c92efdbbb0e86f6f484bdbc93ecb3f43f81ceb618d3f
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:07+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: figma
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/figma/specification/DESIGN.md: fd94d345dd976e5c8cf5bb4ce2017cb21c5348f9e69e327403235df0788591fe
+      content/design-systems/figma/localized/preview.html: 813011be05dcc5a81d69c3d3dab29be06aa5661f4543f53aec76cd8f18adf046
+      content/design-systems/figma/localized/DESIGN.zh.md: d36d11114888da93b950ed9f905cf1e60bd5f53c21f4c94f64d9f247f6e1b185
+      content/design-systems/figma/style.yaml: 949ae113c650a3a2c713053fbd3b41f11d248794f040adf1f8aeaab08f88d81f
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/figma
+  batch: 2
+experience:
+  id: figma-lab
+  title: 编辑自动布局组件
+  type: local-teaching
+  parameter: 元素间距
+  action: 创建变体
+  engine: DesignForgeDemo
+  motion: 贝塞尔调柄

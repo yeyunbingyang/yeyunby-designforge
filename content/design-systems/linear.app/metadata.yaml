@@ -1,0 +1,128 @@
+schemaVersion: 3
+id: linear.app
+type: design-system
+brand: Linear
+status: review
+style:
+  name: 暗色极简的分层界面风
+  nameEn: Dark Minimal Layered UI
+  summary: 近黑画布上，面板靠细描边和逐级提亮的底色区分。紧凑的大标题建立层级，蓝紫色标出主要操作。
+  overview: A near-black canvas separates panels with fine borders and stepped surface tones. Tight display type and a violet
+    accent guide attention.
+  aliases:
+  - 暗黑科技风
+  - 深色极简风
+  - 暗色工具风
+  - Dark minimal
+  - SaaS
+  tags:
+  - 深色
+  - 低对比边框
+  - 冷色
+  - 黑底
+  - 蓝紫
+  - 产品展示
+  - 效率工具
+  - 面板
+  - 细描边
+  suitableFor:
+  - 开发工具
+  - 效率软件
+  unsuitableFor:
+  - 儿童教育
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Layout
+  - source: index.html
+    observation: 独立首页与参数样张
+source:
+  url: https://getdesign.md/linear.app/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/linear.app
+  originalHash: 54af07a3c67f4601415e99dc47eb9c7d75fcd67a3f8dd69f7ef16ea8e709cfb6
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 1
+  template: 3
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 5adf281d4f1685c0269f2559cc5366bcdbf8beac74c95c338a684edfa5a695dc
+  specificationHash: 28dab306d0f7e6be4b3fd95734319b05dfc138809afcbc220caf147e57a07592
+  translationHash: 4bc4d62b4a053f7799b68e7721d99596985d9bca1a9c83d1a60c2f3755e93da3
+  coverSourceHash: 5adf281d4f1685c0269f2559cc5366bcdbf8beac74c95c338a684edfa5a695dc
+cover:
+  source: index.html
+  hash: 86bbcaa3eac960384f3199f40df4bc903e3f799cb633375dd3d8d8e038ab3645
+  dependencies: {}
+  generatedAt: '2026-12-14T07:13:34+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: compare
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - browser
+  - package
+  issues:
+  - 中文初译与再分发许可待人工核验
+  nextAction: 逐章复核翻译和版本，确认授权后再发布
+  originalRecord:
+    asset: linear.app
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/linear.app/specification/DESIGN.md: 28dab306d0f7e6be4b3fd95734319b05dfc138809afcbc220caf147e57a07592
+      content/design-systems/linear.app/localized/preview.html: bb75227333679749d4c59c0273ed9fb2f0ee214479f5bb4018e3d30f554ad7b0
+      content/design-systems/linear.app/localized/DESIGN.zh.md: b565d695169171bdf0fbd9dee254b9565ac786b7974535e505d864b38805cb77
+      content/design-systems/linear.app/style.yaml: 0746c30ed0389ab08132054e50a50a44c10d19d0ed061fb4eae46056c075bc34
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 与 docs/product/design-system-style-drafts.yaml 归纳字段一致，待人工确认。
+    issues: []
+    nextAction: 核对来源许可与英文规范，复查 linear.app 的词元、中文初译及样张差异。
+  lastProcessedAt: '2026-12-14T07:14:52+08:00'
+validation:
+  status: review
+  checkedAt: '2026-12-14T07:14:52+08:00'
+  reportId: v3-pilot/linear.app
+  platformEvidence: 44e7b7ffd2c5
+  verified:
+  - 文件完整性
+  - 平台同版展示
+  - 实例交互
+  - ZIP 字节核对

@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "mongodb",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "431a51e8dd0be9e49b88181a8cd04942bf86d598d1fe3b241e6be1220084bd53",
+        "DESIGN.zh.md": "c3028d59b3b310f32f0c8359ab2c07cd7c8c8b92c9b0e69ddbb040dff80e5358",
+        "index.html": "604f03ee2f7f5574b3de9fd0d2f1e6c17d7a419ea196b0edfe3846b70d0fe72d",
+        "cover.webp": "c3312308ac39ecb3d8b62e5357a2809ee5f0f4d3a26037668c124a09edcfc60a",
+        "metadata.yaml": "2ef15d5d2004a9d678c77a5b3ee1186dedc97ca7b6699845c0c6c53c43e3b23a"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 326 个字段，例如 colors.accent-blue, colors.accent-orange, colors.accent-pink",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 329 项，差异 0 项",
+        "content\\design-systems\\mongodb\\DESIGN.md SHA256=431a51e8dd0be9e49b88181a8cd04942bf86d598d1fe3b241e6be1220084bd53",
+        "content\\design-systems\\mongodb\\index.html SHA256=604f03ee2f7f5574b3de9fd0d2f1e6c17d7a419ea196b0edfe3846b70d0fe72d",
+        "content\\design-systems\\mongodb\\DESIGN.zh.md SHA256=c3028d59b3b310f32f0c8359ab2c07cd7c8c8b92c9b0e69ddbb040dff80e5358",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 71 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "baec5c97a251421f79963609869e4d7f09e80543af8872a2456e479023149922",
+        "workflow.yaml": "ed19eb93a63aee87af66e6f60322a6315d527bfc9ad089f2164652c7ffbf68d5",
+        "specification/DESIGN.md": "431a51e8dd0be9e49b88181a8cd04942bf86d598d1fe3b241e6be1220084bd53",
+        "localized/DESIGN.zh-en.md": "c05727963a8fee9edab3463d53fee0d6b967fea0f2932172cf171e2c311b1f39",
+        "localized/DESIGN.zh.md": "c3028d59b3b310f32f0c8359ab2c07cd7c8c8b92c9b0e69ddbb040dff80e5358",
+        "localized/directory-hero.webp": "438b6b136fe0f078788ed7cd71d863ef1312b6e1b652f8cff2509ff4ba9d8995",
+        "localized/preview-dark.html": "c0e9ca11e68560f24291c8199a439563ccf20a29d7ff2acf6a5fd3388c878f53",
+        "localized/preview.html": "0aa9487d1ab510336910908eb01fb776008179fd711518666499ab8df83c7d94"
+      },
+      "missing": [],
+      "id": "mongodb",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

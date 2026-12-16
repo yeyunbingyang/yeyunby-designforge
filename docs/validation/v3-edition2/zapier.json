@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "zapier",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "8970cac5635585f8ad339ed0ebe7690221081aade7af56231fe148b4baa8fda2",
+        "DESIGN.zh.md": "0d7c577e08ba4a85a41998aaa2620ca1c6846c3cb5e8ca6d4b6ddacf94c63781",
+        "index.html": "0a16fcf9e1d2f2f839602c5a75a1ddcfe8ad49a8a462f815b091e126396131b6",
+        "cover.webp": "c666704583c7bf943a7f4d8633414cf943369fd0438c59f1770929867789d5ee",
+        "metadata.yaml": "e159fd299e4a5dd8ce18d7e804e6ec503b1d9ce6390f379f4c8c8ebe16a95c7d"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 229 个字段，例如 colors.body, colors.body-mid, colors.canvas",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 232 项，差异 0 项",
+        "content\\design-systems\\zapier\\DESIGN.md SHA256=8970cac5635585f8ad339ed0ebe7690221081aade7af56231fe148b4baa8fda2",
+        "content\\design-systems\\zapier\\index.html SHA256=0a16fcf9e1d2f2f839602c5a75a1ddcfe8ad49a8a462f815b091e126396131b6",
+        "content\\design-systems\\zapier\\DESIGN.zh.md SHA256=0d7c577e08ba4a85a41998aaa2620ca1c6846c3cb5e8ca6d4b6ddacf94c63781",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 40 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "2dc03d4ad14b6e1d15c44858dbf17a22367e5093e0136aa9eb820bb7a8b3351a",
+        "workflow.yaml": "70c47619090c171b7c150b56ef5e008c7d587ccf2931912801898b6c630ea2a6",
+        "specification/DESIGN.md": "8970cac5635585f8ad339ed0ebe7690221081aade7af56231fe148b4baa8fda2",
+        "localized/DESIGN.zh-en.md": "22bf597654d432d719d765a1c82331839bc08ee65441e15900ab94159a417785",
+        "localized/DESIGN.zh.md": "df963aa4855a5e75ef9d4ac306ea35e47d9ad6638a6187b6cc784df8df0a4735",
+        "localized/directory-hero.webp": "4eda670bae94e976591d2a2c7812e47f4ab384ff72947fb305456f9289fb8afe",
+        "localized/preview-dark.html": "ab415d8a7d8a4f92eedebb65233d3a7e48c1c13f5bdf363f91145219b901657a",
+        "localized/preview.html": "ccbd36d70affe9f5c5422d498388ecde97db3438d55899da719ed0dca3785ae5"
+      },
+      "missing": [],
+      "id": "zapier",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

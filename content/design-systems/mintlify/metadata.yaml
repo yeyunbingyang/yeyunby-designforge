@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: mintlify
+type: design-system
+brand: Mintlify
+status: review
+style:
+  name: 绿标留白文档风
+  nameEn: Green documentation
+  summary: 绿色只强调导航和阅读节点，宽松正文帮助扫描技术文档。适合文档中心，不适合节庆促销。
+  overview: Green documentation · Mintlify
+  aliases:
+  - 绿色强调的阅读版式
+  - Green documentation
+  tags:
+  - 绿色
+  - 阅读
+  - 开发者
+  - 文档中心
+  suitableFor:
+  - 文档中心
+  unsuitableFor:
+  - 节庆促销
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 绿色小标记提示当前章节。正文保持宽松留白，导航和示例代码各有独立边界。
+source:
+  url: https://getdesign.md/mintlify/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/mintlify
+  originalHash: 87bc025751a4d0d83fb89ee70a140d35d891a4fb7474d5908b97a23d7c8c3e29
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: edbf455f1c1e18848e0181f89832d60e56ccf1c930c50f1698dee55280af2d77
+  specificationHash: 87bc025751a4d0d83fb89ee70a140d35d891a4fb7474d5908b97a23d7c8c3e29
+  translationHash: 32e155f0dad750043949dbd43c1f97a1191e90168bee4dab02af2364bf28f5ec
+  coverSourceHash: edbf455f1c1e18848e0181f89832d60e56ccf1c930c50f1698dee55280af2d77
+cover:
+  source: index.html
+  hash: 72209033f64ed0e38f61a0c0832b60afec6af2f2690b4de29b67bc0a46b5ccd9
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:05+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: mintlify
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/mintlify/specification/DESIGN.md: 87bc025751a4d0d83fb89ee70a140d35d891a4fb7474d5908b97a23d7c8c3e29
+      content/design-systems/mintlify/localized/preview.html: f56ce7a74368d6f0bcc998f367c6a3714906014c4c5eb037ccfa8e74c55fa02d
+      content/design-systems/mintlify/localized/DESIGN.zh.md: ffcb06204ca5ecf6ee80da5be8081e929b12ef8712b0ce49c5131fcc6f615811
+      content/design-systems/mintlify/style.yaml: 6a854db88e1bb5cdf1d249a6d9fb16512a3e4bf5029132e597031bfeb4ffc256
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/mintlify
+  batch: 3
+experience:
+  id: mintlify-lab
+  title: 查找文档片段
+  type: local-teaching
+  parameter: 结果上限
+  action: 定位文档
+  engine: DesignForgeDemo
+  motion: 书签定位

@@ -1,0 +1,822 @@
+{
+  "1win": {
+    "lab": "多场比分追踪",
+    "motion": "比分翻牌",
+    "htmlHash": "7fa44d9a60f9104479d58410c02a0f6b97195c6f9dc1387987294cd9cd6e0dc2",
+    "coverHash": "bd63548bc5bfda769881b58199cd2fd1a681d98be73429ee91a8c5ff23238fc8",
+    "home": "6c9bc47298cd/rollout-02.png",
+    "example": "6c9bc47298cd/rollout-03.png",
+    "package": "6c9bc47298cd/rollout-04.png",
+    "library": "a234d2b2f8e1/library-02.png"
+  },
+  "airtable": {
+    "lab": "排期表转看板",
+    "motion": "字段分组",
+    "htmlHash": "40325c49efab1a4aa63ec1e821505655f1875c18975d4c0fdbe3dfc42ea4bcec",
+    "coverHash": "60fe7fa4ebb42cbee10e1508bc5d5cafc488d7bca9cd89e6a9b103e819609dee",
+    "home": "6c9bc47298cd/rollout-05.png",
+    "example": "6c9bc47298cd/rollout-06.png",
+    "package": "6c9bc47298cd/rollout-07.png",
+    "library": "a234d2b2f8e1/library-03.png"
+  },
+  "aljazeera": {
+    "lab": "编排新闻头版",
+    "motion": "经线播报",
+    "htmlHash": "e3e2e5f5fcfb57f56c8b5d5d14f6f52a24442188633d42c23b697b7c9ef14b2c",
+    "coverHash": "227c75cb8ce3d1e4c8accccd0df93b3e6f8a09e3d7618e9cfa491bb9d45b56a1",
+    "home": "6c9bc47298cd/rollout-08.png",
+    "example": "6c9bc47298cd/rollout-09.png",
+    "package": "6c9bc47298cd/rollout-10.png",
+    "library": "a234d2b2f8e1/library-04.png"
+  },
+  "apple": {
+    "lab": "比较机型与容量",
+    "motion": "焦段轮选",
+    "htmlHash": "bc293a08ddd7f8a51680fa4c47b5973335679045b2f5f3147d9c6822ee7c4135",
+    "coverHash": "7a198e2d3e58460aec6795f32adffe641029d291e527fb5e267cf6383bf53a30",
+    "home": "6c9bc47298cd/rollout-11.png",
+    "example": "6c9bc47298cd/rollout-12.png",
+    "package": "6c9bc47298cd/rollout-13.png",
+    "library": "a234d2b2f8e1/library-05.png"
+  },
+  "binance": {
+    "lab": "价格区间提醒",
+    "motion": "蜡烛图聚合",
+    "htmlHash": "5abdf2b91d92102be49757e7d08d471defddb08ab506dd5f484e342393c62076",
+    "coverHash": "7decaa288ecfe73b4f86bd3b3ef419e604ac28442999235a565575b1c7294a0b",
+    "home": "6c9bc47298cd/rollout-14.png",
+    "example": "6c9bc47298cd/rollout-15.png",
+    "package": "6c9bc47298cd/rollout-16.png",
+    "library": "a234d2b2f8e1/library-06.png"
+  },
+  "bmw": {
+    "lab": "预约试驾",
+    "motion": "转速指针",
+    "htmlHash": "62cc3a20721b10ace1b6529d72a2e2b72c36994c68a808e29274d9f1dc175c3e",
+    "coverHash": "ad6b5774901b9373dd1af868aca611898ef7593636a122f9c4c45cf9122e7447",
+    "home": "6c9bc47298cd/rollout-17.png",
+    "example": "6c9bc47298cd/rollout-18.png",
+    "package": "6c9bc47298cd/rollout-19.png",
+    "library": "a234d2b2f8e1/library-07.png"
+  },
+  "bmw-m": {
+    "lab": "保存驾驶模式",
+    "motion": "三色切风",
+    "htmlHash": "076a68a514c2219c0b09998704f009fd404e1fa86f61921dbe04b9bba2496d15",
+    "coverHash": "a4122082c0403ea826e69ac3af8ac066962067f55ff4512ccc18b7afd45f58d1",
+    "home": "6c9bc47298cd/rollout-20.png",
+    "example": "6c9bc47298cd/rollout-21.png",
+    "package": "6c9bc47298cd/rollout-22.png",
+    "library": "a234d2b2f8e1/library-08.png"
+  },
+  "bugatti": {
+    "lab": "定制车身与缝线",
+    "motion": "车身轮廓描线",
+    "htmlHash": "cbbdceb1a48b2b6d5ff50ccb4dd1ebd351db35cd6bb835ff5fa06fbd9f1a4309",
+    "coverHash": "19a916e24c0956e358d0a9029f035a8b377f58ca93516b4143fb2dea043e8091",
+    "home": "6c9bc47298cd/rollout-23.png",
+    "example": "6c9bc47298cd/rollout-24.png",
+    "package": "6c9bc47298cd/rollout-25.png",
+    "library": "a234d2b2f8e1/library-09.png"
+  },
+  "cal": {
+    "lab": "跨时区会议预约",
+    "motion": "日历选期",
+    "htmlHash": "55ae3ae2b18831c8321bb91d4b69cedda5a9b38cd8d8539b8c7d2ec4664bb11d",
+    "coverHash": "70bcd0c794e5ea8156174a8b6838ce8c6d04eb860319b4ed73411efd0bf3f331",
+    "home": "6c9bc47298cd/rollout-26.png",
+    "example": "6c9bc47298cd/rollout-27.png",
+    "package": "6c9bc47298cd/rollout-28.png",
+    "library": "a234d2b2f8e1/library-10.png"
+  },
+  "claude": {
+    "lab": "把笔记改写成提纲",
+    "motion": "星芒舒展",
+    "htmlHash": "847ef78e8e83b0ccece6d1aa3fc9a86efa8c6b9b9d57e5ba944a873982b4367f",
+    "coverHash": "088965d10f6a745d9a22b85802c1f63cba735e55b4f86e5fd88bdc642014c707",
+    "home": "6c9bc47298cd/rollout-29.png",
+    "example": "6c9bc47298cd/rollout-30.png",
+    "package": "6c9bc47298cd/rollout-31.png",
+    "library": "a234d2b2f8e1/library-11.png"
+  },
+  "clay": {
+    "lab": "补全线索并分组",
+    "motion": "资料卡补全",
+    "htmlHash": "a0aa6d641d6564c8a6473a446dd014e15dab41e9814ceb99867899dd8a89be71",
+    "coverHash": "b55ba0f178cbf0cefaabd9cc15ac2d2643f0048d15cc81c356252507e2ee6051",
+    "home": "6c9bc47298cd/rollout-32.png",
+    "example": "6c9bc47298cd/rollout-33.png",
+    "package": "6c9bc47298cd/rollout-34.png",
+    "library": "a234d2b2f8e1/library-12.png"
+  },
+  "clickhouse": {
+    "lab": "聚合访问日志",
+    "motion": "列式压缩",
+    "htmlHash": "d9dc0d902c27356edc8e7a1d80b6b16dfbbc2f2a452fcded645f052386caba2a",
+    "coverHash": "95b5a9e65252a6d436fc13b84de36f5cad5ecbdb853e52e155953a9bce222b04",
+    "home": "6c9bc47298cd/rollout-35.png",
+    "example": "6c9bc47298cd/rollout-36.png",
+    "package": "6c9bc47298cd/rollout-37.png",
+    "library": "a234d2b2f8e1/library-13.png"
+  },
+  "cohere": {
+    "lab": "检索企业知识库",
+    "motion": "语义簇合并",
+    "htmlHash": "e7c1b2543dc277961f7bafd45ba65819e17d3ea6ccde54978a1494ee97ac9348",
+    "coverHash": "64692719b1243f87af4e38598b8643708fe46d054713dc00bd7b6e270637bf0a",
+    "home": "b7690af45b26/rollout-02.png",
+    "example": "b7690af45b26/rollout-03.png",
+    "package": "b7690af45b26/rollout-04.png",
+    "library": "a234d2b2f8e1/library-14.png"
+  },
+  "coinbase": {
+    "lab": "资产组合回看",
+    "motion": "持仓环展开",
+    "htmlHash": "951c317d90cc5871169d43abaf4f94afecd40be5ae4214e68af59c94da9e1af1",
+    "coverHash": "773ef1adaa5efe3a502f4c1f960ef7ddecefa44d2ed7dd67c12a563b6964d745",
+    "home": "b7690af45b26/rollout-05.png",
+    "example": "b7690af45b26/rollout-06.png",
+    "package": "b7690af45b26/rollout-07.png",
+    "library": "a234d2b2f8e1/library-15.png"
+  },
+  "composio": {
+    "lab": "连接工具并测试授权",
+    "motion": "接口咬合",
+    "htmlHash": "a003079168b0fe9aa9c576296d2f7b05ef34b241445864425f286c35d6fc0b0d",
+    "coverHash": "4a56fd823291a65706a9830e8f2858b6d83213b7815da43de1a9a630e26e0a8f",
+    "home": "b7690af45b26/rollout-08.png",
+    "example": "b7690af45b26/rollout-09.png",
+    "package": "b7690af45b26/rollout-10.png",
+    "library": "a234d2b2f8e1/library-16.png"
+  },
+  "cursor": {
+    "lab": "预览并应用代码差异",
+    "motion": "补丁选择",
+    "htmlHash": "94e0951adc58ebbfeca05874c59faab7918d27d5ffc5b3a7b9b3e6ad88ba9276",
+    "coverHash": "cd1db1de45419512014e3c40825d76d3ffc6eea389cf03388846b6dd3fd48c32",
+    "home": "b7690af45b26/rollout-11.png",
+    "example": "b7690af45b26/rollout-12.png",
+    "package": "b7690af45b26/rollout-13.png",
+    "library": "a234d2b2f8e1/library-17.png"
+  },
+  "discord": {
+    "lab": "频道权限与本地发言",
+    "motion": "语音连麦",
+    "htmlHash": "95922afe1d6ba1fa8bee19ce5abe493ba2bb49bf0e3c312991abf43c1f084f04",
+    "coverHash": "714c7811b23483a2334a670a3ef3f33d9e63717e513e6cfd805e059c2cab06ff",
+    "home": "b7690af45b26/rollout-14.png",
+    "example": "b7690af45b26/rollout-15.png",
+    "package": "b7690af45b26/rollout-16.png",
+    "library": "a234d2b2f8e1/library-18.png"
+  },
+  "dji": {
+    "lab": "设置延时摄影",
+    "motion": "取景对焦",
+    "htmlHash": "9b93cb9e2a3f0947e4950f52f6305ef9e0cf8d0e7716115d4e3c45b974786899",
+    "coverHash": "75ac3bcd2c04ce6be41b755974283186347ff1f348ae44362b0cf86f975c37f7",
+    "home": "b7690af45b26/rollout-17.png",
+    "example": "b7690af45b26/rollout-18.png",
+    "package": "b7690af45b26/rollout-19.png",
+    "library": "a234d2b2f8e1/library-19.png"
+  },
+  "elevenlabs": {
+    "lab": "旁白节奏试听",
+    "motion": "声纹起伏",
+    "htmlHash": "01fb493ed2de79ee142a9ab89eaa8fcd64a00214a999bbf337f086370f69a30c",
+    "coverHash": "ff282052d5c975e9cb8b53ad44b8e55815dfb7f52a96f4b26d99830e21533ab0",
+    "home": "b7690af45b26/rollout-20.png",
+    "example": "b7690af45b26/rollout-21.png",
+    "package": "b7690af45b26/rollout-22.png",
+    "library": "a234d2b2f8e1/library-20.png"
+  },
+  "expo": {
+    "lab": "生成跨端构建任务",
+    "motion": "跨端折叠",
+    "htmlHash": "a1e306f7404f6bec4d18201b3187d7889693f94b916c38c194dabae93ec57a79",
+    "coverHash": "9ceef0bb9c5cf9e4320e64cde2a5990f1b613f21aa581d63ee64981afc267af1",
+    "home": "b7690af45b26/rollout-23.png",
+    "example": "b7690af45b26/rollout-24.png",
+    "package": "b7690af45b26/rollout-25.png",
+    "library": "a234d2b2f8e1/library-21.png"
+  },
+  "ferrari": {
+    "lab": "赛道分段计时",
+    "motion": "赛段计时",
+    "htmlHash": "93fec6523af02f67278d2455fb399fa279b6f65cee3624536675fb5ab5ad8bc2",
+    "coverHash": "77fa6a3d7880d832e8e183bf4a9526fa4782d00a731babb6fb70078e249e393f",
+    "home": "b7690af45b26/rollout-26.png",
+    "example": "b7690af45b26/rollout-27.png",
+    "package": "b7690af45b26/rollout-28.png",
+    "library": "a234d2b2f8e1/library-22.png"
+  },
+  "figma": {
+    "lab": "编辑自动布局组件",
+    "motion": "贝塞尔调柄",
+    "htmlHash": "afec752ad78ee090b3a35e58e90d36bb9d986253992a9b86f89b7587add38059",
+    "coverHash": "33b57749126c93707d33c92efdbbb0e86f6f484bdbc93ecb3f43f81ceb618d3f",
+    "home": "b7690af45b26/rollout-29.png",
+    "example": "b7690af45b26/rollout-30.png",
+    "package": "b7690af45b26/rollout-31.png",
+    "library": "a234d2b2f8e1/library-23.png"
+  },
+  "framer": {
+    "lab": "调试入场过渡",
+    "motion": "折面翻转",
+    "htmlHash": "dfb5e1d62b3c157b09e24c3b065588da6101146fdb6b78f30921017550aa9fbc",
+    "coverHash": "9e16773af5d51a5a05b548ee4f94db46f117466651ecde5874895e98d96e1576",
+    "home": "b7690af45b26/rollout-32.png",
+    "example": "b7690af45b26/rollout-33.png",
+    "package": "b7690af45b26/rollout-34.png",
+    "library": "a234d2b2f8e1/library-24.png"
+  },
+  "hashicorp": {
+    "lab": "预览基础设施计划",
+    "motion": "资源堆栈",
+    "htmlHash": "4db042f9544f283e6f48417adfb1a3d20dad165af06e1ea818d28774f9aec4f4",
+    "coverHash": "5140bfde22c27a5c9989b84f62118b3a50d3650c10811e2bfb6feb82db81cc92",
+    "home": "b7690af45b26/rollout-35.png",
+    "example": "b7690af45b26/rollout-36.png",
+    "package": "b7690af45b26/rollout-37.png",
+    "library": "a234d2b2f8e1/library-25.png"
+  },
+  "hp": {
+    "lab": "采购电脑套装",
+    "motion": "显示器开合",
+    "htmlHash": "42ba8f311ffdf7e5c72840fa456d67112328c279c40a8cbeea73a7641c718141",
+    "coverHash": "0db81bb0d8c3aaad7023eb12d54e637aa55024cdd448f0fe62c7bc16baf59ea5",
+    "home": "24252f732398/rollout-02.png",
+    "example": "24252f732398/rollout-03.png",
+    "package": "24252f732398/rollout-04.png",
+    "library": "a234d2b2f8e1/library-26.png"
+  },
+  "ibm": {
+    "lab": "分配企业工单",
+    "motion": "矩阵扫描",
+    "htmlHash": "b513473bc69917fefe3f9148e764893a00c95cbc1cb70a5d4ef3c42d5993344d",
+    "coverHash": "46cb3a6714fc6be9ebb7414956e3bf75ee2647170447238c2e9e9533bc6e400f",
+    "home": "24252f732398/rollout-05.png",
+    "example": "24252f732398/rollout-06.png",
+    "package": "24252f732398/rollout-07.png",
+    "library": "a234d2b2f8e1/library-27.png"
+  },
+  "intercom": {
+    "lab": "分派客服会话",
+    "motion": "对话接力",
+    "htmlHash": "675d94693d1062e1e11e217bcd043fd8b467984ae3e99005a4db36af58a0448a",
+    "coverHash": "4085e1a002d790f94971f15af6faf304dcdc1fe35901fdbcf53dbcc027e687aa",
+    "home": "24252f732398/rollout-08.png",
+    "example": "24252f732398/rollout-09.png",
+    "package": "24252f732398/rollout-10.png",
+    "library": "a234d2b2f8e1/library-28.png"
+  },
+  "jobright": {
+    "lab": "按技能匹配职位",
+    "motion": "匹配度筛选",
+    "htmlHash": "307456b57ae01090d081e087dcc39e2b4d5d1492f6a7b3155a3900c4d4a3dbc8",
+    "coverHash": "31fc29294ee2effc3be5ff921989c1206e407abb309a4c11c4e2d91d3add45d3",
+    "home": "24252f732398/rollout-11.png",
+    "example": "24252f732398/rollout-12.png",
+    "package": "24252f732398/rollout-13.png",
+    "library": "a234d2b2f8e1/library-29.png"
+  },
+  "mercury": {
+    "lab": "审核企业预算",
+    "motion": "账单逐行入账",
+    "htmlHash": "c54a4a22a44f0fdf9f6e81a7d1f3b99f14d327b716dc39614fef8c9a15760818",
+    "coverHash": "3d5efd7fed7e183597bb2ea9e139a8710b3f46bfb4ed539a1048b07332d178b2",
+    "library": "bf981c9ad5e6/library-02.png",
+    "home": "e7f1b7b67603/rollout-02.png",
+    "example": "e7f1b7b67603/rollout-03.png",
+    "package": "e7f1b7b67603/rollout-04.png"
+  },
+  "meta": {
+    "lab": "搭配头显与配件",
+    "motion": "双目视差",
+    "htmlHash": "a71e4db53e0b160bce944d47defb7c145f8b181877dd6aeb2604ac1e0a50b3b1",
+    "coverHash": "0caa12428c701484d2ea648a64fc5fad17505220991fb57eeb6a78a2d8ef2b18",
+    "home": "24252f732398/rollout-17.png",
+    "example": "24252f732398/rollout-18.png",
+    "package": "24252f732398/rollout-19.png",
+    "library": "a234d2b2f8e1/library-31.png"
+  },
+  "minimax": {
+    "lab": "编排多模态任务",
+    "motion": "多轨混合",
+    "htmlHash": "498ad492f4bb3a87de714cd1680f2939f7994f4174b3b8ced5771bb7124d04e7",
+    "coverHash": "a63007cf8895a0d6718f484e59d928b3078e1d24bf4445aa0e422a2a63c582a2",
+    "home": "24252f732398/rollout-20.png",
+    "example": "24252f732398/rollout-21.png",
+    "package": "24252f732398/rollout-22.png",
+    "library": "a234d2b2f8e1/library-32.png"
+  },
+  "mintlify": {
+    "lab": "查找文档片段",
+    "motion": "书签定位",
+    "htmlHash": "edbf455f1c1e18848e0181f89832d60e56ccf1c930c50f1698dee55280af2d77",
+    "coverHash": "72209033f64ed0e38f61a0c0832b60afec6af2f2690b4de29b67bc0a46b5ccd9",
+    "home": "24252f732398/rollout-23.png",
+    "example": "24252f732398/rollout-24.png",
+    "package": "24252f732398/rollout-25.png",
+    "library": "a234d2b2f8e1/library-33.png"
+  },
+  "miro": {
+    "lab": "排列工作坊便签",
+    "motion": "便签汇聚",
+    "htmlHash": "d826ee24d8c3c9edd450556e63d4e84d3052c3f9831212ab33faa51089d8cfdf",
+    "coverHash": "4e50832309f3441486f9f3b479e4f91f4a541b06bdebd6ba71a4626fea196a44",
+    "library": "bf981c9ad5e6/library-03.png",
+    "home": "e7f1b7b67603/rollout-05.png",
+    "example": "e7f1b7b67603/rollout-06.png",
+    "package": "e7f1b7b67603/rollout-07.png"
+  },
+  "mistral.ai": {
+    "lab": "切换提示词格式",
+    "motion": "像素日升",
+    "htmlHash": "59b559ccf65e0c78c63efa78fb4f5be284ffef795436d76a78e83c2aaec0b0fd",
+    "coverHash": "36187c5ece2a377f3ca8bfcc91e2302212e89eb2fc8e9450319ae050ded45eab",
+    "home": "24252f732398/rollout-29.png",
+    "example": "24252f732398/rollout-30.png",
+    "package": "24252f732398/rollout-31.png",
+    "library": "a234d2b2f8e1/library-35.png"
+  },
+  "mongodb": {
+    "lab": "查询文档集合",
+    "motion": "文档叶脉",
+    "htmlHash": "d77b37b3aa902e1c540efba3b3744dcd3edf434e9ed7c04741e8d75fe26ed3d2",
+    "coverHash": "fdf28f0abf2955f041f5570923758b429b737374290df7635881b6436002a1b8",
+    "home": "24252f732398/rollout-32.png",
+    "example": "24252f732398/rollout-33.png",
+    "package": "24252f732398/rollout-34.png",
+    "library": "a234d2b2f8e1/library-36.png"
+  },
+  "mydealz": {
+    "lab": "计算组合优惠",
+    "motion": "折扣撕票",
+    "htmlHash": "e236f8c9fe38042ab00811ff46f0f76e45248e1ba0363bd37add41b93619f213",
+    "coverHash": "018957853b14b8813c9ec3d2c24fa09378d2000677bb1b58b59912034d0d8d66",
+    "home": "24252f732398/rollout-35.png",
+    "example": "24252f732398/rollout-36.png",
+    "package": "24252f732398/rollout-37.png",
+    "library": "a234d2b2f8e1/library-37.png"
+  },
+  "nerdwallet": {
+    "lab": "拆分月度预算",
+    "motion": "预算分桶",
+    "htmlHash": "209caa80391ed8f45c75cbe33afeacc00c7d9d6c519b7f87114f5238bfd545b1",
+    "coverHash": "28cf918890108cfe9f74cd7f1fdf9d6872eb350a54f8065653815337bf2233d2",
+    "home": "65f33b1b87f3/rollout-02.png",
+    "example": "65f33b1b87f3/rollout-03.png",
+    "package": "65f33b1b87f3/rollout-04.png",
+    "library": "a234d2b2f8e1/library-38.png"
+  },
+  "nike": {
+    "lab": "搭配鞋码与配色",
+    "motion": "速度拖影",
+    "htmlHash": "739d94a178c796bab0f825f83554530f8403214cd98eecacbeaddd8c7c21c265",
+    "coverHash": "b8399375a9d748b093771b899787a9bbd31e2613582ad807eba62a1c18216da2",
+    "home": "65f33b1b87f3/rollout-05.png",
+    "example": "65f33b1b87f3/rollout-06.png",
+    "package": "65f33b1b87f3/rollout-07.png",
+    "library": "a234d2b2f8e1/library-39.png"
+  },
+  "nintendo-2001": {
+    "lab": "双人竞速积分",
+    "motion": "像素赛车冲线",
+    "htmlHash": "25d7d52532d271042775f3d2d1cceab8f316ec3b231657395487cc5933379e1f",
+    "coverHash": "f6ece5a08b05efb2aa0295f67619d4dfb3108f0d6813c72e1d09a2dfa073c596",
+    "home": "65f33b1b87f3/rollout-08.png",
+    "example": "65f33b1b87f3/rollout-09.png",
+    "package": "65f33b1b87f3/rollout-10.png",
+    "library": "a234d2b2f8e1/library-40.png"
+  },
+  "notion": {
+    "lab": "把笔记变成任务块",
+    "motion": "任务勾选",
+    "htmlHash": "b6249989ca3ac51232ea1c4a65e017f69c6d4f09303f2c094ff888f32071b385",
+    "coverHash": "6c6fc40ea17b45d3fe0a77a8e4fdd3b5711311c661b923d1e5414d2c24f3c8b7",
+    "home": "65f33b1b87f3/rollout-11.png",
+    "example": "65f33b1b87f3/rollout-12.png",
+    "package": "65f33b1b87f3/rollout-13.png",
+    "library": "a234d2b2f8e1/library-41.png"
+  },
+  "nvidia": {
+    "lab": "比较渲染帧率",
+    "motion": "光线追踪",
+    "htmlHash": "531f20d0fdcfd0bf4bbf70c7316e1e2061f0cdbfa006a7ea68421af700df4b50",
+    "coverHash": "564945709147e480df1503de669f20d8bba6b0c76f1171229706d8807f92cca2",
+    "home": "65f33b1b87f3/rollout-14.png",
+    "example": "65f33b1b87f3/rollout-15.png",
+    "package": "65f33b1b87f3/rollout-16.png",
+    "library": "a234d2b2f8e1/library-42.png"
+  },
+  "ollama": {
+    "lab": "准备本地模型指令",
+    "motion": "模型装载",
+    "htmlHash": "9620a6b21a2ac9524d542261b383c133e2ace82eb1c63e7b8034f0365e85f00e",
+    "coverHash": "7e785370b314c128c4e4289b28d538584b81c25484bf447ad2af95c610d9d3aa",
+    "home": "65f33b1b87f3/rollout-17.png",
+    "example": "65f33b1b87f3/rollout-18.png",
+    "package": "65f33b1b87f3/rollout-19.png",
+    "library": "a234d2b2f8e1/library-43.png"
+  },
+  "opencode.ai": {
+    "lab": "检查补丁并预览",
+    "motion": "差异行互换",
+    "htmlHash": "dc2044241072392b8dcdbb3315efd48758d969521087b18a613c2d13489ab630",
+    "coverHash": "cf22a21a7735e5323ff0186247730aea7b9579852a8f9a0414d8486493184310",
+    "home": "65f33b1b87f3/rollout-20.png",
+    "example": "65f33b1b87f3/rollout-21.png",
+    "package": "65f33b1b87f3/rollout-22.png",
+    "library": "a234d2b2f8e1/library-44.png"
+  },
+  "oracle": {
+    "lab": "汇总行业报表",
+    "motion": "报表翻页",
+    "htmlHash": "7ecf9f1bbc42a85ae80b7ec1a2c0f34ff71f984cd8688ef3c44b717461c9bc87",
+    "coverHash": "eb9fddbec805eae035df76a1f780512ccbbcac146e5e4f124620cce0ae5f0d76",
+    "home": "65f33b1b87f3/rollout-23.png",
+    "example": "65f33b1b87f3/rollout-24.png",
+    "package": "65f33b1b87f3/rollout-25.png",
+    "library": "a234d2b2f8e1/library-45.png"
+  },
+  "oura": {
+    "lab": "查看一周活动环",
+    "motion": "睡眠环呼吸",
+    "htmlHash": "b2c7ef8ea48d8aa307409df47336bd4784877f1e8f0593356fd89558e62b7b12",
+    "coverHash": "d653469e9c81ee8446ced99fb3523e150e8275ae478a3e181592f4a117920d98",
+    "home": "65f33b1b87f3/rollout-26.png",
+    "example": "65f33b1b87f3/rollout-27.png",
+    "package": "65f33b1b87f3/rollout-28.png",
+    "library": "a234d2b2f8e1/library-46.png"
+  },
+  "pinterest": {
+    "lab": "将灵感存入画板",
+    "motion": "灵感框选",
+    "htmlHash": "463d9bf9da141d5732ede913dfed5abb7e3f7695dba75187978e165d044582e2",
+    "coverHash": "7fc47455c7340899df30b63651e683b12d8c3504d65a6fa13b2e7373d04c4c16",
+    "home": "65f33b1b87f3/rollout-29.png",
+    "example": "65f33b1b87f3/rollout-30.png",
+    "package": "65f33b1b87f3/rollout-31.png",
+    "library": "a234d2b2f8e1/library-47.png"
+  },
+  "playstation": {
+    "lab": "组装主机套装",
+    "motion": "蓝色波带穿行",
+    "htmlHash": "07f0aa57c0e64c272eea456088592ad673498e3aaa1c40541bf047bd0d1909fb",
+    "coverHash": "979de6b3ebfc17d004d06e68a6781bdbf984785f7e4693d1331513a28fa163fd",
+    "home": "65f33b1b87f3/rollout-32.png",
+    "example": "65f33b1b87f3/rollout-33.png",
+    "package": "65f33b1b87f3/rollout-34.png",
+    "library": "a234d2b2f8e1/library-48.png"
+  },
+  "posthog": {
+    "lab": "诊断转化漏斗",
+    "motion": "漏斗收窄",
+    "htmlHash": "6e1ba76d693ecda33b8495144fb7aec95c439e888407fefedc2f41b3180ac6d4",
+    "coverHash": "9b9b0ff497ceebb8cc3e4fe779320584dcc1b97417dafc0cb63b0e3589deff30",
+    "home": "65f33b1b87f3/rollout-35.png",
+    "example": "65f33b1b87f3/rollout-36.png",
+    "package": "65f33b1b87f3/rollout-37.png",
+    "library": "a234d2b2f8e1/library-49.png"
+  },
+  "raycast": {
+    "lab": "搜索并执行本地命令",
+    "motion": "命令跳选",
+    "htmlHash": "ed86ce67848111a3b910b2670ba89c1aa479881c340497e8855927ceb70530b2",
+    "coverHash": "e413baf73843868ab5e5c0b72100f4c7483d2bc3d9250550221e7e0fb8613510",
+    "home": "a7daec0cfc19/rollout-02.png",
+    "example": "a7daec0cfc19/rollout-03.png",
+    "package": "a7daec0cfc19/rollout-04.png",
+    "library": "a234d2b2f8e1/library-50.png"
+  },
+  "renault": {
+    "lab": "规划电动车补能",
+    "motion": "补能进度",
+    "htmlHash": "816fd92b17238faa0914b1c76790da11ad8296a063893ad2e3e7ef5836f7d60a",
+    "coverHash": "577dc71e796c3f2f65575ce607dc8e0055e7ee5f716897ebca65515b542bf464",
+    "home": "a7daec0cfc19/rollout-05.png",
+    "example": "a7daec0cfc19/rollout-06.png",
+    "package": "a7daec0cfc19/rollout-07.png",
+    "library": "a234d2b2f8e1/library-51.png"
+  },
+  "replicate": {
+    "lab": "比较图像处理倍率",
+    "motion": "分辨率递进",
+    "htmlHash": "269fdddd217370d71adaf49f83851b034573649e2e4fec6b5842e5d5df0f1c7d",
+    "coverHash": "a4fe3bb552de8658c8d15c65a9dd20fb9889ae3f10e2f008eb17a697076b60c1",
+    "home": "a7daec0cfc19/rollout-08.png",
+    "example": "a7daec0cfc19/rollout-09.png",
+    "package": "a7daec0cfc19/rollout-10.png",
+    "library": "a234d2b2f8e1/library-52.png"
+  },
+  "resend": {
+    "lab": "预览邮件与主题",
+    "motion": "信封开合",
+    "htmlHash": "78759df93e2d603b4201f10099745a1abf38e071684a91e7e7c8ad39289c5206",
+    "coverHash": "7c87ff4daff91d2a54e0f5ac7ebb3c36f0e14701983e515e2821b347350064e8",
+    "home": "a7daec0cfc19/rollout-11.png",
+    "example": "a7daec0cfc19/rollout-12.png",
+    "package": "a7daec0cfc19/rollout-13.png",
+    "library": "a234d2b2f8e1/library-53.png"
+  },
+  "revolut": {
+    "lab": "设置虚拟卡限额",
+    "motion": "虚拟卡翻面",
+    "htmlHash": "c048934867118fe2aa502fdc0ec7f807e4ddb377f9907a1f94a5e59a64d7c6e9",
+    "coverHash": "b2240b41a3b555a3431896a28c7e2e4b702d72128ad86e7ad4c866da38301274",
+    "home": "a7daec0cfc19/rollout-14.png",
+    "example": "a7daec0cfc19/rollout-15.png",
+    "package": "a7daec0cfc19/rollout-16.png",
+    "library": "a234d2b2f8e1/library-54.png"
+  },
+  "sap": {
+    "lab": "分配采购审批",
+    "motion": "审批印章",
+    "htmlHash": "f706f36f30306e7b78ba9543316e25a62d4f6c722a25f62db6c5e82e489129bb",
+    "coverHash": "0c96ef9b36cf626107c0ec056b7fed334292def34224da982a6201e4e82d5d6c",
+    "home": "a7daec0cfc19/rollout-17.png",
+    "example": "a7daec0cfc19/rollout-18.png",
+    "package": "a7daec0cfc19/rollout-19.png",
+    "library": "a234d2b2f8e1/library-55.png"
+  },
+  "sentry": {
+    "lab": "按版本归并异常",
+    "motion": "异常脉冲",
+    "htmlHash": "7bb448be63b2262d0eccd6b52ae8076e080289d3a5fef1bd9f71ffc228f35300",
+    "coverHash": "3e437e9b4f373f279a6a53d622ec5113a170b88ebd99bf3199be62de1b4a4075",
+    "home": "a7daec0cfc19/rollout-20.png",
+    "example": "a7daec0cfc19/rollout-21.png",
+    "package": "a7daec0cfc19/rollout-22.png",
+    "library": "a234d2b2f8e1/library-56.png"
+  },
+  "shopify": {
+    "lab": "创建商品变体",
+    "motion": "吊牌摇摆",
+    "htmlHash": "7fca84a565a954b2072025f8f0776ff3b03dbdb63d8f558cdee41531c352aaa8",
+    "coverHash": "f88bde385291d4a4d53e1f4f80f4b6f066ad98630dfc8b4171d48311180fda8c",
+    "home": "a7daec0cfc19/rollout-23.png",
+    "example": "a7daec0cfc19/rollout-24.png",
+    "package": "a7daec0cfc19/rollout-25.png",
+    "library": "a234d2b2f8e1/library-57.png"
+  },
+  "slack": {
+    "lab": "在线程中回复消息",
+    "motion": "线程展开",
+    "htmlHash": "e2490750f42f2eff75be3ec23efcdcc8daebdfcf4a4f484ff610ba9c56d7381a",
+    "coverHash": "d993a7a15d7211268fbd131e8ec7212981aaeb70f35057d6fa0664a0ae75c1c1",
+    "home": "a7daec0cfc19/rollout-26.png",
+    "example": "a7daec0cfc19/rollout-27.png",
+    "package": "a7daec0cfc19/rollout-28.png",
+    "library": "a234d2b2f8e1/library-58.png"
+  },
+  "spacex": {
+    "lab": "回看任务时间线",
+    "motion": "升空轨迹",
+    "htmlHash": "572020856451357c28e26f84c90261d1e1a91e9937ae84a4ec2b1371efa4723c",
+    "coverHash": "eb7f16b73e20654ae738200200b6557e683eb999c8d12cd1d87243ede2570c39",
+    "home": "a7daec0cfc19/rollout-29.png",
+    "example": "a7daec0cfc19/rollout-30.png",
+    "package": "a7daec0cfc19/rollout-31.png",
+    "library": "a234d2b2f8e1/library-59.png"
+  },
+  "stripe": {
+    "lab": "试算结账页总额",
+    "motion": "光谱斜切",
+    "htmlHash": "d888b9a06350badfc086775454b7313978c62f52e55afe3be6244781d3ca5b0f",
+    "coverHash": "f5cb4a83379236221846e91a31f63bf6005bdab1963dd4b4d3d9b769a2f33c37",
+    "home": "a7daec0cfc19/rollout-32.png",
+    "example": "a7daec0cfc19/rollout-33.png",
+    "package": "a7daec0cfc19/rollout-34.png",
+    "library": "a234d2b2f8e1/library-60.png"
+  },
+  "supabase": {
+    "lab": "查看数据表记录",
+    "motion": "数据行写入",
+    "htmlHash": "f07b066d23dce076a8d74f5bea4f41802ba37dbff4490122bfbf7f04c0a5e571",
+    "coverHash": "dd099fbb8c31615c6379b45cf0572dfaacbbd8efc86b197292f6854cbc9e26ba",
+    "home": "a7daec0cfc19/rollout-35.png",
+    "example": "a7daec0cfc19/rollout-36.png",
+    "package": "a7daec0cfc19/rollout-37.png",
+    "library": "a234d2b2f8e1/library-61.png"
+  },
+  "superhuman": {
+    "lab": "将邮件稍后提醒",
+    "motion": "稍后提醒",
+    "htmlHash": "9879c198f3f4efdb7deebac0597d5a561e0ab3a963d124c8f559d7b3672e413a",
+    "coverHash": "27f3d9c5733beb257400ad61f24585b8d9271e71afed6970def113b405f950c2",
+    "home": "f8031ac2d16e/rollout-02.png",
+    "example": "f8031ac2d16e/rollout-03.png",
+    "package": "f8031ac2d16e/rollout-04.png",
+    "library": "a234d2b2f8e1/library-62.png"
+  },
+  "together.ai": {
+    "lab": "比较推理吞吐",
+    "motion": "并行汇流",
+    "htmlHash": "80111e9d9f6b859789db964ccd80ad31653344e581c88b1fcf0ecdef14535b04",
+    "coverHash": "2619c2c0f27f66502ec327b205e1bdbc3076ae41aa0e35a409d2c918fb26de67",
+    "home": "f8031ac2d16e/rollout-05.png",
+    "example": "f8031ac2d16e/rollout-06.png",
+    "package": "f8031ac2d16e/rollout-07.png",
+    "library": "a234d2b2f8e1/library-63.png"
+  },
+  "uber": {
+    "lab": "选择路线与车型",
+    "motion": "折线路径",
+    "htmlHash": "34de64ff9b2d4fc90fcef8b1bb8525532f93e7615a1fe33915f711d5e7adbb76",
+    "coverHash": "8f0d8cc4e0ce133cbc2341991038bc280640ef23d520b7a3dfb9264379390965",
+    "home": "f8031ac2d16e/rollout-08.png",
+    "example": "f8031ac2d16e/rollout-09.png",
+    "package": "f8031ac2d16e/rollout-10.png",
+    "library": "a234d2b2f8e1/library-64.png"
+  },
+  "vercel": {
+    "lab": "部署并检查构建结果",
+    "motion": "棱镜分光",
+    "htmlHash": "ecdbd3814a519ace4a67845d623d829864ecfd863e5250f5692b7962a8ccec02",
+    "coverHash": "deba090e42538dcfe448e5a5c1be353b7cfd6615146cf6af7ad09c6a5f736169",
+    "home": "f8031ac2d16e/rollout-11.png",
+    "example": "f8031ac2d16e/rollout-12.png",
+    "package": "f8031ac2d16e/rollout-13.png",
+    "library": "a234d2b2f8e1/library-65.png"
+  },
+  "vodafone": {
+    "lab": "比较通信套餐",
+    "motion": "信号扩散",
+    "htmlHash": "3f102bfdac82f0dbbd11203f86eb83f5dfcf4f9b0c6b3829b2b5eab61f549c5f",
+    "coverHash": "7c84c6591a8c8396c1b14a8c666e7db52939c0daccaf568bc78af43d5ce7ac6d",
+    "home": "f8031ac2d16e/rollout-14.png",
+    "example": "f8031ac2d16e/rollout-15.png",
+    "package": "f8031ac2d16e/rollout-16.png",
+    "library": "a234d2b2f8e1/library-66.png"
+  },
+  "voltagent": {
+    "lab": "编排助手任务链",
+    "motion": "节点调度",
+    "htmlHash": "9874b6042ebced2da49349382dda4e05b4a9b169601f6f187a2ad31923ef1518",
+    "coverHash": "5bbdd6bd415a0657c49b44ccc0d82f404ef4f9bb8e5d93d1943bf58cf0989fb0",
+    "home": "f8031ac2d16e/rollout-17.png",
+    "example": "f8031ac2d16e/rollout-18.png",
+    "package": "f8031ac2d16e/rollout-19.png",
+    "library": "a234d2b2f8e1/library-67.png"
+  },
+  "warp": {
+    "lab": "整理终端指令块",
+    "motion": "终端块上推",
+    "htmlHash": "bd00dde47d20aaef36acf5d3b0c4c304a79026dd43b9734c789407f237e185a7",
+    "coverHash": "20626abd6be06fe2775aea5ab5c66b61de16f5d9962e6fe77d31871fe2bbf91f",
+    "home": "f8031ac2d16e/rollout-20.png",
+    "example": "f8031ac2d16e/rollout-21.png",
+    "package": "f8031ac2d16e/rollout-22.png",
+    "library": "a234d2b2f8e1/library-68.png"
+  },
+  "webflow": {
+    "lab": "调节网页响应式栅格",
+    "motion": "断点重排",
+    "htmlHash": "c09cf2c2fe6d81a86daf01bf2b572d108f1456382882102d0cf60ac8e39afea2",
+    "coverHash": "d6b0520f132e8977ce4cd8c480e65f456fa335f41e6bbc48535aa7116f2eed88",
+    "home": "f8031ac2d16e/rollout-23.png",
+    "example": "f8031ac2d16e/rollout-24.png",
+    "package": "f8031ac2d16e/rollout-25.png",
+    "library": "a234d2b2f8e1/library-69.png"
+  },
+  "wired": {
+    "lab": "设置深度报道阅读版",
+    "motion": "字模反转",
+    "htmlHash": "60956127023756ae5f95f98f75f8c81b35289a17ffa54b02f4916a2a035d6ae4",
+    "coverHash": "7d454369a2bf5734f58977276392ef4fd7dccbbd3d4ea10c997ec7900b8b0b28",
+    "home": "f8031ac2d16e/rollout-26.png",
+    "example": "f8031ac2d16e/rollout-27.png",
+    "package": "f8031ac2d16e/rollout-28.png",
+    "library": "a234d2b2f8e1/library-70.png"
+  },
+  "wise": {
+    "lab": "比较两种换算方向",
+    "motion": "双向汇兑",
+    "htmlHash": "66f8b21bb5669fdb0c17d96495a9262b5a0d5e2315c4ae2dd5487e1b1de16598",
+    "coverHash": "383a2d3cd64591da2f07a72dd5c498d8028860ea72b8a5556cbcf42cf0215197",
+    "home": "f8031ac2d16e/rollout-29.png",
+    "example": "f8031ac2d16e/rollout-30.png",
+    "package": "f8031ac2d16e/rollout-31.png",
+    "library": "a234d2b2f8e1/library-71.png"
+  },
+  "x.ai": {
+    "lab": "查找研究条目",
+    "motion": "黑洞折射",
+    "htmlHash": "48606119fc4e0cbd3dc7d74c6e8d6220e5dceb2653d71e1ed80958b2298a7bbf",
+    "coverHash": "eca6e873c8041fc7a3e9a06a5ac702a782fbc70ada98b92fcb013b08f5778d69",
+    "home": "f8031ac2d16e/rollout-32.png",
+    "example": "f8031ac2d16e/rollout-33.png",
+    "package": "f8031ac2d16e/rollout-34.png",
+    "library": "a234d2b2f8e1/library-72.png"
+  },
+  "zapier": {
+    "lab": "连接触发条件与动作",
+    "motion": "触发连锁",
+    "htmlHash": "0a16fcf9e1d2f2f839602c5a75a1ddcfe8ad49a8a462f815b091e126396131b6",
+    "coverHash": "c666704583c7bf943a7f4d8633414cf943369fd0438c59f1770929867789d5ee",
+    "home": "f8031ac2d16e/rollout-35.png",
+    "example": "f8031ac2d16e/rollout-36.png",
+    "package": "f8031ac2d16e/rollout-37.png",
+    "library": "a234d2b2f8e1/library-73.png"
+  },
+  "kraken": {
+    "lab": "观察价格波动",
+    "motion": "买卖盘深度",
+    "htmlHash": "813c51b1001e35e16fa391a4a9b53c3da627724eb7b4dc652b39615fd9e7d352",
+    "coverHash": "274e5f06feda8bbc01feac041fdf9bc791a252974ffe3332d2125c12001f9a06",
+    "home": "4208581f5894/rollout-02.png",
+    "example": "4208581f5894/rollout-03.png",
+    "package": "4208581f5894/rollout-04.png",
+    "library": "a234d2b2f8e1/library-74.png"
+  },
+  "lamborghini": {
+    "lab": "选择内饰材质",
+    "motion": "六角缝线",
+    "htmlHash": "1a199be2187dad726ed279aa2c243d815b54d4da4ca61013f34186d6fb87a9fc",
+    "coverHash": "b83d4e50688f7079f155781fb47c36504fe13ff1d416ec55c38eabda40a3c11b",
+    "home": "4208581f5894/rollout-05.png",
+    "example": "4208581f5894/rollout-06.png",
+    "package": "4208581f5894/rollout-07.png",
+    "library": "a234d2b2f8e1/library-75.png"
+  },
+  "lovable": {
+    "lab": "生成页面骨架",
+    "motion": "页面从心展开",
+    "htmlHash": "14038c1fcf49313b14beceae79fddc198e7e1f27cfe655f5735f71850d27552c",
+    "coverHash": "8d371172966228b5a62d98c780de1636edf9ab45af1851749c786d959ad7da6d",
+    "home": "4208581f5894/rollout-08.png",
+    "example": "4208581f5894/rollout-09.png",
+    "package": "4208581f5894/rollout-10.png",
+    "library": "a234d2b2f8e1/library-76.png"
+  },
+  "mastercard": {
+    "lab": "设置支付验证",
+    "motion": "双环授权",
+    "htmlHash": "133820c338e9ad10da1a3a74851b8db38d09c0540106e48f72b61142af3da9cc",
+    "coverHash": "ee34eed7bb74d4e1c6865fe6a13ead945557d7db538d6a7ae61abd31e1893c50",
+    "home": "4208581f5894/rollout-11.png",
+    "example": "4208581f5894/rollout-12.png",
+    "package": "4208581f5894/rollout-13.png",
+    "library": "a234d2b2f8e1/library-77.png"
+  },
+  "runwayml": {
+    "lab": "裁剪镜头并设定时长",
+    "motion": "剪辑游标",
+    "htmlHash": "8531be796b74db1922cff19fe5451ad453806b590b9ed2f79be7df726dce1da9",
+    "coverHash": "236cfaec63c13bbc558370439a088bf3eaa849ee627fdde67b8bd4f70e3c85f5",
+    "home": "4208581f5894/rollout-14.png",
+    "example": "4208581f5894/rollout-15.png",
+    "package": "4208581f5894/rollout-16.png",
+    "library": "a234d2b2f8e1/library-78.png"
+  },
+  "sanity": {
+    "lab": "预览文章发布版本",
+    "motion": "文章校样",
+    "htmlHash": "22fdf202fd1d61cd7df12d9a6f9812984a15352f822a4d0f5618151bbc2ce436",
+    "coverHash": "c1363006fdb894a0275cf75217cfa499ee916f717fbf9e980a2b9ff97b96e409",
+    "home": "4208581f5894/rollout-17.png",
+    "example": "4208581f5894/rollout-18.png",
+    "package": "4208581f5894/rollout-19.png",
+    "library": "a234d2b2f8e1/library-79.png"
+  },
+  "spotify": {
+    "lab": "试听并调整播放队列",
+    "motion": "黑胶旋转",
+    "htmlHash": "5d4797339f5080500440615caff553c2e3b5ab3ecc7f54782441db71abb2e383",
+    "coverHash": "92ba3e49da7d40e46c3affc0c4f7e69773b95df8fec108ea056c0de7477bef04",
+    "home": "4208581f5894/rollout-20.png",
+    "example": "4208581f5894/rollout-21.png",
+    "package": "4208581f5894/rollout-22.png",
+    "library": "a234d2b2f8e1/library-80.png"
+  },
+  "starbucks": {
+    "lab": "定制饮品",
+    "motion": "热气上升",
+    "htmlHash": "ef9b426ae69bdd105b5e66dfe0368f5a85fd4184ac11f82a9214eb6d46b5afb4",
+    "coverHash": "bb280e742ed796e5f0fade704f0364122d2ad289474c1ed731cf4267e7bf2b3b",
+    "home": "4208581f5894/rollout-23.png",
+    "example": "4208581f5894/rollout-24.png",
+    "package": "4208581f5894/rollout-25.png",
+    "library": "a234d2b2f8e1/library-81.png"
+  },
+  "tesla": {
+    "lab": "车款与选装报价",
+    "motion": "车灯掠光",
+    "htmlHash": "d613122027ddac9857af315926a013645aa63a0017400718220033dfaec1dd3f",
+    "coverHash": "0cacfc16810c36b9d1d5e5e3c8e7c7a4178ef83a898bfb14cf3a89af73412632",
+    "home": "4208581f5894/rollout-26.png",
+    "example": "4208581f5894/rollout-27.png",
+    "package": "4208581f5894/rollout-28.png",
+    "library": "a234d2b2f8e1/library-82.png"
+  },
+  "theverge": {
+    "lab": "重排科技专题",
+    "motion": "标题错位",
+    "htmlHash": "69fe33e44ad9ef31dcc8c1081fa5a6b6aef3dedb4c133818654df41ef3247815",
+    "coverHash": "478986b4bf5ae09ddbd46ebc8851c668f055cb45521098696f64ac2d039b5a73",
+    "home": "4208581f5894/rollout-29.png",
+    "example": "4208581f5894/rollout-30.png",
+    "package": "4208581f5894/rollout-31.png",
+    "library": "a234d2b2f8e1/library-83.png"
+  }
+}

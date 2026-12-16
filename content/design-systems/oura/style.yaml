@@ -1,0 +1,18 @@
+status: draft
+brand: Oura
+styleName: 暖纸衬线健康杂志
+summary: 衬线大标题落在米色纸面上，让健康设备介绍带有杂志节奏。适合健康生活，不适合高频交易。
+aliases:
+- 暖纸底与衬线标题
+- Wellness serif
+tags:
+- 暖色
+- 衬线
+- 摄影
+- 健康生活
+overview: Wellness serif · Oura
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖纸底与衬线标题」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #f7f1e8、primary #2a72de、ink #1c1b1a'

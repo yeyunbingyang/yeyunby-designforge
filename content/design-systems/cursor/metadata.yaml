@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: cursor
+type: design-system
+brand: Cursor
+status: review
+style:
+  name: 暖灰橙点代码展台
+  nameEn: Warm code showcase
+  summary: 暖灰底柔化代码区和正文的边界，少量橙色引导下载。适合编辑器介绍，不适合缤纷活动页。
+  overview: Warm code showcase · Cursor
+  aliases:
+  - 暖白橙色开发者风
+  - Warm code showcase
+  tags:
+  - 暖色
+  - 橙色
+  - 开发者
+  - 编辑器介绍
+  suitableFor:
+  - 编辑器介绍
+  unsuitableFor:
+  - 缤纷活动页
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 暖灰色代码面板用橙色标记变更。原文与提议保持逐行对齐，接受前能先看影响。
+source:
+  url: https://getdesign.md/cursor/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/cursor
+  originalHash: 1a91c81636c7f5d22fe1cbf74f41c1741009688948fe30d00352b4b1d491f686
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 94e0951adc58ebbfeca05874c59faab7918d27d5ffc5b3a7b9b3e6ad88ba9276
+  specificationHash: 1a91c81636c7f5d22fe1cbf74f41c1741009688948fe30d00352b4b1d491f686
+  translationHash: 631c6b0ee4907325f7aeb8c2187ee52f1c847e29c7a963a0ffd63fab1d26f728
+  coverSourceHash: 94e0951adc58ebbfeca05874c59faab7918d27d5ffc5b3a7b9b3e6ad88ba9276
+cover:
+  source: index.html
+  hash: cd1db1de45419512014e3c40825d76d3ffc6eea389cf03388846b6dd3fd48c32
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:00+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: cursor
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/cursor/specification/DESIGN.md: 1a91c81636c7f5d22fe1cbf74f41c1741009688948fe30d00352b4b1d491f686
+      content/design-systems/cursor/localized/preview.html: e8459c540463be5568140aa2969f60fba1b97657cbf2ba33eefd2f023af0055a
+      content/design-systems/cursor/localized/DESIGN.zh.md: 0485e2de3e4705885179e1b6aecbfdb3b24fa392264229686478fe126ba0ff58
+      content/design-systems/cursor/style.yaml: 0aeaa447abe2afd08731d88437d85136e8067154095bddba6c28d0dd9f6fe32f
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/cursor
+  batch: 2
+experience:
+  id: cursor-lab
+  title: 预览并应用代码差异
+  type: local-teaching
+  parameter: 缩进
+  action: 应用修改
+  engine: DesignForgeDemo
+  motion: 补丁选择

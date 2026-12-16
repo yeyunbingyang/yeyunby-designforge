@@ -1,0 +1,18 @@
+status: draft
+brand: Webflow
+styleName: 黑白骨架多色分区
+summary: 黑白基础排版统一页面节奏，不同色区区分建站流程。适合建站平台，不适合单色公文。
+aliases:
+- 黑白基础与多色分区
+- Multicolor web builder
+tags:
+- 黑白
+- 多彩
+- SaaS
+- 建站平台
+overview: Multicolor web builder · Webflow
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑白基础与多色分区」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #080808、ink #080808'

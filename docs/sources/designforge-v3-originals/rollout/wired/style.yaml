@@ -1,0 +1,18 @@
+status: draft
+brand: WIRED
+styleName: 报刊分栏墨蓝链接
+summary: 报刊式栏线整理密集标题，墨蓝链接为继续阅读提供线索。适合深度报道，不适合单品展示。
+aliases:
+- 报刊栏式与墨蓝链接
+- Newspaper columns
+tags:
+- 明亮
+- 网格
+- 阅读
+- 深度报道
+overview: Newspaper columns · WIRED
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「报刊栏式与墨蓝链接」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #000000、ink #000000'

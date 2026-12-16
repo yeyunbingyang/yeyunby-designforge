@@ -1,0 +1,19 @@
+status: draft
+brand: Clay
+styleName: 奶油底黏土插画风
+summary: 彩色立体插画给抽象数据流程提供具象记忆点，奶油底缓和色差。适合工具导览，不适合高频交易。
+aliases:
+- 彩色黏土插画
+- Clay illustration
+tags:
+- 暖色
+- 多彩
+- 插画
+- SaaS
+- 工具导览
+overview: Clay illustration · Clay
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「彩色黏土插画」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #fffaf0、primary #0a0a0a、ink #0a0a0a'

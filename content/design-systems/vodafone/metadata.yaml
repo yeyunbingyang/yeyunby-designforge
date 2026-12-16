@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: vodafone
+type: design-system
+brand: Vodafone
+status: review
+style:
+  name: 高饱和红重字标题
+  nameEn: Bold red
+  summary: 大号粗标题和鲜红色建立强烈信息主次，套餐入口醒目。适合通信套餐，不适合低干扰写作。
+  overview: Bold red · Vodafone
+  aliases:
+  - 品牌红与重字标题
+  - Bold red
+  tags:
+  - 明亮
+  - 红色
+  - 粗体
+  - 通信套餐
+  suitableFor:
+  - 通信套餐
+  unsuitableFor:
+  - 低干扰写作
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 高饱和红色和重字标题快速建立层次。套餐用白色面板呈现，费用和用量并排。
+source:
+  url: https://getdesign.md/vodafone/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/vodafone
+  originalHash: 0f5a1811b2fdbeae8920f88365b719460995d4264151417a643055ecb5ef7b41
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 3f102bfdac82f0dbbd11203f86eb83f5dfcf4f9b0c6b3829b2b5eab61f549c5f
+  specificationHash: 0f5a1811b2fdbeae8920f88365b719460995d4264151417a643055ecb5ef7b41
+  translationHash: 9b98eab31aba24b26dd3502653bc184ef1815346c4982e50ff778619be1f0240
+  coverSourceHash: 3f102bfdac82f0dbbd11203f86eb83f5dfcf4f9b0c6b3829b2b5eab61f549c5f
+cover:
+  source: index.html
+  hash: 7c84c6591a8c8396c1b14a8c666e7db52939c0daccaf568bc78af43d5ce7ac6d
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:18+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: vodafone
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/vodafone/specification/DESIGN.md: 0f5a1811b2fdbeae8920f88365b719460995d4264151417a643055ecb5ef7b41
+      content/design-systems/vodafone/localized/preview.html: a8c049136a434132d0e16c37f4d55123613920d10c08b84cf901c1c368bad285
+      content/design-systems/vodafone/localized/DESIGN.zh.md: 71a6d2814cfa56a3974032f8a5ab279c2ca54f7f7c8d736f3a660b180c75a39a
+      content/design-systems/vodafone/style.yaml: 9e328a34a27d95a96664a0fff4913329d4958c8577139c4361721772f83b3325
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/vodafone
+  batch: 6
+experience:
+  id: vodafone-lab
+  title: 比较通信套餐
+  type: local-teaching
+  parameter: 共享设备
+  action: 比较月费
+  engine: DesignForgeDemo
+  motion: 信号扩散

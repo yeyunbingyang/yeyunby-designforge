@@ -1,0 +1,24 @@
+asset: framer
+mode: compare
+status: draft
+inputs:
+  content/design-systems/framer/specification/DESIGN.md: fa54398f20e9f79fd75c227ef9f1a8759223b63ed113eeb3c3fb2f80ccaae0e8
+  content/design-systems/framer/localized/preview.html: 4312b7395c64c605438e8959929e387ab236516b68c6302a9ec36fdf16601bbf
+  content/design-systems/framer/localized/DESIGN.zh.md: 8d1eb9acf81617525968af04d1aeb267b2dcf7d556e87b69ce3c6ee8fd0f587f
+  content/design-systems/framer/style.yaml: d74bd588bf990f715092600cff218469d95efa365b6233ce0400dabe2e5bafa2
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

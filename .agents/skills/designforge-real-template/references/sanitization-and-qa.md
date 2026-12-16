@@ -19,16 +19,17 @@
 每次生成或修改模板后，先执行审计脚本：
 
 ```powershell
-python .agents/skills/designforge-real-template/scripts/sanitize_audit.py ^
-  content/page-patterns/real-projects/<template>.html ^
+python .agents/skills/designforge-real-template/scripts/sanitize_audit.py `
+  content/page-patterns/real-projects/<template>.html `
   --blocklist-file <本地脱敏词表.txt>
 ```
 
 审计通过标准：
-- `external_urls`: 0 处真实外部资源加载；
+- `external_resources`: 0 处真实外部资源加载；
 - `private_paths`: 0 处 UNC 或真实本机用户路径；
 - `blocklist_hits`: 0 处敏感词命中；
-- `required_hooks`: 检出 `id="real-project-base-styles"`、`id="designforge-style-transfer-slot"` 与课件引擎挂载点。
+- `missing_hooks` 为空：检出 `id="real-project-base-styles"`、`id="designforge-style-transfer-slot"` 与交互演示控制台。实际挂载要在浏览器确认。
+- `secrets` 为空。脚本只覆盖已知模式，不能证明不存在其他敏感信息。
 
 ## 3. 浏览器实测 10 项验收清单
 
@@ -42,8 +43,8 @@ python .agents/skills/designforge-real-template/scripts/sanitize_audit.py ^
 6. **悬浮胶囊不遮挡主操作**：右下角胶囊清晰可读，点击可向上展开本页全部剧本，不破坏原页面布局。
 7. **三种播放模式有效**：`本页连播`、`单剧本循环`、`跨页巡演` 均可正确流转。
 8. **人工操作立即让位**：用户点击页面任意元素或按键时，虚拟鼠标立刻隐藏并暂停演示；静置 7 秒后自动恢复。
-9. **热更新生效**：修改保存 HTML 后，已打开的预览页在 1 秒内自动刷新且不保留旧缓存。
-10. **目录登记一致**：`content/catalog/page-patterns.json` 与 `content/page-patterns/real-projects/index.html` 已同步登记该模板。
+9. 按需检查 **热更新生效**：修改保存 HTML 后，已打开的预览页在 1 秒内自动刷新且不保留旧缓存。
+10. 经授权收录后检查 **目录登记一致**：`content/catalog/page-patterns.json` 与 `content/page-patterns/real-projects/index.html` 已同步登记该模板。
 
 ## 4. 常见避坑记录
 

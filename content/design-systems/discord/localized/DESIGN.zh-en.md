@@ -628,8 +628,6 @@ Media is presented at soft-cornered rectangles (`{rounded.lg}`–`{rounded.xl}`)
 
 ## 设计词元原值
 
-分析 Discord设计语言——一种响亮,游戏的内在系统,它建立在布卢尔普点燃的深印页面底色上,电动绿色,充满活力的红金色梯度。 ABC Ginto Nord 显示类型在全头大喊大叫, 宽宏大量圆形媒体, 梯度特性面板, 和全血的模糊波段; 情绪是街机- 激流的, 从来没有公司。
-
 ```yaml
 ---
 version: alpha

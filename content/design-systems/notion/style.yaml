@@ -1,0 +1,19 @@
+status: draft
+brand: Notion
+styleName: 白纸彩色贴纸风
+summary: 纸白底上点缀小幅彩色图形，让工作区不同能力容易辨认。适合知识工作台，不适合工控监测。
+aliases:
+- 纸白与多彩贴纸
+- Paper stickers
+tags:
+- 明亮
+- 多彩
+- 插画
+- SaaS
+- 知识工作台
+overview: Paper stickers · Notion
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「纸白与多彩贴纸」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #5645d4、ink #1a1a1a'

@@ -1,0 +1,24 @@
+asset: jobright
+mode: compare
+status: draft
+inputs:
+  content/design-systems/jobright/specification/DESIGN.md: e5b5881d6ee72250ed13790b1043295884a848022ac411b78a79abe87ca40051
+  content/design-systems/jobright/localized/preview.html: 351d7929ded44099ea292e82b553eefc145d3681716e70c589c4c447c43cfde5
+  content/design-systems/jobright/localized/DESIGN.zh.md: 6dbb57257bae5cfd0f629eaf47a597fe985796649854fdb26105cd34ab3dd6d8
+  content/design-systems/jobright/style.yaml: 32697c78dac0c3ecb7f7cbeafbfe346c0da0b068382efab36a1aec9393d0b2f6
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

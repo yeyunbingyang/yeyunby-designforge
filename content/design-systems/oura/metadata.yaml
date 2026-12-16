@@ -1,0 +1,130 @@
+schemaVersion: 3
+id: oura
+type: design-system
+brand: Oura
+status: review
+style:
+  name: 暖纸衬线健康杂志
+  nameEn: Wellness serif
+  summary: 衬线大标题落在米色纸面上，让健康设备介绍带有杂志节奏。适合健康生活，不适合高频交易。
+  overview: Wellness serif · Oura
+  aliases:
+  - 暖纸底与衬线标题
+  - Wellness serif
+  tags:
+  - 暖色
+  - 衬线
+  - 摄影
+  - 健康生活
+  suitableFor:
+  - 健康生活
+  unsuitableFor:
+  - 高频交易
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 暖纸色配合衬线标题，指环轮廓与圆形进度相互呼应。解释性文字保持克制。
+source:
+  url: https://getdesign.md/oura/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/oura
+  originalHash: 55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12
+  photograph:
+    title: OURA Ring - 1.jpg
+    url: https://commons.wikimedia.org/wiki/File:OURA_Ring_-_1.jpg
+    author: Kyu3a
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/OURA_Ring_-_1.jpg/1280px-OURA_Ring_-_1.jpg
+    sha256: 3ab09527a25495d1b3e101722443d29368cc95f43f9a607fbbc1b6426af7d00a
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: b2c7ef8ea48d8aa307409df47336bd4784877f1e8f0593356fd89558e62b7b12
+  specificationHash: 55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12
+  translationHash: 9bfa388d3b3784a90b523a7a401443e5405b1d2b91a8abc39772b55b823200cb
+  coverSourceHash: b2c7ef8ea48d8aa307409df47336bd4784877f1e8f0593356fd89558e62b7b12
+cover:
+  source: index.html
+  hash: d653469e9c81ee8446ced99fb3523e150e8275ae478a3e181592f4a117920d98
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:22+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: oura
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/oura/specification/DESIGN.md: 55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12
+      content/design-systems/oura/localized/preview.html: 6c76c8efae96a9f58318e39863e59e33d819deb1dbf3cc7f9a7098c9d60f6e70
+      content/design-systems/oura/localized/DESIGN.zh.md: 4684ad51871c68fd84b50e0d7902e31ce388adb74f6bc0861ad5be68f3f0e421
+      content/design-systems/oura/style.yaml: 6187a2178ff17da6299b6144e51e40d2f40b861336023990744014dae05a528e
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/oura
+  batch: 4
+experience:
+  id: oura-lab
+  title: 查看一周活动环
+  type: local-teaching
+  parameter: 查看天数
+  action: 对照周均
+  engine: DesignForgeDemo
+  motion: 睡眠环呼吸

@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "apple",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "3557249da1dfed62898fef8847e4f8a970d7c44bde95930b7a23b64170fb7608",
+        "DESIGN.zh.md": "7b7aa43297f2d10dcb06a048ed3aa4f938091ab28a8ebc214376f427c563c35d",
+        "index.html": "bc293a08ddd7f8a51680fa4c47b5973335679045b2f5f3147d9c6822ee7c4135",
+        "cover.webp": "7a198e2d3e58460aec6795f32adffe641029d291e527fb5e267cf6383bf53a30",
+        "metadata.yaml": "b4f3020131ca66791d6debf90443c38faed245e78387af4ad00d623e1a3eb01c"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 219 个字段，例如 colors.body, colors.body-muted, colors.body-on-dark",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 222 项，差异 0 项",
+        "content\\design-systems\\apple\\DESIGN.md SHA256=3557249da1dfed62898fef8847e4f8a970d7c44bde95930b7a23b64170fb7608",
+        "content\\design-systems\\apple\\index.html SHA256=bc293a08ddd7f8a51680fa4c47b5973335679045b2f5f3147d9c6822ee7c4135",
+        "content\\design-systems\\apple\\DESIGN.zh.md SHA256=7b7aa43297f2d10dcb06a048ed3aa4f938091ab28a8ebc214376f427c563c35d",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 52 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "506a1a56400dc5daf8ee83efb250c337a65939809c5b3d9a79f276d24e996775",
+        "workflow.yaml": "ec38eccc70b1e6665410526c823ea97a888181960bf432ec9f7cb68d97c769f0",
+        "specification/DESIGN.md": "3557249da1dfed62898fef8847e4f8a970d7c44bde95930b7a23b64170fb7608",
+        "localized/DESIGN.zh-en.md": "9f505f8b0df4f6f66e38b4ae88620202c76a085f84b4de96bcaceb94da3ccbb5",
+        "localized/DESIGN.zh.md": "51129867bc1aeeea2ba3ae6dc8b8949eebc431bff85eb56fd0b6a36be17397ee",
+        "localized/directory-hero.webp": "3fe372843b40c5638b6fe0ff2b6ccd53f255fd878738726aec053b97c84289cb",
+        "localized/preview-dark.html": "b5de5a8461d3ba72a4c1f9309a0c7dff25fdd52982e8616f3a6b6d64ea630a3c",
+        "localized/preview.html": "e30584fae47c95234115b4bcffd0b26ef7892529c1b230d712adfa3f1a150fad"
+      },
+      "missing": [],
+      "id": "apple",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

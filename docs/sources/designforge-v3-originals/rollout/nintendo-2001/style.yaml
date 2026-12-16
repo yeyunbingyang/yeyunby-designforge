@@ -1,0 +1,18 @@
+status: draft
+brand: Nintendo (2001)
+styleName: 千禧蓝紫金属面板
+summary: 蓝紫金属表面模拟设备外壳，鲜红标识唤起早期主机网页的质感。适合怀旧游戏，不适合现代极简文档。
+aliases:
+- 千禧年金属主机风
+- Y2K metallic
+tags:
+- 复古
+- 紫色
+- 金属
+- 怀旧游戏
+overview: Y2K metallic · Nintendo (2001)
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「千禧年金属主机风」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #7a8aba、primary #e60012、ink #21242e'

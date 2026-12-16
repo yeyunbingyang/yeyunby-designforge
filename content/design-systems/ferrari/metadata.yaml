@@ -1,0 +1,130 @@
+schemaVersion: 3
+id: ferrari
+type: design-system
+brand: Ferrari
+status: review
+style:
+  name: 赛车红电影式暗场
+  nameEn: Cinematic racing
+  summary: 高反差暗场照片保留车身高光，赛车红把动作和品牌联系起来。适合跑车发布，不适合文档检索。
+  overview: Cinematic racing · Ferrari
+  aliases:
+  - 高反差摄影与赛车红
+  - Cinematic racing
+  tags:
+  - 深色
+  - 红色
+  - 摄影
+  - 跑车发布
+  suitableFor:
+  - 跑车发布
+  unsuitableFor:
+  - 文档检索
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 暗色大幅照片与赛车红短线并置。斜向构图强调速度，计时数字保持稳定宽度。
+source:
+  url: https://getdesign.md/ferrari/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/ferrari
+  originalHash: 05678e98b32ff14b2ba6b50c70a9c3c9ec11d4b1f63de165dfe5a7feed204403
+  photograph:
+    title: Ferrari 458 Fort Worth June 2016 56 (Ferrari) (cropped-2).jpg
+    url: https://commons.wikimedia.org/wiki/File:Ferrari_458_Fort_Worth_June_2016_56_%28Ferrari%29_%28cropped-2%29.jpg
+    author: Michael Barera
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Ferrari_458_Fort_Worth_June_2016_56_%28Ferrari%29_%28cropped-2%29.jpg/1280px-Ferrari_458_Fort_Worth_June_2016_56_%28Ferrari%29_%28cropped-2%29.jpg
+    sha256: 4c7d7a9e5dcc4a255d324b3c2257f781e4218a80021d0d3b277181963eb5d079
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 93fec6523af02f67278d2455fb399fa279b6f65cee3624536675fb5ab5ad8bc2
+  specificationHash: 05678e98b32ff14b2ba6b50c70a9c3c9ec11d4b1f63de165dfe5a7feed204403
+  translationHash: b180132d7267a83e2a7199e8196b2dfb64666627a82f5d9aa355c9f7d4cf6cd8
+  coverSourceHash: 93fec6523af02f67278d2455fb399fa279b6f65cee3624536675fb5ab5ad8bc2
+cover:
+  source: index.html
+  hash: 77fa6a3d7880d832e8e183bf4a9526fa4782d00a731babb6fb70078e249e393f
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:06+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: ferrari
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/ferrari/specification/DESIGN.md: 05678e98b32ff14b2ba6b50c70a9c3c9ec11d4b1f63de165dfe5a7feed204403
+      content/design-systems/ferrari/localized/preview.html: 7b4fafbf83b6e0184c18adba9ece2c9be9ca357bdef82da8dd826e050510550b
+      content/design-systems/ferrari/localized/DESIGN.zh.md: 1719f50f1dccedfa96befbc2a84593ca8536bbaa0261ed46eda8e1c040ec1abd
+      content/design-systems/ferrari/style.yaml: 14fe5e9f3f3c0dab2734fef4db447630b2e108b7be0ce912f49b4251379a0d4d
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/ferrari
+  batch: 2
+experience:
+  id: ferrari-lab
+  title: 赛道分段计时
+  type: local-teaching
+  parameter: 分段秒数
+  action: 记录圈速
+  engine: DesignForgeDemo
+  motion: 赛段计时

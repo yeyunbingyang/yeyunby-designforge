@@ -1,0 +1,18 @@
+status: draft
+brand: Uber
+styleName: 黑白通栏出行图文
+summary: 大幅出行照片配简洁黑白标题，让乘车或注册动作容易发现。适合出行平台，不适合多色数据分析。
+aliases:
+- 黑白图文与通栏摄影
+- Monochrome mobility
+tags:
+- 黑白
+- 摄影
+- 极简
+- 出行平台
+overview: Monochrome mobility · Uber
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑白图文与通栏摄影」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #000000、ink #000000'

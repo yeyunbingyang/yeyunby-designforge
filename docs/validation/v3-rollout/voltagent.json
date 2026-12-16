@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "voltagent",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "59f2785632f26fbd0ab1cbaf3f84adb99e94b0c94c66d355b072fdaa1499d99e",
+        "DESIGN.zh.md": "b1f409f1a786047b5b6427487db596793710f505ed3de62d39d419f10d380095",
+        "index.html": "b6d334e7ea59844652b0b87f8abdae1b9793c8aaea63bbd9b6f97d7275d43e0d",
+        "cover.webp": "6e27a581f32dff6db6fa5332075fb330604edb5724abfabb0f96d289860cfdd4",
+        "metadata.yaml": "2f03a5dfed0e45a9ec665068d2248fa04827120daa8eb5dc8d91dc0379f4c515"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 219 个字段，例如 colors.body, colors.canvas, colors.canvas-soft",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 222 项，差异 0 项",
+        "content\\design-systems\\voltagent\\DESIGN.md SHA256=59f2785632f26fbd0ab1cbaf3f84adb99e94b0c94c66d355b072fdaa1499d99e",
+        "content\\design-systems\\voltagent\\index.html SHA256=b6d334e7ea59844652b0b87f8abdae1b9793c8aaea63bbd9b6f97d7275d43e0d",
+        "content\\design-systems\\voltagent\\DESIGN.zh.md SHA256=b1f409f1a786047b5b6427487db596793710f505ed3de62d39d419f10d380095",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 46 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "101a77a4b105fcc4a91dc857c507b31a0231b6792f7c7787c9ba9fe847ef12d2",
+        "workflow.yaml": "1d7bd20b018aef9b85dedb91d6607296c8bb428c46a173735ea990803e50801d",
+        "specification/DESIGN.md": "59f2785632f26fbd0ab1cbaf3f84adb99e94b0c94c66d355b072fdaa1499d99e",
+        "localized/DESIGN.zh-en.md": "b50a09db839332eb8bd341b73282d54aa94f8d1dcea7df4f95bd29d3038bac99",
+        "localized/DESIGN.zh.md": "b1f409f1a786047b5b6427487db596793710f505ed3de62d39d419f10d380095",
+        "localized/directory-hero.webp": "b7456987d7cc00363dec5e13218d6f1397bd958198c3d15fc6ae67f15064f283",
+        "localized/preview-dark.html": "513a8edb0434363ccfc5f1c0e7ff1d1abf5530013135b36fc57b7134d2bbd2a8",
+        "localized/preview.html": "9e0078610526d2dbb31ea60528aa8b15fa303940f326fef9b81f7d9effb81401"
+      },
+      "missing": [],
+      "id": "voltagent",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

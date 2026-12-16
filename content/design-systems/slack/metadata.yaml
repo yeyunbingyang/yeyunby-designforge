@@ -1,0 +1,122 @@
+schemaVersion: 3
+id: slack
+type: design-system
+brand: Slack
+status: review
+style:
+  name: 茄紫暖彩协作风
+  nameEn: Aubergine collaboration
+  summary: 茄紫锚定主要入口，暖浅色渐变把协作场景串联起来。适合团队沟通，不适合单色终端。
+  overview: Aubergine collaboration · Slack
+  aliases:
+  - 茄紫与暖浅色渐变
+  - Aubergine collaboration
+  tags:
+  - 紫色
+  - 暖色
+  - 渐变
+  - SaaS
+  - 团队沟通
+  suitableFor:
+  - 团队沟通
+  unsuitableFor:
+  - 单色终端
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 茄紫色侧栏与浅色消息面板划分空间，线程回复缩进以维持上下文。
+source:
+  url: https://getdesign.md/slack/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/slack
+  originalHash: ba4b0ec9b2816043ce840b76d3cdd61967bbc6561101cc901bf67def3d4b9e2f
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: e2490750f42f2eff75be3ec23efcdcc8daebdfcf4a4f484ff610ba9c56d7381a
+  specificationHash: ba4b0ec9b2816043ce840b76d3cdd61967bbc6561101cc901bf67def3d4b9e2f
+  translationHash: 690c12d0befca9079c75ea68872437674a0aba5f571f57652807b5fd5ee7ab5c
+  coverSourceHash: e2490750f42f2eff75be3ec23efcdcc8daebdfcf4a4f484ff610ba9c56d7381a
+cover:
+  source: index.html
+  hash: d993a7a15d7211268fbd131e8ec7212981aaeb70f35057d6fa0664a0ae75c1c1
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:21+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: slack
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/slack/specification/DESIGN.md: ba4b0ec9b2816043ce840b76d3cdd61967bbc6561101cc901bf67def3d4b9e2f
+      content/design-systems/slack/localized/preview.html: 2e6d5cfec22f1f6bfb972d112354b6a3a1c9cfe128f473b5eb7ac0e7abb7a7af
+      content/design-systems/slack/localized/DESIGN.zh.md: 7b37005dbc63215863f6aa21b4995991247da64f3d79a61c868d355294b33c6d
+      content/design-systems/slack/style.yaml: 588af2782fd096f235da1d1228fffdc6ff39fb986fbc0cb804697bae4c4660c6
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/slack
+  batch: 5
+experience:
+  id: slack-lab
+  title: 在线程中回复消息
+  type: local-teaching
+  parameter: 保留回复
+  action: 回复线程
+  engine: DesignForgeDemo
+  motion: 线程展开

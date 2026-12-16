@@ -1,0 +1,18 @@
+status: draft
+brand: NerdWallet
+styleName: 云杉绿金融对照版
+summary: 云杉绿统一对照项目的视觉重点，白底使数字与说明便于横向比较。适合理财比较，不适合音乐播放器。
+aliases:
+- 云杉绿与金融对照
+- Spruce comparison
+tags:
+- 明亮
+- 绿色
+- 金融
+- 理财比较
+overview: Spruce comparison · NerdWallet
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「云杉绿与金融对照」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #008254、ink #000000'

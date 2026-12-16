@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:">
+<title>DesignForge · 设计系统图鉴</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Segoe UI","Microsoft YaHei",sans-serif;--bg:#fff;--ink:#222;--a:#ff385c;--mut:#676767;--line:#e5e5e5;--soft:#f7f7f7;--r:18px;--hot:#be153e;--top:76px}
+
+
+.wrap{width:min(1260px,90%);margin:auto}header{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+.bar,.row,nav,.between,.logo{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.bar,.between{justify-content:space-between}.bar{min-height:76px}.logo{font-size:20px;letter-spacing:-.8px;font-weight:750;gap:9px}.logo svg{width:30px;height:30px}
+button,input,select,textarea{font:inherit;color:inherit}button,select,summary{cursor:pointer}button,select{border:1px solid var(--line);background:var(--bg);padding:9px 16px;border-radius:calc(var(--r)*.65);font-size:14px;font-weight:600}button:hover,select:hover{background:var(--soft);border-color:var(--mut)}button:active{transform:scale(.98)}:focus-visible{outline:3px solid #3088ec;outline-offset:3px}button:disabled{cursor:default;opacity:.6}
+nav{gap:clamp(6px,2vw,34px)}nav button,.plain{border:0;background:transparent;padding:8px 2px;color:var(--mut);border-radius:0}nav button{height:76px;position:relative}nav button.on{color:var(--ink)}nav .on:after{content:"";position:absolute;bottom:0;left:0;right:0;height:3px;background:var(--a)}nav button:hover,.plain:hover{background:transparent;color:var(--hot)}
+.dark,.cta{background:var(--ink);color:var(--bg);border-color:transparent;display:inline-flex;align-items:center;justify-content:center;gap:9px}.dark:hover,.cta:hover{background:var(--ink);opacity:.87}.cta{background:var(--a);color:white;padding:13px 23px;font-size:16px}.cta:hover{background:var(--a)}
+svg{display:block}.icon{width:18px;height:18px;flex:none}.tag,small,.note,footer{color:var(--mut);font-size:13px}.tag{font:600 12px/1.6 Consolas,monospace;letter-spacing:1.5px;text-transform:uppercase}.hot{color:var(--hot)}
+h1,h2,h3,p{margin:0 0 16px}h1,h2,h3{line-height:1.27;letter-spacing:-.035em}h1{font-size:clamp(32px,4vw,52px)}h2{font-size:28px}h3{font-size:19px}p{overflow-wrap:anywhere}
+.hero{display:grid;grid-template-columns:44% 56%;align-items:center;padding:clamp(36px,5vw,76px) 0;gap:0}.intro{padding-right:9%}.intro select{margin-left:8px;border-radius:30px;padding:5px 12px}.intro h1{font:720 clamp(68px,7.9vw,118px)/1.04 Arial,sans-serif;letter-spacing:-.061em;margin:24px 0 18px}.intro h2{font-size:clamp(21px,2vw,29px)}.intro p{font-size:16px;color:var(--mut);max-width:405px;margin-bottom:32px;line-height:1.9}
+.poster{position:relative;overflow:hidden;border-radius:calc(var(--r)*1.55);isolation:isolate}.poster>svg{width:100%}.cap{position:absolute;bottom:6%;left:5%;color:white;text-shadow:0 1px 8px #0007}.cap strong{font-size:21px;display:block}.cap span{font:12px Consolas;letter-spacing:2px}.poster button{position:absolute;top:5%;right:4%;width:44px;height:44px;background:white;color:#222;border:none;border-radius:50%;padding:10px;box-shadow:0 4px 10px #0002}
+.specs,.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.tile,.panel,details,dialog{border:1px solid var(--line);border-radius:var(--r);padding:22px;background:var(--bg);color:var(--ink)}.tile{text-align:left;font-weight:400;overflow:hidden}.tile b{font-size:18px}.tile:hover{transform:translateY(-3px)}.swatch{height:74px;display:flex;overflow:hidden;border-radius:calc(var(--r)*.6);margin:0 0 18px;align-items:stretch}.swatch i{flex:1}.swatch.text{font:bold 52px/74px Arial;letter-spacing:-3px;gap:16px;align-items:baseline}.stage{background:var(--soft);border-radius:var(--r);padding:28px;margin:18px 0;overflow:hidden}.center{display:grid;place-items:center}
+footer{border-top:1px solid var(--line);margin-top:52px;padding:24px 0 40px}.reader{display:grid;grid-template-columns:220px minmax(0,1fr);gap:6%;align-items:start}.side{position:sticky;top:calc(var(--top) + 22px);max-height:calc(100vh - var(--top) - 32px);overflow:auto;padding:6px}.side button{display:flex;gap:12px;width:100%;text-align:left;border:0;padding:10px;color:var(--mut);font-weight:500}.side button.on{background:var(--soft);color:var(--hot);font-weight:700}.side .tag{margin:12px 8px}.num{font:12px/22px Consolas}.jump{display:none}.reader article{min-width:0;padding-top:40px;max-width:930px}
+section,.md h2{scroll-margin-top:calc(var(--top) + 18px)}section{padding:34px 0;border-top:1px solid var(--line)}.md{font-size:16px;line-height:1.85;overflow-wrap:anywhere}.md h2{margin:44px 0 18px;border-top:1px solid var(--line);padding-top:32px}.md h3{margin:30px 0 12px}.md li{margin-bottom:8px}.md ul{padding-left:24px}.md blockquote{border-left:3px solid var(--a);padding-left:20px;margin:20px 0}.table{overflow:auto}table{border-collapse:collapse;font-size:14px;min-width:570px}td,th{border:1px solid var(--line);padding:10px;text-align:left}th,code,pre{background:var(--soft)}code,pre{font:13px/1.65 Consolas,monospace;overflow-wrap:anywhere;white-space:pre-wrap}code{padding:2px 4px}pre{padding:14px;max-height:420px;overflow:auto}
+.term{background:transparent;border:0;border-bottom:1px dashed currentColor;color:var(--hot);font:inherit;font-weight:600;padding:0;border-radius:0}.palette{display:grid;grid-template-columns:repeat(auto-fit,minmax(154px,1fr));gap:12px}.color{text-align:left;padding:12px;font-size:13px;overflow-wrap:anywhere}.color i{display:block;border:1px solid #8883;border-radius:calc(var(--r)*.45);height:72px;margin-bottom:10px}.color small{display:block}
+details{padding:14px 18px;margin:16px 0}summary{font-weight:600}details[open] summary{margin-bottom:12px}.line{padding:16px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.barline{height:14px;background:var(--a)}.sample{padding:20px;min-width:0;text-align:center}.sample b{display:block}.box{height:80px;margin-bottom:10px;display:grid;place-items:center;background:var(--a);color:white}.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}input[type=range]{accent-color:var(--a);width:min(300px,100%)}output{font:600 14px Consolas}
+dialog{max-width:min(450px,92vw);box-shadow:0 18px 80px #0002}dialog::backdrop{background:#1116}dialog h2{margin:12px 0}.toast{position:fixed;z-index:12;bottom:24px;left:50%;transform:translateX(-50%);border-radius:40px;background:var(--ink);color:var(--bg);padding:12px 24px;box-shadow:0 6px 20px #0002;width:max-content;max-width:95vw}.toast:empty{display:none}
+.case{max-width:990px;margin:52px auto}
+@media(max-width:1000px){.bar{gap:2px;padding-top:12px}.bar nav{order:3;justify-content:center;width:100%;gap:6vw}.bar nav button{height:50px}.hero{grid-template-columns:1fr 1fr}.reader{grid-template-columns:175px minmax(0,1fr);gap:4%}.specs{gap:9px}.tile{padding:15px}.intro h1{font-size:60px}.intro p{font-size:14px}.row{gap:8px}}
+@media(max-width:743px){.hero,.reader{display:block}.intro{padding:0 0 28px}.intro p{margin-bottom:18px}.intro h1{margin:14px 0}.specs{grid-template-columns:1fr}.side{display:none}.jump{display:block;position:sticky;top:var(--top);z-index:3;background:var(--bg);padding:8px 0}.jump select{width:100%}section,.md h2{scroll-margin-top:calc(var(--top) + 65px)}.reader article{padding-top:14px}.bar nav{gap:0;justify-content:space-between}.bar nav button{font-size:clamp(11px,3.25vw,14px)}.logo{font-size:17px}.dark{font-size:12px;padding:8px 10px}.grid,.palette{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.stage,.panel,.sample{padding:14px}.pair{gap:8px}.case{margin:30px auto}.compact{display:block}.search{border-radius:20px;padding:14px;display:grid;grid-template-columns:1fr}.search label{border:0}.search select{padding:6px}.search.fold{display:none}.orb{width:100%;border-radius:30px}.cap strong{font-size:17px}.md{font-size:15px}.tag{font-size:11px}.case h1{font-size:30px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+main:focus{outline:none}.reader section:focus,.md h2:focus{outline:none}.reader section:focus-visible h2,.md h2:focus-visible{box-shadow:inset 3px 0 var(--a);padding-left:12px}
+.md h2{position:relative}.md h2:before{content:"";display:block;width:36px;height:4px;background:var(--a);margin-bottom:16px}
+
+
+.reader article{padding-bottom:16vh}
+@media(max-width:570px){.pair{grid-template-columns:1fr}.sample{padding:8px}.reader article{padding-bottom:24vh}.demoBtn{white-space:nowrap}.case h1{font-size:26px}}
+.modes{margin-bottom:16px}.modes button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.parallel{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:24px}.original{color:var(--ink);font-size:16px;min-width:0}.parallel .cn{border-left:1px solid var(--line);padding-left:20px;color:var(--mut)}.translation{background:var(--soft);border:0}.cn p{margin:10px 0}.cn{min-width:0}.cn>p{font-size:15px}.md summary{font-size:14px}.md details{padding:11px 14px}.reader:has(.parallel) article{max-width:none}.md .term{font-weight:inherit}
+@media(max-width:1080px){.parallel{display:block}.parallel .cn{padding:16px 0;border:0;border-top:1px solid var(--line)}}@media(max-width:500px){.modes button{font-size:13px;padding:8px 10px}}
+.intro h1{font:800 clamp(40px,4.4vw,68px)/1.18 "Microsoft YaHei",sans-serif;letter-spacing:-.045em;max-width:8em;text-wrap:balance}.intro h2{font-family:Arial,sans-serif;font-size:24px;letter-spacing:-.02em}.intro p{margin-bottom:12px}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.tags span{font-size:13px;background:var(--soft);border-radius:8px;padding:5px 10px}.findStyle{color:var(--hot)}.styleTitle button{font-size:20px;line-height:1.3}.styleTitle p{font-size:14px;color:var(--mut);margin-bottom:28px}.binding{padding:14px 19px;border-left:3px solid var(--a);background:var(--soft);margin:12px 0 20px;font-size:14px;overflow-wrap:anywhere}.binding .note{margin:6px 0}.binding p{font-size:13px;margin-bottom:4px}.binding .plain{padding:3px;color:var(--hot);font-size:13px}.binding .between{margin-bottom:6px}.hit{display:block;width:100%;text-align:left;margin:10px 0}.hit small{display:block;font-weight:400;margin-top:4px}#queryStyle,#draft{border:1px solid var(--mut);background:var(--bg);width:100%;padding:10px;border-radius:10px}.alignbar{font-size:14px}.intro select{margin:0}.intro .row:first-child{gap:10px}
+@media(max-width:760px){.intro h1{font-size:36px;max-width:none}.binding{padding:12px}.intro .row:first-child{gap:6px}.intro select{max-width:115px}.intro .tag{letter-spacing:0}}
+.table-scroll{max-width:100%;overflow:auto;margin:16px 0}.md [data-chapter]{scroll-margin-top:calc(var(--top) + 16px)}#tasks label{margin:10px 0;cursor:pointer}#tasks label:has(:checked){text-decoration:line-through;color:var(--mut)}.case output{display:block;margin:18px 0}.case .row button[aria-pressed=true]{background:var(--a);color:white} .parallel .cn{margin-top:22px} .parallel>*, .original, .cn{min-width:0;overflow-wrap:anywhere}details pre{overflow:auto}body{@@THEME@@}
+.cta,.demoBtn,.case [aria-pressed=true]{color:var(--on);background:var(--a)}
+.demoBtn{padding:12px 24px;border:none}
+.line,.stage,.binding,.sample,.case,.intro,.panel{overflow-wrap:anywhere;min-width:0}
+.binding button{white-space:normal}.line{padding:18px 0;border-bottom:1px solid var(--line)}
+.barline{height:12px;background:var(--a);flex:none}.box{background:var(--a);height:84px;margin-bottom:8px}
+#columns{display:grid;gap:8px}.palette button{min-width:0}
+#card svg,.poster svg{width:100%;height:auto}.poster{border:1px solid var(--line)}
+.demoGrid{display:grid;grid-template-columns:1.25fr 1fr;gap:22px;margin:24px 0}
+.case [aria-pressed=true]{color:var(--on)!important}.case label{display:block;margin:20px 0}
+.case output{font-weight:bold;font-size:19px}.case input{accent-color:var(--hot)}
+@media(max-width:750px){.demoGrid{display:block}.demoGrid .poster{margin-bottom:14px}.stage{padding:16px}.palette{grid-template-columns:repeat(2,minmax(0,1fr))}.case{margin:24px 0}}
+</style>
+<header><div class="wrap bar"><div class="logo"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="var(--a)" d="M2 2H20Q30 2 30 12T20 22H13V30H2V19H12V13H2Z"/><circle cx="19" cy="12" r="4" fill="var(--bg)"/></svg>DesignForge</div><nav aria-label="页面"></nav><button class="dark" id="copy"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V4Q15 2 13 2H5Q2 2 2 5V13Q2 16 5 16"/></svg>复制 DESIGN.md</button></div></header>
+<main class="wrap" tabindex="-1"></main><div class="toast" role="status"></div><dialog></dialog>
+<script type="application/json" id="df-source">@@SOURCE@@</script>
+<script>
+const d=JSON.parse(document.getElementById("df-source").textContent)
+const $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],main=$('main'),modal=$('dialog'),pages=['首页','HTML 参数化说明','HTML 化 MD','相关实例'],cats=['设计理念','配色','字体','布局','间距','圆角','阴影','组件','动效','3D 特效'];
+
+
+let page=0,timer,heads=[];
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
+function toast(s){$('.toast').textContent=s;clearTimeout(timer);timer=setTimeout(()=>$('.toast').textContent='',2400)}
+function popup(content){modal.innerHTML='<div class="between"><b class="tag">DesignForge</b><button onclick="modal.close()">关闭 ×</button></div>'+content;modal.showModal()}
+async function copyText(s,msg){if(!s)return toast('缺少可复制的原文');try{await navigator.clipboard.writeText(s);toast(msg)}catch{popup('<h2>请手动复制</h2><p>浏览器未允许剪贴板写入。按 Ctrl+C 或长按所选文字复制。</p><textarea readonly aria-label="待复制内容" style="width:100%" rows="8"></textarea>');$('textarea').value=s;$('textarea').select()}}
+$('#copy').onclick=()=>copyText(d.text,'已复制 '+d.label+' 完整 DESIGN.md')
+
+
+function profile(){return d.profile}
+
+function searchStyles(){
+ popup('<h2>风格关键词</h2><input id="queryStyle" type="search" placeholder="查找当前风格或别名" aria-label="风格名、特征词或品牌" oninput="findStyle(this.value)"><div id="hits"></div>')
+ findStyle('');$('#queryStyle').focus()
+}
+function findStyle(q){
+ const keys=q.trim().toLowerCase().split(/\s+/)
+ $('#hits').innerHTML=[d].map((x,i)=>{
+ const p=profile(x);if(!p)return ''
+ const words=[x.label,x.slug,p.styleName,...p.aliases,...p.tags,p.summary].join(' ').toLowerCase()
+ return keys.every(k=>words.includes(k))?`<button class="hit" onclick="modal.close();go(0)"><b>${p.styleName}</b>　${x.label}<small>${p.summary}</small></button>`:''
+ }).join('')||'<p role="status">未找到匹配风格。可缩短关键词，或试试“卡片”。</p>'
+}
+function styleTitle(){let s=profile();return `<div class="styleTitle"><button class="plain" onclick="searchStyles()">${s.styleName}　⌕</button><p>${s.summary}</p></div>`}
+const links=d.chapterMap
+const fields=['description','colors','typography','Layout','spacing','rounded','Elevation','components']
+const edits={}
+function rule(k){return d.rules[k]}
+
+
+
+
+
+
+
+
+
+
+
+
+function draftKey(k){return d.slug+'-'+k}
+function edited(k){return edits[draftKey(k)]||rule(k)[0]}
+function editDescription(k){
+ popup(`<h2>修订说明 · ${cats[k]}</h2><p>${esc(rule(k)[1])}</p><label>英文草稿<textarea id="draft" rows="6">${esc(edited(k))}</textarea></label><p class="note">只更新两页共用的草稿说明。数值和原文不自动改写，关闭网页前请导出并人工核对。</p><div class="row"><button class="dark" id="saveDraft">应用到两页</button><button onclick="$('#draft').value=rule(${k})[0]">恢复建议</button></div>`)
+ $('#saveDraft').onclick=()=>{let value=$('#draft').value.trim().replace(/\s+/g,' ');if(!value)return $('#draft').focus();if(value===rule(k)[0])delete edits[draftKey(k)];else edits[draftKey(k)]=value;modal.close();all('[data-rule="'+k+'"]').forEach(el=>el.textContent=value);all('[data-flag="'+k+'"]').forEach(el=>el.textContent=edits[draftKey(k)]?'已修订，需复核中英文及参数':'建议稿');toast('已更新本次预览中的说明草稿')}
+}
+function bindRule(k,md=false){
+ if(k>=8)return '<p class="note">教学演示 · 缺少对应的品牌规范，不写入 DESIGN.md 草稿。</p>'
+ let item=links[k],title=chapterBlocks(d.html)[item].title
+ return `<div class="binding"><div class="between"><b>${cats[k]} · ${fields[k]}</b><button class="plain" onclick="go(${md?1:2},${md?k:item})">${md?'看参数样张':'查原文 · '+esc(title)} ↗</button></div><div lang="en" data-rule="${k}">${esc(edited(k))}</div><div class="note">${esc(rule(k)[1])}</div><div class="row"><small data-flag="${k}">${edits[draftKey(k)]?'已修订，需复核中英文及参数':'建议稿'}</small><button class="plain" onclick="editDescription(${k})">修订说明</button></div></div>`
+}
+function draftBar(){return `<details class="alignbar"><summary>参数与描述核对 · 导出草稿</summary><p>本地样本的 8 类参数和描述可双向查阅。教学动效与 3D 不写入规范。</p><p class="note">导出保留项目正文，并把英文建议插入对应章节作为评审注记。手工修订仅在本次页面内保留，需自行复核后定稿。顶部复制仍取原文。</p><button class="dark" onclick="downloadDraft()">下载 DESIGN.draft.md</button></details>`}
+function draftText(){
+ let src=d.text.replace(/\r\n/g,'\n'),idx=-1
+
+ return src.replace(/^## (.+)$/gm,line=>{
+ idx++;let rows=links.flatMap((j,k)=>idx===j?['> **'+fields[k]+'** — '+edited(k).replace(/[<>]/g,t=>t==='<'?'&lt;':'&gt;')]:[])
+ if(!rows.length)return line
+ return line+'\n\n> **DesignForge · Review draft**\n'+rows.join('\n>\n')
+ })
+}
+function downloadDraft(){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([draftText()],{type:'text/markdown;charset=utf-8'}));a.download=d.slug+'.DESIGN.draft.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)}
+
+
+function chooser(){return '<button class="plain findStyle" onclick="searchStyles()">风格关键词 ⌕</button>'}
+function go(n,i){observer?.disconnect();anim?.cancel();anim=null;$('.toast').textContent='';page=n;if(parent!==window)parent.postMessage({type:"designforge:page",index:n},"*");heads=[];document.title=(profile()?.styleName||'缺稿')+' · '+d.label+' · '+pages[n]+' | DesignForge';$('nav').innerHTML=pages.map((x,j)=>'<button '+(n===j?'class="on" aria-current="page"':'')+' onclick="go('+j+')">'+x+'</button>').join('');$('#copy').disabled=!d.text;$('#copy').title=d.text?d.slug+'/DESIGN.md':'缺少原文';$('#copy').lastChild.textContent=d.text?'复制 DESIGN.md':'缺少 DESIGN.md';main.innerHTML=[home,params,reader,examples][n]()+'<footer class="between"><span>DesignForge　/　'+d.label+'　·　项目规范预览，非官方指南</span><span>来源　GetDesign　·　'+d.slug+(d.text?' / DESIGN.md':' / 项目原文待补')+'</span></footer>';if(n===1&&d.text)initParams();if(n===2&&d.text)annotate();if((n===1||n===2)&&d.text)setup();main.focus({preventScroll:true});window.scrollTo(0,0);measure();if(i!=null)jump(i)}
+function measure(){document.body.style.setProperty('--top',$('header').offsetHeight+'px')}
+new ResizeObserver(measure).observe($('header'))
+
+
+let artId=0
+function art(){let id=++artId;return d.poster.replace(/(id="|url\(#)(fill|orb)/g,'$1$2-'+id)}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+function home(){return `<div class="hero"><div class="intro"><div class="row"><span class="tag">设计系统图鉴　/　${d.issue}</span>${chooser()}</div><h1>${profile().styleName}</h1><h2>${d.label} <small>· 风格归纳</small></h2><p>${profile().summary}</p><div class="tags">${profile().tags.slice(0,3).map(t=>'<span>'+t+'</span>').join('')}</div><div class="row"><button class="cta" onclick="go(1)">探索设计参数　→</button><button class="plain" onclick="go(2)">阅读规范 ↗</button></div></div>
+<div><div class="poster">${art()}</div><small>${d.scene[1]} · 配色与构图示意</small></div></div>
+<div class="between" style="margin-bottom:18px"><h2 style="margin:0;font-size:23px">设计速览</h2><button class="plain" onclick="go(3)">查看相关实例　↗</button></div>
+<div class="specs">${[`<div class="swatch">${d.swatches.map(k=>'<i style="background:'+k+'"></i>').join('')}</div>`,`<div class="swatch text" style="font-family:${esc(Object.values(d.typography)[0].fontFamily)},Arial,sans-serif">Aa <span style="font-size:34px;font-weight:500">Bb</span><span style="font-size:23px;font-weight:400">Cc</span></div>`,`<div class="swatch row" style="justify-content:center;background:var(--soft)"><span style="display:flex;align-items:center;gap:40px;padding:7px 9px 7px 22px;background:var(--bg);border:1px solid var(--line);border-radius:var(--r)">${d.scene[1]}<b style="border-radius:50%;background:var(--a);color:var(--on);width:34px;height:34px;display:grid;place-items:center">↗</b></span></div>`].map((x,i)=>`<button class="tile" onclick="go(1,${[1,2,7][i]})">${x}<div class="between"><b>${['品牌配色','字体层级','组件状态'][i]}</b><span>↗</span></div><small>${[Object.keys(d.colors).length+' 个颜色参数',Object.keys(d.typography).length+' 种文字样式','体验样张与反馈'][i]}</small></button>`).join('')}</div>`}
+
+
+const terms=[
+['Design Token','设计变量','给反复使用的值起名字。例如 primary 是主色，修改它可以让引用它的按钮一起变色。',1],
+['Line height','行高','一行文字占用的高度。相对行高 1.5 表示字号 16px 时，每行高 24px。',2],
+['Breakpoint','响应式断点','拖动模拟宽度，卡片从一列变成多列的位置就是断点。',3],
+['Padding','内边距','文字离按钮内侧边缘有多远。外框不动，增加内边距会挤占内容空间。',4],
+['Pill','胶囊形','长条的两端像两个半圆拼在一起。半径足够大时，浏览器会自动限制它，使圆角相接。',5],
+['Elevation','视觉层级','通过阴影、描边或亮度让卡片看起来比底面更靠近你。',6],
+['Hover','悬停','鼠标移入控件，还没有点击时的状态。触屏上应同时提供点击或聚焦反馈。',7],
+['Easing','缓动','同样走一段距离，可以匀速，也可以先快后慢。切换曲线再播放试试。',8],
+['Perspective','透视','近处显大，远处显小。旋转卡片，观察两侧边缘的高度变化。',9],
+['Letter spacing','字距','相邻字符之间额外加上或减去的距离，负值会让字靠得更紧。',2],
+['Font weight','字重','笔画的粗细。通常 700 比 400 更粗，实际效果取决于字体文件。',2],
+['Filter','条件筛选','通过选择条件缩小结果集。没有符合条件的内容时，保留选择，允许只撤销导致空结果的一项。',7]]
+function term(k,label){return `<button class="term" onclick="explain(${k})">${label||terms[k][1]}<sup aria-hidden="true"> ⓘ</sup></button>`}
+function explain(k){let [en,zh,desc,j]=terms[k];popup(`<h2>${zh}</h2><p class="hot">${en}</p><p>${desc}</p><p class="note">${k===11?'描述性名称':'通用术语'} · 补充讲解，不写入规范</p><button class="dark" onclick="modal.close();go(1,${j})">查看${cats[j]}样张 →</button>`)}
+function shell(content){return `<div class="reader"><aside class="side" aria-label="内容目录"></aside><div class="jump"><select aria-label="章节跳转" onchange="jump(+this.value)"></select></div><article><div class="between" style="margin-bottom:20px"><span class="tag">${d.label}　/　${pages[page]}</span>${chooser()}</div>${styleTitle()}${content}</article></div>`}
+
+
+
+
+
+let mode=0
+function chapterBlocks(html){
+ let t=document.createElement('template');t.innerHTML=html;let arr=[]
+ let intro=''
+ for(let node of t.content.childNodes){if(node.nodeName==='H2')arr.push({title:node.textContent,body:''});else if(arr.length)arr.at(-1).body+=node.outerHTML??esc(node.textContent);else intro+=node.outerHTML??esc(node.textContent)}
+ arr.intro=intro
+ return arr
+}
+function setMode(next){let i=+$('.jump select').value,old=heads[i]?.getBoundingClientRect().top;mode=next;go(2);if(i>0||old<0)jump(i)}
+function reader(){
+ let en=chapterBlocks(d.html),zh=chapterBlocks(d.zh)
+ let content=en.map((x,i)=>{
+ let title=zh[i].title, source=`<div lang="en" class="original"><h2>${esc(x.title)}</h2>${x.body}</div>`
+ let cn=`<div class="cn" lang="zh-CN"><b class="hot">${esc(title)}</b>${zh[i].body}</div>`
+ return `<section id="md${i}" data-chapter="${esc(x.title)}">${links.map((j,k)=>i===j?bindRule(k,true):"").join("")}`+(mode===1?`<div class="parallel">${source}${cn}</div>`:mode===2?cn:`<details class="translation"><summary>中文对照 · ${esc(title)}</summary>${cn}</details>`+source)+"</section>"
+ }).join('')
+ return shell(`<h1>DESIGN.md</h1>${draftBar()}<div class="row modes">${['英文','中英对照','中文'].map((x,i)=>`<button aria-pressed="${i===mode}" onclick="setMode(${i})">${x}</button>`).join('')}</div><p class="note">正文以英文项目规范为准。本地初译可能保留英文或存在误译。复制包含英文原文和 YAML。</p><details><summary>查看原文与 YAML 前置字段</summary><pre id="raw">${esc(d.text)}</pre></details><details><summary>白话术语速查</summary><div class="row">${terms.map((x,k)=>term(k)).join('')}</div></details><p>${term(0)}　${term(2)}　${term(5)}</p><div class="md">${mode!==2?'<div class="original" lang="en">'+en.intro+'</div>':""}${mode!==0?zh.intro:""}${content}</div>`)
+}
+let observer,anim,paused=false,visible=false
+function stopMotion(){anim?.cancel();anim=null;$('#motionState').textContent='已停止'}
+function play(){stopMotion();paused=false;$('#pause').textContent='暂停';if(reduce.matches||!$('#motion').animate){$('#motionState').textContent='静态模式 · 已显示终态';$('#pause').disabled=true;return}
+ $('#pause').disabled=false
+ let duration=+$('#duration').value,total=duration+1100
+ anim=$('#motion').animate([{transform:'translateX(85px)',opacity:.1,easing:$('#ease').value},{transform:'none',opacity:1,offset:duration/total},{transform:'none',opacity:1}],{duration:total,iterations:Infinity});$('#motionState').textContent='自动循环中'
+}
+function pauseMotion(){if(!anim)return;paused=!paused;if(paused)anim.pause();else anim.play();$('#pause').textContent=paused?'继续':'暂停';$('#motionState').textContent=paused?'已暂停':'自动循环中'}
+function syncMotion(){if(!$('#motion'))return;if(reduce.matches){play();return}if(!visible||document.hidden){anim?.pause();return}if(!anim||$('#pause').disabled)play();else if(!paused)anim.play()}
+function watchMotion(){paused=false;visible=false;observer=new IntersectionObserver(items=>{if(items[0].target!==$('#motion'))return;visible=items[0].isIntersecting;syncMotion()},{threshold:.25});observer.observe($('#motion'));for(let el of [$('#ease'),$('#duration')])el.addEventListener('change',()=>{if(!paused)play()})}
+document.addEventListener('visibilitychange',syncMotion)
+document.addEventListener('DOMContentLoaded',()=>{reduce.onchange=()=>{if(page===1&&d.text){syncMotion();tilt()}}})
+
+
+function annotate(){
+let w=document.createTreeWalker($('.md'),NodeFilter.SHOW_TEXT),nodes=[],n,used=new Set()
+while(n=w.nextNode())if(n.parentElement.closest('[lang=en]')&&!n.parentElement.closest('h2,h3,code,pre,button'))nodes.push(n)
+for(let t of nodes){let m=t.data.match(/\b(tokens?|line.height|breakpoints?|padding|pill|elevation|hover|easing|perspective|letter.spacing|font.weight)\b/i);if(!m)continue
+let k=['tok','lin','bre','pad','pil','ele','hov','eas','per','let','fon'].indexOf(m[0].slice(0,3).toLowerCase());if(k<0||used.has(k))continue
+used.add(k);let tail=t.splitText(m.index);tail.splitText(m[0].length);let b=document.createElement('button');b.className='term';b.textContent=m[0];b.onclick=()=>explain(k);tail.replaceWith(b)}
+}
+function setup(){heads=all(page===1?'article section':'.md [data-chapter]');let labels=page===1?cats:heads.map(x=>x.dataset.chapter);$('.side').innerHTML='<div class="tag">'+(page===1?'参数目录':'原文章节')+'</div>'+labels.map((x,i)=>`<button onclick="jump(${i})"><span class="num">${String(i+1).padStart(2,'0')}</span>${esc(x)}</button>`).join('');$('.jump select').innerHTML=labels.map((x,i)=>`<option value="${i}">${i+1}　${esc(x)}</option>`).join('');track()}
+function jump(i){heads[i]?.scrollIntoView();track();if(heads[i]){heads[i].tabIndex=-1;heads[i].focus({preventScroll:true})}}
+function track(){if(!heads.length)return;let i=Math.max(0,heads.findLastIndex(el=>el.getBoundingClientRect().top<=$('header').offsetHeight+74));if(window.innerHeight+scrollY>=document.documentElement.scrollHeight-2)i=heads.length-1
+all('.side button').forEach((b,j)=>{b.classList.toggle('on',i===j);if(i===j){b.setAttribute('aria-current','location');let a=$('.side');if(b.offsetTop+b.offsetHeight>a.scrollTop+a.clientHeight||b.offsetTop<a.scrollTop)a.scrollTop=b.offsetTop-65}else b.removeAttribute('aria-current')});$('.jump select').value=i}
+window.addEventListener('scroll',track,{passive:true})
+const meanings={'primary':'主要操作','primary-active':'按下','primary-disabled':'禁用','primary-hover':'悬停','primary-focus':'聚焦','primary-error-text':'错误文字','primary-error-text-hover':'错误文字悬停',ink:'主要文字',canvas:'画布','on-primary':'主色上文字','on-dark':'深底文字',luxe:'奢华系列',plus:'精选系列',body:'正文',muted:'次要文字','muted-soft':'弱化文字',hairline:'细分隔线','hairline-soft':'浅分隔线','border-strong':'强调边框','surface-soft':'浅底','surface-card':'卡片','surface-strong':'强调底色','legal-link':'条款链接','star-rating':'星级','scrim':'遮罩','frame-ink':'画框','yellow-sticker':'贴纸','purple-stripe':'条带',link:'链接','inverse-canvas':'反色画布','inverse-surface-1':'反色表面','inverse-ink':'反色文字','brand-secure':'安全标识','semantic-success':'成功反馈','semantic-overlay':'覆盖层'}
+function params(){
+let blocks=[
+`<div class="pair"><div class="poster">${art()}</div><div class="panel"><h3>适用 · ${d.good}</h3><p>${profile().summary.split('适合')[0]}</p><h3>避免 · ${d.bad}</h3><p>反例 · 直接把同一套信息密度和视觉重点搬到${d.bad}，忽略用户在该场景的阅读顺序。</p></div></div>`,
+`<p>选择色块复制原值。${term(0)} 把同一颜色串联到多个组件。</p><div class="palette">${Object.entries(d.colors).map(([k,v])=>`<button class="color" onclick="copyText('${v}','已复制 ${v}')"><i data-token="colors.${k}" data-value="${v}" data-css-property="background-color" style="background:${v}"></i>${k}<small>${v} · ${esc(meanings[k]||d.usage[k]||'用途见配色章节')}</small></button>`).join('')}</div><div class="stage row"><button class="demoBtn" onclick="go(1,7)">查看主色应用 →</button>主要操作 · primary</div>`,
+`<p>${term(10)}　${term(1)}　${term(9)}　未嵌入商用字体，缺少字体时使用系统回退。</p><div class="stage"><label>试调字距　<input type="range" min="-3" max="10" value="0" oninput="$('#typeSample').style.letterSpacing=this.value+'px';$('#ls').value=this.value+'px'"> <output id="ls">0px</output></label><h2 id="typeSample" style="margin:20px 0 0;overflow-wrap:anywhere">Design with intent.</h2></div>${Object.entries(d.typography).map(([k,v])=>`<div class="line"><code>${k}</code><div data-token="typography.${k}.fontSize" data-value="${v.fontSize}" data-css-property="font-size" style="margin:10px 0;font-family:${esc(v.fontFamily)},sans-serif;font-size:${v.fontSize};font-weight:${v.fontWeight};line-height:${v.lineHeight};letter-spacing:${v.letterSpacing??'normal'}">${esc(d.label)} Aa</div><small>${v.fontSize} / ${v.fontWeight} / ${v.lineHeight} / ${v.letterSpacing??'normal'}　·　${esc(v.fontFamily)}</small></div>`).join('')}`,
+`<p>${term(2)}　教学网格 · 拖动视口观察列数变化。正式页面的容器和断点以原文章节为准。</p><div class="stage"><label>模拟宽度 <input type="range" min="320" max="1600" step="10" value="1280" oninput="layout(this.value)"> <output id="vp"></output></label><div id="columns" style="margin:18px auto"></div></div>`,
+`<p>从同一起点比较长度。${term(3)} 决定内容离边框有多远。</p>${Object.entries(d.spacing).map(([k,v])=>`<div class="row line"><code style="width:112px">${k}</code><span style="width:50px">${v}</span><div class="barline" data-token="spacing.${k}" data-value="${v}" data-css-property="width" style="width:${v}"></div></div>`).join('')}<div class="stage row">${Object.keys(d.spacing).filter(k=>parseFloat(d.spacing[k])<=28).slice(0,4).map(k=>`<span style="padding:${d.spacing[k]};border:1px dashed currentColor">${k}</span>`).join('')}</div>`,
+`<p>${term(4)}　请比较相同矩形上的边角。</p><div class="grid">${Object.entries(d.rounded).map(([k,v])=>`<div class="sample"><div class="box" data-token="rounded.${k}" data-value="${v}" data-css-property="border-radius" style="border-radius:${v}"></div>${k} · ${v}</div>`).join('')}</div>`,
+`<p>${term(5)}　下列为教学对照，不代表品牌规定的阴影。</p><div class="stage grid">${['none','0 3px 9px #0003','0 12px 28px #0006'].map((s,i)=>`<div class="panel" style="box-shadow:${s}">${['平面','浮起','悬浮'][i]}<br><small>${s}</small></div>`).join('')}</div>`,
+`<p>${term(6)}、聚焦、按下、禁用。试切换下列控件，教学状态不改变品牌参数。</p><div class="stage row"><button class="demoBtn" aria-pressed="false" onclick="const b=this.getAttribute('aria-pressed')==='true';this.setAttribute('aria-pressed',!b);this.textContent=b?'收藏':'已收藏 ✓'">收藏</button><button onclick="go(3)">${d.scene[1]}</button><button class="demoBtn" disabled>不可用</button></div>${Object.keys(d.components).length?Object.entries(d.components).map(([k,v])=>component(k,v)).join(''):'未提供结构化组件参数，请查阅原文组件章节。'}`,
+`<p>${term(7)}　进入视区后自动循环，离开时暂停。教学设定，未核验品牌运动曲线。</p><div class="stage"><div id="motion" class="panel" style="margin-bottom:20px;width:max-content">${d.label}　↗</div><div class="row"><select aria-label="缓动曲线" id="ease"><option value="ease-out">先快后慢</option><option value="linear">匀速</option></select><label>时长 <input type="range" min="200" max="2000" step="100" value="800" style="width:110px" oninput="$('#ms').value=this.value+'ms'" id="duration"> <output id="ms">800ms</output></label><button onclick="play()">重新播放</button><button id="pause" onclick="pauseMotion()">暂停</button></div><small id="motionState" role="status">减少动态效果时直接展示终态</small></div>`,
+`<p>${term(8)}　CSS 三维旋转教学示例，不代表品牌使用了这种技术。拖动卡片或使用滑块，水平 ±45°，垂直 ±30°。</p><div class="stage"><div class="center" style="perspective:650px;height:230px"><div id="card" style="width:min(260px,85%);touch-action:none;cursor:grab;user-select:none;border-radius:var(--r);overflow:hidden">${art()}</div></div><div class="row"><label>水平 <input id="rx" type="range" min="-45" max="45" value="0" oninput="tilt()"></label><label>垂直 <input id="ry" type="range" min="-30" max="30" value="0" oninput="tilt()"></label><output id="angles">0° / 0°</output><button onclick="$('#rx').value=$('#ry').value=0;tilt()">重置</button></div><small>无需外部模型 · 减少动态效果或不支持透视时保留静态画面</small></div><button class="dark" onclick="go(3)">体验相关实例 →</button>`]
+return shell('<h1>设计参数</h1>'+draftBar()+'<p class="note">点击带 ⓘ 的术语查看白话解释。试调只影响当前样张。</p>'+blocks.map((b,i)=>`<section><h2><span class="tag hot">${String(i+1).padStart(2,'0')}　</span>${cats[i]}</h2>${bindRule(i)}${b}</section>`).join(''))}
+function layout(w){let n=w<600?1:w<980?2:3;$('#vp').value=w+'px · '+n+' 列 · 容器 '+Math.min(w,1280)+'px';let el=$('#columns');el.style.width=Math.min(w,1280)/13+'%';el.style.gridTemplateColumns='repeat('+n+',1fr)';el.innerHTML='<div class="box" style="height:62px;border-radius:var(--r)"></div>'.repeat(n*2)}
+function component(k,v){
+ const token=x=>typeof x==='string'&&x.startsWith('{')?x.slice(1,-1).split('.').reduce((o,key)=>o?.[key],d):x
+ const css=Object.entries({background:token(v.backgroundColor),color:token(v.textColor),'border-radius':token(v.rounded),padding:token(v.padding),'font-size':token(v.typography)?.fontSize}).filter(([key,val])=>val&&CSS.supports(key,val)).map(([key,val])=>key+':'+val).join(';')
+ let sample=/button|cta/.test(k)?`<button style="${esc(css)}" onclick="toast('已体验 · '+this.textContent)">${esc(k)}</button>`:/input|search/.test(k)?`<input style="${esc(css)};width:100%" placeholder="${esc(k)}" aria-label="${esc(k)}">`:`<div style="${esc(css)}">${esc(k)} · ${esc(d.label)}</div>`
+ return `<details><summary>${esc(k)}</summary><div class="stage" style="overflow:auto">${sample}</div><pre>${esc(JSON.stringify(v,null,2))}</pre></details>`
+}
+const reduce=matchMedia('(prefers-reduced-motion:reduce)')
+function tilt(){let x=$('#rx').value,y=$('#ry').value,staticMode=reduce.matches||!CSS.supports('perspective','650px');$('#card').style.transform=staticMode?'none':`rotateY(${x}deg) rotateX(${y}deg)`;$('#angles').value=staticMode?'静态模式':x+'° / '+y+'°'}
+
+function initParams(){watchMotion();layout(1280);tilt();let c=$('#card');c.onpointerdown=e=>c.setPointerCapture(e.pointerId);c.onpointermove=e=>{if(!c.hasPointerCapture(e.pointerId))return;let r=c.parentElement.getBoundingClientRect();$('#rx').value=(e.clientX-r.x-r.width/2)/3;$('#ry').value=(r.y+r.height/2-e.clientY)/3;tilt()}}
+
+
+function examples(){
+ let [,title,...opts]=d.scene
+ return `<div class="case"><div class="between"><span class="tag">${esc(d.label)}　/　相关实例</span>${chooser()}</div><h1>${title}</h1><p>${term(11)}　切换分类，再试试只看收藏。教学数据仅在当前页面生效。</p>
+ <div class="demoGrid"><div class="poster">${art()}</div><div class="panel"><div id="choices" class="row">${opts.map((x,i)=>`<button aria-pressed="${i===0}" onclick="choose(${i})">${x}</button>`).join('')}</div>
+ <label><input id="onlySaved" type="checkbox" onchange="refresh()"> 只看收藏</label><output id="result" aria-live="polite">${opts[0]} · 3 项</output><div id="records">${records(0)}</div><button onclick="saved={};go(3)">重置</button></div></div><div class="row"><button onclick="go(1,8)">动效演示</button><button onclick="go(1,9)">3D 透视</button></div></div>`
+}
+function records(i){return [1,2,3].map(j=>`<div class="between" style="margin-bottom:14px"><b>${d.scene[i+2]}　0${j}</b><button aria-pressed="${!!saved[i+':'+j]}" onclick="toggle(${i},${j})">${saved[i+':'+j]?'取消收藏':'收藏'}</button></div>`).join('')}
+let saved={}
+function toggle(i,j){saved[i+':'+j]=!saved[i+':'+j];refresh()}
+function choose(i){all('#choices button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));refresh()}
+function refresh(){
+ let i=all('#choices button').findIndex(b=>b.getAttribute('aria-pressed')==='true')
+ $('#records').innerHTML=records(i)
+ let n=0
+ all('#records .between').forEach(r=>{let show=!$('#onlySaved').checked||r.querySelector('button').getAttribute('aria-pressed')==='true';r.style.display=show?'flex':'none';if(show)n++})
+ $('#result').textContent=d.scene[i+2]+' · '+n+' 项'
+ if(!n)$('#records').innerHTML='<p>此分类暂无收藏，取消限制后保留当前分类。</p><button id="recover" onclick="document.getElementById(&quot;onlySaved&quot;).checked=false;refresh()">显示全部</button>'
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+if(parent!==window)window.addEventListener('message',e=>{if(e.source!==parent||e.data?.type!=='designforge:open')return;const n=['home','params','md','examples'].indexOf(e.data.tab);if(n>=0)go(n)})
+go(0)
+</script></html>

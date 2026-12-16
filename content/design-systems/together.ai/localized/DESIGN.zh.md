@@ -36,13 +36,13 @@ Type is the second decisive voice. Two faces carry every page: a custom geometri
 - **细边线/ 软罐头** (`{colors.hairline}` — `#ebebeb`:该品牌的单一软表面基调——用于 data-table 头排, 切换-溢出轨迹, 以及 1 px 表格行之间的分隔符。
 - **暗色画** (`{colors.canvas-dark}` — `#010120`:品牌的暗黑首屏表面;出现在 `hero-band-dark` 和 `research-band-dark`.
 - **细边线** (`{colors.hairline}` — `#ebebeb`): 1 px 光表面的分隔器——桌排、卡片界面框架、徽章边框。
-- **黑暗的细边线** (`{colors.surface-dark-soft}` — `#26263a`): 1 px 显示分隔符和徽章背景 `{colors.canvas-dark}` 表面;由品牌的半透明-白色-暗色细边线预混合而成.
+- **黑暗的细边线** (`{colors.hairline-on-dark}` — `#26263a`): 1 px 显示分隔符和徽章背景 `{colors.canvas-dark}` 表面;由品牌的半透明-白色-暗色细边线预混合而成.
 - **表面暗软** (`{colors.surface-dark-soft}` — `#313641`:暗带卡内使用稍轻的暗填.
 
 ### 文字颜色
 - **墨水( 墨水 )** (`{colors.ink}` — `#000000`:光表面的每一个标题和身体段落.
-- **Body** (`{colors.body}` — `#999999`): Secondary text — captions, table cell secondary values, footer link text. Pre-blended from the brand's translucent-black 40 % body color.
-- **已静音** (`{colors.body}` — `#999999`:全能的,总和 mono-eyebrow 光面上的文字颜色也在这个符号上骑着——没有单独的"mute"音调,品牌保持了副文字与标题文本一致.
+- **Body** (`{colors.body}` — `#959494`): Secondary text — captions, table cell secondary values, footer link text. Pre-blended from the brand's translucent-black 40 % body color.
+- **已静音** (`{colors.body}` — `#959494`:全能的,总和 mono-eyebrow 光面上的文字颜色也在这个符号上骑着——没有单独的"mute"音调,品牌保持了副文字与标题文本一致.
 - **On Dark** (`{colors.on-dark}` — `#ffffff`): All text on `{colors.canvas-dark}` surfaces.
 
 ### 语义色
@@ -318,12 +318,10 @@ The mono-cap button label is set at 16 px; combined with `{spacing.xs}` 4 px top
 
 ## 设计词元原值
 
-启发人们理解 Together AI'设计语言——AI基础设施平台,其表面替代在近黑首屏乐队(以三色橙色-马琴塔-佩里温克勒梯度作为品牌染色体的单片)和明亮的白色研究/定价/docs乐队之间,由定制显示色素和大写单眉脸进行织合.
-
 ```yaml
 ---
 version: alpha
-name: Together AI-design-analysis
+name: Together-AI-Inspired-design-analysis
 description: An inspired interpretation of Together AI's design language — an AI infrastructure platform whose surface alternates between near-black hero bands (with a three-color orange-magenta-periwinkle gradient as the single piece of brand chrome) and bright white research / pricing / docs bands, knit together by a custom display sans and an uppercase mono eyebrow face.
 
 colors:
@@ -331,10 +329,11 @@ colors:
   on-primary: "#ffffff"
   ink: "#000000"
   body: "#959494"
-  hairline: "#959494"
+  hairline: "#ebebeb"
   canvas: "#ffffff"
   canvas-dark: "#010120"
   surface-dark-soft: "#313641"
+  hairline-on-dark: "#26263a"
   on-dark: "#ffffff"
   accent-orange: "#fc4c02"
   accent-magenta: "#ef2cc1"

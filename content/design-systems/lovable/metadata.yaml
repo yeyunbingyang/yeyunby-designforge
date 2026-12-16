@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: lovable
+type: design-system
+brand: Lovable
+status: review
+style:
+  name: 奶油纸感轻界面
+  nameEn: Cream paper
+  summary: 奶油色纸面弱化边界，使用户先注意内容和创作入口。适合创意生成，不适合监控大屏。
+  overview: Cream paper · Lovable
+  aliases:
+  - 奶油色纸感
+  - Cream paper
+  tags:
+  - 暖色
+  - 留白
+  - AI
+  - 创意生成
+  suitableFor:
+  - 创意生成
+  unsuitableFor:
+  - 监控大屏
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 把输入框放在奶油色空白区中央。轻描边收拢生成结果，控制区保留柔和圆角。
+source:
+  url: https://getdesign.md/lovable/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/lovable
+  originalHash: 7fb15e14da5086d133fd367ce75ec7353a157978c476a38d8bdf9e934297d366
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 14038c1fcf49313b14beceae79fddc198e7e1f27cfe655f5735f71850d27552c
+  specificationHash: aaa0e4512d7f95f09f5433eab6c600929612fb0a1b3c99568481661165832bfd
+  translationHash: 924977957dc8afda24448c67ad5159eb6298bfb3ca68440005aa49cd664ed368
+  coverSourceHash: 14038c1fcf49313b14beceae79fddc198e7e1f27cfe655f5735f71850d27552c
+cover:
+  source: index.html
+  hash: 8d371172966228b5a62d98c780de1636edf9ab45af1851749c786d959ad7da6d
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:30+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: lovable
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/lovable/specification/DESIGN.md: 7fb15e14da5086d133fd367ce75ec7353a157978c476a38d8bdf9e934297d366
+      content/design-systems/lovable/localized/preview.html: decc0233a8e63dad578ca320378de37b81b5f04baf80eec316c4f1256bf9f2a3
+      content/design-systems/lovable/localized/DESIGN.zh.md: e10bc74932b6c4ba3e979325cb0985059852506a3b2dbd4b357ea3729b9d6e03
+      content/design-systems/lovable/style.yaml: 031bd3c5c898985bfb8c43f0dfd254aa21d1a7bdd494df23d628f9f0a1f73971
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/lovable
+  batch: 7
+experience:
+  id: lovable-lab
+  title: 生成页面骨架
+  type: local-teaching
+  parameter: 模块间距
+  action: 生成布局
+  engine: DesignForgeDemo
+  motion: 页面从心展开

@@ -1,0 +1,24 @@
+asset: binance
+mode: compare
+status: draft
+inputs:
+  content/design-systems/binance/specification/DESIGN.md: 562884b026861862a69079e91eeafbccd5a0afa0fdf0f29a55ca2e698a32583f
+  content/design-systems/binance/localized/preview.html: 9668b6d7a85a9ea7725a735b11fe7b731fcf5c83d921b5411e30396f3d27202b
+  content/design-systems/binance/localized/DESIGN.zh.md: fc5a6598c7b8e8f9c07f3819f480361be47b554f16ce14d987a6db52a089e992
+  content/design-systems/binance/style.yaml: 0739f8867e79ca4ed95467fb23d6ca3bc6bc676da60d1261d005b8a7ad9add20
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

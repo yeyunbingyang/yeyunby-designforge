@@ -1,0 +1,24 @@
+asset: x.ai
+mode: compare
+status: draft
+inputs:
+  content/design-systems/x.ai/specification/DESIGN.md: 7c37009677828bb86685d634d1d7e3a554846c8765b3a3cfef57a483bd6d1438
+  content/design-systems/x.ai/localized/preview.html: a696b417da9b7f97573d42f0734b35a580226de32254c0e75548fbfcf8883570
+  content/design-systems/x.ai/localized/DESIGN.zh.md: bfd1d5bb301423d62b9ec57cb1c47d2f08b547b204bf43df523fdd300e525a6c
+  content/design-systems/x.ai/style.yaml: a4a273497455edaede1c19f5cef8d945be52dd829e17f05ee1ab84f88b278a10
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

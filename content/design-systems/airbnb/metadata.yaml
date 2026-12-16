@@ -1,0 +1,129 @@
+schemaVersion: 3
+id: airbnb
+type: design-system
+brand: Airbnb
+status: review
+style:
+  name: 明亮留白的圆润卡片风
+  nameEn: Bright Rounded Cards
+  summary: 白底和宽松留白让照片成为焦点，圆角卡片把房源分组。西瓜红集中在搜索、收藏和预订等关键操作上。
+  overview: A bright, photography-led layout uses generous whitespace, rounded listing cards and a single vivid accent for
+    key actions.
+  aliases:
+  - 白底圆角风
+  - 清新旅行风
+  - 轻盈卡片风
+  - Light rounded cards
+  tags:
+  - 明亮
+  - 照片主导
+  - 西瓜红
+  - 胶囊搜索
+  - 柔和阴影
+  - 旅行
+  - 预订
+  - 民宿
+  - 爱彼迎
+  suitableFor:
+  - 旅行预订
+  - 内容市场
+  unsuitableFor:
+  - 密集监控表格
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Layout
+  - source: index.html
+    observation: 独立首页与参数样张
+source:
+  url: https://getdesign.md/airbnb/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/airbnb
+  originalHash: 749fff4161b2bfb0a76c2249557392d82a958638f4f9e58a1268021323087921
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 1
+  template: 3
+relations:
+  pages: []
+  components: []
+  interactions:
+  - search-recovery
+  motions: []
+  instances:
+  - interaction-workshop
+sync:
+  status: review
+  htmlHash: 9242d49815bd15ca67cba8d5d31b94dc198779f740d89e8ad5ad4d24382a02b6
+  specificationHash: db33bcc347660884410855f4d479f9cb15eb66be53d52e5b6b130cf7a4ea3aa3
+  translationHash: 6a74e9c574bf84dcc928bfe4f3f8cb16febe7fde565f4d9bb8f043ebada3c267
+  coverSourceHash: 9242d49815bd15ca67cba8d5d31b94dc198779f740d89e8ad5ad4d24382a02b6
+cover:
+  source: index.html
+  hash: 8dd602899eb78ee7820733471662087e9c0cf755d9e8f7384860d8968ad5febe
+  dependencies: {}
+  generatedAt: '2026-12-14T07:13:33+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: compare
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - browser
+  - package
+  issues:
+  - 中文初译与再分发许可待人工核验
+  nextAction: 逐章复核翻译和版本，确认授权后再发布
+  originalRecord:
+    asset: airbnb
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/airbnb/specification/DESIGN.md: 8f83ab6a99d512ddbbfdfd33fc6c5e8257336201ebbbfab447f8d38b840d895d
+      content/design-systems/airbnb/localized/preview.html: 27187c911c25a6f943873393a0056f066d0629ef21f3d5085a0876f016204deb
+      content/design-systems/airbnb/localized/DESIGN.zh.md: d5d6bc265841022029f6adde77edaee41906b6fd752ba57ff1506d174cfa569d
+      content/design-systems/airbnb/style.yaml: 832c9184bf4ad4f746f5c9b88bab10eb9442289f588e2ba72558e44d515da08f
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 与 docs/product/design-system-style-drafts.yaml 归纳字段一致，待人工确认。
+    issues: []
+    nextAction: 核对来源许可与英文规范，复查 airbnb 的词元、中文初译及样张差异。
+  lastProcessedAt: '2026-12-14T07:14:52+08:00'
+validation:
+  status: review
+  checkedAt: '2026-12-14T07:14:52+08:00'
+  reportId: v3-pilot/airbnb
+  platformEvidence: 44e7b7ffd2c5
+  verified:
+  - 文件完整性
+  - 平台同版展示
+  - 实例交互
+  - ZIP 字节核对

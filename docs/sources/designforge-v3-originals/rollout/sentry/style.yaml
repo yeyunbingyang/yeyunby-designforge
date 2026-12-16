@@ -1,0 +1,19 @@
+status: draft
+brand: Sentry
+styleName: 深紫电绿插画风
+summary: 电绿色图形从深紫底色跳出，让故障排查工具更有辨识度。适合异常监控，不适合舒缓阅读。
+aliases:
+- 深紫背景与电光绿插画
+- Electric illustration
+tags:
+- 深色
+- 紫色
+- 插画
+- 开发者
+- 异常监控
+overview: Electric illustration · Sentry
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深紫背景与电光绿插画」
+- source: specification/DESIGN.md
+  observation: 'Overview、primary #150f23、ink #1f1633'

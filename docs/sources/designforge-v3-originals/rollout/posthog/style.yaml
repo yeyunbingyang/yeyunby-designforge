@@ -1,0 +1,18 @@
+status: draft
+brand: PostHog
+styleName: 暖底手绘技术插画
+summary: 手绘图形缓和分析工具的技术感，暖灰底让橙色提示醒目。适合分析工具，不适合正式公报。
+aliases:
+- 暖底手绘分析界面
+- Hand drawn analytics
+tags:
+- 暖色
+- 插画
+- 开发者
+- 分析工具
+overview: Hand drawn analytics · PostHog
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「暖底手绘分析界面」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #eeefe9、primary #f7a501、ink #23251d'

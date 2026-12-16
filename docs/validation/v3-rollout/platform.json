@@ -1,0 +1,2577 @@
+{
+  "database": {
+    "available": 85,
+    "matchedFiles": 425,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "regression": {
+    "catalog": "6bfa5c8af7c4",
+    "favorite": "2b5fa06a6281",
+    "detail": "9105dc521d81",
+    "demo": "aa698660ca9a",
+    "packages": "ac6094fffb4b"
+  },
+  "packages": {
+    "1win": {
+      "batch": 1,
+      "uid": "0b9bfa55-9c54-5468-9e88-096f14908d22",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "1win 两类列表检索与同版首页",
+        "1win 文档定位、对照、实例空态恢复与收藏筛选",
+        "1win 下载包逐字节一致",
+        "1win 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "1win",
+        "深灰底与荧光绿",
+        "Neon green dashboard",
+        "实时看板",
+        "深色",
+        "绿色",
+        "高密度"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-02.png",
+        "c6b554b83509/rollout-03.png",
+        "c6b554b83509/rollout-04.png",
+        "2bc7c1fd7c75/library-02.png"
+      ],
+      "htmlHash": "ab3a59e28dd2ea3c426c7439d355cf14f39af6f63dcd4a0c8589d0aac576165d",
+      "motionAndDraft": true,
+      "fields": 177,
+      "computedStyles": 31
+    },
+    "airtable": {
+      "batch": 1,
+      "uid": "4912485e-d35e-5f6d-af61-deb369340e11",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "airtable 两类列表检索与同版首页",
+        "airtable 文档定位、对照、实例空态恢复与收藏筛选",
+        "airtable 下载包逐字节一致",
+        "airtable 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Airtable",
+        "多彩模块编辑风",
+        "Modular editorial",
+        "SaaS",
+        "协作工具",
+        "多彩",
+        "明亮"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-05.png",
+        "c6b554b83509/rollout-06.png",
+        "c6b554b83509/rollout-07.png",
+        "2bc7c1fd7c75/library-03.png"
+      ],
+      "htmlHash": "b2efc22eeeb390ed9d5a62b71e837b0588f3efe2be9068ec26ddc7bed2d2e64b",
+      "motionAndDraft": true,
+      "fields": 233,
+      "computedStyles": 56
+    },
+    "aljazeera": {
+      "batch": 1,
+      "uid": "fd99a5bb-dc9e-57d3-adbe-8c80489969b0",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "aljazeera 两类列表检索与同版首页",
+        "aljazeera 文档定位、对照、实例空态恢复与收藏筛选",
+        "aljazeera 下载包逐字节一致",
+        "aljazeera 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Al Jazeera",
+        "高密度新闻版式",
+        "News grid",
+        "明亮",
+        "橙色",
+        "资讯门户",
+        "高密度"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-08.png",
+        "c6b554b83509/rollout-09.png",
+        "c6b554b83509/rollout-10.png",
+        "2bc7c1fd7c75/library-04.png"
+      ],
+      "htmlHash": "be860b4904c142c06c4e906597b4e38a5ce282c468b1952bd16b08ae232483b2",
+      "motionAndDraft": true,
+      "fields": 226,
+      "computedStyles": 45
+    },
+    "apple": {
+      "batch": 1,
+      "uid": "079dd10d-c878-5f7f-a03b-16cbb6cf13b0",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "apple 两类列表检索与同版首页",
+        "apple 文档定位、对照、实例空态恢复与收藏筛选",
+        "apple 下载包逐字节一致",
+        "apple 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Apple",
+        "留白与产品摄影",
+        "Minimal product gallery",
+        "摄影",
+        "明亮",
+        "极简",
+        "硬件展示",
+        "蓝色"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-11.png",
+        "c6b554b83509/rollout-12.png",
+        "c6b554b83509/rollout-13.png",
+        "2bc7c1fd7c75/library-05.png"
+      ],
+      "htmlHash": "e03dc191f3e95f3782fcdc4769b55326d1e013e2fde136fd91e67fa838bb5e1b",
+      "motionAndDraft": true,
+      "fields": 222,
+      "computedStyles": 52
+    },
+    "binance": {
+      "batch": 1,
+      "uid": "4e9f6d43-781c-50a7-940e-680a00f36cf2",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "binance 两类列表检索与同版首页",
+        "binance 文档定位、对照、实例空态恢复与收藏筛选",
+        "binance 下载包逐字节一致",
+        "binance 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Binance",
+        "黑底金黄交易台",
+        "Black gold trading",
+        "深色",
+        "金融行情",
+        "高密度",
+        "黄色"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-14.png",
+        "c6b554b83509/rollout-15.png",
+        "c6b554b83509/rollout-16.png",
+        "2bc7c1fd7c75/library-06.png"
+      ],
+      "htmlHash": "c0a658cb2a1fcbbd27601a0eb6395fb1136873d5cd5ad1f408a069dac7e0cd48",
+      "motionAndDraft": true,
+      "fields": 270,
+      "computedStyles": 54
+    },
+    "bmw": {
+      "batch": 1,
+      "uid": "5d02d00b-7d82-51ef-a59b-cb5c6303cd6b",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "bmw 两类列表检索与同版首页",
+        "bmw 文档定位、对照、实例空态恢复与收藏筛选",
+        "bmw 下载包逐字节一致",
+        "bmw 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "BMW",
+        "企业蓝汽车图册",
+        "Corporate vehicle catalog",
+        "摄影",
+        "明亮",
+        "蓝色",
+        "车型目录"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-17.png",
+        "c6b554b83509/rollout-18.png",
+        "c6b554b83509/rollout-19.png",
+        "2bc7c1fd7c75/library-07.png"
+      ],
+      "htmlHash": "2a5988cd07677de0070efed96ebf62fc2585b56285c92e71c5ffa62d746cfbb4",
+      "motionAndDraft": true,
+      "fields": 218,
+      "computedStyles": 53
+    },
+    "bmw-m": {
+      "batch": 1,
+      "uid": "f89b1617-fc98-5b44-ac19-ecbb13641bb0",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "bmw-m 两类列表检索与同版首页",
+        "bmw-m 文档定位、对照、实例空态恢复与收藏筛选",
+        "bmw-m 下载包逐字节一致",
+        "bmw-m 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "BMW M",
+        "黑底三色赛车风",
+        "Motorsport poster",
+        "多彩",
+        "摄影",
+        "深色",
+        "赛事专题"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-20.png",
+        "c6b554b83509/rollout-21.png",
+        "c6b554b83509/rollout-22.png",
+        "2bc7c1fd7c75/library-08.png"
+      ],
+      "htmlHash": "8b534b0ccc4b544113fc21d833b0c7ec92d3c483b4fc8cc79ca38f10427e624b",
+      "motionAndDraft": true,
+      "fields": 197,
+      "computedStyles": 47
+    },
+    "bugatti": {
+      "batch": 1,
+      "uid": "26ff33a2-a408-5e41-9c5e-9837d171477a",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "bugatti 两类列表检索与同版首页",
+        "bugatti 文档定位、对照、实例空态恢复与收藏筛选",
+        "bugatti 下载包逐字节一致",
+        "bugatti 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Bugatti",
+        "近黑底与疏排大字",
+        "Luxury black showcase",
+        "奢侈品展陈",
+        "摄影",
+        "深色",
+        "黑白"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-23.png",
+        "c6b554b83509/rollout-24.png",
+        "c6b554b83509/rollout-25.png",
+        "2bc7c1fd7c75/library-09.png"
+      ],
+      "htmlHash": "70a1133440dc362e3b56178c4ac18daea496d7b6604884c37149a98b4bdd3951",
+      "motionAndDraft": true,
+      "fields": 162,
+      "computedStyles": 41
+    },
+    "cal": {
+      "batch": 1,
+      "uid": "cb60ccab-e412-5a0c-8b55-464a892b97d8",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "cal 两类列表检索与同版首页",
+        "cal 文档定位、对照、实例空态恢复与收藏筛选",
+        "cal 下载包逐字节一致",
+        "cal 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Cal.com",
+        "黑白极简预约",
+        "Monochrome scheduling",
+        "SaaS",
+        "明亮",
+        "极简",
+        "预约排期",
+        "黑白"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-26.png",
+        "c6b554b83509/rollout-27.png",
+        "c6b554b83509/rollout-28.png",
+        "2bc7c1fd7c75/library-10.png"
+      ],
+      "htmlHash": "260ad87e59c11f9c36ca6034a1589198d28e1021a23f47a30c98c46d6410a681",
+      "motionAndDraft": true,
+      "fields": 221,
+      "computedStyles": 54
+    },
+    "claude": {
+      "batch": 1,
+      "uid": "b4ef3e2b-bd09-5bdf-964c-308a61f635ec",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "claude 两类列表检索与同版首页",
+        "claude 文档定位、对照、实例空态恢复与收藏筛选",
+        "claude 下载包逐字节一致",
+        "claude 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Claude",
+        "暖纸色编辑风",
+        "Warm editorial",
+        "对话与写作",
+        "暖色",
+        "橙色",
+        "阅读"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-29.png",
+        "c6b554b83509/rollout-30.png",
+        "c6b554b83509/rollout-31.png",
+        "2bc7c1fd7c75/library-11.png"
+      ],
+      "htmlHash": "1d63d74eb118cd1da1b464ebd319ff9f09ae2459bd09f2d39c92462adfe583ac",
+      "motionAndDraft": true,
+      "fields": 244,
+      "computedStyles": 54
+    },
+    "clay": {
+      "batch": 1,
+      "uid": "94a7ba60-207d-5b99-bdf7-21fc41f7a3d9",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "clay 两类列表检索与同版首页",
+        "clay 文档定位、对照、实例空态恢复与收藏筛选",
+        "clay 下载包逐字节一致",
+        "clay 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Clay",
+        "彩色黏土插画",
+        "Clay illustration",
+        "SaaS",
+        "多彩",
+        "工具导览",
+        "插画",
+        "暖色"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-32.png",
+        "c6b554b83509/rollout-33.png",
+        "c6b554b83509/rollout-34.png",
+        "2bc7c1fd7c75/library-12.png"
+      ],
+      "htmlHash": "915b83073f248b0d1ae7da944036ec509482eb884731c2fef1b54f3957ac074c",
+      "motionAndDraft": true,
+      "fields": 240,
+      "computedStyles": 57
+    },
+    "clickhouse": {
+      "batch": 1,
+      "uid": "3232de04-5d13-5a29-a5df-21f5ff6b1dd8",
+      "platformRun": "c6b554b83509",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "clickhouse 两类列表检索与同版首页",
+        "clickhouse 文档定位、对照、实例空态恢复与收藏筛选",
+        "clickhouse 下载包逐字节一致",
+        "clickhouse 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "ClickHouse",
+        "亮黄与技术排版",
+        "Acid yellow tech",
+        "开发者",
+        "数据库产品",
+        "深色",
+        "黄色"
+      ],
+      "screenshots": [
+        "c6b554b83509/rollout-35.png",
+        "c6b554b83509/rollout-36.png",
+        "c6b554b83509/rollout-37.png",
+        "2bc7c1fd7c75/library-13.png"
+      ],
+      "htmlHash": "8c7166b6d0e8db9767c3f84eb902d7737507ac85319f5f40192bf4c125695f4e",
+      "motionAndDraft": true,
+      "fields": 234,
+      "computedStyles": 53
+    },
+    "cohere": {
+      "batch": 2,
+      "uid": "c67f1b94-328f-5024-a519-9d672f03c43f",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "cohere 两类列表检索与同版首页",
+        "cohere 文档定位、对照、实例空态恢复与收藏筛选",
+        "cohere 下载包逐字节一致",
+        "cohere 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Cohere",
+        "白底与深绿产品块",
+        "Green enterprise",
+        "AI",
+        "企业方案",
+        "明亮",
+        "绿色"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-02.png",
+        "a8a61665a5ef/rollout-03.png",
+        "a8a61665a5ef/rollout-04.png",
+        "2bc7c1fd7c75/library-14.png"
+      ],
+      "htmlHash": "f1494297ce49b86f6a3f774ad5f16be591a778d5844ef33ff1d357ce62c8ec47",
+      "motionAndDraft": true,
+      "fields": 157,
+      "computedStyles": 50
+    },
+    "coinbase": {
+      "batch": 2,
+      "uid": "11ebbb46-ad4a-5af1-bda0-25f6cb1f7b29",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "coinbase 两类列表检索与同版首页",
+        "coinbase 文档定位、对照、实例空态恢复与收藏筛选",
+        "coinbase 下载包逐字节一致",
+        "coinbase 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Coinbase",
+        "清晰蓝白金融界面",
+        "Blue finance",
+        "明亮",
+        "蓝色",
+        "资产概览",
+        "金融"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-05.png",
+        "a8a61665a5ef/rollout-06.png",
+        "a8a61665a5ef/rollout-07.png",
+        "2bc7c1fd7c75/library-15.png"
+      ],
+      "htmlHash": "4d3984d636b8057e818d21b3a00ae667c6fce5a1895811cedc7236932471c6f1",
+      "motionAndDraft": true,
+      "fields": 244,
+      "computedStyles": 55
+    },
+    "composio": {
+      "batch": 2,
+      "uid": "e1535e17-d762-5c45-ba74-32ab6d312f62",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "composio 两类列表检索与同版首页",
+        "composio 文档定位、对照、实例空态恢复与收藏筛选",
+        "composio 下载包逐字节一致",
+        "composio 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Composio",
+        "深色底与电光蓝",
+        "Electric blue developer",
+        "开发者",
+        "接口集成",
+        "深色",
+        "蓝色"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-08.png",
+        "a8a61665a5ef/rollout-09.png",
+        "a8a61665a5ef/rollout-10.png",
+        "2bc7c1fd7c75/library-16.png"
+      ],
+      "htmlHash": "b66ca164c6c548d6e5df6f7e2c3c14be2db86f1e14f3bdd13cc59b49f66e4a22",
+      "motionAndDraft": true,
+      "fields": 211,
+      "computedStyles": 53
+    },
+    "cursor": {
+      "batch": 2,
+      "uid": "075857eb-6037-5cf7-9e5d-ca2f0e8abec2",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "cursor 两类列表检索与同版首页",
+        "cursor 文档定位、对照、实例空态恢复与收藏筛选",
+        "cursor 下载包逐字节一致",
+        "cursor 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Cursor",
+        "暖白橙色开发者风",
+        "Warm code showcase",
+        "开发者",
+        "暖色",
+        "橙色",
+        "编辑器介绍"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-11.png",
+        "a8a61665a5ef/rollout-12.png",
+        "a8a61665a5ef/rollout-13.png",
+        "2bc7c1fd7c75/library-17.png"
+      ],
+      "htmlHash": "2df3468514c1b63f2cddc1b1cd6b7028d306ee5fa47c1b78aad851f8676d85ff",
+      "motionAndDraft": true,
+      "fields": 231,
+      "computedStyles": 53
+    },
+    "discord": {
+      "batch": 2,
+      "uid": "75139d95-faf2-561b-9c28-0c21808a5c39",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "discord 两类列表检索与同版首页",
+        "discord 文档定位、对照、实例空态恢复与收藏筛选",
+        "discord 下载包逐字节一致",
+        "discord 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Discord",
+        "深靛蓝游戏社区风",
+        "Indigo community",
+        "深色",
+        "社区",
+        "社群邀请",
+        "紫色"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-14.png",
+        "a8a61665a5ef/rollout-15.png",
+        "a8a61665a5ef/rollout-16.png",
+        "2bc7c1fd7c75/library-18.png"
+      ],
+      "htmlHash": "99b9d7b91b5cd1cbf091f5c7ac851f0d06dbe2235d6723afb3afdb9895164a09",
+      "motionAndDraft": true,
+      "fields": 224,
+      "computedStyles": 39
+    },
+    "dji": {
+      "batch": 2,
+      "uid": "ea73ed53-0fa8-56e3-8543-3c3a21bea2be",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "dji 两类列表检索与同版首页",
+        "dji 文档定位、对照、实例空态恢复与收藏筛选",
+        "dji 下载包逐字节一致",
+        "dji 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "DJI",
+        "影棚式设备陈列",
+        "Studio hardware",
+        "器材商城",
+        "摄影",
+        "明亮",
+        "蓝色"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-17.png",
+        "a8a61665a5ef/rollout-18.png",
+        "a8a61665a5ef/rollout-19.png",
+        "2bc7c1fd7c75/library-19.png"
+      ],
+      "htmlHash": "7a605cba59c0cfb5c2e2cb0cc76248645768b4a5d8bd6fc9063fb88afe3f4072",
+      "motionAndDraft": true,
+      "fields": 420,
+      "computedStyles": 70
+    },
+    "elevenlabs": {
+      "batch": 2,
+      "uid": "095db507-e8f6-5d5c-ab3c-c6ee3c6c5d68",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "elevenlabs 两类列表检索与同版首页",
+        "elevenlabs 文档定位、对照、实例空态恢复与收藏筛选",
+        "elevenlabs 下载包逐字节一致",
+        "elevenlabs 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "ElevenLabs",
+        "暖白与柔和渐变球体",
+        "Gradient orb",
+        "AI",
+        "明亮",
+        "渐变",
+        "音频工具"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-20.png",
+        "a8a61665a5ef/rollout-21.png",
+        "a8a61665a5ef/rollout-22.png",
+        "2bc7c1fd7c75/library-20.png"
+      ],
+      "htmlHash": "6c51d87ed7818743070a551925dc4020e7336b1cb558e31bc40c1a3a7dfaee33",
+      "motionAndDraft": true,
+      "fields": 207,
+      "computedStyles": 59
+    },
+    "expo": {
+      "batch": 2,
+      "uid": "706d1b71-1878-503a-9dbc-90c43fff9a88",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "expo 两类列表检索与同版首页",
+        "expo 文档定位、对照、实例空态恢复与收藏筛选",
+        "expo 下载包逐字节一致",
+        "expo 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Expo",
+        "白底天蓝光晕",
+        "Sky glow",
+        "开发平台",
+        "开发者",
+        "明亮",
+        "渐变",
+        "蓝色"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-23.png",
+        "a8a61665a5ef/rollout-24.png",
+        "a8a61665a5ef/rollout-25.png",
+        "2bc7c1fd7c75/library-21.png"
+      ],
+      "htmlHash": "61599fc991b67877d3e41235ed7921e34da342d5a880bddec5cfb9baac732800",
+      "motionAndDraft": true,
+      "fields": 217,
+      "computedStyles": 60
+    },
+    "ferrari": {
+      "batch": 2,
+      "uid": "4b1e4cc8-96bd-5c81-ad3f-c784e7f7deef",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "ferrari 两类列表检索与同版首页",
+        "ferrari 文档定位、对照、实例空态恢复与收藏筛选",
+        "ferrari 下载包逐字节一致",
+        "ferrari 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Ferrari",
+        "高反差摄影与赛车红",
+        "Cinematic racing",
+        "摄影",
+        "深色",
+        "红色",
+        "跑车发布"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-26.png",
+        "a8a61665a5ef/rollout-27.png",
+        "a8a61665a5ef/rollout-28.png",
+        "2bc7c1fd7c75/library-22.png"
+      ],
+      "htmlHash": "fcfb7e5c418ab556c8863bb631d2635fe6c8caffc4734efb17ce18e0ac867fdb",
+      "motionAndDraft": true,
+      "fields": 221,
+      "computedStyles": 55
+    },
+    "figma": {
+      "batch": 2,
+      "uid": "e5da14d6-e9b1-57de-9291-b182cdf5be69",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "figma 两类列表检索与同版首页",
+        "figma 文档定位、对照、实例空态恢复与收藏筛选",
+        "figma 下载包逐字节一致",
+        "figma 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Figma",
+        "黑白框架与浅彩色块",
+        "Pastel blocks",
+        "创意协作",
+        "多彩",
+        "明亮",
+        "色块"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-29.png",
+        "a8a61665a5ef/rollout-30.png",
+        "a8a61665a5ef/rollout-31.png",
+        "2bc7c1fd7c75/library-23.png"
+      ],
+      "htmlHash": "a5c27576d19a03e167532404daa31bbf572e93d23e83820d0ab13ff3c9f226bb",
+      "motionAndDraft": true,
+      "fields": 224,
+      "computedStyles": 48
+    },
+    "framer": {
+      "batch": 2,
+      "uid": "5ef0e96d-2de3-5346-9f8c-addaaa52293a",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "framer 两类列表检索与同版首页",
+        "framer 文档定位、对照、实例空态恢复与收藏筛选",
+        "framer 下载包逐字节一致",
+        "framer 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Framer",
+        "蓝黑反差与动效",
+        "Blue motion stage",
+        "SaaS",
+        "动效",
+        "建站工具",
+        "深色",
+        "蓝色"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-32.png",
+        "a8a61665a5ef/rollout-33.png",
+        "a8a61665a5ef/rollout-34.png",
+        "2bc7c1fd7c75/library-24.png"
+      ],
+      "htmlHash": "7ad6f36b727b561ebce4bc76ee54726bd6f60436769e97e10fd55a789ecccb7a",
+      "motionAndDraft": true,
+      "fields": 209,
+      "computedStyles": 46
+    },
+    "hashicorp": {
+      "batch": 2,
+      "uid": "ffde7c5b-4758-52ab-9785-2fcc71b1409f",
+      "platformRun": "a8a61665a5ef",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "hashicorp 两类列表检索与同版首页",
+        "hashicorp 文档定位、对照、实例空态恢复与收藏筛选",
+        "hashicorp 下载包逐字节一致",
+        "hashicorp 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "HashiCorp",
+        "深色多强调色技术界面",
+        "Multicolor infrastructure",
+        "多产品平台",
+        "多彩",
+        "开发者",
+        "深色"
+      ],
+      "screenshots": [
+        "a8a61665a5ef/rollout-35.png",
+        "a8a61665a5ef/rollout-36.png",
+        "a8a61665a5ef/rollout-37.png",
+        "2bc7c1fd7c75/library-25.png"
+      ],
+      "htmlHash": "7f74edfe7268814d37daa173583a22e54e747c8c8137edc33ef8b067482cefd5",
+      "motionAndDraft": true,
+      "fields": 218,
+      "computedStyles": 59
+    },
+    "hp": {
+      "batch": 3,
+      "uid": "9274ddbd-70da-50a0-a85d-32a225666b9f",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "hp 两类列表检索与同版首页",
+        "hp 文档定位、对照、实例空态恢复与收藏筛选",
+        "hp 下载包逐字节一致",
+        "hp 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "HP",
+        "蓝白棱角设备目录",
+        "Angular catalog",
+        "明亮",
+        "直角",
+        "蓝色",
+        "设备采购"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-02.png",
+        "e48b6b5bcfdd/rollout-03.png",
+        "e48b6b5bcfdd/rollout-04.png",
+        "2bc7c1fd7c75/library-26.png"
+      ],
+      "htmlHash": "9b6fc4e7666a8aa402374ac8d3446d1ec6949f53eb4f9942ccdac3f9d17a47a4",
+      "motionAndDraft": true,
+      "fields": 265,
+      "computedStyles": 60
+    },
+    "ibm": {
+      "batch": 3,
+      "uid": "7bf5f614-6036-5d9e-b8aa-f7b5db55c1f6",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "ibm 两类列表检索与同版首页",
+        "ibm 文档定位、对照、实例空态恢复与收藏筛选",
+        "ibm 下载包逐字节一致",
+        "ibm 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "IBM",
+        "企业蓝与结构网格",
+        "Carbon grid",
+        "企业软件",
+        "明亮",
+        "网格",
+        "蓝色"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-05.png",
+        "e48b6b5bcfdd/rollout-06.png",
+        "e48b6b5bcfdd/rollout-07.png",
+        "2bc7c1fd7c75/library-27.png"
+      ],
+      "htmlHash": "38bfdbacf76bf302b61ada416eebae18384cd8e9b090bbbdda0571a656cad115",
+      "motionAndDraft": true,
+      "fields": 213,
+      "computedStyles": 49
+    },
+    "intercom": {
+      "batch": 3,
+      "uid": "9153e68c-dabf-543b-9bd8-8a7ccb1a3139",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "intercom 两类列表检索与同版首页",
+        "intercom 文档定位、对照、实例空态恢复与收藏筛选",
+        "intercom 下载包逐字节一致",
+        "intercom 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Intercom",
+        "暖白底与 Fin 橙",
+        "Cream support",
+        "SaaS",
+        "客服产品",
+        "暖色",
+        "橙色"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-08.png",
+        "e48b6b5bcfdd/rollout-09.png",
+        "e48b6b5bcfdd/rollout-10.png",
+        "2bc7c1fd7c75/library-28.png"
+      ],
+      "htmlHash": "89ec6fefb00b7e079c577e3e74d6b54a7cead31c6c90d400b063ccb8b93534ca",
+      "motionAndDraft": true,
+      "fields": 208,
+      "computedStyles": 54
+    },
+    "jobright": {
+      "batch": 3,
+      "uid": "7b82bc76-a692-5b61-a6ea-f805dd722796",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "jobright 两类列表检索与同版首页",
+        "jobright 文档定位、对照、实例空态恢复与收藏筛选",
+        "jobright 下载包逐字节一致",
+        "jobright 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Jobright",
+        "薄荷色底与黑色胶囊",
+        "Mint pill",
+        "明亮",
+        "绿色",
+        "职位匹配",
+        "胶囊"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-11.png",
+        "e48b6b5bcfdd/rollout-12.png",
+        "e48b6b5bcfdd/rollout-13.png",
+        "2bc7c1fd7c75/library-29.png"
+      ],
+      "htmlHash": "7ebe1ea59f287c95b17d249fe68b92964b60aa14edef3629a3943b9936d784fd",
+      "motionAndDraft": true,
+      "fields": 222,
+      "computedStyles": 37
+    },
+    "mercury": {
+      "batch": 3,
+      "uid": "d8bef35f-894d-5eb3-9855-fb8c1465959e",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "mercury 两类列表检索与同版首页",
+        "mercury 文档定位、对照、实例空态恢复与收藏筛选",
+        "mercury 下载包逐字节一致",
+        "mercury 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Mercury",
+        "深墨紫金融界面",
+        "Ink violet banking",
+        "企业银行",
+        "留白",
+        "紫色",
+        "金融"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-14.png",
+        "e48b6b5bcfdd/rollout-15.png",
+        "e48b6b5bcfdd/rollout-16.png",
+        "2bc7c1fd7c75/library-30.png"
+      ],
+      "htmlHash": "7755ae0c10785562eb0c0361e71bea25d3fafce8521ddda859f752880c635d36",
+      "motionAndDraft": true,
+      "fields": 237,
+      "computedStyles": 42
+    },
+    "meta": {
+      "batch": 3,
+      "uid": "261805b8-074b-522e-84c6-c7cdddc96b94",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "meta 两类列表检索与同版首页",
+        "meta 文档定位、对照、实例空态恢复与收藏筛选",
+        "meta 下载包逐字节一致",
+        "meta 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Meta",
+        "摄影优先的明暗分区",
+        "Dual tone commerce",
+        "摄影",
+        "明暗",
+        "硬件商城",
+        "蓝色"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-17.png",
+        "e48b6b5bcfdd/rollout-18.png",
+        "e48b6b5bcfdd/rollout-19.png",
+        "2bc7c1fd7c75/library-31.png"
+      ],
+      "htmlHash": "f0efbbc285ac379029bd1ce6c40fa8732bd373d7e81dac3b04931f927a699e70",
+      "motionAndDraft": true,
+      "fields": 284,
+      "computedStyles": 65
+    },
+    "minimax": {
+      "batch": 3,
+      "uid": "004702e1-6d2f-5c2f-bb58-f7249574526f",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "minimax 两类列表检索与同版首页",
+        "minimax 文档定位、对照、实例空态恢复与收藏筛选",
+        "minimax 下载包逐字节一致",
+        "minimax 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "MiniMax",
+        "白底与鲜亮渐变卡",
+        "Vivid gradient cards",
+        "AI",
+        "多彩",
+        "明亮",
+        "模型目录",
+        "渐变"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-20.png",
+        "e48b6b5bcfdd/rollout-21.png",
+        "e48b6b5bcfdd/rollout-22.png",
+        "2bc7c1fd7c75/library-32.png"
+      ],
+      "htmlHash": "53c0a94bc643b7d900bb7c047d4c1a13b5b953590ff1b72b8041e17441c595d4",
+      "motionAndDraft": true,
+      "fields": 308,
+      "computedStyles": 64
+    },
+    "mintlify": {
+      "batch": 3,
+      "uid": "552bee94-717d-5e41-8780-afe7d23699a7",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "mintlify 两类列表检索与同版首页",
+        "mintlify 文档定位、对照、实例空态恢复与收藏筛选",
+        "mintlify 下载包逐字节一致",
+        "mintlify 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Mintlify",
+        "绿色强调的阅读版式",
+        "Green documentation",
+        "开发者",
+        "文档中心",
+        "绿色",
+        "阅读"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-23.png",
+        "e48b6b5bcfdd/rollout-24.png",
+        "e48b6b5bcfdd/rollout-25.png",
+        "2bc7c1fd7c75/library-33.png"
+      ],
+      "htmlHash": "ce2b143edc841d773ba3c76109043c00609b54e4264037d37af3fd38af6e2b7c",
+      "motionAndDraft": true,
+      "fields": 368,
+      "computedStyles": 71
+    },
+    "miro": {
+      "batch": 3,
+      "uid": "c629028f-7e49-5c42-b116-f1f391dd6ac4",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "miro 两类列表检索与同版首页",
+        "miro 文档定位、对照、实例空态恢复与收藏筛选",
+        "miro 下载包逐字节一致",
+        "miro 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Miro",
+        "亮黄协作画布",
+        "Yellow whiteboard",
+        "协作",
+        "协作白板",
+        "明亮",
+        "黄色"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-26.png",
+        "e48b6b5bcfdd/rollout-27.png",
+        "e48b6b5bcfdd/rollout-28.png",
+        "2bc7c1fd7c75/library-34.png"
+      ],
+      "htmlHash": "871e4d42d2838c047ca2ccd095cceae12eeebdca0e3c7cc21a26d693cf815975",
+      "motionAndDraft": true,
+      "fields": 359,
+      "computedStyles": 79
+    },
+    "mistral.ai": {
+      "batch": 3,
+      "uid": "0e630fd6-a982-5aa6-a204-990f04e9f875",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "mistral.ai 两类列表检索与同版首页",
+        "mistral.ai 文档定位、对照、实例空态恢复与收藏筛选",
+        "mistral.ai 下载包逐字节一致",
+        "mistral.ai 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Mistral AI",
+        "落日渐变与暖米白",
+        "Sunset gradient",
+        "AI",
+        "暖色",
+        "模型发布",
+        "橙色",
+        "渐变"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-29.png",
+        "e48b6b5bcfdd/rollout-30.png",
+        "e48b6b5bcfdd/rollout-31.png",
+        "2bc7c1fd7c75/library-35.png"
+      ],
+      "htmlHash": "e4cbb1bdee0f0ae7e58733efe40b76de8dd18d03e43a5136964e524f2fba75ae",
+      "motionAndDraft": true,
+      "fields": 327,
+      "computedStyles": 74
+    },
+    "mongodb": {
+      "batch": 3,
+      "uid": "fde1b05e-c2cb-5692-9f12-a2225ea8473d",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "mongodb 两类列表检索与同版首页",
+        "mongodb 文档定位、对照、实例空态恢复与收藏筛选",
+        "mongodb 下载包逐字节一致",
+        "mongodb 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "MongoDB",
+        "深海蓝与品牌绿",
+        "Deep teal technology",
+        "开发者",
+        "数据库服务",
+        "深色",
+        "绿色"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-32.png",
+        "e48b6b5bcfdd/rollout-33.png",
+        "e48b6b5bcfdd/rollout-34.png",
+        "2bc7c1fd7c75/library-36.png"
+      ],
+      "htmlHash": "604f03ee2f7f5574b3de9fd0d2f1e6c17d7a419ea196b0edfe3846b70d0fe72d",
+      "motionAndDraft": true,
+      "fields": 329,
+      "computedStyles": 71
+    },
+    "mydealz": {
+      "batch": 3,
+      "uid": "c7b6e4fa-edb6-5be9-bb61-5562c64d1fc4",
+      "platformRun": "e48b6b5bcfdd",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "mydealz 两类列表检索与同版首页",
+        "mydealz 文档定位、对照、实例空态恢复与收藏筛选",
+        "mydealz 下载包逐字节一致",
+        "mydealz 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "mydealz",
+        "密集折扣信息流",
+        "Dense deals feed",
+        "折扣社区",
+        "明亮",
+        "绿色",
+        "高密度"
+      ],
+      "screenshots": [
+        "e48b6b5bcfdd/rollout-35.png",
+        "e48b6b5bcfdd/rollout-36.png",
+        "e48b6b5bcfdd/rollout-37.png",
+        "2bc7c1fd7c75/library-37.png"
+      ],
+      "htmlHash": "1c509b27fab7d681381a0db4da7bf437bf2c3c40e61bae5b794574faf82db3d4",
+      "motionAndDraft": true,
+      "fields": 233,
+      "computedStyles": 37
+    },
+    "nerdwallet": {
+      "batch": 4,
+      "uid": "5e28bcef-eeee-5e0f-95a0-e7f62bfd2bac",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "nerdwallet 两类列表检索与同版首页",
+        "nerdwallet 文档定位、对照、实例空态恢复与收藏筛选",
+        "nerdwallet 下载包逐字节一致",
+        "nerdwallet 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "NerdWallet",
+        "云杉绿与金融对照",
+        "Spruce comparison",
+        "明亮",
+        "理财比较",
+        "绿色",
+        "金融"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-02.png",
+        "87a3c5cfe039/rollout-03.png",
+        "87a3c5cfe039/rollout-04.png",
+        "2bc7c1fd7c75/library-38.png"
+      ],
+      "htmlHash": "e956cea19fb72f842764ecfacf673cc62ec90435a5727809b7a7deb6286b8fc6",
+      "motionAndDraft": true,
+      "fields": 268,
+      "computedStyles": 57
+    },
+    "nike": {
+      "batch": 4,
+      "uid": "c6aea787-75f6-50a4-ad36-d18e575f67b1",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "nike 两类列表检索与同版首页",
+        "nike 文档定位、对照、实例空态恢复与收藏筛选",
+        "nike 下载包逐字节一致",
+        "nike 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Nike",
+        "重字与通栏运动摄影",
+        "Bold sport photography",
+        "摄影",
+        "明亮",
+        "运动新品",
+        "黑白"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-05.png",
+        "87a3c5cfe039/rollout-06.png",
+        "87a3c5cfe039/rollout-07.png",
+        "2bc7c1fd7c75/library-39.png"
+      ],
+      "htmlHash": "6f0b2b76023809b63e98e3e6345cf070dd9d353c494b95d20af7bc65ae05898e",
+      "motionAndDraft": true,
+      "fields": 209,
+      "computedStyles": 49
+    },
+    "nintendo-2001": {
+      "batch": 4,
+      "uid": "0bb202f0-3f04-5e15-afbc-f88cf846a89b",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "nintendo-2001 两类列表检索与同版首页",
+        "nintendo-2001 文档定位、对照、实例空态恢复与收藏筛选",
+        "nintendo-2001 下载包逐字节一致",
+        "nintendo-2001 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Nintendo (2001)",
+        "千禧年金属主机风",
+        "Y2K metallic",
+        "复古",
+        "怀旧游戏",
+        "紫色",
+        "金属"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-08.png",
+        "87a3c5cfe039/rollout-09.png",
+        "87a3c5cfe039/rollout-10.png",
+        "2bc7c1fd7c75/library-40.png"
+      ],
+      "htmlHash": "83096c7450d7fbcd3a5c3281cc7ee5ce7efd698aa0c7e0b8210f8fe3ef78f2b6",
+      "motionAndDraft": true,
+      "fields": 280,
+      "computedStyles": 43
+    },
+    "notion": {
+      "batch": 4,
+      "uid": "a00f4a4b-0aa9-5f4f-8d0b-ceaf021c32ff",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "notion 两类列表检索与同版首页",
+        "notion 文档定位、对照、实例空态恢复与收藏筛选",
+        "notion 下载包逐字节一致",
+        "notion 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Notion",
+        "纸白与多彩贴纸",
+        "Paper stickers",
+        "SaaS",
+        "多彩",
+        "插画",
+        "明亮",
+        "知识工作台"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-11.png",
+        "87a3c5cfe039/rollout-12.png",
+        "87a3c5cfe039/rollout-13.png",
+        "2bc7c1fd7c75/library-41.png"
+      ],
+      "htmlHash": "206bc172e94eba84064ef5c35c885b9a4ce0c0dcc5034fcacc81bcaf0b881688",
+      "motionAndDraft": true,
+      "fields": 365,
+      "computedStyles": 84
+    },
+    "nvidia": {
+      "batch": 4,
+      "uid": "0726e0b5-6c12-589c-bacf-0f31a5db5cec",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "nvidia 两类列表检索与同版首页",
+        "nvidia 文档定位、对照、实例空态恢复与收藏筛选",
+        "nvidia 下载包逐字节一致",
+        "nvidia 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "NVIDIA",
+        "深色底与计算绿",
+        "Green compute",
+        "深色",
+        "硬件",
+        "绿色",
+        "计算产品"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-14.png",
+        "87a3c5cfe039/rollout-15.png",
+        "87a3c5cfe039/rollout-16.png",
+        "2bc7c1fd7c75/library-42.png"
+      ],
+      "htmlHash": "e877707fe28167ea8accb2fc71c0ac6dd6fdea33654b0e6e344af8ac6472ddff",
+      "motionAndDraft": true,
+      "fields": 249,
+      "computedStyles": 58
+    },
+    "ollama": {
+      "batch": 4,
+      "uid": "8609f0b1-1a1e-508a-9451-f79076ee7e54",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "ollama 两类列表检索与同版首页",
+        "ollama 文档定位、对照、实例空态恢复与收藏筛选",
+        "ollama 下载包逐字节一致",
+        "ollama 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Ollama",
+        "单色等宽终端",
+        "Monochrome terminal",
+        "开发者",
+        "明亮",
+        "本地模型",
+        "等宽",
+        "黑白"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-17.png",
+        "87a3c5cfe039/rollout-18.png",
+        "87a3c5cfe039/rollout-19.png",
+        "2bc7c1fd7c75/library-43.png"
+      ],
+      "htmlHash": "500130a5a68de0677b8b764385a7a542b7301f1a800ce2baecdb96a1894f3d60",
+      "motionAndDraft": true,
+      "fields": 198,
+      "computedStyles": 47
+    },
+    "opencode.ai": {
+      "batch": 4,
+      "uid": "7e98e6df-bc88-5f83-ad3f-a23779a52594",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "opencode.ai 两类列表检索与同版首页",
+        "opencode.ai 文档定位、对照、实例空态恢复与收藏筛选",
+        "opencode.ai 下载包逐字节一致",
+        "opencode.ai 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "OpenCode",
+        "暖米白等宽版式",
+        "Warm monospace",
+        "命令行工具",
+        "开发者",
+        "暖色",
+        "等宽"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-20.png",
+        "87a3c5cfe039/rollout-21.png",
+        "87a3c5cfe039/rollout-22.png",
+        "2bc7c1fd7c75/library-44.png"
+      ],
+      "htmlHash": "fe381d1ab67ef6ef9754d9395582d74994e6a4717fc304cec95768544d24d15f",
+      "motionAndDraft": true,
+      "fields": 179,
+      "computedStyles": 47
+    },
+    "oracle": {
+      "batch": 4,
+      "uid": "e954ad36-1857-5486-b11a-dee5a0351df9",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "oracle 两类列表检索与同版首页",
+        "oracle 文档定位、对照、实例空态恢复与收藏筛选",
+        "oracle 下载包逐字节一致",
+        "oracle 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Oracle",
+        "暖中性色企业界面",
+        "Warm enterprise",
+        "企业",
+        "企业方案",
+        "暖色",
+        "阅读"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-23.png",
+        "87a3c5cfe039/rollout-24.png",
+        "87a3c5cfe039/rollout-25.png",
+        "2bc7c1fd7c75/library-45.png"
+      ],
+      "htmlHash": "43fa6d91f0a21403636bbe91e959c1fbeabc1f883562acad7424e5571388dc22",
+      "motionAndDraft": true,
+      "fields": 337,
+      "computedStyles": 54
+    },
+    "oura": {
+      "batch": 4,
+      "uid": "1d41ef62-fb2d-59c4-93ce-984d2b12bac4",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "oura 两类列表检索与同版首页",
+        "oura 文档定位、对照、实例空态恢复与收藏筛选",
+        "oura 下载包逐字节一致",
+        "oura 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Oura",
+        "暖纸底与衬线标题",
+        "Wellness serif",
+        "健康生活",
+        "摄影",
+        "暖色",
+        "衬线"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-26.png",
+        "87a3c5cfe039/rollout-27.png",
+        "87a3c5cfe039/rollout-28.png",
+        "2bc7c1fd7c75/library-46.png"
+      ],
+      "htmlHash": "6050ed25d3cfae0a8048d6c9715788d9848c512902e3eae4947f1b903d22d2bd",
+      "motionAndDraft": true,
+      "fields": 251,
+      "computedStyles": 55
+    },
+    "pinterest": {
+      "batch": 4,
+      "uid": "e05caa41-bb04-5899-ba93-d85b9c0a671f",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "pinterest 两类列表检索与同版首页",
+        "pinterest 文档定位、对照、实例空态恢复与收藏筛选",
+        "pinterest 下载包逐字节一致",
+        "pinterest 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Pinterest",
+        "红色强调的图片瀑布流",
+        "Masonry feed",
+        "摄影",
+        "明亮",
+        "灵感图库",
+        "红色"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-29.png",
+        "87a3c5cfe039/rollout-30.png",
+        "87a3c5cfe039/rollout-31.png",
+        "2bc7c1fd7c75/library-47.png"
+      ],
+      "htmlHash": "5c4ac66c04acb379cf8d7a67c9c772f1effb3f3e63826081ca960a0e06d2b233",
+      "motionAndDraft": true,
+      "fields": 230,
+      "computedStyles": 58
+    },
+    "playstation": {
+      "batch": 4,
+      "uid": "4b83cc12-5233-5ecc-b117-c76580d97dd8",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "playstation 两类列表检索与同版首页",
+        "playstation 文档定位、对照、实例空态恢复与收藏筛选",
+        "playstation 下载包逐字节一致",
+        "playstation 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "PlayStation",
+        "冷色层叠主机界面",
+        "Layered gaming",
+        "主机商城",
+        "冷色",
+        "游戏",
+        "蓝色"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-32.png",
+        "87a3c5cfe039/rollout-33.png",
+        "87a3c5cfe039/rollout-34.png",
+        "2bc7c1fd7c75/library-48.png"
+      ],
+      "htmlHash": "65e624a6422c002c2ed716ae400bb20cfdaab270eb968a9f30489c7e548d1e09",
+      "motionAndDraft": true,
+      "fields": 258,
+      "computedStyles": 63
+    },
+    "posthog": {
+      "batch": 4,
+      "uid": "58ee3321-33f2-59dc-93f6-f2aa6cc0c238",
+      "platformRun": "87a3c5cfe039",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "posthog 两类列表检索与同版首页",
+        "posthog 文档定位、对照、实例空态恢复与收藏筛选",
+        "posthog 下载包逐字节一致",
+        "posthog 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "PostHog",
+        "暖底手绘分析界面",
+        "Hand drawn analytics",
+        "分析工具",
+        "开发者",
+        "插画",
+        "暖色"
+      ],
+      "screenshots": [
+        "87a3c5cfe039/rollout-35.png",
+        "87a3c5cfe039/rollout-36.png",
+        "87a3c5cfe039/rollout-37.png",
+        "2bc7c1fd7c75/library-49.png"
+      ],
+      "htmlHash": "4f75dab809e2d2c435f19b3144905982667220587743bcc5945a44930df8c8e5",
+      "motionAndDraft": true,
+      "fields": 292,
+      "computedStyles": 63
+    },
+    "raycast": {
+      "batch": 5,
+      "uid": "e96698d2-f8a2-552e-a661-4667cae561be",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "raycast 两类列表检索与同版首页",
+        "raycast 文档定位、对照、实例空态恢复与收藏筛选",
+        "raycast 下载包逐字节一致",
+        "raycast 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Raycast",
+        "深底细线命令面板",
+        "Dark command palette",
+        "快捷启动",
+        "极简",
+        "深色",
+        "细描边"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-02.png",
+        "0fd9d715dd79/rollout-03.png",
+        "0fd9d715dd79/rollout-04.png",
+        "2bc7c1fd7c75/library-50.png"
+      ],
+      "htmlHash": "5e396553a282317868fb7e033bc13f9fd7ebec52531f4b7675308c434cab7ce5",
+      "motionAndDraft": true,
+      "fields": 272,
+      "computedStyles": 61
+    },
+    "renault": {
+      "batch": 5,
+      "uid": "1e24fa02-0022-5110-bd62-4cff8ba9bcef",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "renault 两类列表检索与同版首页",
+        "renault 文档定位、对照、实例空态恢复与收藏筛选",
+        "renault 下载包逐字节一致",
+        "renault 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Renault",
+        "黑白汽车版式与亮黄",
+        "Yellow automotive",
+        "摄影",
+        "明亮",
+        "汽车选购",
+        "黄色"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-05.png",
+        "0fd9d715dd79/rollout-06.png",
+        "0fd9d715dd79/rollout-07.png",
+        "2bc7c1fd7c75/library-51.png"
+      ],
+      "htmlHash": "418fa92bbd8251c7228dc97a4de49a8f292f57a9300f47fab516faa1a43cea29",
+      "motionAndDraft": true,
+      "fields": 210,
+      "computedStyles": 55
+    },
+    "replicate": {
+      "batch": 5,
+      "uid": "c4f9179e-bbc5-5ce8-b27e-cc5e5be12f49",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "replicate 两类列表检索与同版首页",
+        "replicate 文档定位、对照、实例空态恢复与收藏筛选",
+        "replicate 下载包逐字节一致",
+        "replicate 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Replicate",
+        "暖底亮橙开发者风",
+        "Orange model gallery",
+        "开发者",
+        "暖色",
+        "模型试用",
+        "橙色"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-08.png",
+        "0fd9d715dd79/rollout-09.png",
+        "0fd9d715dd79/rollout-10.png",
+        "2bc7c1fd7c75/library-52.png"
+      ],
+      "htmlHash": "585dcab7218a923b6495c5f78668afc127e5d9c7bc5135948e81c9ea8904f4de",
+      "motionAndDraft": true,
+      "fields": 232,
+      "computedStyles": 59
+    },
+    "resend": {
+      "batch": 5,
+      "uid": "76c336cd-ed8a-5344-9d03-ed1ce9b224a9",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "resend 两类列表检索与同版首页",
+        "resend 文档定位、对照、实例空态恢复与收藏筛选",
+        "resend 下载包逐字节一致",
+        "resend 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Resend",
+        "深色留白与大衬线标题",
+        "Dark display serif",
+        "深色",
+        "留白",
+        "衬线",
+        "邮件服务"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-11.png",
+        "0fd9d715dd79/rollout-12.png",
+        "0fd9d715dd79/rollout-13.png",
+        "2bc7c1fd7c75/library-53.png"
+      ],
+      "htmlHash": "ac6942afba871b172e4b25be3ed65ed61fa16e5696edf1e079d2856a389f3ad9",
+      "motionAndDraft": true,
+      "fields": 211,
+      "computedStyles": 59
+    },
+    "revolut": {
+      "batch": 5,
+      "uid": "e90f1e75-bc3d-5670-b075-668dc92472c2",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "revolut 两类列表检索与同版首页",
+        "revolut 文档定位、对照、实例空态恢复与收藏筛选",
+        "revolut 下载包逐字节一致",
+        "revolut 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Revolut",
+        "黑底钴蓝紫金融风",
+        "Cobalt fintech",
+        "深色",
+        "紫色",
+        "蓝色",
+        "金融",
+        "金融应用"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-14.png",
+        "0fd9d715dd79/rollout-15.png",
+        "0fd9d715dd79/rollout-16.png",
+        "2bc7c1fd7c75/library-54.png"
+      ],
+      "htmlHash": "7f78e7906de4b7fa5fc08460886d10535d7b0c126b653f71e14aa5960266c5a4",
+      "motionAndDraft": true,
+      "fields": 242,
+      "computedStyles": 68
+    },
+    "sap": {
+      "batch": 5,
+      "uid": "0db77ebd-fef4-59a0-8c69-e12fd68136e7",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "sap 两类列表检索与同版首页",
+        "sap 文档定位、对照、实例空态恢复与收藏筛选",
+        "sap 下载包逐字节一致",
+        "sap 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "SAP",
+        "白底与企业蓝区块",
+        "Blue enterprise blocks",
+        "企业",
+        "企业门户",
+        "明亮",
+        "蓝色"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-17.png",
+        "0fd9d715dd79/rollout-18.png",
+        "0fd9d715dd79/rollout-19.png",
+        "2bc7c1fd7c75/library-55.png"
+      ],
+      "htmlHash": "bb101455923f6f2aeff71f4b890fed226e91813faaceebd3ebfc41508bdae92a",
+      "motionAndDraft": true,
+      "fields": 267,
+      "computedStyles": 48
+    },
+    "sentry": {
+      "batch": 5,
+      "uid": "8225638d-7b99-5c91-905a-eb964cecaa33",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "sentry 两类列表检索与同版首页",
+        "sentry 文档定位、对照、实例空态恢复与收藏筛选",
+        "sentry 下载包逐字节一致",
+        "sentry 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Sentry",
+        "深紫背景与电光绿插画",
+        "Electric illustration",
+        "开发者",
+        "异常监控",
+        "插画",
+        "深色",
+        "紫色"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-20.png",
+        "0fd9d715dd79/rollout-21.png",
+        "0fd9d715dd79/rollout-22.png",
+        "2bc7c1fd7c75/library-56.png"
+      ],
+      "htmlHash": "aa54679f82c003551471d8c7ee05b5ec53b85745799f0df8c9a7179f54c6e00e",
+      "motionAndDraft": true,
+      "fields": 224,
+      "computedStyles": 52
+    },
+    "shopify": {
+      "batch": 5,
+      "uid": "65110081-0b12-59e8-8bad-01492a69784f",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "shopify 两类列表检索与同版首页",
+        "shopify 文档定位、对照、实例空态恢复与收藏筛选",
+        "shopify 下载包逐字节一致",
+        "shopify 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Shopify",
+        "电影感深色与亮绿",
+        "Cinematic commerce",
+        "摄影",
+        "深色",
+        "电商服务",
+        "绿色"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-23.png",
+        "0fd9d715dd79/rollout-24.png",
+        "0fd9d715dd79/rollout-25.png",
+        "2bc7c1fd7c75/library-57.png"
+      ],
+      "htmlHash": "e6f6720a426036d4122f1502fd44e14f49b6ffa7703c33d80aac661c29d72f94",
+      "motionAndDraft": true,
+      "fields": 219,
+      "computedStyles": 51
+    },
+    "slack": {
+      "batch": 5,
+      "uid": "13fc3316-3939-56e3-8fff-39cfb1f471da",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "slack 两类列表检索与同版首页",
+        "slack 文档定位、对照、实例空态恢复与收藏筛选",
+        "slack 下载包逐字节一致",
+        "slack 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Slack",
+        "茄紫与暖浅色渐变",
+        "Aubergine collaboration",
+        "SaaS",
+        "团队沟通",
+        "暖色",
+        "渐变",
+        "紫色"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-26.png",
+        "0fd9d715dd79/rollout-27.png",
+        "0fd9d715dd79/rollout-28.png",
+        "2bc7c1fd7c75/library-58.png"
+      ],
+      "htmlHash": "14a795e082e1ba3beb9539be2f3af74ee786d67579c2c74ea9a1027ee6ec285d",
+      "motionAndDraft": true,
+      "fields": 191,
+      "computedStyles": 48
+    },
+    "spacex": {
+      "batch": 5,
+      "uid": "08b8c420-a015-5e0e-80bf-55fbf201d366",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "spacex 两类列表检索与同版首页",
+        "spacex 文档定位、对照、实例空态恢复与收藏筛选",
+        "spacex 下载包逐字节一致",
+        "spacex 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "SpaceX",
+        "黑白通栏航天摄影",
+        "Full bleed space",
+        "摄影",
+        "深色",
+        "航天任务",
+        "黑白"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-29.png",
+        "0fd9d715dd79/rollout-30.png",
+        "0fd9d715dd79/rollout-31.png",
+        "2bc7c1fd7c75/library-59.png"
+      ],
+      "htmlHash": "fba20728caa39973f3b033452b01d5fcf88ed52b6601eb195ac548c5c4e4af67",
+      "motionAndDraft": true,
+      "fields": 119,
+      "computedStyles": 34
+    },
+    "stripe": {
+      "batch": 5,
+      "uid": "93103632-f7b2-5801-9740-6f901c01863c",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "stripe 两类列表检索与同版首页",
+        "stripe 文档定位、对照、实例空态恢复与收藏筛选",
+        "stripe 下载包逐字节一致",
+        "stripe 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Stripe",
+        "紫色渐变与轻字重",
+        "Purple gradient",
+        "支付平台",
+        "明亮",
+        "渐变",
+        "紫色",
+        "金融"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-32.png",
+        "0fd9d715dd79/rollout-33.png",
+        "0fd9d715dd79/rollout-34.png",
+        "2bc7c1fd7c75/library-60.png"
+      ],
+      "htmlHash": "99a525138219b27365bc8db19ada80994cfc1ccd26db2ba837287fac1a66e479",
+      "motionAndDraft": true,
+      "fields": 202,
+      "computedStyles": 49
+    },
+    "supabase": {
+      "batch": 5,
+      "uid": "7b065c17-9d2b-5d34-b50e-f199937de2ac",
+      "platformRun": "0fd9d715dd79",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "supabase 两类列表检索与同版首页",
+        "supabase 文档定位、对照、实例空态恢复与收藏筛选",
+        "supabase 下载包逐字节一致",
+        "supabase 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Supabase",
+        "黑白表面与翠绿操作",
+        "Emerald developer",
+        "开发后台",
+        "开发者",
+        "明暗",
+        "绿色"
+      ],
+      "screenshots": [
+        "0fd9d715dd79/rollout-35.png",
+        "0fd9d715dd79/rollout-36.png",
+        "0fd9d715dd79/rollout-37.png",
+        "2bc7c1fd7c75/library-61.png"
+      ],
+      "htmlHash": "b5fd913989c1194a3ce157077308c0550e66c1db6b3599d5038d4ed89777015a",
+      "motionAndDraft": true,
+      "fields": 184,
+      "computedStyles": 53
+    },
+    "superhuman": {
+      "batch": 6,
+      "uid": "4bec8c65-7ae0-51b7-b95c-3dd63fb68bfd",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "superhuman 两类列表检索与同版首页",
+        "superhuman 文档定位、对照、实例空态恢复与收藏筛选",
+        "superhuman 下载包逐字节一致",
+        "superhuman 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Superhuman",
+        "深色紫光与键盘导向",
+        "Violet keyboard",
+        "SaaS",
+        "深色",
+        "紫色",
+        "邮件客户端",
+        "键盘"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-02.png",
+        "b93a15ae855a/rollout-03.png",
+        "b93a15ae855a/rollout-04.png",
+        "2bc7c1fd7c75/library-62.png"
+      ],
+      "htmlHash": "a399c2f03c606eb14b5e37c0c05120cf2a34d83d55a02226cec4bd01fc37e666",
+      "motionAndDraft": true,
+      "fields": 172,
+      "computedStyles": 41
+    },
+    "together.ai": {
+      "batch": 6,
+      "uid": "47fc9018-66b5-577e-801e-4106d88c2bc7",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "together.ai 两类列表检索与同版首页",
+        "together.ai 文档定位、对照、实例空态恢复与收藏筛选",
+        "together.ai 下载包逐字节一致",
+        "together.ai 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Together AI",
+        "近黑底与暖色光效",
+        "Warm glow AI",
+        "AI",
+        "暖色",
+        "模型服务",
+        "深色"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-05.png",
+        "b93a15ae855a/rollout-06.png",
+        "b93a15ae855a/rollout-07.png",
+        "2bc7c1fd7c75/library-63.png"
+      ],
+      "htmlHash": "3009fbd3ccf7b3d74f82f03950955db5b6ae803c924d1562ebd93e60e9f8c80e",
+      "motionAndDraft": true,
+      "fields": 265,
+      "computedStyles": 45
+    },
+    "uber": {
+      "batch": 6,
+      "uid": "cbe5d911-2e1f-5a1b-85f9-fdc2c78fb956",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "uber 两类列表检索与同版首页",
+        "uber 文档定位、对照、实例空态恢复与收藏筛选",
+        "uber 下载包逐字节一致",
+        "uber 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Uber",
+        "黑白图文与通栏摄影",
+        "Monochrome mobility",
+        "出行平台",
+        "摄影",
+        "极简",
+        "黑白"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-08.png",
+        "b93a15ae855a/rollout-09.png",
+        "b93a15ae855a/rollout-10.png",
+        "2bc7c1fd7c75/library-64.png"
+      ],
+      "htmlHash": "cc133c0f6f1957ef96cc985ed1d50032b38bbec89abc88513231ecedd1a9b2aa",
+      "motionAndDraft": true,
+      "fields": 254,
+      "computedStyles": 41
+    },
+    "vercel": {
+      "batch": 6,
+      "uid": "45a035f9-f9a5-5e35-9928-e9e0fa596243",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "vercel 两类列表检索与同版首页",
+        "vercel 文档定位、对照、实例空态恢复与收藏筛选",
+        "vercel 下载包逐字节一致",
+        "vercel 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Vercel",
+        "黑白细线技术网格",
+        "Technical grid",
+        "开发者",
+        "极简",
+        "网格",
+        "部署服务",
+        "黑白"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-11.png",
+        "b93a15ae855a/rollout-12.png",
+        "b93a15ae855a/rollout-13.png",
+        "2bc7c1fd7c75/library-65.png"
+      ],
+      "htmlHash": "6d976b89cea8db56e5db1408468476715a5a513c3a71abf122361b17be9a70e3",
+      "motionAndDraft": true,
+      "fields": 321,
+      "computedStyles": 71
+    },
+    "vodafone": {
+      "batch": 6,
+      "uid": "e3bf470c-1734-58d6-850a-2c0ef782cb20",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "vodafone 两类列表检索与同版首页",
+        "vodafone 文档定位、对照、实例空态恢复与收藏筛选",
+        "vodafone 下载包逐字节一致",
+        "vodafone 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Vodafone",
+        "品牌红与重字标题",
+        "Bold red",
+        "明亮",
+        "粗体",
+        "红色",
+        "通信套餐"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-14.png",
+        "b93a15ae855a/rollout-15.png",
+        "b93a15ae855a/rollout-16.png",
+        "2bc7c1fd7c75/library-66.png"
+      ],
+      "htmlHash": "63a95731bed2be96dfc79967566ca6ef7d3dfa876e154dd815dfb4a75abf7e79",
+      "motionAndDraft": true,
+      "fields": 215,
+      "computedStyles": 40
+    },
+    "voltagent": {
+      "batch": 6,
+      "uid": "f966ee6d-e7ba-5fe9-bb02-881be2b326f1",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "voltagent 两类列表检索与同版首页",
+        "voltagent 文档定位、对照、实例空态恢复与收藏筛选",
+        "voltagent 下载包逐字节一致",
+        "voltagent 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "VoltAgent",
+        "纯黑底与翠绿终端风",
+        "Emerald terminal",
+        "开发者",
+        "智能体工具",
+        "深色",
+        "等宽",
+        "绿色"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-17.png",
+        "b93a15ae855a/rollout-18.png",
+        "b93a15ae855a/rollout-19.png",
+        "2bc7c1fd7c75/library-67.png"
+      ],
+      "htmlHash": "b6d334e7ea59844652b0b87f8abdae1b9793c8aaea63bbd9b6f97d7275d43e0d",
+      "motionAndDraft": true,
+      "fields": 222,
+      "computedStyles": 46
+    },
+    "warp": {
+      "batch": 6,
+      "uid": "62e138b4-0ca7-5c66-b822-fd595a343262",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "warp 两类列表检索与同版首页",
+        "warp 文档定位、对照、实例空态恢复与收藏筛选",
+        "warp 下载包逐字节一致",
+        "warp 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Warp",
+        "深色细线终端",
+        "Warm dark terminal",
+        "开发者",
+        "暖色",
+        "深色",
+        "细描边",
+        "终端工具"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-20.png",
+        "b93a15ae855a/rollout-21.png",
+        "b93a15ae855a/rollout-22.png",
+        "2bc7c1fd7c75/library-68.png"
+      ],
+      "htmlHash": "b270c13316b12e065399c4a40f9d7181b18dde1e9f16bd17b00cf8bbd285b773",
+      "motionAndDraft": true,
+      "fields": 220,
+      "computedStyles": 41
+    },
+    "webflow": {
+      "batch": 6,
+      "uid": "ff6dcd3f-4914-50cf-b868-28488d3b5809",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "webflow 两类列表检索与同版首页",
+        "webflow 文档定位、对照、实例空态恢复与收藏筛选",
+        "webflow 下载包逐字节一致",
+        "webflow 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Webflow",
+        "黑白基础与多色分区",
+        "Multicolor web builder",
+        "SaaS",
+        "多彩",
+        "建站平台",
+        "黑白"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-23.png",
+        "b93a15ae855a/rollout-24.png",
+        "b93a15ae855a/rollout-25.png",
+        "2bc7c1fd7c75/library-69.png"
+      ],
+      "htmlHash": "18a51abc1be266df4a438ce2a8300b698d609f50e0353e21f6487dcd26b67579",
+      "motionAndDraft": true,
+      "fields": 254,
+      "computedStyles": 48
+    },
+    "wired": {
+      "batch": 6,
+      "uid": "aaecf9ad-1d83-5821-b391-4ad85c53fe34",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "wired 两类列表检索与同版首页",
+        "wired 文档定位、对照、实例空态恢复与收藏筛选",
+        "wired 下载包逐字节一致",
+        "wired 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "WIRED",
+        "报刊栏式与墨蓝链接",
+        "Newspaper columns",
+        "明亮",
+        "深度报道",
+        "网格",
+        "阅读"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-26.png",
+        "b93a15ae855a/rollout-27.png",
+        "b93a15ae855a/rollout-28.png",
+        "2bc7c1fd7c75/library-70.png"
+      ],
+      "htmlHash": "bcc0fee7a2d69edf6f3f0afede7948022abf5a9f526167fcd9502499689aaa2b",
+      "motionAndDraft": true,
+      "fields": 197,
+      "computedStyles": 34
+    },
+    "wise": {
+      "batch": 6,
+      "uid": "748bd39e-a157-57e1-a14e-e64c06f6c288",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "wise 两类列表检索与同版首页",
+        "wise 文档定位、对照、实例空态恢复与收藏筛选",
+        "wise 下载包逐字节一致",
+        "wise 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Wise",
+        "鼠尾草浅底与亮绿操作",
+        "Sage finance",
+        "明亮",
+        "绿色",
+        "跨境支付",
+        "金融"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-29.png",
+        "b93a15ae855a/rollout-30.png",
+        "b93a15ae855a/rollout-31.png",
+        "2bc7c1fd7c75/library-71.png"
+      ],
+      "htmlHash": "c18dad9d2c80ba62806adb100507c3b33e98a02c95de6266e013b0f3a7f077da",
+      "motionAndDraft": true,
+      "fields": 232,
+      "computedStyles": 51
+    },
+    "x.ai": {
+      "batch": 6,
+      "uid": "46c1aa44-4c1f-5618-9739-d2f2224e446d",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "x.ai 两类列表检索与同版首页",
+        "x.ai 文档定位、对照、实例空态恢复与收藏筛选",
+        "x.ai 下载包逐字节一致",
+        "x.ai 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "xAI",
+        "大尺度黑白科技风",
+        "Monumental monochrome",
+        "AI",
+        "深色",
+        "研究发布",
+        "黑白"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-32.png",
+        "b93a15ae855a/rollout-33.png",
+        "b93a15ae855a/rollout-34.png",
+        "2bc7c1fd7c75/library-72.png"
+      ],
+      "htmlHash": "c04ff6c6ba54cbbcf116a646fcb65626910d45dc9994004a289e82cd90083272",
+      "motionAndDraft": true,
+      "fields": 190,
+      "computedStyles": 42
+    },
+    "zapier": {
+      "batch": 6,
+      "uid": "711dae98-d687-5916-a389-ac326f0324da",
+      "platformRun": "b93a15ae855a",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "zapier 两类列表检索与同版首页",
+        "zapier 文档定位、对照、实例空态恢复与收藏筛选",
+        "zapier 下载包逐字节一致",
+        "zapier 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Zapier",
+        "暖白底与亮橙插画",
+        "Orange workflow",
+        "SaaS",
+        "插画",
+        "暖色",
+        "橙色",
+        "自动化流程"
+      ],
+      "screenshots": [
+        "b93a15ae855a/rollout-35.png",
+        "b93a15ae855a/rollout-36.png",
+        "b93a15ae855a/rollout-37.png",
+        "2bc7c1fd7c75/library-73.png"
+      ],
+      "htmlHash": "1fafd6b7ac21b27dc78d4aa1ac3e844ab8a8bc0d26efff7013d5966b6d644686",
+      "motionAndDraft": true,
+      "fields": 232,
+      "computedStyles": 40
+    },
+    "kraken": {
+      "batch": 7,
+      "uid": "3fc48707-03a4-5f0f-9adb-e2d36b75bcc8",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "kraken 两类列表检索与同版首页",
+        "kraken 文档定位、对照、实例空态恢复与收藏筛选",
+        "kraken 下载包逐字节一致",
+        "kraken 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Kraken",
+        "白底品牌紫交易界面",
+        "Purple soft shadow",
+        "数字资产",
+        "明亮",
+        "紫色",
+        "金融"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-02.png",
+        "714c52bb4081/rollout-03.png",
+        "714c52bb4081/rollout-04.png",
+        "2bc7c1fd7c75/library-74.png"
+      ],
+      "htmlHash": "0efde238ee209190138797ead762de52ae23766804f6885daa1970c198715edf",
+      "motionAndDraft": true,
+      "fields": 30,
+      "computedStyles": 19
+    },
+    "lamborghini": {
+      "batch": 7,
+      "uid": "8a759e7c-17e0-50cc-b55f-ef44d31f7321",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "lamborghini 两类列表检索与同版首页",
+        "lamborghini 文档定位、对照、实例空态恢复与收藏筛选",
+        "lamborghini 下载包逐字节一致",
+        "lamborghini 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Lamborghini",
+        "纯黑与金色奢华",
+        "Black gold luxury",
+        "摄影",
+        "深色",
+        "金色",
+        "高端车展"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-05.png",
+        "714c52bb4081/rollout-06.png",
+        "714c52bb4081/rollout-07.png",
+        "2bc7c1fd7c75/library-75.png"
+      ],
+      "htmlHash": "540188ad8e9c82b36041bafe084fdd05ee2a58f79c12ec5d5cf7c48be0ce6fde",
+      "motionAndDraft": true,
+      "fields": 43,
+      "computedStyles": 32
+    },
+    "lovable": {
+      "batch": 7,
+      "uid": "077aa151-6a16-5c72-a839-a3a85542b1c6",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "lovable 两类列表检索与同版首页",
+        "lovable 文档定位、对照、实例空态恢复与收藏筛选",
+        "lovable 下载包逐字节一致",
+        "lovable 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Lovable",
+        "奶油色纸感",
+        "Cream paper",
+        "AI",
+        "创意生成",
+        "暖色",
+        "留白"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-08.png",
+        "714c52bb4081/rollout-09.png",
+        "714c52bb4081/rollout-10.png",
+        "2bc7c1fd7c75/library-76.png"
+      ],
+      "htmlHash": "89cf9bc8c2512612410f1664d941f5dcc63935f19cc91416621c210663d988f3",
+      "motionAndDraft": true,
+      "fields": 28,
+      "computedStyles": 17
+    },
+    "mastercard": {
+      "batch": 7,
+      "uid": "8b5b23f5-30e9-5e86-bbaa-2dfc92e0c907",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "mastercard 两类列表检索与同版首页",
+        "mastercard 文档定位、对照、实例空态恢复与收藏筛选",
+        "mastercard 下载包逐字节一致",
+        "mastercard 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Mastercard",
+        "暖底与圆环形构图",
+        "Circular geometry",
+        "圆形",
+        "支付品牌",
+        "暖色",
+        "金融"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-11.png",
+        "714c52bb4081/rollout-12.png",
+        "714c52bb4081/rollout-13.png",
+        "2bc7c1fd7c75/library-77.png"
+      ],
+      "htmlHash": "7a28a5fc0b28765b3374950841f9cea0a8591cb5bec8e371404c585b4e12eeba",
+      "motionAndDraft": true,
+      "fields": 36,
+      "computedStyles": 25
+    },
+    "runwayml": {
+      "batch": 7,
+      "uid": "4ca3e4c1-04ab-5dc9-9ea4-c97accd38d44",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "runwayml 两类列表检索与同版首页",
+        "runwayml 文档定位、对照、实例空态恢复与收藏筛选",
+        "runwayml 下载包逐字节一致",
+        "runwayml 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Runway",
+        "电影摄影与编辑式黑白",
+        "Film editorial",
+        "AI",
+        "影像作品",
+        "摄影",
+        "黑白"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-14.png",
+        "714c52bb4081/rollout-15.png",
+        "714c52bb4081/rollout-16.png",
+        "2bc7c1fd7c75/library-78.png"
+      ],
+      "htmlHash": "adbcfac0b0c0a0305c6d55ef03b79f0b39cc9f42be71c5930c5ba01badb5ca90",
+      "motionAndDraft": true,
+      "fields": 38,
+      "computedStyles": 30
+    },
+    "sanity": {
+      "batch": 7,
+      "uid": "5a36250a-a4f7-5b99-b5ec-f76b2143f91a",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "sanity 两类列表检索与同版首页",
+        "sanity 文档定位、对照、实例空态恢复与收藏筛选",
+        "sanity 下载包逐字节一致",
+        "sanity 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Sanity",
+        "红色强调的内容版式",
+        "Red editorial",
+        "内容平台",
+        "深色",
+        "红色",
+        "阅读"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-17.png",
+        "714c52bb4081/rollout-18.png",
+        "714c52bb4081/rollout-19.png",
+        "2bc7c1fd7c75/library-79.png"
+      ],
+      "htmlHash": "bad2b87b01dce5de1fbb0c5d59254ba24ae2b99a4e1d9d3e819e1c15d1b44eab",
+      "motionAndDraft": true,
+      "fields": 38,
+      "computedStyles": 27
+    },
+    "spotify": {
+      "batch": 7,
+      "uid": "51bc0a8c-3ed9-53a8-a887-d2c77f50a4cb",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "spotify 两类列表检索与同版首页",
+        "spotify 文档定位、对照、实例空态恢复与收藏筛选",
+        "spotify 下载包逐字节一致",
+        "spotify 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Spotify",
+        "黑绿对比与专辑封面",
+        "Album wall",
+        "深色",
+        "绿色",
+        "音乐",
+        "音乐播放"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-20.png",
+        "714c52bb4081/rollout-21.png",
+        "714c52bb4081/rollout-22.png",
+        "2bc7c1fd7c75/library-80.png"
+      ],
+      "htmlHash": "169634c9f88be8e4ef7360574a5f2037b2864cdb6a1f54edbbc3b3e367d62351",
+      "motionAndDraft": true,
+      "fields": 36,
+      "computedStyles": 25
+    },
+    "starbucks": {
+      "batch": 7,
+      "uid": "9eabe471-2af4-52ec-8f7a-671ef41600d8",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "starbucks 两类列表检索与同版首页",
+        "starbucks 文档定位、对照、实例空态恢复与收藏筛选",
+        "starbucks 下载包逐字节一致",
+        "starbucks 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Starbucks",
+        "暖米白与四阶品牌绿",
+        "Layered green cafe",
+        "暖色",
+        "绿色",
+        "餐饮",
+        "饮品菜单"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-23.png",
+        "714c52bb4081/rollout-24.png",
+        "714c52bb4081/rollout-25.png",
+        "2bc7c1fd7c75/library-81.png"
+      ],
+      "htmlHash": "c878499849dd3b9e1d76158b046ba8374693776c77044132e9150fdb632fdcdc",
+      "motionAndDraft": true,
+      "fields": 39,
+      "computedStyles": 28
+    },
+    "tesla": {
+      "batch": 7,
+      "uid": "6ae9aa83-83ff-571b-a614-687390d62ab5",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "tesla 两类列表检索与同版首页",
+        "tesla 文档定位、对照、实例空态恢复与收藏筛选",
+        "tesla 下载包逐字节一致",
+        "tesla 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "Tesla",
+        "全屏摄影与精简控件",
+        "Fullscreen minimal",
+        "摄影",
+        "极简",
+        "留白",
+        "车型展示"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-26.png",
+        "714c52bb4081/rollout-27.png",
+        "714c52bb4081/rollout-28.png",
+        "2bc7c1fd7c75/library-82.png"
+      ],
+      "htmlHash": "0f25d9d3cf24b1e07a5791f4fc5190b47397efc10fd40d16b26e66239c17edb8",
+      "motionAndDraft": true,
+      "fields": 27,
+      "computedStyles": 16
+    },
+    "theverge": {
+      "batch": 7,
+      "uid": "aa8d0e8f-7920-5dec-834b-cabcaaebd151",
+      "platformRun": "714c52bb4081",
+      "libraryRun": "2bc7c1fd7c75",
+      "checks": [
+        "theverge 两类列表检索与同版首页",
+        "theverge 文档定位、对照、实例空态恢复与收藏筛选",
+        "theverge 下载包逐字节一致",
+        "theverge 关键词命中、收藏往返、最近浏览及独立打开"
+      ],
+      "keywords": [
+        "The Verge",
+        "荧光配色的杂志版式",
+        "Neon magazine",
+        "多彩",
+        "深色",
+        "科技媒体",
+        "阅读"
+      ],
+      "screenshots": [
+        "714c52bb4081/rollout-29.png",
+        "714c52bb4081/rollout-30.png",
+        "714c52bb4081/rollout-31.png",
+        "2bc7c1fd7c75/library-83.png"
+      ],
+      "htmlHash": "a5bad1bee00ccfa752ad27e2df56e8e745ab7b2da5c36c31ca62e1c17572f628",
+      "motionAndDraft": true,
+      "fields": 39,
+      "computedStyles": 28
+    }
+  }
+}

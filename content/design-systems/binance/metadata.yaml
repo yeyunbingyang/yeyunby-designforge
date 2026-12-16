@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: binance
+type: design-system
+brand: Binance
+status: review
+style:
+  name: 黑金高对比行情台
+  nameEn: Black gold trading
+  summary: 暗色表面压低辅助信息，亮黄让关键操作从行情中跳出。适合金融行情，不适合儿童绘本。
+  overview: Black gold trading · Binance
+  aliases:
+  - 黑底金黄交易台
+  - Black gold trading
+  tags:
+  - 深色
+  - 黄色
+  - 高密度
+  - 金融行情
+  suitableFor:
+  - 金融行情
+  unsuitableFor:
+  - 儿童绘本
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 在深灰行情表上用金色突出主要操作。涨跌配色同时配上正负号，便于快速扫读。
+source:
+  url: https://getdesign.md/binance/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/binance
+  originalHash: 562884b026861862a69079e91eeafbccd5a0afa0fdf0f29a55ca2e698a32583f
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 5abdf2b91d92102be49757e7d08d471defddb08ab506dd5f484e342393c62076
+  specificationHash: 562884b026861862a69079e91eeafbccd5a0afa0fdf0f29a55ca2e698a32583f
+  translationHash: 8ea5e40ee5c362278eaabbbc68f422978eaed5caedb77dc7f068dcba6acf3dee
+  coverSourceHash: 5abdf2b91d92102be49757e7d08d471defddb08ab506dd5f484e342393c62076
+cover:
+  source: index.html
+  hash: 7decaa288ecfe73b4f86bd3b3ef419e604ac28442999235a565575b1c7294a0b
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:01+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: binance
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/binance/specification/DESIGN.md: 562884b026861862a69079e91eeafbccd5a0afa0fdf0f29a55ca2e698a32583f
+      content/design-systems/binance/localized/preview.html: 9668b6d7a85a9ea7725a735b11fe7b731fcf5c83d921b5411e30396f3d27202b
+      content/design-systems/binance/localized/DESIGN.zh.md: fc5a6598c7b8e8f9c07f3819f480361be47b554f16ce14d987a6db52a089e992
+      content/design-systems/binance/style.yaml: 0739f8867e79ca4ed95467fb23d6ca3bc6bc676da60d1261d005b8a7ad9add20
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/binance
+  batch: 1
+experience:
+  id: binance-lab
+  title: 价格区间提醒
+  type: local-teaching
+  parameter: 提醒阈值
+  action: 创建提醒
+  engine: DesignForgeDemo
+  motion: 蜡烛图聚合

@@ -1,0 +1,122 @@
+schemaVersion: 3
+id: sentry
+type: design-system
+brand: Sentry
+status: review
+style:
+  name: 深紫电绿插画风
+  nameEn: Electric illustration
+  summary: 电绿色图形从深紫底色跳出，让故障排查工具更有辨识度。适合异常监控，不适合舒缓阅读。
+  overview: Electric illustration · Sentry
+  aliases:
+  - 深紫背景与电光绿插画
+  - Electric illustration
+  tags:
+  - 深色
+  - 紫色
+  - 插画
+  - 开发者
+  - 异常监控
+  suitableFor:
+  - 异常监控
+  unsuitableFor:
+  - 舒缓阅读
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 深紫背景用电绿色提示异常数量。堆栈采用等宽排列，便于定位重复记录。
+source:
+  url: https://getdesign.md/sentry/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/sentry
+  originalHash: 236737d73ea8319402b67aacc2eaad0eccce863c5f14a852193fd923ee4392cc
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 7bb448be63b2262d0eccd6b52ae8076e080289d3a5fef1bd9f71ffc228f35300
+  specificationHash: 236737d73ea8319402b67aacc2eaad0eccce863c5f14a852193fd923ee4392cc
+  translationHash: ada94d0a625b0122f54248791916989a847d75c85300173a21fcac6c9aea38bc
+  coverSourceHash: 7bb448be63b2262d0eccd6b52ae8076e080289d3a5fef1bd9f71ffc228f35300
+cover:
+  source: index.html
+  hash: 3e437e9b4f373f279a6a53d622ec5113a170b88ebd99bf3199be62de1b4a4075
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:19+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: sentry
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/sentry/specification/DESIGN.md: 236737d73ea8319402b67aacc2eaad0eccce863c5f14a852193fd923ee4392cc
+      content/design-systems/sentry/localized/preview.html: 6be7619c9d7258eaa252a21c6b54324c4408565c41b0c0d4e1052f3c4b2d5259
+      content/design-systems/sentry/localized/DESIGN.zh.md: 890eaca311dc47f5045c2b7dafbd3a7581de0c7df229e40aebb82ab93d9386e4
+      content/design-systems/sentry/style.yaml: 22c4d7579f6de7c4f1ac230b300d9fa4e33d82e143e8234674c8e96808ba2622
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/sentry
+  batch: 5
+experience:
+  id: sentry-lab
+  title: 按版本归并异常
+  type: local-teaching
+  parameter: 错误次数下限
+  action: 合并同类异常
+  engine: DesignForgeDemo
+  motion: 异常脉冲

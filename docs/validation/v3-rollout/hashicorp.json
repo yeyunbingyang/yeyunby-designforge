@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "hashicorp",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "0d9c700ddb27beb9682ff149cde490ea78e9b012bd63b13e95371e61e8e2681e",
+        "DESIGN.zh.md": "5ea4d6bc216f1339df6ba105a5d7d8b1a7522e966d9a23699a66e6e7e0ca0ea9",
+        "index.html": "7f74edfe7268814d37daa173583a22e54e747c8c8137edc33ef8b067482cefd5",
+        "cover.webp": "1f92f6587a8d2c2c5194b3878a0c6092bfda2feb675bdc6bc46f56a03e4f1048",
+        "metadata.yaml": "38a7cd05c950c239b418ba83b82c24d19f7d04e138dd2be696a1fb5ba19982fa"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 215 个字段，例如 colors.accent-blue, colors.amber-100, colors.amber-200",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 218 项，差异 0 项",
+        "content\\design-systems\\hashicorp\\DESIGN.md SHA256=0d9c700ddb27beb9682ff149cde490ea78e9b012bd63b13e95371e61e8e2681e",
+        "content\\design-systems\\hashicorp\\index.html SHA256=7f74edfe7268814d37daa173583a22e54e747c8c8137edc33ef8b067482cefd5",
+        "content\\design-systems\\hashicorp\\DESIGN.zh.md SHA256=5ea4d6bc216f1339df6ba105a5d7d8b1a7522e966d9a23699a66e6e7e0ca0ea9",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 59 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "501559452c4672993dc69cda4dd23f3fc8afdb0d65dbe8e4926cba5a73c24dcb",
+        "workflow.yaml": "0383ce39199efb5a554db735b5e02c2b8c49eb66b4e8697865275104657892f6",
+        "specification/DESIGN.md": "0d9c700ddb27beb9682ff149cde490ea78e9b012bd63b13e95371e61e8e2681e",
+        "localized/DESIGN.zh-en.md": "457a83648100f335b4f682ebd22782df1772ff3be865342d7987fa13c4e8a5df",
+        "localized/DESIGN.zh.md": "5ea4d6bc216f1339df6ba105a5d7d8b1a7522e966d9a23699a66e6e7e0ca0ea9",
+        "localized/directory-hero.webp": "dd79a42e2cc55d7690773ad2e51261228967e9b4022e415cf9b6ac016052635d",
+        "localized/preview-dark.html": "a6379d0e1c862f518a1fb4edee36dc69744df6154e789d72382372ae172f4a5f",
+        "localized/preview.html": "1b49fee558bb4e7ab09cfa641c30c792143f4cd1945b932332910f3ccf77276b"
+      },
+      "missing": [],
+      "id": "hashicorp",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

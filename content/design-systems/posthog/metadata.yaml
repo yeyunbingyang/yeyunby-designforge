@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: posthog
+type: design-system
+brand: PostHog
+status: review
+style:
+  name: 暖底手绘技术插画
+  nameEn: Hand drawn analytics
+  summary: 手绘图形缓和分析工具的技术感，暖灰底让橙色提示醒目。适合分析工具，不适合正式公报。
+  overview: Hand drawn analytics · PostHog
+  aliases:
+  - 暖底手绘分析界面
+  - Hand drawn analytics
+  tags:
+  - 暖色
+  - 插画
+  - 开发者
+  - 分析工具
+  suitableFor:
+  - 分析工具
+  unsuitableFor:
+  - 正式公报
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 暖底图表和手绘风标注减轻分析界面的压迫感，漏斗用同一基线比较各步人数。
+source:
+  url: https://getdesign.md/posthog/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/posthog
+  originalHash: d4896f4429e0e57e193a429c999a423f3045b1cbb66fa14a57fd7afd62fb9ac6
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 6e1ba76d693ecda33b8495144fb7aec95c439e888407fefedc2f41b3180ac6d4
+  specificationHash: d4896f4429e0e57e193a429c999a423f3045b1cbb66fa14a57fd7afd62fb9ac6
+  translationHash: 38fa18d9327370ba4157279e72cf46f3f023bb85d33e34509d9ecf1b0a1dd946
+  coverSourceHash: 6e1ba76d693ecda33b8495144fb7aec95c439e888407fefedc2f41b3180ac6d4
+cover:
+  source: index.html
+  hash: 9b9b0ff497ceebb8cc3e4fe779320584dcc1b97417dafc0cb63b0e3589deff30
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:25+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: posthog
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/posthog/specification/DESIGN.md: d4896f4429e0e57e193a429c999a423f3045b1cbb66fa14a57fd7afd62fb9ac6
+      content/design-systems/posthog/localized/preview.html: 54e334482d00b999784775b0f9f1f92abfb3ff1b2612e9c01875458482fe00f5
+      content/design-systems/posthog/localized/DESIGN.zh.md: faba8fc32d60225e4e80ca1ebf3db9b7fd77585c7568e8cf7c036b9d20f1e1e2
+      content/design-systems/posthog/style.yaml: c42058b5084d87f6212eaa9027d49bcb6490ea47ca7105f9ce670ee1a245ff30
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/posthog
+  batch: 4
+experience:
+  id: posthog-lab
+  title: 诊断转化漏斗
+  type: local-teaching
+  parameter: 观察天数
+  action: 对照流失
+  engine: DesignForgeDemo
+  motion: 漏斗收窄

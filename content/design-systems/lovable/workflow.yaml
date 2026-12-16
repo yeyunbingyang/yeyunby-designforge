@@ -1,0 +1,24 @@
+asset: lovable
+mode: compare
+status: draft
+inputs:
+  content/design-systems/lovable/specification/DESIGN.md: 7fb15e14da5086d133fd367ce75ec7353a157978c476a38d8bdf9e934297d366
+  content/design-systems/lovable/localized/preview.html: decc0233a8e63dad578ca320378de37b81b5f04baf80eec316c4f1256bf9f2a3
+  content/design-systems/lovable/localized/DESIGN.zh.md: e10bc74932b6c4ba3e979325cb0985059852506a3b2dbd4b357ea3729b9d6e03
+  content/design-systems/lovable/style.yaml: 031bd3c5c898985bfb8c43f0dfd254aa21d1a7bdd494df23d628f9f0a1f73971
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

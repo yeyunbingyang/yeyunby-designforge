@@ -59,3 +59,18 @@
 ## 8. 完成定义
 
 只有在构建、健康检查和资源哈希核验实际通过后，才能标记对应项目完成。规划文档和目录骨架不代表全部业务功能已经实现。
+
+## 第三阶段 · 增量接入
+
+不移动旧目录，不对存档执行格式化。旧版清单记录的是旧 Git 快照，新增文件由数据库重扫发现，不回填到历史清单。
+
+| 来源 | 当前资产 | 核对方法 |
+|---|---|---|
+| content/design-systems 现有文件 | 原路径 | Git 目录映射、工作树文件摘要与库内 SHA-256 |
+| docs/product/design-system-style-drafts.yaml | 三个对应目录内的 style.yaml | 原字段一致，新加品牌与证据，旧稿作为历史快照 |
+| 已有规范、译稿、样张和风格 | 相同品牌目录 workflow.yaml | 三份输入记录按 compare 初始化，未验证环节不填完成 |
+| docs/prototypes/interaction-workshop.html | content/instances/interaction-workshop/index.html | 字节相同，另建实例清单 |
+| 设计系统预览需求中的恢复流程 | content/interactions/search-recovery | 新编案例和关联，不当作品牌官方行为 |
+| 旧页面模板 | content/page-patterns/real-projects 原址 | 由 page-patterns.json 登记，无重复复制 |
+
+运行 [核对脚本](../../tools/verify_inventory.py)检查当前库、旧 Git 路径、静态相对资源、导入引用、批处理与 Manifest。切换旧入口仍需另行完成全功能验收。

@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: revolut
+type: design-system
+brand: Revolut
+status: review
+style:
+  name: 暗场钴蓝紫金融风
+  nameEn: Cobalt fintech
+  summary: 钴蓝和紫色在暗底形成焦点，金融服务入口呈现舞台感。适合金融应用，不适合印刷新闻。
+  overview: Cobalt fintech · Revolut
+  aliases:
+  - 黑底钴蓝紫金融风
+  - Cobalt fintech
+  tags:
+  - 深色
+  - 蓝色
+  - 紫色
+  - 金融
+  - 金融应用
+  suitableFor:
+  - 金融应用
+  unsuitableFor:
+  - 印刷新闻
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 深色画布托起钴蓝和紫色卡面。额度和剩余额度分层呈现，操作入口保持紧凑。
+source:
+  url: https://getdesign.md/revolut/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/revolut
+  originalHash: 83612891b690e4f50ebfd291ad608d085c97c5d18bc379abc84c12676b4b50d0
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: c048934867118fe2aa502fdc0ec7f807e4ddb377f9907a1f94a5e59a64d7c6e9
+  specificationHash: 83612891b690e4f50ebfd291ad608d085c97c5d18bc379abc84c12676b4b50d0
+  translationHash: 3a2bdd3c46da6a0f8a6befb91b745681838bf7846c79251561aa64433dc5ac64
+  coverSourceHash: c048934867118fe2aa502fdc0ec7f807e4ddb377f9907a1f94a5e59a64d7c6e9
+cover:
+  source: index.html
+  hash: b2240b41a3b555a3431896a28c7e2e4b702d72128ad86e7ad4c866da38301274
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:17+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: revolut
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/revolut/specification/DESIGN.md: 83612891b690e4f50ebfd291ad608d085c97c5d18bc379abc84c12676b4b50d0
+      content/design-systems/revolut/localized/preview.html: eb1937162a171b03b6534d73b4e7ad6d9508e407004c69908c786971bab3bbee
+      content/design-systems/revolut/localized/DESIGN.zh.md: e040d9bd8ddd12d061e8794f209fcd8ff5930dfce22c93366e12c124af5b0318
+      content/design-systems/revolut/style.yaml: 08151a680957090e3bf645f3a0ef40bf94e8a777bb6b0fa2bb299e6599492c53
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/revolut
+  batch: 5
+experience:
+  id: revolut-lab
+  title: 设置虚拟卡限额
+  type: local-teaching
+  parameter: 限额
+  action: 保存限额
+  engine: DesignForgeDemo
+  motion: 虚拟卡翻面

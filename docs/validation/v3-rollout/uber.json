@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "uber",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "251ea40ead2d37007cbf0f53d08d3aeb46c56d6e786a8ef1f801765eb665ee6a",
+        "DESIGN.zh.md": "00215dbb70664730e00f27abd695e08defd98a2a8fdbf0598cc36ab1db77b189",
+        "index.html": "cc133c0f6f1957ef96cc985ed1d50032b38bbec89abc88513231ecedd1a9b2aa",
+        "cover.webp": "f2bd19d985af19ed1ee93e41bc1a836c55cdd42639cffb73baac6ee10f558048",
+        "metadata.yaml": "005284465ce235d04c8efd38035b1b5b964b1fcd11337b318107eca5f7d16086"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 251 个字段，例如 colors.black-elevated, colors.body, colors.canvas",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 254 项，差异 0 项",
+        "content\\design-systems\\uber\\DESIGN.md SHA256=251ea40ead2d37007cbf0f53d08d3aeb46c56d6e786a8ef1f801765eb665ee6a",
+        "content\\design-systems\\uber\\index.html SHA256=cc133c0f6f1957ef96cc985ed1d50032b38bbec89abc88513231ecedd1a9b2aa",
+        "content\\design-systems\\uber\\DESIGN.zh.md SHA256=00215dbb70664730e00f27abd695e08defd98a2a8fdbf0598cc36ab1db77b189",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 41 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "f81dfd6705ef39895367be9cf027ed98e3ee3776e8b06e62a54f6be3efc42048",
+        "workflow.yaml": "4c52e28136f45119fe3d6496d207d0130d2932ad0415c9c209eb470bc7b7ff64",
+        "specification/DESIGN.md": "251ea40ead2d37007cbf0f53d08d3aeb46c56d6e786a8ef1f801765eb665ee6a",
+        "localized/DESIGN.zh-en.md": "e5c55a23c1ee8887d2474e17536afc1ac42cf6ee9daf2ad5f5486ae268897c4a",
+        "localized/DESIGN.zh.md": "00215dbb70664730e00f27abd695e08defd98a2a8fdbf0598cc36ab1db77b189",
+        "localized/directory-hero.webp": "07ae8e904c8e71b909fc65f7ddfcff745f233a6bdc16b0ad91ff121cdde87034",
+        "localized/preview-dark.html": "362ebb5f9603b816227f0bac3b6fc9786c1b415b66f2c17d3e004710014c86ce",
+        "localized/preview.html": "565d03d9ecb87ade0960d7e44a14e91f13c20c102aac1a8a3724b40d6e2bf683"
+      },
+      "missing": [],
+      "id": "uber",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

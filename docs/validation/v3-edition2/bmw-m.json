@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "bmw-m",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "67961d8e1ea2acace102df2053b27946c6e396e8edab01e6fc6a95876272344c",
+        "DESIGN.zh.md": "3c4120cf66f930be8c0f4c19e1ba93cf4bbc8acf714be46d26192e19bd33fe30",
+        "index.html": "076a68a514c2219c0b09998704f009fd404e1fa86f61921dbe04b9bba2496d15",
+        "cover.webp": "a4122082c0403ea826e69ac3af8ac066962067f55ff4512ccc18b7afd45f58d1",
+        "metadata.yaml": "4e1329ee14c9736be0fd2ef11c7bca231bcc8f01eca85841f7124b368e822a7a"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 194 个字段，例如 colors.bmw-blue, colors.body, colors.body-strong",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 197 项，差异 0 项",
+        "content\\design-systems\\bmw-m\\DESIGN.md SHA256=67961d8e1ea2acace102df2053b27946c6e396e8edab01e6fc6a95876272344c",
+        "content\\design-systems\\bmw-m\\index.html SHA256=076a68a514c2219c0b09998704f009fd404e1fa86f61921dbe04b9bba2496d15",
+        "content\\design-systems\\bmw-m\\DESIGN.zh.md SHA256=3c4120cf66f930be8c0f4c19e1ba93cf4bbc8acf714be46d26192e19bd33fe30",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 47 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "1cdeb88f5866ca137f435090a1b0f374c75c1558fc1d58cddb9d84427ed8a730",
+        "workflow.yaml": "b6ea3eec12e506000ccb8f30c2427a6235807e33019138c3495f3001393f317e",
+        "specification/DESIGN.md": "67961d8e1ea2acace102df2053b27946c6e396e8edab01e6fc6a95876272344c",
+        "localized/DESIGN.zh-en.md": "083f8a412b427eded5797bb281e2e42fe03bfdb93d7cad03b6f259f85afd5e6a",
+        "localized/DESIGN.zh.md": "8d8b604e2dad1734a5841faade2b2f351c5d5f8d4f7691b8c43b14bee824f0e8",
+        "localized/directory-hero.webp": "d5a5b4ad6312c3cfb6906ef7f9660948a3208378f44d5785d82e3f3c3824d302",
+        "localized/preview-dark.html": "49e71d6f7c6080446ca6e312f1d8a65a4c7da31006e2cd99bb7da1b2099be46d",
+        "localized/preview.html": "bcf78a770bc6b869353df3049a1f99b6a8f07f5024186cb6b627dddd37b633f5"
+      },
+      "missing": [],
+      "id": "bmw-m",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

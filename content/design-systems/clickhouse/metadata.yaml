@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: clickhouse
+type: design-system
+brand: ClickHouse
+status: review
+style:
+  name: 黑底酸黄技术排版
+  nameEn: Acid yellow tech
+  summary: 近黑画布上用酸黄标记重点，紧凑的技术文字保留信息密度。适合数据库产品，不适合生活方式杂志。
+  overview: Acid yellow tech · ClickHouse
+  aliases:
+  - 亮黄与技术排版
+  - Acid yellow tech
+  tags:
+  - 深色
+  - 黄色
+  - 开发者
+  - 数据库产品
+  suitableFor:
+  - 数据库产品
+  unsuitableFor:
+  - 生活方式杂志
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 在黑色终端中用酸黄色标出查询动作。语句和结果采用等宽列，方便对照。
+source:
+  url: https://getdesign.md/clickhouse/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/clickhouse
+  originalHash: 4aafbc64048dbdae82db2ff15937c456bd63ff5223795efa13581a6414061a6a
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: d9dc0d902c27356edc8e7a1d80b6b16dfbbc2f2a452fcded645f052386caba2a
+  specificationHash: 4aafbc64048dbdae82db2ff15937c456bd63ff5223795efa13581a6414061a6a
+  translationHash: 1ab69b559b5e5cedf60bbbf33d16cae6a5861d9785ba5ecbc51f4c5cbebaea58
+  coverSourceHash: d9dc0d902c27356edc8e7a1d80b6b16dfbbc2f2a452fcded645f052386caba2a
+cover:
+  source: index.html
+  hash: 95b5a9e65252a6d436fc13b84de36f5cad5ecbdb853e52e155953a9bce222b04
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:10+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: clickhouse
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/clickhouse/specification/DESIGN.md: 4aafbc64048dbdae82db2ff15937c456bd63ff5223795efa13581a6414061a6a
+      content/design-systems/clickhouse/localized/preview.html: 53108ea83da0a65770d06c22fd9c7c10513b9422d93d42055c55d89ff9b9b690
+      content/design-systems/clickhouse/localized/DESIGN.zh.md: 67d57705e7cb1869ee46207616c285d9dfbcfc09297500668c5b5ee3aa7d1ea2
+      content/design-systems/clickhouse/style.yaml: 569717419da9bc53e3d35edcdfe7d8cba5351ab443ef02bd70b3d3b03a35a9fa
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/clickhouse
+  batch: 1
+experience:
+  id: clickhouse-lab
+  title: 聚合访问日志
+  type: local-teaching
+  parameter: 最少访问量
+  action: 运行聚合
+  engine: DesignForgeDemo
+  motion: 列式压缩

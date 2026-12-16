@@ -1,0 +1,18 @@
+status: draft
+brand: Vodafone
+styleName: 高饱和红重字标题
+summary: 大号粗标题和鲜红色建立强烈信息主次，套餐入口醒目。适合通信套餐，不适合低干扰写作。
+aliases:
+- 品牌红与重字标题
+- Bold red
+tags:
+- 明亮
+- 红色
+- 粗体
+- 通信套餐
+overview: Bold red · Vodafone
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「品牌红与重字标题」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #e60000、ink #25282b'

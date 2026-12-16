@@ -1,0 +1,25 @@
+asset: sanity
+mode: compare
+status: draft
+inputs:
+  content/design-systems/sanity/specification/DESIGN.md: 56d6de7be296286a8d3ff4e2325e713fcba4439fd60f432a689c6d7387744040
+  content/design-systems/sanity/localized/preview.html: 0974ff3d8a935a24c0bd899cf5d36849bed3338403a4e226eee5d1a8ce304f68
+  content/design-systems/sanity/localized/DESIGN.zh.md: de7f430c84f1dea9d542ca893a06c888606cbb941b47e9b0469d3ac88afc6b00
+  content/design-systems/sanity/style.yaml: 56f7013166df8d0581c9973228ac39c66218c4d6a18e35001f4be4b4561de30a
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

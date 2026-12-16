@@ -1,0 +1,25 @@
+asset: renault
+mode: compare
+status: draft
+inputs:
+  content/design-systems/renault/specification/DESIGN.md: d1dfb43d9ee268a113c3047f25c9a844fabdea17aa6dad2d9c9d7125b68445cb
+  content/design-systems/renault/localized/preview.html: 8f8655bf49d7a855789ef101ab6a92b44bd8276186151b68af55cf854f97b159
+  content/design-systems/renault/localized/DESIGN.zh.md: e48256fefe8841672c6a81dac21ce6720d7269df7ae04495e2bb46aacd79e873
+  content/design-systems/renault/style.yaml: 2945563eedb46b2bad481fd48320d8ca61e8d4e79b341291e77815daf4e148a4
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

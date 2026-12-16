@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "posthog",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "d4896f4429e0e57e193a429c999a423f3045b1cbb66fa14a57fd7afd62fb9ac6",
+        "DESIGN.zh.md": "38fa18d9327370ba4157279e72cf46f3f023bb85d33e34509d9ecf1b0a1dd946",
+        "index.html": "6e1ba76d693ecda33b8495144fb7aec95c439e888407fefedc2f41b3180ac6d4",
+        "cover.webp": "9b9b0ff497ceebb8cc3e4fe779320584dcc1b97417dafc0cb63b0e3589deff30",
+        "metadata.yaml": "2e0125a9387d42005a346f550a24e30bfc4e0ce8db0ddb59bc4fb2a7d48353c5"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 289 个字段，例如 colors.accent-blue, colors.accent-blue-soft, colors.accent-green",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 292 项，差异 0 项",
+        "content\\design-systems\\posthog\\DESIGN.md SHA256=d4896f4429e0e57e193a429c999a423f3045b1cbb66fa14a57fd7afd62fb9ac6",
+        "content\\design-systems\\posthog\\index.html SHA256=6e1ba76d693ecda33b8495144fb7aec95c439e888407fefedc2f41b3180ac6d4",
+        "content\\design-systems\\posthog\\DESIGN.zh.md SHA256=38fa18d9327370ba4157279e72cf46f3f023bb85d33e34509d9ecf1b0a1dd946",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 63 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "c42058b5084d87f6212eaa9027d49bcb6490ea47ca7105f9ce670ee1a245ff30",
+        "workflow.yaml": "741b2319c4730489cfc564558cbdb663812e7fca7038495e3c74789771b00657",
+        "specification/DESIGN.md": "d4896f4429e0e57e193a429c999a423f3045b1cbb66fa14a57fd7afd62fb9ac6",
+        "localized/DESIGN.zh-en.md": "92619b9ba241ee2ad58fce4b77c5ceec511b7dcbc2121afb3d9413acf4adb5ef",
+        "localized/DESIGN.zh.md": "faba8fc32d60225e4e80ca1ebf3db9b7fd77585c7568e8cf7c036b9d20f1e1e2",
+        "localized/directory-hero.webp": "35a9e10d55c08e9fe2420dba528aecbfa6492094c9881763d7580372d47ebc21",
+        "localized/preview-dark.html": "d760bf1b012337618b751e52b3f2ba0eb9be4d07cd1e6a4cc8551c742e52e2b2",
+        "localized/preview.html": "54e334482d00b999784775b0f9f1f92abfb3ff1b2612e9c01875458482fe00f5"
+      },
+      "missing": [],
+      "id": "posthog",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

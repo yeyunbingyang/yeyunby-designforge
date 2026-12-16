@@ -1,0 +1,24 @@
+asset: uber
+mode: compare
+status: draft
+inputs:
+  content/design-systems/uber/specification/DESIGN.md: 251ea40ead2d37007cbf0f53d08d3aeb46c56d6e786a8ef1f801765eb665ee6a
+  content/design-systems/uber/localized/preview.html: 565d03d9ecb87ade0960d7e44a14e91f13c20c102aac1a8a3724b40d6e2bf683
+  content/design-systems/uber/localized/DESIGN.zh.md: 00215dbb70664730e00f27abd695e08defd98a2a8fdbf0598cc36ab1db77b189
+  content/design-systems/uber/style.yaml: f81dfd6705ef39895367be9cf027ed98e3ee3776e8b06e62a54f6be3efc42048
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

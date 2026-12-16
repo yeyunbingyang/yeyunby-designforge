@@ -1,0 +1,24 @@
+asset: coinbase
+mode: compare
+status: draft
+inputs:
+  content/design-systems/coinbase/specification/DESIGN.md: cafa76255876efe759e0bf1d4c339a11e056666f533f13b3fd0f1a84870ed25e
+  content/design-systems/coinbase/localized/preview.html: 4b5c993bdb0d5649dc73a61323463ca7aa42038c9b271dff3b2ec461a5f1c390
+  content/design-systems/coinbase/localized/DESIGN.zh.md: 41ba8140ffc0bad58555305114cb958e18d34d30a6a601a348a1a84fea392a88
+  content/design-systems/coinbase/style.yaml: bed2ee8a3046b0ca210ac902097cb49f3a089e10637884235094c83b1200376c
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

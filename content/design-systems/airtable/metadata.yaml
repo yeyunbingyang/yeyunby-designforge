@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: airtable
+type: design-system
+brand: Airtable
+status: review
+style:
+  name: 白底彩色模块编排
+  nameEn: Modular editorial
+  summary: 白底和深色标题保持阅读顺序，彩色模块区分不同工作流程。适合协作工具，不适合单图展览。
+  overview: Modular editorial · Airtable
+  aliases:
+  - 多彩模块编辑风
+  - Modular editorial
+  tags:
+  - 明亮
+  - 多彩
+  - SaaS
+  - 协作工具
+  suitableFor:
+  - 协作工具
+  unsuitableFor:
+  - 单图展览
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 浅底网格保证字段整齐，彩色标签让同一条记录在表格和看板里都容易辨认。
+source:
+  url: https://getdesign.md/airtable/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/airtable
+  originalHash: 7b32869de7c2ab3829f9b9defa43032672b17065ea15d099fd71d9eaf71f6368
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 40325c49efab1a4aa63ec1e821505655f1875c18975d4c0fdbe3dfc42ea4bcec
+  specificationHash: 7b32869de7c2ab3829f9b9defa43032672b17065ea15d099fd71d9eaf71f6368
+  translationHash: d5d59266dd3f26cd6e0ea985a3d4ca5bdb025f773b8a3824913ba69554f295e6
+  coverSourceHash: 40325c49efab1a4aa63ec1e821505655f1875c18975d4c0fdbe3dfc42ea4bcec
+cover:
+  source: index.html
+  hash: 60fe7fa4ebb42cbee10e1508bc5d5cafc488d7bca9cd89e6a9b103e819609dee
+  dependencies: {}
+  generatedAt: '2026-12-14T15:12:58+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: airtable
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/airtable/specification/DESIGN.md: 7b32869de7c2ab3829f9b9defa43032672b17065ea15d099fd71d9eaf71f6368
+      content/design-systems/airtable/localized/preview.html: fdb0245a25f1f92116f20cd658fed87391d1553c49e105a13902af84a0a1f1d4
+      content/design-systems/airtable/localized/DESIGN.zh.md: 33fc23cebc17000b722e7677000ead17ac2faa96c7da65d5a16a55eab2f8431f
+      content/design-systems/airtable/style.yaml: 18b265a974b5e1121c0fafdbfa13e8b6d271d2a65139d287caa7b7a709d41355
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/airtable
+  batch: 1
+experience:
+  id: airtable-lab
+  title: 排期表转看板
+  type: local-teaching
+  parameter: 列宽
+  action: 移动记录
+  engine: DesignForgeDemo
+  motion: 字段分组

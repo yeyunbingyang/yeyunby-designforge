@@ -1,0 +1,25 @@
+asset: stripe
+mode: compare
+status: draft
+inputs:
+  content/design-systems/stripe/specification/DESIGN.md: bfa168997e37c23571aeaeb8ace2deb4ff19c5d84c6b28897d0d976292556039
+  content/design-systems/stripe/localized/preview.html: 0ac46c164996f4a0ddb14d08583ba830c90c7e2b1e453f72150a0cff7c13bba9
+  content/design-systems/stripe/localized/DESIGN.zh.md: 254f1c3ed406d3f4e6b58b28d16de1c69a2ee06f3abb71fe916d7c1ccf5968f0
+  content/design-systems/stripe/style.yaml: c331cb226d0e7c7dc429c17758bfb852a7006322f95d505743f538b376bcfd6a
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: review
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+  consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+issues: []
+nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。

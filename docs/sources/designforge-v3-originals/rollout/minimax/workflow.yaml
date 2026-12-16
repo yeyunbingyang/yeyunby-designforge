@@ -1,0 +1,24 @@
+asset: minimax
+mode: compare
+status: draft
+inputs:
+  content/design-systems/minimax/specification/DESIGN.md: 510f797e730a8dc439820bcc2a6080f32e887c8d7ce4d6cc1bb09951aad9457e
+  content/design-systems/minimax/localized/preview.html: 57bbe5fc9a3bbd32d5bf75a9e66b4fa9451fc3f13d78587b31885c4bd795d30f
+  content/design-systems/minimax/localized/DESIGN.zh.md: 3a670741828770f25b8043f9b791119c251fdf5c842ea3ce655ddbb4897f6fd4
+  content/design-systems/minimax/style.yaml: cd3dffb72f4f5b5c625af3ea5ab1c1e15342a0f0b20580cd01118586201bf764
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

@@ -1,0 +1,19 @@
+status: draft
+brand: Expo
+styleName: 天蓝光晕白底工具风
+summary: 蓝色柔光在白底形成视觉中心，黑字维持技术介绍的清晰度。适合开发平台，不适合印刷报纸。
+aliases:
+- 白底天蓝光晕
+- Sky glow
+tags:
+- 明亮
+- 蓝色
+- 渐变
+- 开发者
+- 开发平台
+overview: Sky glow · Expo
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「白底天蓝光晕」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #000000、ink #171717'

@@ -1,0 +1,24 @@
+asset: mongodb
+mode: compare
+status: draft
+inputs:
+  content/design-systems/mongodb/specification/DESIGN.md: 431a51e8dd0be9e49b88181a8cd04942bf86d598d1fe3b241e6be1220084bd53
+  content/design-systems/mongodb/localized/preview.html: 0aa9487d1ab510336910908eb01fb776008179fd711518666499ab8df83c7d94
+  content/design-systems/mongodb/localized/DESIGN.zh.md: c3028d59b3b310f32f0c8359ab2c07cd7c8c8b92c9b0e69ddbb040dff80e5358
+  content/design-systems/mongodb/style.yaml: baec5c97a251421f79963609869e4d7f09e80543af8872a2456e479023149922
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

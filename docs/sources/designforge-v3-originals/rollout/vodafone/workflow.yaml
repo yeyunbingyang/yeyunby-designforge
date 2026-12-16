@@ -1,0 +1,24 @@
+asset: vodafone
+mode: compare
+status: draft
+inputs:
+  content/design-systems/vodafone/specification/DESIGN.md: 0f5a1811b2fdbeae8920f88365b719460995d4264151417a643055ecb5ef7b41
+  content/design-systems/vodafone/localized/preview.html: a8c049136a434132d0e16c37f4d55123613920d10c08b84cf901c1c368bad285
+  content/design-systems/vodafone/localized/DESIGN.zh.md: 71a6d2814cfa56a3974032f8a5ab279c2ca54f7f7c8d736f3a660b180c75a39a
+  content/design-systems/vodafone/style.yaml: 9e328a34a27d95a96664a0fff4913329d4958c8577139c4361721772f83b3325
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

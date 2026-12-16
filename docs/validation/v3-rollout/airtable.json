@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "airtable",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "7b32869de7c2ab3829f9b9defa43032672b17065ea15d099fd71d9eaf71f6368",
+        "DESIGN.zh.md": "33fc23cebc17000b722e7677000ead17ac2faa96c7da65d5a16a55eab2f8431f",
+        "index.html": "b2efc22eeeb390ed9d5a62b71e837b0588f3efe2be9068ec26ddc7bed2d2e64b",
+        "cover.webp": "95e306cb89d65f1d181da7aa56d7226623dc6c8c8f21aa303941e9519ac0bb81",
+        "metadata.yaml": "ae76c907430b9e623f37a1e81b710dbd62819bc6c189ffb9af2b38416d3e3004"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 230 个字段，例如 colors.body, colors.border-strong, colors.canvas",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 233 项，差异 0 项",
+        "content\\design-systems\\airtable\\DESIGN.md SHA256=7b32869de7c2ab3829f9b9defa43032672b17065ea15d099fd71d9eaf71f6368",
+        "content\\design-systems\\airtable\\index.html SHA256=b2efc22eeeb390ed9d5a62b71e837b0588f3efe2be9068ec26ddc7bed2d2e64b",
+        "content\\design-systems\\airtable\\DESIGN.zh.md SHA256=33fc23cebc17000b722e7677000ead17ac2faa96c7da65d5a16a55eab2f8431f",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 56 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "18b265a974b5e1121c0fafdbfa13e8b6d271d2a65139d287caa7b7a709d41355",
+        "workflow.yaml": "38c65c9b380de4d7563d27d0b93e69e2a9f557620522439b6b63bff1cfd1df66",
+        "specification/DESIGN.md": "7b32869de7c2ab3829f9b9defa43032672b17065ea15d099fd71d9eaf71f6368",
+        "localized/DESIGN.zh-en.md": "5d2739aef5954e3cf3516cc44606ab3d6e1e1821a8d7c28d9742eb334c56b5cf",
+        "localized/DESIGN.zh.md": "33fc23cebc17000b722e7677000ead17ac2faa96c7da65d5a16a55eab2f8431f",
+        "localized/directory-hero.webp": "b1351f0e17fa7d158090e166c8983444be1db01dee46e5609001d1675b76f4f8",
+        "localized/preview-dark.html": "eef3869d65ad8b28ce0bdfef31131aedcc67c4a089b42ebefa09199fc3da00e2",
+        "localized/preview.html": "fdb0245a25f1f92116f20cd658fed87391d1553c49e105a13902af84a0a1f1d4"
+      },
+      "missing": [],
+      "id": "airtable",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

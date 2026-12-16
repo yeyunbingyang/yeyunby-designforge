@@ -1,0 +1,130 @@
+schemaVersion: 3
+id: pinterest
+type: design-system
+brand: Pinterest
+status: review
+style:
+  name: 红色操作图片瀑布流
+  nameEn: Masonry feed
+  summary: 错落的图片列保留不同画幅，红色标记收藏动作。适合灵感图库，不适合逐列数据比较。
+  overview: Masonry feed · Pinterest
+  aliases:
+  - 红色强调的图片瀑布流
+  - Masonry feed
+  tags:
+  - 明亮
+  - 红色
+  - 摄影
+  - 灵感图库
+  suitableFor:
+  - 灵感图库
+  unsuitableFor:
+  - 逐列数据比较
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 错落图片列保持自然比例。红色操作键叠在图片上，保存时明确显示目标画板。
+source:
+  url: https://getdesign.md/pinterest/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/pinterest
+  originalHash: fe00554e380e6d004ed94e742c2ad79d7c9bf6c3920295eff6ce6c4cb8e6e132
+  photograph:
+    title: 30th Street Station concourse looking west July 2026.jpeg
+    url: https://commons.wikimedia.org/wiki/File:30th_Street_Station_concourse_looking_west_July_2026.jpeg
+    author: Dough4872
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/30th_Street_Station_concourse_looking_west_July_2026.jpeg/1280px-30th_Street_Station_concourse_looking_west_July_2026.jpeg
+    sha256: 22eaa2efea69abcaaccbe1d1881011da1ed3b24fa5dae2c7d4860bbde6021f4a
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 463d9bf9da141d5732ede913dfed5abb7e3f7695dba75187978e165d044582e2
+  specificationHash: fe00554e380e6d004ed94e742c2ad79d7c9bf6c3920295eff6ce6c4cb8e6e132
+  translationHash: cbaeae476c30579143d57f0db6987ace276192c91a0584d2f58a12ec2b727221
+  coverSourceHash: 463d9bf9da141d5732ede913dfed5abb7e3f7695dba75187978e165d044582e2
+cover:
+  source: index.html
+  hash: 7fc47455c7340899df30b63651e683b12d8c3504d65a6fa13b2e7373d04c4c16
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:23+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: pinterest
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/pinterest/specification/DESIGN.md: fe00554e380e6d004ed94e742c2ad79d7c9bf6c3920295eff6ce6c4cb8e6e132
+      content/design-systems/pinterest/localized/preview.html: c170d0609b4a8897dfc3204d8847d3371af2ef7813c55a0fbf7755f640b28e44
+      content/design-systems/pinterest/localized/DESIGN.zh.md: 56dd141ee7e02fa63cd472e7a4397677ffdd46a5fe28f166bb16dd0e38915429
+      content/design-systems/pinterest/style.yaml: 729fe42d38c12f0ee5c5e76177a6e601744d4ed608c2f524e405e5dd570036f7
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/pinterest
+  batch: 4
+experience:
+  id: pinterest-lab
+  title: 将灵感存入画板
+  type: local-teaching
+  parameter: 图块宽度
+  action: 保存灵感
+  engine: DesignForgeDemo
+  motion: 灵感框选

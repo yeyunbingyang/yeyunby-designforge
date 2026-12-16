@@ -1,0 +1,131 @@
+schemaVersion: 3
+id: apple
+type: design-system
+brand: Apple
+status: review
+style:
+  name: 白场留白产品画廊
+  nameEn: Minimal product gallery
+  summary: 大面积留白围住产品照片，简短标题与蓝色链接收束视线。适合硬件展示，不适合数据监控。
+  overview: Minimal product gallery · Apple
+  aliases:
+  - 留白与产品摄影
+  - Minimal product gallery
+  tags:
+  - 明亮
+  - 蓝色
+  - 摄影
+  - 极简
+  - 硬件展示
+  suitableFor:
+  - 硬件展示
+  unsuitableFor:
+  - 数据监控
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 产品照片是页面的主角。标题居中，说明压缩到一行，蓝色胶囊按钮只保留两个主要动作。
+source:
+  url: https://getdesign.md/apple/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/apple
+  originalHash: 3557249da1dfed62898fef8847e4f8a970d7c44bde95930b7a23b64170fb7608
+  photograph:
+    title: IPhone Pro.jpg
+    url: https://commons.wikimedia.org/wiki/File:IPhone_Pro.jpg
+    author: Ka Kit Pang
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/IPhone_Pro.jpg/1280px-IPhone_Pro.jpg
+    sha256: e2a20ef1fb84f4e7191298cfda80cae4fd1113afcdc268fe3fa1bcbed9225804
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: bc293a08ddd7f8a51680fa4c47b5973335679045b2f5f3147d9c6822ee7c4135
+  specificationHash: 3557249da1dfed62898fef8847e4f8a970d7c44bde95930b7a23b64170fb7608
+  translationHash: 7b7aa43297f2d10dcb06a048ed3aa4f938091ab28a8ebc214376f427c563c35d
+  coverSourceHash: bc293a08ddd7f8a51680fa4c47b5973335679045b2f5f3147d9c6822ee7c4135
+cover:
+  source: index.html
+  hash: 7a198e2d3e58460aec6795f32adffe641029d291e527fb5e267cf6383bf53a30
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:00+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: apple
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/apple/specification/DESIGN.md: 3557249da1dfed62898fef8847e4f8a970d7c44bde95930b7a23b64170fb7608
+      content/design-systems/apple/localized/preview.html: e30584fae47c95234115b4bcffd0b26ef7892529c1b230d712adfa3f1a150fad
+      content/design-systems/apple/localized/DESIGN.zh.md: 51129867bc1aeeea2ba3ae6dc8b8949eebc431bff85eb56fd0b6a36be17397ee
+      content/design-systems/apple/style.yaml: 506a1a56400dc5daf8ee83efb250c337a65939809c5b3d9a79f276d24e996775
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/apple
+  batch: 1
+experience:
+  id: apple-lab
+  title: 比较机型与容量
+  type: local-teaching
+  parameter: 存储空间
+  action: 加入对比
+  engine: DesignForgeDemo
+  motion: 焦段轮选

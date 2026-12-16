@@ -1,0 +1,3 @@
+interface:
+  display_name: "设计资产生产工作流"
+  short_description: "按来源选择收录、对齐或续做路径，跟踪设计资产进度和验收结果"

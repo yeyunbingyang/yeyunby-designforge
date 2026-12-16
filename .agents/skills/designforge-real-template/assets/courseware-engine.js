@@ -1,9 +1,9 @@
 /**
- * DesignForge Real-Project Template · Courseware Auto-Playback Engine (Proposal 1)
+ * DesignForge 通用交互演示引擎，保留旧模板接口
  * 悬浮多剧本胶囊 + 向上展开多剧本抽屉 + 虚拟鼠标指针 + 人工操作自动让位
  *
  * 用法：
- *   window.DesignForgeCourseware.mount({
+ *   window.DesignForgeDemo.mount({
  *     getActivePageKey: () => document.body.dataset.page || 'home',
  *     pageLabels: { home: '首页', list: '列表页' },
  *     pageNavOrder: [
@@ -138,6 +138,16 @@
       border: 1px solid var(--ui-border, #253142);
       background: var(--ui-surface-2, #18212e); color: var(--ui-text, #eef3f8);
     }
+    .demo-dock-wrap, .demo-dock-wrap * {box-sizing:border-box}
+    .demo-dock-wrap {max-width:calc(100vw - 30px); z-index:10001}
+    .demo-popover {max-height:65vh; overflow:auto}
+    .demo-cycle-dock {max-width:100%}
+    .demo-scen-trigger {min-width:0; overflow:hidden; text-overflow:ellipsis}
+    .demo-feedback {max-width:min(350px,100%);padding:7px 12px;background:var(--ui-surface,#131a24);color:var(--ui-text,#eef3f8);font-size:13px;border-radius:10px;overflow-wrap:anywhere}
+    .demo-feedback:empty {display:none}
+    .demo-ghost-cursor {display:none}
+    .demo-ghost-cursor.visible {display:flex}
+    .demo-cursor-tip {white-space:normal;max-width:210px}
     @media (prefers-reduced-motion: reduce) {
       .demo-ghost-cursor { transition: opacity 120ms ease; }
       .demo-scan-pulse { animation: none !important; }
@@ -159,6 +169,10 @@
         idleResumeMs: 7000,
         defaultMode: 'page-all',
         onInit: null,
+        autoPlay: true,
+        waitMs: 2500,
+        onReset: null,
+        scrollIntoView: false,
       },
       config || {}
     );
@@ -188,241 +202,299 @@
           <button type="button" data-demo-mode="single">单剧本循环</button>
           <button type="button" data-demo-mode="tour">跨页巡演</button>
         </div>
+        <div class="demo-mode-bar">
+          <button type="button" id="dfDemoReplay">重新播放</button>
+          <button type="button" id="dfDemoReset">重置</button>
+        </div>
       </div>
+      <div class="demo-feedback" id="dfDemoFeedback" role="status"></div>
       <div class="demo-cycle-dock" id="dfDemoDock">
         <span class="demo-cycle-dot"></span>
         <button type="button" class="demo-scen-trigger" id="dfDemoScenTrigger">演示就绪 ▾</button>
         <button type="button" class="demo-mini-btn" id="dfDemoCycleToggle">暂停</button>
-        <button type="button" class="demo-mini-btn" id="dfDemoNextScen">下个</button>
+        <button type="button" class="demo-mini-btn" id="dfDemoStep">单步</button>
+        <button type="button" class="demo-mini-btn" id="dfDemoNextScen">下一组</button>
       </div>`;
     document.body.appendChild(wrap);
 
     const popover = wrap.querySelector('#dfDemoPopover');
     const dock = wrap.querySelector('#dfDemoDock');
-    let manualPaused = false;
-    let userIdleUntil = 0;
-    let playMode = cfg.defaultMode;
-    let activeKey = cfg.getActivePageKey();
-    let scenIdx = 0;
-    let stepIdx = 0;
+    const $ = sel => wrap.querySelector(sel);
+    const trigger = $('#dfDemoScenTrigger');
+    const toggle = $('#dfDemoCycleToggle');
+    const message = $('#dfDemoFeedback');
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    const events = new AbortController();
+    const scope = cfg.root || document;
+    const host = scope === document ? document.body : scope;
+    let key = cfg.getActivePageKey();
+    let scenario = 0, step = 0, timer, revision = 0, highlighted;
+    let mode = cfg.defaultMode;
+    let paused = cfg.autoPlay === false || motion.matches;
+    let waiting = false, visible = true, idle, busy = false, destroyed = false;
+    const list = () => cfg.scenarios[key] || [];
+    const current = () => list()[scenario];
+    const blocked = () => destroyed || document.hidden || !visible || waiting || popover.classList.contains('open');
 
-    function isPlaybackActive() {
-      return !manualPaused && Date.now() >= userIdleUntil;
+    function listen(el, name, fn, capture = false) {
+      el.addEventListener(name, fn, { capture, signal: events.signal });
     }
 
-    function renderDockAndPopover() {
-      const key = cfg.getActivePageKey();
-      if (key !== activeKey) {
-        activeKey = key;
-        scenIdx = 0;
-        stepIdx = 0;
-      }
-      const list = cfg.scenarios[key] || [];
-      const curScen = list[scenIdx % Math.max(1, list.length)];
-      const waitingUser = !manualPaused && Date.now() < userIdleUntil;
-      dock.classList.toggle('paused', manualPaused || waitingUser);
-      wrap.querySelector('#dfDemoScenTrigger').textContent = curScen
-        ? (waitingUser
-            ? `手动操作中 · ${curScen.name} ▾`
-            : `剧本 ${(scenIdx % list.length) + 1}/${list.length} · ${curScen.name} ▾`)
-        : '本页无剧本';
-      wrap.querySelector('#dfDemoCycleToggle').textContent = manualPaused ? '继续' : '暂停';
-      wrap.querySelector('#dfDemoPopTitle').textContent = `${cfg.pageLabels[key] || key} · 功能剧本`;
-      wrap.querySelector('#dfDemoPopCount').textContent = `${list.length} 个剧本`;
-      wrap.querySelector('#dfDemoPopList').innerHTML = list
-        .map(
-          (s, i) => `
-          <button type="button" class="demo-scen-btn ${i === scenIdx % list.length ? 'active' : ''}" data-pick-scen="${i}">
-            <b>0${i + 1} · ${s.name}</b>
-            <small>${s.steps.length} 步${i === scenIdx % list.length ? ' · 当前选中' : ' · 点击立即播放'}</small>
-          </button>`
-        )
-        .join('');
-      wrap.querySelectorAll('[data-pick-scen]').forEach((b) => {
-        b.onclick = (e) => {
-          e.stopPropagation();
-          scenIdx = Number(b.dataset.pickScen) || 0;
-          stepIdx = 0;
-          manualPaused = false;
-          userIdleUntil = 0;
-          popover.classList.remove('open');
-          renderDockAndPopover();
-          setTimeout(playNextStep, 180);
-        };
+    function cancel() {
+      revision++;
+      clearTimeout(timer);
+      busy = false;
+      ghost.classList.remove('visible', 'clicking');
+      if (highlighted) highlighted.classList.remove('demo-scan-pulse');
+    }
+
+    function syncPage() {
+      const next = cfg.getActivePageKey();
+      if (next === key) return;
+      key = next;
+      scenario = step = 0;
+      message.textContent = '';
+    }
+
+    function render() {
+      syncPage();
+      const item = current();
+      const position = item ? Math.min(step + (busy ? 1 : 0), item.steps.length) : 0;
+      trigger.textContent = item
+        ? `${waiting ? '手动操作 · ' : ''}${item.name} · ${position}/${item.steps.length} ▴`
+        : '本页无演示';
+      trigger.setAttribute('aria-expanded', popover.classList.contains('open'));
+      toggle.textContent = paused || waiting ? '继续' : '暂停';
+      dock.classList.toggle('paused', paused || waiting);
+      $('#dfDemoPopTitle').textContent = (cfg.pageLabels[key] || key) + ' · 交互演示';
+      $('#dfDemoPopCount').textContent = list().length + ' 个剧本';
+      const container = $('#dfDemoPopList');
+      container.replaceChildren();
+      list().forEach((item, index) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'demo-scen-btn' + (scenario === index ? ' active' : '');
+        btn.dataset.pickScen = index;
+        const name = document.createElement('b');
+        name.textContent = (index + 1) + ' · ' + item.name;
+        const detail = document.createElement('small');
+        detail.textContent = item.steps.length + ' 步' + (index === scenario ? ' · 当前选中' : '');
+        btn.append(name, detail);
+        btn.onclick = () => select(index);
+        container.appendChild(btn);
       });
-      wrap.querySelectorAll('[data-demo-mode]').forEach((b) => {
-        b.classList.toggle('active', b.dataset.demoMode === playMode);
+      wrap.querySelectorAll('[data-demo-mode]').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.demoMode === mode);
+        btn.setAttribute('aria-pressed', btn.dataset.demoMode === mode);
       });
     }
 
-    wrap.querySelector('#dfDemoScenTrigger').onclick = (e) => {
-      e.stopPropagation();
-      popover.classList.toggle('open');
-      renderDockAndPopover();
-    };
-    wrap.querySelector('#dfDemoCycleToggle').onclick = (e) => {
-      e.stopPropagation();
-      manualPaused = !manualPaused;
-      userIdleUntil = 0;
-      if (manualPaused) ghost.classList.remove('visible');
-      renderDockAndPopover();
-    };
-    wrap.querySelector('#dfDemoNextScen').onclick = (e) => {
-      e.stopPropagation();
-      const list = cfg.scenarios[cfg.getActivePageKey()] || [];
-      if (list.length) {
-        scenIdx = (scenIdx + 1) % list.length;
-        stepIdx = 0;
-      }
-      manualPaused = false;
-      userIdleUntil = 0;
-      renderDockAndPopover();
-      setTimeout(playNextStep, 160);
-    };
-    wrap.querySelectorAll('[data-demo-mode]').forEach((b) => {
-      b.onclick = (e) => {
-        e.stopPropagation();
-        playMode = b.dataset.demoMode;
-        renderDockAndPopover();
-      };
-    });
+    function schedule(delay = 0) {
+      clearTimeout(timer);
+      if (!paused && !blocked()) timer = setTimeout(() => advance(false), delay);
+    }
 
-    const onUserInteract = (e) => {
-      if (!e.isTrusted) return;
-      if (wrap.contains(e.target)) return;
+    function settle() {
+      cancel();
+      clearTimeout(idle);
+      waiting = false;
       popover.classList.remove('open');
-      userIdleUntil = Date.now() + cfg.idleResumeMs;
-      ghost.classList.remove('visible');
-      renderDockAndPopover();
-    };
-    window.addEventListener('pointerdown', onUserInteract, true);
-    window.addEventListener('keydown', onUserInteract, true);
-
-    function glideAndClick(selectorOrEl, tipText, action) {
-      if (!isPlaybackActive()) return;
-      const el =
-        typeof selectorOrEl === 'function'
-          ? selectorOrEl()
-          : typeof selectorOrEl === 'string'
-            ? document.querySelector(selectorOrEl)
-            : selectorOrEl;
-      if (!el) return;
-      const rect = el.getBoundingClientRect();
-      if (!rect.width || !rect.height) return;
-      const x = Math.round(rect.left + rect.width * 0.5);
-      const y = Math.round(rect.top + rect.height * 0.5);
-      const tip = document.getElementById('dfDemoCursorTip');
-      if (tip) {
-        tip.textContent = tipText || '点击操作';
-        tip.style.marginLeft = x > window.innerWidth - 280 ? '-210px' : '0';
-      }
-      ghost.classList.add('visible');
-      ghost.style.transform = `translate3d(${x}px, ${y}px, 0)`;
-      setTimeout(() => {
-        if (!isPlaybackActive()) return;
-        ghost.classList.add('clicking');
-        const ripple = document.createElement('span');
-        ripple.className = 'demo-click-ripple';
-        ripple.style.left = `${x}px`;
-        ripple.style.top = `${y}px`;
-        document.body.appendChild(ripple);
-        setTimeout(() => ripple.remove(), 550);
-        el.classList.add('demo-scan-pulse');
-        try {
-          if (action) action(el);
-          else el.click();
-        } catch (_) {}
-        setTimeout(() => {
-          ghost.classList.remove('clicking');
-          el.classList.remove('demo-scan-pulse');
-        }, 440);
-      }, 720);
     }
 
-    function playNextStep() {
-      renderDockAndPopover();
-      if (!isPlaybackActive()) return;
-      const key = cfg.getActivePageKey();
-      const list = cfg.scenarios[key];
-      if (!list || !list.length) {
-        ghost.classList.remove('visible');
-        return;
-      }
-      const sIdx = scenIdx % list.length;
-      const scen = list[sIdx];
-      if (stepIdx >= scen.steps.length) {
-        stepIdx = 0;
-        if (playMode === 'page-all') {
-          scenIdx = (sIdx + 1) % list.length;
-        } else if (playMode === 'tour') {
-          if (sIdx + 1 < list.length) {
-            scenIdx = sIdx + 1;
-          } else if (cfg.pageNavOrder.length) {
-            const curNavIdx = cfg.pageNavOrder.findIndex((x) => x.key === key);
-            const nextNav = cfg.pageNavOrder[(curNavIdx + 1) % cfg.pageNavOrder.length];
-            const navBtn = nextNav && document.querySelector(nextNav.sel);
-            if (navBtn) {
-              glideAndClick(navBtn, `跨页巡演 · 进入「${cfg.pageLabels[nextNav.key] || nextNav.key}」`, (b) => b.click());
-              return;
-            }
+    function pause() {
+      settle();
+      paused = true;
+      render();
+    }
+
+    function resume() {
+      settle();
+      paused = false;
+      render();
+      schedule();
+    }
+
+    function fail(text) {
+      pause();
+      message.textContent = text + '，请检查后重试';
+    }
+
+    function reset() {
+      pause();
+      step = 0;
+      message.textContent = '';
+      try {
+        if (cfg.onReset) cfg.onReset(key, scenario);
+        render();
+      } catch { fail('场景重置失败'); return false; }
+      return true;
+    }
+
+    function select(index) {
+      if (!list()[index]) return;
+      scenario = index;
+      if (reset()) resume();
+    }
+
+    function resolve(sel) {
+      const el = typeof sel === 'function' ? sel() :
+        typeof sel === 'string' ? scope.querySelector(sel) : sel;
+      if (!el || !host.contains(el) || wrap.contains(el) || el.matches(':disabled,[aria-disabled="true"]')) return null;
+      const rect = el.getBoundingClientRect();
+      return rect.width && rect.height && getComputedStyle(el).visibility !== 'hidden' ? el : null;
+    }
+
+    function advance(single) {
+      if (busy || blocked() || (paused && !single)) return;
+      syncPage();
+      if (!current()?.steps.length) return fail('当前页面没有可用步骤');
+      let nav;
+      if (step >= current().steps.length) {
+        if (mode === 'tour' && scenario === list().length - 1 && cfg.pageNavOrder.length > 1) {
+          const index = cfg.pageNavOrder.findIndex(item => item.key === key);
+          nav = cfg.pageNavOrder[(index + 1) % cfg.pageNavOrder.length];
+        } else {
+          if (mode !== 'single') scenario = (scenario + 1) % list().length;
+          step = 0;
+          if (cfg.onReset) {
+            try { cfg.onReset(key, scenario); syncPage(); }
+            catch { return fail('场景重置失败'); }
           }
         }
-        renderDockAndPopover();
       }
-      const nextScen = list[scenIdx % list.length];
-      const st = nextScen.steps[stepIdx];
-      stepIdx += 1;
-      glideAndClick(st.sel, `${nextScen.name}：${st.tip}`, st.act);
+      const action = nav ? {sel: nav.sel, tip: '进入' + (cfg.pageLabels[nav.key] || nav.key)} : current()?.steps[step];
+      if (!action) return fail('缺少步骤');
+      const id = ++revision;
+      const pageKey = key;
+      const started = Date.now();
+      busy = true;
+      render();
+      function attempt() {
+        if (destroyed || id !== revision) return;
+        if (cfg.getActivePageKey() !== pageKey) { cancel(); render(); schedule(450); return; }
+        let el;
+        try { el = resolve(action.sel); }
+        catch { return fail('选择器无效'); }
+        if (!el) {
+          if (Date.now() - started >= cfg.waitMs) return fail('找不到可操作目标');
+          timer = setTimeout(attempt, 100);
+          return;
+        }
+        const tip = action.tip || '观察这一操作';
+        message.textContent = tip;
+        if (cfg.scrollIntoView) el.scrollIntoView({block: 'nearest', behavior: 'instant'});
+        const rect = el.getBoundingClientRect();
+        const x = rect.left + rect.width / 2, y = rect.top + rect.height / 2;
+        const label = ghost.querySelector('.demo-cursor-tip');
+        label.textContent = tip;
+        label.style.display = x > innerWidth - 265 || innerWidth < 540 ? 'none' : '';
+        ghost.style.transform = `translate3d(${x}px, ${y}px, 0)`;
+        if (!motion.matches) ghost.classList.add('visible');
+        timer = setTimeout(async () => {
+          if (destroyed || revision !== id || blocked()) return;
+          try {
+            if (cfg.getActivePageKey() !== pageKey || resolve(action.sel) !== el) return fail('目标已变化');
+            if (!motion.matches) {
+              ghost.classList.add('clicking');
+              highlighted = el;
+              el.classList.add('demo-scan-pulse');
+              const ripple = document.createElement('span');
+              ripple.className = 'demo-click-ripple';
+              ripple.style.left = x + 'px';
+              ripple.style.top = y + 'px';
+              document.body.appendChild(ripple);
+              setTimeout(() => { ripple.remove(); el.classList.remove('demo-scan-pulse'); }, 550);
+            }
+            if (action.act) await action.act(el);
+            else if (action.value !== undefined) {
+              el.value = action.value;
+              for (const type of ['input', 'change']) el.dispatchEvent(new Event(type, {bubbles: true}));
+            } else el.click();
+            if (destroyed || revision !== id) return;
+            if (nav && cfg.getActivePageKey() !== nav.key) return fail('页面没有切换');
+            if (!nav) step++;
+            busy = false;
+            ghost.classList.remove('clicking');
+            if (single) ghost.classList.remove('visible');
+            render();
+            schedule(Math.max(100, cfg.stepIntervalMs - (Date.now() - started)));
+          } catch { if (revision === id) fail('步骤执行失败'); }
+        }, motion.matches || single ? 0 : 720);
+      }
+      attempt();
     }
 
-    const navListeners = [];
+    function next() { pause(); advance(true); }
+    toggle.onclick = () => paused || waiting ? resume() : pause();
+    $('#dfDemoNextScen').onclick = () => select((scenario + 1) % list().length);
+    $('#dfDemoStep').onclick = next;
+    $('#dfDemoReset').onclick = reset;
+    $('#dfDemoReplay').onclick = () => select(scenario);
+    function openMenu(open) {
+      cancel();
+      popover.classList.toggle('open', open);
+      render();
+      if (!open) schedule(300);
+    }
+    trigger.onclick = () => openMenu(!popover.classList.contains('open'));
+    wrap.querySelectorAll('[data-demo-mode]').forEach(btn => {
+      btn.onclick = () => { mode = btn.dataset.demoMode; openMenu(false); trigger.focus(); };
+    });
+
+    function takeover(event) {
+      if (!event.isTrusted) return;
+      if (event.key === 'Escape' && popover.classList.contains('open')) {
+        openMenu(false); trigger.focus(); return;
+      }
+      if (wrap.contains(event.target)) return;
+      settle();
+      if (!paused) {
+        waiting = true;
+        idle = setTimeout(() => { waiting = false; render(); schedule(); }, cfg.idleResumeMs);
+      }
+      render();
+    }
+    for (const type of ['pointerdown', 'keydown', 'wheel']) listen(window, type, takeover, true);
+    function updateVisibility() {
+      cancel();
+      render();
+      schedule(450);
+    }
+    listen(document, 'visibilitychange', updateVisibility);
+    listen(motion, 'change', () => { if (motion.matches) pause(); });
+    const observer = new IntersectionObserver(entries => {
+      if (destroyed) return;
+      visible = entries[0].isIntersecting;
+      updateVisibility();
+    });
+    observer.observe(host);
     if (cfg.navSelector) {
-      document.querySelectorAll(cfg.navSelector).forEach((nav) => {
-        const fn = (e) => {
-          if (e.isTrusted) userIdleUntil = 0;
-          popover.classList.remove('open');
-          ghost.classList.remove('visible');
-          setTimeout(() => {
-            renderDockAndPopover();
-            playNextStep();
-          }, 420);
-        };
-        nav.addEventListener('click', fn);
-        navListeners.push([nav, fn]);
+      listen(host, 'click', event => {
+        if (event.target.closest(cfg.navSelector)) queueMicrotask(() => {
+          if (!destroyed) { syncPage(); render(); if (!busy) schedule(450); }
+        });
       });
     }
-
-    const initTimer = setTimeout(() => {
-      try {
-        if (typeof cfg.onInit === 'function') cfg.onInit();
-      } catch (_) {}
-      setTimeout(() => {
-        renderDockAndPopover();
-        playNextStep();
-      }, 600);
-    }, 450);
-
-    const loopTimer = setInterval(playNextStep, cfg.stepIntervalMs);
-
     activeInstance = {
-      playNextStep,
-      renderDockAndPopover,
+      pause, resume, next, reset, replay: () => select(scenario),
+      playNextStep: () => advance(false), renderDockAndPopover: render,
       destroy() {
-        clearTimeout(initTimer);
-        clearInterval(loopTimer);
-        window.removeEventListener('pointerdown', onUserInteract, true);
-        window.removeEventListener('keydown', onUserInteract, true);
-        navListeners.forEach(([nav, fn]) => nav.removeEventListener('click', fn));
+        if (destroyed) return;
+        destroyed = true;
+        settle();
+        observer.disconnect();
+        events.abort();
         ghost.remove();
         wrap.remove();
         activeInstance = null;
       },
     };
+    try { cfg.onInit?.(); render(); }
+    catch { fail('场景初始化失败'); }
     return activeInstance;
   }
 
-  window.DesignForgeCourseware = {
-    mount,
-    destroy: () => activeInstance && activeInstance.destroy(),
-  };
+  const engine = {mount, destroy: () => activeInstance?.destroy()};
+  window.DesignForgeDemo = engine;
+  window.DesignForgeCourseware = engine;
 })();

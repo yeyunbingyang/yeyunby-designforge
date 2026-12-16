@@ -1,0 +1,18 @@
+status: draft
+brand: Meta
+styleName: 明暗交替硬件摄影
+summary: 明暗背景跟随设备照片切换，用稳定的蓝色操作连接各产品区。适合硬件商城，不适合连续阅读。
+aliases:
+- 摄影优先的明暗分区
+- Dual tone commerce
+tags:
+- 摄影
+- 蓝色
+- 明暗
+- 硬件商城
+overview: Dual tone commerce · Meta
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「摄影优先的明暗分区」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #0064e0、ink #1c1e21'

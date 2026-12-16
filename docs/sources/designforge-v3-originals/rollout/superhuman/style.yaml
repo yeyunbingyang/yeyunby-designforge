@@ -1,0 +1,19 @@
+status: draft
+brand: Superhuman
+styleName: 深色紫光快捷键界面
+summary: 紫色光感强调深色产品画面，键盘提示将效率感落实到操作。适合邮件客户端，不适合触摸式展板。
+aliases:
+- 深色紫光与键盘导向
+- Violet keyboard
+tags:
+- 深色
+- 紫色
+- 键盘
+- SaaS
+- 邮件客户端
+overview: Violet keyboard · Superhuman
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「深色紫光与键盘导向」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #1b1938、ink #292827'

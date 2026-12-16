@@ -1,0 +1,19 @@
+status: draft
+brand: MiniMax
+styleName: 白底高彩渐变卡片
+summary: 大面积白底隔开高彩渐变卡片，使每个模型入口都有独立视觉焦点。适合模型目录，不适合审计清单。
+aliases:
+- 白底与鲜亮渐变卡
+- Vivid gradient cards
+tags:
+- 明亮
+- 多彩
+- 渐变
+- AI
+- 模型目录
+overview: Vivid gradient cards · MiniMax
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「白底与鲜亮渐变卡」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #0a0a0a、ink #0a0a0a'

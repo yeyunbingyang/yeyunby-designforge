@@ -1,0 +1,24 @@
+asset: starbucks
+mode: compare
+status: draft
+inputs:
+  content/design-systems/starbucks/specification/DESIGN.md: 945ec3083aec2c710c70d5c8b3db68b0ceb6dc4e5e80887a70de25e697b45280
+  content/design-systems/starbucks/localized/preview.html: 1bd31706611c01d0ad77c7a2b0277cc3d1a05f44f07332731b557d347aca0db0
+  content/design-systems/starbucks/localized/DESIGN.zh.md: 0f7a067c3df7f166536b8bb0aef50f40fb4dbe285600c83775188fad463b3343
+  content/design-systems/starbucks/style.yaml: 0bb277341d29589e67fbdb73edee404787903eecd7c1bba52b519b01dbead597
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

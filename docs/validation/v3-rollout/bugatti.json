@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "bugatti",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "324ca5c176eead9d36fe793bcf28b43ae11a0b70acc278c9e65432f1964deaa3",
+        "DESIGN.zh.md": "41faeffbbce7ba5603ee4ec1fb1d4339dc3430fdc646f4600f3b6a89c8dc6e67",
+        "index.html": "70a1133440dc362e3b56178c4ac18daea496d7b6604884c37149a98b4bdd3951",
+        "cover.webp": "22237a80fbafdfe9734680f068e6d2ce96bfaab148004c184ab7b101f64b0e5c",
+        "metadata.yaml": "232cd815b00cf880cd2335a21fb878ba0ce688633a175280e7545b42d19e10b3"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 159 个字段，例如 colors.body, colors.body-strong, colors.canvas",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 162 项，差异 0 项",
+        "content\\design-systems\\bugatti\\DESIGN.md SHA256=324ca5c176eead9d36fe793bcf28b43ae11a0b70acc278c9e65432f1964deaa3",
+        "content\\design-systems\\bugatti\\index.html SHA256=70a1133440dc362e3b56178c4ac18daea496d7b6604884c37149a98b4bdd3951",
+        "content\\design-systems\\bugatti\\DESIGN.zh.md SHA256=41faeffbbce7ba5603ee4ec1fb1d4339dc3430fdc646f4600f3b6a89c8dc6e67",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 41 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "88d68309a66178127ed2e9e92baafaa3709e4a211b657c6da3dee1c19ac39c4c",
+        "workflow.yaml": "cf2479eb6b69b7de0da2c0c4770c91aced41c60d1a5f57680bb56ba0e750eeb7",
+        "specification/DESIGN.md": "324ca5c176eead9d36fe793bcf28b43ae11a0b70acc278c9e65432f1964deaa3",
+        "localized/DESIGN.zh-en.md": "1eb0e69b5af7ce58ef072751cd761ecf7b442b7943df40def92887ecaa26323a",
+        "localized/DESIGN.zh.md": "41faeffbbce7ba5603ee4ec1fb1d4339dc3430fdc646f4600f3b6a89c8dc6e67",
+        "localized/directory-hero.webp": "6c7761dc0c6c68603540420e85676170ff45c05ae7f44c4dedaf71364530e3a8",
+        "localized/preview-dark.html": "57b089bff4f24a66bc4b11436f3424235f1146c831d463358615b1789f92d71e",
+        "localized/preview.html": "0a0620853a9eb704e065513d0cfe32ab8d70efb169a9239b6ba5c25d6ae6f368"
+      },
+      "missing": [],
+      "id": "bugatti",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

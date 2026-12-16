@@ -1,0 +1,130 @@
+schemaVersion: 3
+id: dji
+type: design-system
+brand: DJI
+status: review
+style:
+  name: 亮白影棚设备展陈
+  nameEn: Studio hardware
+  summary: 白色影棚式背景突出设备外形，蓝色操作让读者从观赏转向选购。适合器材商城，不适合后台工单。
+  overview: Studio hardware · DJI
+  aliases:
+  - 影棚式设备陈列
+  - Studio hardware
+  tags:
+  - 明亮
+  - 蓝色
+  - 摄影
+  - 器材商城
+  suitableFor:
+  - 器材商城
+  unsuitableFor:
+  - 后台工单
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 高亮背景上放大设备实拍，镜头参数使用紧凑分组。操作区与影像区域边界明确。
+source:
+  url: https://getdesign.md/dji/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/dji
+  originalHash: 09305f2fbccbffd250fdc7760b992142cf5b34fbf333904fe664620188ac9ed7
+  photograph:
+    title: DJI Mavic Pro.jpg
+    url: https://commons.wikimedia.org/wiki/File:DJI_Mavic_Pro.jpg
+    author: Sinky
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/DJI_Mavic_Pro.jpg/1280px-DJI_Mavic_Pro.jpg
+    sha256: c6615f73643602b85ef117d2df268e3c7704d695873aeb466da769d2d15f6c31
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 9b93cb9e2a3f0947e4950f52f6305ef9e0cf8d0e7716115d4e3c45b974786899
+  specificationHash: 09305f2fbccbffd250fdc7760b992142cf5b34fbf333904fe664620188ac9ed7
+  translationHash: 735c22ca0ced93883a5002311efe0c48466fef9b250a4b721eef9bf7175b9619
+  coverSourceHash: 9b93cb9e2a3f0947e4950f52f6305ef9e0cf8d0e7716115d4e3c45b974786899
+cover:
+  source: index.html
+  hash: 75ac3bcd2c04ce6be41b755974283186347ff1f348ae44362b0cf86f975c37f7
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:03+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: dji
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/dji/specification/DESIGN.md: 09305f2fbccbffd250fdc7760b992142cf5b34fbf333904fe664620188ac9ed7
+      content/design-systems/dji/localized/preview.html: 50c815dc7e2615fabe6ab0da418be4eaa0942da8cddf8aa8de5dd434aeec67b2
+      content/design-systems/dji/localized/DESIGN.zh.md: 1e0486cbd0e8609c46f63cbeb957b9169a3677074e3e2fe2e369f5ee584d1ad2
+      content/design-systems/dji/style.yaml: b8d2c0105e2ed9990722b5aafde0ddb23110b612250a758c394d4770e0d59ed9
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/dji
+  batch: 2
+experience:
+  id: dji-lab
+  title: 设置延时摄影
+  type: local-teaching
+  parameter: 拍摄时长
+  action: 生成拍摄计划
+  engine: DesignForgeDemo
+  motion: 取景对焦

@@ -1,0 +1,19 @@
+status: draft
+brand: Cal.com
+styleName: 白底黑键极简日历
+summary: 黑白对照减少日历格的干扰，黑色操作键提示下一步。适合预约排期，不适合沉浸影展。
+aliases:
+- 黑白极简预约
+- Monochrome scheduling
+tags:
+- 明亮
+- 黑白
+- 极简
+- SaaS
+- 预约排期
+overview: Monochrome scheduling · Cal.com
+evidence:
+- source: localized/preview.html
+  observation: 本地样张首屏标题「黑白极简预约」
+- source: specification/DESIGN.md
+  observation: 'Overview、canvas #ffffff、primary #111111、ink #111111'

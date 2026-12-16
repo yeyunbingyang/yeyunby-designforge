@@ -1,0 +1,89 @@
+{
+  "total": 1,
+  "layouts": {
+    "五文件": 1
+  },
+  "results": {
+    "待复核": 1
+  },
+  "indexReview": [],
+  "items": [
+    {
+      "slug": "notion",
+      "layout": "五文件",
+      "sha256": {
+        "DESIGN.md": "34be1727ab1765f211b53e2ee5f316c92b600d624e53e4d335776d186c3e8435",
+        "DESIGN.zh.md": "1d91c7fcd30da7e47cfbdefbd38cbbdd29c37faeaff04f0aece78f7b46613370",
+        "index.html": "206bc172e94eba84064ef5c35c885b9a4ce0c0dcc5034fcacc81bcaf0b881688",
+        "cover.webp": "182d075bd37d12577a4ed8882157043f4ee230299ed9162311616d23f6289d4b",
+        "metadata.yaml": "d875430d3bdd879b3e1e10a80b179bc0bfeffee21c6a28721497ae6d44e51b4f"
+      },
+      "dependencies": {},
+      "errors": [],
+      "review": [
+        "来源许可或核验时间待确认",
+        "同步状态待确认 review",
+        "静态页面未识别四入口",
+        "首页主标题待浏览器验证",
+        "未静态核对 362 个字段，例如 colors.brand-brown, colors.brand-green, colors.brand-navy",
+        "没有可核对的静态参数，需检查渲染后的页面"
+      ],
+      "unverified": [
+        "平台同版打开、收藏、下载和关联实例",
+        "视觉辨识、翻译语义、授权与人工审核",
+        "参数与正文的共享描述未静态标记",
+        "章节语义与响应式细节、离屏暂停、减少动态效果、实例完整路径及平台同版性"
+      ],
+      "evidence": [
+        "WebP 1440×900",
+        "已核对内嵌规范字段 365 项，差异 0 项",
+        "content\\design-systems\\notion\\DESIGN.md SHA256=34be1727ab1765f211b53e2ee5f316c92b600d624e53e4d335776d186c3e8435",
+        "content\\design-systems\\notion\\index.html SHA256=206bc172e94eba84064ef5c35c885b9a4ce0c0dcc5034fcacc81bcaf0b881688",
+        "content\\design-systems\\notion\\DESIGN.zh.md SHA256=1d91c7fcd30da7e47cfbdefbd38cbbdd29c37faeaff04f0aece78f7b46613370",
+        "静态取值相同 0 项",
+        "SQLite .runtime\\v3-pilot\\preview.db 同版文件 5 项",
+        "Chromium 158.0.8127.88 首页 {'width': 1440, 'height': 900}",
+        "首屏 RGB 平均绝对差 0.000/255",
+        "实际计算样式核对 84 项",
+        "默认英文正文合并空白后与规范一致",
+        "已走查 1440、768、375px 四入口和剪贴板替身"
+      ],
+      "legacy": [
+        "style.yaml",
+        "workflow.yaml",
+        "specification/DESIGN.md",
+        "localized/DESIGN.zh-en.md",
+        "localized/DESIGN.zh.md",
+        "localized/directory-hero.webp",
+        "localized/preview-dark.html",
+        "localized/preview.html"
+      ],
+      "legacySha256": {
+        "style.yaml": "ac1c8665079d903940e2c06498f2c7007b021aa16683769b790942312fc43bcc",
+        "workflow.yaml": "52103999ab52a54495da00f1e793542202ed8b7d5b7237ac7fc9b5f3e063a1a0",
+        "specification/DESIGN.md": "34be1727ab1765f211b53e2ee5f316c92b600d624e53e4d335776d186c3e8435",
+        "localized/DESIGN.zh-en.md": "c237ab2d54599a04a5696d445215ca657e9a2b5087dec01de1c4a41ec95618a7",
+        "localized/DESIGN.zh.md": "1d91c7fcd30da7e47cfbdefbd38cbbdd29c37faeaff04f0aece78f7b46613370",
+        "localized/directory-hero.webp": "d0973a935fe891ea4dd7c4d7480e114b6973c2159789b7215dff8e87f7fb1620",
+        "localized/preview-dark.html": "b3dc1af433bbdba0b9c1782f49beddf9367f7ba6d1a79fa2455ce6098ca63bf9",
+        "localized/preview.html": "f3aab5765435f5105c87baf990ec8176ef399fbbf1f6d0da36a5a17faceb707b"
+      },
+      "missing": [],
+      "id": "notion",
+      "database": {
+        "available": true,
+        "matched": 5,
+        "missing": [],
+        "stale": []
+      },
+      "result": "待复核"
+    }
+  ],
+  "database": {
+    "available": 1,
+    "matchedFiles": 5,
+    "missingFiles": 0,
+    "staleFiles": 0
+  },
+  "exitCode": 3
+}

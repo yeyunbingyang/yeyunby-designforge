@@ -1,0 +1,131 @@
+schemaVersion: 3
+id: spacex
+type: design-system
+brand: SpaceX
+status: review
+style:
+  name: 黑白通栏航天摄影
+  nameEn: Full bleed space
+  summary: 通栏任务照片占据主视野，简短白字保留影像的空间尺度。适合航天任务，不适合商品比价。
+  overview: Full bleed space · SpaceX
+  aliases:
+  - 黑白通栏航天摄影
+  - Full bleed space
+  tags:
+  - 深色
+  - 黑白
+  - 摄影
+  - 航天任务
+  suitableFor:
+  - 航天任务
+  unsuitableFor:
+  - 商品比价
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 白色大标题叠在深色任务摄影上。时间轴用简短节点和细边线标示任务进程。
+source:
+  url: https://getdesign.md/spacex/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/spacex
+  originalHash: 130cad7b7c858137e4bbcf3d0649cb06bbddfd954a9ad647eda67ab547a732fa
+  photograph:
+    title: Falcon 9 in flight.jpg
+    url: https://commons.wikimedia.org/wiki/File:Falcon_9_in_flight.jpg
+    author: SpaceX
+    license: CC0
+    terms: https://creativecommons.org/publicdomain/zero/1.0/
+    preview: https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Falcon_9_in_flight.jpg/960px-Falcon_9_in_flight.jpg
+    sha256: 5e0a78b1fc5842c37f03dd8a79c516c172fc31697cf9a20f91cdabd73ef40605
+    collectedAt: '2026-12-14'
+    verifiedAt: '2026-12-14'
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 572020856451357c28e26f84c90261d1e1a91e9937ae84a4ec2b1371efa4723c
+  specificationHash: 130cad7b7c858137e4bbcf3d0649cb06bbddfd954a9ad647eda67ab547a732fa
+  translationHash: e708e41a6be61cd16d4fab05a251623474212c46dc94f05f71e5aa9ddee4f3f7
+  coverSourceHash: 572020856451357c28e26f84c90261d1e1a91e9937ae84a4ec2b1371efa4723c
+cover:
+  source: index.html
+  hash: eb7f16b73e20654ae738200200b6557e683eb999c8d12cd1d87243ede2570c39
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:23+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: spacex
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/spacex/specification/DESIGN.md: 130cad7b7c858137e4bbcf3d0649cb06bbddfd954a9ad647eda67ab547a732fa
+      content/design-systems/spacex/localized/preview.html: c3676259fe41e3e1eea2d35841eff000697429300e87c2dd94677f64524862d3
+      content/design-systems/spacex/localized/DESIGN.zh.md: f09288654499f460672d6243876e4a4d6a48d232e04ab9b96dc430dbc7c794e0
+      content/design-systems/spacex/style.yaml: 2a9fd5129d92f125a50fa018d5392fa7a9f5a031bddf0b3417de3e26b13033aa
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: review
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+      consistency: docs/design/alignment.md 记录英文工作稿、译稿与两页渲染对照。
+    issues: []
+    nextAction: 复核中文表达、旧独立样张与当前规范的视觉差异，核实许可后再发布。
+validation:
+  status: review
+  reportId: v3-edition2/spacex
+  batch: 5
+experience:
+  id: spacex-lab
+  title: 回看任务时间线
+  type: local-teaching
+  parameter: 起始秒数
+  action: 定位任务片段
+  engine: DesignForgeDemo
+  motion: 升空轨迹

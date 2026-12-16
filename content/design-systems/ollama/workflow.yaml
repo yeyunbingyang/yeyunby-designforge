@@ -1,0 +1,24 @@
+asset: ollama
+mode: compare
+status: draft
+inputs:
+  content/design-systems/ollama/specification/DESIGN.md: a6f825214e49adbba75fa5be4d130a3c3662142958e7e3990037ece629ce5040
+  content/design-systems/ollama/localized/preview.html: b4cac88dd587426d1adb2a935942f6d357f410959687aac18e40e19d7357ddab
+  content/design-systems/ollama/localized/DESIGN.zh.md: aebe65448233d160988b3e182d7d117eea4c57bb675dc5c6e46ff70b2441abb6
+  content/design-systems/ollama/style.yaml: f4f14b31bae0629293a9932fe971451ecce1904cb77fe135825abaca78ae669d
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

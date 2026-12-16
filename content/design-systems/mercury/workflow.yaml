@@ -1,0 +1,24 @@
+asset: mercury
+mode: compare
+status: draft
+inputs:
+  content/design-systems/mercury/specification/DESIGN.md: 6c75643d30f70102765b9e533dd155e104e543cf4663ed970199b4239757c6f4
+  content/design-systems/mercury/localized/preview.html: 3bc994aff482cae661705ecf8a8bdf8dea5d4350d5df4028bb74c455bf4a79e8
+  content/design-systems/mercury/localized/DESIGN.zh.md: af7a2aba58ed6425c9fbe53bcfb2306957fc5abac04e8b118488b317fbc0cc17
+  content/design-systems/mercury/style.yaml: 6cfdebb6b3b6286dcba9b6261904c9d14aaaa44be5dac13c5d13434a566ded84
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

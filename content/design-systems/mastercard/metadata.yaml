@@ -1,0 +1,121 @@
+schemaVersion: 3
+id: mastercard
+type: design-system
+brand: Mastercard
+status: review
+style:
+  name: 暖底圆环几何构图
+  nameEn: Circular geometry
+  summary: 暖色底上重复圆环轮廓，让不同版块保持一致的品牌线索。适合支付品牌，不适合代码阅读。
+  overview: Circular geometry · Mastercard
+  aliases:
+  - 暖底与圆环形构图
+  - Circular geometry
+  tags:
+  - 暖色
+  - 圆形
+  - 金融
+  - 支付品牌
+  suitableFor:
+  - 支付品牌
+  unsuitableFor:
+  - 代码阅读
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - 1. Visual Theme & Atmosphere
+    - 2. Color Palette & Roles
+    - 3. Typography Rules
+  - source: index.html
+    observation: 暖色底上的圆环构成连续的视觉线索，支付动作主要由深色胶囊承载。
+source:
+  url: https://getdesign.md/mastercard/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/mastercard
+  originalHash: e748234747dafec0050793eb6776690b3b7571a8c36a8819324829c643aba36c
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: 133820c338e9ad10da1a3a74851b8db38d09c0540106e48f72b61142af3da9cc
+  specificationHash: a10acc3a4a3f100a0013c3f7cab897d389207304a0b781311df8d9964e3055ad
+  translationHash: e309946dad6c56b31deee02b25f2afad98f9b326b02145da3797f56c5f6a48a0
+  coverSourceHash: 133820c338e9ad10da1a3a74851b8db38d09c0540106e48f72b61142af3da9cc
+cover:
+  source: index.html
+  hash: ee34eed7bb74d4e1c6865fe6a13ead945557d7db538d6a7ae61abd31e1893c50
+  dependencies: {}
+  generatedAt: '2026-12-14T15:13:31+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  - 节选参数的完整性需核验
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: mastercard
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/mastercard/specification/DESIGN.md: e748234747dafec0050793eb6776690b3b7571a8c36a8819324829c643aba36c
+      content/design-systems/mastercard/localized/preview.html: 74b0e0e2588a447963bc9e957d182b0d0ac72eb78ebdb6ea048ad77bf89260aa
+      content/design-systems/mastercard/localized/DESIGN.zh.md: 61ccfe62884d1212481cdb5f74c19ee05bcedc5cad31e1426071c7e6eaeb3888
+      content/design-systems/mastercard/style.yaml: 4a0a103350d6e71b0e06e939037645882e7ea6083c87b598e01b886baeb0f1ea
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/mastercard
+  batch: 7
+experience:
+  id: mastercard-lab
+  title: 设置支付验证
+  type: local-teaching
+  parameter: 单笔金额
+  action: 验证并确认
+  engine: DesignForgeDemo
+  motion: 双环授权

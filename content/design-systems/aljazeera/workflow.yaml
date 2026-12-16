@@ -1,0 +1,24 @@
+asset: aljazeera
+mode: compare
+status: draft
+inputs:
+  content/design-systems/aljazeera/specification/DESIGN.md: e2f077c2dec150402f153640a75d4403182b3bfe3c754550d594def0052301fc
+  content/design-systems/aljazeera/localized/preview.html: 99b397838bbe0d1dca0a6182f50581127871a0db546585ce92300227746d9924
+  content/design-systems/aljazeera/localized/DESIGN.zh.md: c4c8aaecf37784f6f981a06e227b945de6cc796114811c008e5aea8c90112e99
+  content/design-systems/aljazeera/style.yaml: ee61e2a6d1670abd70fc534f7993e0b0071b5146e5af303559711b2a4945b038
+steps:
+  sources: pending
+  style: review
+  preview: pending
+  visualReview: pending
+  tokens: pending
+  specification: pending
+  translation: pending
+  consistency: pending
+  instances: pending
+  browser: pending
+  index: pending
+evidence:
+  style: style.yaml 的 evidence 列出本地观察依据。
+issues: []
+nextAction: 按样张复核风格名与适用场景，核验来源和许可。

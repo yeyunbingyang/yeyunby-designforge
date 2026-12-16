@@ -1,0 +1,120 @@
+schemaVersion: 3
+id: ibm
+type: design-system
+brand: IBM
+status: review
+style:
+  name: 企业蓝直角网格
+  nameEn: Carbon grid
+  summary: 严谨的纵横网格对齐标题和信息块，企业蓝统一行动入口。适合企业软件，不适合自由拼贴。
+  overview: Carbon grid · IBM
+  aliases:
+  - 企业蓝与结构网格
+  - Carbon grid
+  tags:
+  - 明亮
+  - 蓝色
+  - 网格
+  - 企业软件
+  suitableFor:
+  - 企业软件
+  unsuitableFor:
+  - 自由拼贴
+  evidence:
+  - source: DESIGN.md
+    sections:
+    - Overview
+    - Colors
+    - Typography
+  - source: index.html
+    observation: 直角网格和蓝色操作块构成稳定的企业界面，单元格边缘对齐以承载多列数据。
+source:
+  url: https://getdesign.md/ibm/design-md
+  organization: GetDesign
+  license: unknown
+  collectedAt: '2026-11-27T01:48:02+08:00'
+  verifiedAt: null
+  localArchive: docs/sources/designforge-v3-originals/rollout/ibm
+  originalHash: 435881f55ac62cd0adbf9b1f27e78da42d7e6d5b8a4e742626c19a50ff558e3b
+files:
+  html: index.html
+  specification: DESIGN.md
+  translation: DESIGN.zh.md
+  cover: cover.webp
+version:
+  asset: 3
+  template: 3
+  revision: '3.2'
+relations:
+  pages: []
+  components: []
+  interactions: []
+  motions: []
+  instances: []
+sync:
+  status: review
+  htmlHash: b513473bc69917fefe3f9148e764893a00c95cbc1cb70a5d4ef3c42d5993344d
+  specificationHash: 435881f55ac62cd0adbf9b1f27e78da42d7e6d5b8a4e742626c19a50ff558e3b
+  translationHash: 6a4c387c5e6567085ec2eabdc079338c0998b78e533be016b2c7f235e06f0a99
+  coverSourceHash: b513473bc69917fefe3f9148e764893a00c95cbc1cb70a5d4ef3c42d5993344d
+cover:
+  source: index.html
+  hash: 46cb3a6714fc6be9ebb7414956e3bf75ee2647170447238c2e9e9533bc6e400f
+  dependencies: {}
+  generatedAt: '2026-12-14T15:12:59+08:00'
+  status: ready
+  viewport:
+    width: 1440
+    height: 900
+  templateVersion: 3
+  browser: 158.0.8127.88
+workflow:
+  mode: spec-first
+  currentStep: review
+  completedSteps:
+  - archive
+  - style
+  - preview
+  - cover
+  - bilingualAlignment
+  - interactiveDemo
+  issues:
+  - 中文逐句语义、视觉细节及规范来源许可待人工复核
+  nextAction: 查阅逐套验收报告，人工复核后决定是否发布
+  originalRecord:
+    asset: ibm
+    mode: compare
+    status: draft
+    inputs:
+      content/design-systems/ibm/specification/DESIGN.md: 435881f55ac62cd0adbf9b1f27e78da42d7e6d5b8a4e742626c19a50ff558e3b
+      content/design-systems/ibm/localized/preview.html: 3b2c4673d7c28ac3e351a7f5939e3317658db77554724124f4f48d707eddca55
+      content/design-systems/ibm/localized/DESIGN.zh.md: d1dbaeca3738b204a0f2c6d33b968e7ef2477bef40d41ea4cd5844de765dfd7a
+      content/design-systems/ibm/style.yaml: 04f2e4c1d71b59bc5a650d0f7702d5746ca298b5f6fb3409ad14a58f3b3a29ba
+    steps:
+      sources: pending
+      style: review
+      preview: pending
+      visualReview: pending
+      tokens: pending
+      specification: pending
+      translation: pending
+      consistency: pending
+      instances: pending
+      browser: pending
+      index: pending
+    evidence:
+      style: style.yaml 的 evidence 列出本地观察依据。
+    issues: []
+    nextAction: 按样张复核风格名与适用场景，核验来源和许可。
+validation:
+  status: review
+  reportId: v3-edition2/ibm
+  batch: 3
+experience:
+  id: ibm-lab
+  title: 分配企业工单
+  type: local-teaching
+  parameter: 优先级
+  action: 指派工单
+  engine: DesignForgeDemo
+  motion: 矩阵扫描
