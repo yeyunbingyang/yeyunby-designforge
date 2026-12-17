@@ -5,7 +5,9 @@
 | 五文件详情 .packageViewer | 隔离展示同版 index.html | 加载、出错、390px 手机预览、全屏、收藏及下载。沙箱仅允许脚本 |
 | 真实封面 .homeCover | 工作台和两类列表共用 cover.webp | 保持首屏宽高比，以风格名标识资源 |
 | 副本教学实例 .case | 分类及收藏筛选 | 保留分类、空结果恢复、筛选收藏、重置。页面内示例独立于平台收藏 |
-| App Shell | Shared application frame | Sidebar, top bar, content region |
+| App Shell | 白底工作区、侧栏与顶部搜索 | 胶囊搜索、侧栏折叠、当前路由、可见焦点 |
+| Card / Block / Browse | 工作台与资源库共用融合卡片 | 网格内嵌圆角封面，风格摘要最多两行，列表保留全文 |
+| Cover / Save / Empty | 复用共享封面、收藏和空状态 | 封面失败回退，收藏悬浮于网格封面右上角，筛选无匹配可重置 |
 | Sidebar | Global navigation | Default, hover, active, keyboard focus, compact |
 | Top Bar | Breadcrumb and global actions | Default, search action, responsive |
 | Dashboard Hero | Product introduction and primary context | Static content, responsive heading |

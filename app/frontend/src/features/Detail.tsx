@@ -408,7 +408,7 @@ export default function Resource({ item }: { item?: Entry }) {
   const theme = [ink, bg].every((v) => /^#[0-9a-f]{6}$/i.test(v))
     ? { "--paper": bg, "--ink": ink }
     : {};
-  const accent = /^#[0-9a-f]{6}$/i.test(color) ? color : "#8bdcc3";
+  const accent = /^#[0-9a-f]{6}$/i.test(color) ? color : "var(--accent)";
   return (
     <div
       className="detail"

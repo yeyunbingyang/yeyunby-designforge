@@ -96,12 +96,10 @@ function Block({
   title,
   to,
   rows,
-  styles = false,
 }: {
   title: string;
   to: string;
   rows: Entry[];
-  styles?: boolean;
 }) {
   if (!rows.length) return null;
   return (
@@ -112,7 +110,7 @@ function Block({
           查看全部 <ArrowRight />
         </Link>
       </div>
-      <div className={"grid " + (styles ? "three" : "")}>
+      <div className="grid">
         {rows.map((item) => (
           <Card key={item.id} item={item} />
         ))}
@@ -159,7 +157,7 @@ export function Dashboard() {
         ))}
       </div>
       {!items.length && <Empty text="资源库为空，请从侧栏重新扫描" />}
-      <Block title="精选风格" to="/design-systems?mode=style" rows={order(styles, picks)} styles />
+      <Block title="精选风格" to="/design-systems?mode=style" rows={order(styles, picks)} />
       <Block
         title="设计系统"
         to="/design-systems"
@@ -353,7 +351,7 @@ export function Browse({
           reset={q || tag || params.has("saved") ? clear : undefined}
         />
       ) : (
-        <div className={list ? "rows" : "grid " + (styles ? "three" : "")}>
+        <div className={list ? "rows" : "grid"}>
           {rows.slice((p - 1) * count, p * count).map((item) => (
             <Card key={item.id} item={item} expanded={styles} />
           ))}
