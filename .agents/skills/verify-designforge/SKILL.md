@@ -64,3 +64,8 @@ python -B $verify demo --chrome $chrome.FullName
 ## 设计系统统一入口
 
 修改导航或浏览列表时，执行 catalog 和 favorite，验证旧路径、视图切换、筛选保留、搜索去重和跨视图收藏。packages、rollout 均从同一设计系统入口切换两种视图。
+
+
+## 在线展示的附加验收
+
+改动 Pages 时按项目 README 构建静态站，运行 `tools/check_pages.py`，核对仓库子路径、沙箱、同路径版本刷新、浏览器收藏和下载。上线后加 `--url` 实测。静态站不得调用本地 API。原有 catalog、favorite、packages 继续在隔离后端回归。

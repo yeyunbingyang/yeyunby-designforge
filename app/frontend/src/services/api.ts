@@ -1,3 +1,7 @@
+import * as pages from "./pages";
+
+export const isPages = import.meta.env.MODE === "pages";
+export const historyKey = isPages ? pages.storagePrefix + "recent" : "df.recent";
 const base = import.meta.env.VITE_API_BASE_URL ?? "/api/v1";
 export type Entry = {
   id: string;
@@ -13,7 +17,7 @@ export type Entry = {
   cover_id?: string;
   status: string;
 };
-export type AssetFile = { id: string; path: string; role: string };
+export type AssetFile = { id: string; path: string; role: string; sha256?: string };
 export type Detail = Entry & {
   files: AssetFile[];
   attributes: {
@@ -41,6 +45,7 @@ async function request(path: string, options?: RequestInit) {
   return response;
 }
 export async function catalog(q = ""): Promise<Entry[]> {
+  if (isPages) return pages.list(q);
   const result: Entry[] = [];
   for (let page = 1; ; page++) {
     const { items, total } = await (
@@ -53,9 +58,11 @@ export async function catalog(q = ""): Promise<Entry[]> {
   }
 }
 export async function detail(id: string): Promise<Detail> {
+  if (isPages) return pages.get(id);
   return (await request("/resources/" + encodeURIComponent(id))).json();
 }
 export async function favorite(item: Entry): Promise<Detail> {
+  if (isPages) return pages.toggle(item);
   return (
     await request("/resources/" + item.id, {
       method: "PATCH",
@@ -65,16 +72,21 @@ export async function favorite(item: Entry): Promise<Detail> {
   ).json();
 }
 export function fileUrl(id: string, query = "") {
+  if (isPages) return pages.url(id);
   return base + "/files/" + id + query;
 }
 export function packageUrl(id: string) {
+  if (isPages) return pages.url(id);
   return base + "/resources/" + encodeURIComponent(id) + "/package";
 }
 export async function read(file: AssetFile) {
-  const bytes = await (await request("/files/" + file.id)).arrayBuffer();
+  const response = isPages ? await fetch(pages.url(file.id)) : await request("/files/" + file.id);
+  if (!response.ok) throw Error("文件读取失败");
+  const bytes = await response.arrayBuffer();
   return new TextDecoder("utf-8", { ignoreBOM: true }).decode(bytes);
 }
 export async function reindex() {
+  if (isPages) return pages.refresh();
   const { id } = await (
     await request("/catalog/reindex", { method: "POST" })
   ).json();

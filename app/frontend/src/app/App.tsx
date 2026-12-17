@@ -34,7 +34,7 @@ import {
   Clapperboard,
   FileStack,
 } from "lucide-react";
-import { Entry, catalog, favorite, reindex } from "../services/api";
+import { Entry, catalog, favorite, reindex, isPages, historyKey } from "../services/api";
 import { Library, Empty, brand } from "../components/library";
 import { Dashboard, Browse } from "../features/Browse";
 const Detail = lazy(() => import("../features/Detail"));
@@ -62,9 +62,10 @@ function LegacyStyles() {
   params.set("mode", "style");
   return <Navigate replace to={{ pathname: "/design-systems", search: params.toString(), hash }} />;
 }
+const refreshLabel = isPages ? "刷新在线资源" : "重新扫描资源目录";
 function historyIds(): string[] {
   try {
-    const ids = JSON.parse(localStorage.getItem("df.recent") || "[]");
+    const ids = JSON.parse(localStorage.getItem(historyKey) || "[]");
     return Array.isArray(ids) ? ids : [];
   } catch {
     return [];
@@ -91,7 +92,7 @@ export default function App() {
       set(await catalog());
       loaded(true);
     } catch {
-      fail("无法连接资源库，请检查后端服务。");
+      fail(isPages ? "无法读取在线目录，请检查网络后重试。" : "无法连接资源库，请检查后端服务。");
     }
   }, []);
   useEffect(() => {
@@ -124,7 +125,7 @@ export default function App() {
       remember((old) => {
         const next = [id, ...old.filter((i) => i !== id)].slice(0, 40);
         try {
-          localStorage.setItem("df.recent", JSON.stringify(next));
+          localStorage.setItem(historyKey, JSON.stringify(next));
         } catch {}
         return next;
       }),
@@ -136,7 +137,7 @@ export default function App() {
       set((all) => all.map((r) => (r.id === row.id ? updated : r)));
       notify(updated.favorite ? "已添加到我的收藏" : "已取消收藏");
     } catch {
-      notify("无法保存收藏，请检查连接或写入权限");
+      notify(isPages ? "无法保存收藏，请允许浏览器本地存储" : "无法保存收藏，请检查连接或写入权限");
     }
   }
   async function refresh() {
@@ -189,7 +190,7 @@ export default function App() {
           <div className="db">
             <Database />
             <span>
-              本地资源库
+              {isPages ? "在线资源库" : "本地资源库"}
               <small>
                 <i className={ready && !error ? "online" : ""} />
                 {busy
@@ -203,8 +204,8 @@ export default function App() {
             </span>
             <button
               className="icon"
-              title="重新扫描资源目录"
-              aria-label="重新扫描资源目录"
+              title={refreshLabel}
+              aria-label={refreshLabel}
               disabled={busy}
               onClick={refresh}
             >

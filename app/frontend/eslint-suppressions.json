@@ -1,0 +1,12 @@
+{
+  "src/features/Detail.tsx": {
+    "no-restricted-syntax": {
+      "count": 2
+    }
+  },
+  "src/features/Parameters.tsx": {
+    "no-restricted-syntax": {
+      "count": 10
+    }
+  }
+}

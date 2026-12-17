@@ -121,3 +121,26 @@ dev 是日常开发与集成分支；main 保留稳定版本。功能改动基�
 在项目中直接打开[风格与动效图鉴](docs/validation/v3-edition2/gallery.html)，或打开 `content/design-systems/<slug>/index.html`。无需启动后端。使用键盘或鼠标选择实例，参数页可调动效，复制被浏览器拦截时可手动选取。完整的平台收藏和下载功能使用原平台服务。
 
 维护时以非系统盘 Chromium 路径设置 `$chrome`，运行 `python -B tools/refine_v3.py 1 --out .runtime/review-new --chrome $chrome` 生成第一批副本。参数 1 至 7 对应迁移批次。输出目录内不得存在同名资产。按[验收报告](docs/validation/v3-edition2/README.md)复测。
+
+
+## GitHub Pages 在线展示
+
+[在线工作台](https://yeyunbingyang.github.io/yeyunby-designforge/) · [设计系统](https://yeyunbingyang.github.io/yeyunby-designforge/#/design-systems) · [自动发布记录](https://github.com/yeyunbingyang/yeyunby-designforge/actions/workflows/pages.yml)
+
+保留原有启动方式即可在本地管理资源。线上网站不使用 API，收藏与最近浏览只存当前浏览器。网页刷新按钮仅加载已发布的目录。推送 main 后由 `.github/workflows/pages.yml` 构建并检查，再由 GitHub Pages 发布。仓库的 Pages 来源应保持 GitHub Actions。可在 Actions 中手动重跑 main 的发布工作流。
+
+新增公开展示项目时，核对使用许可和脱敏结果，将资源键加入 `tools/pages-public.json`。同名风格随系统发布。已登记的五文件包保留元数据和来源，修改后推送即可更新。不要在五文件内写入私密信息。删除已收录目录时同步移除清单项。
+
+本地复测先安装项目现有依赖，使用带 Playwright 的 Python 和非系统盘的 Chromium。将下列命令中的环境变量 `DESIGNFORGE_CHROME` 设为可执行文件路径。构建位置为可重新生成的专用目录。
+
+```powershell
+Push-Location app/frontend
+npm ci
+npm run lint
+npm run build:pages -- --outDir ../../.runtime/pages/site --emptyOutDir
+Pop-Location
+app/backend/.venv/Scripts/python.exe -B tools/export_pages.py .runtime/pages/site
+python -B tools/check_pages.py .runtime/pages/site --chrome $env:DESIGNFORGE_CHROME
+```
+
+检查脚本会临时启动只读文件服务并在结束时关闭。发布后可追加 `--url` 和站点根网址（末尾保留斜杠），复测公开页面。

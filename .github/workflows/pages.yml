@@ -1,0 +1,60 @@
+name: 发布 DesignForge 静态展示站
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: designforge-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: 安装目录读取与浏览器测试依赖
+        run: python -m pip install 'pydantic>=2.7,<3' 'sqlalchemy>=2.0,<3' 'PyYAML>=6,<7' 'python-dotenv>=1,<2' 'playwright>=1.52,<2'
+      - name: 构建静态前端
+        working-directory: app/frontend
+        run: |
+          npm ci --no-audit --no-fund
+          npm run lint
+          npm run build:pages -- --outDir ../../.runtime/pages/site
+      - name: 生成目录并验证无后端访问
+        run: |
+          python tools/export_pages.py .runtime/pages/site
+          python tools/check_pages.py .runtime/pages/site --chrome "$(command -v google-chrome)"
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .runtime/pages/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+      contents: read
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - name: 发布到 GitHub Pages
+        id: publish
+        uses: actions/deploy-pages@v4

@@ -172,3 +172,8 @@ pages 只负责路由组合；features 承载业务界面和状态；components 
 ### 风格教学版
 
 `tools/refine_v3.py` 从 `docs/sources/designforge-v3-originals/edition2` 的已归档五文件和摄影来源构建七批副本。场景保存在 `tools/templates/v3-signatures.*`，实例保存在 `tools/templates/v3-experiences.*`。每套只嵌入对应场景，摄影随 HTML 离线交付。暂存目录位于项目 `.runtime`，按哈希核对后写入 `content/design-systems/<slug>`。逐套验收与离线图鉴见 `docs/validation/v3-edition2`。
+
+
+### Pages 发布目录
+
+`app/frontend/src/services/pages.ts` 通过构建模式接入静态目录和站点范围的浏览器收藏。默认构建继续访问原 API。导出脚本 `tools/export_pages.py` 在构建期复用目录读取器，按 `tools/pages-public.json` 筛选，生成 `catalog.json`、带摘要的只读文件和五文件压缩包。预览 HTML 在站点按 txt 存放，在宿主内通过原有沙箱加载。发布任务只上传 `.runtime/pages/site`，不连接本地数据库。站点使用相对资源 URL 与哈希路由，支持仓库子路径。

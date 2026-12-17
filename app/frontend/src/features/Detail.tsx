@@ -67,7 +67,7 @@ function Preview({ file, system }: { file: AssetFile; system?: Detail }) {
     return () => {
       ok = false;
     };
-  }, [file.id, key]);
+  }, [file.id, file.sha256, key]);
   useEffect(() => {
     function esc(e: KeyboardEvent) {
       if (e.key === "Escape") max(false);
@@ -93,11 +93,11 @@ function Preview({ file, system }: { file: AssetFile; system?: Detail }) {
             <details className="packageMenu">
               <summary className="btn"><Download />下载</summary>
               <div>
-                <a href={fileUrl(file.id, "?download=true")}>独立 HTML</a>
+                <a download={system.slug + ".html"} href={fileUrl(file.id, "?download=true")}>独立 HTML</a>
                 {system.files.filter(f => f.role === "specification").map(f =>
-                  <a key={f.id} href={fileUrl(f.id, "?download=true")}>英文 DESIGN.md</a>
+                  <a key={f.id} download="DESIGN.md" href={fileUrl(f.id, "?download=true")}>英文 DESIGN.md</a>
                 )}
-                <a href={packageUrl(system.id)}>完整资源包 ZIP</a>
+                <a download={system.slug + ".zip"} href={packageUrl(system.id)}>完整资源包 ZIP</a>
               </div>
             </details>
             <Link className="icon" aria-label="独立窗口打开" target="_blank" rel="noopener" to={route(system) + "?standalone=1"}><ExternalLink /></Link>
