@@ -2,6 +2,8 @@
 
 面向人和 AI 的 UI 设计研究、设计知识管理、资源展示与设计辅助平台。
 
+**🌐 在线预览：[https://yeyunbingyang.github.io/yeyunby-designforge/](https://yeyunbingyang.github.io/yeyunby-designforge/)**
+
 ## PRD v3.0 五文件预览
 
 85 套系统均可直接用浏览器打开各自目录下的 `index.html` 体验四入口，无需启动后端。可从 [三套基准](docs/validation/v3-pilot/README.md) 或 [其余 82 套的逐套记录](docs/validation/v3-rollout/README.md) 进入。平台收藏和下载依赖统一服务。已有开发环境升级时先备份 SQLite，按下方本地开发流程加载新版前后端并重新索引。所有副本均处于复核中，旧入口保留。详见[文件归属](docs/architecture/DIRECTORY-STRUCTURE.md)。
