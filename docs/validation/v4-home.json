@@ -1,0 +1,1261 @@
+{
+  "1win": {
+    "counts": {
+      "colors": 10,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 30,
+      "components": 139,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "69048eb0e8918e85ea7653eccb84532797deef7bbfb83bb1145098a48b2c6a9a"
+  },
+  "airbnb": {
+    "counts": {
+      "colors": 23,
+      "rounded": 7,
+      "spacing": 9,
+      "typography": 91,
+      "components": 236
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8
+  },
+  "airtable": {
+    "counts": {
+      "colors": 28,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 70,
+      "components": 211
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "8285ed0b016ab268ee75d28b954db52038a2c9de172f0607227f99e13248aa8c"
+  },
+  "aljazeera": {
+    "counts": {
+      "colors": 20,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 55,
+      "components": 218,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "43e124cb79b720c42ccd2a4db817cfc3d1c31af464bdee554237ab8175607666"
+  },
+  "apple": {
+    "counts": {
+      "colors": 21,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 80,
+      "components": 176
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "2a442bb3f0c8a6b36230cda573734a5071707e697d15befa51fd6142a928aabc"
+  },
+  "binance": {
+    "counts": {
+      "colors": 24,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 75,
+      "components": 281
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "3a3933bd82742698db226d4afd372a27923f5698e1a3421ae2edf955cf289253"
+  },
+  "bmw": {
+    "counts": {
+      "colors": 25,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 66,
+      "components": 192
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "70eec2ed16ce9dac94ee6faddf670a49e9cb5a3291095d1834239e62461f968d"
+  },
+  "bmw-m": {
+    "counts": {
+      "colors": 21,
+      "rounded": 5,
+      "spacing": 8,
+      "typography": 65,
+      "components": 169
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "24bbf55a64247b4c459d055333367b98fe9ac124c6a44b02649735fa403dab5d"
+  },
+  "bugatti": {
+    "counts": {
+      "colors": 18,
+      "rounded": 3,
+      "spacing": 8,
+      "typography": 60,
+      "components": 135
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "4266c46eac1c1447d93f6307db151215e453e99417b0b629864806401345923d"
+  },
+  "cal": {
+    "counts": {
+      "colors": 26,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 65,
+      "components": 190
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "31f3deabd0cfda31a94e4cb4b3448b8e27dae7a28527462dbf030a5313e643cd"
+  },
+  "claude": {
+    "counts": {
+      "colors": 25,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 70,
+      "components": 228
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "300ff6313627807389fd3903c305872a05ccaf768c323f5fd3e3df1cceded166"
+  },
+  "clay": {
+    "counts": {
+      "colors": 29,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 65,
+      "components": 224
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "557c2cfa680f5b0e3c4209f0dd49c40997f26e9ff9fafae004d4ca0aac860a77"
+  },
+  "clickhouse": {
+    "counts": {
+      "colors": 24,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 75,
+      "components": 211
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "a5c6fae8e186cbadc70376ea0489a369a1cecdf3397b5385732793962a021b29"
+  },
+  "cohere": {
+    "counts": {
+      "colors": 23,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 60,
+      "components": 92
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "c9384520da182b5bdadca768d2a63162ea2c62b58aac61ec5aa2115855c0fc6b"
+  },
+  "coinbase": {
+    "counts": {
+      "colors": 22,
+      "rounded": 8,
+      "spacing": 9,
+      "typography": 80,
+      "components": 215
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "13f53255ba3fbc8007aa60980577d4dbf2872a48cceaea838db8a16d0a2c3818"
+  },
+  "composio": {
+    "counts": {
+      "colors": 22,
+      "rounded": 8,
+      "spacing": 9,
+      "typography": 71,
+      "components": 176
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "ed28688206538b0bf3dc6e11c252f6fcae57f78cd8ce4d0aba5b87dab21eb784"
+  },
+  "cursor": {
+    "counts": {
+      "colors": 22,
+      "rounded": 8,
+      "spacing": 9,
+      "typography": 71,
+      "components": 216
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "bda22b8469801d3841a107fdcf1aa3ca77dc37bc5b71713f899633278b693b01"
+  },
+  "dell-1996": {
+    "counts": {
+      "colors": 17,
+      "rounded": 2,
+      "spacing": 12,
+      "typography": 50,
+      "components": 252,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8
+  },
+  "discord": {
+    "counts": {
+      "colors": 13,
+      "rounded": 8,
+      "spacing": 8,
+      "typography": 50,
+      "components": 198,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "d798bd54264c8029256be772946e9fbda5e7c880c13b9e97ab52ed5eea2c9574"
+  },
+  "dji": {
+    "counts": {
+      "colors": 32,
+      "rounded": 7,
+      "spacing": 10,
+      "typography": 105,
+      "components": 444,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "7d2ef643b26a812a6c912b5e3415260abd0a489ce1028311b30cf8df63fca823"
+  },
+  "elevenlabs": {
+    "counts": {
+      "colors": 27,
+      "rounded": 9,
+      "spacing": 9,
+      "typography": 71,
+      "components": 154
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "4e8e7c9dba2992ee1adbedc30068ae29d8b9c530efcf5d4a0387fc1d294992b2"
+  },
+  "expo": {
+    "counts": {
+      "colors": 28,
+      "rounded": 9,
+      "spacing": 9,
+      "typography": 71,
+      "components": 168
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "2c79897a6b7b4c652aac6ac1abda312497c89583e1e23f8c518ad21d10cf98b2"
+  },
+  "ferrari": {
+    "counts": {
+      "colors": 26,
+      "rounded": 7,
+      "spacing": 9,
+      "typography": 68,
+      "components": 207
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "1df3f855afee4be655351439089a65d73c966fd0d151087f1b18335cb9670e53"
+  },
+  "figma": {
+    "counts": {
+      "colors": 20,
+      "rounded": 7,
+      "spacing": 9,
+      "typography": 72,
+      "components": 231
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "ddcd872a3fe06895e10eb02c9deb0fe28c88deaa693036742ca7e995428dbb55"
+  },
+  "framer": {
+    "counts": {
+      "colors": 17,
+      "rounded": 8,
+      "spacing": 9,
+      "typography": 70,
+      "components": 208
+    },
+    "failures": [],
+    "coverDelta": 5.6584362139917696e-05,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "5a7bda6bcf19946934dda9c07ff63bc98043db36e322ec4da2da98f12882b188"
+  },
+  "hashicorp": {
+    "counts": {
+      "colors": 30,
+      "rounded": 8,
+      "spacing": 9,
+      "typography": 60,
+      "components": 196
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "1252575e64970f6414f5d120118d4fa4638cf70403668aea4f0c046e46a5634a"
+  },
+  "hp": {
+    "counts": {
+      "colors": 28,
+      "rounded": 8,
+      "spacing": 8,
+      "typography": 81,
+      "components": 217
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 10,
+    "htmlHash": "c85d89b5ae7083eaebfdb9c731cdea16e99c6af8ce25378f7ff684cc7f31fcfa"
+  },
+  "ibm": {
+    "counts": {
+      "colors": 21,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 65,
+      "components": 197
+    },
+    "failures": [],
+    "coverDelta": 1.093303755144033,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "118a6abb062fd86892ac0a47154d70adb8a3ec0e856c646cce39c572c7958b9c"
+  },
+  "intercom": {
+    "counts": {
+      "colors": 25,
+      "rounded": 8,
+      "spacing": 8,
+      "typography": 65,
+      "components": 179
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "789ad3e97ce4c1dbcaa46d7b741707924885cc4361fae5a6dcbd3697c6c97a7d"
+  },
+  "jobright": {
+    "counts": {
+      "colors": 9,
+      "rounded": 9,
+      "spacing": 8,
+      "typography": 55,
+      "components": 199,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "af630b51592825965d8fcf01b2793c86fa8dbf5af69446e54e2eecb2d0d9ddbf"
+  },
+  "kraken": {
+    "counts": {
+      "colors": 10,
+      "rounded": 2,
+      "spacing": 6,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "2928c465643162e76738eb7f98a927c39f5721f5f7179964cb3b536a54598e8f"
+  },
+  "lamborghini": {
+    "counts": {
+      "colors": 19,
+      "rounded": 3,
+      "spacing": 9,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "0d08f74faa1254056b875c8c62910941cc5d68becb763c4033d8d449d4280d2d"
+  },
+  "linear.app": {
+    "counts": {
+      "colors": 23,
+      "rounded": 8,
+      "spacing": 8,
+      "typography": 65,
+      "components": 187
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11
+  },
+  "lovable": {
+    "counts": {
+      "colors": 7,
+      "rounded": 2,
+      "spacing": 7,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "9d974ecb2290ebdcc44e6ddb66e8c246b19f7c2f238b116e2ca07ff5608698ca"
+  },
+  "mastercard": {
+    "counts": {
+      "colors": 16,
+      "rounded": 3,
+      "spacing": 5,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "d4be19ffbd1e37962242c094f54d74ef57ff908317ed2e0b92e56b593b9f6153"
+  },
+  "mercury": {
+    "counts": {
+      "colors": 14,
+      "rounded": 8,
+      "spacing": 9,
+      "typography": 55,
+      "components": 216,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "18853b03e6f4b195f693434005e838102ec77e55e935ba88b13f3b3d228ab17a"
+  },
+  "meta": {
+    "counts": {
+      "colors": 27,
+      "rounded": 10,
+      "spacing": 13,
+      "typography": 71,
+      "components": 222
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "e453e0506cf09f9c67b2806a4f673b0625d888e0b97adb53eb664851f29848e1"
+  },
+  "minimax": {
+    "counts": {
+      "colors": 28,
+      "rounded": 9,
+      "spacing": 12,
+      "typography": 64,
+      "components": 273
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "45de65c1a3ff21d5e28a96f70318c101dd37694be154efcc4a1b11f8fdefc9b6"
+  },
+  "mintlify": {
+    "counts": {
+      "colors": 32,
+      "rounded": 7,
+      "spacing": 12,
+      "typography": 85,
+      "components": 322
+    },
+    "failures": [],
+    "coverDelta": 0.0012404835390946503,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "beed5a92e7ed0b408c20f61b05fdf90bb9a45142eb738b33152882d41bb889cf"
+  },
+  "miro": {
+    "counts": {
+      "colors": 40,
+      "rounded": 9,
+      "spacing": 12,
+      "typography": 78,
+      "components": 298
+    },
+    "failures": [],
+    "coverDelta": 1.3203271604938271,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "b9123774ac22fba050c9c7483d857291542366b3d9f108b88e94484e49513466"
+  },
+  "mistral.ai": {
+    "counts": {
+      "colors": 36,
+      "rounded": 7,
+      "spacing": 12,
+      "typography": 82,
+      "components": 254
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "403e556f8ecc719cac7195d6f8dfb6c3fc43f39aa70af70b6102992b64997823"
+  },
+  "mongodb": {
+    "counts": {
+      "colors": 34,
+      "rounded": 7,
+      "spacing": 12,
+      "typography": 77,
+      "components": 265
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "268ed960e1e2c356e70c672849d9ef2f3861514db78919566eae06e7cca4bb51"
+  },
+  "mydealz": {
+    "counts": {
+      "colors": 16,
+      "rounded": 5,
+      "spacing": 7,
+      "typography": 45,
+      "components": 225,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 2.0576131687242796e-06,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "7b5816a6207d591953d601646a2cfe43e07b59cd33a4e58e2f9014589f181537"
+  },
+  "nerdwallet": {
+    "counts": {
+      "colors": 23,
+      "rounded": 11,
+      "spacing": 8,
+      "typography": 75,
+      "components": 236,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "bd2fba041369eae141503bd7179b1cffa5a79fb086d4862b70e7d777a5afe790"
+  },
+  "nike": {
+    "counts": {
+      "colors": 23,
+      "rounded": 5,
+      "spacing": 8,
+      "typography": 67,
+      "components": 183
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "cc6db4f870afaee11bf61d33671ffd3b5333420d116168f90aa4e57b6a3c6b00"
+  },
+  "nintendo-2001": {
+    "counts": {
+      "colors": 22,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 35,
+      "components": 310,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "f48e8638a836dc7d8108834711e42f6a522743d4bc869d6f058f58c72501b658"
+  },
+  "notion": {
+    "counts": {
+      "colors": 47,
+      "rounded": 8,
+      "spacing": 12,
+      "typography": 73,
+      "components": 294
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "55936476e1369c4fcd1fe8fcb3ad3789d9e76a45dcf84b6db82821f85635471b"
+  },
+  "nvidia": {
+    "counts": {
+      "colors": 28,
+      "rounded": 4,
+      "spacing": 8,
+      "typography": 92,
+      "components": 205
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "72721b699c3ce4b4a6d5f71d12980c78775f632610e2d4b9be55346ded4c9407"
+  },
+  "ollama": {
+    "counts": {
+      "colors": 21,
+      "rounded": 5,
+      "spacing": 8,
+      "typography": 65,
+      "components": 169
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "b6d072d228832e19c0af85c6130ae91e3b16c59b4a076d0df75e3e95de8cdace"
+  },
+  "opencode.ai": {
+    "counts": {
+      "colors": 28,
+      "rounded": 3,
+      "spacing": 8,
+      "typography": 40,
+      "components": 173
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "b3bc0e08a748841760509f5f4f291de9cf142723e4cfbfd8d16c25777431a7cd"
+  },
+  "oracle": {
+    "counts": {
+      "colors": 21,
+      "rounded": 7,
+      "spacing": 9,
+      "typography": 85,
+      "components": 317,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "59efa02e139158fc2882ba4d76867cba29f0c5009ba37aeced808c1c37936201"
+  },
+  "oura": {
+    "counts": {
+      "colors": 28,
+      "rounded": 7,
+      "spacing": 6,
+      "typography": 70,
+      "components": 201,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "0550c8b3afdce6013c0e749dc487d5d084f5f35794435386532ab154785ff3fa"
+  },
+  "pinterest": {
+    "counts": {
+      "colors": 31,
+      "rounded": 5,
+      "spacing": 8,
+      "typography": 70,
+      "components": 190
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "d402857a67ba2df5fcfc7a186aa3409bad59091f9e9673a263ed74e670be3174"
+  },
+  "playstation": {
+    "counts": {
+      "colors": 36,
+      "rounded": 5,
+      "spacing": 8,
+      "typography": 70,
+      "components": 235
+    },
+    "failures": [],
+    "coverDelta": 2.2376543209876542e-05,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "2512d96a62defa79c4a3cc4ff7967ea7422155d44916732c42fd7a04750e850c"
+  },
+  "posthog": {
+    "counts": {
+      "colors": 29,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 103,
+      "components": 257
+    },
+    "failures": [],
+    "coverDelta": 2.3405349794238683e-05,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "fc903871ea32ca07efb2525f363618c1a1b38c1a1bad6eb744998b5ab34587f0"
+  },
+  "raycast": {
+    "counts": {
+      "colors": 31,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 90,
+      "components": 254
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "b7a7c134298cc13586d38525abfc3a76b439ce333c221e5e6a262be06268db99"
+  },
+  "renault": {
+    "counts": {
+      "colors": 25,
+      "rounded": 6,
+      "spacing": 9,
+      "typography": 75,
+      "components": 154
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "7a3fa54941e504d9765c1aec75363ad99bea2b5de5e3ee1565f0bbe466da7273"
+  },
+  "replicate": {
+    "counts": {
+      "colors": 26,
+      "rounded": 6,
+      "spacing": 10,
+      "typography": 85,
+      "components": 176
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "561435bee2ec4e50fc9771321e3a285bf4db2a6b287e9b302b3ad8cc9e6fd269"
+  },
+  "resend": {
+    "counts": {
+      "colors": 28,
+      "rounded": 7,
+      "spacing": 10,
+      "typography": 69,
+      "components": 163
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "ec0fe33b01b8e6a17f87b097e23fd5d0b23ac1a57d788fc9509ad84cffaa81ea"
+  },
+  "revolut": {
+    "counts": {
+      "colors": 35,
+      "rounded": 6,
+      "spacing": 11,
+      "typography": 76,
+      "components": 185
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 11,
+    "htmlHash": "74bd0e5d9896b1ff5c57e63b0bc5db89adad5a9831c2a535161f6548086b81fd"
+  },
+  "runwayml": {
+    "counts": {
+      "colors": 18,
+      "rounded": 2,
+      "spacing": 9,
+      "typography": 5,
+      "components": 1
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "654586be4c5f5d83982a7a730410cd732d88ebe6e56d75be34316c5b0ab92e6a"
+  },
+  "sanity": {
+    "counts": {
+      "colors": 15,
+      "rounded": 3,
+      "spacing": 8,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "51801ed6c855c6346d2a70df21d49dc03f70c62e4d54107aaaa3e8830a6c5d45"
+  },
+  "sap": {
+    "counts": {
+      "colors": 17,
+      "rounded": 4,
+      "spacing": 15,
+      "typography": 60,
+      "components": 260,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "aebe950993844ac50e23d09389f6a22cd43380a20caa7a13182d9021c267cee1"
+  },
+  "sentry": {
+    "counts": {
+      "colors": 21,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 80,
+      "components": 189
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 10,
+    "htmlHash": "1ca80a8e5df288ea63b5f067e98317142fa9836bc82e4b1855cb22905edf0d5e"
+  },
+  "shopify": {
+    "counts": {
+      "colors": 22,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 90,
+      "components": 180
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 10,
+    "htmlHash": "d03c6a99c514942b82f56bf3963c7a03b3b6db3fea207ac7b064dadd5f94f4e2"
+  },
+  "slack": {
+    "counts": {
+      "colors": 19,
+      "rounded": 7,
+      "spacing": 7,
+      "typography": 75,
+      "components": 144
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 10,
+    "htmlHash": "8038f7ee265a17f8f5c719f5c0c104d610ede1c5e760128cd67acd2e082e936b"
+  },
+  "spacex": {
+    "counts": {
+      "colors": 13,
+      "rounded": 5,
+      "spacing": 8,
+      "typography": 40,
+      "components": 90
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 10,
+    "htmlHash": "f57af62083a0b5c1b91f96fa61995a12b9bee800a104413fbba3ae54cbb982af"
+  },
+  "spotify": {
+    "counts": {
+      "colors": 17,
+      "rounded": 2,
+      "spacing": 5,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "960345f714cba370317be296b4cc3a4a9924ade68c919157d6da079202e1093d"
+  },
+  "starbucks": {
+    "counts": {
+      "colors": 16,
+      "rounded": 2,
+      "spacing": 9,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "216de88ddea0578b2511a4ebd458ebb01c8eb9745daca03b24cb5d01ee6f9cb5"
+  },
+  "stripe": {
+    "counts": {
+      "colors": 20,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 90,
+      "components": 150
+    },
+    "failures": [],
+    "coverDelta": 5.144032921810699e-07,
+    "review": [],
+    "chapters": 10,
+    "htmlHash": "c1d5b4d0d28ea79d620954ac121882f61a5b17edad02bad9262e7ab9dcd6fa22"
+  },
+  "supabase": {
+    "counts": {
+      "colors": 27,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 60,
+      "components": 144
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 10,
+    "htmlHash": "a66aebf64c69393726afb23b4eae004eea6e942ec33b36ed7699b504db86fbab"
+  },
+  "superhuman": {
+    "counts": {
+      "colors": 15,
+      "rounded": 6,
+      "spacing": 8,
+      "typography": 60,
+      "components": 144
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 10,
+    "htmlHash": "aba55ae228f9648190863801258d8d3cfe6e597a69a6e5ad969c90f32a7aed3a"
+  },
+  "tesla": {
+    "counts": {
+      "colors": 9,
+      "rounded": 2,
+      "spacing": 4,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "8bff893eb075a678449a4a5bd9010296a02c0d12ca8d2e6b063c70e21e8fe996"
+  },
+  "theverge": {
+    "counts": {
+      "colors": 14,
+      "rounded": 3,
+      "spacing": 10,
+      "typography": 5,
+      "components": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 9,
+    "htmlHash": "5bb94f5d502325a084fe0538a89ca82929c2b8d65cfe6342a15a22e38961d0e6"
+  },
+  "together.ai": {
+    "counts": {
+      "colors": 14,
+      "rounded": 5,
+      "spacing": 12,
+      "typography": 68,
+      "components": 247,
+      "header": 7,
+      "cell": 7,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "f7a69cb4806b402b17b7586957a7d08ed22ad4e3d909e76f6ae143e7f98b1223"
+  },
+  "uber": {
+    "counts": {
+      "colors": 13,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 52,
+      "components": 242,
+      "header": 6,
+      "cell": 6,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "ef74e7b2a1aaa347ba6d45d80662b7c8f9c1d3d8dbf1ca8c4de6861d47d8afa9"
+  },
+  "vercel": {
+    "counts": {
+      "colors": 36,
+      "rounded": 9,
+      "spacing": 12,
+      "typography": 63,
+      "components": 288,
+      "header": 6,
+      "cell": 7,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "d57a8bdce0828e210f8e7381ff975065d26d06f3654aa438ea6160d70254da9c"
+  },
+  "vodafone": {
+    "counts": {
+      "colors": 8,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 71,
+      "components": 145,
+      "header": 7,
+      "cell": 6,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "3c2abe08ae872a0686cf1879433a5ee277345c5de3bb44fecc374300226a7d21"
+  },
+  "voltagent": {
+    "counts": {
+      "colors": 13,
+      "rounded": 6,
+      "spacing": 11,
+      "typography": 69,
+      "components": 151,
+      "header": 6,
+      "cell": 6,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "a07ca2abfa77e7a5c0fd73ce1d7387964ba7ded487de94a46dc554ce94a7d2c0"
+  },
+  "warp": {
+    "counts": {
+      "colors": 9,
+      "rounded": 8,
+      "spacing": 10,
+      "typography": 61,
+      "components": 163,
+      "header": 6,
+      "cell": 6,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "a19e90741fa45850627957b9ad04bbd3c9979b9fbb86cde2704c0c3fd1a49137"
+  },
+  "webflow": {
+    "counts": {
+      "colors": 19,
+      "rounded": 5,
+      "spacing": 8,
+      "typography": 71,
+      "components": 204,
+      "header": 6,
+      "cell": 6,
+      "caption": 5
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "b4209a6d8821e8b9cadeaa81e873c90047a20c728edc6e40c9be596cbfd7928a"
+  },
+  "wired": {
+    "counts": {
+      "colors": 9,
+      "rounded": 2,
+      "spacing": 9,
+      "typography": 67,
+      "components": 146,
+      "header": 6,
+      "cell": 7,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "465be542a6d6f8caa59a92d3b8d7e93665141674bcd718a7d45de026df434794"
+  },
+  "wise": {
+    "counts": {
+      "colors": 22,
+      "rounded": 7,
+      "spacing": 8,
+      "typography": 59,
+      "components": 171,
+      "header": 6,
+      "cell": 6,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "5c31de23767558cbe9aeb096860588758c9e7d88a8d32b0f6992d5a735af9abe"
+  },
+  "x.ai": {
+    "counts": {
+      "colors": 18,
+      "rounded": 4,
+      "spacing": 9,
+      "typography": 50,
+      "components": 132,
+      "header": 7,
+      "cell": 6,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 7.71604938271605e-06,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "d15dfb59cf13149b529fa51ebdb264063359fdb2ca5e93452aa32e8232b45fe0"
+  },
+  "zapier": {
+    "counts": {
+      "colors": 10,
+      "rounded": 5,
+      "spacing": 9,
+      "typography": 70,
+      "components": 181,
+      "header": 6,
+      "cell": 6,
+      "caption": 4
+    },
+    "failures": [],
+    "coverDelta": 0.0,
+    "review": [],
+    "chapters": 8,
+    "htmlHash": "4618fcb21fb6cdd3c8c396e1aba6a88edfdbdcaab82e00d3885c0503647269a3"
+  }
+}

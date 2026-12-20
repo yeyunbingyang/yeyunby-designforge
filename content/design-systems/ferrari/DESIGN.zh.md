@@ -1,31 +1,27 @@
 # Ferrari · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　暗色大幅照片与赛车红短线并置。斜向构图强调速度，计时数字保持稳定宽度。
 
+法拉利官网的视觉风格更接近电影化杂志专题 —— 比典型的汽车 OEM 网站更像高端杂志的版面。页面底色为 **近黑色**（`{colors.canvas}` — #181818），显示文字为纯白色；白色画布条带仅在特定编辑场景中出现（如二手车列表、价格表、经销商界面）。单一品牌主色调为 **Rosso Corsa**（`{colors.primary}` — #da291c），即标志性的法拉利赛车红，仅用于主要 CTA 按钮、Cavallino 标记以及 Formula 1 赛事位置高亮。
 
+字体统一使用 **FerrariSans** 作为唯一的无衬线字体族，字重适中 —— 标题 500，正文 400。CTA 文字以大写呈现，字间距 generous（1.1-1.4px）。品牌从未使用加粗的标题文字。
 
-**中文初译与保留英文 · 待复核**
+品牌最鲜明的视觉特征是 **全屏延展的电影感主视觉照片** —— 首屏图像展示汽车摄影、车型细节或赛道侧的涂装，不出现任何干扰性元素。标题悬浮在照片底部或紧贴其下方设置为窄带。行间距遵循明确的 8px 间距 token 级别：`xxxs` 4 / `xxs` 8 / `xs` 16 / `sm` 24 / `md` 32 / `lg` 48 / `xl` 64 / `xxl` 96 / `super` 128。
 
-Ferrari's marketing site reads as cinematic editorial — closer to a luxury-magazine spread than a typical car-OEM site. The base canvas is **near-black** (`{colors.canvas}` — #181818) holding pure white display type; white-canvas bands appear only inside specific editorial contexts (preowned listings, pricing tables, dealer surfaces). The single brand voltage is **Rosso Corsa** (`{colors.primary}` — #da291c), the iconic Ferrari racing red, used scarcely on primary CTAs, the Cavallino mark, and Formula 1 race-position highlights.
-
-类型运行 **FerrariSans** 以微小的重量表示的单桑家族——显示 500, 身体( 身体) 400. 反恐援助标签在大写中大写,并有慷慨的跟踪(1.1-1.4px),品牌从未使用粗体显示副本.
-
-品牌最强的视觉标志是 **满腔血泪的电影首屏照片** ——上页图像显示汽车摄影,模型细节,或者没有与之竞争的轨迹侧生活. 头条浮在照片底部或者坐在下面的紧凑的带子中. 间距跟随明确 8px 符号梯度 : `xxxs` 4 / `xxs` 8 / `xs` 16 / `sm` 24 / `md` 32 / `lg` 48 / `xl` 64 / `xxl` 96 / `super` 128.
-
-**关键特征 :**
-- Single accent: `{colors.primary}` (Rosso Corsa #da291c) for primary CTAs, the Cavallino, F1 race-position highlights. Used scarcely.
-- Near-black canvas (#181818) — never pure black. White-canvas bands only inside editorial contexts.
-- 单身桑氏家族: FerrariSans 跨越每个文本角色。
-- 显示字重停留在 500 - 永远不要大胆
-- CTA 标签会让大写带有 1.4px 追踪。
-- Sharp `{rounded.none}` (0px) corners on every CTA, card, and band — luxury-automotive precision.
-- 满血电影首屏摄影是页染色体.
-- 明确 8px 带有命名尺度的间隔符阶梯(xxx通过超级).
-- Hairlines + photographic depth — no drop shadow tiers.
+**关键特性：**
+- 单一强调色：`{colors.primary}`（Rosso Corsa #da291c），用于主操作按钮、Cavallino、F1排位亮点。使用极少。
+- 近黑色画布（#181818）——从未为纯黑色。仅在编辑内容场景中使用白色画布带。
+- 单一无衬线字体族：FerrariSans，适用于所有文本角色。
+- 显示字重保持为 500 —— 从未使用粗体。
+- CTA标签以大写形式呈现，字距为 1.4px。
+- 所有CTA、卡片和带状元素均采用锐利的`{rounded.none}`（0px）圆角——体现豪华汽车的精准度。
+- 全屏沉浸式电影级主视觉摄影构成页面边框。
+- 明确的 8px 间距 token 级别，包含命名层级（xxxs 至 super）。
+- 细线+摄影纵深效果——无阴影层级。
 
 ## 配色
 
@@ -60,40 +56,38 @@ Ferrari's marketing site reads as cinematic editorial — closer to a luxury-mag
 | `semantic-success` | `#03904a` | `语义状态` |
 | `semantic-warning` | `#f13a2c` | `语义状态` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **Rosso Corsa**（`{colors.primary}` — #da291c）：标志性法拉利赛车红。主操作按钮填充色、Cavallino标志、F1车手排位亮点。使用极少。
+- **Rosso Corsa Active**（`{colors.primary-active}` — #b01e0a）：按下状态。
+- **Rosso Corsa Hover-darker**（`{colors.primary-hover}` — #9d2211）：为完整性记录；根据无悬停政策，此状态未在预览HTML中使用。
+- **Hypersail Yellow**（`{colors.accent-yellow-hypersail}` — #fff200）+ **Yellow**（`{colors.accent-yellow}` — #f6e500）：专用于Hypersail帆船项目及全球焦点环颜色的次品牌强调色。不属于主汽车色彩体系。
 
-### 品牌色与强调色
-- **Rosso Corsa** (`{colors.primary}` — #da291c): The iconic Ferrari racing red. Primary CTA fill, Cavallino mark, F1 driver-position highlights. Used scarcely.
-- **Rosso Corsa Active** (`{colors.primary-active}` — #b01e0a): Press state.
-- **Rosso Corsa Hover-darker** (`{colors.primary-hover}` — #9d2211): Documented for completeness; per the no-hover policy this is not used in preview HTML.
-- **超帆黄** (`{colors.accent-yellow-hypersail}` — #fff200) + **黄色** (`{colors.accent-yellow}` — #f6e500: 副品牌强调色,为超帆帆船计划和全球 focus-ring 颜色,不是主汽车调色板的一部分
+### 界面底色
+- **画布** (`{colors.canvas}` — #181818): 深黑色页面底色 — 从不为纯黑，略带暖调。
+- **抬升画布** (`{colors.canvas-elevated}` — #303030): 卡片和面板置于深色画布上。
+- **浅色画布** (`{colors.canvas-light}` — #ffffff): 白色编辑带（预售列表、价格信息）。
+- **表面卡片** (`{colors.surface-card}` — #303030): 与抬升画布相同 — 驱动卡片、车身照片板。
+- **柔和浅色表面** (`{colors.surface-soft-light}` — #f7f7f7): 浅色编辑带交替显示。
+- **强烈浅色表面** (`{colors.surface-strong-light}` — #ebebeb): 浅色画布分隔线、徽章。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #181818:近黑页楼层——永远不纯黑,微微暖.
-- **高空的画廊** (`{colors.canvas-elevated}` — #303030:暗布上的纸牌和面板.
-- **光线** (`{colors.canvas-light}` — #ffffff: 白话编辑段(前作上市,定价).
-- **表面卡片** (`{colors.surface-card}` — #303030: 与 canvas-elevated ——驾驶卡,活字照相机牌.
-- **表面软光** (`{colors.surface-soft-light}` — #f7f7f7: 轻编辑交替乐队.
-- **表面强光** (`{colors.surface-strong-light}` — #ebebeb:轻坎瓦分机,徽章.
+### 轻线
+- **细线** (`{colors.hairline}` — #303030): 深色背景上的 1px 分隔线 — 六进制码与 `{colors.canvas-elevated}` 相同。
+- **细线在浅色背景上** (`{colors.hairline-on-light}` — #d2d2d2): 在浅色带上的 1px 分隔线。
+- **柔和细线** (`{colors.hairline-soft}` — #ebebeb): 更浅的分隔线。
 
-### Hairlines
-- **细边线** (`{colors.hairline}` — #303030): 1px 暗色的分隔符——与 `{colors.canvas-elevated}`.
-- **光线细边线** (`{colors.hairline-on-light}` — #d2d2d2): 1px 轻频段的分隔符。
-- **柔软的细边线** (`{colors.hairline-soft}` — #ebebeb:轻分者.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #ffffff:显示,身体强调暗色.
-- **体质** (`{colors.body}` — #969696: 暗处默认运行文本 。
-- **Body Strong** (`{colors.body-strong}` — #ffffff): Same as ink.
-- **光线上的身体** (`{colors.body-on-light}` — #181818: 轻带上的默认文本.
-- **静音** (`{colors.muted}` — #666666:字幕,字幕在暗色上.
-- **静音软体** (`{colors.muted-soft}` — #8f8f8f: 已禁用链接文本.
-- **On Primary** (`{colors.on-primary}` — #ffffff): White text on Rosso Corsa.
+### 文字
+- **墨色** (`{colors.ink}` — #ffffff): 深色背景上的显示文本和正文强调。
+- **正文** (`{colors.body}` — #969696): 深色背景上的默认运行文本。
+- **Body Strong** (`{colors.body-strong}` — #ffffff): 与 Ink 相同。
+- **正文在浅色背景上** (`{colors.body-on-light}` — #181818): 浅色带上的默认文本。
+- **中性色** (`{colors.muted}` — #666666): 深色背景上的副标题、图注。
+- **柔和中性色** (`{colors.muted-soft}` — #8f8f8f): 禁用链接文本。
+- **主色背景上** (`{colors.on-primary}` — #ffffff): 白色文本在 Rosso Corsa 色上。
 
 ### 语义色
-- **信息** (`{colors.semantic-info}` — #4c98b9:信息徽章,呼喊背景.
-- **Success** (`{colors.semantic-success}` — #03904a): Confirmation.
-- **警告** (`{colors.semantic-warning}` — #f13a2c: 验证警告.
+- **信息色** (`{colors.semantic-info}` — #4c98b9): 信息徽章、提示背景。
+- **成功** (`{colors.semantic-success}` — #03904a): 确认。
+- **警告** (`{colors.semantic-warning}` — #f13a2c): 验证警告。
 
 ## 字体排版
 
@@ -115,37 +109,35 @@ Ferrari's marketing site reads as cinematic editorial — closer to a luxury-mag
 | `nav-link` | `'FerrariSans', sans-serif` | `13px` | `600` | `1.4` | `0.65px` |
 | `number-display` | `'FerrariSans', sans-serif` | `80px` | `700` | `1.0` | `-1.6px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**FerrariSans** is the licensed single sans family across every text role. Fallback: `-apple-system, system-ui, sans-serif`. No display/body family split.
+**FerrariSans** 是覆盖所有文本角色的授权单 sans 字体族。备用字体：`-apple-system, system-ui, sans-serif`。无正文/显示字体分离。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-mega}` | 80px | 500 | 1.05 | -1.6px | Homepage hero h1 |
-| `{typography.display-xl}` | 56px | 500 | 1.1 | -1.12px | Subsidiary heroes |
-| `{typography.display-lg}` | 36px | 500 | 1.2 | -0.36px | Section heads, livery band |
-| `{typography.display-md}` | 26px | 500 | 1.5 | 0.195px | Sub-section heads |
-| `{typography.title-md}` | 18px | 700 | 1.2 | 0 | Component titles |
-| `{typography.title-sm}` | 16px | 500 | 1.4 | 0.08px | List labels |
-| `{typography.body-md}` | 14px | 400 | 1.5 | 0 | Default body |
-| `{typography.body-sm}` | 13px | 400 | 1.5 | 0 | Footer body |
-| `{typography.caption}` | 12px | 400 | 1.4 | 0 | Photo captions |
-| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 1.1px | Section labels, badges |
-| `{typography.button}` | 14px | 700 | 1.0 | 1.4px (uppercase) | CTA pill labels |
-| `{typography.nav-link}` | 13px | 600 | 1.4 | 0.65px (uppercase) | Top-nav menu items |
-| `{typography.number-display}` | 80px | 700 | 1.0 | -1.6px | Race position highlights, spec values |
+| `{typography.display-mega}` | 80px | 500 | 1.05 | -1.6px | 首屏主视觉 h1 |
+| `{typography.display-xl}` | 56px | 500 | 1.1 | -1.12px | 次级主视觉 |
+| `{typography.display-lg}` | 36px | 500 | 1.2 | -0.36px | 小节标题、车标带 |
+| `{typography.display-md}` | 26px | 500 | 1.5 | 0.195px | 子小节标题 |
+| `{typography.title-md}` | 18px | 700 | 1.2 | 0 | 组件标题 |
+| `{typography.title-sm}` | 16px | 500 | 1.4 | 0.08px | 列表标签 |
+| `{typography.body-md}` | 14px | 400 | 1.5 | 0 | 默认正文 |
+| `{typography.body-sm}` | 13px | 400 | 1.5 | 0 | 页脚正文 |
+| `{typography.caption}` | 12px | 400 | 1.4 | 0 | 图片说明 |
+| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 1.1px | 小节标签、徽章 |
+| `{typography.button}` | 14px | 700 | 1.0 | 1.4px（大写）| CTA 胶囊标签 |
+| `{typography.nav-link}` | 13px | 600 | 1.4 | 0.65px（大写）| 顶部导航菜单项 |
+| `{typography.number-display}` | 80px | 700 | 1.0 | -1.6px | 赛车排名高亮、规格值 |
 
-### 原则
-- **显示字重停留在 500.** 编辑自信,而非爆破,电影摄影正在做视觉重力提升——类型不需要竞争.
-- **CTA 标签为大写 1.4px 追踪。** 奢侈精密的感觉。
-- **导航标签为大写 0.65px 追踪。** 符合CTA的声音。
-- **负数 letter-spacing 仅显示。** -0.36px 改为: -1.6px 显示大小; 身体保持为 0.
+### 排版原则
+- **显示字重保持为 500。** 新闻编辑的自信，而非夸张。电影级摄影承担了视觉的重担——字体无需竞争。
+- **CTA标签为大写，字距为 1.4px。** 带有奢侈品精准感。
+- **导航标签为大写，字距为 0.65px。** 与CTA语气保持一致。
+- **仅在显示文本上采用负字距。** 显示尺寸为 -0.36px 到 -1.6px；正文保持为 0。
 
-### 替代字体
-FerrariSans 已获得许可。开源替换 : **Inter** 字重 500 配合 letter-spacing -1%,或 **索恩语** 更接近人文主义的分寸
+### 关于字体替代方案
+FerrariSans已获授权。开源替代方案：**Inter** 字重为 500，字距为 -1%，或 **Söhne** 以获得更接近人文风格的比例。
 
 ## 布局与间距
 
@@ -163,45 +155,39 @@ FerrariSans 已获得许可。开源替换 : **Inter** 字重 500 配合 letter-
 | `xxl` | `96px` |
 | `super` | `128px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px.
-- **脚本 :** `{spacing.xxxs}` 4px · `{spacing.xxs}` 8px · `{spacing.xs}` 16px · `{spacing.sm}` 24px · `{spacing.md}` 32px · `{spacing.lg}` 48px · `{spacing.xl}` 64px · `{spacing.xxl}` 96px · `{spacing.super}` 128px.
-- **Section padding:** `{spacing.xxl}` (96px) for major bands; `{spacing.super}` (128px) reserved for hero band depth.
+- **基线单位：** 4px。
+- **令牌：** `{spacing.xxxs}` 4px · `{spacing.xxs}` 8px · `{spacing.xs}` 16px · `{spacing.sm}` 24px · `{spacing.md}` 32px · `{spacing.lg}` 48px · `{spacing.xl}` 64px · `{spacing.xxl}` 96px · `{spacing.super}` 128px。
+- **节段内边距：** 主要区块为 `{spacing.xxl}`（96px）；首屏区块深度保留为 `{spacing.super}`（128px）。
 
 ### 网格与容器
-- 最大内容 width: ~1280px on editorial bands. Hero photography goes full-bleed.
-- 编辑机构: 12- 列网格 - 列网格 - Colind grade.
-- Feature card grids: 2-up at desktop for hero splits, 3-up for benefit grids, 4-up for preowned listing tiles.
-- Footer: 5-column at desktop.
+- 最大内容宽度：在新闻区块约为 ~1280px。首屏摄影采用全屏覆盖。
+- 编辑正文：12 列网格。
+- 特性卡片网格：在桌面端首屏分屏为 2 列以上，利益点网格为 3 列以上，二手商品列表卡片为 4 列以上。
+- 页脚：桌面端为 5 列。
 
-### 留白规则
-优雅的编辑节奏。电影首屏摄影占据了慷慨的景点房地产;身体部分坐落在下面的编辑布局更紧凑。 canvas-light 编辑乐队(前作,定价)的密度比黑暗电影乐队要紧.
+### 空白空间设计哲学
+丰富的编辑节奏。电影感的主视觉摄影占据充足的视口空间；正文部分则采用更紧凑的编辑布局排列。画布色系的编辑带（预购、价格）密度高于深色电影带。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
+系统采用 **摄影纵深 + 明暗阶差** 的层级效果。除了一处单个柔和的小型 `{shadow.small}` 被记录在提取的令牌中外，不使用阴影效果。
 
-
-**中文初译与保留英文 · 待复核**
-
-系统使用 **图片深度+亮度-步骤** 高空,只有一个小软体 `{shadow.small}` 以提取的符号记录。
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat (canvas) | `{colors.canvas}` (#181818) | Body bands, footer |
-| Card | `{colors.canvas-elevated}` (#303030) | Driver cards, livery plates |
-| Light band | `{colors.canvas-light}` (#ffffff) | Preowned listings, pricing |
-| Hairline border | 1px `{colors.hairline}` or `{colors.hairline-on-light}` | Card outlines, dividers |
-| Soft drop | `0 4px 8px rgba(0,0,0,0.1)` | Hovered cards (single shadow tier) |
-| Photographic | Full-bleed cinema imagery | Hero band, livery photographs |
+| 平面（画布） | `{colors.canvas}` (#181818) | 正文带、页脚 |
+| 卡片 | `{colors.canvas-elevated}` (#303030) | 驾驶员卡片、车体标识板 |
+| 浅色带 | `{colors.canvas-light}` (#ffffff) | 预购列表、价格信息 |
+| 裁边线 | 1px `{colors.hairline}` 或 `{colors.hairline-on-light}` | 卡片轮廓、分隔线 |
+| 柔性阴影 | `0 4px 8px rgba(0,0,0,0.1)` | 悬停卡片（单层阴影） |
+| 摄影风格 | 全屏电影影像 | 主视觉带、车体照片 |
 
 ### 装饰性深度
-- **满腔热血的电影摄影** 品牌的主要深度处理。
-- **红色渐变** (`linear-gradient(180deg, #a00c01, #da291c 64%)`: Rosso Corsa梯度在强调色带和CTA悬浮状态内使用.
-- **暗灰色渐变** (`linear-gradient(180deg, #3c3c3c, #030303 64%)`: 用于部分过渡的大气暗化.
+- **全屏电影摄影** 是品牌的主视觉纵深处理方式。
+- **品牌红色渐变** (`linear-gradient(180deg, #a00c01, #da291c 64%)`)：在强调色带和主操作按钮悬停状态中使用 Rosso Corsa 渐变。
+- **深灰色渐变** (`linear-gradient(180deg, #3c3c3c, #030303 64%)`)：用于板块过渡处的氛围性暗化处理。
 
 ## 形状与圆角
 
@@ -217,21 +203,19 @@ FerrariSans 已获得许可。开源替换 : **Inter** 字重 500 配合 letter-
 | `xl` | `12px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Every CTA, card, band — dominant radius |
-| `{rounded.xs}` | 2px | Tight badges (rare) |
-| `{rounded.sm}` | 4px | Form inputs |
-| `{rounded.md}` | 6px | Compact cards (rare) |
-| `{rounded.lg}` | 8px | Mobile-only collapse cards |
-| `{rounded.xl}` | 12px | Modal/dialog corners (rare) |
-| `{rounded.full}` | 9999px | Avatar plates, badge pills |
+| `{rounded.none}` | 0px | 所有 CTA、卡片、带状区域 — 主要圆角 |
+| `{rounded.xs}` | 2px | 紧凑徽章（罕见） |
+| `{rounded.sm}` | 4px | 表单输入项 |
+| `{rounded.md}` | 6px | 紧凑卡片（罕见） |
+| `{rounded.lg}` | 8px | 仅移动端收起卡片 |
+| `{rounded.xl}` | 12px | 模态框/对话框的角落（罕见） |
+| `{rounded.full}` | 9999px | 头像板、徽章胶囊形 |
 
-半径词汇是 **默认锐度**锐利 0px 角是品牌按钮形状——从不圆形胶囊形,胶囊形几何只保留给徽标.
+圆角术语默认为**锐利**。锐利 0px 角是品牌按钮的形状——永远不使用圆润的胶囊形。胶囊形几何仅用于徽章标签。
 
 ## 组件与状态
 
@@ -264,154 +248,136 @@ FerrariSans 已获得许可。开源替换 : **Inter** 字重 500 配合 letter-
 | `footer-dark` | `背景色 {colors.canvas} · 文字色 {colors.body} · 排版 {typography.body-sm} · 内边距 64px 48px` |
 | `footer-link` | `背景色 transparent · 文字色 {colors.body} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
+**`top-nav-on-dark`** — 深色首屏页面默认顶部导航。背景 `{colors.canvas}`，文字 `{colors.ink}`，高度 64px。布局：左侧为Cavallino标志，右侧为主水平菜单（车型 / F1 / 生活方式 / 车主 / 二手车），语言选择器+工具栏。菜单项文字采用大写，字距为 0.65px。
 
-**`top-nav-on-dark`** — Default top nav on dark hero pages. Background `{colors.canvas}`, text `{colors.ink}`, height 64px. Layout: Cavallino mark left, primary horizontal menu (Models / F1 / Lifestyle / Owners / Preowned), language picker + utilities right. Menu items render uppercase with 0.65px tracking.
-
-**`top-nav-on-light`** ——编辑光带的白-canvas变体.
+**`top-nav-on-light`** — 用于图文轻带的白色画布变体。
 
 ### 按钮
 
-**`button-primary`** — The signature Rosso Corsa CTA. Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}` (14px / 700 / 1.4px tracking, uppercase), padding 14px × 32px, height 48px, **rounded `{rounded.none}` (0px — sharp corners)**.
+**`button-primary`** — 标志性的Rosso Corsa主操作按钮。背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体类型 `{typography.button}`（14px / 700 / 1.4px 字距，大写），内边距 14px × 32px，高度 48px，**圆角 `{rounded.none}`（0px — 锐利角）**。
 
-**`button-primary-active`** ——新闻状况。背景 `{colors.primary-active}`.
+**`button-primary-active`** — 点击状态。背景 `{colors.primary-active}`。
 
-**`button-outline-on-dark`** — Transparent with 1px white border. Background transparent, text `{colors.ink}`, 1px white border, same sharp 0px corners.
+**`button-outline-on-dark`** — 透明背景，带有 1px 白色边框。背景透明，文字 `{colors.ink}`，1px 白色边框，保持锐利 0px 圆角。
 
-**`button-outline-on-light`** — Transparent 配合 1px 浅带上的墨边界.
+**`button-outline-on-light`** — 透明背景，轻带部分带有 1px 墨色边框。
 
-**`button-tertiary-text`** ——内置文本链接,大写跟踪.
+**`button-tertiary-text`** — 行内文本链接，大写字距。
 
-### 首屏乐队
+### 首屏带状区域
 
-**`hero-band-cinema`** — Full-bleed cinematic photograph. Background `{colors.canvas}` underneath, but the photo fills the viewport. Display headline floats over the bottom of the photo or sits in a tight band beneath, in `{typography.display-mega}` (80px / 500 / -1.6px). One primary CTA + one outline CTA. Zero padding — the photo fills edge-to-edge.
+**`hero-band-cinema`** — 全屏电影感照片。背景 `{colors.canvas}` 在下方，但照片填充视口。标题悬浮在照片底部或紧贴于其下方，在 `{typography.display-mega}`（80px / 500 / -1.6px）中显示。一个主操作按钮 + 一个轮廓按钮。零内边距——照片从边缘到边缘完全填充。
 
-**`hero-band-light`** — White-canvas variant for editorial bands. Background `{colors.canvas-light}`, text `{colors.body-on-light}`, padding 96px.
+**`hero-band-light`** — 用于编辑类模块的白底变体。背景 `{colors.canvas-light}`，文字 `{colors.body-on-light}`，内边距 96px。
 
-### 纸牌
+### 卡片
 
-**`feature-card-photo`** ——图像第一卡。背景 `{colors.canvas}`文本中,请输入 `{colors.ink}`,四舍五入 `{rounded.none}`,图像填充顶端边缘对端;标题+身体坐落在下方的紧凑的排字.
+**`feature-card-photo`** — 以图片为主的卡片。背景 `{colors.canvas}`，文字 `{colors.ink}`，圆角 `{rounded.none}`。图片填充顶部边缘到边缘；标题 + 正文位于下方，采用紧凑的字体。
 
-**`feature-card-light`** — White-canvas variant. Background `{colors.canvas-light}`, text `{colors.body-on-light}`, rounded `{rounded.none}`, padding 32px.
+**`feature-card-light`** — 白底变体。背景 `{colors.canvas-light}`，文字 `{colors.body-on-light}`，圆角 `{rounded.none}`，内边距 32px。
 
-**`driver-card`** — F1 driver portrait card. Background `{colors.canvas-elevated}`, text `{colors.ink}`, rounded `{rounded.none}`, padding 24px. Layout: driver portrait + name + race number + team badge.
+**`driver-card`** — F1车手肖像卡片。背景 `{colors.canvas-elevated}`，文字 `{colors.ink}`，圆角 `{rounded.none}`，内边距 24px。布局：车手肖像 + 姓名 + 赛车号码 + 车队徽章。
 
-### 编辑版面
+### 编辑类界面
 
-**`livery-band`** ——全宽的罗索·科萨强调色乐队. `{colors.primary}`文本中,请输入 `{colors.ink}`类型 `{typography.display-lg}`, 96px 用作黑暗编辑乐队之间的突出的现场呼喊。
+**`livery-band`** — 一个全宽的 Rosso Corsa 强调带。背景 `{colors.primary}`，文字 `{colors.ink}`，字体 `{typography.display-lg}`，96px 内边距。用于在深色编辑类模块之间突出显示车体标识。
 
-**`preowned-listing-card`** 用于预有 Ferrari 列表网格。背景 `{colors.canvas-light}`文本中,请输入 `{colors.body-on-light}`,四舍五入 `{rounded.none}`, 编译 24px. 版式:车顶照片+型号名称+年份/英里+价格.
+**`preowned-listing-card`** — 用于二手车列表网格中。背景 `{colors.canvas-light}`，文字 `{colors.body-on-light}`，圆角 `{rounded.none}`，内边距 24px。布局：车照在顶部 + 车型名称 + 年份/里程 + 价格。
 
-### 光谱和种族表面
+### 规格与赛事界面
 
-**`spec-cell`** — Technical spec callout. Transparent background, value in `{typography.number-display}` (80px / 700 / -1.6px white), label below in `{typography.caption-uppercase}`.
+**`spec-cell`** — 技术规格提示。透明背景，数值在 `{typography.number-display}`（80px / 700 / -1.6px 白色），标签在下方使用 `{typography.caption-uppercase}`。
 
-**`race-position-cell`** — F1 driver finishing position. Same number-display geometry but text in `{colors.primary}` Rosso Corsa for the brand's racing identity.
+**`race-position-cell`** — F1车手完赛名次。相同数字显示结构，文字使用 `{colors.primary}` Rosso Corsa 以体现品牌赛车身份。
 
-**`race-calendar-row`** ——F型线条分割排行.1 。布局:左边的日期列,种族名称+电路中间,结果列右。
+**`race-calendar-row`** — F1赛程日历中用发丝线分割的行。布局：日期列在左，赛事名称+赛道在中，成绩列在右。
 
-### 窗体标记( T)
+### 表单与标签
 
-**`text-input-on-dark`** — Background `{colors.canvas}`, text `{colors.ink}`, rounded `{rounded.sm}` (4px), padding 14px × 16px, height 48px, 1px `{colors.hairline}` border.
+**`text-input-on-dark`** — 背景 `{colors.canvas}`，文字 `{colors.ink}`，圆角 `{rounded.sm}`（4px），内边距 14px × 16px，高度 48px，1px `{colors.hairline}` 边框。
 
-**`text-input-on-light`** ——白坎瓦斯变种.
+**`text-input-on-light`** — 白色画布变体。
 
-**`badge-pill`** — Small uppercase pill. Background `{colors.canvas-elevated}`, text `{colors.ink}`, type `{typography.caption-uppercase}` (11px / 600 / 1.1px tracking, uppercase), rounded `{rounded.full}` (9999px), padding 4px × 12px. The only place pill geometry is used.
+**`badge-pill`** — 小型大写胶囊形。背景 `{colors.canvas-elevated}`，文字 `{colors.ink}`，类型 `{typography.caption-uppercase}`（11px / 600 / 1.1px 字距，大写），圆角 `{rounded.full}`（9999px），内边距 4px × 12px。胶囊形结构唯一使用场景。
 
-### 通讯/CTA/页脚
+### 新闻简报 / 主操作按钮 / 页脚
 
-**`newsletter-input-band`** — Newsletter signup band. Background `{colors.canvas-elevated}`, padding 32px, rounded `{rounded.sm}`. Holds an inline email input + primary CTA.
+**`newsletter-input-band`** — 新闻简报注册条。背景 `{colors.canvas-elevated}`，内边距 32px，圆角 `{rounded.sm}`。包含一个内联邮箱输入框和主操作按钮。
 
-**`cta-band-dark`** — Pre-footer band. Background `{colors.canvas}`, centered display headline in `{typography.display-lg}`, single Rosso Corsa CTA. 96px padding.
+**`cta-band-dark`** — 页脚前条。背景 `{colors.canvas}`，居中显示标题使用 `{typography.display-lg}`，单个 Rosso Corsa 主操作按钮。96px 内边距。
 
-**`footer-dark`** — Closing dark footer. Background `{colors.canvas}`, text `{colors.body}`. 5-column link list. 64×48px padding.
+**`footer-dark`** — 结尾深色页脚。背景 `{colors.canvas}`，文字 `{colors.body}`。5 列链接列表。64×48px 内边距。
 
-**`footer-link`** — Background transparent, text `{colors.body}`, type `{typography.body-sm}`.
+**`footer-link`** — 背景透明，文字 `{colors.body}`，字体 `{typography.body-sm}`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到跑车发布时，保持“赛车红电影式暗场”的视觉层次。用于文档检索前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}`（Rosso Corsa）用于主操作按钮、Cavallino 标记以及F1完赛名次高亮。
+- 将每个 CTA 设置为 `{rounded.none}`（0px 的锐角）——品牌的标志性精准度。
+- 使用 `{typography.button}` 字体将 CTA 标签渲染为大写，字距为 1.4px。
+- 每个首屏主视觉均搭配一张全覆盖的电影级摄影作品——摄影作品即是深度。
+- 使用明确的 8px 间距层级（`xxxs` 至 `super`），而非随意的 px 值。
+- 保持显示字重为 500 —— 严禁使用粗体。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` (罗索·科萨)主要CTAs、Cavallino标记和F1 种族位置突出。
-- 设定每一次 CTA 时间 `{rounded.none}` (0px 尖角)——品牌的标志精度.
-- Render CTA labels in uppercase with 1.4px tracking via `{typography.button}`.
-- 给每个首屏配上满腔血红的电影照片——照片是深度.
-- 使用清晰的 8px 间距梯度( E)`xxxs` 结束 `super`)而不是临时的px值。
-- 保持显示字重 500 - 永远不要大胆
-
-### 应避免的做法
-- Don't introduce a saturated brand color other than Rosso Corsa.
-- 切片或胶囊形不要用 尖锐的 0px 角是品牌按钮。
-- Don't bold display copy. The cinematic photography does the visual heavy-lifting.
-- Don't use Hypersail yellow outside the Hypersail sailing program context.
-- Don't use pure black canvas. The brand canvas is `{colors.canvas}` (#181818) — slightly warm.
-- Don't add drop shadow tiers. Photography + brightness-step elevation carry the depth.
-- Don't extract a CTA color from a third-party widget (cookie consent, OneTrust). The brand's CTA color is what appears on actual product CTAs, not on injected modals.
+### 不做
+- 不引入除 Rosso Corsa 之外的饱和品牌色。
+- 不使用圆角或胶囊形的 CTA —— 锐角 0px 是品牌的按钮。
+- 不对显示文案加粗。电影级摄影承担了视觉上的主要表现力。
+- 不在 Hypersail 航行项目语境之外使用 Hypersail 黄色。
+- 不使用纯黑色画布。品牌的画布为 `{colors.canvas}`（#181818）——略带暖调。
+- 不添加阴影层级。摄影效果与亮度阶梯层级承载深度。
+- 不从第三方组件（Cookie 同意、OneTrust）中提取 CTA 颜色。品牌 CTA 颜色应是实际产品 CTA 中显示的颜色，而非注入的弹窗中的颜色。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 640px | Hero photograph crops vertically; hero h1 80→32px; feature card grid 1-up; nav hamburger; preowned listing 1-up. |
-| Tablet | 640–1024px | Hero h1 56px; feature card grid 2-up; preowned listing 2-up. |
-| Desktop | 1024–1280px | Full hero h1 80px; feature card grid 3-up; preowned listing 4-up. |
-| Wide | > 1280px | Editorial body content caps at 1280px; hero photography continues full-bleed. |
+| 移动端 | < 640px | 首屏摄影作品垂直裁剪；首屏 h1 80→32px；功能卡片网格 1 列以上；导航汉堡菜单；二手车列表 1 列以上。 |
+| 平板 | 640–1024px | 首屏 h1 56px；功能卡片网格 2 列以上；二手车列表 2 列以上。 |
+| 台式机 | 1024–1280px | 全屏首屏 h1 80px；功能卡片网格 3 列以上；二手车列表 4 列以上。 |
+| 宽屏 | > 1280px | 编辑正文内容高度限制在 1280px；首屏摄影保持全屏覆盖。|
 
-### 触控区域
-- 初级CTA 时间 48px 高度——在WCAG AAA(AAA)44 × 44).
-- 导航项目将大写渲染为 0.65px 跟踪,加载,以有效 48px 电磁带区域。
+### 触摸目标
+- 主操作按钮在 48px 高度处 — 符合 WCAG AAA 标准 (44 × 44)。
+- 导航项以大写形式呈现，字距为 0.65px，并留有间距以形成有效的 48px 触摸区域。
 
-### 窄屏布局调整
-- 顶端导航切换到下面的汉堡包 768px.
-- 首屏照片通过艺术方向每断点重新布局——桌面搭载宽阔的电影;移动作物收紧或转向垂直.
-- 特性卡 grid: 4-up → 3-up → 2-up → 1-up.
-- F1 driver cards: 2-up at desktop, 1-up at mobile.
+### 压缩策略
+- 视口宽度低于 768px 时，顶部导航收起为汉堡菜单。
+- 首屏照片根据断点进行构图调整 — 桌面端采用宽屏电影构图；移动端则裁剪更紧或转为竖向。
+- 功能卡片网格：4 列及以上 → 3 列及以上 → 2 列及以上 → 1 列及以上。
+- F1 驾驶员卡片：桌面端为 2 列及以上，移动端为 1 列及以上。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注单个组件.
-2. 默认 CTAs 至 `{rounded.none}` (0px 锐利。卡片使用 `{rounded.none}` 胶囊形也用来当警徽
-3. 变式作为单独的条目在内部存在 `components:`.
-4. 使用 `{token.refs}` 到处都是,从不内含六分法。
-5. 霍弗州从未有文献记载.
-6. FerrariSans 500 用于展示, 400/700 用于体积。大写+跟踪CTAs和导航。
-7. Rosso Corsa stays scarce — primary CTAs, Cavallino, race-position highlights only.
-8. 使用清晰的 8px 名为间距梯度。
+1. 每次只调整一个组件。
+2. 按钮默认使用 `{rounded.none}`（0px 粗）。卡片也使用 `{rounded.none}`。胶囊形按钮仅用于徽章。
+3. 变体作为独立条目存在于`components:`中。
+4. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+5. 不记录悬停状态。
+6. FerrariSans 500 用于显示，400/700 用于正文。CTA 和导航栏使用大写加字距调整。
+7. 红色赛道色 Rosso Corsa 保持稀缺——仅用于主操作按钮、Cavallino 及比赛名次高亮。
+8. 使用明确命名的 8px 间距层级。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- FerrariSans 许可证型号; Inter 字重 500 的替换。
-- 动画计时(首屏抛物机,活泼乐队入口,赛事姿势计数器)出镜.
-- In-product surfaces (preowned configurator, F1 telemetry overlays) only partially captured via marketing surfaces.
-- 形式验证状态超出焦点,在捕获的表面看不到。
-- 超帆黄色的词元被提取出来,但只出现在超帆帆程序上下文——作为范围强调色记录.
+- FerrariSans 是授权字体；Inter 在 500 字重下是已记录的替代方案。
+- 动画时长（首屏景深、标志带入场、排名计数器）超出范围。
+- 产品内界面（二手配置器、F1 数据叠加层）仅通过营销界面部分呈现。
+- 超出聚焦范围的表单验证状态在捕获界面中不可见。
+- 超级帆黄色徽章被提取，但仅在超级帆帆船项目语境中出现——被记录为已纳入强调色范畴。
 
 ## 设计词元原值
 

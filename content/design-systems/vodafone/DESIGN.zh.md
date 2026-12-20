@@ -1,28 +1,24 @@
 # Vodafone · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　高饱和红色和重字标题快速建立层次。套餐用白色面板呈现，费用和用量并排。
 
+万维电信是全球领先的电信超级品牌，其官网界面完美呈现了这一品牌气质：采用极具首屏感的摄影大片，偶尔会裁剪得极为紧密，仅露出一条视线和一只手握着手机的细节，顶部悬浮着一个巨大的全大写标题，使用品牌专属的重型字重字体。页面看起来更像是一则宣传海报，而非企业官网，随后转为更平和的内容节奏，以轻色背景的图文卡片为主，再通过一个红色标记（标志性的引号Logo）引导视线聚焦到品牌的核心位置。没有其他强调色与之竞争——整个装饰色系仅为`{colors.primary}` 万维电信红、近黑色`{colors.ink}`，以及周围白色和灰度中性色。
 
+类型是第二重要的视觉表达。沃达丰的定制无衬线字体（提取为 `Vodafone`）在首屏标题中以异常厚重的字重 800 全部使用大写呈现（字号 `{typography.display-hero}` 144 px，字高 `{typography.display-xxl}` 126 px），后续的子标题则采用较轻的字重 300。正文文字保持同一字体族，字重为 400，字距中性。显示字重 800 与显示字重 300 之间的对比，正是该品牌的排版叙事：先是一声呐喊，再是平静的陈述。
 
-**中文初译与保留英文 · 待复核**
+每个交互式操作按钮均呈现为饱满圆润的胶囊形（`{rounded.pill-lg}` 60 px）——沃达丰多年来在营销界面中从未使用过方形按钮，该品牌的胶囊形尺寸层级从 32 px（徽章胶囊）到 60 px（操作按钮胶囊）再到 9999 px（图标圆形容器）逐步递进。卡片的圆角保持更柔和，为 `{rounded.card}` 6 px。
 
-Vodafone is a global telecom super-brand and its web surface delivers exactly that posture: heroic editorial photography, occasionally cropping a portrait so tight only an eye line and a phone hand are visible, with a single colossal uppercase headline floating on top in the brand's proprietary heavy display weight. The page reads like a campaign poster more than a corporate site, then breaks into a calmer content rhythm of light-canvas story cards and a single red marker (the iconic speechmark logo) drawing the eye to the brand's centre of gravity. There is no second accent colour competing — the entire decorative palette is `{colors.primary}` Vodafone red, near-black `{colors.ink}`, and the surrounding white and grayscale neutrals.
-
-Type is the second decisive voice. Vodafone's custom display sans (extracted as `Vodafone`) carries every headline at impossibly heavy weight 800 in upper case for hero scale (`{typography.display-hero}` 144 px, `{typography.display-xxl}` 126 px) and at lighter weight 300 for the sub-displays that follow. Body text stays in the same family at weight 400 with neutral tracking. The contrast between display weight 800 and display weight 300 IS the brand's typographic story: a shout, then a calm sentence.
-
-每一张交互式的CTA作为慷慨圆形胶囊形制作(`{rounded.pill-lg}` 60 px) — Vodafone 多年来从未在营销表面使用过方块按钮,品牌的胶囊形级梯子从 32 px (大胶囊形)通过 60 px (CTA药)最多 9999 px (漫画) circular 纸牌在 `{rounded.card}` 6 px.
-
-**关键特征 :**
-- 单一的初级 CTA 颜色 `{colors.primary}` (`#e60000`) — Vodafone 红色,初等时装药 pill-outline 二级。没有第三个按钮变体。
-- 大型大写显示字重 800 (`{typography.display-hero}` 品牌的标志。 300- 字重头条兄弟姐妹(`{typography.display-lg}` / `{typography.display-md}`处理比较平静的第二时刻。
-- 电话 `speechmark-logo-orb` ——红方托管. Vodafone'引号-标记图标——是装饰性界面框架唯一一块不是CTA的,它支撑着每个页面的品牌中心.
-- Pill geometry on every interactive shape — `{rounded.pill-lg}` 60 px for buttons, `{rounded.pill-md}` 32 px for inline badges. Card chrome stays at `{rounded.card}` 6 px.
-- 双波段的页面节奏—— `{colors.ink}` 黑暗首屏/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ 黑战士/ `{colors.canvas}` 轻度含量。没有中带灰色;该品牌使用表面对比,而不是软中性,用于高架。
-- 编辑摄影(真肖像,真城市,真电缆)是唯一一致的装饰系统——没有插图,没有大气梯度.
+**关键特性：**
+- 单一主操作按钮颜色`{colors.primary}`（`#e60000`）——沃达丰红。主按钮为填充胶囊，次级按钮为胶囊边框。无第三种按钮变体。
+- 极大粗体的全大写显示字重 800（`{typography.display-hero}` 及同族）是品牌的标志性设计。300 字重的标题同族（`{typography.display-lg}` / `{typography.display-md}`）用于处理更平和的次要场景。
+- `speechmark-logo-orb` —— 一个红色方形，内嵌沃达丰的引号图标 —— 是唯一一个非操作按钮的装饰性铬色元素。它锚定每页内容的视觉中心。
+- 所有交互元素的胶囊形几何结构 —— 按钮为 `{rounded.pill-lg}` 60 px，内联徽章为 `{rounded.pill-md}` 32 px。卡片的铬色圆角保持在 `{rounded.card}` 6 px。
+- 采用双层页面节奏 —— `{colors.ink}` 深色主视觉 / `{colors.canvas}` 浅色内容区域。不使用中段灰色；品牌通过界面对比度而非柔和中性色来实现层级感。
+- 新闻摄影（真实人物、真实城市、真实布线）是唯一的统一装饰系统——不使用插画，不使用氛围渐变。
 
 ## 配色
 
@@ -39,24 +35,22 @@ Type is the second decisive voice. Vodafone's custom display sans (extracted as 
 | `canvas-soft` | `#f2f2f2` | `画布` |
 | `on-dark` | `#ffffff` | `对应背景上的前景色` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **Vodafone Red** (`{colors.primary}` — `#e60000`): 唯一的品牌强调色。每一个主操作按钮胶囊、每一个引号标志、每一个转化目标。电信领域最具标志性的红色——永不去饱和，永不用于正文填充（仅用于高注意力表面）。
 
-### 品牌色与强调色
-- **Vodafone Red** (`{colors.primary}` — `#e60000`): The single brand accent. Every primary CTA pill, every speechmark logo, every conversion target. The most iconic red in telecom — never desaturated, never used at scale for body fills (reserved for high-attention surfaces).
+### 界面底色
+- **Canvas** (`{colors.canvas}` — `#ffffff`): 默认的浅色内容背景。
+- **Canvas Soft** (`{colors.canvas-soft}` — `#f2f2f2`): 接近白色的色调，用于徽章芯片背景。
+- **Ink** (`{colors.ink}` — `#25282b`): 品牌的近黑色底面——用于首屏主视觉、导航栏背景和页脚填充。在浅色背景上也作为主文本颜色。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#ffffff`: 默认的光线内容背景.
-- **Canvas Soft** (`{colors.canvas-soft}` — `#f2f2f2`): A near-white tint used as the badge-chip background.
-- **墨水( 墨水 )** (`{colors.ink}` — `#25282b`:品牌近黑表面——用作暗黑首屏乐队,导航背景,脚步填充,双倍作为光表面的主要文字颜色.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#25282b`:光表面的每一个标题和身体段落.
-- **体质** (`{colors.body}` — `#7e7e7e`: 轻表面的次要正文——标题,元数据,辅助副本.
-- **静音** (`{colors.mute}` — `#bebebe`:最下优先的文本颜色——占位符文本,低键页脚链接.
-- **On Dark** (`{colors.on-dark}` — `#ffffff`): All text on `{colors.ink}` surfaces (hero, footer, nav).
+### 文字
+- **Ink** (`{colors.ink}` — `#25282b`): 浅色背景上的所有标题和正文段落。
+- **Body** (`{colors.body}` — `#7e7e7e`): 浅色背景上的次要正文文本——副标题、元数据、辅助说明。
+- **Mute** (`{colors.mute}` — `#bebebe`): 最低优先级的文本颜色——占位文本、低显眼度的页脚链接。
+- **On Dark** (`{colors.on-dark}` — `#ffffff`): 所有在 `{colors.ink}` 背景上的文本（首屏、页脚、导航）。
 
 ### 语义色
-The brand does not maintain a separate semantic palette. The primary red doubles as validation / destructive signal when needed; success / warning use are reserved for in-product contexts and are not part of the documented marketing system.
+品牌未建立独立的语义色系。主红色在需要时也作为验证或破坏性提示使用；成功或警告状态仅用于产品内部场景，不属于已文档化的营销系统。
 
 ## 字体排版
 
@@ -82,45 +76,43 @@ The brand does not maintain a separate semantic palette. The primary red doubles
 | `caption-uppercase` | `Vodafone, Vodafone Rg, Helvetica Neue, Arial, sans-serif` | `12px` | `600` | `16px` | `0.5691px` |
 | `button-md` | `Vodafone, Vodafone Rg, Helvetica Neue, Arial, sans-serif` | `18px` | `400` | `28px` | `未指定` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-单一的自定义面孔携带整个系统: **Vodafone**,品牌的专有展示圣人。 300 (轻), 400 (经常), 600, 700,以及 800 ——系统中的每一个角色都来自这个家族。没有单一的伴侣;技术标签(在营销表面)借的是相同的面孔,尺寸较小。
+整个系统仅使用一套定制字体：**Vodafone**，品牌自研的无衬线显示字体。该字体涵盖字重 300（细）、400（常规）、600、700 和 800——系统中所有角色均从中取色。无配套的等宽字体；技术标签（在营销界面中较少出现）在较小字号下沿用相同字体。
 
-icomoon图标-font 被装入专有格莱弗,但不会作为打印角色渲染.
+icomoon 字体加载了专有字形，但不作为排版角色呈现。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-hero}` | 144px | 800 | 114px | -1px | The hero stencil (`"STAY CONNECTED"`) — uppercase, ultra-tight tracking, brand's signature size. |
-| `{typography.display-xxl}` | 126px | 800 | 113px | -1px | Slightly smaller hero variant. |
-| `{typography.display-xl}` | 90px | 800 | 84px | 0 | Mid-hero scale. |
-| `{typography.display-lg}` | 48px | 300 | 52px | 0 | Section-headline sub-display in the lighter weight. |
-| `{typography.display-md}` | 40px | 300 | 44px | 0 | Sub-section displays. |
-| `{typography.display-sm}` | 32px | 700 | 40px | 0 | Card headings, story-card titles. |
-| `{typography.display-xs}` | 24px | 700 | 24px | 0 | Inline display micro-headings. |
-| `{typography.eyebrow-uppercase}` | 16px | 800 | 24px | 0 | Uppercase eyebrow tags above section headlines. |
-| `{typography.body-lg}` | 22px | 400 | 24px | 0 | Lead body paragraphs. |
-| `{typography.body-md}` | 18px | 400 | 28px | 0 | Default paragraph body. |
-| `{typography.body-md-strong}` | 18px | 600 | 28px | 0 | Bolded inline body. |
-| `{typography.body-sm}` | 16px | 400 | 20px | 0 | Secondary body. |
-| `{typography.body-sm-strong}` | 16px | 700 | 22px | 0 | Bolded short body. |
-| `{typography.caption}` | 14px | 400 | 16px | 0 | Captions, fine print. |
-| `{typography.caption-strong}` | 14px | 700 | 21px | 0 | Bold captions, badge labels. |
-| `{typography.caption-uppercase}` | 12px | 600 | 16px | 0.57px | Uppercase metadata, footer eyebrows. |
-| `{typography.button-md}` | 18px | 400 | 28px | 0 | Default button label. |
+| `{typography.display-hero}` | 144px | 800 | 114px | -1px | 首屏模板（`"STAY CONNECTED"`）——大写，超紧凑字距，品牌专属尺寸。|
+| `{typography.display-xxl}` | 126px | 800 | 113px | -1px | 首屏主视觉稍小的变体。|
+| `{typography.display-xl}` | 90px | 800 | 84px | 0 | 中等大小的首屏主视觉。|
+| `{typography.display-lg}` | 48px | 300 | 52px | 0 | 较轻字重的章节标题副显示。|
+| `{typography.display-md}` | 40px | 300 | 44px | 0 | 副章节显示。|
+| `{typography.display-sm}` | 32px | 700 | 40px | 0 | 卡片标题、故事卡片标题。|
+| `{typography.display-xs}` | 24px | 700 | 24px | 0 | 行内显示的小标题。|
+| `{typography.eyebrow-uppercase}` | 16px | 800 | 24px | 0 | 大小标题上方的全大写眉标。|
+| `{typography.body-lg}` | 22px | 400 | 24px | 0 | 引导段落正文。|
+| `{typography.body-md}` | 18px | 400 | 28px | 0 | 默认段落正文。|
+| `{typography.body-md-strong}` | 18px | 600 | 28px | 0 | 加粗的行内正文。|
+| `{typography.body-sm}` | 16px | 400 | 20px | 0 | 次级正文。|
+| `{typography.body-sm-strong}` | 16px | 700 | 22px | 0 | 加粗的短正文。|
+| `{typography.caption}` | 14px | 400 | 16px | 0 | 标题字、细小印刷。|
+| `{typography.caption-strong}` | 14px | 700 | 21px | 0 | 加粗标题字、徽章标签。|
+| `{typography.caption-uppercase}` | 12px | 600 | 16px | 0.57px | 大写元数据，页脚眉饰。|
+| `{typography.button-md}` | 18px | 400 | 28px | 0 | 默认按钮标签。|
 
-### 原则
-- **Weight 800 + uppercase = hero voice.** This is the entire reason the brand reads as a billboard rather than a tech site.
-- **字重 300 ~ 更冷静的副声.** 使用时间 40 – 48 px 子播放; 永远不低于 24 px 保持清晰可见。
-- **整个家庭都是单身** 品牌从来不混 serif 或单体进入打印系统。一致性就是平静。
-- **追踪在显示大小上保持紧凑.** `-1px` 时 间 144 px 是一个品牌的校准; 恢复到中性跟踪, 软化了表层的外观。
+### 排版原则
+- **字重 800 + 大写 = 首屏主视觉声音。** 这正是品牌看起来像广告牌而非技术网站的原因。
+- **字重 300 = 较平静的次要字体。** 在 40 – 48 px 范围内用于次级显示；始终不低于 24 px 以保证可读性。
+- **全系列采用单字体体系。** 品牌在字体系统中从不混合衬线体或等宽字体。一致性是平静的体现。
+- **字距在显示尺寸下保持紧凑。** `-1px` 在 144 px 处是品牌的标准设定；恢复为中性字距会削弱 stencil 风格。
 
-### 替代字体
-The Vodafone display sans is proprietary. Open-source substitutes:
-- **显示色素** — *Inter* 字重 800 以首屏比例 `letter-spacing: -1px` 是最接近的自由匹配。 *Geist* 字重 700–800 也是第二好成绩。
-- **较轻显示字重(300)** — *Inter* 字重 300 拥有 line-height 不错 48 px 显示大小。
+### 关于字体替代方案
+Vodafone 显示无衬线字体为自有产权。开源替代方案：
+- **显示无衬线字体** — *Inter* 字重 800 在首屏规模下，搭配 `letter-spacing: -1px` 是最接近的免费替代方案。*Geist* 字重 700–800 是第二佳选择。
+- **更轻的显示字重 (300)** — *Inter* 字重 300 在 48 px 的显示尺寸下仍保持良好的行高。
 
 ## 布局与间距
 
@@ -137,68 +129,62 @@ The Vodafone display sans is proprietary. Open-source substitutes:
 | `2xl` | `24px` |
 | `3xl` | `32px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4 px (多数为 4; 少数 5/7 px 以图标刻画补偿形式出现。
-- **脚本**: `{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 20 px · `{spacing.2xl}` 24 px · `{spacing.3xl}` 32 px.
-- **分区编栏**: 首屏乐队和内容乐队使用 `{spacing.3xl}` 32 px 沟槽;首屏内部的垂直间隔是流体(填充-带).
-- **纸牌内部贴纸**: 使用故事卡 `{spacing.lg}` 16 px 环绕图像 + 头条。
-- **内含空档**: 按钮行和芯片行 `{spacing.md}` 12 px 兄弟姐妹之间。
+- **基单位：4 px（主要为 4 的倍数；少数 5/7 px 出现在图标内边距补偿中）。**
+- **设计单元**: `{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 20 px · `{spacing.2xl}` 24 px · `{spacing.3xl}` 32 px。
+- **Section padding**: hero bands 和 content bands 使用 `{spacing.3xl}` 32 px 栏间距；hero 内部的垂直间距为流体（填满带宽）。
+- **Card interior padding**: story cards 在图像和标题周围使用 `{spacing.lg}` 16 px。
+- **Inline gap**: button rows 和 chip rows 在兄弟元素之间使用 `{spacing.md}` 12 px。
 
 ### 网格与容器
-- 销售内容使用宽容器(实际上与 `{spacing.3xl}` 桌面上的沟槽,移动式的缩水).
-- Story-card grids: 2-up at desktop, 1-up at mobile.
-- 首屏摄影填满了观景台;头条在左上方覆盖.
+- Marketing content 使用一个宽容器（在桌面端几乎边缘到边缘，带有 `{spacing.3xl}` 栏间距，移动端缩小）。
+- Story-card grids：在桌面端为 2-up，移动端为 1-up。
+- Hero photography 填充视口；标题叠加在左上角。
 
-### 留白规则
-首屏的大规模显示头条拥有整个页面的顶部;下面的白空间宽大,让第二乐团呼吸. 内含卡片,头条和复制拥抱关闭(Control).`{spacing.sm}` 8 px 差距,然后是更大的差距(第1段)`{spacing.3xl}`)在下一张牌之前,脚步乐队是暗而稠密的.
+### 空白空间设计哲学
+hero 的巨大显示标题占据页面顶部全部空间；下方留白充足，以便第二部分内容呼吸。在内容卡片内部，标题和正文紧贴（间距 `{spacing.sm}` 8 px），然后在下一张卡片前留出更宽的间距（`{spacing.3xl}`），底部带宽为深色且密集。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 600px | Hero display scales down to ~64 px; story-card grid drops to 1-up; nav collapses to hamburger. |
-| Tablet | 600–1023px | Story-card grid 2-up; display headlines drop to 90 – 110 px. |
-| Desktop | 1024–1399px | Full display headline at 126 – 144 px; 2-up story grid. |
-| Ultra-wide | ≥ 1400px | Container caps at ~1400 px; bands stay edge-to-edge in colour. |
+| Mobile | < 600px | Hero display 缩小至 ~64 px；story-card grid 缩减为 1-up；nav 收缩为汉堡菜单。 |
+| Tablet | 600–1023px | story-card grid 为 2-up；display headlines 缩小至 90 – 110 px。 |
+| 桌面端 | 1024–1399px | 首屏主标题显示在 126 – 144 px；2 及以上为故事网格布局。|
+| 超宽屏 | ≥ 1400px | 容器高度限制在约 1400 px；色彩条始终保持边缘对齐。|
 
-#### 触控区域
-The `button-primary` pill renders at ~52 px tall (12 px vertical padding + 28 px line-height). All buttons comfortably meet WCAG AAA at every breakpoint.
+#### 触摸目标
+`button-primary` 胶囊形按钮的高度约为 ~52 px（12 px 垂直内边距 + 28 px 行高）。所有按钮在每个断点下均满足 WCAG AAA 标准。
 
-#### 窄屏布局调整
-- **导航**: 桌面上的完整链接行。 移动时折叠到汉堡菜单; 菜单打开时为暗面, 链接列表堆叠相同 。
-- **首屏们**: 巨大的显示头条的缩放流畅。在移动时,摄影作物只收紧到数字的脸上。
-- **Story-card grid**: 2-up → 1-up at the breakpoint above.
-- **语音标记标志**: 保持一致的大小 relative 切换到周围内容; 绝不缩小到下面 ~48 px.
+#### 压缩策略
+- **导航**: 在桌面端显示为完整的链接行。在移动端折叠为汉堡菜单；菜单以深色覆盖层形式打开，链接列表垂直堆叠。
+- **首屏主视觉**: 巨大的显示标题流畅缩放。在移动端，摄影裁剪仅聚焦于人物面部。
+- **故事卡片网格**：2 到 1 列在上述断点处。
+- **Speechmark Logo Orb**：相对于周围内容保持一致的大小；绝不缩小至 ~48 px 以下。
 
-#### 图片适配
-- **首屏摄影**: 满血 16:9 或 4:3 桌面上的肖像; 移动时收紧裁剪。
-- **Story-card 缩略图**: 16:9 内侧景观 `{rounded.card}` 6 px 界面框架。
-- **语音标记或**: 总是作为红色 SVG 引号图标渲染, 从未替换 。
-- **标记栏(如果在伙伴网页上出现)**: 一致高度的单色SVG.
+#### 图片行为
+- **首屏摄影**：在桌面端为全屏 16:9 或 4:3 景别；在移动端则采用更紧凑的裁剪。
+- **故事卡片缩略图**：16:9 景别，嵌入 `{rounded.card}` 6 px 的边框内。
+- **Speechmark Orb**：始终渲染为红色 SVG 引号图标，绝不替换。
+- **logo栏（如果在合作伙伴页面存在）**：单色SVG，高度一致。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Level 0 — Flat | No shadow, no border. | Default for most cards and panels — surface contrast does the elevation work. |
-| Level 1 — Hairline | 1 px solid `{colors.ink}` border. | Form inputs, the `divider-on-dark` between footer columns. |
-| Level 2 — Border on Dark | 1 px solid `{colors.on-dark}` border on `{colors.ink}` surfaces. | Outline buttons sitting on the dark hero band. |
+| 等级 0 — 平面 | 无阴影，无边框。| 大多数卡片和面板的默认状态 — 表面对比度承担层级感的作用。|
+| 等级 1 — 轻边线 | 1 px 实线 `{colors.ink}` 边框。| 表单输入项，页脚列之间的间距 `divider-on-dark`。|
+| 等级 2 — 深色背景边框 | 1 px 实线 `{colors.on-dark}` 边框应用于 `{colors.ink}` 背景表面。| 位于深色首屏带上的轮廓按钮。|
 
-品牌不使用软滴影;深度来自极度-浮点之间 `{colors.ink}` 和 `{colors.canvas}` 乐队。
+品牌不使用软阴影；深度来自 `{colors.ink}` 与 `{colors.canvas}` 带之间的极性反转。
 
 ### 装饰性深度
-- **编辑摄影**:首屏照片(真人肖像或环境镜头)是品牌唯一真正的大气效应.
-- **语音标记标志或可视主播**: 红色的ORB托管引号-标记图标,在否则夸大的内容节奏的中心作用下,充当一个单一的焦点,深度为焦点.
+- **专题摄影**：首屏图片（真人肖像或环境拍摄）是品牌唯一的氛围效果。
+- **语标标志 orb 作为视觉锚点**：红色 orb 容纳引号图标，作为整体平面内容节奏中的单一焦点深度点。
 
 ## 形状与圆角
 
@@ -214,24 +200,22 @@ The `button-primary` pill renders at ~52 px tall (12 px vertical padding + 28 px
 | `pill-lg` | `60px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Full-bleed hero bands, footer, banner strips. |
-| `{rounded.xs}` | 1px | Tightest inline indicator (rarely used). |
-| `{rounded.sm}` | 6px | The brand's canonical content radius — applied to images and inputs. |
-| `{rounded.card}` | 6px | Card chrome and image frames (alias for `sm`). |
-| `{rounded.pill-md}` | 32px | Badge / chip pills. |
-| `{rounded.pill-lg}` | 60px | The brand's signature CTA pill — every primary and secondary button. |
-| `{rounded.full}` | 9999px | Circular icon containers (e.g., video play/pause). |
+| `{rounded.none}` | 0px | 全屏覆盖的首屏带、页脚、横幅条。|
+| `{rounded.xs}` | 1px | 最紧凑的行内指示器（极少使用）。|
+| `{rounded.sm}` | 6px | 品牌标准内容圆角 — 应用于图片和输入框。|
+| `{rounded.card}` | 6px | 卡片边框和图片框架（等同于 `sm`）。|
+| `{rounded.pill-md}` | 32px | 标签 / 状态芯片胶囊形。|
+| `{rounded.pill-lg}` | 60px | 品牌标志性 CTA 胶囊 — 所有主按钮和次级按钮。|
+| `{rounded.full}` | 9999px | 圆形图标容器（例如：视频播放/暂停）。|
 
-### 图片形状
-- 首屏肖像:边缘对边缘 16:9 或 4:3 并且没有内部框架。
-- Story-card 缩略图 : 16:9 内侧景观 `{rounded.card}` 界面框架。
-- 语音标记标识符 : `{rounded.sm}` 角(可视化为斜方形标记;SVG标记本身填充圆形).
+### 摄影几何
+- 首屏人物图：边缘到边缘 16:9 或 4:3，无内部边框。
+- 故事卡片缩略图：16:9 横向图，置于 `{rounded.card}` 边框内。
+- 语音标记logo圆：正方形，`{rounded.sm}` 角（视觉上为倾斜的正方形标记；SVG标记本身填充整个圆）。
 
 ## 组件与状态
 
@@ -266,123 +250,117 @@ The `button-primary` pill renders at ~52 px tall (12 px vertical padding + 28 px
 | `ex-empty-state-card` | `description Empty-state illustration frame on canvas-soft with generous interior padding. · 背景色 {colors.canvas-soft} · 圆角 {rounded.card} · 内边距 {spacing.3xl} · 图注排版 {typography.body-md}` |
 | `ex-toast` | `description Toast notification surface — card-content shape with caption-strong body. · 背景色 {colors.canvas} · 圆角 {rounded.sm} · 内边距 {spacing.md} {spacing.lg} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** ——红丸CTA,品牌主转制目标.
-- Background `{colors.primary}`, text `{colors.on-primary}`, 1 px solid `{colors.primary}` border, label set in `{typography.button-md}`, padding `{spacing.md} {spacing.2xl}`, shape `{rounded.pill-lg}` 60 px.
+**`button-primary`** — 红色胶囊CTA，品牌的核心转化目标。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，1 px 实线 `{colors.primary}` 边框，标签设置在 `{typography.button-md}`，内边距 `{spacing.md} {spacing.2xl}`，形状 `{rounded.pill-lg}` 60 px。
 
-**`button-outline-red`** ——次品丸,红文字上白,有红边.
-- Background `{colors.canvas}`, text `{colors.primary}`, 1 px solid `{colors.primary}` border, same label / padding / shape as `button-primary`.
+**`button-outline-red`** — 次级胶囊按钮，红色文字在白色背景上，红色边框。
+- 背景 `{colors.canvas}`，文字 `{colors.primary}`，1 px 实线 `{colors.primary}` 边框，标签、内边距、形状与 `button-primary` 相同。
 
-**`button-outline-dark`** ——第三药,墨文字白与墨边界.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, same label / padding / shape.
+**`button-outline-dark`** — 三级胶囊按钮，深色文字在白色背景上，深色边框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，标签、内边距、形状相同。
 
-**`button-icon-circular`** ——圆白图标按钮(视频播放/暂停/chevron).
-- Background `{colors.canvas}`, ink icon, 1 px solid `{colors.canvas}` outline (effectively borderless), shape `{rounded.full}`.
+**`button-icon-circular`** — 圆形白色图标按钮（视频播放/暂停/箭头）
+- 背景 `{colors.canvas}`，墨色图标，1 px 实线 `{colors.canvas}` 边框（实际无边框），形状 `{rounded.full}`
 
 ### 卡片与容器
 
-**`card-content`** ——默认 story-card 界面框架。
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.lg}`, shape `{rounded.card}` 6 px. Hosts a 16:9 thumbnail at the top + headline + caption.
+**`card-content`** — 默认故事卡片的边框样式
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.lg}`，形状 `{rounded.card}` 6 px。顶部包含一个 16:9 封面图 + 标题 + 正文
 
-**`card-hero`** ——作为主演故事使用的略大一些的牌变体.
-- 与 `card-content` 标题缩放到 `{typography.display-sm}`.
+**`card-hero`** — 略大一些的卡片变体，用于作为首条故事
+- 与 `card-content` 相同的 Chrome，但标题缩放至 `{typography.display-sm}`。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——文体文字输入.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, body in `{typography.body-sm}`, padding `{spacing.md} {spacing.lg}`, shape `{rounded.sm}` 6 px.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，正文在 `{typography.body-sm}`，内边距 `{spacing.md} {spacing.lg}`，形状 `{rounded.sm}` 6 px。
 
 ### 导航
 
-**`nav-bar`** 黑暗的顶部导航, fixed 转到页顶。
-- Background `{colors.ink}`, text `{colors.on-dark}`, padding `{spacing.lg} {spacing.3xl}`. Layout: logo left, link row right with login / search affordances.
+**`nav-bar`** — 黑色顶部导航栏，固定在页面顶部。
+- 背景 `{colors.ink}`，文字 `{colors.on-dark}`，内边距 `{spacing.lg} {spacing.3xl}`。布局：logo 左侧，链接行右侧包含登录/搜索操作。
 
-**`nav-link`** ——内设的链接项目. `nav-bar`.
-- 文字颜色 `{colors.on-dark}`,设置在 `{typography.body-sm}`.
+**`nav-link`** — 位于 `nav-bar` 内的链接项。
+- 文字 `{colors.on-dark}`，使用 `{typography.body-sm}` 字体。
 
-**`footer`** 黑暗脚步乐队。
-- Background `{colors.ink}`, text `{colors.on-dark}`, padding `{spacing.3xl} {spacing.3xl}`. Body in `{typography.body-sm}`; column eyebrows in `{typography.caption-uppercase}`.
+**`footer`** — 黑色底部栏。
+- 背景 `{colors.ink}`，文字 `{colors.on-dark}`，内边距 `{spacing.3xl} {spacing.3xl}`。正文使用 `{typography.body-sm}`；列标题使用 `{typography.caption-uppercase}`。
 
 ### 标志性组件
 
-**`hero-band-dark`** ——暗海军/沉克首屏乐队主持大型展品头条.
-- Background `{colors.ink}` with full-bleed editorial photography overlay at reduced opacity; text `{colors.on-dark}`; padding `{spacing.3xl} {spacing.3xl}`. Headline in `{typography.display-hero}` (uppercase, weight 800).
+**`hero-band-dark`** — 深海军蓝/墨色首屏带，用于展示大型标题。
+- 背景 `{colors.ink}`，叠加全屏编辑摄影图层，透明度降低；文字 `{colors.on-dark}`；内边距 `{spacing.3xl} {spacing.3xl}`。标题使用 `{typography.display-hero}`（大写，字重 800）。
 
-**`hero-band-red`** — the rare full-bleed red hero used on signature campaigns.
-- Background `{colors.primary}`, text `{colors.on-primary}`, padding `{spacing.3xl} {spacing.3xl}`. Headline in `{typography.display-xl}`.
+**`hero-band-red`** — 用于标志性活动的罕见全屏红色首屏。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，内边距 `{spacing.3xl} {spacing.3xl}`。标题使用 `{typography.display-xl}`。
 
-**`content-band-light`** ——跟随每个首屏的白色内容乐队.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.3xl} {spacing.3xl}`. Section headline in `{typography.display-md}` or `{typography.display-lg}` (weight 300).
+**`content-band-light`** — 每个首屏后跟随的白色内容区域。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.3xl} {spacing.3xl}`。小节标题使用 `{typography.display-md}` 或 `{typography.display-lg}`（字重 300）。
 
-**`speechmark-logo-orb`** — the red square hosting Vodafone's quotation-mark icon. The brand's visual anchor.
-- Background `{colors.primary}`, white icon glyph, shape `{rounded.sm}`. Acts as a focal element between content bands, often near the centre of long pages.
+**`speechmark-logo-orb`** — 带有 Vodafone 引号图标的小红方块。品牌的视觉锚点。
+- 背景 `{colors.primary}`，白色图标矢量，形状 `{rounded.sm}`。作为内容区块之间的视觉焦点，通常位于长页面的中心区域。
 
-**`badge-chip`** ——故事卡内用于分类标记的内置元数据胶囊形.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, label in `{typography.caption-strong}`, padding `{spacing.xs} {spacing.md}`, shape `{rounded.pill-md}` 32 px.
+**`badge-chip`** — 故事卡片内用于分类标签的行内元数据胶囊。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，标签在 `{typography.caption-strong}`，内边距 `{spacing.xs} {spacing.md}`，形状 `{rounded.pill-md}` 32 px。
 
-**`divider-on-dark`** - 电话 1 px 暗面上各节/列之间使用的细边线.
-- 1 px 固态 `{colors.on-dark}` (经常在 25 % 构成部分一级的不透明问题)。
+**`divider-on-dark`** — 在深色背景上用于分隔各部分/列的 1 px 裂缝线。
+- 1 px 实线 `{colors.on-dark}`（通常在组件层级以 25 % 透明度呈现）。
 
-### 组合示例
+### 示例（示意性）
 
-> 以下组合场景由 `scripts/derive-examples-block.mjs` 生成。各 `ex-*` 条目复用品牌基础样式，供 `/preview-design` 和 `/generate-kit` 以统一风格呈现同一套 10 个示例。`TO_FILL` 提示有待核对的基础样式。
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游消费者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。`TO_FILL` 标记表示缺失的组件 —— 在 LLM 判断阶段解决。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`**：面向 SaaS / B2B 场景的套餐权益摘要卡。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`**：SaaS / B2B 订阅摘要，每个附加项单独列出。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到通信套餐时，保持“高饱和红重字标题”的视觉层次。用于低干扰写作前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}` Vodafone 红色用于主操作按钮和 `speechmark-logo-orb`。每个转化目标均使用红色胶囊。
+- 将首屏标题设置为 `{typography.display-hero}` 字重 800 大写，字距紧凑 `-1px`。那种模板感正是品牌语调。
+- 所有交互胶囊均使用 `{rounded.pill-lg}` 60 px。品牌从未在主操作按钮上使用方形角。
+- 页面界面在 `{colors.ink}` 深色首屏 → `{colors.canvas}` 浅色内容 → `{colors.ink}` 页脚之间循环。界面对比度是深度提示。
+- 将编辑类人物摄影与大面积标题叠加结合 —— 这种组合就是品牌的标志性特征。
+- 将引号标志 logo 轮廓以与周围内容一致的尺寸呈现 —— 它是每页品牌的核心重心。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` Vodafone 红色用于初级CTA和 `speechmark-logo-orb`。每个转换目标都使用红胶囊形。
-- 设置首屏头条 `{typography.display-hero}` 字重 800 紧紧的上层楼 `-1px` 追踪,那副天线的表情是品牌声音
-- 使用 `{rounded.pill-lg}` 60 px 品牌从来不会在CTAs上使用方形角.
-- Cycle page surfaces in `{colors.ink}` dark hero → `{colors.canvas}` light content → `{colors.ink}` footer. Surface contrast is the depth cue.
-- 与大型显示头条覆盖的对等编辑肖像摄影——该组合是品牌的标志.
-- 以一致大小渲染语音标记标志 relative 以至周围内容——这是品牌在每个页面上的重力中心.
-
-### 应避免的做法
-- Don't introduce a second accent colour. The brand operates with red + ink + grayscale only.
-- Don't render headlines in sentence case at hero scale. Hero display IS uppercase weight 800.
-- 千万别把主CTA变成方形矩形 60 px 药是不可谈判的。
-- Don't drop a soft drop-shadow on cards. The brand relies on surface-colour contrast, not shadow.
-- Don't substitute the speechmark logo orb with a wordmark or a different shape. The orb is the iconic mark.
-- Don't pair the weight 800 display face with letter-spacing 0 at 144 px — the `-1px` tracking is part of the brand's calibration.
+### 不做
+- 不引入第二种强调色。品牌仅使用红色、墨色和灰度色。
+- 不在首屏视觉中使用句子式大小标题。首屏展示必须为全大写字重 800。
+- 不将主操作按钮设计为方形矩形。60 px 的胶囊形按钮是不可更改的。
+- 不在卡片上添加柔和的阴影效果。品牌依赖于底色对比，而非阴影。
+- 不用文字标志或其它形状替代引号标志的球形图标。球形图标是标志性元素。
+- 不将字重 800 的显示字体与字距 0 在 144 px 处搭配——`-1px` 字距是品牌调校的一部分。
 
 ## 设计词元原值
 

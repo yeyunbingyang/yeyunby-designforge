@@ -1,30 +1,26 @@
 # ClickHouse · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　在黑色终端中用酸黄色标出查询动作。语句和结果采用等宽列，方便对照。
 
+ClickHouse 的营销界面是数据库/数据平台类别中对比度最高的界面。基础氛围是 **近纯黑色画布** (`{colors.canvas}` — #0a0a0a)，以 **电黄色** (`{colors.primary}` — #faff69) 作为唯一的品牌主色调。黄色用于所有主要 CTA 按钮、每个数据指标提示数字，以及每一个“立即开始”徽章——在单个元素上使用极少，但在全屏填充的黄色 CTA 卡片上则大量使用。正文采用自信字重 700 的无衬线字体，锚定内容主体。
 
+黄色与黑色的搭配使 ClickHouse 立刻变得辨识度极高。Snowflake 使用冷蓝色渐变，Databricks 使用红色与灰 slate 色，而 ClickHouse 则坚定地聚焦于一种电黄色，承担全部品牌表达。代码块、终端输出以及产品 UI 片段直接嵌入到每页的深色 `{colors.surface-card}` (#1a1a1a) 卡片中。
 
-**中文初译与保留英文 · 待复核**
+字体风格采用 **Inter**，在自信的字重下呈现——700 用于展示型标题（负字距 -1 到 -2.5px），600 用于副标题和按钮，400 用于正文。系统中没有无衬线字体的衬托风格；所有内容均采用同一种几何风格的人体无衬线字体，通过字重和层级进行规模与结构的调整。
 
-ClickHouse's marketing surface is the highest-contrast interface in the database / data-platform category. The base atmosphere is **near-pure black canvas** (`{colors.canvas}` — #0a0a0a) with **electric yellow** (`{colors.primary}` — #faff69) as the singular brand voltage. The yellow handles every primary CTA, every stat-callout number, every "GET STARTED" badge — used scarcely on individual elements but generously on full-bleed yellow CTA cards. White typography in confident weight-700 sans-serif anchors the editorial body.
-
-The yellow + black pairing is what makes ClickHouse instantly recognizable. Where Snowflake uses cool blue gradients and Databricks uses red + slate, ClickHouse leans hard into one electric yellow that does all the brand work. Code blocks, terminal output, and product UI fragments embed directly in dark `{colors.surface-card}` (#1a1a1a) cards across every page.
-
-Type voice runs **Inter** at confident weights — 700 for display headlines (with negative letter-spacing -1 to -2.5px), 600 for sub-titles and buttons, 400 for body. The system has no display-serif counter-voice; everything is one geometric humanist sans, scaled and weighted for hierarchy.
-
-**关键特征 :**
-- Near-pure black canvas (`{colors.canvas}` — #0a0a0a) with white type. The system has no light-mode marketing surface.
-- Electric yellow primary (`{colors.primary}` — #faff69). Used on primary CTAs, large stat-callout numbers ("2.8k+", "74k+"), and full-bleed yellow CTA bands.
-- Inter at weight 700 for display, weight 600 for sub-titles + buttons, weight 400 for body. No serif counterpoint.
-- Dark surface cards (`{colors.surface-card}` — #1a1a1a) for feature cards, code windows, and product mockups. Cards barely lighter than canvas — color-block contrast is subtle.
-- 代码块渲染到 JetBrains Mono 内 `{colors.surface-card}`. SQL语法高亮于哑音蓝 / 黄色/ 灰色.
-- Stat numbers in yellow + sans-700 + huge size carry the credibility moment ("779+", "2.8k+", "47k+" community / contributor / star counts).
-- Border radius is hierarchical: `{rounded.md}` (8px) for buttons, `{rounded.lg}` (12px) for content cards. No pill except in tag badges.
-- 节奏 `{spacing.section}` (96px),主要编辑乐队之间.
+**关键特性：**
+- 几乎纯黑的画布 (`{colors.canvas}` — #0a0a0a)，搭配白色文字。系统中没有光线模式的营销背景。
+- 电黄色主色 (`{colors.primary}` — #faff69)。用于主操作按钮、大尺寸数据突出数字（"2.8k+"、"74k+"），以及全屏填充的黄色操作带。
+- Inter 字体在显示时使用 700 字重，副标题和按钮使用 600 字重，正文使用 400 字重。不使用衬线字体作对比。
+- 深色背景卡片 (`{colors.surface-card}` — #1a1a1a)，用于功能卡片、代码窗口和产品原型图。卡片颜色几乎与画布相同——色块对比非常微妙。
+- 代码块使用 JetBrains Mono 字体，内部 `{colors.surface-card}`。SQL 语法高亮采用柔和的蓝色/黄色/灰色。
+- 数据数字使用黄色 + 等宽 700 + 极大字号，传递可信感（"779+"、"2.8k+"、"47k+" 社区/贡献者/星标数量）。
+- 圆角层级化：按钮使用 `{rounded.md}`（8px），内容卡片使用 `{rounded.lg}`（12px）。除标签徽章外，不使用胶囊形。
+- 主要内容区块之间的节奏间隔为 `{spacing.section}`（96px）。
 
 ## 配色
 
@@ -57,34 +53,32 @@ Type voice runs **Inter** at confident weights — 700 for display headlines (wi
 | `warning` | `#f59e0b` | `警告` |
 | `error` | `#ef4444` | `错误` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **主色（电黄色）**（`{colors.primary}` — #faff69）：品牌标志性配色。所有主操作按钮背景、大尺寸数据突出数字、全屏填充的黄色操作卡片均采用此色。黄色即为品牌色。
+- **主态激活** (`{colors.primary-active}` — #e6eb52): 点击 / 悬停变深版本。
+- **主态禁用** (`{colors.primary-disabled}` — #3a3a1f): 在深色背景上呈现去饱和的深黄色。
 
-### 品牌色与强调色
-- **Primary (Electric Yellow)** (`{colors.primary}` — #faff69): The signature brand color. All primary CTA backgrounds, large stat-callout numbers, full-bleed yellow CTA cards. The yellow is the brand.
-- **初等活动** (`{colors.primary-active}` — #e6eb52:按/悬浮-darker变种.
-- **初级残疾人** (`{colors.primary-disabled}` — #3a3a1f: 暗页面底色上不饱和的暗黄.
+### 界面底色
+- **底板** (`{colors.canvas}` — #0a0a0a): 页面默认背景。接近纯黑。
+- **表面柔和** (`{colors.surface-soft}` — #121212): 区段分隔线，非常柔和的条带色调。
+- **表面卡片** (`{colors.surface-card}` — #1a1a1a): 功能卡片、代码窗口、产品原型图、定价层级卡片。
+- **表面抬升** (`{colors.surface-elevated}` — #242424): 位于更大深色卡片内的嵌套卡片。
+- **表面黄色条带** (`{colors.surface-yellow-band}` — #faff69): 黄色 CTA 卡片 / 条带填充 —— 与主色相同十六进制值。
+- **细线** (`{colors.hairline}` — #2a2a2a): 卡片上的 1px 边框。
+- **细线加强** (`{colors.hairline-strong}` — #3a3a3a): 输入框下划线和强调部分的更粗分隔线。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #0a0a0a:默认的页层,近纯黑色.
-- **表面软** (`{colors.surface-soft}` — #121212: 区划器,极软的带状锡.
-- **表面卡片** (`{colors.surface-card}` — #1a1a1a:特色卡,代码窗口,产品模型,定价等级卡.
-- **地面升华** (`{colors.surface-elevated}` — #242424: 更大的暗卡内嵌牌.
-- **表面黄色带** (`{colors.surface-yellow-band}` — #faff69:黄色的CTA卡/乐队填充——与主打相同六分.
-- **细边线** (`{colors.hairline}` — #2a2a2a): 1px 边框在卡片上。
-- **发条坚固** (`{colors.hairline-strong}` — #3a3a3a: 输入的重力分解器强调和强调.
+### 文字
+- **墨色 / 深色背景上** (`{colors.on-dark}` — #ffffff): 所有标题和主文本。
+- **正文** (`{colors.body}` — #cccccc): 默认运行文本颜色。
+- **正文加强** (`{colors.body-strong}` — #e6e6e6): 强调段落。
+- **弱化** (`{colors.muted}` — #888888): 页脚链接、字幕、面包屑导航。
+- **弱化柔和** (`{colors.muted-soft}` — #5a5a5a): 次级文本 —— 细体说明文字。
+- **主色 / 黄色背景上** (`{colors.on-primary}` / `{colors.on-yellow}` — #0a0a0a): 黑色文字在黄色 CTA 和黄色 CTA 条带上。高对比度的黄色 + 黑色组合是品牌行动信号。
 
-### 文字颜色
-- **墨水/ 暗色时** (`{colors.on-dark}` — #ffffff:所有头条和主文本.
-- **体质** (`{colors.body}` — #cccccc: 默认的运行文本颜色.
-- **Body Strong** (`{colors.body-strong}` — #e6e6e6): Emphasized paragraphs.
-- **静音** (`{colors.muted}` — #888888:页脚链接,标题,面包屑.
-- **静音软体** (`{colors.muted-soft}` — #5a5a5a:第三版文本——精细印刷.
-- **小学/黄色** (`{colors.on-primary}` / `{colors.on-yellow}` — #0a0a0a:黄色CTAs和黄色CTA乐队上的黑色文字,高孔纹黄色+黑色组合是品牌动作信号.
-
-### 语义 / 调值
-- **香美翡翠** (`{colors.accent-emerald}` — #22c55e:成功状态 产品UI中的"主动"状态指标.
-- **玫瑰红** (`{colors.accent-rose}` — #ef4444:错误表示,"下"指标.
-- **蓝天** (`{colors.accent-blue}` — #3b82f6: Info状态,代码语法突出显示.
+### 语义 / 强调色
+- **强调翡翠色** (`{colors.accent-emerald}` — #22c55e): 成功状态，产品界面中的“激活”状态指示器。
+- **强调玫瑰色** (`{colors.accent-rose}` — #ef4444): 错误状态，“下线”指示器。
+- **强调蓝色** (`{colors.accent-blue}` — #3b82f6): 信息状态，代码语法高亮。
 
 ## 字体排版
 
@@ -108,40 +102,38 @@ Type voice runs **Inter** at confident weights — 700 for display headlines (wi
 | `button` | `Inter, sans-serif` | `14px` | `600` | `1` | `0` |
 | `nav-link` | `Inter, sans-serif` | `14px` | `500` | `1.4` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-系统运行 **Inter** 显示、身体、导航、按钮、标题。 **JetBrains Mono** 操作代码块。倒数堆栈走 `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`.
+系统在所有场景中使用 **Inter** —— 显示文本、正文、导航、按钮、标题。**JetBrains Mono** 负责代码块。备用字体栈走 `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`。
 
-单一家庭办法是经过深思熟虑的: Inter 字重 700 + 600 + 400 涵盖整个等级,不需要 serif 或显示反声音。 Inter 以自信的胆量 ClickHouse 精确的,工程化的感觉 匹配数据库的性能第一定位。
+单字体策略是刻意为之：Inter 在字重 700 + 600 + 400 下覆盖整个层级，无需搭配衬线或展示类字体。Inter 在自信粗体字重下的几何人文风格，赋予 ClickHouse 一种精准、工程化的质感，与数据库“性能优先”的定位相契合。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 72px | 700 | 1.05 | -2.5px | Homepage h1 ("The leading database for AI") |
-| `{typography.display-lg}` | 56px | 700 | 1.1 | -2px | Section heads |
-| `{typography.display-md}` | 40px | 700 | 1.15 | -1.5px | Sub-section heads, CTA-band heads |
-| `{typography.display-sm}` | 32px | 700 | 1.2 | -1px | Card titles, pricing tier prices |
-| `{typography.title-lg}` | 24px | 700 | 1.3 | -0.3px | Pricing plan names, larger feature titles |
-| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | Card titles, intro paragraphs |
-| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | Small card titles, list labels |
-| `{typography.stat-display}` | 56px | 700 | 1.0 | -1.5px | Stat callouts ("779+", "47k+") — ALWAYS yellow |
-| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Default running-text |
-| `{typography.body-sm}` | 14px | 400 | 1.55 | 0 | Footer body, fine-print |
-| `{typography.caption}` | 13px | 500 | 1.4 | 0 | Badge labels, captions |
-| `{typography.caption-uppercase}` | 12px | 600 | 1.4 | 1.5px | Section labels, "NEW" badges |
-| `{typography.code}` | 14px | 400 | 1.55 | 0 | Code blocks — JetBrains Mono |
-| `{typography.button}` | 14px | 600 | 1.0 | 0 | Standard button labels |
-| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu items |
+| `{typography.display-xl}` | 72px | 700 | 1.05 | -2.5px | 首页 h1 (“AI 领先数据库”) |
+| `{typography.display-lg}` | 56px | 700 | 1.1 | -2px | 小节标题 |
+| `{typography.display-md}` | 40px | 700 | 1.15 | -1.5px | 子小节标题，CTA 区域标题 |
+| `{typography.display-sm}` | 32px | 700 | 1.2 | -1px | 卡片标题，定价层级价格 |
+| `{typography.title-lg}` | 24px | 700 | 1.3 | -0.3px | 定价计划名称，较大功能标题 |
+| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | 卡片标题、引言段落 |
+| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | 小型卡片标题，列表标签 |
+| `{typography.stat-display}` | 56px | 700 | 1.0 | -1.5px | 数据提示（“779+”，“47k+”）—— 始终为黄色 |
+| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | 默认运行文本 |
+| `{typography.body-sm}` | 14px | 400 | 1.55 | 0 | 尾部正文，细小字脚注 |
+| `{typography.caption}` | 13px | 500 | 1.4 | 0 | 标签文字，图注 |
+| `{typography.caption-uppercase}` | 12px | 600 | 1.4 | 1.5px | 标签文字，"NEW" 标记 |
+| `{typography.code}` | 14px | 400 | 1.55 | 0 | 代码块 — JetBrains Mono |
+| `{typography.button}` | 14px | 600 | 1.0 | 0 | 普通按钮标签 |
+| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | 顶部导航菜单项 |
 
-### 原则
-Display weights stay at 700 across all sizes. Negative letter-spacing (-1 to -2.5px) is essential — Inter at weight 700 without negative tracking reads as too wide / Apple-marketing. The tightened tracking gives ClickHouse the precise, engineered feel.
+### 排版原则
+所有尺寸下的显示字重保持在 700。负字距（-1 至 -2.5px）至关重要——Inter 在 700 字重下不使用负字距会显得过宽 / 苹果式营销。收紧字距让 ClickHouse 具备精准、工程化的质感。
 
-身体和标签保持字重 400 / 500 / 600. 等级制建立在大小+字重的基础上,而不是建立在家庭对比上。
+正文和标签字重保持在 400 / 500 / 600。层级结构基于大小与字重构建，而非字体族的对比。
 
-### 替代字体
-Inter 的开源和文件选择。 **索恩语** 是一种商业上的近似选择,如果获得许可的话。 **Geist** 也是现代的另一种选择。
+### 关于字体替代方案
+Inter 是开源字体，也是官方推荐选择。**Söhne** 是获得授权后的商业替代方案。**Geist** 是另一个现代替代字体。
 
 ## 布局与间距
 
@@ -158,43 +150,37 @@ Inter 的开源和文件选择。 **索恩语** 是一种商业上的近似选�
 | `xxl` | `48px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px.
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.
-- **科 科 padding:** `{spacing.section}` (96px)在主要乐队之间.
-- **Card internal padding:** `{spacing.xl}` (32px) for feature cards, pricing tiers; `{spacing.lg}` (24px) for code-window cards and event cards.
+- **基线单位：** 4px。
+- **令牌：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px。
+- **首屏间距：** `{spacing.section}` (96px) 之间主要区块的间距。
+- **卡片内部间距：** 特性卡片、定价层级使用 `{spacing.xl}` (32px)；代码窗口卡片和活动卡片使用 `{spacing.lg}` (24px)。
 
 ### 网格与容器
-- **最大内容 width:** ~1280px centered.
-- **Editorial body:** Single 12-column grid; hero often uses 7/5 split (h1 left, code mockup right).
-- **Feature card grids:** 3-up at desktop, 2-up at tablet, 1-up at mobile.
-- **定价 grid:** 3-4 up at desktop, 1-up at mobile.
+- **最大内容宽度：** 约 1280px，居中对齐。
+- **正文内容：** 单列 12 网格布局；首屏常采用 7/5 分栏布局（左为 h1，右为代码示意图）。
+- **特性卡片网格：** 桌面端 3 列以上，平板端 2 列以上，移动端 1 列以上。
+- **定价网格：** 桌面端为 3-4，移动端为 1 及以上。
 
-### 留白规则
-ClickHouse 使用密集,略压缩的白空间,适合开发者工具品牌——宽宏大量,可以读取编辑,紧凑,可以感受到"工程级"而不是"营销-软". Section hythm at 96px 标准;卡片内部粘贴保留在 32px 用于特性卡。
+### 空白空间设计哲学
+ClickHouse 采用密集且略微压缩的空白空间，符合开发者工具品牌调性——宽裕到可进行编辑性阅读，紧凑到呈现出“工程级”质感，而非“营销式”软弱。首屏主视觉的节律设定为 96px；功能卡片内部间距保持为 32px。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat | No shadow, no border | Body sections, top nav, hero |
-| Soft hairline | 1px `{colors.hairline}` border | Code-window cards, content cards |
-| Surface card | `{colors.surface-card}` background — no shadow | Feature cards, pricing tiers, event cards |
-| Yellow band | `{colors.primary}` background — no shadow | Full-bleed yellow CTA cards / bands |
+| 平面 | 无阴影，无边框 | 正文区域、顶部导航、首屏 |
+| 轻柔的发线 | 1px `{colors.hairline}` 边框 | 代码窗口卡片、内容卡片 |
+| 表面卡片 | `{colors.surface-card}` 背景——无阴影 | 功能卡片、定价层级、事件卡片 |
+| 黄色条带 | `{colors.primary}` 背景——无阴影 | 全屏填充的黄色 CTA 卡片/条带 |
 
-系统使用不放影. 深度来自黑页面底色和黑页面底色之间的对比. `{colors.surface-card}` (一种几乎不轻的比坎瓦斯语调)——对比度是微妙的,比起"外形卡",更像是"工程级的暗面板".
+系统不使用阴影效果。层级感来自黑色背景与 `{colors.surface-card}`（略浅于背景的色调）之间的对比——这种对比极为微妙，更像“工程级暗面板”，而非“提升层级的卡片”。
 
 ### 装饰性深度
-- Code-window cards carry their own internal product chrome — line numbers, syntax highlighting, status bars at the bottom — adding visual density without external shadows.
-- 黄黑相对应对CTA的提升工作大都有效.
+- 代码窗口卡片自带内部产品元素——行号、语法高亮、底部状态栏——在不依赖外部阴影的情况下增加视觉密度。
+- 黄色对黑色的对比为 CTA 的层级感提供了主要支撑。
 
 ## 形状与圆角
 
@@ -209,18 +195,16 @@ ClickHouse 使用密集,略压缩的白空间,适合开发者工具品牌——�
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Reserved for badge accents |
-| `{rounded.sm}` | 6px | Small inline buttons |
-| `{rounded.md}` | 8px | Standard CTA buttons, text inputs |
-| `{rounded.lg}` | 12px | Content cards, code-window cards, pricing tiers |
-| `{rounded.pill}` | 9999px | Badge pills |
-| `{rounded.full}` | 9999px / 50% | Avatars, icon buttons |
+| `{rounded.xs}` | 4px | 保留用于徽章强调色 |
+| `{rounded.sm}` | 6px | 用于小型内联按钮 |
+| `{rounded.md}` | 8px | 标准 CTA 按钮、文本输入框 |
+| `{rounded.lg}` | 12px | 内容卡片、代码窗口卡片、定价层级 |
+| `{rounded.pill}` | 9999px | 标签胶囊 |
+| `{rounded.full}` | 9999px / 50% | 头像、图标按钮 |
 
 ## 组件与状态
 
@@ -256,158 +240,140 @@ ClickHouse 使用密集,略压缩的白空间,适合开发者工具品牌——�
 | `customer-logo-strip` | `背景色 {colors.canvas} · 文字色 {colors.muted} · 排版 {typography.body-md} · 内边距 32px` |
 | `footer` | `背景色 {colors.canvas} · 文字色 {colors.muted} · 排版 {typography.body-sm} · 内边距 64px` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
-
-**`top-nav`** — Black nav bar pinned to top. 64px tall, `{colors.canvas}` background. Carries the ClickHouse logo + wordmark at left, primary horizontal menu (Product, Use Cases, Pricing, Resources, Customers) center-left, right-side cluster with "Sign in" + "Get Started" `{component.button-primary}` (yellow). Menu items in `{typography.nav-link}` (Inter 14px / 500).
+**`top-nav`** — 黑色导航栏固定在顶部。高度 64px，背景色 `{colors.canvas}`。左侧显示 ClickHouse 标志 + 文字标识，中心偏左放置主横向菜单（产品、使用场景、定价、资源、客户），右侧集群包含“登录”+“立即开始”`{component.button-primary}`（黄色）。菜单项使用 `{typography.nav-link}`（Inter 14px / 500）。
 
 ### 按钮
 
-**`button-primary`** — The signature yellow CTA. Background `{colors.primary}` (#faff69), text `{colors.on-primary}` (black), type `{typography.button}` (Inter 14px / 600), padding 12px × 20px, height 40px, rounded `{rounded.md}` (8px). The yellow + black combination is iconic.
+**`button-primary`** — 具有标志性的黄色 CTA 按钮。背景色 `{colors.primary}`（#faff69），文字 `{colors.on-primary}`（黑色），字体 `{typography.button}`（Inter 14px / 600），内边距 12px × 20px，高度 40px，圆角 `{rounded.md}`（8px）。黄色与黑色的搭配极具辨识度。
 
-**`button-secondary`** — Dark surface card button. Background `{colors.surface-card}`, text `{colors.on-dark}`, same shape as primary.
+**`button-secondary`** — 深色背景卡片按钮。背景 `{colors.surface-card}`，文字 `{colors.on-dark}`，形状与主按钮相同。
 
-**`button-text-link`** ——内置文本按钮,无背景. 用于"签名"和内置链接 CTAs.
+**`button-text-link`** — 行内文本按钮，无背景。用于“登录”及行内链接型 CTA。
 
-**`text-link`** ——内置体链接于 `{colors.primary}` (黄昏) 下划线
+**`text-link`** — 正文中 `{colors.primary}`（深色背景上的黄色）的行内链接。加下划线。
 
-**`button-icon-circular`** — 36 × 36 circular 图标按钮。
+**`button-icon-circular`** — 在深色背景上，36 × 36 的圆形图标按钮。
 
 ### 卡片与容器
 
-**`hero-band`** - 黑角首屏与我们一起 7-5 grid: h1 + sub-headline + button row on the left, code-window or product mockup on the right. Vertical padding `{spacing.section}` (96px).
+**`hero-band`** — 黑色画布首屏，采用 7-5 网格布局：左侧为 h1 + 副标题 + 按钮行，右侧为代码窗口或产品原型。垂直内边距 `{spacing.section}`（96px）。
 
-**`hero-stat-card`** ——黄 stat-display 数字(")779+", "47k+"),在页面底色上内置。没有卡片表面——只用黄色文字在 `{typography.stat-display}` (56px / 700).
+**`hero-stat-card`** — 画布上 inline 显示的黄色统计数据（"779+"、"47k+"）。无卡片背景，仅使用黄色文字 `{typography.stat-display}`（56px / 700）。
 
-**`feature-card-yellow`** — Full-bleed yellow card ("Built for every modern data challenge"). Background `{colors.primary}`, text `{colors.on-yellow}` (black), rounded `{rounded.lg}` (12px), padding `{spacing.xl}` (32px). The yellow card IS the visual emphasis.
+**`feature-card-yellow`** — 全屏黄色卡片（“为每一个现代数据挑战而设计”）。背景 `{colors.primary}`，文字 `{colors.on-yellow}`（黑色），圆角 `{rounded.lg}`（12px），内边距 `{spacing.xl}`（32px）。黄色卡片就是视觉重点。
 
-**`feature-card-dark`** — Standard dark feature card. Background `{colors.surface-card}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `{spacing.xl}` (32px).
+**`feature-card-dark`** — 标准深色功能卡片。背景 `{colors.surface-card}`，文字 `{colors.on-dark}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`（32px）。
 
-**`code-window-card`** — Dark card showing a SQL code block. Background `{colors.surface-card}`, code in JetBrains Mono with syntax highlighting, rounded `{rounded.lg}`, padding `{spacing.lg}` (24px). Often the hero's right-side artifact on developer-focused pages.
+**`code-window-card`** — 深色卡片展示 SQL 代码块。背景 `{colors.surface-card}`，代码使用 JetBrains Mono 字体并带有语法高亮，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`（24px）。常作为开发者页面右侧的辅助元素。
 
-**`product-mockup-card`** — Card showing actual ClickHouse product UI (query editor, dashboard, monitoring panel). Same shape as `{component.feature-card-dark}` but with embedded product chrome inside.
+**`product-mockup-card`** — 展示实际 ClickHouse 产品界面的卡片（查询编辑器、仪表盘、监控面板）。形状与 `{component.feature-card-dark}` 相同，但内部嵌入产品界面元素。
 
-**`pricing-tier-card`** ——标准等级卡。背景 `{colors.surface-card}`,四舍五入 `{rounded.lg}`, 编译 `{spacing.xl}` (32px).
+**`pricing-tier-card`** — 标准层级卡片。背景 `{colors.surface-card}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`（32px）。
 
-**`pricing-tier-card-featured`** - 显示的级翻转到 `{colors.primary}` 黄色的表面是特别的信号
+**`pricing-tier-card-featured`** — 特色层级切换为 `{colors.primary}`（黄色）。黄色背景就是特色信号。
 
-**`stat-callout`** — Inline yellow stat numbers ("779+", "2.8k+", "47k+"). Transparent background, text `{colors.primary}`, type `{typography.stat-display}`. Used as a flat layout block, not a card with surface.
+**`stat-callout`** — 用于 inline 黄色统计数据（“779+”，“2.8k+”，“47k+”）。透明背景，文字 `{colors.primary}`，字体类型 `{typography.stat-display}`。作为扁平布局块使用，不是带有背景色的卡片。
 
-**`events-card`** 使用在/公司/活动上。带有事件标题的暗卡,日期在 `{typography.caption-uppercase}`位置,以及一个CTA,四舍五入 `{rounded.lg}`, 编译 `{spacing.lg}`.
+**`events-card`** — 用于 /company/events 页面。深色卡片包含活动标题、日期 `{typography.caption-uppercase}`、地点，以及“注册”主操作按钮。圆角 `{rounded.lg}`，内边距 `{spacing.lg}`。
 
-**`customer-logo-strip`** — Horizontal monochrome customer-logo strip. Background `{colors.canvas}`, logos in `{colors.muted}`, vertical padding `{spacing.xl}` (32px).
+**`customer-logo-strip`** — 水平单色客户Logo条带。背景 `{colors.canvas}`，Logo使用 `{colors.muted}`，垂直间距 `{spacing.xl}`（32px）。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** — Dark text input. Background `{colors.surface-card}`, text `{colors.on-dark}`, rounded `{rounded.md}` (8px), padding 10px × 14px, height 40px.
+**`text-input`** — 深色文本输入框。背景 `{colors.surface-card}`，文本 `{colors.on-dark}`，圆角 `{rounded.md}`（8px），内边距 10px × 14px，高度 40px。
 
-**`text-input-focused`** ——边界变厚至 `{colors.primary}` (黄)为强调.
+**`text-input-focused`** — 边框加粗至 `{colors.primary}`（黄色），用于强调。
 
-### 标记/ 徽章
+### 标签 / 标记
 
-**`badge-pill`** — Small dark pill label. Background `{colors.surface-card}`, text `{colors.on-dark}`, type `{typography.caption}`, rounded `{rounded.pill}`.
+**`badge-pill`** — 小型深色胶囊标签。背景 `{colors.surface-card}`，文本 `{colors.on-dark}`，字体类型 `{typography.caption}`，圆角 `{rounded.pill}`。
 
-**`badge-yellow`** ——黄丸用于"NEW","GET Started"强调. `{colors.primary}`文本中,请输入 `{colors.on-primary}`类型 `{typography.caption-uppercase}`,四舍五入 `{rounded.pill}`.
+**`badge-yellow`** — 黄色胶囊用于“NEW”、“GET STARTED”强调。背景 `{colors.primary}`，文本 `{colors.on-primary}`，字体类型 `{typography.caption-uppercase}`，圆角 `{rounded.pill}`。
 
-### 标签/过滤器
+### 选项卡 / 过滤器
 
-**`category-tab`** + **`category-tab-active`** — Dark tab navigation. Inactive: transparent + muted text. Active: surface-card background + on-dark text. Padding 8px × 14px, rounded `{rounded.md}`.
+**`category-tab`** + **`category-tab-active`** — 深色标签导航。非激活状态：透明 + 淡化文本。激活状态：卡片背景色 + 深色文本。内边距 8px × 14px，圆角 `{rounded.md}`。
 
-### 中导/页脚
+### CTA / 页脚
 
-**`cta-band-yellow`** — A pre-footer "Deploy your way" CTA band. Full yellow fill, black type, rounded `{rounded.lg}`, padding 64px. Carries an h2 in `{typography.display-md}` and a CTA — usually a black-button on the yellow surface.
+**`cta-band-yellow`** — 位于页脚之前的“按需部署”CTA条带。全黄色填充，黑色文本，圆角 `{rounded.lg}`，内边距 64px。包含一个 `{typography.display-md}` 标题和一个CTA——通常为黄色背景上的黑色按钮。
 
-**`footer`** – 关闭每页的黑色页脚。背景 `{colors.canvas}`文本中,请输入 `{colors.muted}`. 4- 覆盖产品/ 使用案例/ 资源/ 公司的桌面链接列表。 垂直粘贴 64px。该词 ClickHouse 单词标记坐落在顶端 `{colors.on-dark}`.
+**`footer`** — 黑色页脚，贯穿所有页面。背景 `{colors.canvas}`，文本 `{colors.muted}`。桌面端显示 4 列链接列表，涵盖产品 / 使用场景 / 资源 / 公司。垂直间距 64px。ClickHouse品牌标识位于顶部，使用 `{colors.on-dark}` 字体。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到数据库产品时，保持“黑底酸黄技术排版”的视觉层次。用于生活方式杂志前，先复核信息密度与主操作的可见性。
 
+### 做
+- 每页均锚定在黑色画布上。黄色与黑色的搭配是品牌张力。
+- 预留 `{colors.primary}`（黄色）用于主操作按钮、数据强调数字以及全屏填充的黄色 CTA 区域。元素层级上的黄色稀缺性与带层级上的广泛使用，使其具有强大表现力。
+- 所有展示标题均使用 Inter 字体，字重 700，字间距 -1 到 -2.5px。
+- 在 `{component.code-window-card}` 中展示真实的 SQL 代码块——ClickHouse 是数据库，展示查询语句，不要绘制营销性质的查询示意图。
+- 使用 `{component.stat-callout}` 数字来建立可信度（社区规模、贡献者数量、性能基准）。黄色数据数字是标志性设计。
+- 每个模块均以 `{spacing.section}`（96px）的垂直节奏为基准对齐。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 黑页面底色上每页都锁定,黄+黑对接是品牌辨识度.
-- Reserve `{colors.primary}` (yellow) for primary CTAs, stat-callout numbers, and full-bleed yellow CTA bands. The yellow's scarcity at the element level + abundance at the band level is what makes it powerful.
-- 使用 Inter 字重 700 用于每个显示标题, 以及 -1 改为: -2.5px letter-spacing.
-- Show actual SQL code blocks inside `{component.code-window-card}` — ClickHouse is a database; show the query, don't paint marketing illustrations of queries.
-- 使用 `{component.stat-callout}` 数字以建立可信度(社区大小、贡献者、性能基准)。黄色统计数字是签名。
-- 锁定每个带 `{spacing.section}` (96px) 垂直节奏.
-
-### 应避免的做法
-- Don't introduce a second brand color. ClickHouse is monochromatic + yellow.
-- 胆子不要超重 700 或使用字重 500 等级取决于大小,而不是字重等级。
-- 不得使用黄色作为体文字或者在故意黄牌之外用大表面填充.
-- 少用小徽章外的圆形按钮/丸,标准按钮圆角是: 8px (md) (中文(简体) ).
-- 连续两段别重复相同的表面模式. 黑帆 – 暗色特征卡 → 黄色CTA卡 → 黑色页面底色 → 黑色 code-window 纸牌。
-- Don't replace SQL code mockups with abstract illustrations. The code IS the marketing voltage.
-- Don't add hover state styling beyond what the system already encodes.
+### 不做
+- 不引入第二个品牌色。ClickHouse 为单色系 + 黄色。
+- 不在标题中使用粗体字重超过 700，或在标题中使用字重 500。层级关系取决于尺寸，而非字重渐变。
+- 不在正文或大面积背景填充中使用黄色，除非是刻意设计的黄色卡片。
+- 不在小徽标外使用圆角按钮 / 胶囊形按钮。标准按钮的圆角为 8px（md）。
+- 不在连续两个带中重复相同的背景模式。黑色画布 → 深色功能卡片 → 黄色 CTA 卡片 → 黑色画布 → 代码窗口卡片。
+- 不要用抽象插图替换 SQL 代码示意图。代码本身就是营销的驱动力。
+- 不在系统已编码的范围内添加悬停状态样式。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 768px | Hamburger nav; hero h1 72→36px; code-window-card stacks below; feature grids 1-up; pricing 1-up |
-| Tablet | 768–1024px | Top nav tightens; feature cards 2-up; pricing 2-up |
-| Desktop | 1024–1440px | Full top-nav; 3-up feature cards; 3-4 up pricing tiers |
-| Wide | > 1440px | Same as desktop with more breathing room; max content 1280px |
+| 移动端 | < 768px | 汉堡菜单；首屏 h1 72→36px；代码窗口卡片在下方堆叠；特性网格 1列以上；定价 1列以上 |
+| 平板端 | 768–1024px | 顶部导航更紧凑；特性卡片 2及以上显示；定价 2及以上显示 |
+| 台式机 | 1024–1440px | 全部顶部导航；3列以上特性卡片；3–4列以上定价层级 |
+| 宽屏 | > 1440px | 与台式机相同，但留有更多空间；最大内容 1280px |
 
-### 触控区域
-- `{component.button-primary}` at minimum 40 × 40px.
-- `{component.button-icon-circular}` at exactly 36 × 36 — slightly under WCAG 44, visually centered.
-- `{component.text-input}` 高度为 40px.
+### 触摸目标
+- `{component.button-primary}` 在最小 40 × 40px 时生效。
+- `{component.button-icon-circular}` 严格为 36 × 36 —— 略低于 WCAG 44，视觉居中。
+- `{component.text-input}` 的高度为 40px。
 
-### 窄屏布局调整
-- 顶级导航崩溃到汉堡 < 768px.
-- 首屏们 7-5 网格 → 移动上的单列.
-- 特色卡网格减少列而非缩放.
-- Code-window 保留牌 font-size; 移动卡片内横向滚动.
-- 定价等级卡崩溃 4 → 2 → 1; 突出的黄色保持鲜明。
+### 压缩策略
+- 顶部导航在 < 768px 时折叠为汉堡菜单。
+- 首屏 7-5 网格在移动端变为单列。
+- 特性卡片网格减少列数，而非缩放。
+- 代码窗口卡片保持字体大小；移动端卡片内支持水平滚动。
+- 定价层级卡片收缩 4 → 2 → 1；特色层级黄色保持独立。
 
-### 图片适配
-- 暗模拟器内的代码块 fixed font-size; 水平滚动在移动上而不是包扎.
-- 单色条中的客户标识保留了本地宽度;移动时的行包.
+### 图片行为
+- 深色原型中的代码块保持固定字体大小；在移动端通过横向滚动而非换行实现。
+- 客户Logo单色条保持原生宽度；移动端行自动换行。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次关注一个组件。请参考其 YAML 密钥( Q)`{component.code-window-card}`, `{component.pricing-tier-card-featured}`).
-2. 现有组成部分的备选案文(第2款)`-active`, `-disabled`, `-focused`)作为单独的条目进行直播.
-3. 使用 `{token.refs}` 到处都是,从不内含六分法。
-4. 文档永远不要徘徊。 默认和主动状态/ 已显示状态 。
-5. 显示标题保留 Inter 700 负数 letter-spacing。身体停留状态 Inter 400.
-6. 黄+黑配对是品牌合同,不要用次声调软化.
-7. When in doubt about emphasis: bigger Inter 700 before adding color.
+1. 一次只聚焦一个组件。参考其 YAML 键名（`{component.code-window-card}`, `{component.pricing-tier-card-featured}`）。
+2. 原有组件的变体（`-active`、`-disabled`、`-focused`）作为独立条目存在。
+3. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+4. 只记录默认和激活或按下状态，省略悬停状态。
+5. 标题展示保持 Inter 700 字体，负字距。正文保持 Inter 400。
+6. 黄色与黑色的搭配是品牌规范。不要用次要强调色软化这一搭配。
+7. 对强调存疑时：先增大 Inter 700 字体大小，再添加颜色。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- The exact yellow hex (#faff69) was sampled from the screenshot; ClickHouse may publish an official brand color slightly differently.
-- Inter weight axis values beyond 400 / 500 / 600 / 700 are not formalized — only the static weights observed are documented.
-- 动画和过渡时间(代码打字机效果,STAT计数动画)不在范围.
-- 表格验证状态超出 `{component.text-input-focused}` 不被提取。
-- 实际 ClickHouse 云产品表面(query capter,监控仪表板,表格浏览器)与营销网站共享一些符号,但添加了许多超出范围的产品专用组件.
-- 顾客标志条的准确不透明 / 处理方式不同——哑灰色是大致的.
+- 精确的黄色十六进制色（#faff69）来自截图采样；ClickHouse 可能会发布略有不同的官方品牌色。
+- 超过 400 / 500 / 600 / 700 的 Inter 字重轴值未被正式化——仅记录了观察到的静态字重。
+- 动画与过渡时长（代码打字效果、统计数值动画）不在范围内。
+- 超出 `{component.text-input-focused}` 的表单验证状态未被提取。
+- ClickHouse Cloud 产品实际界面（查询控制台、监控仪表盘、表浏览器）与营销网站共享部分设计令牌，但增加了许多产品专属组件，这些组件超出范围。
+- 客户Logo条的精确透明度/处理方式存在差异——灰调是近似值。
 
 ## 设计词元原值
 

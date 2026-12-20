@@ -1,29 +1,25 @@
 # OpenCode · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　暖纸底配合等宽字体和极细分隔线，让命令与代码差异保持连续的阅读节奏。
 
+OpenCode 的营销网站完全使用 Berkeley Mono 字体呈现 —— 从 38px 首屏标题到 14px 底部细小说明文字，页面上的每一个字都采用相同的等宽字体。视觉风格源于这一单一的排版决策：页面呈现出类似 manpage 或静态站点 README 的效果，使用方括号内的 `[+]` / `[-]` / `[x]` ASCII 标记替代图标或项目符号，导航栏顶部以块状像素 ASCII 艺术形式呈现品牌标志。页面中没有任何无衬线字体，没有显示字体，没有斜体，没有装饰性元素 —— 整个系统仅使用一种字体和一种字重，几乎可以被视作一个 1990s `whatis` 页面在现代分辨率下的呈现。
 
+色彩风格简洁：温暖的米色画布（`{colors.canvas}` — `#fdfcfc` 带轻微粉调），近黑色墨色（`{colors.ink}` — `#201d1d`），以及一个 4 级中性灰阶梯用于正文、元数据和禁用文本。卡片并不存在为抬升的表面——各部分只是细线边框的文本块（`{colors.hairline}` 1px），直接置于画布上，其间有 `{spacing.section}`（96px）的空气感。整个系统中唯一的“视觉”瞬间，是一个全屏填充的深色首屏卡片（`{colors.surface-dark}` — 真正的近黑色），模拟了 OpenCode TUI 本身：一个终端框架，带有 `tab` / `ctrl-p` 的快捷键提示，一条“构建”命令行，以及以像素块 ASCII 形式呈现的 OpenCode 标识。
 
-**中文初译与保留英文 · 待复核**
+语义色板对于一个品牌营销页面而言是不寻常的：它完整呈现了苹果人机交互指南中的强调色渐变——`{colors.accent}`（苹果蓝 `#007aff`）、`{colors.danger}`（`#ff3b30`）、`{colors.warning}`（`#ff9f0a`）、`{colors.success}`（`#30d158`），并包含其悬停/激活状态的加深版本——尽管营销界面本身仅在深色首屏 TUI 模拟中将这些颜色作为语法高亮占位符使用。更宽的色板属于产品内部的 TUI；营销页面整体保持单色。
 
-OpenCode's marketing site is rendered entirely in Berkeley Mono — every word on the page, from the 38px hero headline down to the 14px footer fine print, sits in the same monospaced face. The visual identity comes from that single typographic decision: the page reads like a manpage or a static-site README, complete with bracketed `[+]` / `[-]` / `[x]` ASCII markers used in place of icons or bullets, and a wordmark rendered as block-pixel ASCII art at the top of the nav. There is no sans-serif anywhere, no display face, no italics, no decorative ornament — the system is one font and one weight away from being a 1990s `whatis` page rendered at modern resolutions.
-
-The chrome is austere: warm cream canvas (`{colors.canvas}` — `#fdfcfc` with a faint blush), nearly-black ink (`{colors.ink}` — `#201d1d`), and a 4-tier neutral gray ladder for body, metadata, and disabled text. Cards don't exist as raised surfaces — sections are just hairline-bordered text blocks (`{colors.hairline}` 1px) sitting directly on the canvas with `{spacing.section}` (96px) air between them. The single "visual" moment in the entire system is a full-bleed dark hero card (`{colors.surface-dark}` — true near-black) that mocks up the OpenCode TUI itself: a terminal frame with `tab` / `ctrl-p` keybinding hints, a "Build" command line, and the OpenCode wordmark rendered as a pixel-block ASCII title.
-
-语义调色板对品牌营销网站来说很不寻常:它载着满载的 Apple 人际界面准则强调色坡道 - `{colors.accent}` (Apple 蓝色 `#007aff`), `{colors.danger}` (`#ff3b30`), `{colors.warning}` (`#ff9f0a`), `{colors.success}` (`#30d158`)加上他们的悬浮/活跃的加深——尽管营销本身只在黑暗首屏TUI模拟中使用这些颜色作为语法高光立体. 更大的调色板属于产品TUI;营销页面大多停留在单色.
-
-**关键特征 :**
-- 100% Berkeley Mono 横跨每个文本角色的打印——否 sans-serif 界面框架中任何地方的回落
-- 暖奶油 热奶油 `{colors.canvas}` (#fdfcfc)作为唯一的身体背景——没有跨科的表面交替.
-- 单色暗面( O)`{colors.surface-dark}` — #201d1d) 专供首屏TUI模拟
-- 4px radius (`{rounded.sm}`) on every interactive element; sections themselves are sharp rectangles bordered in 1px hairline
-- ASCII 括号标记( 中标)`[+]`, `[-]`, `[x]`)作为图案列表和FAQ行中的弹格格言.
-- Block-pixel ASCII 首发导航和首屏TUI内部的文字标记——品牌身份是自己的ASCII艺术
-- 96px `{spacing.section}` rhythm between every section, with no decorative dividers; only thin 1px `{colors.hairline}` rules separate content blocks
+**关键特性：**
+- 全部文本角色采用 100% Berkeley Mono 字体——在任何 chrome 中均不使用无衬线字体 fallback
+- 暖奶油 `{colors.canvas}` (#fdfcfc) 作为唯一正文背景——各部分之间不切换底色
+- 单一深色底面 (`{colors.surface-dark}` — #201d1d) 专用于首屏 TUI 模板
+- 所有交互元素采用 4px 圆角 (`{rounded.sm}`)；各板块本身为锐角矩形，边框使用 1px 裁剪线
+- 使用 ASCII 方括号标记 (`[+]`, `[-]`, `[x]`) 作为功能列表和常见问题板块中的项目符号
+- 在主导航栏和首屏 TUI 内部使用块像素 ASCII 品牌标志——品牌身份即其自身的 ASCII 艺术
+- 每个板块之间保持 96px `{spacing.section}` 的节奏，无装饰性分隔线；仅用细的 1px `{colors.hairline}` 线分隔内容区块
 
 ## 配色
 
@@ -60,45 +56,43 @@ The chrome is austere: warm cream canvas (`{colors.canvas}` — `#fdfcfc` with a
 | `danger-active` | `#a50011` | `专用色，参照下文` |
 | `success` | `#30d158` | `成功` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** `/`（首页），`/zen`，`/enterprise`。Chrome 色彩方案在三个页面中完全一致
 
-> **Source pages:** `/` (home), `/zen`, `/enterprise`. The chrome palette is identical across all three.
+### 品牌与强调色
+- **墨色** (`{colors.primary}` / `{colors.ink}` — `#201d1d`)：品牌的唯一“颜色”。标题、正文、主操作按钮填充、导航链接以及所有实心图标均使用此色。将近黑色视为品牌色，而非纯黑，以确保文字在暖奶油背景上可读
+- **深墨色** (`{colors.ink-deep}` — `#0f0000`)：主操作按钮的按下态。带有与背景暖调相匹配的微弱红色底色
+- **奶油色** (`{colors.canvas}` — `#fdfcfc`): 品牌的标志性暖白色。用于每页正文、每个卡片底色、主色文字，以及在深色背景上的 ASCII 标记填充。
 
-### 品牌色与强调色
-- **墨水( 墨水 )** (`{colors.primary}` / `{colors.ink}` — `#201d1d`:品牌只有"彩色",头条,体文字,主CTA填充,导航链接,以及每个固态图标. 将近黑作为品牌颜色,而不是纯黑色,以保持类型可读性在暖奶油页面底色上.
-- **墨水深处** (`{colors.ink-deep}` — `#0f0000`:按住主CTA的状态,搭载一个与页面底色的暖铸相匹配的微弱红色底色.
-- **奶油** (`{colors.canvas}` — `#fdfcfc`:品牌的标志性温暖白色. 用于每个页面体,每个卡片表面, on-primary 文本颜色,然后在黑暗时填充 ASCII 字标记。
+### 界面底色
+- **画布奶油色** (`{colors.canvas}` — `#fdfcfc`): 每页正文、每个卡片。
+- **柔和底色** (`{colors.surface-soft}` — `#f8f7f7`): 文本输入框默认背景、证言行填充、交替行色调。
+- **底色卡片** (`{colors.surface-card}` — `#f1eeee`): 安装代码片段的胶囊形按钮、禁用按钮填充、略微抬升的区域行。
+- **深底色** (`{colors.surface-dark}` — `#201d1d`): 首屏 TUI 模拟背景和首页深色 CTA 胶囊按钮。与 `{colors.ink}` 相同——品牌同时使用一种近黑色作为文本和深色底面。
+- **深底色抬升** (`{colors.surface-dark-elevated}` — `#302c2c`): 首屏 TUI 模拟背景中的提示行，比深底色本身略浅一个等级。
+- **细线** (`{colors.hairline}` — `rgba(15,0,0,0.12)`): 1px 区域的分隔线。半透明的暖色调与奶油画布的底色基调一致。
+- **强细线** (`{colors.hairline-strong}` — `#646262`): 选项卡条底部边框和更明显的内联分隔线。
 
-### 界面表面
-- **油菜酱** (`{colors.canvas}` — `#fdfcfc`:每页体,每张牌.
-- **软表面** (`{colors.surface-soft}` — `#f8f7f7`): text-input 默认背景, 验证行填充, 交替行锡。
-- **表面卡片** (`{colors.surface-card}` — `#f1eeee`): install-snippet 丸,停用扣填,略贴节行.
-- **表面暗色( T)** (`{colors.surface-dark}` — `#201d1d`:首屏TUI模拟背景和主页上暗的CTA丸. `{colors.ink}` ——品牌既使用文字,也使用暗面,使用一个近黑.
-- **表面暗线** (`{colors.surface-dark-elevated}` — `#302c2c`:首屏TUI模拟中迅速排出,比暗表面本身轻一个不轻的音符.
-- **Hairline** (`{colors.hairline}` — `rgba(15,0,0,0.12)`): 1px section divider. The translucent warm tint matches the cream canvas's undertone.
-- **发条坚固** (`{colors.hairline-strong}` — `#646262`: Tab 条的底部规则和更强的内线分割符.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#201d1d`:头条,正文文本,主导航链接,轻表面的按钮文本.
-- **木炭矿** (`{colors.charcoal}` — `#302c2c`: 纯墨太重的地方,潜柔软的体型.
-- **体质** (`{colors.body}` — `#424245`:默认段落文本和FAQ答案.
-- **静音** (`{colors.mute}` — `#646262`:标签标签(默认状态),元数据,页脚链接文本,列表中的二级说明.
-- **石头** (`{colors.stone}` — `#6e6e73`:最不强调的效用文本,面包屑分离器.
-- **灰尘** (`{colors.ash}` — `#9a9898`: 暗的TUI模拟中已禁用文本和二次注释,同样是TUI模拟二次颜色.
+### 文字
+- **墨色** (`{colors.ink}` — `#201d1d`): 标题、正文、主导航链接、浅色背景上的按钮文字。
+- **炭黑** (`{colors.charcoal}` — `#302c2c`): 在纯墨色过于沉重时，采用稍柔和的版本用于正文。
+- **正文** (`{colors.body}` — `#424245`): 默认段落文字和常见问题解答内容。
+- **静音** (`{colors.mute}` — `#646262`): 选项标签（默认状态）、元数据、页脚链接文字、列表中次级注释。
+- **石色** (`{colors.stone}` — `#6e6e73`): 最低强调级别的辅助文字、面包屑分隔符。
+- **灰烬** (`{colors.ash}` — `#9a9898`): 禁用状态文字和深色 TUI 模拟中的次级注释，也用于 TUI 模拟的次级颜色。
 
 ### 语义色
-The full Apple Human Interface Guidelines semantic ramp ships with the system. On marketing pages these colors appear primarily inside the hero TUI mockup as syntax-highlight stand-ins; in the in-product TUI they carry their conventional meaning.
+全套苹果人机交互指南语义色阶随系统一同提供。在营销页面中，这些颜色主要出现在首屏 TUI 模拟中作为语法高亮占位；在产品内 TUI 中则承载其传统含义。
 
-- **计费** (`{colors.accent}` — `#007aff`:主信息信号,产品内链接颜色,TUI命令亮点.
-- **Accent Hover** (`{colors.accent-hover}` — `#0056b3`): pressed informational link.
-- **活动** (`{colors.accent-active}` — `#004085`: 信息状态深陷压力.
-- **危险** (`{colors.danger}` — `#ff3b30`:破坏性确认,错误状态.
-- **危险** (`{colors.danger-hover}` — `#d70015`:按压破坏力.
-- **危险活动** (`{colors.danger-active}` — `#a50011`: 深压破坏力.
-- **警告** (`{colors.warning}` — `#ff9f0a`:小心点名.
-- **警告缓冲** (`{colors.warning-hover}` — `#cc7f08`: 被加压的谨慎。
-- **警告活动** (`{colors.warning-active}` — `#995f06`: 深为压抑的谨慎.
-- **成功** (`{colors.success}` — `#30d158`:正确认,TUI成功指标.
+- **强调色** (`{colors.accent}` — `#007aff`): 主要信息提示、产品内链接颜色、TUI 命令高亮。
+- **强调色悬停** (`{colors.accent-hover}` — `#0056b3`): 被点击的信息链接状态。
+- **强调色激活** (`{colors.accent-active}` — `#004085`): 深度按下信息状态。
+- **危险** (`{colors.danger}` — `#ff3b30`): 破坏性确认、错误状态。
+- **危险悬停** (`{colors.danger-hover}` — `#d70015`): 被点击的破坏性状态。
+- **危险激活** (`{colors.danger-active}` — `#a50011`): 深度按下破坏性状态。
+- **警告** (`{colors.warning}` — `#ff9f0a`): 警告提示。
+- **警告悬停** (`{colors.warning-hover}` — `#cc7f08`): 被点击的警告状态。
+- **警告激活** (`{colors.warning-active}` — `#995f06`): 深度按压的警示状态。
+- **成功** (`{colors.success}` — `#30d158`): 正向确认，UI 内的成功指示。
 
 ## 字体排版
 
@@ -115,36 +109,34 @@ The full Apple Human Interface Guidelines semantic ramp ships with the system. O
 | `button-md` | `Berkeley Mono` | `16px` | `500` | `2` | `0` |
 | `caption-md` | `Berkeley Mono` | `14px` | `400` | `2` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**Berkeley Mono** is the proprietary monospaced face used across every text role in the system. It carries weights 400 (regular), 500 (medium), and 700 (bold) and falls back through a long monospace stack — IBM Plex Mono → ui-monospace → SFMono-Regular → Menlo → Monaco → Consolas → Liberation Mono → Courier New.
+**Berkeley Mono** 是系统中所有文本角色使用的专有等宽字体。它包含字重 400（常规）、500（中等）和 700（粗体），并依次回退至一个长链等宽字体栈 — IBM Plex Mono → ui-monospace → SFMono-Regular → Menlo → Monaco → Consolas → Liberation Mono → Courier New。
 
-单调决定是品牌。没有显示面孔,没有身体的色素,没有斜体的替代,也没有回落到任何一处的成比例字体上——甚至合法的版权行使用 Berkeley Mono 时 间 14px。这是营销工具类任何网站最积极的印刷限制: OpenCode'身份是"营销页面是男性页面".
+单字体决策是品牌核心。系统中不存在显示字体、正文无衬线字体、斜体替代，也无任何位置回退至比例字体 — 即使是法律版权行也使用 Berkeley Mono 字体 14px。这是营销工具类网站中最严格的排版克制：OpenCode 的身份是“营销页面即 man page”。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 38px | 700 | 1.5 | 0 | Hero headline ("The open source AI coding agent") |
-| `{typography.heading-md}` | 16px | 700 | 1.5 | 0 | Section label ("What is OpenCode?", "FAQ", "Built for privacy first") |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Body copy, paragraph text, list-row text, install-snippet code |
-| `{typography.body-strong}` | 16px | 500 | 1.5 | 0 | Inline emphasis, primary nav link, tab-label active |
-| `{typography.body-tight}` | 16px | 500 | 1 | 0 | Compact label rendered without breathing room |
-| `{typography.link-md}` | 16px | 400 | 1.5 | 0 | Inline anchor link in body prose |
-| `{typography.button-md}` | 16px | 500 | 2 | 0 | Every button label across the system |
-| `{typography.caption-md}` | 14px | 400 | 2 | 0 | Footer link text, badge label, copyright row, chart caption |
+| `{typography.display-xl}` | 38px | 700 | 1.5 | 0 | 首屏标题（“开源 AI 编码代理”） |
+| `{typography.heading-md}` | 16px | 700 | 1.5 | 0 | 区段标签（“什么是 OpenCode？”、“常见问题”、“以隐私为先”） |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 正文内容、段落文本、列表行文本、安装代码片段 |
+| `{typography.body-strong}` | 16px | 500 | 1.5 | 0 | 行内强调，主导航链接，标签页标签激活状态 |
+| `{typography.body-tight}` | 16px | 500 | 1 | 0 | 紧凑标签，无留白渲染 |
+| `{typography.link-md}` | 16px | 400 | 1.5 | 0 | 正文中行内锚点链接 |
+| `{typography.button-md}` | 16px | 500 | 2 | 0 | 系统中所有按钮的标签文本 |
+| `{typography.caption-md}` | 14px | 400 | 2 | 0 | 页脚链接文本，徽章标签，版权行，图表标题 |
 
-### 原则
-The hierarchy is built almost entirely from size and weight contrast on a single face. The display headline (38px / 700) and the heading-md label (16px / 700) share a weight; the difference is just size. Body and link share size, weight, and line-height — only context distinguishes them. Buttons get a deliberately tall line-height (2.0) so labels feel calmly spaced inside the 4px-radius rectangle.
+### 排版原则
+层级几乎完全由单个字型的大小和字重对比构建。显示标题（38px / 700）和标题-md 标签（16px / 700）共享字重，区别仅在于大小。正文和链接在大小、字重和行高上保持一致，仅靠上下文区分。按钮采用刻意加高的行高（2.0），使标签在 4px-圆角的矩形内显得从容分布。
 
-### 替代字体
-Berkeley Mono 是一个付费的商业字体。 开源替代物, 大致相当于其度量值 。 ~3% 体积:
-- **JetBrains Mono** 中风对比和x-高;重量对齐 400 / 500 / 700.
-- **IBM 普莱克斯·莫诺** ——文献字体堆栈中的官方二次倒置;略多打开的计数器但匹配 line-height 行为
-- **Geist Mono** ——具有类似几何构造的现代替代.
+### 关于字体替代方案
+Berkeley Mono 是一款付费商业字体。开源替代字体在正文尺寸下其度量值与 Berkeley Mono 相近，误差控制在 ~3% 内：
+- **JetBrains Mono** — 字形对比和 x 高度最接近；建议在字重 400 / 500 / 700 下配对使用。
+- **IBM Plex Mono** — 在文档字体堆栈中作为官方备用字体；计数器稍显开阔，但行高行为匹配。
+- **Geist Mono** — 现代替代字体，具有相似的几何结构。
 
-When substituting, line-height behavior is preserved by keeping `lineHeight: 1.5` for body and `lineHeight: 2` for buttons — adjusting weight is rarely needed.
+替换时，行高行为通过保持 `lineHeight: 1.5` 用于正文和 `lineHeight: 2` 用于按钮来维持 —— 调整字重通常不需要。
 
 ## 布局与间距
 
@@ -161,44 +153,38 @@ When substituting, line-height behavior is preserved by keeping `lineHeight: 1.5
 | `xxl` | `32px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 8px (加细 1/2/4px 用于弥补内在差距的可使用步骤)。
-- **托肯斯(前题):** `{spacing.xxs}` (1px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (96px).
-- **通用节奏 :** 设定中的每个页面 `{spacing.section}` (96px)作为主要内容块之间的垂直差距。这是系统最大的间隔标志,也是整个家庭的主要布局提示, `/zen`,以及 `/enterprise` 页面。
-- **内部科 padding:** content rows inside a section sit at `{spacing.lg}` (16px)垂直,没有水平的垫片——文本在部分的左边缘开始冲洗.
+- **基础单位：** 8px（支持更细的 1/2/4px 步长，用于紧凑的行内间距）。
+- **令牌（前言部分）：** `{spacing.xxs}` (1px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (96px)。
+- **通用节段节奏：** 集合中的每一页都使用 `{spacing.section}` (96px) 作为主要内容区块之间的垂直间距。这是系统中最大的间距令牌，也是首页、`/zen` 和 `/enterprise` 页面中的主导布局提示。
+- **节段内部内边距：** 节段内的内容行在垂直方向上为 `{spacing.lg}` (16px)，无水平内边距 —— 文字从节段左侧边缘对齐开始。
 
 ### 网格与容器
-- **Max width:** ~960px content column for body sections; the dark hero TUI mockup is full-bleed within an outer ~1100px content frame.
-- **Two-column split:** `/enterprise` pairs a left text block (~360px wide) with a right-aligned form column (~480px wide). The home page is single-column reading.
-- **Footer:** 5-up horizontal link row (GitHub / Docs / Changelog / Discord / X) at desktop, collapsing to 2-up at tablet and 1-up at mobile.
+- **最大宽度：** 正文节段约为 ~960px 的内容列；深色首屏 TUI 模板在外部 ~1100px 内容框架内实现全屏填充。
+- **双列布局：** `/enterprise` 将左侧文本块（宽 ~360px）与右侧对齐的表单列（宽 ~480px）配对。首页为单列阅读。
+- **页脚：** 在桌面端显示 5 行水平链接（GitHub / Docs / Changelog / Discord / X），在平板端收缩为 2 行，在移动端收缩为 1 行。
 
-### 留白规则
-白空间是结构的,宽大的,部分坐着 96px 彼此之间没有装饰上的分界线, `{colors.hairline}` 1px 规则是分离的唯一信号。在一节中,内容是左倾对柱边缘,没有内部缩进;子弹使用ASCII括号前缀(`[+]` / `[-]`) 而不是缩进式布局,结果是一个页面,它感觉像一个打印代码列表,而不是一个风格化的营销布局.
+### 空白空间设计哲学
+空白空间具有结构性且充足。各部分之间间距为 96px，无装饰性分隔线——唯一的分隔信号是 `{colors.hairline}` 1px 规则。在单个部分内部，内容左对齐至列边缘，无内部缩进；项目符号使用 ASCII 方括号前缀（`[+]` / `[-]`），而非基于缩进的布局。最终效果是页面看起来像打印的代码列表，而非风格化的营销布局。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — Flat | No border, no shadow | Default for body sections, list rows, hero text block, footer |
-| 1 — Hairline rule | 1px solid `{colors.hairline}` (translucent warm tint) | Section dividers, between major content blocks |
-| 2 — Hairline strong | 1px solid `{colors.hairline-strong}` | Tab strip bottom rule, in-list emphasized divider |
-| 3 — Inverted dark | `{colors.surface-dark}` fill | Hero TUI mockup, dark CTA pill — the system's only "elevated" surface uses color, not shadow |
+| 0 — 平面 | 无边框，无阴影 | 用于正文部分、列表行、首屏文本块、页脚的默认样式 |
+| 1 — 细线规则 | 1px 实线 `{colors.hairline}`（半透明暖色调） | 用于主要内容块之间的分隔线 |
+| 2 — 细线加粗 | 1px 实线 `{colors.hairline-strong}` | 选项卡条底部规则，列表中强调的分隔线 |
+| 3 — 深色反转 | `{colors.surface-dark}` 填充 | 首屏 TUI 模拟图、深色 CTA 胶囊按钮——系统中唯一的“提升层级”表面使用颜色而非阴影 |
 
-系统没有投影,没有升起,没有浮起。元素将“上”另一个方法,就是首屏模拟中使用的暗表面。
+系统中没有阴影效果。没有任何元素升起或漂浮。唯一能让一个元素被视为“在另一个元素之上”的，是首屏视觉 Mockup 中使用的深色背景表面。
 
 ### 装饰性深度
-深度来自打字密度和单个深色的TUI模型,而不是来自CSS效果:
-- **ASCII 块像素文字标记** - 电话 OpenCode 品牌名称已实现 5- 单间字符细胞的排块,用于主导航,并作为首屏TUI模型的中枢构件.
-- **泰瑞首屏模拟** ——满血 `{colors.surface-dark}` 含有 faux 终端接口的矩形: ASCII 字标记, a `tui-prompt-row` 显示构建命令行,以及 `tab switch agent` / `ctrl-p commands` 键形绑定提示 `{colors.ash}` 位于底部边缘.
-- **图表牌** ——主页"开源AI编码代理"STA块内三张薄线ASCII图表,其中抽象的点/sparse-line地块在 `{colors.body}` 夹在奶油布上, 夹在下面 `{typography.caption-md}` (`Fig 1. 150K GitHub Stars`, `Fig 2. 850 Contributors`, `Fig 3. 6.5M Monthly Devs`).
+深度来源于字型密度和单一的深色 TUI 视觉 Mockup，而非 CSS 效果：
+- **ASCII 块像素字标** — OpenCode 品牌名称以 5 行的等宽字符单元格构成的块像素形式呈现，用于主导航栏以及首屏 TUI 视觉 Mockup 的核心位置。
+- **首屏 TUI 视觉 Mockup** — 全屏覆盖的 `{colors.surface-dark}` 矩形区域，包含一个伪终端界面：ASCII 字标、一条 `tui-prompt-row` 显示的 Build 命令行，以及底部边缘的 `tab switch agent` / `ctrl-p commands` 键位提示，以 `{colors.ash}` 显示。
+- **图表卡片** — 在首页“开源 AI 编码代理”统计数据块内，包含三个细线 ASCII 图表，抽象的点划稀疏线图以 `{colors.body}` 与奶油色画布形成对比。图例位于下方，以 `{typography.caption-md}`（`Fig 1. 150K GitHub Stars`，`Fig 2. 850 Contributors`，`Fig 3. 6.5M Monthly Devs`）显示。
 
 ## 形状与圆角
 
@@ -210,24 +196,22 @@ When substituting, line-height behavior is preserved by keeping `lineHeight: 1.5
 | `sm` | `4px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Sections, hero TUI mockup, primary nav, footer, list rows — every container that isn't a button |
-| `{rounded.sm}` | 4px | Every interactive element — primary CTA, secondary CTA, text inputs, install snippet, badges, prompt rows |
-| `{rounded.full}` | 9999px | Avatar circles in testimonials |
+| `{rounded.none}` | 0px | 区域、首屏 TUI 视觉 Mockup、主导航栏、页脚、列表行 — 所有非按钮的容器 |
+| `{rounded.sm}` | 4px | 所有交互元素 — 主操作按钮、次级操作按钮、文本输入框、安装代码片段、徽章、提示行 |
+| `{rounded.full}` | 9999px | 评测中的头像圆圈 |
 
-半径词汇为两个值: 4px 用于互动要素和 0px 测试行中的神通圆是系统中唯一一个全圆的元素。
+圆角的术语包含两个值：4px 用于交互元素，0px 用于其余部分。测试imonials 行中的头像圆圈是系统中唯一完全圆润的元素。
 
-### 图片形状
-There is no photography. Visual elements are limited to:
-- **ASCII block-pixel wordmark** in the nav and hero TUI mockup.
-- **内置 ASCII 图表** 内 stat-block 区域 —— 抽象的零星线和点状地块,没有特定的数据点。
-- **虚幻点** (~32px) 内证行上. `/zen` 平面彩色圆圈 `{rounded.full}`.
-- **In-product icons** (kbd, A+, ⊕, ↻, K, Z) rendered as small monospaced character glyphs, not bitmaps or SVG.
+### 摄影几何
+无摄影。视觉元素仅限于：
+- **ASCII 方块像素字标** 出现在导航栏和首屏 TUI 模板中。
+- **内联 ASCII 图表** 出现在统计数据区块内——抽象的稀疏线条和点划图，无具体数据点。
+- **头像圆点**（~32px）出现在 testimonials 行的 `/zen` 中——`{rounded.full}` 中的扁平彩色圆圈。
+- **产品内图标**（kbd, A+, ⊕, ↻, K, Z）以小尺寸等宽字符图元形式呈现，而非位图或 SVG。
 
 ## 组件与状态
 
@@ -257,189 +241,171 @@ There is no photography. Visual elements are limited to:
 | `link-inline` | `文字色 {colors.ink} · 排版 {typography.link-md}` |
 | `badge-section-label` | `背景色 transparent · 文字色 {colors.ink} · 排版 {typography.heading-md} · 圆角 {rounded.none}` |
 
-**中文初译与保留英文 · 待复核**
-
-> **No hover states documented** per system policy. Each spec covers Default and Active/Pressed only.
+> **根据系统政策，未记录悬停状态**。每个设计规范仅包含默认状态和激活/按下状态。
 
 ### 按钮
 
-**`button-primary`** ——普及性 OpenCode 反恐中心
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button-md}`, padding `4px 20px`, height ~36px, rounded `{rounded.sm}` (4px).
-- 用于"下载"(上载),"从禅开始","送"(企业联系表),"下载"(新闻字母页脚),"读道士_.
-- 国家住在这里 `button-primary-active` - 后台空降为 `{colors.ink-deep}`.
+**`button-primary`** — 全局通用的 OpenCode 主操作按钮
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `4px 20px`，高度 ~36px，圆角 `{rounded.sm}`（4px）。
+- 用于“下载”（顶部导航）、“开始使用 Zen”、“发送”（企业联系表单）、“订阅”（新闻通讯页脚）、“阅读文档 →”。
+- 按下状态存在于 `button-primary-active` — 背景变为 `{colors.ink-deep}`。
 
-**`button-secondary`** - 概述的备选案文
-- Background `{colors.canvas}`, text `{colors.ink}`, 1px solid `{colors.hairline-strong}` border, type `{typography.button-md}`, padding `4px 20px`, rounded `{rounded.sm}`.
-- 低重点的CTA——出现在两个动作对齐的主要填充物旁边。
+**`button-secondary`** — 轮廓式替代方案
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1px 实线 `{colors.hairline-strong}` 边框，字体 `{typography.button-md}`，内边距 `4px 20px`，圆角 `{rounded.sm}`。
+- 低优先级操作按钮——在两个操作并列时，出现在主填充按钮旁边。
 
-**`button-tab`** + **`button-tab-active`** 安装-塔布条
-- 默认 : transparent 文本, 文本 `{colors.mute}`类型 `{typography.button-md}`, 编译 `8px 16px`,四舍五入 `{rounded.none}`.
-- 活动: 相同的表面, 文本 `{colors.ink}`,带有 2px `{colors.ash}` 下划线显示选择。
-- Used in the install-method tab strip on the home page (`curl` / `npm` / `bun` / `brew` / `yay`).
+**`button-tab`** + **`button-tab-active`** — 安装标签页条
+- 默认：透明背景，文字 `{colors.mute}`，字体 `{typography.button-md}`，内边距 `8px 16px`，圆角 `{rounded.none}`。
+- 激活状态：相同底色，文字 `{colors.ink}`，带有 2px `{colors.ash}` 的底部下划线以指示选中状态。
+- 用于首页安装方式标签页（`curl` / `npm` / `bun` / `brew` / `yay`）。
 
 **`button-disabled`**
-- Background `{colors.surface-card}`, text `{colors.ash}`, rounded `{rounded.sm}`.
+- 背景 `{colors.surface-card}`，文字 `{colors.ash}`，圆角 `{rounded.sm}`。
 
-### 徽章和芯片
+### 标签与芯片
 
-**`badge-news`** ——新闻/公告条小暗芯片
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, type `{typography.caption-md}`, padding `2px 8px`, rounded `{rounded.sm}`.
-- 坐在内侧,身体副本作为"新闻"/"Beta"/"Live now"标签在首屏头条上方的主页上.
+**`badge-news`** — 新闻/公告条中的小型深色芯片
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`，字体 `{typography.caption-md}`，内边距 `2px 8px`，圆角 `{rounded.sm}`。
+- 与正文并列，作为首页首屏标题上方的“新闻”/“Beta”/“现在直播”标签出现。
 
-**`badge-section-label`** - 括号内的一节标题
-- Background transparent, text `{colors.ink}`, type `{typography.heading-md}`, rounded `{rounded.none}`.
-- 裸露的发光 `**Heading**` 上行为 a 1px `{colors.hairline}` 规则没有芯片背景——但文本的读法("[+]","[x]"), `What is OpenCode?`)使其作为标签组件发挥作用。
+**`badge-section-label`** — 括号包围的标题区域
+- 背景透明，文字 `{colors.ink}`，字体 `{typography.heading-md}`，圆角 `{rounded.none}`。
+- 渲染为一条裸露的 `**Heading**` 文本，位于一条 1px `{colors.hairline}` 的底边规则之上，无芯片背景——但文本的读法（"[+]"、"[x]"、`What is OpenCode?`）使其功能上表现为一个标签组件。
 
-### 输入框与表单
+### 输入与表单
 
 **`text-input`** + **`text-input-focused`**
-- Default: background `{colors.surface-soft}`, text `{colors.ink}`, 1px solid `{colors.hairline}`, type `{typography.body-md}`, padding `8px 12px`, height ~40px, rounded `{rounded.sm}`.
-- 焦点:背景翻转到 `{colors.canvas}`,边框变为 1px 固态 `{colors.ink}` (页面底色的平焦信号——无光环,无光环).
-- 用于每个联系人表格字段 `/enterprise` (全名、角色、公司、公司电子邮件、电话号码)和通讯电子邮件栏,在主页页页页脚上。
+- 默认：背景 `{colors.surface-soft}`，文字 `{colors.ink}`，1px 实线 `{colors.hairline}`，字体 `{typography.body-md}`，内边距 `8px 12px`，高度约 40px，圆角 `{rounded.sm}`。
+- 聚焦状态：背景变为 `{colors.canvas}`，边框变为 1px 实线 `{colors.ink}`（画布的平面聚焦信号 —— 无光晕，无发光）。
+- 用于 `/enterprise` 网站上所有联系表单字段（全名、角色、公司、公司邮箱、电话号码）以及首页页脚的订阅邮箱字段。
 
 **`textarea`**
-- Background `{colors.surface-soft}`, text `{colors.ink}`, 1px solid `{colors.hairline}`, type `{typography.body-md}`, padding `12px`, rounded `{rounded.sm}`.
-- "你试图解决什么问题?"多行文本区域 `/enterprise`.
+- 背景 `{colors.surface-soft}`，文字 `{colors.ink}`，1px 实心 `{colors.hairline}`，字体 `{typography.body-md}`，内边距 `12px`，圆角 `{rounded.sm}`。
+- “你试图解决什么问题？”多行文本框位于 `/enterprise`。
 
-**`install-snippet`** ——主页的签名安装代码块
-- Background `{colors.surface-card}` (`#f1eeee`), text `{colors.ink}` rendered in `{typography.body-md}` (already monospaced — Berkeley Mono), padding `12px 16px`, rounded `{rounded.sm}`.
-- 包含字面 `curl -fsSL https://opencode.ai/install | bash` 命令,右边缘有小的复制相。在安装方法标签条下方。
+**`install-snippet`** — 首页的签名安装代码块
+- 背景 `{colors.surface-card}`（`#f1eeee`），文字 `{colors.ink}` 使用 `{typography.body-md}`（已为等宽字体 — Berkeley Mono），内边距 `12px 16px`，圆角 `{rounded.sm}`。
+- 包含字面意义上的 `curl -fsSL https://opencode.ai/install | bash` 命令，右侧有一个小复制图标。位于安装方式标签栏下方。
 
 ### 卡片与容器
 
-**`hero-tui-mockup`** ——主页签名 TUI预览
-- Container: full-bleed `{colors.surface-dark}` (~near-black), padding `64px 32px`, rounded `{rounded.none}`.
-- Contents (top → bottom): ASCII block-pixel "OPENCODE" wordmark centered in `{colors.on-dark}`; a `{component.tui-prompt-row}` showing a "Build" command line with model selector text; an `tab switch agent  ctrl-p commands` keybinding hint row at the bottom in `{colors.ash}`.
+**`hero-tui-mockup`** — 首页的签名 TUI 预览
+- 容器：全屏覆盖 `{colors.surface-dark}`（~近黑色），内边距 `64px 32px`，圆角 `{rounded.none}`。
+- 内容（从上到下）：ASCII 方块像素“OPENCODE”标志居中置于 `{colors.on-dark}`；一个 `{component.tui-prompt-row}` 显示“Build”命令行及模型选择器文本；底部一个 `tab switch agent  ctrl-p commands` 键位提示行，颜色为 `{colors.ash}`。
 
-**`tui-prompt-row`** ——TUI模型内的内置命令行
-- Background `{colors.surface-dark-elevated}` (`#302c2c`), text `{colors.on-dark}` in `{typography.body-md}`, padding `8px 12px`, rounded `{rounded.sm}`.
-- 创建内置命令( R)`Build  Claude Opus 4.5  OpenCode Zen`),带有领先的垂直管,模型名称为括号内的符号样式.
+**`tui-prompt-row`** — TUI 模拟框内的嵌入式命令行
+- 背景 `{colors.surface-dark-elevated}`（`#302c2c`），文本 `{colors.on-dark}` 使用颜色 `{typography.body-md}`，内边距 `8px 12px`，圆角 `{rounded.sm}`。
+- 渲染一个内联命令（`Build  Claude Opus 4.5  OpenCode Zen`），前面带一个垂直管道，模型名称以括号包围的标记样式呈现。
 
-**`list-row`** 带有ASCII括号圆形的特征/效益行
-- Background `{colors.canvas}`, text `{colors.body}` in `{typography.body-md}`, padding `8px 0`.
-- Each row begins with a `[+]` / `[-]` / `[x]` ASCII marker followed by a bold label and a regular description: e.g., `[+] LSP enabled    Automatically loads the right LSPs for the IDE`. The bracket marker is part of the text content, not a separate icon.
+**`list-row`** — 特性/利益行，带 ASCII 方括号 bullet
+- 背景 `{colors.canvas}`，文字 `{colors.body}` 使用 `{typography.body-md}` 字体，内边距 `8px 0`。
+- 每行以 `[+]` / `[-]` / `[x]` ASCII 标记开头，后接粗体标签和常规描述：例如 `[+] LSP enabled    Automatically loads the right LSPs for the IDE`。方括号标记是文本内容的一部分，不是独立图标。
 
-**`faq-row`** ——带括号切换的FAQ条目
-- Background `{colors.canvas}`, text `{colors.ink}` in `{typography.body-md}`, padding `12px 0`, with a 1px `{colors.hairline}` bottom rule.
-- Each row leads with `+` / `−` ASCII markers indicating expand/collapse state. Always rendered as plain text rows — no chevron icons, no animated accordion chrome.
+**`faq-row`** — 常见问题条目，带方括号切换开关
+- 背景 `{colors.canvas}`，文字 `{colors.ink}` 使用 `{typography.body-md}` 字体，内边距 `12px 0`，底部带有 1px `{colors.hairline}` 分隔线。
+- 每行以 `+` / `−` ASCII 标记开头，表示展开/折叠状态。始终以纯文本行呈现——不使用箭头图标，不使用动画折叠组件。
 
-**`testimonial-row`** — `/zen` 引用行对齐
-- Background `{colors.surface-soft}`, text `{colors.body}` in `{typography.body-md}`, padding `16px 20px`, rounded `{rounded.sm}`.
-- Layout: a 32px avatar circle (`{rounded.full}`) at left, name + role + company in `{typography.body-strong}` on the first line, quote in `{typography.body-md}` `{colors.body}` on the second line.
+**`testimonial-row`** — `/zen` 同行引用条目
+- 背景 `{colors.surface-soft}`，文字 `{colors.body}` 使用 `{typography.body-md}` 字体，内边距 `16px 20px`，圆角 `{rounded.sm}`。
+- 布局：左侧为 32px 头像圆圈（`{rounded.full}`），第一行显示姓名 + 职位 + 公司（使用 `{typography.body-strong}` 字体），第二行显示引言（使用 `{typography.body-md}` `{colors.body}` 字体）。
 
-**`chart-tile`** - 电话 stat-block 线条图
-- Background `{colors.canvas}`, text `{colors.body}` in `{typography.caption-md}`, rounded `{rounded.none}`, padding `16px`.
-- 包含内含的 SVG/CSS 绘制的 ASCII 风格的稀疏线条图案( 刻录,抽象- 从未具体数据点) `Fig N. <stat label>` 标题在其中 `{colors.mute}`.
+**`chart-tile`** — 统计区块稀疏线图
+- 背景 `{colors.canvas}`，文字 `{colors.body}` 使用 `{typography.caption-md}` 字体，圆角 `{rounded.none}`，内边距 `16px`。
+- 包含一个内联 SVG 或 CSS 绘制的 ASCII 风格稀疏线图（虚线、抽象——永不显示具体数据点），下方配有 `Fig N. <stat label>` 标题（使用 `{colors.mute}` 字体）。
 
 ### 导航
 
 **`primary-nav`**
-- Background `{colors.canvas}`, text `{colors.ink}` in `{typography.body-strong}`, height ~56px, rounded `{rounded.none}`, with a 1px `{colors.hairline}` bottom rule.
-- 版式(桌面):块像素ASCII OpenCode 左侧的字标记( Q)~120×24px), 导航链接集群中右侧(")GitHub [150K] · 医生 · 禅 · 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 进 `{component.button-primary}` "Download" CTA在极右侧带有少量下载glyph.
+- 背景 `{colors.canvas}`，文字 `{colors.ink}` 使用 `{typography.body-strong}` 字体，高度约 ~56px，圆角 `{rounded.none}`，底部带有 1px `{colors.hairline}` 分隔线。
+- 布局（桌面端）：左侧放置 ASCII 方块像素 OpenCode 标志（约 120×24px），导航链接集群位于中心右侧（“GitHub [150K] · Docs · Zen · Go · Enterprise”），右侧最远端一个 `{component.button-primary}` “Download” 主操作按钮，配以小型下载图标。
 
-**顶部导航( 移动)**
-- ASCII 字签留在左侧, 导航链接会倒塌到右侧的汉堡抽屉中。 下载 CTA 仍然在每个断点可见 。
+**顶部导航（移动端）**
+- ASCII 字标始终位于左侧，导航链接折叠为右侧汉堡菜单。在所有断点上，“下载”CTA始终可见。
 
-### Footer
+### 页脚
 
 **`footer-section`**
-- Background `{colors.canvas}`, text `{colors.body}` in `{typography.caption-md}`, padding `32px 0`, with a 1px `{colors.hairline}` top rule.
-- 顶行 : 5-柱式横向链接网格(GitHub [150· 医生-变更日志 Discord ×),每个被分别作为中心单元,由 1px `{colors.hairline}` 垂直规则。
-- 下行 : `©2026 Anomaly` 版权在左边, `Brand · Privacy · Terms · English ▼` 公用设备组位于右侧, 全部在 `{typography.caption-md}` `{colors.mute}`.
+- 背景 `{colors.canvas}`，文字 `{colors.body}`，使用 `{typography.caption-md}`，内边距 `32px 0`，并带有 1px `{colors.hairline}` 的顶部分隔线。
+- 上行：5 列横向链接网格（GitHub [150K] · Docs · Changelog · Discord · X），每个链接以居中单元格呈现，单元格间以 1px `{colors.hairline}` 的垂直分隔线分隔。
+- 下行：左侧为 `©2026 Anomaly` 版权信息，右侧为 `Brand · Privacy · Terms · English ▼` 工具集群，整体均使用 `{typography.caption-md}` `{colors.mute}`。
 
-### 内置
+### 行内
 
-**`link-inline`** ——体质-导引主机链接.
-- `{colors.ink}` 文字加下划线。品牌唯一的链接负担能力——甚至身体内部链接段落使用墨水颜色而不是墨水颜色。 `{colors.accent}` 蓝色的。 Apple 蓝色是预留的用于产品TUI.
+**`link-inline`** — 正文段落中的锚点链接
+- `{colors.ink}` 文字并带有下划线。品牌唯一的链接交互提示——即使正文段落中的链接也使用墨色而非 `{colors.accent}` 蓝色。Apple Blue 仅用于产品内的TUI界面。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到命令行工具时，保持“暖纸等宽代码版式”的视觉层次。用于时尚大片前，先复核信息密度与主操作的可见性。
 
+### 做
+- 所有文本角色均使用 Berkeley Mono 字体呈现。单字体决策构成了整个品牌视觉体系。
+- 保持 `{colors.canvas}`（`#fdfcfc`）作为唯一正文背景。不引入灰色区域分隔条。
+- 使用 ASCII 方括号标记（`[+]`、`[-]`、`[x]`、`+`、`−`）作为项目符号、切换按钮和章节图标。它们是品牌的唯一图标系统。
+- 将深色 `{component.hero-tui-mockup}` 每页仅锚定一次，作为首屏核心视觉。绝不将深色底面用于正文内容。
+- 保留 `{colors.accent}`（苹果蓝）以及其余语义色阶用于界面内状态；营销元素保持单色。
+- 所有交互元素使用 `{rounded.sm}`（4px），所有容器使用 `{rounded.none}`（0px）。
+- 内容区块以 `{spacing.section}`（96px）的节奏堆叠，区块之间仅遵循 1px `{colors.hairline}` 的规则。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 将每个文本角色都显示在 Berkeley Mono。单峰决定是整个身份。
-- Keep `{colors.canvas}` (`#fdfcfc`) as the only body background. Don't introduce gray section bands.
-- 使用 ASCII 括号标记(`[+]`, `[-]`, `[x]`, `+`, `−`)作为子弹,切片,以及节格图案,是该品牌唯一的标志性图案.
-- 锁定黑暗 `{component.hero-tui-mockup}` 每一个登陆页都作为首屏中心人物一次 绝不用暗色表面来表达身体内容
-- 准备金 `{colors.accent}` (Apple 蓝色)和TUI州的其他语义坡道;营销界面框架保持单色.
-- Use `{rounded.sm}` (4px) on every interactive element and `{rounded.none}` (0px) on every container.
-- Stack content sections at `{spacing.section}` (96px) rhythm with only 1px `{colors.hairline}` rules between them.
-
-### 应避免的做法
-- Don't introduce a sans-serif body font, a display face, or an italic style. Berkeley Mono carries everything.
-- Don't add drop shadows, gradients, or atmospheric backgrounds. The system is flat-on-cream.
-- Don't replace the ASCII bracket markers with SVG icons. The brackets are the icons.
-- Don't use the semantic accent ramp (`{colors.accent}`, `{colors.warning}`, `{colors.danger}`, `{colors.success}`) on marketing CTAs. They belong to the in-product TUI.
-- Don't pad cards with 24px+ internal padding. List rows sit at 8px vertical; FAQ rows at 12px.
-- Don't render the OpenCode wordmark as a vector logo. It is always block-pixel ASCII.
-- Don't fill the hero TUI mockup with photography or illustration. It is text-only and always shows a faux terminal command line.
+### 不做
+- 不引入无衬线正文字体、展示字重或斜体样式。Berkeley Mono 负责所有内容。
+- 不添加阴影、渐变或氛围背景。系统为平面+奶油色底面。
+- 不用 SVG 图标替代 ASCII 方括号标记。方括号就是图标。
+- 不在营销 CTA 上使用语义强调色阶（`{colors.accent}`、`{colors.warning}`、`{colors.danger}`、`{colors.success}`）。它们属于产品内 TUI。
+- 不在卡片中添加 24px+ 内部间距。列表行垂直对齐于 8px，FAQ 行对齐于 12px。
+- 不将 OpenCode 字标渲染为矢量 logo。它始终为块像素 ASCII 格式。
+- 首屏主视觉不要使用摄影或插画，它仅包含文字，始终显示一条模拟的终端命令行。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| desktop-large | 1280px+ | Default — 960px content column, 5-up footer link grid |
-| desktop | 1024px | Same layout; nav remains horizontal |
-| tablet | 850px | Footer collapses to 2-up grid; `/enterprise` two-column form stacks |
-| tablet-narrow | 768px | Primary nav becomes hamburger drawer; Download CTA stays visible |
-| mobile | 640px | Single-column everything; hero display drops 38px → ~28px; section padding tightens |
+| 大屏桌面 | 1280px+ | 默认 — 960px 内容列，5 及以上为页脚链接网格 |
+| desktop | 1024px | 相同布局；导航保持横向 |
+| 平板 | 850px | 页脚收缩为 2 及以上网格；`/enterprise` 两列表单堆叠 |
+| 窄平板 | 768px | 主导航变为汉堡菜单抽屉；下载 CTA 始终可见 |
+| 移动端 | 640px | 全部为单列布局；首屏展示从 38px 下移至 ~28px；各部分间距收紧 |
 
-### 触控区域
-All interactive elements meet WCAG AA at the ~36–40px height range. `{component.button-primary}` sits at ~36px with 20px horizontal padding. `{component.text-input}` and `{component.textarea}` sit at ~40px. `{component.button-tab}` rows in the install-method strip sit at ~32–36px depending on label length but extend to a full 44px tappable cell via inline padding. Footer links use `{typography.caption-md}` (14px) but receive ~28px line-height (caption-md is 2.0) plus 8px vertical padding for a comfortable ~44px tappable row.
+### 触摸目标
+所有交互元素在 ~36–40px 高度范围内满足 WCAG AA 标准。`{component.button-primary}` 位于 ~36px，水平间距为 20px。`{component.text-input}` 和 `{component.textarea}` 位于 ~40px。安装方式条中的 `{component.button-tab}` 行根据标签长度位于 ~32–36px，但通过内联间距扩展为完整的 44px 可点击单元格。页脚链接使用 `{typography.caption-md}`（14px），行高为 ~28px（caption-md 为 2.0），并增加 8px 垂直间距，形成舒适度的 ~44px 可点击行高。
 
-### 窄屏布局调整
-- **初等导航 :** 桌面水平集群 ~ 平板内涵汉堡抽屉 768px。暗的“下载” CTA 保持所有宽度的可见度。
-- **Hero TUI mockup:** maintains its full-bleed dark surface at every breakpoint; the ASCII wordmark scales proportionally and the keybinding-hint row may wrap to two lines on narrow screens.
-- **安装片段 + 标签条 :** 桌面固定宽的胶囊形 → 移动全宽的胶囊形,如果标签溢出,标签条上会带有水平滚动。
-- **Footer:** 5-up horizontal link grid → 2-up at tablet → 1-up at mobile (each link becomes a full-width row).
-- **`/enterprise` two-column layout:** desktop 50/50 → tablet stacks to single-column with the form below the text block.
-- **科 科 padding:** `{spacing.section}` (96px(台式计算机) – 64px 平板电脑 48px 移动。
-- **Hero headline:** `{typography.display-xl}` (38px) at desktop, scaling to ~28px at mobile, line-height holding at 1.5.
+### 压缩策略
+- **主导航：** 大屏水平集群 → 窄平板汉堡菜单抽屉，位于 768px。深色“下载”CTA 在所有宽度下始终可见。
+- **首屏主视觉 Mockup：** 在所有断点下保持全屏深色底色；ASCII 字标按比例缩放，关键绑定提示行在窄屏上可能换行至两行。
+- **安装代码片段 + 选项卡条：** 台式机固定宽度胶囊形 → 移动端全宽度胶囊形，若标签溢出则在选项卡条上启用水平滚动。
+- **页脚：** 5列水平链接网格 → 2列在平板端 → 1列在移动端（每个链接变为全宽度行）。
+- **`/enterprise` 两栏布局：** 台式机 50/50 → 平板端堆叠为单栏，表单位于文本块下方。
+- **区块内边距：** `{spacing.section}`（96px）在台式机 → 64px 在平板 → 48px 在移动端。
+- **首屏标题：** `{typography.display-xl}`（38px）在台式机，缩放至 ~28px 在移动端，行高保持为 1.5。
 
-### 图片适配
-There are no raster images in the system aside from the favicon and OG share image. Every visual element — wordmarks, charts, icons — is rendered as type or inline SVG and scales without aspect-ratio considerations.
+### 图片行为
+系统中除 favicon 和 OG 分享图外，不存在位图图像。所有视觉元素——字标、图表、图标——均以文字或内联 SVG 形式渲染，且可无宽高比限制地缩放。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次聚焦一个组件。 调用其 YAML 条目并验证每个属性解析 。
-2. 直接引用组件名称和符号( Q)`{colors.ink}`, `{component.hero-tui-mockup}`, `{rounded.sm}`)——不要用句子解释.
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后 - `broken-ref`, `contrast-ratio`,以及 `orphaned-tokens` 自动发出警告。
-4. 添加新的变体作为单独的组件条目( Q)`-active`, `-disabled`()——不要把他们埋在传言里.
-5. 默认正文为 `{typography.body-md}`; 联系范围 `{typography.body-strong}` 用于强调; 储备金 `{typography.display-xl}` 严格地为页面顶部的首屏头条。
-6. 保留 `{colors.surface-dark}` 稀有的——每页最多一个满血的暗模。 暗面是一个叙事装置,而不是界面框架处理。
-7. When introducing a new component, ask whether it can be expressed with the existing ASCII-bracket + 4px-radius + Berkeley-Mono vocabulary before adding new tokens. The system's strength is that it almost never needs new ones.
+1. 一次只聚焦一个组件。提取其 YAML 配置并验证每个属性均能正确解析。
+2. 直接引用组件名称和令牌 (`{colors.ink}`, `{component.hero-tui-mockup}`, `{rounded.sm}`) — 不得 paraphrase。
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md` — `broken-ref`、`contrast-ratio` 和 `orphaned-tokens` 警告自动标记问题。
+4. 新增变体作为独立组件条目添加 (`-active`, `-disabled`) — 不要将其嵌套在正文内容中。
+5. 正文默认使用 `{typography.body-md}`；强调时使用 `{typography.body-strong}`；`{typography.display-xl}` 严格保留用于页面顶部主视觉标题。
+6. 保持 `{colors.surface-dark}` 稀有性 — 每页最多一个全屏深色预览。深色背景是一种叙事手段，而非 chrome 处理。
+7. 引入新组件时，先判断是否能用现有的 ASCII 括号 + 4px 字径 + Berkeley-Mono 词汇表达，再添加新 token。系统的强大之处在于几乎无需新增 token。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- **Mobile screenshots not captured** — responsive behavior synthesizes OpenCode's mobile pattern (hamburger drawer, single-column, footer accordion) from desktop evidence and the breakpoint stack.
-- **Hover states not documented** by system policy.
-- **产品TUI截图** 营销首屏模型不在被捕获的片段中; `opencode` 终端接口(完整的密钥绑定,面板,状态栏)在此不记录.
-- **`/go` page** not extracted — the marketing page for the Go SDK likely shares the same chrome but introduces code-sample blocks not documented above.
-- **窗体校验状态** (成功/错误的内含消息)在捕获的表面中不存在.
+- **移动端截图未捕获** — 响应式行为从桌面证据和断点堆栈中合成 OpenCode 的移动端模式（汉堡菜单、单列布局、底部折叠面板）。
+- **悬停状态未按系统政策记录**。
+- **产品内 TUI 截图** 超出营销主视觉预览部分未包含在捕获集中；实际 `opencode` 终端界面（完整快捷键、面板、状态栏）在此未被记录。
+- **`/go` 页面** 未被提取 — Go SDK 的营销页面可能共享相同 chrome，但引入了未在上文记录的代码示例区块。
+- **表单验证状态样式**（成功/错误的行内提示信息）未出现在捕获的界面中。
 
 ## 设计词元原值
 

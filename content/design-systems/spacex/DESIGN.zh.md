@@ -1,29 +1,25 @@
 # SpaceX · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　白色大标题叠在深色任务摄影上。时间轴用简短节点和细边线标示任务进程。
 
+Spasex 的设计语言是一种否定练习：纯黑色画布，白色显示文字采用紧密的垂直字距和大写，全幅摄影或自动播放的火箭发射视频作为唯一的金属质感元素。除黑白之外，没有品牌色；没有装饰性图形；营销页面上没有卡片网格或价格表。每个主视觉都是一张完整的视口照片或视频，搭配一个全大写标题 `{typography.display-xxl}`（80px D-DIN-Bold），以及一个无描边的胶囊型 CTA。整体构图更接近电影标题卡，而非 SaaS 产品落地页。
 
+品牌的深度源于摄影。火星地貌、火箭尾焰、夕阳下发射台上的 F9 发射器——这些构成了设计系统。文字以高透明度叠加其上，无遮罩，无渐变层；照片经过调色，使文字能够干净落地。当文字需要背景时，它置于 `{colors.canvas-night-soft}`（几乎抬升的深黑色）上，搭配 1px 的细线描边，使用 `{colors.hairline-on-dark}` 字体。
 
-**中文初译与保留英文 · 待复核**
+字体层级在**D-DIN-Bold**用于展示层级（大写，字距紧凑，视觉收敛感），以及**D-DIN**常规字体用于正文和按钮标签。没有第三个字体族——即使在店铺页面上，价格也仅使用相同的两种字型。展示尺寸在垂直行距上异常紧凑（0.95–1.25），在水平字距上异常松散（1.6px 正值 80px）——品牌呈现出工程化而非设计感。
 
-Spasex's design language is an exercise in negation: pure black canvas, white display type set in tight vertical leading and uppercase, full-bleed photography or autoplaying rocket-launch video as the only chrome. There is no brand color beyond black-and-white; there are no decorative shapes; there are no card grids or pricing tables on the marketing pages. Every band is a single full-viewport photograph or video paired with one all-caps headline at `{typography.display-xxl}` (80px D-DIN-Bold) and one ghost-outlined pill CTA. The composition is closer to a film title card than a SaaS landing page.
-
-品牌深度为摄影,火星景观,火箭排气羽流,F型9 日落时发射板上的助推器——这些是设计系统。类型在高度不透明的情况下坐落,没有斜纹,没有梯度覆盖;照片被分级,所以类型是干净的。当类型确实需要背景时,它就坐落于上。 `{colors.canvas-night-soft}` (一个勉强被抬起来的近黑) 1px 细边线在 `{colors.hairline-on-dark}`.
-
-Typography splits between **D-DIN-Bold** for display tiers (uppercase, tight tracking, condensed feel) and **D-DIN** regular for body and button labels. There is no third family — even pricing on the shop site uses the same two cuts. The display sizes are unusually tight in vertical leading (0.95–1.25) and unusually loose in horizontal tracking (1.6px positive at 80px) — the brand feels engineered rather than designed.
-
-**关键特征 :**
-- Single canvas: pure `{colors.canvas-night}` (`#000000`) for marketing; `{colors.canvas-light}` only on the shop site.
-- Display tier in uppercase D-DIN-Bold with positive horizontal tracking (1.6px at 80px) — the brand's typographic signature.
-- Full-bleed photography or autoplaying video as the dominant decorative element; type sits directly on imagery with no scrim.
-- 单粒幽灵外线胶囊形 CTA/每组 `{rounded.pill}` 32px 半径——不填充,不配强调色色.
-- All-caps eyebrow microtext (`{typography.micro-cap}` and `{typography.button-cap}`) with positive 0.96–1.17px tracking — every chrome element shouts in caps.
-- Fixed 顶端导航覆盖在摄影上——没有不透明的背景,只是白线上图像.
-- 紧紧 0.95 line-height 自动操作 80px 显示 —— 垂直压缩是工程美学.
+**关键特性：**
+- 单一画布：营销场景使用纯 `{colors.canvas-night}` (`#000000`)；`{colors.canvas-light}` 仅在店铺页面出现。
+- 展示层级采用大写 D-DIN-Bold，带有正向水平字距（1.6px 在 80px）——这是品牌的字体标志性特征。
+- 全幅摄影或自动播放视频作为主要装饰元素；文字直接置于图像之上，无遮罩层。
+- 每个板块仅一个无填充的胶囊形 CTA，半径为 `{rounded.pill}` 32px —— 从未填充，也从未使用强调色。
+- 全大写标题微文本（`{typography.micro-cap}` 和 `{typography.button-cap}`），带有正向 0.96–1.17px 字距——每个 chrome 元素均以大写形式突出。
+- 固定顶部导航层叠在摄影图像上——无不透明背景，仅为图像上的白色文字。
+- 0.95 行高应用于 80px 展示尺寸——垂直压缩是工程美学的体现。
 
 ## 配色
 
@@ -45,30 +41,28 @@ Typography splits between **D-DIN-Bold** for display tiers (uppercase, tight tra
 | `link-blue-fallback` | `#0000ee` | `链接` |
 | `ink-mute` | `#5a5a5f` | `文字与图形` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** 首页 (`/`)，`/shop`，`/vehicles/starship`，`/humanspaceflight/overview`，`/mission`。
 
-> **Source pages:** home (`/`), `/shop`, `/vehicles/starship`, `/humanspaceflight/overview`, `/mission`.
+### 品牌与强调色
+品牌没有强调色。黑色和白色承担了所有色彩表现；摄影素材提供其他所有色调。
 
-### 品牌色与强调色
-The brand has no accent colors. Black and white do all the chromatic work; photography supplies every other hue.
+### 界面底色
+- **深夜画布** (`{colors.canvas-night}` — `#000000`)：默认营销画布。纯黑色，无色调偏移。
+- **深夜画布柔和** (`{colors.canvas-night-soft}` — `#0a0a0a`)：接近黑色但略有提亮，用于需要与纯黑色首屏内容微妙区分的内容区域。
+- **浅色画布** (`{colors.canvas-light}` — `#ffffff`)：店铺网站的产品界面底色。
+- **清凉画布** (`{colors.canvas-cool}` — `#f0f0fa`)：一种浅冷蓝色白色，用于店铺网站的次要界面底色，以及部分透明按钮的悬停画布。
+- **深色背景上的细线** (`{colors.hairline-on-dark}` — `#3a3a3f`)：1px 在深色界面底色上的边框。
+- **浅色背景上的细线** (`{colors.hairline-on-light}` — `#e0e0e8`)：店铺网站卡片上的边框。
 
-### 界面表面
-- **风景之夜** (`{colors.canvas-night}` — `#000000`:默认营销布,纯黑色,无锡.
-- **夜幕轻柔** (`{colors.canvas-night-soft}` — `#0a0a0a`: 微小的被抬起的近黑,用于内容章节,这些章节需要与纯黑首屏微妙的区分.
-- **光线** (`{colors.canvas-light}` — `#ffffff`:店址产品表面.
-- **风帆 凉爽** (`{colors.canvas-cool}` — `#f0f0fa`: 一种苍白的凉蓝白,用作商店场地上的次要表面,以及某些鬼按钮的悬浮布.
-- **黑暗的细边线** (`{colors.hairline-on-dark}` — `#3a3a3f`): 1px 暗色表面界面框架的边框。
-- **光线上的细边线** (`{colors.hairline-on-light}` — `#e0e0e8`:店址卡上的边框.
-
-### 文字颜色
-- **小学** (`{colors.on-primary}` — `#ffffff`:暗布上的默认文本;整个营销网站的主导文本颜色.
-- **On Primary Mute** (`{colors.on-primary-mute}` — `#f0f0fa`): Slightly cooled-white used for secondary text on dark surfaces — barely distinguishable from `{colors.on-primary}` but enough to suggest a hierarchy.
-- **墨水( 墨水 )** (`{colors.ink}` — `#000000`: 光面上的默认文本(商店站点).
-- **墨水哑声** (`{colors.ink-mute}` — `#5a5a5f`: 轻表面的副文本.
+### 文字
+- **主色文字** (`{colors.on-primary}` — `#ffffff`)：深色画布上的默认文字；营销网站中占主导地位的文字颜色。
+- **主色弱化文字** (`{colors.on-primary-mute}` — `#f0f0fa`)：略微偏冷的白色，用于深色背景上的次要文字——与`{colors.on-primary}`几乎难以区分，但足以暗示层级关系。
+- **墨色** (`{colors.ink}` — `#000000`)：浅色背景上的默认文字（店铺网站）。
+- **墨色弱化** (`{colors.ink-mute}` — `#5a5a5f`)：浅色背景上的次要文字。
 
 ### 链接
-- **链接于 Dark** (`{colors.link-on-dark}` — `#ffffff`:暗布上下划线内置链接.
-- **链接蓝后退** (`{colors.link-blue-fallback}` — `#0000ee`:在无样式的倒置上下文中出现的浏览器默认——为完整而记录,不用作品牌颜色.
+- **深色背景下的链接** (`{colors.link-on-dark}` — `#ffffff`): 深色画布上的下划线内联链接。
+- **蓝色链接备用方案** (`{colors.link-blue-fallback}` — `#0000ee`): 浏览器默认样式，在未设置样式的 fallback 场景中出现 —— 仅作完整性说明，不作为品牌色使用。
 
 ## 字体排版
 
@@ -85,37 +79,35 @@ The brand has no accent colors. Black and white do all the chromatic work; photo
 | `micro-cap` | `D-DIN, Arial, Verdana, sans-serif` | `12px` | `400` | `2.0` | `0.96px` |
 | `caption` | `D-DIN, Arial, Verdana, sans-serif` | `13.008px` | `400` | `1.5` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-显示层是 **D-DIN-Bold** ——由德国DIN启发的浓缩工业桑斯 1451 标准(在自动巴恩道路标志和工程蓝图上使用)。 **Arial Narrow**,则 Arial,则 Verdana ——倒置链将宽度压缩优先于装饰品.
+显示层级为 **D-DIN-Bold** —— 一种紧凑的工业无衬线字体，灵感源自德国 DIN 1451 标准（曾用于高速公路路牌和工程蓝图）。当不可用时，依次降级为 **Arial Narrow**，然后是 Arial，再是 Verdana —— 降级链优先考虑宽度压缩，而非装饰性。
 
-用户界面等级是: **D-DIN** (正则字重)——标准宽度下相同的家族——用于身体,按钮标签,以及标题.
+UI 层级为 **D-DIN**（常规字重）—— 同一字体族，标准宽度，用于正文、按钮标签和标题说明。
 
-D-DIN is freely available from the **DIN Type Foundry** (and a free version under the same name is widely distributed). For maximum brand fidelity, use D-DIN directly; as a substitute, **Inter** at heavy weights (700+) with letter-spacing of 1.6px positive tracking approximates the rhythm. Avoid serif or humanist sans alternatives.
+D-DIN 可从 **DIN 字体厂商** 免费获取（同名的免费版本也广泛传播）。为确保品牌一致性，建议直接使用 D-DIN；若需替代，使用 **Inter** 重字重（700+）且字间距为 1.6px 正向字距，可模拟其节奏。避免使用衬线体或人文主义无衬线体替代方案。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xxl}` | 80px | 700 | 0.95 | 1.6px | Hero headline (uppercase) |
-| `{typography.display-xl}` | 60px | 700 | 1.2 | 1.2px | Section opener (uppercase) |
-| `{typography.display-lg}` | 48px | 700 | 1.25 | 0.96px | Sub-section heading (uppercase) |
-| `{typography.body-lg}` | 16px | 400 | 1.7 | 0.32px | Marketing body lead |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0.32px | Default UI body |
-| `{typography.button-cap}` | 13.008px | 700 | 0.94 | 1.17px | All-caps button label |
-| `{typography.micro-cap}` | 12px | 400 | 2.0 | 0.96px | All-caps eyebrow / nav item |
-| `{typography.caption}` | 13.008px | 400 | 1.5 | 0 | Helper / footer text |
+| `{typography.display-xxl}` | 80px | 700 | 0.95 | 1.6px | 首屏标题（大写） |
+| `{typography.display-xl}` | 60px | 700 | 1.2 | 1.2px | 小节开头（大写） |
+| `{typography.display-lg}` | 48px | 700 | 1.25 | 0.96px | 标题副标题（大写）|
+| `{typography.body-lg}` | 16px | 400 | 1.7 | 0.32px | 营销正文首句|
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0.32px | 默认 UI 正文|
+| `{typography.button-cap}` | 13.008px | 700 | 0.94 | 1.17px | 全大写按钮标签|
+| `{typography.micro-cap}` | 12px | 400 | 2.0 | 0.96px | 全大写眉饰 / 导航项|
+| `{typography.caption}` | 13.008px | 400 | 1.5 | 0 | 辅助 / 底部文本|
 
-### 原则
-- **Uppercase across display.** Every display tier renders in uppercase. The brand never uses sentence-case display headlines.
-- **显示时要紧竖起** 0.95 时 间 80px 和 1.2 时 间 60px ——类型堆栈 工程师-紧凑.
-- **Wide horizontal tracking.** Positive 0.96–1.6px tracking on display sizes; positive 0.96–1.17px on caps eyebrows. The wide tracking is the brand's signature optical air.
-- **No mono.** Code blocks are not part of the brand's typographic system.
+### 排版原则
+- **全大写显示。** 所有显示层级均采用大写。品牌从不使用句子式大写标题。
+- **显示层级行高紧凑。** 0.95 在 80px，1.2 在 60px —— 字体堆叠紧密。
+- **横向字距宽泛。** 在显示尺寸上采用正向 0.96–1.6px 字距；在大写眉饰上采用正向 0.96–1.17px。宽泛字距是品牌视觉呼吸感的标志。
+- **不使用等宽字体。** 代码块不属于品牌字体系统的一部分。
 
-### 替代字体
-**D-DIN** is freely available (the original DIN-style face under that name is widely distributed). When unavailable, use **Inter** at 700 weight with `letter-spacing: 1.6px`, `text-transform: uppercase`, and `line-height: 0.95` for display sizes — this matches the rhythm. Avoid Helvetica or Arial at default weights — the brand needs the condensed industrial cut. Avoid serif fallbacks entirely.
+### 关于字体替代方案
+**D-DIN** 可自由使用（该名称下原始的 DIN 风格字体广泛传播）。当不可用时，使用 **Inter** 字重 700，字距 `letter-spacing: 1.6px`、`text-transform: uppercase`、`line-height: 0.95` 用于显示尺寸 —— 这与节奏一致。避免使用 Helvetica 或 Arial 的默认字重 —— 品牌需要的是紧凑工业风格。完全避免使用衬线字体作为后备。
 
 ## 布局与间距
 
@@ -132,38 +124,32 @@ D-DIN is freely available from the **DIN Type Foundry** (and a free version unde
 | `xxl` | `32px` |
 | `huge` | `48px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px (有较密集的子单元) 4 / 12 / 16 / 18 / 24).
-- **脚本**: `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 18px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 48px.
-- **分区编栏**:关于营销的全景波段——上面/下面没有内部粘贴;照片是部分。 48–64px 垂直粘贴。
+- **基础单位**：8px（包含更密集的子单位 4 / 12 / 16 / 18 / 24）。
+- **组件**：`{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 18px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 48px。
+- **区块内边距**：在营销页面上采用全视口带状布局——上下无内部边距；照片本身就是该区块。在商城页面，区块使用 48–64px 的垂直边距。
 
 ### 网格与容器
-- 营销页面没有容器——每个乐队都是全景端口-宽,全景端口-高(或接近),整个帧都充满了摄影.
-- 商店产品 grid: 4-up at desktop, 2-up at tablet, 1-up at mobile.
-- Type sits inside an inner ~1200px reading column centered horizontally over the full-bleed photograph.
+- 营销页面无容器——每个区块均为全视口宽度、全视口高度（或接近此尺寸），照片填充整个画面。
+- 商品网格布局：在桌面端为 4 列以上，在平板端为 2 列以上，在移动端为 1 列以上。
+- 字体内容置于一个内嵌的约 ~1200px 的阅读列中，水平居中对齐于全幅照片之上。
 
-### 留白规则
-The marketing pages have minimal traditional whitespace — the photograph occupies all space. "Whitespace" here means the dark sky in a rocket photograph or the empty stretch of Martian terrain. Negative space is photographic, not a UI choice. On the shop site whitespace returns to standard 32px grid gutters.
+### 空白空间设计哲学
+营销页面采用极简的传统留白——照片占据全部空间。“留白”在此指火箭照片中的深色天空或火星地表的空旷区域。负空间是摄影构成的，而非 UI 设计选择。在商城页面，留白恢复为标准 32px 网格栏间距。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 | Flat | Default — and the only level on marketing surfaces |
-| 1 | Photographic — full-bleed image or video | The primary depth medium; photographs do all the lifting |
+| 0 | 平面 | 默认——且是营销界面中唯一的层级 |
+| 1 | 照片类——全视口填充的图片或视频 | 主要的深度媒介；照片承担了所有视觉层次的构建 |
 
-品牌不使用投影、模糊、发光或梯度覆盖。深度是摄影:在暮光下发射火箭具有自然大气深度,没有CSS影子可以模拟。当类型需要从图像中分离时,图像被分级为更暗而非斜线。
+品牌不使用阴影、模糊、光晕或渐变叠加。深度来自摄影：黄昏时火箭升空的自然大气层次，是任何 CSS 阴影都无法模拟的。当文字需要与图像分离时，是将图像调暗而非使用半透明遮罩。
 
 ### 装饰性深度
-Photography and autoplaying rocket-launch video are the only decorative depth. There are no illustrations, no icons beyond a few minimal SVG arrow chevrons in nav and CTA hover states.
+照片和自动播放的火箭发射视频是唯一的装饰性深度。没有插画，除导航和 CTA 悬停状态中极简的 SVG 箭头外，不使用任何图标。
 
 ## 形状与圆角
 
@@ -177,20 +163,18 @@ Photography and autoplaying rocket-launch video are the only decorative depth. T
 | `pill` | `32px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Form inputs (shop site) |
-| `{rounded.sm}` | 8px | Shop product card chrome, video frames |
-| `{rounded.md}` | 16px | Larger surface chrome |
-| `{rounded.pill}` | 32px | Ghost outlined pill CTAs (the brand's signature button shape) |
-| `{rounded.full}` | 9999px | Circular play-button overlays on video frames |
+| `{rounded.xs}` | 4px | 表单输入（商城网站） |
+| `{rounded.sm}` | 8px | 商城产品卡片边框、视频帧 |
+| `{rounded.md}` | 16px | 较大区域的底边框 |
+| `{rounded.pill}` | 32px | 虚线描边的胶囊形 CTA 按钮（品牌标志性按钮形状） |
+| `{rounded.full}` | 9999px | 视频帧上的圆形播放按钮叠加 |
 
-### 图片形状
-Every photograph is full-viewport-bleed, edge-to-edge, never inset in a card on the marketing site. On the shop site, product photography sits inside `{rounded.sm}` 8px containers with no shadow. Aspect ratios on marketing photography vary with the source image — there is no enforced ratio; the photograph leads.
+### 摄影几何
+每张照片均为全视口填充、边缘到边缘，绝不嵌入营销页面的卡片中。在商城网站上，产品照片置于 `{rounded.sm}` 8px 容器内，无阴影。营销页面中的照片长宽比随原始图片而变化——没有强制比例；照片本身主导布局。
 
 ## 组件与状态
 
@@ -209,121 +193,107 @@ Every photograph is full-viewport-bleed, edge-to-edge, never inset in a card on 
 | `link-on-light` | `背景色 {colors.canvas-light} · 文字色 {colors.ink} · 排版 {typography.body-md} · 圆角 {rounded.xs} · 内边距 0px` |
 | `footer-dark` | `背景色 {colors.canvas-night} · 文字色 {colors.on-primary} · 排版 {typography.caption} · 圆角 {rounded.xs} · 内边距 32px 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-ghost-on-dark`** ——市场营销表面的通用CTA.
-- Background `{colors.canvas-night}` (transparent against the photographed canvas), 1px solid `{colors.on-primary}` border, text `{colors.on-primary}`, type `{typography.button-cap}` (uppercase, 13px / 700 / 1.17px tracking), padding `{spacing.lg} {spacing.xl}` (18px 24px), rounded `{rounded.pill}` 32px.
+**`button-ghost-on-dark`** — 市场营销场景中的通用 CTA。
+- 背景 `{colors.canvas-night}`（在拍摄画布上透明），1px 实线 `{colors.on-primary}` 边框，文字 `{colors.on-primary}`，字体 `{typography.button-cap}`（大写，13px / 700 / 1.17px 字距），内边距 `{spacing.lg} {spacing.xl}`（18px 24px），圆角 `{rounded.pill}` 32px。
 
-**`button-ghost-on-light`** ——商店/灯页上相同的按钮.
-- Background `{colors.canvas-light}` (transparent against light canvas), 1px solid `{colors.ink}` border, text `{colors.ink}`, otherwise identical.
+**`button-ghost-on-light`** — 在店铺页/浅色页面上的相同按钮。
+- 背景 `{colors.canvas-light}`（在浅色画布上透明），1px 实线 `{colors.ink}` 边框，文字 `{colors.ink}`，其余完全一致。
 
-**`button-filled-cool`** ——在店面产品卡上填充变种.
-- Background `{colors.canvas-cool}`, text `{colors.ink}`, same pill geometry. Used as "Add to cart" or similar product CTAs.
+**`button-filled-cool`** — 店铺产品卡片上的填充变体。
+- 背景 `{colors.canvas-cool}`，文字 `{colors.ink}`，保持胶囊形状。用于“加入购物车”或类似的产品 CTA。
 
 ### 卡片与容器
 
-**`card-photo-band`** — full-bleed photographic band on marketing pages.
-- Background `{colors.canvas-night}`, padding 0, rounded `{rounded.xs}`. The photograph fills the entire band; type and CTA sit overlaid.
+**`card-photo-band`** — 市场营销页面上的全宽照片带。
+- 背景 `{colors.canvas-night}`，内边距 0，圆角 `{rounded.xs}`。照片填充整个带区；文字和 CTA 重叠显示。
 
-**`card-shop-product`** ——店址上的产品卡.
-- Background `{colors.canvas-light}`, padding `{spacing.md}` 16px, rounded `{rounded.sm}` 8px, 1px `{colors.hairline-on-light}` border. Product photo on top, name in `{typography.body-md}`, price in `{typography.body-md}` 700 weight, "Add to cart" button at the bottom.
+**`card-shop-product`** — 店铺页面上的产品卡片。
+- 背景 `{colors.canvas-light}`，内边距 `{spacing.md}` 16px，圆角 `{rounded.sm}` 8px，1px `{colors.hairline-on-light}` 边框。顶部为产品图片，名称用 `{typography.body-md}`，价格用 `{typography.body-md}` 700 字重，“加入购物车”按钮位于底部。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——在店址上形成输入.
-- Background `{colors.canvas-light}`, text `{colors.ink}`, type `{typography.body-md}`, padding `{spacing.sm} {spacing.md}` (12px 16px), rounded `{rounded.xs}` 4px, 1px `{colors.hairline-on-light}` border.
+**`text-input`** — 店铺页面上的表单输入框。
+- 背景 `{colors.canvas-light}`，文字 `{colors.ink}`，字体 `{typography.body-md}`，内边距 `{spacing.sm} {spacing.md}`（12px 16px），圆角 `{rounded.xs}` 4px，1px `{colors.hairline-on-light}` 边框。
 
 ### 导航
 
-**`nav-bar-overlay`** ——上行导航横跨市场营销网站.
-- Background `{colors.canvas-night}` (transparent over the hero photo), text `{colors.on-primary}`, type `{typography.button-cap}` (uppercase). Logo wordmark on the left at ~147×19px, nav items horizontal in caps, padding `{spacing.xl} {spacing.xxl}` (24px 32px). The nav is fixed/sticky on scroll, retaining the overlay treatment.
+**`nav-bar-overlay`** — 市场营销页面上的顶部导航。
+- 背景 `{colors.canvas-night}`（在首屏照片上透明叠加），文字 `{colors.on-primary}`，字体 `{typography.button-cap}`（大写）。左侧logo以 ~147×19px 显示，导航项水平排列为大写，内边距 `{spacing.xl} {spacing.xxl}`（24px 32px）。导航栏在滚动时固定/粘性，保持叠加处理效果。
 
 ### 标志性组件
 
-**Full-Bleed Photo / Video Hero** — every marketing band is a full-viewport photograph or autoplaying rocket-launch video. Type and CTA sit overlaid on the photograph at high opacity with no scrim. The photograph is graded so type lands cleanly without an overlay layer.
+**全视口照片/视频首屏** — 每个营销模块均为全视口照片或自动播放的火箭发射视频。文字与CTA以高透明度叠加在照片上，不使用遮罩层。照片经过调色处理，确保文字清晰呈现，无需叠加层。
 
-**Uppercase Display Headline** — the 80px D-DIN-Bold uppercase headline with 1.6px positive tracking is the brand's most recognizable typographic moment. Always uppercase, always bold-weight, always positively tracked.
+**大写显示主标题** — 80px D-DIN-Bold 大写主标题，1.6px 正向字距，是品牌最具识别度的字体时刻。始终大写，始终加粗字重，始终正向字距。
 
-**`link-on-dark`** 暗布上连线
-- 文字颜色 `{colors.link-on-dark}` 上面有下划线
+**`link-on-dark`** — 在深色画布上显示内联链接。
+- 文字 `{colors.link-on-dark}`（白色）带有持续下划线。
 
-**`link-on-light`** ——光帆上线性链接.
-- 文字颜色 `{colors.ink}` 以坚固的划线盟誓,
+**`link-on-light`** — 在浅色画布上显示内联链接。
+- 文字 `{colors.ink}` 带有持续下划线。
 
-**`footer-dark`** ——全站页脚.
-- Background `{colors.canvas-night}`, text `{colors.on-primary}`, type `{typography.caption}`, padding `{spacing.xxl} {spacing.xl}` (32px 24px). Holds nav columns in `{typography.micro-cap}` (uppercase), and a small legal/copyright row at the bottom.
+**`footer-dark`** — 全站底部栏。
+- 背景 `{colors.canvas-night}`，文字 `{colors.on-primary}`，字体 `{typography.caption}`，内边距 `{spacing.xxl} {spacing.xl}`（32px 24px）。包含导航列在 `{typography.micro-cap}`（大写），底部保留一小行法律/版权信息。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到航天任务时，保持“黑白通栏航天摄影”的视觉层次。用于商品比价前，先复核信息密度与主操作的可见性。
 
+### 做
+- 每个营销模块均以全幅摄影或自动播放视频作为主导装饰元素。
+- 显示层级使用大写 D-DIN-Bold 字体，正向 0.96–1.6px 字间距——宽字距是标志性特征。
+- 每个模块仅使用一个 `{button-ghost-on-dark}` —— 品牌不会在营销表面并列展示两个CTA。
+- 每张照片均搭配尊重影像的排版——禁止使用遮罩、渐变或叠加层。以照片质量为评判标准，而非画布。
+- 营销页面保持导航层样式（透明，白色文字在影像上）。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- Use full-bleed photography or autoplaying video as the dominant decorative element on every marketing band.
-- Render display tiers in uppercase D-DIN-Bold with positive 0.96–1.6px letter-spacing — the wide tracking is the signature.
-- Use a single `{button-ghost-on-dark}` per band — the brand does NOT show two CTAs side by side on marketing surfaces.
-- Pair every photograph with type that respects the imagery — no scrims, no gradients, no overlays. Grade the photo, not the canvas.
-- 保持导航覆盖样式( K)transparent,"白在形象上")在营销页面上.
-
-### 应避免的做法
-- Don't introduce brand accent colors — black, white, and photography are the entire palette.
-- Don't use drop shadows or gradient overlays on dark canvas — they fight the photography.
-- Don't render display tiers in sentence-case or title-case — uppercase is the brand.
-- Don't put filled buttons on marketing surfaces — the ghost outlined pill is the only marketing CTA.
-- Don't use serif or humanist sans alternatives — the condensed industrial DIN cut is non-negotiable.
+### 不做
+- 不引入品牌强调色——黑色、白色和摄影是整个配色方案。
+- 不在深色画布上使用阴影或渐变叠加——这些会破坏摄影效果。
+- 不使用句子式或标题式大小写——全大写是品牌规范。
+- 不在营销表面使用填充按钮——仅胶囊形虚线按钮是唯一的营销CTA。
+- 不使用衬线体或人文风格无衬线体替代——紧凑工业风DIN字体是不可更改的。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Wide | ≥ 1500px | Full hero photograph; max-content type column at 1200px |
-| Desktop | 1280–1499px | Default desktop layout |
-| Laptop | 961–1279px | Type column tightens; photo crops adjust |
-| Tablet | 768–960px | Display drops 80 → 60px; nav compresses |
-| Mobile | 600–767px | Display drops to 48px; ghost button retains pill shape |
-| Small Mobile | < 600px | Display drops to 40px; nav becomes hamburger |
+| 宽屏 | ≥ 1500px | 全屏首屏摄影；最大内容列宽度为 1200px |
+| 台式机 | 1280–1499px | 默认台式机布局 |
+| 笔记本 | 961–1279px | 列布局收紧；照片裁剪调整 |
+| 平板 | 768–960px | 屏幕尺寸缩小 80 → 60px；导航栏压缩 |
+| 移动端 | 600–767px | 屏幕尺寸缩小至 48px；幽灵按钮保持胶囊形状 |
+| 小尺寸移动端 | < 600px | 屏幕尺寸缩小至 40px；导航变为汉堡菜单 |
 
-### 触控区域
-- Ghost pill buttons hit ≥ 50×50px due to the 18px vertical padding × 13px line-height. WCAG AAA compliant.
-- 窗体字段停留在 44px 最低身高。
+### 触摸目标
+- 幽灵胶囊按钮在 ≥ 50×50px 时触发，由于 18px 垂直内边距 × 13px 行高所致。符合 WCAG AAA 标准。
+- 表单字段保持 44px 最小高度。
 
-### 窄屏布局调整
-- 显示阶梯大小 80 → 60 → 48 → 40px 穿过断点
-- 摄影重裁成焦科 宽度较小(火箭中心,火星景观中心).
-- 顶端导航崩溃到下面的汉堡 768px;菜单保留了暗的上覆处理.
-- Shop product grid stair-steps 4-up → 2-up → 1-up.
+### 压缩策略
+- 屏幕尺寸在断点处阶梯式变化 80 → 60 → 48 → 40px。
+- 在更窄宽度下，摄影画面重新裁剪至主体焦点（火箭居中，火星风景居中）。
+- 顶部导航在低于 768px 时折叠为汉堡菜单；菜单保留深色覆盖效果。
+- 商品网格在断点处阶梯式变化 4-up → 2-up → 1-up。
 
-### 图片适配
-营销摄影用途 `srcset` 用于桌面 /平板 / 移动,主要断点有艺术导向作物。移动作物倾向于中心焦点主题;宽作物倾向于环境背景(完全发射台,全火星视野) 。
+### 图片行为
+市场摄影在桌面/平板/移动端使用 `srcset`，在主要断点处进行艺术化裁剪。移动端裁剪侧重主体中心；宽幅裁剪侧重环境背景（完整发射台，完整火星地平线）。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注一个组件.
-2. 直接引用组件名称和符号( Q)`{colors.canvas-night}`, `{button-ghost-on-dark}`, `{rounded.pill}`).
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后。
-4. 添加新的变体作为单独的条目.
-5. 默认正文为 `{typography.body-md}`; 储备金 `{typography.body-lg}` 市场营销线索
-6. 黑白唯一的规则是负载——添加品牌强调色颜色打破系统.
-7. 鬼丸是唯一的营销CTA;填充按钮只住在店内网站.
+1. 一次只聚焦一个组件。
+2. 直接引用组件名称和令牌 (`{colors.canvas-night}`, `{button-ghost-on-dark}`, `{rounded.pill}`)。
+3. 编辑完成后运行 `npx @google/design.md lint DESIGN.md`。
+4. 新增变体作为独立条目添加。
+5. 正文默认使用 `{typography.body-md}`；营销引导保留 `{typography.body-lg}`。
+6. 黑白专属规则至关重要——加入品牌辅助色会破坏整个系统。
+7. 幽灵胶囊是唯一的营销行动号召；填充按钮仅存在于店铺页面。
 
 ## 设计词元原值
 

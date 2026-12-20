@@ -1,0 +1,137 @@
+<script>
+(()=>{
+ const id='miro', brand={miro:'miro',ibm:'IBM',spotify:'Spotify'}[id]
+ if(!brand)return
+ const style=document.createElement('style')
+ style.textContent=`
+ #productB{display:block;min-height:0;position:relative;margin:30px 0;padding:0;isolation:isolate;text-align:left;font:15px/1.45 "Segoe UI","Microsoft YaHei",sans-serif}
+ #productB *{box-sizing:border-box}#productB h1{margin:0;font:bold clamp(27px,3vw,48px)/1.25 "Microsoft YaHei";letter-spacing:-1px;color:inherit}
+ #productB button{cursor:pointer;background:transparent;border:0;color:inherit;padding:10px 15px;line-height:1.3;min-height:0;box-shadow:none;font:inherit;border-radius:0}#productB button:hover{filter:brightness(.94);text-decoration:underline}
+ #productB .bbar{display:flex;align-items:center;gap:18px}#productB .bgrow{flex:1}
+ #productB .blink{font-size:14px}#productB .blink button{font-weight:600}
+ #productB.miro{background:radial-gradient(#d1cfda 1px,transparent 1.3px) 0 0/19px 19px,#f8f8fa;color:#141135;border:1px solid #dedeea;border-radius:20px;padding:22px}
+ #productB.miro .bbox{background:white;box-shadow:0 3px 12px #23194216;border-radius:12px;padding:6px 14px}
+ #productB .btask{position:relative;display:flex;justify-content:center;align-items:center;gap:7%;height:300px}
+ #productB .btask button{width:18%;aspect-ratio:1/1;color:#161327;font-weight:700;font-size:clamp(24px,3vw,44px);box-shadow:1px 6px 8px #10102b22;position:relative;transition:transform .4s}
+ #productB .btask button small{position:absolute;font:600 14px "Segoe UI";left:15px;top:13px}
+ #productB .btask button span{position:absolute;bottom:14px;right:13px;background:#fff;border-radius:25px;font:bold 14px "Segoe UI";padding:6px 13px}
+ #productB .btask button:hover{transform:translateY(-10px) rotate(0deg)!important}
+ #productB.ibm{color:#161616;background:#f4f4f4}
+ #productB.ibm .bnode{display:flex;flex-direction:column;width:26%;border-right:1px solid #ccc}
+ #productB .bnode button{display:flex;gap:15px;padding:22px;text-align:left;border-bottom:1px solid #ccc}#productB .bnode button[aria-pressed=true]{background:#0f62fe;color:white}
+ #productB.spotify{color:#fff;background:linear-gradient(166deg,#3e4371 0%,#1d2239 46%,#111 85%);padding:34px}
+ #productB.spotify h1{font-size:23px;letter-spacing:0}
+ #productB .bplay{background:#1ed760;color:black;width:62px;height:62px;border-radius:50%;font:bold 24px Arial}
+ #productB .bwave{display:flex;gap:3px;align-items:center;height:88px;margin:25px 0 10px}
+ #productB .bwave i{background:#ffffff4d;flex:1;border-radius:4px}
+ @media(prefers-reduced-motion:reduce){#productB *{transition:none!important}}
+ `
+ document.head.append(style)
+ const many=(n,f)=>Array.from({length:n},(_,i)=>f(i)).join('')
+ function mount(){
+  const el=document.querySelector('.hero:not(#productB)');if(!el)return
+  const title=el.querySelector('h1')?.textContent;if(!title)return
+  const root=document.createElement('div');root.id='productB';root.className="hero "+id
+  const links='<div class="blink"><button onclick="go(1)">设计参数</button><button onclick="go(2)">阅读规范</button><button onclick="go(3)">体验实例 ↗</button></div>'
+  el.replaceWith(root)
+  const $=s=>root.querySelector(s)
+  if(id==='miro'){
+   root.innerHTML=`<div class="bbar"><div class="bbox bbar"><b style="font:bold 31px Arial;letter-spacing:-2px;background:#ffdb26;padding:2px 7px;border-radius:6px">miro</b><b>方案评审</b> / 协作白板</div><div class="bgrow"></div><div class="bbox">${links}</div></div>
+   <h1 style="text-align:center;margin-top:39px">${title}</h1>
+   <div class="btask"><svg style="position:absolute;width:82%;height:80%" viewBox="0 0 900 200"><path d="M205 100Q270 14 358 80M549 112Q625 191 697 100M343 58L358 80L331 80M673 102L697 100L693 123" fill="none" stroke="#161235" stroke-width="3" stroke-linecap="round"/></svg>
+   ${many(3,i=>`<button style="background:${['#ffdf66','#beb0ff','#ffa8b9'][i]};transform:rotate(${[-7,3,-4][i]}deg) translateY(${[10,-12,5][i]}px)"><small>0${i+1} / 03</small>${['收集','整理','投票'][i]}<span>♥ ${[2,4,1][i]}</span></button>`)}
+   <svg style="position:absolute;right:6%;top:52%;width:115px;pointer-events:none" viewBox="0 0 115 78"><path d="M1 1L34 17L19 20L14 36Z" fill="#3858ff" stroke="white" stroke-width="2"/><rect x="20" y="25" width="90" height="32" rx="10" fill="#3858ff"/><text x="32" y="46" fill="white">评审小组</text></svg></div>
+   <div class="bbar"><div class="bbox" style="padding:11px 18px">点击便签投票　·　<b id="bsum">7 票</b></div><div class="bgrow"></div><button class="bbox" style="padding:10px 24px" id="breset">重新投票 ↺</button></div>`
+   let votes=[2,4,1];function draw(){root.querySelectorAll('.btask button').forEach((b,i)=>{b.querySelector('span').textContent='♥ '+votes[i];b.onclick=()=>{votes[i]++;draw()}});$('#bsum').textContent=votes.reduce((a,b)=>a+b)+' 票'}
+   $('#breset').onclick=()=>{votes=[0,0,0];draw()};draw()
+  }else if(id==='ibm'){
+   root.innerHTML=`<div class="bbar" style="background:#161616;color:white;padding:13px 23px"><b style="font:900 28px Georgia;background:repeating-linear-gradient(white 0 2px,transparent 2px 3px);background-clip:text;color:transparent">IBM</b> /　计算节点监控<div class="bgrow"></div>演示数据　　●　在线</div>
+   <div class="bbar" style="padding:29px 25px"><h1 class="bgrow" style="font-weight:400">${title}</h1>${links}</div>
+   <div style="display:flex;border-top:1px solid #ccc"><div class="bnode"><b style="padding:22px">节点组　/　03</b>${many(3,i=>`<button>▦ <span class="bgrow">计算节点 ${'ABC'[i]}</span><b>${[68,43,82][i]}%</b> →</button>`)}</div><section style="flex:1;margin:0;padding:24px;background:#fff"><div class="bbar"><b id="bname" class="bgrow"></b><span style="color:#0f62fe">■ 处理器负载</span>　过去 24 小时</div><div id="bchart"></div></section></div>`
+   const nodes=root.querySelectorAll('.bnode button')
+   nodes.forEach((b,i)=>b.onclick=()=>{
+    nodes.forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('#bname').textContent='节点 '+ 'ABC'[i]+'　/　'+[68,43,82][i]+'%'
+    $('#bchart').innerHTML=`<svg viewBox="0 0 780 258" width="100%" style="display:block;margin-top:20px">${many(5,j=>`<path d="M42 ${10+j*53}H770" stroke="#ddd"/><text x="0" y="${15+j*53}" fill="#666" font-size="12">${100-j*25}%</text>`)}${many(72,j=>{let h=j===71?[68,43,82][i]*2.12:Math.min(208,Math.max(12,[113,74,140][i]+45*Math.sin(j*.23+i)+26*Math.sin(j*1.73)+j*.4));return '<rect fill="'+(j===71?'#002d9c':'#0f62fe')+'" x="'+(45+j*10)+'" y="'+(222-h)+'" width="7" height="'+h+'"/>'})}${many(5,j=>`<text x="${45+j*170}" y="246" fill="#555" font-size="13">0${j*6}:00</text>`.replace(/0(\d\d):/,'$1:'))}</svg>`
+   });nodes[0].click()
+  }else{
+   root.innerHTML=`<div class="bbar"><b style="font:bold 27px Arial;letter-spacing:-1px;color:#1ed760">◉ Spotify</b><h1 class="bgrow">${title}</h1>${links}</div>
+   <div class="bbar" style="gap:5%;margin-top:37px"><svg width="34%" viewBox="0 0 400 400" style="box-shadow:0 18px 50px #0008"><defs><linearGradient id="bsky" x2="0" y2="1"><stop stop-color="#160646"/><stop offset=".48" stop-color="#7345db"/><stop offset=".65" stop-color="#ff945e"/><stop offset=".72" stop-color="#12092e"/></linearGradient></defs><rect width="400" height="400" fill="url(#bsky)"/><circle cx="258" cy="202" r="56" fill="#ffbd78"/>${many(100,i=>`<circle cx="${i*73%400}" cy="${i*53%165}" r=".7" fill="white"/>`)}${many(60,i=>`<rect fill="#12092e" x="${i*7}" y="${256-16*Math.sin(i*.5)-50*Math.pow(Math.sin(i*.12),6)}" width="8" height="103"/>`)}${many(48,i=>`<path d="M${i*30-480} 400L212 265" stroke="#8866f9" stroke-width=".6"/>`)}${many(18,i=>`<path d="M0 ${265+i*i*.45}H400" stroke="#946cf9" stroke-width=".7"/>`)}<text x="22" y="50" font-size="31" fill="white" font-weight="900" letter-spacing="-2">NIGHT TRANSIT</text><text x="24" y="75" font-size="10" fill="white" letter-spacing="5">SYNTH / 01</text></svg>
+   <div class="bgrow"><b style="letter-spacing:4px;color:#c8c9de">播放演示　/　01</b><div style="font:900 clamp(48px,5.3vw,86px)/1.2 Arial;letter-spacing:-3px;margin-top:10px">夜航</div><div style="font-size:24px;color:#bfc0d5">Night Transit</div>
+   <div class="bwave">${many(88,i=>`<i style="height:${8+70*Math.abs(Math.sin(i*.21)*Math.cos(i*9))}%"></i>`)}</div>
+   <div class="bbar"><button class="bplay" aria-label="播放演示">▶</button><span id="btime"></span><input aria-label="播放进度" type="range" min="0" max="222" value="72" class="bgrow" style="width:0;accent-color:#1ed760"><span>03:42</span></div></div></div>`
+   const range=$('input'),play=$('.bplay');let timer
+   function refresh(){let n=+range.value;$('#btime').textContent='0'+Math.floor(n/60)+':'+String(n%60).padStart(2,'0');root.querySelectorAll('.bwave i').forEach((bar,i)=>bar.style.background=i<88*n/222?'#1ed760':'#ffffff4d')}
+   play.onclick=()=>{if(timer){clearInterval(timer);timer=null}else timer=setInterval(()=>{if(!root.isConnected)return clearInterval(timer);range.value=(+range.value+1)%223;refresh()},1000);play.textContent=timer?'Ⅱ':'▶';play.setAttribute('aria-label',timer?'暂停演示':'播放演示')}
+   range.oninput=refresh;refresh()
+  }
+ }
+ new MutationObserver(mount).observe(document.body,{childList:true,subtree:true});mount()
+})()
+
+</script><script>
+(()=>{
+const id='miro'
+const style=document.createElement('style');document.head.append(style)
+style.textContent=`
+@keyframes bounceHF{0%{scale:.91}65%{scale:1.05}100%{scale:1}}
+#productB .btask button[aria-pressed=true]{outline:3px solid #5842df;outline-offset:6px}
+#productB .btask button[aria-pressed=true] span{background:#3821bc;color:white}
+#productB .btask button[aria-pressed=true] small{color:#302075}
+#productB .hfMsg{color:#342785;font-weight:600;text-align:center;flex:1}
+#productB .btask button small{color:#21213a}
+#productB .bbox{border:1px solid #dedce8}
+.cStory .hfStats{display:grid;grid-template-columns:1.8fr 1fr 1fr 1.2fr;align-items:center;background:#eef4ff;color:#001d6c;border-top:1px solid #0f62fe}
+.hfStats>div{padding:14px 20px;border-right:1px solid #c1d6ff;min-width:0}.hfStats span{font:13px monospace}.hfStats strong{display:block;font:600 23px/1.5 monospace}.hfStats svg{display:block;width:100%}
+.hfStats button{background:#0f62fe;color:white;border:0;border-radius:0;align-self:stretch;padding:12px 18px;font-weight:bold}
+.hero.v4a .hfPlayer{background:#111015;display:flex;align-items:center;gap:20px;padding:16px 6%;color:#fff;font:14px Arial}
+.hfPlayer button{border:0;background:none;color:white;cursor:pointer;font-size:21px;line-height:1;min-width:42px;padding:9px}
+.hfPlayer .playHF{background:#1ed760;color:#070d09;border-radius:50%;width:48px;height:48px;flex:none}
+.hfPlayer .timeHF{height:5px;border-radius:3px;flex:1;background:#504b50;overflow:hidden}.timeHF i{display:block;height:100%;background:#1ed760}
+.hfPlayer small{color:#cfccd2;font:14px monospace}
+.v4a.spotify .actions{top:68%!important;bottom:auto!important}
+.v4a.spotify.hold .wave{animation-play-state:paused!important}
+.hfPlayer button:hover{scale:1.07}
+@media(prefers-reduced-motion:no-preference){#productB .btask button[aria-pressed=true]{animation:bounceHF .35s}.hfStats svg{animation:bounceHF .4s}}
+@media(max-width:1024px){.hero.v4a .hfPlayer{padding:12px 3%;gap:10px}.hfStats>div{padding:10px}.hfStats strong{font-size:18px}.hfMsg{font-size:12px}}
+`
+function mount(){
+const el=document.querySelector('#productB,.cStory,.v4a');if(!el||el.dataset.hf)return;el.dataset.hf='ready'
+const $=q=>el.querySelector(q)
+if(id==='miro'){
+const cards=[...el.querySelectorAll('.btask button')],reset=$('#breset'),msg=document.createElement('div')
+msg.className='hfMsg';msg.setAttribute('aria-live','polite');reset.previousElementSibling.replaceWith(msg)
+let choice=-1
+function vote(n){choice=n;cards.forEach((b,i)=>{b.setAttribute('aria-pressed',i===n);b.querySelector('span').textContent='♥ '+([2,4,1][i]+(i===n?1:0))})
+$('#bsum').textContent=(n<0?7:8)+' 票';msg.textContent=n<0?'你有 1 票，选择本轮重点':'已投「'+['收集','整理','投票'][n]+'」 · 可改投或再次点击撤回';reset.textContent=n<0?'恢复初始状态 ↺':'撤回投票 ↶'}
+cards.forEach((b,i)=>b.onclick=()=>vote(choice===i?-1:i));reset.onclick=()=>vote(-1);vote(-1)
+}else if(id==='ibm'){
+const stats=document.createElement('div');stats.className='hfStats';stats.setAttribute('aria-live','polite');el.append(stats)
+let active=0
+function refresh(i){active=i
+const a=[[48,12,360],[81,23,720],[63,16,540]][i]
+const points=Array.from({length:46},(_,j)=>[j*6,34-Math.sin(j*.4+i*3)*9-13*Math.cos(j*1.3+i)-i*3].join(',')).join(' ')
+stats.innerHTML='<div><span>NODE '+'ABC'[i]+'　/　模拟运行记录</span><svg viewBox="0 0 270 56"><polyline points="'+points+'" fill="none" stroke="#0f62fe" stroke-width="2"/></svg></div><div><span>节点负载</span><strong>'+a[0]+'%</strong></div><div><span>响应时延</span><strong>'+a[1]+' ms</strong></div><div><span>吞吐量</span><strong>'+a[2]+' /s</strong></div>'}
+const btn=[...el.querySelectorAll('.cFilm button')]
+btn.forEach((b,i)=>b.addEventListener('click',()=>refresh(i)))
+$('.cFoot button').addEventListener('click',()=>refresh((active+1)%3));refresh(0)
+}else{
+const bar=document.createElement('div');bar.className='hfPlayer';el.append(bar)
+bar.innerHTML='<button aria-label="上一首">◀│</button><button class="playHF" aria-label="播放动画">▶</button><button aria-label="下一首">│▶</button><small>00:00</small><div class="timeHF"><i></i></div><small></small><button aria-label="收藏曲目" aria-pressed="false">♡</button><small>无声演示</small>'
+let num=0,pos=48,playing=false,last=0
+const liked=[false,false,false],buttons=bar.querySelectorAll('button'),tracks=[['夜航','Night Transit',222,0],['晨光','Dawn Signals',194,88],['潮汐','Tidal Echo',245,225]]
+const disc=$('g[clip-path]'),texts=el.querySelectorAll('.canvas text'),time=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+function draw(){let [cn,en,len,hue]=tracks[num]
+ texts[1].textContent=cn;texts[2].textContent=en;texts[3].textContent=time(len)
+ $('.canvas').style.filter='hue-rotate('+hue+'deg)';bar.querySelectorAll('small')[1].textContent=time(len)
+ buttons[1].textContent=playing?'Ⅱ':'▶';buttons[1].setAttribute('aria-label',playing?'暂停动画':'播放动画');buttons[3].textContent=liked[num]?'♥':'♡';buttons[3].style.color=liked[num]?'#1ed760':'white';buttons[3].setAttribute('aria-pressed',liked[num]);el.classList.toggle('hold',!playing);tick()}
+function tick(){bar.querySelector('small').textContent=time(pos);bar.querySelector('i').style.width=(100*pos/tracks[num][2])+'%';if(!reduced)disc.setAttribute('transform','rotate('+pos*9+' 1090 290)')}
+function next(n){num=(num+n+3)%3;pos=0;draw()}
+buttons[0].onclick=()=>next(-1);buttons[2].onclick=()=>next(1);buttons[1].onclick=()=>{playing=!playing;draw()};buttons[3].onclick=()=>{liked[num]=!liked[num];draw()}
+function frame(t){if(!el.isConnected)return;if(playing&&!document.hidden){pos+=Math.min(.1,(t-last)/1000);if(pos>=tracks[num][2])next(1);tick()}last=t;requestAnimationFrame(frame)}
+playing=!reduced;draw();requestAnimationFrame(frame)
+}}
+new MutationObserver(mount).observe(document.body,{childList:true,subtree:true});mount()
+})()
+
+</script>

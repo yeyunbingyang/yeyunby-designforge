@@ -1,29 +1,25 @@
 # Stripe · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　紫色渐变与轻字重标题建立支付页面的视觉节奏。订单摘要用深色文字区分费用与合计。
 
+Stripi 的设计语言以渐变网格开启。几乎每页营销内容的上三分之一部分，都有一条宽幅的柔和奶油色、果冻橙、薰衣草紫、电光靛蓝和红宝石粉的渐变带——这是品牌极具辨识度的氛围背景。文字与产品 UI 原型悬浮于其上，位于 `{colors.canvas}`（白色）之上，渐变带既作为装饰，也作为视觉锚点。页面下部回归白色，功能说明位于 `{colors.canvas-soft}`（极淡的冷灰白），产品原型以深海军蓝的伪 IDE/控制台面板形式进行组合。
 
+颜色系统具有两个主要作用。**靛蓝**（`{colors.primary}` — `#533afd`）是品牌的标志性 CTA 颜色，使用极为克制：每条带中仅一个填充胶囊。**深海军蓝**（`{colors.ink}` — `#0d253d`）是通用正文文字颜色，也是仪表盘原型、主打定价层级以及仪表盘跟踪界面中深色应用表面的填充色。红宝石色（`{colors.ruby}`）和洋红色（`{colors.magenta}`）出现在渐变网格内，以及产品 UI 原型中的强调点；它们不用于按钮颜色。
 
-**中文初译与保留英文 · 待复核**
+字体以 **Sohne** 为基准，字重 300，采用负字距——品牌编辑密度显示的标志性特征。显示尺寸（32–56px）使用 -1.4px 到 -0.64px 字距；正文尺寸使用 0；表格标题尺寸（涉及金额和数值时）使用 OpenType `tnum` 特性，并额外收紧 -0.36 到 -0.42px 字距。`ss01` 风格集在所有角色中均启用。
 
-Stripe设计语言以渐变网开口。 宽水平带的面霜、雪贝橙、薰衣草、电红粉几乎占据每个营销页面的上三分之一, 品牌的大气背景立即可以识别。 UI 模型和产品浮在上方 。 `{colors.canvas}` (白色),梯度同时作为装饰和视觉锚地。页面的下部返回白色,并带有特性解释。 `{colors.canvas-soft}` (一种几乎不透气的冷却脱白)和仪表板产品模拟器在深海军中被合成为Faux IDE/锥面板.
-
-色彩系统有两个主要角色. **英迪戈语Name** (`{colors.primary}` — `#533afd`)是品牌的标志CTA颜色,使用时节制:每段装药1粒. **深海军** (`{colors.ink}` — `#0d253d`)是通用体文字颜色和装填仪表板模型,有特色的定价等级,以及仪表板轨迹上的暗应用表面. Ruby ().`{colors.ruby}`)和红衣(`{colors.magenta}`) 出现在梯度网格内,并作为产品UI模型中的强调色点;它们不被用作按钮颜色.
-
-Typography is built around **Sohne** at weight 300 with negative letter-spacing — the brand's editorial-density display signature. Display sizes (32–56px) use -1.4px to -0.64px tracking; body sizes use 0; tabular caption sizes (where money and numerics matter) use the OpenType `tnum` feature plus a tightening -0.36 to -0.42px tracking. The `ss01` stylistic set is enabled across all roles.
-
-**关键特征 :**
-- 每一个营销首屏的背景——奶油/橘子/薰衣草/因迪戈/Ruby横向冲洗,横跨页面的上三分之一。
-- 单印度 CTA 等级:填充 `{colors.primary}` 胶囊形是市场表面唯一装满的按钮
-- Sohne thin (weight 300) display tier with negative tracking from -1.4px to -0.2px depending on size.
-- 表格图体类型( Name`tnum`),用于任何含有钱或数字的单元格——该品牌的静态财务数据信号.
-- 暗应用仪表盘轨迹:深海军产品UI模型坐落在白色页面底色上方,经常在内部装有渲染的代码或仪表盘表.
-- Pill-shaped buttons (`{rounded.pill}` 9999px) with tight `8px 16px` padding — short, decisive, transactional.
-- 奶油带特色卡( Name`{colors.canvas-cream}`)引入蓝色/白色段间温和的插曲,而不打破品牌的色谱逻辑.
+**关键特性：**
+- 每个营销首屏均采用渐变网格背景——从上三分之一区域水平过渡奶油色/橙色/薰衣草色/靛蓝色/红宝石色。
+- 单一靛蓝色 CTA 层级：仅使用填充 `{colors.primary}` 的胶囊按钮作为营销界面中的唯一填充按钮。
+- Sohne 薄体（字重 300）显示层级，根据尺寸从 -1.4px 到 -0.2px 采用负字距。
+- 任何包含金额或数值的单元格均使用表格数字体（`tnum`）——品牌静默的财务数据信号。
+- 深色应用仪表盘风格：深海军蓝的产品 UI 模板叠加在白色画布之上，常包含渲染的代码或仪表盘表格。
+- 胶囊形按钮（`{rounded.pill}` 9999px），内边距紧凑 `8px 16px` —— 短小、果断、具有交易性。
+- 浅奶油色卡片 (`{colors.canvas-cream}`) 在蓝/白区块之间引入一段温暖的过渡，不破坏品牌色系逻辑。
 
 ## 配色
 
@@ -52,37 +48,35 @@ Typography is built around **Sohne** at weight 300 with negative letter-spacing 
 | `lemon` | `#9b6829` | `专用色，参照下文` |
 | `shadow-blue` | `#003770` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** 首页 (`/`), `/payments`, `/pricing`, `dashboard.stripe.com/register/payments`。
 
-> **Source pages:** home (`/`), `/payments`, `/pricing`, `dashboard.stripe.com/register/payments`.
+### 品牌与强调色
+- **靛蓝** (`{colors.primary}` — `#533afd`)：品牌的标志性 CTA 颜色。填充胶囊按钮、链接强调、渐变锚点。
+- **深靛蓝** (`{colors.primary-deep}` — `#4434d4`)：用于渐变中间停顿和作为按下状态的暖色替代。
+- **靛蓝压入态** (`{colors.primary-press}` — `#2e2b8c`)：主按钮的按下状态抬升效果。
+- **浅靛蓝** (`{colors.primary-soft}` — `#665efd`)：用于产品 UI 强调和图表高亮。
+- **低调靛蓝** (`{colors.primary-bg-subdued-hover}` — `#b9b9f9`)：浅靛蓝填充，用于柔和标签背景。
+- **品牌深色 900** (`{colors.brand-dark-900}` — `#1c1e54`)：用于特色定价层级和仪表盘金属部分的深海军绿色。
+- **红宝石** (`{colors.ruby}` — `#ea2261`)：渐变强调色和图表高亮；永不作为按钮使用。
+- **洋红** (`{colors.magenta}` — `#f96bee`)：渐变网格中的更明亮粉色调。
+- **柠檬色** (`{colors.lemon}` — `#9b6829`)：渐变背景中的温暖果味色调。
 
-### 品牌色与强调色
-- **英迪戈语Name** (`{colors.primary}` — `#533afd`:品牌的标志CTA颜色. 填充式溢出按钮,链接强调,梯度锚.
-- **深渊** (`{colors.primary-deep}` — `#4434d4`: 更深的indigo在梯度中停时使用,并作为新闻状态更温暖的替代品.
-- **印地哥出版社** (`{colors.primary-press}` — `#2e2b8c`:按下一级升降机.
-- **软软的Indigo** (`{colors.primary-soft}` — `#665efd`:一种产品-UI强调色和图表亮点中使用的轻度的indigo.
-- **内脏已制服** (`{colors.primary-bg-subdued-hover}` — `#b9b9f9`: pale indigo fill 用作软标签背景.
-- **浅色 900** (`{colors.brand-dark-900}` — `#1c1e54`: 专用定价等级和仪表板界面框架上使用的深海军.
-- **鲁比** (`{colors.ruby}` — `#ea2261`:渐变的强调色和图表突出;从不扣.
-- **红** (`{colors.magenta}` — `#f96bee`: 渐变的粉色更亮点。
-- **柠檬** (`{colors.lemon}` — `#9b6829`:温暖的雪贝在梯度背景中停止.
+### 界面底色
+- **画布色** (`{colors.canvas}` — `#ffffff`)：默认页面背景色。
+- **浅画布色** (`{colors.canvas-soft}` — `#f6f9fc`)：带有冷色调的米白色，用于渐变首屏下方的特性带背景。
+- **Canvas Cream** (`{colors.canvas-cream}` — `#f5e9d4`): 温暖的奶油色，用于主视觉带填充——品牌色彩间的过渡段。
+- **Hairline** (`{colors.hairline}` — `#e3e8ee`): 1px 用于卡片和表格的边框。
+- **Hairline Input** (`{colors.hairline-input}` — `#a8c3de`): 在表单输入上使用稍冷的 Hairline。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#ffffff`: 默认页面背景.
-- **软画帘** (`{colors.canvas-soft}` — `#f6f9fc`: 渐变首屏下面的特征带上使用的冷淡的淡白.
-- **油菜酱** (`{colors.canvas-cream}` — `#f5e9d4`: 用作一种温暖的奶油 feature-band 填充——品牌的色调插曲.
-- **细边线** (`{colors.hairline}` — `#e3e8ee`): 1px 纸牌和桌子上的边框。
-- **细边线输入** (`{colors.hairline-input}` — `#a8c3de`:形式输入上使用的稍凉的细边线.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#0d253d`: 品牌上默认的车身文字颜色,深海军,从不纯黑色.
-- **墨水中学** (`{colors.ink-secondary}` — `#273951`: 白话的副文字.
-- **墨水哑声** (`{colors.ink-mute}` — `#64748d`:帮助者文字,标题,表格标签.
-- **墨水哑声 2** (`{colors.ink-mute-2}` — `#61718a`: 近似于 ink-mute 用于导航。
-- **小学** (`{colors.on-primary}` — `#ffffff`: 文本在indigo/上 : dark-navy 表面, 显示
+### 文字
+- **Ink** (`{colors.ink}` — `#0d253d`): 品牌整体正文文字颜色。深海军蓝，永不为纯黑。
+- **Ink Secondary** (`{colors.ink-secondary}` — `#273951`): 白色背景上的次要文字。
+- **Ink Mute** (`{colors.ink-mute}` — `#64748d`): 辅助文本、标题、表格标签。
+- **Ink Mute 2** (`{colors.ink-mute-2}` — `#61718a`): 与导航中使用的 ink-mute 几乎等效。
+- **On Primary** (`{colors.on-primary}` — `#ffffff`): 在靛蓝/深海军蓝背景上的文字。
 
 ### 语义色
-The brand does not use a separate semantic color palette in the marketing system — error / success states live in dashboard-product UI specifically.
+品牌在营销系统中未使用独立的语义色系——错误/成功状态仅存在于仪表盘-产品 UI 中。
 
 ## 字体排版
 
@@ -106,42 +100,40 @@ The brand does not use a separate semantic color palette in the marketing system
 | `micro` | `sohne-var, 'SF Pro Display', system-ui, -apple-system, sans-serif` | `11px` | `300` | `1.4` | `0` |
 | `micro-cap` | `sohne-var, 'SF Pro Display', system-ui, -apple-system, sans-serif` | `10px` | `400` | `1.15` | `0.1px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-The display and UI tier is **Sohne** (proprietary, licensed from Klim Type Foundry) at weights 300 (thin) and 400 (regular). The variable font (`sohne-var`) is loaded with `font-feature-settings: "ss01"` enabled globally — the stylistic set substitutes a single-story `a` and other character variants that are part of the brand's typographic signature.
+展示与 UI 层级为 **Sohne**（专有字体，授权自 Klim Type Foundry），字重 300（细）和 400（常规）。变量字体（`sohne-var`）全局启用 `font-feature-settings: "ss01"`，风格集替换单层 `a` 及其他字符变体，这些是品牌字体签名的一部分。
 
-When Sohne is unavailable, fall back to **SF Pro Display** at thin weights, then system-ui. For maximum brand fidelity, **Inter** (open-source) at weight 300 with `font-feature-settings: "ss01"` and `letter-spacing: -1.4px` on display sizes approximates the rhythm closely.
+当 Sohne 不可用时，降级使用 **SF Pro Display** 的细字重，然后使用 system-ui。为最大程度保持品牌一致性，**Inter**（开源字体）在 300 字重下，搭配 `font-feature-settings: "ss01"` 和 `letter-spacing: -1.4px`，在显示尺寸上能近似匹配节奏。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xxl}` | 56px | 300 | 1.03 | -1.4px | Hero headline |
-| `{typography.display-xl}` | 48px | 300 | 1.15 | -0.96px | Section opener |
-| `{typography.display-lg}` | 32px | 300 | 1.1 | -0.64px | Card title / sub-section |
-| `{typography.display-md}` | 26px | 300 | 1.12 | -0.26px | Compact card title |
-| `{typography.heading-lg}` | 22px | 300 | 1.1 | -0.22px | Pricing tier name |
-| `{typography.heading-md}` | 20px | 300 | 1.4 | -0.2px | Section sub-heading |
-| `{typography.heading-sm}` | 18px | 300 | 1.4 | 0 | Mini-section label |
-| `{typography.body-lg}` | 16px | 300 | 1.4 | 0 | Marketing body lead |
-| `{typography.body-md}` | 15px | 300 | 1.4 | 0 | Default UI body |
-| `{typography.body-tabular}` | 14px | 300 | 1.4 | -0.42px | Money / numeric tables (uses `tnum`) |
-| `{typography.button-md}` | 16px | 400 | 1.0 | 0 | Pill button label |
-| `{typography.button-sm}` | 14px | 400 | 1.0 | 0 | Compact pill label |
-| `{typography.caption}` | 13px | 400 | 1.4 | -0.39px | Helper, table labels |
-| `{typography.micro}` | 11px | 300 | 1.4 | 0 | Fine print |
-| `{typography.micro-cap}` | 10px | 400 | 1.15 | 0.1px | All-caps eyebrow |
+| `{typography.display-xxl}` | 56px | 300 | 1.03 | -1.4px | 首屏主标题 |
+| `{typography.display-xl}` | 48px | 300 | 1.15 | -0.96px | 小节开头文字 |
+| `{typography.display-lg}` | 32px | 300 | 1.1 | -0.64px | 卡片标题 / 子章节标题 |
+| `{typography.display-md}` | 26px | 300 | 1.12 | -0.26px | 精简卡片标题 |
+| `{typography.heading-lg}` | 22px | 300 | 1.1 | -0.22px | 价格层级名称 |
+| `{typography.heading-md}` | 20px | 300 | 1.4 | -0.2px | 小节副标题 |
+| `{typography.heading-sm}` | 18px | 300 | 1.4 | 0 | 小小节标签 |
+| `{typography.body-lg}` | 16px | 300 | 1.4 | 0 | 市场宣传正文首句 |
+| `{typography.body-md}` | 15px | 300 | 1.4 | 0 | 默认 UI 正文 |
+| `{typography.body-tabular}` | 14px | 300 | 1.4 | -0.42px | 金额/数字表格（使用 `tnum`） |
+| `{typography.button-md}` | 16px | 400 | 1.0 | 0 | 胶囊按钮标签 |
+| `{typography.button-sm}` | 14px | 400 | 1.0 | 0 | 精简胶囊标签 |
+| `{typography.caption}` | 13px | 400 | 1.4 | -0.39px | 辅助文本、表格标签 |
+| `{typography.micro}` | 11px | 300 | 1.4 | 0 | 细则说明 |
+| `{typography.micro-cap}` | 10px | 400 | 1.15 | 0.1px | 全大写眉饰文字 |
 
-### 原则
-- **Thin weight is the brand.** Display tiers always render at weight 300. Bumping to 400+ removes the brand's editorial air.
-- **显示中负追踪 。** -1.4px 时 间 56px,按比例缩小至 -0.2px 时 间 20px. 负跟踪是该品牌的排版签名.
-- **Tabular figures for money.** Any cell rendering currency, transaction amounts, or numeric counts uses `font-feature-settings: "tnum"` plus a tightening tracking. The brand quietly signals its financial DNA through this micro-detail.
-- **`ss01` 在全球范围。** 应用 `font-feature-settings: "ss01"` 以至身体元素,所以每个文本角色的样式化-设置替代都开始。
+### 排版原则
+- **细字重是品牌特征。** 展示层级始终以字重 300 渲染。提升至 400+ 会失去品牌的编辑性气质。
+- **显示文本采用负字距。** -1.4px 在 56px，按比例缩放至 -0.2px 在 20px。负字距是品牌的排版标志。
+- **金额使用表格数字。** 任何单元格渲染货币、交易金额或数字计数时，均使用 `font-feature-settings: "tnum"` 并配合更紧凑的字距。品牌通过这一细节悄然传递其金融基因。
+- **`ss01` 全局生效。** 将 `font-feature-settings: "ss01"` 应用于正文元素，使风格替换在所有文本角色中生效。
 
-### 替代字体
-索恩是专有的,使用 **Inter** (通过 Google 字体打开源码) 字重 300 配合 `letter-spacing: -1.4px` 和 `font-feature-settings: "ss01"` 用于显示级别 - Inter 是最接近的开源模拟。 Inter 时 间 300 字重为 `font-feature-settings: "tnum"` (在适用的情况下)是犬科替代物。 Helvetica 或 system-ui 默认——比品牌需求重.
+### 关于字体替代方案
+Sohne 是专有字体。使用 **Inter**（通过 Google Fonts 开源）字重 300，并搭配 `letter-spacing: -1.4px` 和 `font-feature-settings: "ss01"` 用于展示层级——Inter 是最接近的开源替代方案。正文尺寸使用 Inter 字重 300，搭配 `font-feature-settings: "tnum"`（如适用）作为标准替代。避免使用 Helvetica 或系统默认字体——它们比品牌所需更重。
 
 ## 布局与间距
 
@@ -158,39 +150,33 @@ When Sohne is unavailable, fall back to **SF Pro Display** at thin weights, then
 | `xxl` | `32px` |
 | `huge` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px (与 2 / 4 / 12 工作需要的子脚趾).
-- **脚本**: `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 64px.
-- **分区编栏**: 64–96px 销售表面; 32–48px 显示在仪表板/产品表面。
-- **Card internal padding**: 32px on feature cards; 24px on dashboard mockups.
+- **基础单位：8px（配合 2 / 4 / 12 子令牌进行精细调整）。**
+- **令牌**：`{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 64px。
+- **节区内边距：** 在营销界面中为 64–96px；在仪表盘/产品界面中为 32–48px。
+- **卡片内部间距**：32px 用于功能卡片；24px 用于仪表盘原型。
 
 ### 网格与容器
-- 销售页面中心a ~1200px 容器,其梯度网格延伸至上方的边缘至边缘。
-- Pricing collapses 4-up → 2-up → 1-up at 1024 / 768 breakpoints.
-- 板板产品模型使用自己的内部网格(12- 领带桌, 3- 科尔卡格)作为静态复合材料提供.
+- 营销页面居中于一个 ~1200px 容器内，渐变网格从顶部延伸至页面边缘。
+- 价格页在 4 及以上 → 2 及以上 → 1 及以上时，于 1024 / 768 断点处收缩。
+- 仪表盘产品原型使用自身内部网格（12 列表格、3 列卡片网格），以静态组合形式呈现。
 
-### 留白规则
-梯度网格占据了页的上三分之一;下面的白帆是慷慨的加成。 96px,内容收紧到 32px 使用仪表板/定价页面,用户进行比较和采取行动。
+### 空白空间设计哲学
+渐变网格占据页面上三分之一区域；下方白色画布则留有充足内边距。节段间距趋向于 96px，在仪表盘/价格页中用户进行对比与操作时，内容紧缩至 32px。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 | Flat | Default surface |
-| 1 | `box-shadow: rgba(0,55,112,0.08) 0 1px 3px` | Card lift on white |
-| 2 | `box-shadow: rgba(0,55,112,0.08) 0 8px 24px, rgba(0,55,112,0.04) 0 2px 6px` | Floating panels, dashboard mockup chrome |
-| 3 | Gradient mesh backdrop | The brand's primary depth medium — atmospheric color rather than literal shadow |
+| 0 | 平面 | 默认界面底色 |
+| 1 | `box-shadow: rgba(0,55,112,0.08) 0 1px 3px` | 白色背景上的卡片提升量 |
+| 2 | `box-shadow: rgba(0,55,112,0.08) 0 8px 24px, rgba(0,55,112,0.04) 0 2px 6px` | 浮动面板、仪表盘原型边框 |
+| 3 | 渐变网格背景 | 品牌的核心深度介质——大气色而非真实阴影 |
 
 ### 装饰性深度
-梯度网格是深度系统。 执行时是层状的 SVG 或大背景图像, 而不是 CSS 梯度( 实际网格有有机的blob形状, 而不是 CSS 的可解性) 。 网格提供了品牌的签名升降; 字面阴影被保留给产品- UI 模型, 并保持微妙 。
+渐变网格就是深度系统。以分层 SVG 或大背景图实现，而非 CSS 渐变（实际网格包含有机团块形状，无法通过 CSS 渲染）。该网格提供品牌标志性的立体感；真实阴影仅用于产品 UI 原型，且保持微妙。
 
 ## 形状与圆角
 
@@ -205,21 +191,19 @@ When Sohne is unavailable, fall back to **SF Pro Display** at thin weights, then
 | `xl` | `16px` |
 | `pill` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Hairline tags, table chrome |
-| `{rounded.sm}` | 6px | Form inputs |
-| `{rounded.md}` | 8px | Compact cards, alerts |
-| `{rounded.lg}` | 12px | Pricing cards, feature cards |
-| `{rounded.xl}` | 16px | Dashboard product mockup chrome |
-| `{rounded.pill}` | 9999px | All buttons, tag pills |
+| `{rounded.xs}` | 4px | 裁切线标签、表格边框 |
+| `{rounded.sm}` | 6px | 表单输入项 |
+| `{rounded.md}` | 8px | 紧凑卡片、提示框 |
+| `{rounded.lg}` | 12px | 价格卡片、功能卡片 |
+| `{rounded.xl}` | 16px | 仪表盘产品 Mockup 的边框 |
+| `{rounded.pill}` | 9999px | 所有按钮、标签胶囊形组件 |
 
-### 图片形状
-品牌使用 **产品 UI 模型** 盘状复合材料在内部制成 faux IDE/terminal/dashboard 界面框架 `{rounded.lg}` 12px 装有细微的容器 `box-shadow`。真实摄影出现在客户标识条和罕见的案例研究卡中;作为套件处理 4:3 以无影.
+### 摄影几何
+品牌更倾向于使用 **产品 UI Mockup** 而非摄影。仪表盘合成图以伪 IDE/终端/仪表盘边框形式呈现于 `{rounded.lg}` 12px 容器中，带有微妙的 `box-shadow`。真实摄影仅出现在客户 Logo 条和极少数案例研究卡片中；被处理为内嵌的 4:3，无阴影。
 
 ## 组件与状态
 
@@ -243,136 +227,122 @@ When Sohne is unavailable, fall back to **SF Pro Display** at thin weights, then
 | `link-on-light` | `背景色 {colors.canvas} · 文字色 {colors.primary} · 排版 {typography.body-md} · 圆角 {rounded.xs} · 内边距 0px` |
 | `footer-light` | `背景色 {colors.canvas} · 文字色 {colors.ink-mute} · 排版 {typography.caption} · 圆角 {rounded.xs} · 内边距 64px 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary-pill`** ——在全系统主导CTA.
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button-md}`, padding `{spacing.sm} {spacing.lg}` (8px 16px), rounded `{rounded.pill}` 9999px.
-- Pressed state `button-primary-pill-pressed` shifts background to `{colors.primary-press}`.
+**`button-primary-pill`** — 全局主导的 CTA 系统。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `{spacing.sm} {spacing.lg}`（8px 16px），圆角 `{rounded.pill}` 9999px。
+- 按下状态 `button-primary-pill-pressed` 将背景变为 `{colors.primary-press}`。
 
-**`button-secondary`** ——大纲式替代.
-- Background `{colors.canvas}`, text `{colors.primary}`, 1px solid `{colors.primary}` border, same pill geometry.
+**`button-secondary`** — 线条式变体。
+- 背景 `{colors.canvas}`，文字 `{colors.primary}`，1px 实心 `{colors.primary}` 边框，保持相同的胶囊形状。
 
-**`button-on-dark`** ——用于仪表板/暗面.
-- Background `{colors.brand-dark-900}`, text `{colors.on-primary}`, same pill geometry.
+**`button-on-dark`** — 用于仪表盘/深色背景表面。
+- 背景 `{colors.brand-dark-900}`，文字 `{colors.on-primary}`，保持相同的胶囊形状。
 
 ### 卡片与容器
 
-**`card-feature-light`** ——白色的特色解释卡.
-- Background `{colors.canvas}`, padding `{spacing.xxl}`, rounded `{rounded.lg}` 12px, 1px `{colors.hairline}` border, optional Level 1 shadow.
+**`card-feature-light`** — 白色背景上的功能说明卡片。
+- 背景 `{colors.canvas}`，内边距 `{spacing.xxl}`，圆角 `{rounded.lg}` 12px，1px `{colors.hairline}` 边框，可选 Level 1 阴影。
 
-**`card-pricing`** ——标准定价等级.
-- Background `{colors.canvas}`, padding `{spacing.xxl}`, rounded `{rounded.lg}`, 1px `{colors.hairline}` border. Title `{typography.heading-lg}`, price `{typography.display-md}`, body `{typography.body-md}`, CTA pinned bottom as `button-primary-pill`.
+**`card-pricing`** — 标准定价层级。
+- 背景 `{colors.canvas}`，内边距 `{spacing.xxl}`，圆角 `{rounded.lg}`，1px `{colors.hairline}` 边框。标题 `{typography.heading-lg}`，价格 `{typography.display-md}`，正文 `{typography.body-md}`，CTA 固定在底部为 `button-primary-pill`。
 
-**`card-pricing-featured`** 反向的黑暗的层次
-- Background `{colors.brand-dark-900}`, text `{colors.on-primary}`, otherwise identical structure to `card-pricing`. The deep-navy fill is the brand's distinctive featured-tier choice.
+**`card-pricing-featured`** — 反向深色主打层级。
+- 背景`{colors.brand-dark-900}`，文字`{colors.on-primary}`，其余结构与`card-pricing`相同。深海军蓝填充是品牌特有的高级层级选择。
 
-**`card-cream-band`** - 热插曲卡
-- Background `{colors.canvas-cream}`, text `{colors.ink}`, padding `{spacing.xxl}`, rounded `{rounded.lg}`. Used to break up the indigo / white rhythm with warmth.
+**`card-cream-band`** — 温暖的插页卡片。
+- 背景 `{colors.canvas-cream}`，文字 `{colors.ink}`，内边距 `{spacing.xxl}`，圆角 `{rounded.lg}`。用于打破靛蓝/白色节奏的温暖感。
 
-**`card-dashboard-mockup`** ——复合仪表板/产品UI截图.
-- Background `{colors.canvas}`, type `{typography.body-tabular}` (with `tnum`), padding `{spacing.xl}` 24px, rounded `{rounded.lg}` 12px, Level 2 shadow. Often contains nested mini-mockups: code preview + dashboard table + chart card.
+**`card-dashboard-mockup`** — 复合的仪表盘/产品界面截图。
+- 背景 `{colors.canvas}`，字体 `{typography.body-tabular}`（带 `tnum`），内边距 `{spacing.xl}` 24px，圆角 `{rounded.lg}` 12px，层级 2 阴影。常包含嵌套的小样例：代码预览 + 仪表盘表格 + 图表卡片。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准表单字段.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, padding `{spacing.sm} {spacing.md}` (8px 12px), rounded `{rounded.sm}` 6px, 1px `{colors.hairline-input}` border.
-- 焦点状态 `text-input-focused`: 边界交换 `{colors.primary}`.
+**`text-input`** — 标准表单字段。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-md}`，内边距 `{spacing.sm} {spacing.md}`（8px 12px），圆角 `{rounded.sm}` 6px，1px `{colors.hairline-input}` 边框。
+- 聚焦状态 `text-input-focused`：边框切换为 `{colors.primary}`。
 
 ### 导航
 
-**`nav-bar-on-mesh`** ——顶部导航浮在梯度首屏之上.
-- Background `{colors.canvas}` (or transparent depending on scroll), text `{colors.ink}`, padding `{spacing.lg} {spacing.xl}`. Logo wordmark on the left, primary nav center, sign-in + filled `button-primary-pill` on the right.
+**`nav-bar-on-mesh`** — 顶部导航浮于渐变首屏之上。
+- 背景 `{colors.canvas}`（或根据滚动透明），文字 `{colors.ink}`，内边距 `{spacing.lg} {spacing.xl}`。左侧为品牌标志文字，中部为主导航，右侧为登录 + 填充 `button-primary-pill`。
 
-### 胶囊形、标签和芯片
+### 胶囊、标签和芯片
 
-**`pill-tag-soft`** 低调的Indigo标签。
-- Background `{colors.primary-bg-subdued-hover}`, text `{colors.primary-deep}`, type `{typography.micro-cap}`, padding `4px 8px`, rounded `{rounded.pill}`.
+**`pill-tag-soft`** — 柔和的靛蓝标签。
+- 背景 `{colors.primary-bg-subdued-hover}`，文字 `{colors.primary-deep}`，字体 `{typography.micro-cap}`，内边距 `4px 8px`，圆角 `{rounded.pill}`。
 
 ### 标志性组件
 
-**渐变网格后投** 红宝石粉末在页面上三分之一横向模糊,作为SVG或大背景图像执行,不是平坦的CSS梯度(真正的网格有有机斑点形状).
+**渐变网格背景** — 浅奶油 → 冰沙橙 → 薰衣草紫 → 蓝靛 → 红宝石粉，水平模糊过渡覆盖页面上三分之一区域。以 SVG 或大尺寸背景图实现 —— 不是平面 CSS 渐变（真实的网格具有有机的团块形状）。
 
-**复合板模拟器** ——多层福克斯产品-UI组成:左边是IDE面板,仪表板表中心,右边是图表卡,都以小比例在内部提供. `{rounded.lg}` 带有微妙级的容器 2 影子 复合材料是该品牌最有照片的特征.
+**复合仪表盘示意** — 多层仿产品界面组合：左侧为 IDE 区域，中央为仪表盘表格，右侧为图表卡片，均以小尺寸嵌入 `{rounded.lg}` 容器内，并带有微妙的 Level 2 阴影。该复合结构是品牌最常被拍摄的特征。
 
-**Tabular-Figure Money Type** — every number rendering money, count, or transaction value uses `font-feature-settings: "tnum"`. The brand's quiet signal that it's a financial-infrastructure platform.
+**表格图表货币类型** — 每个数字渲染均表示金额、计数或交易值，使用 `font-feature-settings: "tnum"`。品牌无声的信号，表明其为金融基础设施平台。
 
-**`link-on-light`** ——光表面的内含链接.
-- 文字颜色 `{colors.primary}` 交付 `{typography.body-md}`,默认情况下不下划线。
+**`link-on-light`** — 在浅色背景上呈现的内联链接。
+- 文字 `{colors.primary}` 使用 `{typography.body-md}`，默认无下划线。
 
-**`footer-light`** ——全站页脚.
-- Background `{colors.canvas}`, text `{colors.ink-mute}`, type `{typography.caption}`, padding `{spacing.huge} {spacing.xl}` (64px 24px). Holds 4–6 columns of link groups, social icons, and a small legal row.
+**`footer-light`** — 全站页脚。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-mute}`，字体 `{typography.caption}`，内边距 `{spacing.huge} {spacing.xl}`（64px 24px）。包含 4 至 6 列的链接组、社交图标以及一行小型法律声明。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到支付平台时，保持“紫色渐变轻字排版”的视觉层次。用于纯文字公告前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}` 用于填充型 CTA 按钮和内联链接的强调 —— 应稀疏使用，每组仅一个填充按钮。
+- 将渐变网格应用于所有营销首屏主视觉；空白画布风格的首屏主视觉不符合品牌调性。
+- 在显示层级上使用 300 字重，并设置负字间距——细字间距是其典型的排版特征。
+- 在所有金额/数值单元格中使用 `font-feature-settings: "tnum"`。
+- 将 `font-feature-settings: "ss01"` 全局应用于正文元素。
+- 每个功能说明均配以复合的产品 UI 原型图；品牌的论点是“看实际产品”。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 用于填充的CTA和内置链接的强调——它应该保持节制,每个带一个填充的按钮.
-- 将梯度网格应用到每个营销首屏身上;赤裸的canvas首屏感觉离谱.
-- 显示字重级 300 负数 letter-spacing ——细的跟踪是打印的特征.
-- 使用 `font-feature-settings: "tnum"` 。每个货币/数字单元格。
-- 应用 `font-feature-settings: "ss01"` 举世瞩目的是
-- 将每个特性解释与复合产品UI模拟对等;品牌的论据是"看实际产品".
-
-### 应避免的做法
-- Don't bump display weight above 300 — at 400 the brand's editorial air collapses.
-- Don't add new accent colors outside the documented gradient stops (cream / orange / lavender / indigo / ruby / magenta).
-- Don't use the indigo `{colors.primary}` as a body-text color — it's a CTA and link color, not a type color at body size.
-- 下方别收缩按钮 `8px 16px` ——紧身胶囊形是品牌交易感的一部分.
-- Don't render money cells without `tnum` — it breaks the quiet financial-data signature.
-- Don't replace the pill shape with rounded-rectangles for buttons.
+### 不做
+- 不要将显示字重提高到 300 — 在 400 时品牌的内容气质会崩溃。
+- 不要在文档记录的渐变停点之外添加新的强调色（奶油色 / 橙色 / 紫罗兰色 / 蓝紫色 / 红色 / 玫瑰色）。
+- 不要将靛蓝色 `{colors.primary}` 用作正文文字颜色——它是按钮和链接的颜色，而非正文尺寸下的字体颜色。
+- 不要将按钮内边距缩小到低于 `8px 16px` —— 紧凑的胶囊形是品牌交易感的一部分。
+- 不要省略 `tnum` 就渲染金额单元格——这会破坏安静的财务数据风格。
+- 不要将按钮的形状替换为圆角矩形。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Wide | ≥ 1440px | Full gradient mesh edge-to-edge; dashboard composite at full scale |
-| Desktop | 1024–1440px | Default content max-width; pricing 4-up |
-| Tablet | 768–1023px | Pricing 2-up; dashboard composite simplifies to 2 panels |
-| Mobile | < 768px | Pricing 1-up; hamburger nav; display drops 56 → 36px |
+| 宽屏 | ≥ 1440px | 渐变网格完整覆盖边缘；仪表盘合成原型在全尺寸下呈现 |
+| 台式机 | 1024–1440px | 默认内容最大宽度；价格 4 级以上 |
+| 平板 | 768–1023px | 价格 2 及以上；仪表盘合成原型简化为 2 个面板 |
+| 移动端 | < 768px | 价格 1 起；汉堡菜单；显示内容从 56 → 36px |
 
-### 触控区域
-- 胶囊形扣子被击中 ≥ 40×40px 。在较小的屏幕上,按钮大小最多 44×44px 维持WCAG AA.
-- 窗体字段不变 40px 最低身高。
+### 触摸目标
+- 按钮在移动端通过填充缩放达到 ≥ 40×40px。在较小屏幕上，按钮尺寸扩展至 44×44px，以满足 WCAG AAA 标准。
+- 表单字段保持最小高度 40px。
 
-### 窄屏布局调整
-- 显示阶梯级 56 → 48 → 32 → 26 → 22px 穿过断点
-- 移动式上渐变网状重排砖块,以保存洗涤而不会消失.
-- 变板复合材料简化为移动式的单板模型;多层的构件只在桌面+时制作.
-- Pricing tiers stair-step 4-up → 2-up → 1-up.
+### 压缩策略
+- 显示层级在断点处阶梯式变化 56 → 48 → 32 → 26 → 22px。
+- 渐变网格在移动端重新铺砖，以保持视觉效果而不消失。
+- 仪表盘组件在移动端简化为单面板示意图；多层组合仅在桌面端及以上渲染。
+- 价格层级阶梯式 4 起 → 2 起 → 1 起。
 
-### 图片适配
-产品UI复合材料使用 `srcset` 移动作物侧重于最可操作的内板;桌面作物显示完整的多层组成。
+### 图片行为
+产品 UI 组合使用 `srcset`，在主要断点处进行艺术指导裁剪。移动端裁剪聚焦于最易操作的内部面板；桌面端裁剪展示完整的多层组合。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注一个组件.
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{button-primary-pill}-pressed`, `{rounded.pill}`).
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后。
-4. 添加新的变体作为单独的条目.
-5. 默认正文为 `{typography.body-md}` (15px; 使用情况 `{typography.body-tabular}` 用于任何货币/数字单元格。
-6. 应用 `ss01` 在全球范围; `tnum` 数字内容的每个元素。
-7. The gradient mesh is non-negotiable on marketing heroes — bare-canvas heroes break the brand.
+1. 一次只聚焦一个组件。
+2. 直接引用组件名称和令牌（`{colors.primary}`，`{button-primary-pill}-pressed`，`{rounded.pill}`）。
+3. 编辑完成后运行 `npx @google/design.md lint DESIGN.md`。
+4. 新增变体作为独立条目添加。
+5. 正文默认使用 `{typography.body-md}` (15px)；任何涉及金额/数值的单元格使用 `{typography.body-tabular}`。
+6. 在正文上全局应用 `ss01`；在数值内容上按元素应用 `tnum`。
+7. 渐变网格在营销首屏中是不可妥协的——纯白画布的首屏会破坏品牌一致性。
 
 ## 设计词元原值
 

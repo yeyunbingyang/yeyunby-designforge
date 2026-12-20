@@ -1,28 +1,24 @@
 # Wise · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　鼠尾草绿提供柔和背景，亮绿色标出换算操作。费用与到账数值拆行显示。
 
+Wise——全球汇款品牌——以单一标志性配色展现其品牌身份：鲜明的青绿色 `{colors.primary}` (`#9fe870`) 作为主操作按钮和品牌强调色，置于一片浅鼠尾草色调背景 `{colors.canvas-soft}` (`#e8ebe6`) 上，该背景贯穿首屏主视觉区域，搭配近黑色墨色 `{colors.ink}` (`#0e0f0c`) ，并融入品牌底层橄榄色带来的温暖感。该品牌看起来更像一本沉静的北欧杂志，而非银行——留白充足，卡片设计圆润，且在首屏标题中采用异常厚重的无衬线字体，字重 900，承载所有主标题内容。
 
+显示字体是第二重要的视觉表达。专有 `Wise Sans` 字体族在首屏标题中以字重 900 呈现，字号从 64 px 延伸至最大首屏标题的 126 px。品牌将 Wise Sans 900 与 Inter 字体以字重 600 配合用于次级标题展示——粗重专有字体与 Inter 的中性风格形成鲜明对比，建立起独特层级：Wise Sans 用于品牌关键时刻，Inter 用于其余内容。
 
-**中文初译与保留英文 · 待复核**
+卡片均采用胶囊圆角设计 — `{rounded.xl}` 24 px 是品牌的标志性卡片圆角。按钮也采用相同的 24 px 胶囊矩形形状。品牌从未在UI元素上使用锐角；视觉的柔和感是品牌亲和型金融科技语气的一部分。
 
-Wise — the global money-transfer brand — wears its identity in a single signature pairing: a vivid lime-green `{colors.primary}` (`#9fe870`) used as the CTA pill and brand accent, set against a pale sage-tinted canvas `{colors.canvas-soft}` (`#e8ebe6`) that runs across the hero band, and a near-black ink `{colors.ink}` (`#0e0f0c`) with a hint of warmth from the brand's underlying olive cast. The brand reads more like a calm Scandinavian magazine than a bank — generous whitespace, large rounded cards, and an unusually heavy display sans set at weight 900 carrying every hero headline.
-
-Display typography is the second decisive voice. The proprietary `Wise Sans` family carries hero displays at weight 900 in scales from 64 px up to 126 px on the largest hero. The brand pairs Wise Sans 900 with Inter at weight 600 for sub-displays — the contrast between the chunky proprietary face and Inter's neutrality creates a particular hierarchy: Wise Sans for the brand moment, Inter for everything else.
-
-Cards are universally pill-rounded — `{rounded.xl}` 24 px is the brand's signature card radius. Buttons take the same 24 px pill-rectangle shape. The brand never uses sharp corners on UI elements; the visual softness is part of the friendly fintech voice.
-
-**关键特征 :**
-- 单一的石灰绿色CTA强调色 `{colors.primary}` (`#9fe870`)——品牌通用主动作颜色,无第二强调色.
-- Two-face display typography — Wise Sans (proprietary, weight 900, hero scale) + Inter (weight 600, sub-display scale). The contrast is the brand's typographic story.
-- `{rounded.xl}` 24 px is the canonical card and button radius. Generous, friendly.
-- 圣丁型页面底色 `{colors.canvas-soft}` (`#e8ebe6`)是品牌的首屏表面;白色 `{colors.canvas}` 用于在圣人乐队内打牌。
-- 完整的语义调色板:正绿色家族,警告黄色家族,负红色家族——每个都记载有内容/悬浮/活跃的变种,用于产品内部使用.
-- 首屏上的货币转换卡——品牌的签名互动组件,托管从/到数量输入.
+**关键特性：**
+- 一个单色青绿色CTA强调色 `{colors.primary}` (`#9fe870`) — 品牌的通用主要操作色。不使用第二强调色。
+- 双面显示字体 — Wise Sans（自有字体，字重 900，首屏尺寸）+ Inter（字重 600，次级显示尺寸）。对比度构成了品牌字体叙事。
+- `{rounded.xl}` 24 px 是卡片和按钮的标准圆角。宽裕、亲和。
+- 桑绿色调画布 `{colors.canvas-soft}` (`#e8ebe6`) 是品牌的首屏底色；白色 `{colors.canvas}` 仅用于桑绿色带内的卡片。
+- 完整的语义色系：正向绿色系列、警告黄色系列、负向红色系列 — 每个系列均配有产品内使用的内容/悬停/激活变体并已文档化。
+- 首屏上的货币转换卡片 — 品牌的标志性交互组件，包含从/到金额输入框。
 
 ## 配色
 
@@ -53,38 +49,36 @@ Cards are universally pill-rounded — `{rounded.xl}` 24 px is the brand's signa
 | `accent-orange` | `#ffc091` | `强调` |
 | `accent-cyan` | `#38c8ff` | `强调` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **Wise Green** (`{colors.primary}` — `#9fe870`)：品牌的通用CTA颜色。每一个主操作按钮、每一个“转账”胶囊按钮、品牌的logo强调色。
+- **Wise Green Hover** (`{colors.primary-active}` — `#cdffad`): 活跃状态的浅绿色。
+- **Wise Green Neutral** (`{colors.primary-neutral}` — `#c5edab`): 中饱和度的绿色，用作中性活跃填充。
+- **Wise Green Pale** (`{colors.primary-pale}` — `#e2f6d5`): 最浅的绿色，用于柔和的表面渐变/徽章背景。
 
-### 品牌色与强调色
-- **Wise 绿色** (`{colors.primary}` — `#9fe870`:品牌通用CTA颜色,每按首键,每"送钱"丸,品牌标志强调色.
-- **Wise 绿色的霍夫** (`{colors.primary-active}` — `#cdffad`: 活动状态的浅绿色.
-- **Wise 绿色中立** (`{colors.primary-neutral}` — `#c5edab`: 中饱和绿色用作中性活性填充.
-- **Wise Green Pale** (`{colors.primary-pale}` — `#e2f6d5`): The lightest green for soft surface tints / badge backgrounds.
+### 界面底色
+- **Canvas** (`{colors.canvas}` — `#ffffff`): 卡片内部的纯白色。
+- **Canvas Soft** (`{colors.canvas-soft}` — `#e8ebe6`): 萨格色调的页面背景，定义品牌情绪。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#ffffff`:纯白为卡内置.
-- **软画帘** (`{colors.canvas-soft}` — `#e8ebe6`: 圣洁的页面背景,定义品牌的心情.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#0e0f0c`:近黑带有橄榄暖的提示——品牌默认文字和标题颜色.
-- **墨水深处** (`{colors.ink-deep}` — `#163300`:正态表面使用的深层森林绿色墨水.
-- **体质** (`{colors.body}` — `#454745`: 副正文.
-- **静音** (`{colors.mute}` — `#868685`:最低优先的文本——标题,占位符,精细的打印.
+### 文字
+- **Ink** (`{colors.ink}` — `#0e0f0c`): 接近黑色，带有橄榄色暖调——品牌默认的文本和标题颜色。
+- **Ink Deep** (`{colors.ink-deep}` — `#163300`): 深森林绿墨，用于正向状态表面。
+- **Body** (`{colors.body}` — `#454745`): 次级正文文本。
+- **Mute** (`{colors.mute}` — `#868685`): 最低优先级的文本——副标题、占位符、细小印刷。
 
 ### 语义色
-- **Positive** (`{colors.positive}` — `#2ead4b`): Success indicator.
-- **Positive Deep** (`{colors.positive-deep}` — `#054d28`): Pressed positive state.
-- **警告** (`{colors.warning}` — `#ffd11a`: 注意指标。
-- **深处警告** (`{colors.warning-deep}` — `#b86700`:按下警告,请回答。
-- **警告内容** (`{colors.warning-content}` — `#4a3b1c`: 警告表面的文字.
-- **负数** (`{colors.negative}` — `#d03238`: 破坏/错误红色.
-- **负深** (`{colors.negative-deep}` — `#a72027`:按破坏性.
-- **负暗** (`{colors.negative-darkest}` — `#a7000d`: 最高强调的破坏性文字.
-- **负 Bg** (`{colors.negative-bg}` — `#320707`: 黑暗的马龙,用于破坏性呼喊背景.
+- **Positive** (`{colors.positive}` — `#2ead4b`): 成功提示。
+- **Positive Deep** (`{colors.positive-deep}` — `#054d28`): 按下后的正向状态。
+- **Warning** (`{colors.warning}` — `#ffd11a`): 警告提示。
+- **Warning Deep** (`{colors.warning-deep}` — `#b86700`): 按下后的警告状态。
+- **Warning Content** (`{colors.warning-content}` — `#4a3b1c`): 警告表面的文本。
+- **Negative** (`{colors.negative}` — `#d03238`): 破坏性/错误红色。
+- **Negative Deep** (`{colors.negative-deep}` — `#a72027`): 按下的破坏性状态。
+- **负最深** (`{colors.negative-darkest}` — `#a7000d`): 最高强调的破坏性文本。
+- **负背景** (`{colors.negative-bg}` — `#320707`): 深酒红，用于破坏性提示背景。
 
-### 品牌-高等教育
-- **亚青橙** (`{colors.accent-orange}` — `#ffc091`: 说明性内容/定价卡内使用的亮桃.
-- **青色青色调** (`{colors.accent-cyan}` — `#38c8ff`: 亮天蓝色作为第三插图强调色使用.
+### 品牌强调色 — 三级
+- **强调橙色** (`{colors.accent-orange}` — `#ffc091`): 明亮的桃色，用于示意图内容/定价卡片内部。
+- **强调青色** (`{colors.accent-cyan}` — `#38c8ff`): 明亮的天蓝色，用作三级示意图强调色。
 
 ## 字体排版
 
@@ -107,40 +101,38 @@ Cards are universally pill-rounded — `{rounded.xl}` 24 px is the brand's signa
 | `caption` | `Inter, system-ui, sans-serif` | `12px` | `400` | `16px` | `未指定` |
 | `button-md` | `Inter, system-ui, sans-serif` | `16px` | `600` | `24px` | `未指定` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-两人的面孔 系统梯子:
-1. **Wise Sans** — proprietary geometric sans with an unusually heavy weight 900 used for all hero displays. The face is the brand's typographic signature. Always at weight 900, never lighter on the marketing surface.
-2. **Inter** 用于子播放(字重) 600),所有身体,并形成标签。 `font-feature-settings: "calt"` 用于背景替代。
+两种字体构成系统层级：
+1. **Wise Sans** — 自研几何无衬线字体，采用异常厚重的字重 900，用于所有首屏主视觉。该字体是品牌的排版标志。始终为字重 900，在营销界面中绝不更轻。
+2. **Inter** — 用于次级展示（字重 600）、正文内容和表单标签。内置 `font-feature-settings: "calt"` 以支持上下文变体。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-mega}` | 126px | 900 | 107.1px | 0 | Hero stencil at maximum scale. |
-| `{typography.display-xxl}` | 96px | 900 | 81.6px | 0 | Sub-hero scale. |
-| `{typography.display-xl}` | 64px | 900 | 54.4px | 0 | Standard hero headline. |
-| `{typography.display-lg}` | 47px | 400 | 70.5px | -0.108px | Lighter sub-display. |
-| `{typography.display-md}` | 40px | 900 | 34px | 0 | Section / card headlines. |
-| `{typography.display-sm}` | 32px | 600 | 38.4px | -0.96px | Inter-rendered section headings. |
-| `{typography.display-xs}` | 24px | 600 | 31.2px | -0.48px | Sub-section displays. |
-| `{typography.body-lg}` | 20px | 400 | 30px | 0 | Lead paragraphs. |
-| `{typography.body-md}` | 16px | 400 | 24px | 0 | Default body. |
-| `{typography.body-md-strong}` | 16px | 600 | 24px | 0 | Bold inline body. |
-| `{typography.body-sm}` | 14px | 400 | 20px | 0 | Secondary body. |
-| `{typography.body-sm-strong}` | 14px | 600 | 20px | 0 | Bold caption / nav-link. |
-| `{typography.caption}` | 12px | 400 | 16px | 0 | Fine print. |
-| `{typography.button-md}` | 16px | 600 | 24px | 0 | Button label. |
+| `{typography.display-mega}` | 126px | 900 | 107.1px | 0 | 首屏主视觉在最大尺度下。 |
+| `{typography.display-xxl}` | 96px | 900 | 81.6px | 0 | 次首屏尺度。 |
+| `{typography.display-xl}` | 64px | 900 | 54.4px | 0 | 标准首屏标题。 |
+| `{typography.display-lg}` | 47px | 400 | 70.5px | -0.108px | 较轻的次级展示。 |
+| `{typography.display-md}` | 40px | 900 | 34px | 0 | 小节/卡片标题。 |
+| `{typography.display-sm}` | 32px | 600 | 38.4px | -0.96px | 由 Inter 渲染的小节标题。 |
+| `{typography.display-xs}` | 24px | 600 | 31.2px | -0.48px | 次级小节展示。 |
+| `{typography.body-lg}` | 20px | 400 | 30px | 0 | 首屏主视觉段落。|
+| `{typography.body-md}` | 16px | 400 | 24px | 0 | 默认正文。|
+| `{typography.body-md-strong}` | 16px | 600 | 24px | 0 | 加粗的行内正文。|
+| `{typography.body-sm}` | 14px | 400 | 20px | 0 | 次要正文。|
+| `{typography.body-sm-strong}` | 14px | 600 | 20px | 0 | 加粗的副标题/导航链接。|
+| `{typography.caption}` | 12px | 400 | 16px | 0 | 细体说明文字。|
+| `{typography.button-md}` | 16px | 600 | 24px | 0 | 按钮标签。|
 
-### 原则
-- **Weight 900 for hero, weight 600 for everything else.** The brand's display ceiling is full-black weight; everything below is semibold.
-- **Wise Sans 以品牌之声, Inter 用于实用性。** 严格角色分离.
+### 排版原则
+- **首屏区使用字重 900，其余部分使用字重 600。** 品牌的显示上限为全黑字重；所有低于该字重的均为粗体。
+- **Wise Sans 用于品牌语调，Inter 用于实用性。** 严格的角色分离。
 
-### 替代字体
-Wise Sans 专有。开源替代品 :
-- **显示** — *Inter* 字重 900 或 *曼罗普* 字重 800 / 900 捕捉几何重度。 *Geist* 字重 800 是一个可通过的第二个选择。
-- **Sub-display + body** — *Inter* is the brand's actual second face.
+### 关于字体替代方案
+Wise Sans 为专有字体。开源替代方案：
+- **显示** — *Inter* 字重 900 或 *Manrope* 字重 800 / 900 营造出几何上的厚重感。*Geist* 字重 800 是可接受的备选方案。
+- **副显示 + 正文** — *Inter* 是品牌的实际第二字体。
 
 ## 布局与间距
 
@@ -157,50 +149,44 @@ Wise Sans 专有。开源替代品 :
 | `2xl` | `32px` |
 | `3xl` | `48px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4 px.
-- **脚本**: `{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 24 px · `{spacing.2xl}` 32 px · `{spacing.3xl}` 48 px.
-- **分区编栏**: 带使用 `{spacing.3xl}` 48 px 桌面上上下下层。
-- **纸牌内部**: 牌数 `{spacing.xl}` 24 px.
+- **基础单位**：4 px。
+- **图标**：`{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 24 px · `{spacing.2xl}` 32 px · `{spacing.3xl}` 48 px。
+- **区块内边距**：桌面端区块顶部和底部使用 `{spacing.3xl}` 48 px。
+- **卡片内部**：卡片内边距为 `{spacing.xl}` 24 px。
 
 ### 网格与容器
-- 销售集装箱中心 ~1200 px.
-- 首屏:在桌面上进行分割布局(左头,货币转换卡右);在移动时堆叠.
-- Feature grids: 2-up / 3-up at desktop.
+- 广告容器间距设置为约 1200 px。
+- 首屏：桌面端采用分栏布局（标题在左，货币转换卡片在右）；移动端采用堆叠布局。
+- 功能网格：桌面端 2 列及以上 / 3 列及以上。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 768px | Hero stacks; converter card full-width below headline; grids 1-up. |
-| Tablet | 768–1023px | Grids 2-up. |
-| Desktop | ≥ 1024px | Hero split; full grids. |
+| 移动端 | < 768px | 首屏主视觉堆叠；转换卡片位于标题下方且全宽；网格布局 1 列。|
+| 平板 | 768–1023px | 网格布局 2 列。|
+| 台式机 | ≥ 1024px | 首屏主视觉分栏；全宽网格布局。|
 
-#### 触控区域
-按钮渲染 ~48 px 高( 高)12 垂直粘贴+ 24 。) 。 WCAG AAA , 在所有宽度。
+#### 触摸目标
+按钮高度为 ~48 px（垂直内边距 12 + 行高 24）。所有宽度下均符合 WCAG AAA 标准。
 
-#### 图片适配
-摄影作品稀少;品牌更喜欢在卡片内刻有说明性的SVG和产品模型. 乡村旗缩略图出现在货币行内.
+#### 图片行为
+摄影元素较少；品牌更偏好在卡片中使用示意性 SVG 图形和产品效果图。国家旗帜缩略图出现在货币行内。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**保留英文原文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Level 0 — Flat | No shadow, no border. | Default. |
-| Level 1 — Hairline on Dark | 1 px solid `{colors.ink}` border. | Tertiary outline buttons, form inputs. |
-| Level 2 — Soft Card | Implicit Level 0 white card sitting on sage canvas — the surface contrast IS the elevation. | Cards on the sage hero band. |
+| 级别 0 — 平面 | 无阴影，无边框。| 默认状态。|
+| 级别 1 — 暗色细线 | 1 px 实线 `{colors.ink}` 边框。| 三级轮廓按钮、表单输入框。|
+| 级别 2 — 软卡片 | 隐式级别 0 的白色卡片置于 sage 背景上——表面对比度即为层级感。| sage 首屏主视觉带上的卡片。|
 
-The brand uses surface contrast (`{colors.canvas-soft}` background vs `{colors.canvas}` cards) as the primary elevation cue.
+品牌通过底色对比（`{colors.canvas-soft}` 背景与 `{colors.canvas}` 卡片）作为主要的层级提示。
 
 ## 形状与圆角
 
@@ -216,19 +202,17 @@ The brand uses surface contrast (`{colors.canvas-soft}` background vs `{colors.c
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Full-bleed bands. |
-| `{rounded.sm}` | 8px | Inline pills, small badges. |
-| `{rounded.md}` | 12px | Form inputs, smaller chrome. |
-| `{rounded.lg}` | 16px | Mid-size cards. |
-| `{rounded.xl}` | 24px | The brand's canonical button + card radius. |
-| `{rounded.pill}` | 9999px | Status pills and full-radius accents. |
-| `{rounded.full}` | 9999px | Circular icon containers. |
+| `{rounded.none}` | 0px | 全屏带状区域。|
+| `{rounded.sm}` | 8px | 行内胶囊按钮、小徽章。|
+| `{rounded.md}` | 12px | 表单输入框、更小的 chrome。|
+| `{rounded.lg}` | 16px | 中等尺寸卡片。|
+| `{rounded.xl}` | 24px | 品牌标准按钮与卡片的圆角。|
+| `{rounded.pill}` | 9999px | 状态胶囊按钮和全圆角强调色。|
+| `{rounded.full}` | 9999px | 圆形图标容器。|
 
 ## 组件与状态
 
@@ -265,127 +249,121 @@ The brand uses surface contrast (`{colors.canvas-soft}` background vs `{colors.c
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.canvas-soft} · 圆角 {rounded.xl} · 内边距 {spacing.3xl} · 图注排版 {typography.body-md}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.canvas} · 圆角 {rounded.xl} · 内边距 {spacing.md} {spacing.lg} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** 石灰绿色的CTA胶囊形
-- Background `{colors.primary}`, text `{colors.on-primary}`, label `{typography.button-md}`, padding `{spacing.md} {spacing.xl}`, shape `{rounded.xl}` 24 px.
+**`button-primary`** — 绿色的主操作胶囊按钮。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，标签 `{typography.button-md}`，内边距 `{spacing.md} {spacing.xl}`，形状 `{rounded.xl}` 24 px。
 
-**`button-secondary`** - 圣丁型二级
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, same typography / padding / shape.
+**`button-secondary`** — 淡 sage 色的次级样式。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，相同字体 / 内边距 / 形状。
 
-**`button-tertiary`** ——白大纲第三.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, same typography / padding / shape.
+**`button-tertiary`** — 白色轮廓的三级样式。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，相同字体/内边距/形状。
 
-**`button-icon-circular`** - 电话 circular 图标按钮。
-- Background `{colors.canvas}`, ink icon, shape `{rounded.full}`.
+**`button-icon-circular`** — 圆形图标按钮。
+- 背景 `{colors.canvas}`，墨色图标，形状 `{rounded.full}`。
 
 ### 卡片与容器
 
-**`card-content`** ——默认白牌.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.xl}`, shape `{rounded.xl}`. No border, sits on sage canvas.
+**`card-content`** — 默认白色卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.xl}`，形状 `{rounded.xl}`。无边框，置于 sage 背景上。
 
-**`card-feature-sage`** ——圣情特写卡.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.xl}`, shape `{rounded.xl}`.
+**`card-feature-sage`** — 淡 sage 色的特性卡片。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，内边距 `{spacing.xl}`，形状 `{rounded.xl}`。
 
-**`card-feature-green`** ——软绿色特色卡.
-- Background `{colors.primary-pale}`, text `{colors.ink}`, padding `{spacing.xl}`, shape `{rounded.xl}`.
+**`card-feature-green`** — 柔绿色调的特性卡片。
+- 背景 `{colors.primary-pale}`，文字 `{colors.ink}`，内边距 `{spacing.xl}`，形状 `{rounded.xl}`。
 
-**`card-feature-dark`** ——极性-闪烁的暗卡带有绿色文字.
-- Background `{colors.ink}`, text `{colors.primary}` (Wise green!), padding `{spacing.xl}`, shape `{rounded.xl}`. Used for promotional moments.
+**`card-feature-dark`** — 绿色文字的深色卡片（极性反转）。
+- 背景 `{colors.ink}`，文字 `{colors.primary}`（智慧绿色！），内边距 `{spacing.xl}`，形状 `{rounded.xl}`。用于促销场景。
 
-**`currency-converter-card`** ——品牌的签名交互式部件.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, padding `{spacing.xl}`, shape `{rounded.xl}`. Hosts from/to amount inputs + currency selectors.
+**`currency-converter-card`** — 品牌标志性交互组件。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，内边距 `{spacing.xl}`，形状 `{rounded.xl}`。包含从/到金额输入框 + 货币选择器。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——文体文字输入.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, body in `{typography.body-md}`, padding `{spacing.md} {spacing.lg}`, shape `{rounded.md}`.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，正文使用 `{typography.body-md}`，内边距 `{spacing.md} {spacing.lg}`，形状 `{rounded.md}`。
 
 ### 导航
 
-**`nav-bar`** - 电话 sticky 顶级导航
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.xl}`.
+**`nav-bar`** — 固定在顶部的导航栏。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.md} {spacing.xl}`
 
-**`nav-link`** ——在导航内链接项目.
-- 文字颜色 `{colors.ink}`,设置在 `{typography.body-sm-strong}`.
+**`nav-link`** — 导航栏内的链接项。
+- 文字 `{colors.ink}`，使用 `{typography.body-sm-strong}` 字体。
 
-**`footer`** 黑暗脚步乐队。
-- Background `{colors.ink}`, text `{colors.canvas-soft}`, padding `{spacing.3xl} {spacing.xl}`. Body in `{typography.body-sm}`.
+**`footer`** — 黑色底部栏。
+- 背景 `{colors.ink}`，文字 `{colors.canvas-soft}`，内边距 `{spacing.3xl} {spacing.xl}`。正文使用 `{typography.body-sm}`。
 
 ### 标志性组件
 
-**`hero-band`** ——圣人坎瓦斯首屏乐队.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.3xl} {spacing.xl}`. Headline in `{typography.display-mega}` (Wise Sans weight 900).
+**`hero-band`** — 首屏主视觉带。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，内边距 `{spacing.3xl} {spacing.xl}`。标题使用 `{typography.display-mega}`（Wise Sans 字重 900）。
 
-**`hero-band-dark`** 极地飞扬的黑暗首屏
-- Background `{colors.ink}`, text `{colors.primary}` (Wise green headline on near-black!), same padding / scale.
+**`hero-band-dark`** — 反向极性暗色主视觉。
+- 背景 `{colors.ink}`，文字 `{colors.primary}`（近黑色背景上的智慧绿色标题！），相同内边距 / 缩放。
 
-**`content-band`** ——追随首屏的白色内容乐队.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.3xl} {spacing.xl}`. Section headline in `{typography.display-md}`.
+**`content-band`** — 随后出现的白色内容带。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.3xl} {spacing.xl}`。小节标题使用 `{typography.display-md}`。
 
-**`badge-positive`** 阳性状态胶囊形。
-- Background `{colors.primary-pale}`, text `{colors.positive-deep}`, body in `{typography.body-sm-strong}`, padding `{spacing.xs} {spacing.md}`, shape `{rounded.pill}`.
+**`badge-positive`** — 正向状态胶囊。
+- 背景 `{colors.primary-pale}`，文字 `{colors.positive-deep}`，正文使用 `{typography.body-sm-strong}`，内边距 `{spacing.xs} {spacing.md}`，形状 `{rounded.pill}`。
 
-**`badge-negative`** - 负状态胶囊形。
-- Background `{colors.negative-bg}`, text white, body in `{typography.body-sm-strong}`, padding `{spacing.xs} {spacing.md}`, shape `{rounded.pill}`.
+**`badge-negative`** — 负向状态胶囊。
+- 背景 `{colors.negative-bg}`，文字为白色，正文使用 `{typography.body-sm-strong}`，内边距 `{spacing.xs} {spacing.md}`，形状 `{rounded.pill}`。
 
-### 组合示例
+### 示例（示意性）
 
-> 以下组合场景由 `scripts/derive-examples-block.mjs` 生成。各 `ex-*` 条目复用品牌基础样式，供 `/preview-design` 和 `/generate-kit` 以统一风格呈现同一套 10 个示例。`TO_FILL` 提示有待核对的基础样式。
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游消费者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。`TO_FILL` 标记表示缺失的组件 —— 在 LLM 判断阶段解决。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`**：面向 SaaS / B2B 场景的套餐权益摘要卡。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`**：SaaS / B2B 订阅摘要，每个附加项单独列出。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到跨境支付时，保持“鼠尾草底亮绿操作”的视觉层次。用于深夜影音前，先复核信息密度与主操作的可见性。
 
+### 做
+- 每个主操作按钮保留 `{colors.primary}` 智慧绿色。青绿色胶囊是品牌的转化标志。
+- 首屏标题使用 `{typography.display-mega}` / `{typography.display-xl}` Wise Sans 字重 900。绝不更轻。
+- 按钮和卡片使用 `{rounded.xl}` 24 px。 generous 圆角是品牌亲和力的标志。
+- 页面底色循环使用 `{colors.canvas-soft}` 智慧画布 → `{colors.canvas}` 白色卡片。底色对比体现层级。
+- 使用完整的语义色系（正向 / 警告 / 负向）用于产品内状态展示——绝不将智慧绿色作为成功指示，因为它本身就是品牌 CTA。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` Wise 石灰绿胶囊形是品牌的转换标志
-- Set hero headlines in `{typography.display-mega}` / `{typography.display-xl}` Wise Sans weight 900. Never lighter.
-- 使用 `{rounded.xl}` 24 px 宽宏大量半径是品牌的友好签名。
-- 循环页面表面在 `{colors.canvas-soft}` 圣人页面底色 – `{colors.canvas}` 白色牌,表面对比带高
-- Use the full semantic palette (positive / warning / negative) for in-product status — never repurpose Wise green as success indicator since it IS the brand CTA.
-
-### 应避免的做法
-- Don't introduce a second brand accent. Wise green is the sole identity colour.
-- Don't render the hero in weight 700 or lighter. The brand's display weight is 900.
-- Don't render CTAs as sharp rectangles. The 24 px pill geometry is non-negotiable.
-- Don't pair the green CTA with a green background. The brand always sits Wise green on neutral surfaces (sage / white / ink).
-- Don't replace Wise Sans with a generic geometric sans for hero typography — the proprietary face IS the brand's voice.
+### 不做
+- 不引入第二个品牌强调色。Wise Green 是唯一的身份色。
+- 不将首屏文字使用 700 或更轻的字重。品牌的显示字重是 900。
+- 不将CTA设计为尖角矩形。24 px 的胶囊形状是不可更改的。
+- 不将绿色CTA搭配绿色背景。品牌始终将Wise Green置于中性背景上（sage / white / ink）。
+- 不用通用几何无衬线字体替代Wise Sans进行首屏文字排版——专有字体本身就是品牌的声调。
 
 ## 设计词元原值
 

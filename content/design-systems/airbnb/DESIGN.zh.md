@@ -1,237 +1,226 @@
 # Airbnb · 设计规范
 
-**说明**　正文含机器初译。检测到译文异常的条目保留英文，文末保留原始设计词元。
-
-
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
-Airbnb is the canonical example of a generous, photography-led consumer marketplace. The base canvas is **pure white** (`{colors.canvas}` — #ffffff) with deep near-black ink (`{colors.ink}` — #222222) for headlines and body, and a single voltage of **Rausch** (`{colors.primary}` — #ff385c) carrying every primary CTA, the search-button orb, the heart save state, and inline brand links. There is no secondary brand color in mainline marketing — the **Luxe purple** (`{colors.luxe}` — #460479) and **Plus magenta** (`{colors.plus}` — #92174d) tokens are sub-brand accents that only appear inside Airbnb Luxe / Plus contexts.
+Airbnb 是以大幅摄影和宽松留白为特色的消费交易平台。页面底色为 **纯白色**（`{colors.canvas}` — #ffffff），标题和正文使用深近黑色墨水（`{colors.ink}` — #222222），所有主要的 CTA（如搜索按钮、心形收藏状态、行内品牌链接）均采用单一的 **Rausch**（`{colors.primary}` — #ff385c）色。主营销中没有次级品牌色——**Luxe 紫色**（`{colors.luxe}` — #460479）和 **Plus 玫瑰红**（`{colors.plus}` — #92174d）仅作为子品牌点缀，仅在 Airbnb Luxe / Plus 的特定场景中出现。
 
-Type runs **Airbnb Cereal VF** (a custom variable font Airbnb licenses), with **Circular** as the historic in-house fallback and a system stack underneath. Cereal sits at modest weights — display headlines render at 22–28px in weight 500–600, not the heavy 700+ weights that financial or enterprise systems lean on. The hero h1 ("Inspiration for future getaways") on the homepage is just 28px / 700, which would feel small on a typical SaaS page; here it works because the layout leans on photography (city collage, property cards) for visual weight rather than typographic muscle.
+主字体为 **Airbnb Cereal VF**，这是 Airbnb 获授权使用的定制可变字体。备用字体为早期使用的 **Circular**，最后回退到系统字体栈。展示标题字号为 22–28px，字重 500–600，不采用金融或企业界面常用的 700+ 粗体。首页首屏的 h1“未来度假灵感”仅为 28px / 700。放在常见的 SaaS 页面中，这个标题会显得偏小。这里的视觉重心由城市拼贴和房源照片承担，无须加重标题。
 
-The shape language is **soft**. Buttons are 8px radius (`{rounded.sm}`), property cards are ~14px (`{rounded.md}`), the search bar is fully pill-shaped (`{rounded.full}`), wishlist hearts and search orbs are circles (`{rounded.full}`), and category strip rounded corners run at 32px (`{rounded.xl}`). There is essentially no hard corner anywhere except the body grid itself — every interactive element is rounded.
+形状语言是**柔和**的。按钮为 8px 圆角 (`{rounded.sm}`)，房源卡片为 ~14px (`{rounded.md}`)，搜索栏为完全胶囊形 (`{rounded.full}`)，心形收藏按钮和圆形搜索按钮为圆形 (`{rounded.full}`)，分类条的圆角为 32px (`{rounded.xl}`)。除正文网格本身外，几乎没有任何硬角——所有交互元素都是圆角的。
 
-**关键特征 :**
-- 单声调 color: `{colors.primary}` (#ff385c ——"Rausch")搭载着每一个初级CTA,搜索球体,心存状态,以及品牌字号. 使用很少——大多数页都是. 90% 白色+墨水加一两个劳施瞬间.
-- Custom variable type: `Airbnb Cereal VF`. Display weights sit at 500–700, body at 400. Modest weight is intentional — the system trusts photography for visual heft.
-- Three-product top nav: Homes, Experiences, Services — each with a hand-illustrated 32px icon and "NEW" badges (`{component.new-tag}`) on the two newer products. Active tab uses an underline rule (`{component.product-tab-active}`).
-- Pill-shaped global search bar: white surface, fully rounded (`{rounded.full}`), divided by 1px hairlines into Where / When / Who segments, terminated by a circular Rausch search orb (`{component.search-orb}`).
-- 属性卡是照片第一: aspect-ratio 矩形为 `{rounded.md}` 角剪,可刷的图像旋转木马, "贵宾最喜欢的"浮标 左上,心脏图标右上,然后 4–5 线条 meta 下方,我们来
-- 编辑降(footer,语言采摘者)是白帆上方的干净文本列——没有卡片表面,没有阴影.
-- 设计系统在一层阴影层上盖上高度(`box-shadow: rgba(0,0,0,0.02) 0 0 0 1px, rgba(0,0,0,0.04) 0 2px 6px, rgba(0,0,0,0.1) 0 4px 8px`) ——用于悬浮卡和搜索/账户下架.
-- 8px 基底间隔系统,主要各节均位于 `{spacing.section}` (64px)——慷慨但气息不够,感觉有编辑杂志的美景;市场密度要求每卷卷多张牌.
-
+**关键特性：**
+- 单一强调色：`{colors.primary}` (#ff385c — "Rausch") 负责所有主操作按钮、圆形搜索按钮、收藏状态和品牌标志。使用极为克制——大多数页面为 90% 白色 + 墨色，仅包含一到两个 Rausch 高光。
+- 定制可变字体：`Airbnb Cereal VF`。显示字重为 500–700，正文为 400。这里有意控制字重——系统信任摄影来提供视觉重量。
+- 顶部三项产品导航：房源、体验、服务——每个项目配有手绘 32px 图标，两个较新的产品带有 "NEW" 标签 (`{component.new-tag}`)。当前激活的标签使用下划线规则 (`{component.product-tab-active}`)。
+- 胶囊形全局搜索栏：白色底色，完全圆角 (`{rounded.full}`)，用 1px 细线分割为 Where / When / Who 三个区域，末端为Rausch 色圆形搜索按钮 (`{component.search-orb}`)。
+- 房源卡片以图片为主：采用宽高比矩形，四角采用 `{rounded.md}`，支持滑动的图片轮播，左上角显示“客人最爱”浮动徽章，右上角显示心形图标，下方依次为 4–5 行元数据。
+- 专题下拉菜单（底部、语言选择器）为简洁的纯文本列，覆盖白色画布——无卡片背景，无阴影。
+- 设计系统将层级阴影限制在一级（`box-shadow: rgba(0,0,0,0.02) 0 0 0 1px, rgba(0,0,0,0.04) 0 2px 6px, rgba(0,0,0,0.1) 0 4px 8px`）——用于悬停浮起的卡片和搜索/账户下拉菜单。
+- 8px 基础间距系统，主要区块间距为 `{spacing.section}`（64px）——宽松但不空旷，避免呈现杂志式编辑风格；市场区内容密度要求每滚动显示更多卡片。
 
 ## 配色
 
-### 品牌色与强调色
-- **劳施** (`{colors.primary}` — #ff385c:单品牌颜色 用于初级CTA背景(Reserve,Continent),搜索 Ob,地产卡上心脏保存状态,以及内置品牌链接,消费者旅行中最可识别的颜色.
-- **活跃的劳施** (`{colors.primary-active}` — #e00b41: 压/指向下变体——略多饱和. 使用于 `{component.button-primary-active}`.
-- **劳施已禁用** (`{colors.primary-disabled}` — #ffd1da:一种在残废的CTA上使用的苍白的锡.
-- **Luxe Purple** (`{colors.luxe}` — #460479): Sub-brand accent for Airbnb Luxe. Only appears inside Luxe-branded surfaces — never in mainline marketing.
-- **Plus Magenta** (`{colors.plus}` — #92174d): Sub-brand accent for Airbnb Plus. Same scoping as Luxe — sub-product only.
+### 品牌与强调色
+- **Rausch**（`{colors.primary}` — #ff385c）：单一品牌色。用于主操作按钮背景（预订、继续）、搜索圆球、房源卡片的心形收藏按钮形状态，以及内联品牌链接。是消费者旅行中最易识别的颜色。
+- **Rausch Active**（`{colors.primary-active}` — #e00b41）：点击/按下状态变体——饱和度稍高。用于 `{component.button-primary-active}`。
+- **Rausch Disabled**（`{colors.primary-disabled}` — #ffd1da）：用于禁用操作按钮的浅色变体。
+- **Luxe Purple** (`{colors.luxe}` — #460479): Airbnb Luxe 品牌的辅助色。仅出现在 Luxe 品牌界面中 —— 从不用于主营销内容。
+- **Plus Magenta** (`{colors.plus}` — #92174d): Airbnb Plus 品牌的辅助色。范围与 Luxe 相同 —— 仅用于子产品场景。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #ffffff:每个公共页面的默认页面层. Airbnb 公共网络上没有暗模式。
-- **表面软** (`{colors.surface-soft}` — #f7f7f7:最轻的填充器——用于残基, sub-nav 悬浮背景, 和内置搜索过滤带。
-- **表面坚固** (`{colors.surface-strong}` — #f2f2f2: 稍重的填充量 -- circular 图标按钮表面(例如面包屑背面-窄边和列出工具栏按钮)。
+### 界面底色
+- **Canvas** (`{colors.canvas}` — #ffffff): 所有公开页面的默认背景。Airbnb 公共网页不提供深色模式。
+- **Surface Soft** (`{colors.surface-soft}` — #f7f7f7): 最浅的填充色 —— 用于禁用字段、子导航悬停背景以及内联搜索过滤条。
+- **Surface Strong** (`{colors.surface-strong}` — #f2f2f2): 稍重的填充色 —— 用于圆形图标按钮背景（例如面包屑返回箭头和房源工具栏按钮）。
 
-### Hairlines & Borders
-- **Hairline** (`{colors.hairline}` — #dddddd): The default 1px border tone — search bar dividers, table separators, footer column splitters, card 1px borders.
-- **柔软的细边线** (`{colors.hairline-soft}` — #ebebeb:长卷编辑机分离器上使用的较轻的分隔器.
-- **边界强势** (`{colors.border-strong}` — #c1c1c1:在已停用的大纲按钮上使用的重中风,在焦点后形成输入大纲.
+### 边线与边框
+- **Hairline** (`{colors.hairline}` — #dddddd): 默认的 1px 边框色调 —— 用于搜索栏分隔线、表格分隔线、页脚列分隔线、卡片 1px 边框。
+- **Hairline Soft** (`{colors.hairline-soft}` — #ebebeb): 用于长滚动编辑内容分隔线的更浅分隔线。
+- **Border Strong** (`{colors.border-strong}` — #c1c1c1): 用于禁用的轮廓按钮和表单输入框获得焦点后的边框，较重的描边。
 
-### 文字颜色
-- **Ink** (`{colors.ink}` — #222222): The dominant text color on light surfaces. Display headlines, body paragraphs, primary nav links, and most inline link text. Never pure black.
-- **体质** (`{colors.body}` — #3f3f3f: 长式复检和体贴副本中墨水会觉得太重的二次运行文字颜色.
-- **静音** (`{colors.muted}` — #6a6a6a: 城市链接区块内的字幕("Cottage lears","Villa lears"),不活动 product-tab 标签,页脚类子标签,"查看所有"链接.
-- **静音软体** (`{colors.muted-soft}` — #929292: 已禁用链接文本。 使用时非常省时 。
-- **星级评分** (`{colors.star-rating}` — #222222: 同样的墨迹—— Airbnb'星号图标和'4.81" 评级数字都用墨水而不是黄/金色表示,这是有意的品牌选择(黄星在旅行背景中感觉便宜)。
-- **小学** (`{colors.on-primary}` — #ffffff: Rausch CTAs上的白文本.
+### 文字
+- **墨色** (`{colors.ink}` — #222222): 在浅色背景上的主文本颜色。用于显示标题、正文段落、主要导航链接以及大多数内联链接文本。绝不使用纯黑色。
+- **正文** (`{colors.body}` — #3f3f3f): 一种次要的行文本颜色，用于长篇评论和设施说明内容中，以避免“墨色”显得过于沉重。
+- **中性色** (`{colors.muted}` — #6a6a6a): 城市链接区块内的副标题（如“民宿租赁”、“别墅租赁”）、非激活的产品标签、页脚分类副标签、“查看全部”链接。
+- **中性柔和色** (`{colors.muted-soft}` — #929292): 禁用链接文本。使用非常有限。
+- **星级评分** (`{colors.star-rating}` — #222222): 与“墨色”色值相同——Airbnb的星标图标和“4.81”评分数字均使用墨色而非黄色/金色，这是明确的品牌选择（在旅行场景中，黄色星星显得廉价）。
+- **在主色上** (`{colors.on-primary}` — #ffffff): Rausch 主操作按钮上的白色文本。
 
 ### 语义色
-- **错误** (`{colors.primary-error-text}` — #c13515: 内置错误文本用于形式验证. 区别于劳施——略暗,饱和度较高的红色.
-- **错误** (`{colors.primary-error-text-hover}` — #b32505: 链接上的黑暗悬浮。
-- **法律链接蓝** (`{colors.legal-link}` — #428bff: 法律副本(Privacy, Terms)内置链接,仅用于法律子带内.
+- **错误色** (`{colors.primary-error-text}` — #c13515): 表单验证时的内联错误文本。区别于 Rausch——略深、更饱和的红色。
+- **错误悬停色** (`{colors.primary-error-text-hover}` — #b32505): 链接悬停时变深。
+- **法律链接蓝** (`{colors.legal-link}` — #428bff): 法律文本（隐私政策、条款）中的内联链接。仅在法律子区域中使用。
 
-### 闪光
-- **Scrim** (`{colors.scrim}` — #000000 at 50% opacity): The global modal backdrop tone — date picker, login dialog, language picker. Stored as the base hex; opacity is applied at render time.
-
+### 屏蔽层
+- **遮罩层** (`{colors.scrim}` — #000000 在 50% 透明度): 全局模态背景色调 — 日期选择器、登录对话框、语言选择器。以基础十六进制存储；透明度在渲染时应用。
 
 ## 字体排版
 
 ### 字体族
-系统运行 **Airbnb Cereal VF** 显示、身体、导航、标题、缩微复制。 `Circular, -apple-system, system-ui, Roboto, "Helvetica Neue", sans-serif`. **Circular** 是一个历史的内置排版, 仍作为第一个不可变的倒置; 系统堆叠备份它。
+系统对所有内容均使用 **Airbnb Cereal VF** —— 用于显示、正文、导航、字幕、细小文字。备用字体按顺序走 `Circular, -apple-system, system-ui, Roboto, "Helvetica Neue", sans-serif`。**Circular** 是历史上的内部字体，仍作为首个非变量备用字体保留；系统会将其置于栈顶。
 
-There is no separate display family. The variable font carries the entire scale.
+不存在独立的显示字体族。变量字体承载整个字重层级。
 
-### 字号层级
+### 层级
 
-| 调试 | 大小 | 字重 | 线条高度 | 字母间距 | 使用 |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.rating-display}` | 64px | 700 | 1.1 | -1px | 列出详细评级显示 (")4.81") |
-| `{typography.display-xl}` | 28px | 700 | 1.43 | 0 | Homepage h1 ("Inspiration for future getaways") |
-| `{typography.display-lg}` | 22px | 500 | 1.18 | -0.44px | 列出详细情况h1 ("关闭费提耶·阿利亚·巴里海滩...") |
-| `{typography.display-md}` | 21px | 700 | 1.43 | 0 | 科长在列表中的细节("这里提供的东西") |
-| `{typography.display-sm}` | 20px | 600 | 1.20 | -0.18px | 子节标题("要知道的事情"). |
-| `{typography.title-md}` | 16px | 600 | 1.25 | 0 | 城市链接块标题 ("维尔明顿","雅典") |
-| `{typography.title-sm}` | 16px | 500 | 1.25 | 0 | Footer column heads ("Support", "Hosting", "Airbnb") |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 列表副本中默认的运行文本 |
-| `{typography.body-sm}` | 14px | 400 | 1.43 | 0 | 纸牌 meta 线条、日期、价格、距离文本 |
-| `{typography.caption}` | 14px | 500 | 1.29 | 0 | 搜索场段标签 ("在哪里", "何时", "谁" ) |
-| `{typography.caption-sm}` | 13px | 400 | 1.23 | 0 | Footer legal line ("© 2026 Airbnb, Inc.") |
-| `{typography.badge}` | 11px | 600 | 1.18 | 0 | "最受欢迎的"浮标文字 |
-| `{typography.micro-label}` | 12px | 700 | 1.33 | 0 | 纸质纪念微标签(“内置” 6") |
-| `{typography.uppercase-tag}` | 8px | 700 | 1.25 | 0.32px (uppercase) | 产品导航标签上的"NEW"徽章 |
-| `{typography.button-md}` | 16px | 500 | 1.25 | 0 | 首选项按钮标签 |
-| `{typography.button-sm}` | 14px | 500 | 1.29 | 0 | 胶囊形按钮标签( 类别条形) |
-| `{typography.link}` | 14px | 400 | 1.43 | 0 | 内在体链接 |
-| `{typography.nav-link}` | 16px | 600 | 1.25 | 0 | 顶级产品导航标签(主题、经验、服务) |
+| `{typography.rating-display}` | 64px | 700 | 1.1 | -1px | 列表详情页评分显示 ("4.81") |
+| `{typography.display-xl}` | 28px | 700 | 1.43 | 0 | 首页 h1 ("为未来旅行提供灵感") |
+| `{typography.display-lg}` | 22px | 500 | 1.18 | -0.44px | 列表详情页 h1 ("靠近费特希耶阿里亚海滩") |
+| `{typography.display-md}` | 21px | 700 | 1.43 | 0 | 列表详情页内部的章节标题 ("此地提供什么") |
+| `{typography.display-sm}` | 20px | 600 | 1.20 | -0.18px | 子章节标题 ("需知事项") |
+| `{typography.title-md}` | 16px | 600 | 1.25 | 0 | 城市链接区块标题 ("威尔明顿", "雅典") |
+| `{typography.title-sm}` | 16px | 500 | 1.25 | 0 | 尾栏列标题（"支持", "托管", "Airbnb"）|
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 列表内容中的默认动态文本 |
+| `{typography.body-sm}` | 14px | 400 | 1.43 | 0 | 卡片元信息行，日期、价格、距离文本 |
+| `{typography.caption}` | 14px | 500 | 1.29 | 0 | 搜索框分段标签（"位置", "时间", "人员"）|
+| `{typography.caption-sm}` | 13px | 400 | 1.23 | 0 | 尾栏法律条款行（"© 2026 Airbnb, Inc."）|
+| `{typography.badge}` | 11px | 600 | 1.18 | 0 | “客人最爱”浮动徽章文本 |
+| `{typography.micro-label}` | 12px | 700 | 1.33 | 0 | 房源卡片设施小标签（如“Inline 6”） |
+| `{typography.uppercase-tag}` | 8px | 700 | 1.25 | 0.32px | 主操作按钮标签 |
+| `{typography.button-md}` | 16px | 500 | 1.25 | 0 | 胶囊形按钮标签（分类条）|
+| `{typography.button-sm}` | 14px | 500 | 1.29 | 0 | 行内正文链接 |
+| `{typography.link}` | 14px | 400 | 1.43 | 0 | 顶部产品导航标签（房源、体验、服务）|
+| `{typography.nav-link}` | 16px | 600 | 1.25 | 0 | 顶部产品导航标签（房源、体验、服务） |
 
-### 原则
-Display weights stay modest. The homepage h1 at 28px / 700 is deliberately small — it tucks under the search bar so photography and the city-link grid carry visual hierarchy. The listing-detail h1 at 22px / 500 is even quieter; the listing photo banner does the work above it.
+### 排版原则
+字重保持克制。首页 h1 在 28px / 700 处刻意较小——它被置于搜索栏之下，从而让摄影图片和城市链接网格承担视觉层级。列表详情页的 h1 在 22px / 500 处更显低调；列表图片横幅在其上方完成视觉主导作用。
 
-The single typographically loud moment in the entire system is the **rating display** (`{typography.rating-display}` — 64px / 700) on listing pages. That is the only place the system trusts type alone to carry hierarchy — rating numbers are a peak trust signal, so they get the loudest treatment.
+整个系统中唯一在类型上突出的时刻是列表页的**评分显示**（`{typography.rating-display}` — 64px / 700）。这是系统唯一信任文字本身承载层级的地方——评分数字是信任信号的峰值，因此获得最强烈的处理。
 
-### 替代字体
-If Airbnb Cereal VF and Circular are unavailable, **Inter** is the closest open-source substitute. Adjust display headlines down by ~2% in line-height to match Cereal's slightly tighter cap height; otherwise the proportions transfer cleanly.
-
+### 关于字体替代方案
+如果 Airbnb Cereal VF 和 Circular 无法使用，**Inter** 是最接近的开源替代字体。将显示标题的行高下调约 ~2%，以匹配 Cereal 稍微更紧凑的顶部高度；否则比例可直接传递。
 
 ## 布局
 
 ### 间距系统
-- **基部单位:** 4px (与 2px 微步(英语:Micro-step).
-- **脚本 :** `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.base}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 64px.
-- **节贴( 垂直) :** `{spacing.section}` (64px)主要页面段;比典型的SaaS营销更紧凑(80–96px),因为市场页需要提高每卷卷的卡片密度.
-- **Card internal padding:** `{spacing.lg}` (24px) for `{component.host-card}` and `{component.reservation-card}`; `{spacing.base}` (16px) for property-card meta block; `{spacing.sm}` (8px) for caption / date-row gutters.
-- **Gutters:** `{spacing.base}` (16px) between cards in the homepage city grid; `{spacing.lg}` (24px) inside footer column gutters; `{spacing.xs}` (4px) on dense category-strip dividers.
+- **基础单位：** 4px（带 2px 微步进）。
+- **间距单元：** `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.base}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 64px。
+- **区块内边距（垂直）：** `{spacing.section}`（64px）用于主要页面区域；比典型 SaaS 营销设计（80–96px）更紧凑，因为市场页需要更高的卡片密度以适应滚动。
+- **卡片内部内边距：** `{spacing.lg}` (24px) 用于 `{component.host-card}` 和 `{component.reservation-card}`；`{spacing.base}` (16px) 用于房源卡片元信息区块；`{spacing.sm}` (8px) 用于标题/日期行的栏间距。
+- **栏间距：** `{spacing.base}` (16px) 用于首页城市网格中的卡片之间；`{spacing.lg}` (24px) 用于页脚列内的栏间距；`{spacing.xs}` (4px) 用于密集类别条的分隔线。
 
 ### 网格与容器
-- **最大内容 width:** ~1280px centered on the homepage and editorial pages. Listing detail pages cap closer to 1080px to keep the photo banner and reservation rail readable.
-- **城市链接网格(homepage foper):** 6- 桌面上各栏的网格,每个单元格内都有一个城市名称 `{typography.title-md}` 和分类子标签 `{typography.body-sm}` 哑哑.
-- **列出细节 :** 2- 左边有照片/体型的柱子(~64% 宽度)和 a sticky 预订卡( $ 1)`{component.reservation-card}`右边( 右侧)~32%).
-- **Footer:** 3-column link list (Support / Hosting / Airbnb) at desktop, collapsing to 1-column on mobile.
+- **最大内容宽度：** 在首页和编辑页中居中约为 ~1280px。列表详情页则限制更接近 1080px，以确保图片横幅和预订栏可读。
+- **首页页脚城市链接网格：** 在桌面端为 6 列网格，每个单元格包含一个城市名称（`{typography.title-md}`）和一个类别子标签（`{typography.body-sm}`），子标签为淡化处理。
+- **列表详情页：** 2 列布局，左侧为图片/设施正文（约 ~64% 宽度），右侧为固定预订卡片（`{component.reservation-card}`）（约 ~32%）。
+- **页脚：** 在桌面端为 3 列链接列表（支持 / 主机 / Airbnb），在移动端折叠为 1 列。
 
-### 留白规则
-系统给编辑带 64px 垂直呼吸室但压缩卡网——财产和城市连接卡坐只是 16px 对比是有意的:页面读作“开放的首屏,密集的市场下面”,强化市场的性质,而不给观众打倒。
-
+### 空白空间设计哲学
+系统为首屏主视觉提供了 64px 的垂直留白空间，但压缩了卡片网格——产权与城市链接卡片仅相距 16px。这种对比是刻意设计的：页面呈现为“开放的首屏，下方密集的市场空间”，强化了市场属性，又不会在页面折返处给访客造成视觉负担。
 
 ## 视觉层级与阴影
 
-该系统基本上具备: **一层阴影** 加上平面基线。
+系统本质上只有 **一层阴影层级** 加上基础的平面层。
 
-- **Flat (no shadow):** Body, hero, footer, all editorial bands — 95% of surfaces.
-- **Card hover float:** `box-shadow: rgba(0, 0, 0, 0.02) 0 0 0 1px, rgba(0, 0, 0, 0.04) 0 2px 6px 0, rgba(0, 0, 0, 0.1) 0 4px 8px 0` — applied to property cards on pointer hover, the search bar at rest, and the dropdown menus (account menu, language picker, date picker). This is the single shadow definition in the entire system.
-- **Modal scrim:** `{colors.scrim}` rendered at 50% opacity — the global modal backdrop. Used on date pickers, login dialogs, language picker.
+- **平面（无阴影）：** 正文、首屏、页脚，以及所有编辑性区块——95% 的底色。
+- **卡片悬停浮起效果：** `box-shadow: rgba(0, 0, 0, 0.02) 0 0 0 1px, rgba(0, 0, 0, 0.04) 0 2px 6px 0, rgba(0, 0, 0, 0.1) 0 4px 8px 0` —— 应用于鼠标悬停时的产权卡片、搜索栏静止状态以及下拉菜单（账户菜单、语言选择器、日期选择器）。这是系统中唯一的阴影定义。
+- **模态层遮罩：** `{colors.scrim}` 在 50% 透明度下渲染——全局模态背景层。用于日期选择器、登录弹窗、语言选择器。
 
-There are no progressive elevation tiers — the system either has the one shadow or none. Depth comes from photography, the white-on-white surface separation, and rounded-corner clipping rather than from layered shadows.
-
+不存在渐进式层级阴影——系统要么有这一层阴影，要么完全无阴影。深度来源于摄影、白色背景之间的对比以及圆角裁剪，而非多层阴影叠加。
 
 ## 组件
 
 ### 按钮
 
-**`button-primary`** 劳施填充,白文本, 8px 半径, 14×24px 贴着, 48px 身高,字重 500,系统上最常见的CTA:"Reserve","Continue","Search",账户流初选.
+**`button-primary`** — Rausch 背景，白色文字，8px 圆角，14×24px 内边距，48px 高度，字重 500。系统中最常见的主操作按钮：“预订”、“继续”、“搜索”，账户流程中的主操作按钮。
 
-**`button-primary-active`** — The press state. Background flips to `{colors.primary-active}`. No transform, no shadow change.
+**`button-primary-active`** — 按下状态。背景变为 `{colors.primary-active}`。无变换，无阴影变化。
 
-**`button-primary-disabled`** - 淡色的劳施锡特 #ffd1da 与白文本一起使用。 Cursor 不被承认。
+**`button-primary-disabled`** — 浅色 Rausch 色调 #ffd1da，白色文字。光标不可用。
 
-**`button-secondary`** 白色的墨水文字和一个 1px 墨水大纲. 8px 半径,用于"拯救","放弃",以及反向CTA在劳施表面.
+**`button-secondary`** — 白色填充，墨色文字，1px 墨色描边。8px 圆角。用于“保存”、“取消”以及在 Rausch 背景上反色的主操作按钮。
 
-**`button-tertiary-text`** ——普通墨文字,无表面,无边框,下划线在悬浮上,用于"显示更多"类型链接和模式近距离标签.
+**`button-tertiary-text`** — 纯墨色文字，无背景，无边框。悬停时加下划线。用于“显示更多”类链接和模态框关闭标签。
 
-**`button-pill-rausch`** ——在特色细胞上使用的避孕药形Rausch CTA(如"成为主机"子CTA)——. 9999px 半径, 10×20px 贴着, 14px 标签。
+**`button-pill-rausch`** — 胶囊形 Rausch 主操作按钮，用于特色单元格（例如：“成为主持人”的次级操作按钮）——9999px 圆角，10×20px 内边距，14px 标签。
 
-### 搜索表面
+### 搜索界面
 
-**`search-bar-pill`** 签名全球搜索栏 白色填充 9999px 半径, 64px 身高, 高点, 1px 细边线 1px- 阴影边框。内部被垂直的细边线规则分割为: `{component.search-field-segment}` 单元格 (Where / When / Who) 。每个段在占位符行上方有一个大写标题标签 `{typography.caption}`.
+**`search-bar-pill`** — 系统标志性全局搜索栏。白色填充，9999px 圆角，64px 高度，1px 虚线 1px-阴影边框。内部由垂直虚线分隔为 `{component.search-field-segment}` 个单元格（何时 / 何处 / 谁）。每个单元格上方有一个大写标题标签，位于 `{typography.caption}` 的占位线之上。
 
-**`search-orb`** - 风景 circular rausch orb 终止搜索栏右侧边缘 。 48×48px,完全圆形,白色放大镜图标居中心,主页最热的单色瞬间.
+**`search-orb`** — 首屏主视觉，圆形的 Rausch 图标终止搜索栏右侧边缘。48×48px，完全圆润，白色放大镜图标居中。首页最突出的单色时刻。
 
-### 顶端导航
+### 顶部导航
 
-**`top-nav`** - 白色表面, 80px 身高, 高点, 1px 底细边线,是 Airbnb 单词标记坐左冲,三个产品标签(Homes / Everysys / Services)坐右冲,账户工具(host link, 语言地球, 账户菜单)坐右冲.
+**`top-nav`** — 白色背景，80px 高度，1px 底部边线。Airbnb 品牌标识紧贴左侧，三个产品标签（房源 / 体验 / 服务）居中对齐，账户功能（主机链接、语言地球仪、账户菜单）紧贴右侧。
 
-**`product-tab-active`** ——墨水标签英寸 `{typography.nav-link}`, 32px 手触动的图标, 2px 墨水在图标标签对下划线规则。
+**`product-tab-active`** — 标签用墨色，字体采用 `{typography.nav-link}`，搭配 32px 手绘图标。在图标和标签组合下方绘制 2px 墨色下划线。
 
-**`product-tab-inactive`** — Muted label, illustrated icon, no underline. Becomes active on click.
+**`product-tab-inactive`** — 淡化标签，手绘图标，无下划线。点击时变为激活状态。
 
-**`new-tag`** 微小圆形的溢出徽章(`{rounded.full}`) 锁定图标的右上角,带有大写“NEW”标签 `{typography.uppercase-tag}` (8px / 700 配合 0.32px 用于显示恢复性的经验和服务。
+**`new-tag`** — 一个微小的胶囊形徽章（`{rounded.full}`），锚定在图标右上角，显示大写“NEW”标签，`{typography.uppercase-tag}`（8px / 700 带 0.32px 字距，大写）。用于体验和服务页面，提示新近性。
 
-### 挂牌游戏
+### 列表卡片
 
-**`property-card`** ——一张照相第一卡. 1:1 aspect-ratio 图像为 `{rounded.md}` 角剪,图像旋转点叠, "贵宾最喜欢的"浮标 左上角(`{component.guest-favorite-badge}`),右上方的心脏图标(`{component.icon-button-circle}` 默认状态下, 保存时填充了 Rausch 。 图像下方 : 4–5 线条 meta 标题(`{typography.title-md}`),距离/日期(`{typography.body-sm}` ),和价("$X夜")右对调.
+**`property-card`** — 一张以图片为主的卡片。1:1 比例的图片，带有 `{rounded.md}` 角度裁剪，图片轮播点叠加，左上角浮动的“Guest favorite”徽章（`{component.guest-favorite-badge}`），以及右上角的心形图标（`{component.icon-button-circle}` 在默认空心状态下，保存后变为 Rausch 填充状态）。图片下方：4–5 行元数据——标题（`{typography.title-md}`），距离/日期（`{typography.body-sm}` 颜色变暗），价格（“$X 夜”）右对齐。
 
-**`property-card-photo`** ——照片盘本身,分离为符号,因为有些表面(wishlist,搜索结果)只重复使用没有照片的图片. meta 块。
+**`property-card-photo`** — 图片主体本身，单独拆分出来作为一个组件，因为某些界面（如收藏列表、搜索结果）仅复用图片而无需元数据区块。
 
-**`experience-card`** ——高标牌(图).4:5),用于经验清单。 `{rounded.md}` 剪辑,浮动"NEW"徽章左上,心脏右上,下面是单行标题.
+**`experience-card`** — 一种更高宽比的卡片（4:5），用于体验类列表。相同 `{rounded.md}` 裁剪，左上角浮动的“NEW”徽章，右上角心形图标，下方为单行标题。
 
-**`guest-favorite-badge`** — White rounded pill (`{rounded.full}`) at 11px / 600 weight. Sits over the photo with the system's only shadow tier applied for elevation.
+**`guest-favorite-badge`** — 白色圆角胶囊形（`{rounded.full}`），字重为 11px / 600。置于图片之上，仅应用系统唯一的阴影层级以体现层级感。
 
-### 列出详细情况
+### 列表详情
 
-**`rating-display-card`** 签字列名-详细时刻。 64px / 700 评级编号 (")4.81")由细小的劳雷尔-花环SVG饰品左右侧侧. 下注:"嘉宾最爱"标签线和一排墨质的Stat列,是整个系统中排版量最大的.
+**`rating-display-card`** — 标志性的列表详情时刻。一个 64px / 700 星级评分数字（“4.81”），左右两侧分别由微小的 laurel-wreath SVG 图标装饰。评分下方：标语“Guest favorite”以及一排墨色数据柱。整个系统中字重最大的文本。
 
-**`amenity-row`** — A 1-column list of amenity icons + ink labels in `{typography.body-md}`. 12px row padding, no border between rows; section is closed by a 1px hairline divider above and below.
+**`amenity-row`** — 一个 1 列的便利设施图标加墨色标签，采用 `{typography.body-md}`。12px 行内边距，行间无边框；部分由上方和下方的 1px 虚线分隔线封闭。
 
-**`reviews-card`** — A 2- 栏内审查摘录。每个栏内有一个作者行( avatar, 名称, 日期) 以上 a 3- 线性节选与"显示更多"第三链接.
+**`reviews-card`** — 一个 2 列的评论摘录网格。每列包含一个作者行（头像、姓名、日期），其下方是一个 3 行的摘录内容，并带有“显示更多”的次级链接。
 
-**`host-card`** — A white card with `{rounded.md}` rounding and 24px padding holding a host avatar, name, "Superhost" badge, response-rate stat, and a "Contact host" `{component.button-secondary}`.
+**`host-card`** — 一个白色卡片，具有 `{rounded.md}` 圆角和 24px 内边距，包含房东头像、姓名、“超级房东”徽章、回复率统计数据，以及一个“联系房东”`{component.button-secondary}`。
 
-**`reservation-card`** - 风景 sticky 右侧的卡片,详细列出页。 `{rounded.md}` 圆圈 1px 细边线边界, 1px 阴影高地, 24px 贴纸。包含:夜间价格(含:`{typography.display-md}` 墨水),日期范围选择器,客座计数阶梯,"Reserve"初级CTA全宽,以及下方的收费折叠堆叠 `{typography.body-sm}`.
+**`reservation-card`** — 列表详情页中固定在右侧的卡片。白色背景，`{rounded.md}` 圆角，1px 虚线边框，1px 阴影层级，24px 内边距。包含：每晚价格（`{typography.display-md}` 墨色），日期范围选择器，房客人数步进器，“预订”主操作按钮全宽，以及下方以 `{typography.body-sm}` 显示的费用明细堆叠。
 
-### 约会拾取器
+### 日期选择器
 
-**`date-picker-day`** — A 40×40px circular 带有日数的单元格 `{typography.body-sm}`默认状态为 transparent 填充,墨水文本。
+**`date-picker-day`** — 一个 40×40px 的圆形单元格，显示日期数字（`{typography.body-sm}`）。默认状态为透明填充，墨色文字。
 
-**`date-picker-day-selected`** ——墨填,白文字,全圆(.`{rounded.full}`。两个选定日期之间的范围表示a `{colors.surface-soft}` 连接他们的洛森格背景.
+**`date-picker-day-selected`** — 墨色填充，白色文字，完整圆形（`{rounded.full}`）。两个选定日期之间的范围状态带有 `{colors.surface-soft}` 菱形背景，连接这两个日期。
 
-### Forms
+### 表单
 
-**`text-input`** — White surface, 1px hairline outline, `{rounded.sm}` 8px radius, 56px height, 14×12px padding. Stacked label above (in `{typography.caption}` muted), placeholder text in `{typography.body-md}` muted. On focus, the border thickens to 2px ink and the border color flips to `{colors.ink}` — no glow, no ring.
+**`text-input`** — 白色底色，1px 线宽轮廓，`{rounded.sm}` 8px 圆角，56px 高度，14×12px 内边距。标签堆叠在上方（使用 `{typography.caption}` 淡色），占位文本使用 `{typography.body-md}` 淡色。聚焦时，边框加粗为 2px 墨色，边框颜色翻转为 `{colors.ink}` —— 无光晕，无环形边。
 
-### Footer
+### 页脚
 
-**`footer-light`** ——白色表面(与页页面底色相匹配) —— Airbnb 没有任何反比脚, 48×80px 。三列链接块(支持/主机 / Airbnb),被宽宏大量地分离. 24px 沟槽,每个柱头都有 `{typography.title-sm}` 墨水标签和堆栈 `{component.footer-link}` 列数 `{typography.body-sm}` 墨水(变种).
+**`footer-light`** — 白色底色（与页面画布一致——Airbnb 无对比度页脚），48×80px 内边距。三个链接区块列（支持 / 服务 / 住宿 / Airbnb），之间以充足的 24px 栏间距分隔。每列以 `{typography.title-sm}` 墨色标签开头，并堆叠 `{component.footer-link}` 行，使用 `{typography.body-sm}` 墨色。
 
-**`legal-band`** — A bottom strip beneath the footer columns carrying the copyright line, language picker (globe icon + "English (US)" link), currency picker, and social icons (Facebook, X, Instagram). All text in muted `{colors.muted}` at `{typography.caption-sm}`.
-
+**`legal-band`** — 位于页脚列下方的一条底条，包含版权信息、语言选择器（地球图标 + “英语（美国）”链接）、货币选择器以及社交图标（Facebook、X、Instagram）。所有文字使用 `{colors.muted}` 淡色，`{typography.caption-sm}` 字体大小。
 
 ## 响应式布局
 
-| 名称 | 宽度 | 密钥更改 |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| 手机 | < 744px | 顶端导航崩溃为标志+汉堡; 产品标签隐藏在工作表后面; 搜索栏崩溃为单个可调试的胶囊形; 属性卡堆 1- 上;城市网格 1-栏;列出细节后,保留卡会倒塌到一个 sticky 底边栏. |
-| Tablet | 744–1128px | Top nav keeps product tabs but search bar narrows; property cards 2-up; city grid 2–3 column; reservation card stays sticky right-rail at narrower width. |
-| 桌面 | 1128–1440px | 以三个产品标签为中心, 完全顶端导航; 以全胶囊形宽度搜索栏, 全部 3 可见的段; 属性卡 4- 上;城市网格 6-栏; 列表细节 2- 和预留侧栏的栏杆 |
-| 宽 | > 1440px | 内容宽度上限, 以 1440px 清单/搜索网页和 ~1280px 编辑部;排水沟吸收其余部分。 |
+| 移动端 | < 744px | 顶部导航折叠为 logo + 汉堡菜单；产品标签页隐藏在弹出层后；搜索栏收缩为单个可点击的胶囊按钮；房源卡片 1 列堆叠；城市网格为 1 列；房源详情页将预订卡片折叠为固定底部栏。 |
+| 平板 | 744–1128px | 顶部导航保留产品标签页，搜索栏变窄；房源卡片 2-列以上；城市网格 2–3 列；预订卡片保持在右侧栏的固定位置，宽度变窄。|
+| 台式机 | 1128–1440px | 顶部导航完整显示，三个产品标签页居中对齐；搜索栏宽度为完整胶囊形，所有 3 分段可见；房源卡片 4-列以上；城市网格 6 列；房源详情页 2 列，包含预订栏。|
+| 宽屏 | > 1440px | 在房源/搜索页面内容宽度上限为 1440px，在内容页上限约为 1280px；边距吸收剩余空间。|
 
-### 触控区域
-- 初级社区协议至少 48×48px (上WCAG AAA).
-- 搜索对象为 48×48px circular ——页面上最贴近的元素.
-- 保存心脏按钮是 32×32px circular ——AAA的边界线,但由慷慨的补偿. 12px 贴在照片卡里
-- 日期选择日单元格为 40×40px circular.
+### 触摸目标
+- 主操作按钮最小尺寸为 48×48px（高于 WCAG AAA 标准）。
+- 圆形搜索按钮为 48×48px 的圆形——页面上点击最频繁的元素。
+- 心形收藏按钮为 32×32px 的圆形——勉强达到 AAA 标准，但通过照片卡片内 generous 12px 内边距得到补偿。
+- 日期选择器的日期单元格为 40×40px 的圆形。
 
-### 窄屏布局调整
-- 顶级产品标签会倒塌到下面的汉堡单上 744px.
-- 搜索栏 3 片段崩溃为单塔条目,打开移动上的全屏搜索覆盖。
-- 属性和城市链接网格在每一个断点都清晰地计算出列数——永远不回流行;总是减少列数.
-- 上市细节开关的预留卡 sticky 右导线至 a sticky 手机上底层栏杆,仅携带"Reserve"CTA+夜价汇总.
-
+### 压缩策略
+- 顶部产品标签页在 744px 以下折叠为汉堡菜单。
+- 搜索栏的 3 分段折叠为单次点击进入，打开全屏搜索弹窗（移动端）。
+- 房源和城市链接网格在每个断点处清晰减少列数——从不重新排列行；始终减少列数。
+- 移动端的房源详情页将右侧吸附的预订卡片改为底部固定栏，仅保留“预订”按钮和每晚价格摘要。
 
 ## 已知缺口
 
-- **隐藏状态颜色 :** 故意不记录全球无抵押权政策—— Airbnb实际数 `:hover` 地产卡的造型是一种微妙的升降机,但精确提取是不可靠的.
-- **装入状态/ 骨架屏幕 :** 无法在提取的表面看到。
-- **地图视图样式 :** 搜索结果地图使用自定义的Rausch标记的 Mapbox-tinted 牌; 此处没有捕获 。
-- **窗体输入错误 :** 错误的文本颜色( E)`{colors.primary-error-text}`)被记录,但在捕获的表面中无法看到关于验证失败的完整输入大纲+帮助文本组合.
-- **子品牌调色板 :** 吕克塞语( L)`{colors.luxe}`)和加号(`{colors.plus}`)作为符号被记录,但其完整的子系统(拼写功能超常,表面处理)则生活在单独的子域上,在此不捕捉.
+- **悬停颜色：** 根据统一约定，不记录悬停色值。Airbnb 的房源卡片在 `:hover` 时会略微浮起，但无法可靠提取精确参数。
+- **加载状态与骨架屏：** 采集的页面未展示这些状态。
+- **地图视图样式：** 搜索结果地图采用经调色的 Mapbox 瓦片和 Rausch 色自定义标记，本次未采集。
+- **表单输入错误状态：** 已记录错误文字颜色（`{colors.primary-error-text}`），采集的页面未展示校验失败时输入框描边与辅助文字的完整组合。
+- **子品牌配色：** 已记录 Luxe（`{colors.luxe}`）和 Plus（`{colors.plus}`）的颜色词元。完整子系统位于各自的子域名下，本次未采集其字体覆盖规则与界面底色处理。
 
 ## 设计词元原值
-
-A warm, generous consumer marketplace anchored on a clean white canvas and Airbnb Rausch (#ff385c), the single brand voltage that carries every primary CTA, search-button orb, and rating dot. Type runs Airbnb Cereal VF at modest weights — display sits at 22–28px in weight 500/600 rather than the heavy 700+ that fintech and enterprise systems use; the brand trusts photography and generous whitespace over typographic muscle. Three product entries (Homes, Experiences, Services) sit in the top nav with hand-illustrated 32-icon glyphs and "NEW" badges, signaling a marketplace expansion rather than a feature dump. Pill-shaped search bars (`{rounded.full}`), softly rounded property cards (`{rounded.md}` ~14px), and 32px button radii read as friendly and human — there is no hard corner anywhere except the body grid.
 
 ```yaml
 ---

@@ -1,30 +1,26 @@
 # Mastercard · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　暖色底上的圆环构成连续的视觉线索，支付动作主要由深色胶囊承载。
 
+麦卡锡的体验如同一本温暖的杂志，由柔软的石材与信号橙色构建而成。画布是低调的奶油色（`#F3F0EE`）——不是白色，不是灰色，而是一种像高端年度报告纸张的颜色。在此画布之上，所有重要元素都呈体育场、胶囊形或完美圆形。主导的视觉动作是**超大圆角**：首屏组件拥有 40 点圆角，卡片完全呈胶囊形，服务图片被裁剪成圆形轨道，按钮要么完成胶囊形态，要么精准贴合于 20 个点。页面上几乎没有任何锐角。
 
+第二个视觉动作是**轨道与轨迹**。圆形图像遮罩不会静止——它们通过细长、手绘感的橙色弧线连接，横跨整个视口宽度，暗示着服务的星群关系而非列表。每个圆形都附带一个小型“卫星”——一个白色微操作按钮，带有箭头图标——像月亮一样固定在其边缘。这是麦卡锡当前设计语言最显著的特征：尽管页面静止，圆形却仿佛在运动。
 
-**中文初译与保留英文 · 待复核**
+字体完全采用 **MarkForMC**，Mastercard 自研的几何无衬线字体。标题采用中等字重（500），字间距紧凑（-2%），既具自信又不喧宾夺主。正文同样使用该字体族，但略轻的字重（450）——这种字重在网页中极为罕见，因其比常规字重（400）更柔和，却不会显得单薄。整个系统——温暖的奶油色底面、胶囊形设计、圆形头像、橙色描边轨道、黑色主操作按钮——既呈现出机构感（一个 60 年历史的支付网络），又带有编辑风格（现代品牌杂志），这正是 Mastercard 希望营造的张力。
 
-Mastercard's experience reads like a warm, editorial magazine built from soft stone and signal orange. The canvas is a muted putty-cream (`#F3F0EE`) — not white, not gray, but a color that feels like the paper of a premium annual report. On top of that canvas, everything that matters is shaped like a stadium, a pill, or a perfect circle. The dominant visual gesture is the **oversized radius**: heroes carry 40-point corners, cards go fully pill-shaped, service images are cropped into circular orbits, and buttons either complete the pill or fit snugly at 20 points. There are almost no sharp corners anywhere on the page.
-
-The second gesture is **orbit and trajectory**. Circular image masks don't sit still — they're connected by thin, hand-drawn-feeling orange arcs that span entire viewport widths, implying a constellation of services rather than a list. Each circle has a small attached "satellite" — a white micro-CTA holding an arrow icon — docked onto its perimeter like a moon. This is the most distinctive thing about Mastercard's current design language: the circles feel like they're in motion even though the page is still.
-
-Typography is rendered entirely in **MarkForMC**, Mastercard's proprietary geometric sans. Headlines are set at a medium weight (500) with tight negative letter-spacing (-2%), giving them confidence without shouting. Body copy runs at the same family in a slightly lighter weight (450) — a weight you rarely see on the web, chosen because it reads softer than regular 400 without feeling thin. The whole system — warm cream surfaces, pill shapes, circular portraits, traced-orange orbits, black CTAs — feels simultaneously institutional (a 60-year-old payments network) and editorial (a modern brand magazine), which is exactly the tension Mastercard wants to hold.
-
-**关键特征 :**
-- 暖奶油页面底色(`#F3F0EE`)取代传统白色——每个表面都是有色的,从不无菌.
-- Extreme border-radius as design language: 40px, 99px, 1000px dominate; anything square is a cookie-banner third-party
-- Circular 附有白色卫星-CTA和溯源-橙色轨道路径的图像肖像
-- 鬼"水印"头条(标注在标题的尖叫文字) 层叠在圆形肖像后面
-- 黑色初级CTA 20px 半径在体内——饼干-宽橙保持为同意流.
-- 浮药形导航,停靠在风景港顶部下方,肩部圆形
-- 眉毛标签,带有细小的强调色点+大写粗体跟踪——用作区划信号
-- 深暖黑脚( 深色)`#141413`),四栏链接布局和大对话头条
+**关键特性：**
+- 温暖的奶油色画布（`#F3F0EE`）取代传统白色，所有界面均带色调，绝不会显得冰冷 sterile
+- 极端的圆角作为设计语言：40px、99px、1000px 占据主导；任何方形元素均为第三方弹窗广告
+- 圆形头像配白色卫星式 CTA 和橙色描边轨道
+- 鬼魂般的“水印”标题（奶油色文字叠加在标题层级上）置于圆形头像之后
+- 黑色主操作按钮，带有 20px 圆角，正文部分——cookie弹窗的橙色仅用于同意流
+- 浮动的胶囊形导航，悬停于视口顶部下方，肩部呈圆角
+- 眼眉标签搭配一个微小的强调点 + 大写粗体字距——用于表示板块分类信号
+- 深色暖黑底部 (`#141413`)，采用四列链接布局，搭配大尺寸对话式标题
 
 ## 配色
 
@@ -49,39 +45,37 @@ Typography is rendered entirely in **MarkForMC**, Mastercard's proprietary geome
 | `palette-15` | `#D1CDC7` | `原文色板` |
 | `palette-16` | `#3860BE` | `原文色板` |
 
-**中文初译与保留英文 · 待复核**
+### 主要颜色
+- **Mastercard Red** (`#EB001B`)：Mastercard标志的左侧圆环——仅用于品牌Logo，绝不可作为UI颜色使用
+- **Mastercard Yellow** (`#F79E1B`)：Mastercard标志的右侧圆环——仅用于品牌Logo，绝不可作为UI颜色使用
+- **Ink Black** (`#141413`)：用于主操作按钮、奶油背景上的标题文本以及底部界面底色的暖近黑。略带暖意（`13` 蓝值倾向奶油色），避免在暖色背景下显得过于深沉的黑色
 
-### 主要
-- **Mastercard 红色** (`#EB001B`: 左圆形 Mastercard 标记——只用于品牌标志,从不作为UI颜色.
-- **Mastercard 黄色** (`#F79E1B`: 右圆形 Mastercard 标记——只用于品牌标志,从不作为UI颜色.
-- **墨黑笔** (`#141413`: 用于初级CTA的暖近黑色,奶油上头条文字,以及页脚表面. Slitly warm(the smightly warm) : `13` 蓝色价值拉向奶油),所以它从来没有感觉喷气黑在暖页面底色上.
+### 次要色与强调色
+- **Signal Orange** (`#CF4500`)：用于同意操作和眼眉点的烧焦/红锈色CTA橙色。深于品牌黄色，亮于Ink黑——是页面唯一的强烈色彩，必须谨慎使用
+- **Light Signal Orange** (`#F37338`): 一种更浅的橙色，用于轮播图激活指示器和装饰性轨道弧线。始终作为注意力提示，绝不会作为正文颜色。
+- **Clay Brown** (`#9A3A0A`): 一种深红褐色，用于次级链接式按钮（例如饼干详情页）。位于墨色与信号橙之间。
 
-### 中学和中学
-- **信号橙** (`#CF4500`: 烧/锈 CTA橙色用于同意动作和眉毛点,比品牌黄,亮于墨,是页面的单一攻击性颜色,必须节制使用.
-- **光信号橙** (`#F37338`:一种较轻的胡萝卜橙色,用于木马活性指标和装饰性轨道弧,总是起到注意提示的作用,从不作为身体颜色.
-- **Clay 棕色** (`#9A3A0A`: 用于二级链接式按钮的深锈(如饼干细节). 墨水和信号橙之间的坐位.
+### 界面底色与背景
+- **Canvas Cream** (`#F3F0EE`): 页面背景。温暖的泥色调，为默认正文背景色。所有内容板块均在此基础上呈现。
+- **Lifted Cream** (`#FCFBFA`): 比画布奶油色浅一级——用于嵌套的“浮起”区域，以营造纸面叠放的视觉感受。
+- **White** (`#FFFFFF`): 专用于浮动导航胶囊、模态卡片、次级按钮填充，以及附着在人物图片旁的小微卫星CTA圆圈。
+- **Soft Bone** (`#F4F4F4`): 一种冷灰色替代底色，用于少数组件子区域内部。
 
-### 表面背景( B)
-- **油菜酱** (`#F3F0EE`:页页面底色,温暖,平调,默认的机身背景。所有编辑部分都坐在这个上。
-- **升起的奶油** (`#FCFBFA`:比页面底色轻一步——用于筑巢的"升华"部分,希望感觉像纸铺在纸上.
-- **白色** (`#FFFFFF`:预留用于浮航丸,模式卡,二级按钮填充,以及附在图像肖像上的小型卫星-CTA圈.
-- **软骨** (`#F4F4F4`: 少数部分次区域内使用的冷却-灰色替代表面。
+### 中性色与文本
+- **Ink Black** (`#141413`): 主标题和正文文字颜色。
+- **Charcoal** (`#262627`): 一种稍柔和的黑色，用于部分文字变体。
+- **Slate Gray** (`#696969`): 淡化次级文字——用于眉标替代、禁用状态、"隐私选择"底部行文字。
+- **Granite** (`#555555`) 和 **Graphite** (`#565656`): 更深的灰色用于正文强调和链接变体。
+- **Dust Taupe** (`#D1CDC7`): 非常低调的奶油灰色，用于禁用状态或“轻声”文本（例如类似占位符的空状态标签）。在奶油背景上对比度低；仅用于低调内容。
 
-### 中立文本( T)
-- **墨黑笔** (`#141413`:主头和体文字色.
-- **木炭矿** (`#262627`:一种稍柔的黑色,用于一些文本的替代文本.
-- **板块灰** (`#696969`: 哑音的二级文本——眉毛标签替代,已禁用状态,"Privacy Choices"下行文本.
-- **Granite** (`#555555`) and **Graphite** (`#565656`): Deeper gray for inline body accents and link alternates.
-- **尘陶普** (`#D1CDC7`: 用于禁用或"低声"文本(如占位符式空状态标签)的非常哑的奶油-gray. 奶油上低对比度;只用于低度内容.
-
-### 语义和调值
-- **链接蓝色** (`#3860BE`:一种深浅的灰尘蓝色,用于内线链接和信息点名. 饱和度足以读作链接而不作霓虹.
-- **Priceless Red + Yellow**: The full-color Mastercard logo mark is the only place the brand's red and yellow appear together; they lock the identity to the page without acting as a UI palette.
+### 语义与强调色
+- **Link Blue** (`#3860BE`): 一种深且略带尘感的蓝色，用于内联链接和信息提示。饱和度足够可读为链接，但不会显得霓虹。
+- **红金配色**：完整的全色Mastercard标志是品牌红黄配色唯一共同出现的地方；它将品牌身份牢牢固定在页面上，而不作为UI配色方案使用。
 
 ### 渐变系统
-Mastercard 使用核心UI中不使用程序梯度。“渐变”的视觉印象来自两个地方:
-- **Circular 图像肖像** 暖橙色照片对象(一张牌、一朵葵花、一朵饮料) 淡化到其边缘的奶油布上
-- **深纸牌阴影** 内容提升( 更新)`rgba(0,0,0,0.08) 0px 24px 48px`)在丸形媒体下产生软光环
+Mastercard 在核心 UI 中不使用程序化渐变。视觉上的“渐变”效果来自两个方面：
+- **圆形头像图像**，其中暖橙色的主体（如卡片、向日葵、饮品）在边缘逐渐过渡到奶油背景
+- **提升内容的深色卡片阴影** (`rgba(0,0,0,0.08) 0px 24px 48px`)，在胶囊形媒体下方形成柔和的光环
 
 ## 字体排版
 
@@ -91,40 +85,38 @@ Mastercard 使用核心UI中不使用程序梯度。“渐变”的视觉印象�
 |---|---|---|---|---|---|
 | `heading` | `MarkForMC` | `64px` | `500` | `64px` | `-1.28px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **主要**: `MarkForMC` — Mastercard专有几何语源。每页上的标题、段落、按钮、导航链接和页脚链接。
-- **次要**: `MarkOffcForMC` ——少数场合(法律文本,部分形式)使用的"官"切.
-- **倒数堆栈**: `SofiaSans, Arial, sans-serif` 索菲亚·桑斯是一个合理的开源站; Arial 是一个网络安全倒计时的最后一个。
+- **主要色**：`MarkForMC` — Mastercard 自有的几何无衬线字体。页面上所有标题、正文段落、按钮、导航链接和页脚链接均使用此字体。
+- **次要色**：`MarkOffcForMC` — 一种“官方”字体，在少数场景中使用（如法律文本、部分表单）
+- **备用字体栈**：`SofiaSans, Arial, sans-serif` — Sofia Sans 是一个合理的开源替代字体；Arial 是最终的网页安全备用字体
 
-### 字号层级
+### 层级
 
-| Role | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字号 | 字重 | 行高 | 字距 | 说明 |
 |------|------|--------|-------------|----------------|-------|
-| H1 (hero) | 64px | 500 | 64px | -1.28px (-2%) | Set to `1:1` line-height for very tight vertical rhythm on multi-line hero |
-| H2 (section) | 36px | 500 | 44px | -0.72px (-2%) | Used in ghost-watermark headline treatments and section titles |
-| H3 (card title) | 24px | 500 | 28.8px (1.2) | -0.48px (-2%) | Titles inside service/solution cards |
-| H4 (subhead) | 14px | 700 | 18.2px (1.3) | normal | Rarely used in marketing surfaces |
-| Eyebrow (H5) | 14px | 700 | 14px | 0.56px (+4%) | Uppercase, paired with a tiny accent dot (e.g., "• SERVICES") |
-| Body paragraph | 16px | 450 | 22.4px (1.4) | normal | The half-step 450 weight is MarkForMC's signature — softer than 500, firmer than 400 |
-| Nav link / Button label | 16px | 500 | 16px | -0.48px (-3%) | Tight, compact, no text-transform |
-| Footer link | 14px | 450 | ~20px | normal | Lighter weight on dark footer for airier density |
-| Footer column header | 12–14px | 700 | 14px | 0.56px (+4%) | Uppercase, muted gray, short tracking |
+| H1（首屏主视觉）| 64px | 500 | 64px | -1.28px (-2%) | 设置为`1:1`行高，以实现多行首屏内容紧凑的垂直节奏 |
+| H2（板块标题）| 36px | 500 | 44px | -0.72px (-2%) | 用于半透明水印标题效果及板块标题 |
+| H3（卡片标题）| 24px | 500 | 28.8px (1.2) | -0.48px (-2%) | 服务/解决方案卡片内的标题 |
+| H4（副标题）| 14px | 700 | 18.2px (1.3) | normal | 在营销界面中很少使用 |
+| 标题 (H5) | 14px | 700 | 14px | 0.56px (+4%) | 大写，搭配一个微小的强调点（例如："• 服务"）|
+| 正文段落 | 16px | 450 | 22.4px (1.4) | 正常 | 半步 450 字重是 MarkForMC 的标志性设计 — 比 500 更柔和，比 400 更坚实 |
+| 导航链接 / 按钮标签 | 16px | 500 | 16px | -0.48px (-3%) | 紧凑，紧凑，不进行文本转换 |
+| 底部链接 | 14px | 450 | ~20px | 正常 | 在深色底部链接中使用更轻的字重，以提升密度感 |
+| 底部列标题 | 12–14px | 700 | 14px | 0.56px (+4%) | 大写，灰调，短字距 |
 
-### 原则
-- **Weight 450 is load-bearing**. Most brands use 400/500/700; Mastercard uses 450 for body copy, which creates an unusually soft reading tone. Replacing it with 400 flattens the identity.
-- **Tight negative tracking on headlines** (-2%) gives display text its editorial density — the words lock together rather than breathe.
-- **仅在眉毛尺度上进行大写跟踪** (14px / 700 / +4% ),不要在其它地方使用大写;没有大喊小标题。
-- **单峰系统**。 抵制为对比性添加第二个字型的冲动。对比性来自比例、字重和 letter-spacing,而不是从 serif 或显示强调色。
-- **Line-height ratio drops with size**. H1 is 1:1, H3 is 1.2, body is 1.4. Tight display, comfortable reading.
+### 排版原则
+- **字重 450 具有承重作用**。大多数品牌使用 400/500/700；Mastercard 使用 450 作为正文字重，营造出异常柔和的阅读质感。替换为 400 会削弱品牌识别度。
+- **标题文字采用紧密的负字距**（-2%）赋予显示文本编辑上的密度——文字彼此紧贴，而非留有呼吸空间。
+- **仅在眉线层级使用大写字距**（14px / 700 / +4% 字距）。其他位置不得使用大写；禁止出现喧闹的章节标题。
+- **单一字体系统**。避免因对比需求而添加第二种字体。对比感来自层级、字重和字间距，而非衬线或装饰性显示字体。
+- **行高比例随字号减小**。H1 为 1:1，H3 为 1.2，正文为 1.4。紧凑的显示效果，舒适的阅读体验。
 
-### 替代字体
-MarkForMC is proprietary and licensed. When rebuilding a matching aesthetic without access to the original:
-- **索菲亚·桑斯** (Google Fonts)是最接近的开源匹配——它已经进入了 Mastercard已经宣布为倒数堆。
-- **Inter** 重量 450/500/700 做为通用的立体;期望稍高的x高和松散的字母形状.
-- **诺伊 Haas 格罗特斯克** 或 **Geist** 能够大致显示商业项目中的几何感觉。
-- Whichever substitute is used, preserve the **-2% letter-spacing on headlines** and the **450 body weight** (use `font-weight: 450` with variable fonts, or substitute `font-weight: 400` and tighten the letter-spacing by ~-0.5% to compensate).
+### 关于字体替代方案
+MarkForMC 为专有且受许可字体。在无法获取原始字体的情况下重建相似风格时：
+- **Sofia Sans**（Google Fonts）是最近的开源替代方案——它已存在于 Mastercard 声明的备用字体堆栈中。
+- **Inter** 在字重 450/500/700 下可作为通用替代方案；预期其 x 高度略高，字形更松散。
+- **Neue Haas Grotesk** 或 **Geist** 可以用于商业项目中模拟几何感。
+- 无论选用何种替代字体，需保持标题的 **-2% 字间距** 和正文的 **450 字重**（使用变量字体时采用 `font-weight: 450`，或替换为 `font-weight: 400` 并将字间距收紧约 ~-0.5% 以作补偿）。
 
 ## 组件与状态
 
@@ -134,145 +126,143 @@ MarkForMC is proprietary and licensed. When rebuilding a matching aesthetic with
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-20} · 背景色 #141413 · 文字色 #F3F0EE · 内边距 6px 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**小学-墨水胶囊形**
-- Background: Ink Black (`#141413`)
-- 文本: 风景名胜区`#F3F0EE`)——不纯白.
-- 边框 : 1.5px 固态墨黑( 和 bg 相同, 创建脆边)
-- 半径 : 20px
-- 铺垫: 6px 24px
-- 字体: MarkForMC 软件 16px / 字重 500 / letter-spacing -0.32px
-- Default: as above; solid warm-black pill on cream canvas
-- Active / pressed: subtle inward-shrink or 2px offset (not a hover variant)
-- 用于:页面机体中的所有营销CTA("更多学习","探索","发现")
+**主要——墨色胶囊按钮**
+- 背景：墨黑 (`#141413`)
+- 文字：卡纸奶油色 (`#F3F0EE`) —— 不使用纯白色
+- 边框：1.5px 实线墨黑（与背景相同，形成清晰边缘）
+- 圆角：20px
+- 内边距：6px 24px
+- 字体：MarkForMC 16px / 字重 500 / 字间距 -0.32px
+- 默认状态：如上所述；在奶油色背景上呈现实心暖黑色胶囊按钮
+- 激活/按下状态：轻微向内收缩或 2px 偏移（非悬停变体）
+- 用途：页面正文中的所有营销主操作按钮（“了解更多”、“探索”、“发现”）
 
-**中学-纲要胶囊形**
-- 白种( 白种)`#FFFFFF`)
-- 文字:墨黑( 笔名)`#141413`)
-- 边框 : 1.5px 坚固的墨黑
-- 半径 : 20px
-- 铺垫: 6px 24px
-- 字体: MarkForMC 软件 16px / 字重 450 / line-height 20.8px
-- 默认: 白话片, 带有脆墨片轮廓
-- Active / pressed: subtle compression
-- 用于: 二次动作与主功能或独立功能CTA对齐
+**次要——描边胶囊按钮**
+- 背景：白色 (`#FFFFFF`)
+- 文字：墨黑 (`#141413`)
+- 边框：1.5px 实线墨黑
+- 圆角：20px
+- 内边距：6px 24px
+- 字体：MarkForMC 16px / 字重 450 / 行高 20.8px
+- 默认：白色背景搭配奶油色，胶囊形，清晰的墨色轮廓
+- 激活 / 按下：轻微压缩效果
+- 适用场景：与主操作并列的次要操作，或独立的工具类操作按钮
 
-**同意/信号——橙色胶囊形**
-- Background: Signal Orange (`#CF4500`)
-- 文字: 白话( 白话)`#FFFFFF`)
-- 边框 : 0
-- 半径 : 24px
-- 铺垫: 1px 30px (非常紧的垂直,宽的水平)
-- 字体: MarkForMC 软件 13px / 字重 400 / letter-spacing 0.13px
-- Default: as above; bright rust pill with white text
-- Use for: cookie consent, privacy preference, and other legally-distinct confirmations. **Do not** use this orange for marketing CTAs — it reads as a compliance color.
+**同意 / 信号 — 橙色胶囊**
+- 背景：信号橙色 (`#CF4500`)
+- 文字：白色 (`#FFFFFF`)
+- 边框：0
+- 圆角：24px
+- 内边距：1px 30px（垂直极紧，水平较宽）
+- 字体：MarkForMC 13px / 字重 400 / 字距 0.13px
+- 默认：如上所述；亮红褐色胶囊，白色文字
+- 适用场景：Cookie 同意、隐私偏好及其他具有法律意义的确认。**不要**将此橙色用于营销操作按钮——它被视为合规色。
 
-**卫星 - Circular 微型CTA**
-- 白种( 白种)`#FFFFFF`)
-- Icon: Ink Black arrow (`→`) at ~20px
-- 边框:无
-- 半径 : 50% (完美的圆圈)
-- 大小 : ~50–60px 直径
-- 影子:没有,或者非常微妙(肖像的影子带有高地)
-- 默认: 将它停靠在 a 的右下边缘 circular 肖像画,画像圆形外的侧面
-- 用于: 服务/溶卡的主要切入点; 总是与一个对齐 circular 肖像画
+**卫星 — 圆形微操作按钮**
+- 背景：白色 (`#FFFFFF`)
+- 图标：墨黑色箭头 (`→`)，位置约 20px
+- 边框：无
+- 圆角：50%（完美圆形）
+- 尺寸：~50–60px 直径
+- 阴影：无或极细微（人物的阴影承载层级感）
+- 默认：锚定在圆形人物图的右下边缘，部分突出于人物圆圈之外
+- 适用场景：服务/解决方案卡片的主要入口；始终与圆形人物图搭配使用
 
-**图标- 仅圆形按钮( 木马, 播放/ 暂停)**
-- Background: transparent or white
-- 图标 : 10–20px 居中
-- Border: 1px solid Ink Black (when on cream) or none (when over media)
-- 半径 : 50%
-- 大小 : 40px 木马控制器的最小直径; 80px 首屏视频播放
-- 用于: 木马帕吉尼化/游戏暂停、首屏视频播放、搜索切换
+**仅图标圆形按钮（轮播、播放/暂停）**
+- 背景：透明或白色
+- 图标：10–20px 居中对齐
+- 边框：1px 实线深黑色（在奶油色背景上）或无（在媒体内容上）
+- 圆角：50%
+- 尺寸：轮播控件最小为 40px 直径；首屏视频播放为 80px
+- 适用场景：轮播页码/播放/暂停、首屏视频播放、搜索开关
 
 ### 卡片与容器
 
-**首屏媒体框架( Stadium)**
-- Background: Dark video or full-bleed imagery (typically black `#000000` or `#2B2B2B` behind video)
-- Radius: 40px all corners (creates a stadium shape on wide viewports)
-- 宽度:~ 完全视图切换 ~48px 水沟两边各有一条
-- 高度 : ~60–70% 视图
-- Shadow: none (sits directly on canvas)
-- 角落:极端 40px 介质元素的半径是最标志性的 Mastercard 手势——不要少
+**首屏媒体框（体育场样式）**
+- 背景：深色视频或全屏图像（通常为视频后置的黑色 `#000000` 或 `#2B2B2B`）
+- 圆角：所有角落 40px（在宽屏视口下形成体育场形状）
+- 宽度：约等于全视口宽度，左右各减去 ~48px 栏间距
+- 高度：~60–70% 视口高度
+- 阴影：无（直接位于画布上）
+- 圆角：媒体元素上的极端 40px 圆角是 Mastercard 最具标志性的手势——不得减少圆角
 
-**服务/ 溶解肖像卡**
-- 形状: 完美的圆( radios) 50%)或椭圆(弧度) 999px / 1000px)
-- 直径 : 260–340px 桌面; 软件 ~220px 移动
-- 图像裁剪: 方形来源, 裁剪成圆形
-- 附加元素: 白卫星 circular CTA(见上文)对接的右下角, ~40% 画像外
-- Eyebrow below: accent dot + uppercase label (e.g., "• SERVICES", "• SOLUTIONS")
-- 标题如下:H3 (24px / 字重 500 / -2% 跟踪, 1–2 最大行数
-- 装饰性轨道:薄 ~1px 光信号橙线从这张卡向外延伸到下一卡, 意味着连接
+**服务/解决方案人物卡片**
+- 形状：完美圆形（半径 50%）或椭圆（半径 999px / 1000px）
+- 直径：260–340px 桌面端；~220px 移动端
+- 图片裁剪：方形源图，裁剪为圆形
+- 附加元素：白色卫星圆形 CTA（见上文）固定在右下角，距人物卡片 ~40%
+- 眼眉下方：强调色圆点 + 大写标签（例如，“• SERVICES”，“• SOLUTIONS”）
+- 标题下方：H3（字号 24px / 字重 500 / -2% 字距），最多 1–2 行
+- 装饰轨道：细的 ~1px Light Signal Orange 弧线，从本卡片向外延伸至下一张，暗示连接
 
-**胶囊形卡**
-- 半径 : 1000px (满药)或 40px 角(圆形体育场)
-- 宽度 : ~40–60% 视图
-- 高度 : ~380–420px (纵向溢出方向)
-- Content: full-bleed photography with small overlaid chip labels
-- 内芯片:白药(~ 999px 半径、 墨黑文本、 粘贴 8px 20px,用于“故事”等分类标签
-- Large inline CTA inside: Ink Pill button, oversized (padding 16px 40px, radius 40px)
+**胶囊轮播卡片**
+- 圆角：1000px（完整胶囊）或 40px 角（圆润的体育场形）
+- 宽度：~40–60% 视口宽度
+- 高度：~380–420px（竖向胶囊方向）
+- 内容：全画面摄影，叠加小型芯片标签
+- 内部芯片：白色胶囊形（~ 999px 半径），墨黑文字，内边距 8px 20px，用于分类标签如“故事”
+- 大型内嵌操作按钮：墨色胶囊按钮，超大尺寸（内边距 16px 40px，半径 40px）
 
-**鬼水印文字块**
-- 字体: MarkForMC 软件 72–128px / 字重 500 紧 -2% 跟踪
-- 颜色: 页面底色凝胶稍变暗( C)`#E8E2DA` 或类似的-奶油加奶油)
-- 位置: 画像圈后面层, 取景器边缘流血
-- 目的:设定部分主题而不与前景副本竞争
+**透明水印文本区块**
+- 字体：MarkForMC 72–128px / 字重 500 / 紧凑 -2% 字距
+- 颜色：画布奶油色略微加深（`#E8E2DA` 或类似——奶油色叠加在奶油色上）
+- 位置：位于人物圆形元素后层，溢出视口边缘
+- 作用：设定版块主题，不与前景内容竞争
 
-### 输入框与表单
-最小形式在营销页面上表面。 导航头中的搜索输入是 :
-- Initial 状态: a 48px circular 按钮,带有放大镜图标
-- Expanded state: horizontal input field, border `1px solid` Ink Black at ~50% opacity, radius 999px, padding 12px 24px, white background
+### 输入与表单
+市场页面的极简界面底色。导航栏中的搜索输入框为：
+- 初始状态：一个 48px 圆形按钮，带有放大镜图标
+- 扩展状态：横向输入框，边框 `1px solid` 墨黑色，透明度约 ~50%，半径 999px，内边距 12px 24px，白色背景
 
-**国家/语言选择器(脚步)**
-- Background: Ink Black (same as footer)
-- 文字: 白话
-- 边框 : 1px 固态 `rgba(255,255,255,0.4)`
-- 半径 : 999px (满药)
-- 图标:右侧下切夫龙
+**国家/语言选择器（底部）**
+- 背景：墨黑色（与底部一致）
+- 文字：白色
+- 边框：1px 实线 `rgba(255,255,255,0.4)`
+- 半径：999px（完整胶囊形）
+- 图标：右侧向下箭头
 
 ### 导航
 
-**浮式导航 Pill( 桌面)**
-- 集装箱:白色至透明-白色胶囊形,漂浮在景点顶部以下,并带有一种 ~24px 顶边距
-- 半径 : 999px / 1000px (满药)
-- 铺垫: ~16px 40px 内部
-- 阴影:非常柔软( Name`rgba(0, 0, 0, 0.04) 0px 4px 24px 0px`)——只要能把它从奶油页面底色上抬出来.
-- 内容 : Mastercard 左上方的标志,主链接组中心(“为你”、“为企业”、“为世界”、“为创新者”、“新闻与趋势”),右侧的搜索图标
-- Link spacing: ~48–56px gap between primary links
-- 链接样式:墨黑,字重 500, 16px,没有下划线,没有丸子周围,直到活动
+**浮动导航胶囊（桌面端）**
+- 容器：白色到半透明白色胶囊形，悬浮在视口最顶部下方，顶部间距约为 24px
+- 圆角：999px / 1000px（完整胶囊）
+- 内边距：内部水平 16px 40px
+- 阴影：非常柔和（`rgba(0, 0, 0, 0.04) 0px 4px 24px 0px`）——仅够使其从奶油色背景中浮起
+- 内容：左侧为Mastercard标志，中间为主要链接组（“为你”、“为企业”、“为世界”、“为创新者”、“新闻与趋势”），右侧为搜索图标
+- 链接间距：主要链接之间间距为~48–56px
+- 链接样式：墨黑，字重 500，16px，无下划线，未激活时无胶囊边框
 
-**移动导航**
-- The same pill shape but collapsed to: logo + hamburger menu button + search icon only
-- 菜单打开为全屏覆盖,主链接垂直叠叠
+**移动端导航**
+- 保持相同的胶囊形状，但折叠为：仅包含标志 + 汉堡菜单按钮 + 搜索图标
+- 菜单展开为全屏覆盖层，主要链接垂直堆叠显示
 
-### 图像处理
+### 图片处理规范
 
-- **使用的光谱比率**: 1:1 (所有服务肖像——被剪成圆形), ~3:4 或 ~4:5 (木卫一胶囊形), 16:9 或更大(首屏录像机)
-- **满血对加**:首屏在全景港有沟槽;服务肖像总是以柱子为中心,周围宽敞的白空间;页脚图像很少见.
-- **化妆**: 侵略性 circular 遮掩是定义处理法——方源图像被裁剪成完美的匹配直径圆圈. 永不使用矩形服务图像.
-- **懒惰装入**编号: 标准 `loading="lazy"` 与奶油色的占位符的柔软模糊过渡,在装载时保留暖色板
+- **使用的宽高比**：1:1（所有服务图示——裁剪为圆形），~3:4 或 ~4:5（轮播胶囊卡片），16:9 或更宽（首屏视频框）
+- **全屏覆盖与内边距**：首屏主图占据视口全宽并保留栏间距；服务图示始终居中于其列内，四周留有充足空白；底部图片使用较少
+- **遮罩**：强烈的圆形遮罩是核心处理方式——方形源图被裁剪为与之直径匹配的完美圆形。绝不使用矩形服务图片。
+- **懒加载**：标准 `loading="lazy"`，配合从奶油色调占位图平滑过渡的模糊渐入效果，保持加载过程中的暖色调
 
 ### 装饰性轨道线
 
-A signature motif: thin (~1–1.5px) single-weight curved lines in Light Signal Orange (`#F37338`) tracing arcs between circular portraits. These lines:
-- 服务卡之间没有字形箭头的连接充分
-- 宽度从 ~200px 最高至全视图端口弧
-- 感觉手拉( 微不规则) 而不是完美的 CSS 曲线
-- 仅出现在带 circular 肖像内容——从不写在胶囊形上,从不写在页脚上
+一个标志性元素：细（约 1–1.5px）单字重的曲线，在浅信号橙色（`#F37338`）中绘制，连接圆形肖像之间的弧线。这些线条：
+- 不使用实际箭头，暗示服务卡片之间的关联
+- 跨越宽度从约 200px 到全视口弧线
+- 带有手绘感（细微不规则），而非完美的 CSS 弧线
+- 仅在包含圆形肖像内容的区域出现——绝不出现在胶囊型区域，也绝不出现在页脚
 
-### Footer
+### 页脚
 
-- Background: Ink Black (`#141413`)
-- 文字: 白话
-- 铺垫: 48px 水平 100px 下层 148px (非常高的底层空间)
-- Structure: large conversational H2 ("We're always here when you need us") left-aligned, then a 4-column link grid below
-- 列头:大写、哑音、字重 700, letter-spacing +4%
-- 链接行:白色, 字重 450, 14px; 条目前缀为小图标(支持泡,卡,地图针,问号),用于"NEEED帮助?"栏.
-- External link marker: a small upper-right arrow (`↗`) after link text
-- Bottom row (below a 1px white-at-opacity divider): copyright + privacy small-print + country-language pill dropdown + four social icons (LinkedIn, Facebook, X, YouTube)
+- 背景：墨黑 (`#141413`)
+- 文字：白色
+- 内边距：水平 48px 100px / 底部 148px（底部空间非常高）
+- 结构：左侧对齐的大段对话式 H2（“我们始终在你需要的时候”），下方为 4 列的链接网格
+- 列标题：大写，弱化，字重 700，字间距 +4%
+- 链接行：白色，字重 450，14px；“需要帮助？”列中的条目前添加小图标（支持气泡、卡片、地图标记、问号）
+- 外部链接标记：链接文字后方添加一个小的右上角箭头（`↗`）
+- 底部行（位于一个 1px 白色透明度分隔线之下）：版权 + 隐私小字 + 国家语言胶囊下拉菜单 + 四个社交图标（LinkedIn、Facebook、X、YouTube）
 
 ## 布局与间距
 
@@ -286,166 +276,148 @@ A signature motif: thin (~1–1.5px) single-weight curved lines in Light Signal 
 | `space-40` | `40px` |
 | `space-64` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px (通过Dembrandt提取和计算样式确认)
-- **缩放**: 8 / 16 / 24 / 32 / 48 / 64 / 96 / 128 权力 8)
-- **区域垂直粘贴**: ~96–128px 桌面上的主要部分之间; ~48–64px 移动
-- **Card internal padding**: 32–40px on desktop, ~24px on mobile
-- **Nav top margin**: ~24px from viewport top (the pill floats, doesn't touch)
+- **基础单位**：8px（经 dembrandt 提取和计算样式确认）
+- **比例尺**：8 / 16 / 24 / 32 / 48 / 64 / 96 / 128（8 的幂次）
+- **板块垂直间距**：桌面端主要板块之间约为 ~96–128px；移动端约为 ~48–64px
+- **卡片内部间距**：桌面端为 32–40px，移动端约为 ~24px
+- **导航顶部外边距**：距视口顶部约为 ~24px（胶囊浮动，不接触）
 
 ### 网格与容器
-- **最大内容宽度**: ~1200–1280px 以 ~48–100px 水平沟道
-- **Column pattern**: 12-column implied, but practical layouts use 2-up asymmetric (large headline left, supporting text right), 1-up full-bleed (hero, video), or staggered single-portrait placement (service cards sit in varying grid positions creating the "constellation" feel)
-- **Footer grid**: 4 equal columns on desktop, collapses to single column accordion on mobile
+- **最大内容宽度**：居中，约为 ~1200–1280px，水平间距为 ~48–100px
+- **列布局模式**：12 列隐含，但实际布局多采用 2 列及以上不对称结构（左侧大标题，右侧辅助文字），1 列及以上全屏布局（首屏区、视频），或错位单人像放置（服务卡片位于不同网格位置，形成“星图”感）
+- **页脚网格**：在桌面端为 4 等宽列，移动端塌陷为单列折叠面板
 
-### 留白规则
-Mastercard 将白空间作为结构,而不是缺空。典型的服务部分有:
-- 占据顶部的鬼头条 ~40% 部分(主要是空奶油)
-- 单人 circular 肖像画定位 ~60% 下, 左右不对称
-- ~300–500px 图片和下一节之间的空白页面底色
-This deliberate emptiness tells the eye "slow down, read one thing at a time" — the opposite of dense dashboard UIs.
+### 空白空间设计哲学
+马卡德将空白区域视为结构，而非缺失。一个典型的服务区域包含：
+- 一个悬停在部分区域顶部 ~40% 处的虚线标题（主要为浅奶油色）
+- 一个单个圆形头像定位在 ~60% 处，左右不对称
+- 头像与下一节之间留有 ~300–500px 的空白画布
+这种刻意的留白向眼睛传递“放慢节奏，一次只关注一个元素”的信息——与密集的仪表盘UI形成鲜明对比
 
-### 圆角层级
+### 圆角尺寸层级
 
-| Radius | Use |
+| 圆角 | 使用场景 |
 |--------|-----|
-| 3–6px | Tiny decorative elements, cookie banner micro-chips |
-| 20px | Primary and secondary body CTAs (the signature button radius) |
-| 24px | Consent/orange pill buttons, modal inner chips |
-| 40px | Hero media frames, large section container corners, H2 pill labels |
-| 50% | Circular portraits, icon-only buttons, satellite CTAs |
-| 99px / 999px / 1000px | Full pill shapes — navigation, carousel cards, footer country selector, primary inline chips |
+| 3–6px | 微型装饰元素，Cookie弹窗微芯片 |
+| 20px | 正文主操作按钮和次级操作按钮（标志性按钮圆角） |
+| 24px | 同意/橙色胶囊按钮，模态框内芯片 |
+| 40px | 首屏媒体框，大区域容器的角落，H2胶囊标签 |
+| 50% | 圆形头像，仅图标按钮，卫星式操作按钮 |
+| 99px / 999px / 1000px | 完整胶囊形状——导航栏、轮播卡片、页脚国家选择器、主内联芯片 |
 
-The scale is unusual: most systems use 4/8/12/16. Mastercard skips those and commits to **either small (≤6), medium-large (20–40), or full-pill (99+)**. The middle ground of 8–12 is absent, which is why the UI feels either "precise and utility" or "soft and editorial" with no in-between.
+尺寸设定很特别：大多数系统采用 4/8/12/16。Mastercard 跳过了这些选项，坚持采用 **小尺寸（≤6）、中大尺寸（20–40）或完整胶囊形（99+）**。缺少 8–12 之间的中间尺寸，因此界面呈现出要么“精准且实用”，要么“柔和且编辑性”的感觉，没有中间状态。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |-------|-----------|-----|
-| 0 | No shadow | The default — 95% of surfaces sit directly on cream canvas |
-| 1 | `rgba(0, 0, 0, 0.04) 0px 4px 24px 0px` | Floating nav pill — barely-there lift |
-| 2 | `rgba(0, 0, 0, 0.08) 0px 24px 48px 0px` | Hero media frames, elevated cards — a soft large-radius halo rather than a hard drop |
-| 3 | `rgba(0, 0, 0, 0.25) 0px 70px 110px 0px` | Rare; dramatic elevation on a feature tile |
+| 0 | 无阴影 | 默认设置——95% 个界面底色直接置于米色背景上 |
+| 1 | `rgba(0, 0, 0, 0.04) 0px 4px 24px 0px` | 浮动导航胶囊——几乎无抬升感 |
+| 2 | `rgba(0, 0, 0, 0.08) 0px 24px 48px 0px` | 首屏媒体框、抬升卡片——采用柔和的大圆角光环，而非硬边下坠 |
+| 3 | `rgba(0, 0, 0, 0.25) 0px 70px 110px 0px` | 罕见；在特色卡片上使用强烈的抬升效果 |
 
-### 影子哲学
-Mastercard 使用阴影作为 **大气衬垫**,而不是方向光。 2 阴影有一个 48px 仅传播 8% 透明度——它几乎作为暗像素存在,但创造了一种"卡在页面底色上方的呼吸"的感觉,系统任何地方几乎没有硬的,紧凑的阴影,边线比阴影更倾向于功能划分(形式输入,页脚分隔).
+### 阴影哲学
+Mastercard 将阴影视为 **氛围缓冲**，而非方向性光源。Level 2 阴影具有 48px 的扩散度，仅 8% 的不透明度——几乎仅以暗色像素存在，却营造出“卡片在背景上方呼吸”的感觉。系统中几乎不存在任何硬边、紧凑的阴影。功能分隔（如表单输入、页脚分隔线）更偏好使用边框线。
 
 ### 装饰性深度
-- **轨道弧** (光信号橙, ~1px: 横跨各节的微量连接路径
-- **鬼水印头条**: 奶油贴纸文本使各部分几乎具有压纸的质量
-- **圆形图像淡出**: 热口号摄影在边缘 circular 肖像片溶解到页面底色中,暗示着大气的软深度
+- **轨道弧线**（轻信号橙色，~1px）：在不同区域间绘制连接路径
+- **Ghost watermark headlines**：奶油色文字叠加在奶油色背景上，使各板块呈现出近乎压印纸张的质感
+- **Circle-image fade**：圆形肖像边缘的暖色调摄影逐渐融入画布，暗示出柔和的氛围深度
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到支付品牌时，保持“暖底圆环几何构图”的视觉层次。用于代码阅读前，先复核信息密度与主操作的可见性。
 
+### 做
+- 使用 Canvas Cream (`#F3F0EE`) 作为正文背景色——永远不要使用纯白色
+- 将服务/功能图像以完美圆形进行遮罩，而非矩形或圆角矩形
+- 在每个圆形肖像的右下角附加一个白色卫星式 CTA
+- 标题使用 MarkForMC 字重 500，字间距为 -2%
+- 正文段落使用字重 450（而非 400）
+- 保持主操作按钮为 Ink Black 胶囊形（20px 圆角），文字为奶油色
+- 仅在获得同意、法律或合规操作中使用 Signal Orange
+- 将导航栏悬浮为一个圆角白色胶囊，位于视口顶部下方，而非紧贴 y=0
+- 通过三种界面色调构建页面节奏：Canvas Cream → 提升的 Cream → Ink Footer
+- 使用细的 Light Signal Orange 弧线连接服务卡片，以暗示关联性
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- Use Canvas Cream (`#F3F0EE`) as the default body background — never pure white
-- 遮罩服务/地形图象为完美的圆圈,而非矩形或圆形矩形
-- 将一颗白色卫星 CTA 附加在每颗卫星的右下角 circular 肖像画
-- 以 MarkForMC 字重设置头条 500 配合 -2% letter-spacing
-- 使用重 450 (无) 400) 用于正文段落
-- 将初级CTA作为墨黑胶囊形(20px 半径),带有奶油文字
-- 仅在同意、法律或遵守行动时使用信号橙
-- 将导航浮在风景点顶部下方的圆形白色胶囊形上,而不是冲在y=0
-- Build page rhythm from three surface tones: canvas cream → lifted cream → ink footer
-- Use thin Light Signal Orange arcs between service cards to imply connection
-
-### 应避免的做法
-- Don't use pure white as a page background — it breaks the warm editorial tone
-- Don't round image frames at 8–16px — Mastercard either uses full-pill, 40px, or full-circle. In-between radii look generic
-- 使用信号橙来销售CTA ——它读作饼干同意的橙色,淡化了合法的颜色信号
-- Don't mix typefaces — no serif accent, no script, no secondary display font
-- Don't crowd the nav with more than six top-level links — the pill is meant to feel airy
-- Don't drop hard shadows — all elevation should use 48px+ spread and ≤10% opacity
-- Don't use uppercase for anything larger than the 14px eyebrow label
-- 眉毛标签前不要忽略强调色点——这是身份
-- Don't place circular portraits on a grid — their magic comes from asymmetric placement
+### 不做
+- 不要使用纯白色作为页面背景——这会破坏整体温暖的编辑风格
+- 不对 8–16px 处的图像边框进行圆角处理 — Mastercard 仅使用全胶囊形 40px 或全圆形。中间的圆角会显得普通
+- 不要将 Signal Orange 用于营销 CTA — 它看起来像 Cookie 同意的橙色，会削弱法律色彩信号
+- 不要混合字体 — 不使用衬线型强调，不使用手写体，不使用次级显示字体
+- 不要在导航中超过六个一级链接 — 胶囊形设计本应显得轻盈
+- 不要使用硬阴影 — 所有层级效果应使用 48px+ 延伸和 ≤10% 不透明度
+- 不要在大于 14px 眼眉标签的任何内容上使用大写
+- 不要省略眉毛标签前的微小强调点 — 这是品牌标识
+- 不要把圆形头像放在网格中 — 它们的魅力来自非对称布局
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |------|-------|-------------|
-| Mobile | ≤ 767px | Nav pill shows logo + menu + search only; primary links hide behind hamburger; service portraits stack single-column centered; hero headline drops from 64px to ~40px; footer columns collapse into a vertical accordion |
-| Tablet | 768–1023px | Nav pill shows 2–3 primary links truncated; service portraits arrange 2-up; hero headline ~48px |
-| Desktop | ≥ 1024px | Full nav with 5 primary links centered; service portraits asymmetrically placed with decorative orbital lines; hero headline 64px |
-| Wide | ≥ 1440px | Content max-width caps at ~1280px; gutters grow symmetrically; orbital lines extend further |
+| 移动端 | ≤ 767px | 导航胶囊显示 logo + 菜单 + 搜索，仅显示；一级链接隐藏在汉堡菜单后；服务头像单列居中堆叠；首屏标题从 64px 下降至 ~40px；页脚列折叠为垂直折叠面板 |
+| 平板端 | 768–1023px | 导航胶囊显示 2–3 一级链接截断；服务头像排列 2 个及以上；首屏标题约为 ~48px |
+| 桌面端 | ≥ 1024px | 完整导航栏，5 主链接居中对齐；服务卡片不对称布局，搭配装饰性轨道线；首屏标题 64px |
+| 宽屏 | ≥ 1440px | 内容最大宽度限制在约 1280px；栏间距对称增加；轨道线延伸更远 |
 
-### 触控区域
-全部交互要素均可以轻松超过 44×44px. CTA号卫星(圆形+箭头)是 ~50–60px。导航胶囊形按钮是 ~48px 高,移动汉堡包和搜索是 48×48px。下面没有链接或按钮 40px 任何断点
+### 触摸目标
+所有交互元素均舒适地超过 44×44px。卫星 CTA（圆形 + 箭头）位于 ~50–60px。导航胶囊按钮高度为 ~48px。移动端汉堡菜单和搜索按钮尺寸为 48×48px。任何断点下，无链接或按钮低于 40px
 
-### 窄屏布局调整
-- **导航**:全丸 → 配汉堡的紧凑胶囊形 胶囊形形状保存在断点上——总是圆形,总是漂浮.
-- **Service grid**: asymmetric constellation → 2-up → 1-up stack. Orbital arcs are removed on mobile (they only work with asymmetric placement).
-- **间距**: 区域垂直粘贴压缩 128px 改为: 48px 手机上,我刚从电话里找到的
-- **内容**:两栏首屏(左头线/右支持文本)变为堆叠(上头线,下方支持文本).
-- **Footer**: 4 columns → 1 column accordion with chevron toggles per section.
+### 压缩策略
+- **导航**：全尺寸胶囊 → 紧凑胶囊搭配汉堡菜单。胶囊形状在所有断点下保持一致——始终为圆角，始终浮动
+- **服务网格**：非对称星群布局 → 2级提升 → 1级堆叠。在移动端移除轨道弧线（它们仅适用于非对称布局）。
+- **间距**：节区垂直内边距在移动端从 128px 压缩至 48px。
+- **内容**：两栏首屏（标题左 / 辅助文本右）变为堆叠布局（标题在上，辅助文本在下）。
+- **页脚**：4 列 → 1 列折叠面板，每节配备箭头切换按钮
 
-### 图片适配
-Circular portraits scale proportionally (maintaining the perfect circle at every size). Hero video frames maintain their 40px radius at every breakpoint, but the frame itself shrinks with the viewport. Lazy loading is standard with a cream-tinted blur-up placeholder, preserving the palette during load.
+### 图片行为
+圆形头像按比例缩放（在所有尺寸下始终保持完美的圆形）。首屏视频帧在每个断点处维持其 40px 半径，但帧本身会随视口缩小。懒加载为标准配置，采用奶油色调的模糊预览占位图，确保加载过程中配色不变。
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-### 快速颜色引用
-- 初级CTA:"墨黑(英语:`#141413`)——用于初级胶囊形扣和脚的暖气近黑".
-- Background: "Canvas Cream (`#F3F0EE`) — warm putty body canvas, never pure white"
-- 升起的表面:"脂油(英语:Lifted Cream (film))"("脂油").`#FCFBFA`)——比筑巢区段的页面底色轻一步".
-- 标题文本: "墨黑( 墨黑)`#141413`)"
-- Body text: "Ink Black (`#141413`) at weight 450"
-- 静音文本:"Slate Gray(`#696969`)"
-- 信号/同意: " Signal Orange( / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / /`#CF4500`——饼干同意和诉讼准备金".
-- Accent arc: "Light Signal Orange (`#F37338`) — orbital decorative lines only"
-- 边框/ 大纲 : “ 墨黑 at 1.5px 胶囊形扣子; 1px 低透明度的别处"
-- 页脚:"墨黑(`#141413`)与白文本".
+### 快速颜色参考
+- 主操作按钮： "深黑墨色 (`#141413`) — 用于主胶囊按钮和页脚的暖调近黑"
+- 背景： "画布奶油色 (`#F3F0EE`) — 温暖的泥灰底色，永不为纯白色"
+- 提升表面： "提升奶油色 (`#FCFBFA`) — 比画布色浅一级，用于嵌套区域"
+- 标题文字： "深黑墨色 (`#141413`)"
+- 正文文字： "深黑墨色 (`#141413`)，字重 450"
+- 淡化文字： "灰石色 (`#696969`)"
+- 信号/同意： "信号橙色 (`#CF4500`) — 仅用于 Cookie 同意和法律操作"
+- 强调弧线： "浅信号橙色 (`#F37338`) — 仅用于轨道装饰线条"
+- 边框/轮廓： "深黑墨色 1.5px 用于胶囊按钮；1px 在其他位置以低透明度呈现"
+- 页脚： "深黑墨色 (`#141413`)，文字为白色"
 
 ### 示例组件提示
-- "Create a circular portrait card 300px in diameter, with a square photograph cropped to a perfect circle. Attach a 56px white satellite button with a dark arrow icon at the bottom-right, so it protrudes ~40% outside the portrait. Below the portrait, add an eyebrow label with a Light Signal Orange dot and uppercase 'SERVICES' text in MarkForMC weight 700 at 14px. Below the eyebrow, set a 24px / weight 500 title in Ink Black."
-- "设计主CTA按钮:墨黑(`#141413`()背景, Canvas Cream (英语).`#F3F0EE`文本, 20px border-radius, 6px 垂直和 24px 水平粘贴, MarkForMC 字体在 16px 字重 500 配合 -2% letter-spacing."
-- "制造了漂浮的导航胶囊形:白色背景与 `rgba(0, 0, 0, 0.04) 0px 4px 24px 0px` 阴影 999px border-radius, ~16px 垂直和 40px 水平内粘贴。 定位它 24px 位于风景港顶部,以中央为中心, Mastercard 左侧的标志, 以 48px 差额,a circular 48px 右侧的搜索按钮".
-- "创造首屏媒体框架: 40px border-radius 在所有角落,全视角宽度减 48px 沟槽, ~60% 观光港高度,视频内容的黑暗背景,直接放在奶油布上,没有阴影".
-- "Design a footer: Ink Black (`#141413`) background, white text, 4-column link grid with uppercase muted column headers at 14px weight 700 +4% tracking. Include a large conversational H2 above the grid, a 1px white-at-30%-opacity horizontal divider below, and a bottom row with copyright, legal small-print links, a pill-shaped country selector, and four social icons."
+- “创建一个直径为 300px 的圆形头像卡片，头像为正方形裁剪成完美圆形。在右下角附上一个 56px 白色卫星按钮，配以深色箭头图标，使其向外突出约 ~40%。头像下方添加一个眉毛标签，包含一个亮信号橙色圆点和大写 'SERVICES' 文字，字体为 MarkForMC 字重 700，位置在 14px。在眉毛标签下方设置一个 24px / 字重 500 的标题，文字颜色为 Ink Black。”
+- 设计一个主行动按钮：背景为深黑墨色（`#141413`），文字为画布奶油色（`#F3F0EE`），圆角为 20px，垂直间距为 6px，水平间距为 24px，使用 MarkForMC 字体，字号为 16px，粗细为 500，字距为 -2%。
+- “构建一个浮动导航胶囊按钮：白色背景，带有 `rgba(0, 0, 0, 0.04) 0px 4px 24px 0px` 阴影，999px 圆角，内部垂直和水平间距约为 ~16px 和 40px。将其定位在视口顶部下方 24px 处，居中对齐，左侧放置 Mastercard 标志，五个主要链接居中排列，间距为 48px，右侧放置一个圆形 48px 搜索按钮。”
+- “创建一个首屏媒体框架：所有角落的 40px 圆角，宽度为视口全宽减去 48px 栏间距，高度约为 ~60% 视口高度，视频内容背景为深色。将其直接放置在奶油色画布上，不添加阴影。”
+- “设计一个页脚：深黑（`#141413`）背景，白色文字，4 列链接网格，大写弱化列标题，14px 字重，700 字间距，+4% 字距。包含网格上方一个大对话式 H2 标题，下方一个 1px 白色在 30% 透明度的水平分隔线，底部一行包含版权信息、法律小字链接、胶囊形国家选择器，以及四个社交图标。”
 
 ### 迭代指南
-When refining existing screens generated with this design system:
-1. 一次关注一个组件——不要同时重新设计多个表面
-2. 引用此文档中的特定颜色名称和十六进制代码
-3. Use natural language ("warm putty cream", "stadium pill", "circular portrait with satellite CTA") alongside technical values
-4. 说明理想的“feel”(编辑、软、体制)与具体测量办法并列
-5. When in doubt, reach for one of three radii: 20px (buttons), 40px (hero/stadium), or 999px (pill/nav)
-6. Canvas 奶油的默认背景( Name`#F3F0EE`),而不是白色——这一单一的改变将整个情绪转向了 Mastercard
+在使用本设计系统生成的现有屏幕进行优化时：
+1. 一次只聚焦一个组件——不要并行重设计多个界面元素
+2. 引用本文件中特定的颜色名称及十六进制代码
+3. 采用自然语言（如“温暖的泥陶奶油色”、“体育场胶囊”、“带有卫星CTA的圆形肖像”）结合技术参数
+4. 描述所期望的“感受”（编辑类、柔和、机构型）并附上具体数值
+5. 疑虑时，可参考三种半径之一：20px（按钮）、40px（首屏/体育场）或 999px（胶囊/导航）
+6. 默认背景色为画布奶油色（`#F3F0EE`），而非白色——这一细微调整彻底改变了整体氛围，更契合Mastercard的品牌调性
 
-### 已知缺口
-- The live page uses MarkForMC, a proprietary licensed typeface. Sofia Sans is the closest open-source substitute and is listed in Mastercard's own fallback stack.
-- 平板断点细节( Q)768–1023px中间布局可能因区而异。
-- 后面鬼水印头条用的"低声"奶油调 circular 肖像画的读取 `#E8E2DA` 和 `#D1CDC7` ; 准确值各节不同。
-- 第三方同意橙色(`#CF4500`)是(这是) Mastercard与任何营销CTA颜色不相混淆
-- 电话 Mastercard 标志( 红色) `#EB001B` + 黄色 `#F79E1B`)是品牌资产,而不是UI调色板条目.
+### 已知缺失
+- 生产页面使用MarkForMC，为专有授权字体。Sofia Sans是最近的开源替代字体，且已被Mastercard自身作为后备字体栈列出
+- 平板端断点细节 (768–1023px) 是从桌面端和移动端截图中推断得出的；各部分的中间布局可能有所不同。
+- 用于圆形头像后方“低语”奶油色调的透明水印标题，其具体值在截图中介于 `#E8E2DA` 和 `#D1CDC7` 之间；该精确值因部分而异。
+- 第三方同意橙色 (`#CF4500`) 是 Mastercard 官方记录的同意信号，不应与任何营销 CTA 颜色混淆。
+- Mastercard 标志（红色 `#EB001B` + 黄色 `#F79E1B`）是品牌资产，而非 UI 色彩方案中的元素。
 
 ## 设计词元原值
 

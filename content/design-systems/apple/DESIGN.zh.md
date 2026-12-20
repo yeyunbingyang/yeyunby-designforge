@@ -1,30 +1,26 @@
 # Apple · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　产品照片是页面的主角。标题居中，说明压缩到一行，蓝色胶囊按钮只保留两个主要动作。
 
+Apple 的网页存在是 **对产品摄影的典范，由几乎不可见的 UI 所框住**。每一页都是边缘到边缘的产品“图块”堆叠 —— 交替使用浅色和深色画布，每个画布中央都有一条主标题、一句标语、两个微小的蓝色胶囊型 CTA，以及一个极其清晰的产品渲染图。没有任何元素与产品竞争。字体自信却低调；颜色要么是纯白色，要么是浅米色的纸张色，要么是接近黑色的图块；交互元素仅是单一、安静的蓝色。
 
+密度即使在当代 SaaS 标准下也异常稀疏。每个图块占据大约一个视口大小，且没有装饰性金属元素 —— 没有边框，没有渐变，没有装饰性边框，也没有标题上的阴影。层级效果仅在产品图片置于底面时出现（仅一个柔和的 `rgba(0, 0, 0, 0.22) 3px 5px 30px` 下沉以增强视觉重量）。结果是一个更像博物馆展厅的目录：墙面消失，展品取而代之。
 
-**中文初译与保留英文 · 待复核**
+商店与购物界面保持相同的框架，但切换模式。产品配置器（iPhone 17 Pro，配件网格）采用紧密排列的白色功能卡片，圆角为 `{rounded.lg}` (18px)，搭配细边框，同时保留一个持续存在的细副导航条。环境页面色调更暗，更具编辑性。在所有五个界面中，字体系统、间距节奏以及单一蓝色强调色保持一致——这是同一设计语言在不同强度下的表达。
 
-Apple's web presence is a masterclass in **reverent product photography framed by near-invisible UI**. Every page is a stack of edge-to-edge product "tiles" — alternating light and dark canvases, each centered on a hero headline, a one-line tagline, two tiny blue pill CTAs, and an impossibly crisp product render. Nothing competes with the product. Typography is confident but quiet; color is either pure white, an off-white parchment, or a near-black tile; interactive elements are a single, quiet blue.
-
-Density is unusually low even by contemporary SaaS standards. Each tile occupies roughly one viewport, and there is no decorative chrome — no borders, no gradients, no decorative frames, no shadows on headlines. Elevation appears only when a product image rests on a surface (a single soft `rgba(0, 0, 0, 0.22) 3px 5px 30px` drop for visual weight). The result is a catalog that feels more like a museum gallery: the wall disappears and the artifact takes over.
-
-Store and shop surfaces retain the same chassis but switch modes. The product configurator (iPhone 17 Pro, accessories grid) introduces a tight grid of white utility cards at `{rounded.lg}` (18px) radius with a thin border, paired with a persistent thin sub-nav strip. The environment page leans darker and more editorial. Across all five surfaces the typographic system, spacing rhythm, and the single blue accent are consistent — this is one design language expressed at different volumes.
-
-**关键特征 :**
-- 摄影-第一演示;UI退缩,使产品能说话.
-- Alternating full-bleed tile sections: white/parchment ↔ near-black, with the color change itself acting as the section divider.
-- 单蓝色强调色( E)`{colors.primary}` — #0066cc) 搭载每个交互元素。没有第二个品牌颜色。
-- Two button grammars: tiny blue pill CTAs (`{rounded.pill}`) and compact utility rects (`{rounded.sm}`).
-- 使用 SF Pro Display 和 SF Pro Text。大字号标题采用负的 letter-spacing，呈现 Apple 标志性的紧凑字距。
-- 只有在产品图像需要呼吸时才使用微声-整个系统中的完全一个滴影。
-- 紧紧的双行导航: 瘦 `{component.global-nav}` + 产品专用 `{component.sub-nav-frosted}` 与持续的右配角初级CTA.
-- Section rhythm across multiple pages: light hero → dark product tile → light utility tile → dark tile → parchment footer — a predictable pulse.
+**关键特性：**
+- 以摄影为主导的呈现方式；UI退居背景，让产品本身发声。
+- 交替的全屏瓷砖区块：白色/羊皮纸 ↔ 近黑色，颜色变化本身即作为区块分隔。
+- 单一蓝色强调色（`{colors.primary}` — #0066cc）贯穿所有交互元素。不存在第二套品牌色。
+- 两种按钮语义：极小的蓝色胶囊型CTA（`{rounded.pill}`）和紧凑的功能矩形（`{rounded.sm}`）。
+- SF Pro Display + SF Pro Text — 在显示尺寸下采用负字间距，以形成标志性的“苹果紧致”标题质感。
+- 仅在产品图片需要呼吸空间时使用极轻的层级效果——整个系统中仅存在一个阴影。
+- 紧凑的双行导航：纤薄 `{component.global-nav}` + 产品专属 `{component.sub-nav-frosted}`，右侧对齐的主操作按钮始终可见。
+- 多页间的节律结构：浅色首屏 → 深色产品卡片 → 浅色功能卡片 → 深色卡片 → 纸质感页脚 —— 一种可预测的节奏脉动。
 
 ## 配色
 
@@ -54,39 +50,37 @@ Store and shop surfaces retain the same chassis but switch modes. The product co
 | `on-primary` | `#ffffff` | `对应背景上的前景色` |
 | `on-dark` | `#ffffff` | `对应背景上的前景色` |
 
-**中文初译与保留英文 · 待复核**
+> **分析页面如下：** 首页、环境页、商店页、iPhone 17 Pro 购买页、配件索引页。色彩系统在所有五个界面中完全一致；仅界面模式的配色组合不同。
 
-> **Source pages analyzed:** homepage, environment, store, iPhone 17 Pro buy page, accessories index. The color system is identical across all five surfaces; only the surface-mode mix differs.
+### 品牌与强调色
+- **操作蓝** (`{colors.primary}` — #0066cc)：唯一的品牌级交互色。所有文本链接、所有蓝色胶囊型CTA（“了解更多”、“购买”）以及聚焦环的基础色。这是苹果低调却普遍存在的“点击我”信号。按下状态通过激活缩放变换变为稍深的变体，而非直接更改十六进制值。
+- **聚焦蓝** (`{colors.primary-focus}` — #0071e3)：操作蓝的稍亮版本，专用于按钮上的键盘聚焦环 (`outline: 2px solid`)。
+- **天空链接蓝** (`{colors.primary-on-dark}` — #2997ff)：用于深色背景上的文本链接和内嵌提示，避免操作蓝在卡片背景上消失。
 
-### 品牌色与强调色
-- **蓝色行动** (`{colors.primary}` — #0066cc: 单一品牌级交互颜色,所有文本链接,所有蓝色丸CTA("更多学习","Buy"),以及焦点环根。这是 Apple'是静但通用的"点击我"信号。按态通过主动比例变换而不是六角变换转至稍暗的变体。
-- **聚焦蓝** (`{colors.primary-focus}` — #0071e3:一个稍亮一点的蓝色行动兄弟,保留给键盘焦点环按键(`outline: 2px solid`).
-- **Sky Link Blue** (`{colors.primary-on-dark}` — #2997ff): A brighter blue used on dark surfaces for in-copy links and inline callouts, where Action Blue would disappear against the tile background.
+### 界面底色
+- **纯白** (`{colors.canvas}` — #ffffff)：主导的画布。内容区域、功能卡片、商店卡片、配置器网格均使用此色。
+- **羊皮纸** (`{colors.canvas-parchment}` — #f5f5f7): 苹果标志性的浅米色。用于交替的浅色方块、页脚区域，以及商店工具区的默认页面画布。与白色略有不同，以形成节奏感。
+- **珍珠按钮** (`{colors.surface-pearl}` — #fafafc): 一种接近白色的填充色，用于次要的“透明”按钮——比羊皮纸画布浅，因此在 `{colors.canvas-parchment}` 背景上仍能清晰识别为按钮。
+- **近黑色方块 1** (`{colors.surface-tile-1}` — #272729): 首页产品网格中的主要深色方块背景。
+- **近黑色方块 2** (`{colors.surface-tile-2}` — #2a2a2c): 略微更浅的版本——用于在方块 1 上方或下方直接相邻的深色方块，以实现最细微的分隔。
+- **近黑色方块 3** (`{colors.surface-tile-3}` — #252527): 略微更深的版本——用于方块堆叠的底部以及嵌入式视频/播放器框内。
+- **纯黑色** (`{colors.surface-black}` — #000000): 仅用于真正的空白区域——视频播放器背景、全屏照片叠加层、全局导航栏背景。
+- **半透明芯片灰** (`{colors.surface-chip-translucent}` — #d2d2d7): 用于摄影画面圆形控件的半透明灰色基础色。在实际生产中，以约 64% 的透明度应用为 `rgba(210, 210, 215, 0.64)`。
 
-### 界面表面
-- **纯白** (`{colors.canvas}` — #ffffff: 占优势的页面底色 内容,公用卡,存储牌,配置格.
-- **纸质纸质** (`{colors.canvas-parchment}` — #f5f5f7: 签名 Apple 。用于转换光片、页脚区域以及存储工具区中的默认页布。与白色的区别足够大,可以创建节奏。
-- **Pearl Button** (`{colors.surface-pearl}` — #fafafc): A near-white used as the fill for secondary "ghost" buttons — lighter than the parchment canvas so the button still reads as a button against `{colors.canvas-parchment}`.
-- **近黑色砖瓦 1** (`{colors.surface-tile-1}` — #272729:主页产品网格上的主暗砖表面.
-- **近黑色砖瓦 2** (`{colors.surface-tile-2}` — #2a2a2c:微步打火机——在暗砖直接坐落在地砖上下的地方使用 1 以创造最微弱的分离。
-- **近黑色砖瓦 3** (`{colors.surface-tile-3}` — #252527:一个微步暗器——用于堆栈底部和嵌入式视频/游戏机帧.
-- **纯黑色** (`{colors.surface-black}` — #000000: 预留真空——视频播放器背景,边缘对边缘摄影覆盖,全球导航栏背景.
-- **半透明芯片灰色** (`{colors.surface-chip-translucent}` — #d2d2d7: 用于摄影的半透明灰色芯片的基六进制 circular 控制按钮。在生产中,应用于 ~64% α as `rgba(210, 210, 215, 0.64)`.
+### 文字
+- **近黑墨色** (`{colors.ink}` — #1d1d1f): 每个标题、每段正文以及深色功能按钮填充色的发声体。选用近黑而非纯黑，以保持页面具有摄影质感，而非印刷质感。
+- **正文** (`{colors.body}` — #1d1d1f): 与墨色相同十六进制值 —— 苹果在浅色背景上统一使用一种近黑色调作为所有文本颜色。
+- **深色背景上的正文** (`{colors.body-on-dark}` — #ffffff): 深色卡片和全局导航栏上的所有文本。
+- **弱化正文** (`{colors.body-muted}` — #cccccc): 在深色卡片上作为次要内容显示，避免纯白色过于刺眼。
+- **墨色弱化 80** (`{colors.ink-muted-80}` — #333333): 白色珍珠按钮背景上的正文文本 —— 比纯黑略柔和。
+- **墨色弱化 48** (`{colors.ink-muted-48}` — #7a7a7a): 禁用按钮上的文本和法律小字说明。
 
-### 文字颜色
-- **近黑墨水( 近黑墨水)** (`{colors.ink}` — #1d1d1f:每条头条,每段身体的声音,以及暗的效用按钮的填充. 选择而非纯黑色来保持页面感觉摄影而不是打印.
-- **体质** (`{colors.body}` — #1d1d1f: 与墨水相同的六分级- Apple 光表面所有文字都使用一个近黑音.
-- **黑暗时的身体** (`{colors.body-on-dark}` — #ffffff:所有暗色瓷砖和全局导航栏上的文本.
-- **已静音** (`{colors.body-muted}` — #cccccc: 黑砖上第二张,纯白的会太响。
-- **墨水静音 80** (`{colors.ink-muted-80}` — #333333:白色珍珠扣子表面的体文字——略微软于纯黑色.
-- **墨水静音 48** (`{colors.ink-muted-48}` — #7a7a7a: 已禁用按钮文本和法律 fine-print.
-
-### Hairlines & Borders
-- **Divider Soft** (`{colors.divider-soft}` — #f0f0f0): The "border" tone on secondary buttons — functions as a ring shadow rather than a hard line. In production, often applied as `rgba(0, 0, 0, 0.04)`.
-- **Hairline** (`{colors.hairline}` — #e0e0e0): The 1px hairline border on store utility cards and configurator chips.
+### 边线与边框
+- **分隔线软色** (`{colors.divider-soft}` — #f0f0f0): 次级按钮上的“边框”色调 —— 作为环形阴影使用，而非硬边线。在实际生产中常应用为 `rgba(0, 0, 0, 0.04)`。
+- **细线边框** (`{colors.hairline}` — #e0e0e0): 店铺功能卡片和配置器芯片上的 1px 细线边框。
 
 ### 品牌渐变
-**No decorative gradients.** Atmospheric depth on product photography (the iPhone 17 Pro camera plate, the Apple Watch bands, AirPods reflections) is inherent to the imagery, not a CSS gradient overlay. The environment page's hero uses photographic atmosphere (mountain vista at dawn) but no gradient tokens are defined. Apple is the rare luxury-brand site with zero gradient-based design tokens.
+**无装饰性渐变。** 产品摄影中的氛围深度（如 iPhone 17 Pro 相机背板、Apple Watch 表带、AirPods 反射）是图像本身固有的，而非 CSS 渐变层叠加。环境页面的首屏使用摄影氛围（黎明时分的山景），但未定义任何渐变设计令牌。Apple 是少数完全不使用基于渐变的设计令牌的奢侈品牌网站。
 
 ## 字体排版
 
@@ -111,50 +105,48 @@ Store and shop surfaces retain the same chassis but switch modes. The product co
 | `micro-legal` | `SF Pro Text, system-ui, -apple-system, sans-serif` | `10px` | `400` | `1.3` | `-0.08px` |
 | `nav-link` | `SF Pro Text, system-ui, -apple-system, sans-serif` | `12px` | `400` | `1.0` | `-0.12px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **显示**: `SF Pro Display, system-ui, -apple-system, sans-serif` — Apple专有显示面, 优化大小 ≥ 19px。定义每个头条的声音。
-- **体/UI 数据**: `SF Pro Text, system-ui, -apple-system, sans-serif` ——用于体型复制,标题,按钮,以及下文链接的文本优化变体. 20px.
-- **打开类型特性**: `font-variant-numeric: numerator` 显示大小依赖于紧凑的跟踪而不是上下文的连接。
+- **显示**：`SF Pro Display, system-ui, -apple-system, sans-serif` — Apple 自研的显示字体，专为尺寸 ≥ 19px 的屏幕优化，定义了所有标题的语气。
+- **正文/界面**：`SF Pro Text, system-ui, -apple-system, sans-serif` — 用于正文、图注、按钮及链接的文本优化变体，适用于 20px 以下内容。
+- **OpenType 特性**：`font-variant-numeric: numerator` 在数字链接（价格表、规格表）中启用。显示尺寸依赖紧密字距，而非上下文连字。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.hero-display}` | 56px | 600 | 1.07 | -0.28px | Hero headline; the signature "Apple tight" tracking |
-| `{typography.display-lg}` | 40px | 600 | 1.10 | 0 | Tile headlines atop every product tile |
-| `{typography.display-md}` | 34px | 600 | 1.47 | -0.374px | Section heads (SF Pro Text at display proportions) |
-| `{typography.lead}` | 28px | 400 | 1.14 | 0.196px | Product tile subcopy |
-| `{typography.lead-airy}` | 24px | 300 | 1.5 | 0 | Environment-page lead paragraphs (the rare weight 300) |
-| `{typography.tagline}` | 21px | 600 | 1.19 | 0.231px | Sub-tile tagline; sub-nav category name |
-| `{typography.body-strong}` | 17px | 600 | 1.24 | -0.374px | Inline strong emphasis |
-| `{typography.body}` | 17px | 400 | 1.47 | -0.374px | Default paragraph |
-| `{typography.dense-link}` | 17px | 400 | 2.41 | 0 | Footer / store utility link lists (relaxed leading) |
-| `{typography.caption}` | 14px | 400 | 1.43 | -0.224px | Secondary captions, button text |
-| `{typography.caption-strong}` | 14px | 600 | 1.29 | -0.224px | Emphasized captions |
-| `{typography.button-large}` | 18px | 300 | 1.0 | 0 | Store hero CTAs (the rare weight 300) |
-| `{typography.button-utility}` | 14px | 400 | 1.29 | -0.224px | Utility/nav button labels |
-| `{typography.fine-print}` | 12px | 400 | 1.0 | -0.12px | Fine-print, footer body |
-| `{typography.micro-legal}` | 10px | 400 | 1.3 | -0.08px | Micro legal disclaimers |
-| `{typography.nav-link}` | 12px | 400 | 1.0 | -0.12px | Global nav menu items |
+| `{typography.hero-display}` | 56px | 600 | 1.07 | -0.28px | 首屏标题；标志性的“Apple tight”字距 |
+| `{typography.display-lg}` | 40px | 600 | 1.10 | 0 | 每个产品卡片顶部的标题 |
+| `{typography.display-md}` | 34px | 600 | 1.47 | -0.374px | 小节标题（SF Pro Text 在显示比例下） |
+| `{typography.lead}` | 28px | 400 | 1.14 | 0.196px | 产品卡片的副文本 |
+| `{typography.lead-airy}` | 24px | 300 | 1.5 | 0 | 首页主视觉段落（罕见字重 300）|
+| `{typography.tagline}` | 21px | 600 | 1.19 | 0.231px | 子标题标语；子导航分类名称|
+| `{typography.body-strong}` | 17px | 600 | 1.24 | -0.374px | 行内强强调|
+| `{typography.body}` | 17px | 400 | 1.47 | -0.374px | 默认段落|
+| `{typography.dense-link}` | 17px | 400 | 2.41 | 0 | 页脚/店铺工具链接列表（宽松行高）|
+| `{typography.caption}` | 14px | 400 | 1.43 | -0.224px | 次要副标题、按钮文字|
+| `{typography.caption-strong}` | 14px | 600 | 1.29 | -0.224px | 加强副标题|
+| `{typography.button-large}` | 18px | 300 | 1.0 | 0 | 店铺主操作按钮（罕见字重 300）|
+| `{typography.button-utility}` | 14px | 400 | 1.29 | -0.224px | 工具/导航按钮标签|
+| `{typography.fine-print}` | 12px | 400 | 1.0 | -0.12px | 细则说明，页脚正文|
+| `{typography.micro-legal}` | 10px | 400 | 1.3 | -0.08px | 微型法律免责声明|
+| `{typography.nav-link}` | 12px | 400 | 1.0 | -0.12px | 全局导航菜单项|
 
-### 原则
+### 排版原则
 
-- **Negative letter-spacing at display sizes.** Every headline at 17px and up carries a slight tracking tighten (`-0.12 → -0.374px`). This produces the iconic "Apple tight" headline cadence. Never used at 12px or below.
-- **复制件时间 17px,没有 16px.** Apple 打破 SaaS 公约,并将段落文本运行于 17px,额外的像素给页面一个不可模糊的"读而不扫描"的速度.
-- **Weight 300 is real and rare.** Used deliberately on a handful of large-size reads (`{typography.button-large}` at 18px/300 and `{typography.lead-airy}` at 24px/300). It's not an accident — it's a light-atmosphere cue reserved for moments where the content should feel airy.
-- **Weight 600, not 700, for headlines.** Apple's headlines sit at weight 600. Weight 700 is used sparingly for `{typography.tagline}` (21px) when a touch more assertion is needed.
-- **Line-height is context-specific.** Display sizes use 1.07–1.19 (tight). Body uses 1.47. Utility link stacks in the footer/store use an unusually relaxed 2.41 (`{typography.dense-link}`). The 2.41 is not a bug — it's how the footer's dense link columns breathe.
-- **字重 500 故意缺席。** 梯子是... 梯子是... 300 / 400 / 600 / 700。中量级读数总是使用 600.
+- **显示尺寸下采用负字间距。** 所有 17px 及以上尺寸的标题均带有轻微字距收紧（`-0.12 → -0.374px`）。这形成了标志性的“苹果紧致”标题节奏。从不用于 12px 及以下尺寸。
+- **正文在 17px，而非 16px。** Apple 打破了 SaaS 传统，将段落文字设置在 17px。额外的一像素让页面呈现出 unmistakable 的“阅读，而非浏览”节奏。
+- **字重 300 真实且稀有。** 仅在少数大字号文本中刻意使用（`{typography.button-large}` 在 18px/300 和 `{typography.lead-airy}` 在 24px/300）。这不是偶然——这是一种轻氛围提示，用于内容应显得轻盈的时刻。
+- **头标使用字重 600，而非 700。** Apple 的头标字重为 600。字重 700 仅在 `{typography.tagline}`（21px）中少量使用，以增强语气。
+- **行高具有上下文特性。** 大尺寸显示使用 1.07–1.19（紧凑）。正文使用 1.47。页脚/商店中的功能链接堆叠采用异常宽松的 2.41（`{typography.dense-link}`）。2.41 并非错误——这是页脚密集链接列呼吸空间的体现。
+- **字重 500 被刻意省略。** 字体阶梯为 300 / 400 / 600 / 700。中等字重始终使用 600。
 
-### 替代字体
-SF Pro is Apple's proprietary system font. When building off-system:
+### 关于字体替代方案
+SF Pro 是 Apple 的专有系统字体。在脱离 Apple 系统构建时：
 
-- Use `system-ui, -apple-system, BlinkMacSystemFont` as the first stack entry — on macOS/iOS/Safari this resolves to the real SF Pro.
-- For non-Apple platforms, **Inter** (Google Fonts, variable) is the closest open-source equivalent. Inter at weight 600 with `font-feature-settings: "ss03"` approximates SF Pro's rounded "a" character.
-- Nudge `letter-spacing` down by `-0.01em` on display sizes to re-create the Apple tight feel; Inter's default tracking runs slightly wider than SF Pro.
-- For body text, tighten line-height by `0.03` (from 1.47 → 1.44) when substituting Inter — Inter's taller x-height needs less leading.
+- 首个层级堆叠使用 `system-ui, -apple-system, BlinkMacSystemFont` —— 在 macOS/iOS/Safari 中会解析为真实的 SF Pro。
+- 非 Apple 平台使用 **Inter**（Google Fonts，可变字体）作为最接近的开源替代方案。字重 600 的 Inter 与 `font-feature-settings: "ss03"` 接近 SF Pro 的圆润 “a” 字形。
+- 将 `letter-spacing` 在显示尺寸上向下微调 `-0.01em` 以重现苹果的紧凑视觉效果；Inter 的默认字距略宽于 SF Pro。
+- 对于正文文本，替换为 Inter 时，将行高收紧 `0.03`（从 1.47 → 1.44）；Inter 更高的 x 高度需要更少的行间距。
 
 ## 布局与间距
 
@@ -171,45 +163,39 @@ SF Pro is Apple's proprietary system font. When building off-system:
 | `xxl` | `48px` |
 | `section` | `80px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **Base unit:** 8px. Sub-base values (2, 4, 5, 6, 7) are used for tight typographic adjustments; structural layout snaps to 8/12/16/20/24.
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 17px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 80px.
-- **垂直区 padding:** `{spacing.section}` (80px)在产品瓦片内;瓷砖堆叠边缘至边缘,与 0 间隙(颜色变化提供间断).
-- **纸牌 padding:** `{spacing.lg}` (24px) 内电网卡。
-- **按钮 padding:** 8–11px vertical, 15–22px horizontal.
-- **Universal rhythm constants:** the 17px body line-height multiplier (~25px line) and 21px tagline size show up on every analyzed page.
+- **基值单位：** 8px。次基值（2、4、5、6、7）用于精细的排版调整；结构布局对齐至 8/12/16/20/24。
+- **变量值：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 17px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 80px。
+- **节区垂直内边距：** `{spacing.section}`（80px）位于产品卡片内部；卡片边缘对齐堆叠，间距为 0（颜色变化提供视觉断点）。
+- **卡片内边距：** `{spacing.lg}`（24px）位于功能网格卡片内部。
+- **按钮内边距：** 垂直方向 8–11px，水平方向 15–22px。
+- **通用节奏常量：** 每页分析中，17px 正文行高倍数（约 25px 行）和 21px 标语字号均出现。
 
 ### 网格与容器
-- **最大内容 width:** ~980px on text-heavy sections (environment), ~1440px on product grids (store, accessories), full-bleed for product tiles (homepage).
-- **Column patterns:** 3 to 5 column utility card grid on store/accessories; 2-column side-by-side tiles on homepage occasional sections; single-column centered stack on product tile heroes.
-- **盖特斯:** 20–24px 介于电源网格中的卡片之间。
+- **最大内容宽度：** 在文本密集区域（环境）约为 ~980px，在产品网格中（商店、配件）约为 ~1440px，产品卡片在首页为全屏铺满。
+- **列模式：** 在商店/配饰页面使用 3 到 5 列的实用卡片网格；在首页偶尔出现的区域使用 2 列并列瓷砖；在产品卡片主视觉中采用单列居中堆叠。
+- **栏间距：** 在实用网格中的卡片之间为 20 到 24px。
 
-### 留白规则
-Apple白空间是产品的脚踏板,每个瓦片至少要先用 64px 气流在头条和头条之上 48–64px 产品制造从未挤满;产品图像的最近内容至少是 40px 页脚是唯一能打破这个区域的地方,那里, Apple 故意使整个信息架构 清晰可见
+### 空白空间设计哲学
+Apple 的留白是产品的基座。每个卡片至少在标题上方留出 64px 的空间，在下方留出 48 到 64px 的空间。产品渲染内容从不拥挤；产品图片最近的相邻内容距离至少为 40px。仅在页脚区域打破这一规则——在那里，Apple 故意采用密集布局，以让完整的信息架构一眼可见。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat | No shadow, no border | Full-bleed tiles, global nav, footer, body sections |
-| Soft hairline | 1px `rgba(0, 0, 0, 0.08)` border | Utility cards, sub-nav frosted-glass separator |
-| Backdrop blur | `backdrop-filter: blur(N)` on Parchment 80% | Sub-nav and the iPhone buy floating sticky bar |
-| Product shadow | `rgba(0, 0, 0, 0.22) 3px 5px 30px 0` | Product renders resting on a surface (the only true "shadow" in the system) |
+| 平面 | 无阴影，无边框 | 全屏覆盖的卡片、全局导航、页脚、正文区域 |
+| 软细线 | 1px `rgba(0, 0, 0, 0.08)` 边框 | 实用卡片、次导航使用磨砂玻璃分隔线 |
+| 背景模糊 | `backdrop-filter: blur(N)` 在羊皮纸 80% 上 | 次导航和 iPhone 购买浮动固定栏 |
+| 产品阴影 | `rgba(0, 0, 0, 0.22) 3px 5px 30px 0` | 产品渲染置于一个表面上（系统中唯一的真正“阴影”） |
 
-**Shadow philosophy.** Apple uses **exactly one** drop-shadow, and it is applied to photographic product imagery — never to cards, never to buttons, never to text. Elevation in the UI comes from (a) surface-color change (light tile ↔ dark tile) and (b) backdrop-blur on sticky bars. The single shadow is about giving the product weight, not about UI hierarchy.
+**影子哲学。** Apple 仅使用**一个**阴影效果，且仅应用于摄影产品图片——从不应用于卡片、从不应用于按钮、从不应用于文字。UI 中的层级感来自（a）表面颜色变化（浅色区块 ↔ 深色区块）和（b）粘性栏的背景模糊效果。这个单一的阴影是赋予产品质感，而非用于 UI 层级划分。
 
 ### 装饰性深度
-- **大气图像** 环境页面(照片图象)上显示情绪;没有涉及CSS梯度。
-- **边缘对边缘的瓦片交替** 创造节奏,没有边框或阴影——颜色变化本身就是分裂者.
-- **Backdrop-filter 模糊** 打开 `{component.sub-nav-frosted}` 和 `{component.floating-sticky-bar}` 创造出"浮在内容上"的效果,是功能性的,而不是装饰性的.
+- 环境页面上的**氛围性图片**（摄影风景）营造情绪氛围，不涉及任何 CSS 渐变。
+- **边缘到边缘区块交替**在无边框和阴影的情况下形成节奏——颜色变化本身即为分隔线。
+- 对 `{component.sub-nav-frosted}` 和 `{component.floating-sticky-bar}` 应用**背景滤镜模糊**，产生“悬浮于内容之上”的效果，该效果具有功能性，而非装饰性。
 
 ## 形状与圆角
 
@@ -225,26 +211,24 @@ Apple白空间是产品的脚踏板,每个瓦片至少要先用 64px 气流在�
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Full-bleed product tiles (no corner rounding) |
-| `{rounded.xs}` | 5px | Inline links when styled as subtle chips (rare) |
-| `{rounded.sm}` | 8px | Dark utility buttons (Sign In, Bag), inline card imagery |
-| `{rounded.md}` | 11px | White Pearl Button capsules |
-| `{rounded.lg}` | 18px | Store utility cards, accessories grid cards |
-| `{rounded.pill}` | 9999px | Primary blue pill CTAs, sub-nav buy button, configurator option chips, search input — the signature Apple pill |
-| `{rounded.full}` | 9999px / 50% | Circular control chips floating over photography |
+| `{rounded.none}` | 0px | 全屏覆盖的产品区块（无圆角） |
+| `{rounded.xs}` | 5px | 以微妙芯片样式呈现的内联链接（罕见） |
+| `{rounded.sm}` | 8px | 深色功能按钮（登录、购物车），内联卡片图片 |
+| `{rounded.md}` | 11px | 白珍珠按钮胶囊 |
+| `{rounded.lg}` | 18px | 店铺功能卡片、配件网格卡片 |
+| `{rounded.pill}` | 9999px | 主色蓝色胶囊型 CTA、子导航购买按钮、配置器选项芯片、搜索输入框——标志性的 Apple 胶囊按钮 |
+| `{rounded.full}` | 9999px / 50% | 浮在摄影画面之上的圆形控制芯片 |
 
-### 图片形状
-- **首屏图像**:满血, 21:9 或高点在主页上; 16:9 产品是真实的,常常在成为瓷砖背景的有色表面拍摄。
-- **产品制造**:PNG/WebP 透明;休息在表面的瓦片上,并拾取系统阴影.
-- **Accessory grid**: square 1:1 crops at `{rounded.lg}` (18px) radius, light neutral backgrounds, product centered with 20–40px internal padding.
-- **No rounded imagery in hero tiles** — images are full-bleed rectangular. Rounding (`{rounded.sm}`, `{rounded.lg}`) appears only on inline card imagery.
-- Lazy-loading via responsive `srcset` and `sizes` across all breakpoints; CDN-optimized WebP.
+### 摄影几何
+- **首屏视觉**：首页全屏展示，高度为 21:9 或更高；环境页和店铺页为 16:9。产品渲染采用摄影级真实感，常在 tinted 表面拍摄，该表面成为瓷砖背景。
+- **产品渲染**：PNG/WebP 格式带透明度；置于表面瓷砖上，并继承系统阴影。
+- **配件网格**：正方形 1:1 截取，圆角 `{rounded.lg}`（18px），浅中性背景，产品居中，内部内边距为 20–40px。
+- **首屏卡片中不使用圆角图片** — 图片为满屏矩形。圆角（`{rounded.sm}`，`{rounded.lg}`）仅出现在行内卡片图片中。
+- 所有断点下通过响应式 `srcset` 和 `sizes` 实现懒加载；使用 CDN 优化的 WebP 格式。
 
 ## 组件与状态
 
@@ -277,165 +261,147 @@ Apple白空间是产品的脚踏板,每个瓦片至少要先用 64px 气流在�
 | `environment-quote-card` | `背景色 {colors.surface-tile-1} · 文字色 {colors.on-dark} · 排版 {typography.display-lg} · 圆角 {rounded.none} · 内边距 80px` |
 | `footer` | `背景色 {colors.canvas-parchment} · 文字色 {colors.ink-muted-80} · 排版 {typography.fine-print} · 内边距 64px` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
+**`global-nav`** — 持续存在、超细的黑色导航栏，固定在每页顶部。背景色 `{colors.surface-black}`，高度 44px，文字 `{colors.on-dark}` 使用 `{typography.nav-link}`（12px / 400 / -0.12px 字距）。链接低调，间距约 ~20px，横跨顶部边缘。右对齐图标组：搜索、购物车图标——始终可见。在移动端，当屏幕宽度达到 ~834px 时折叠为汉堡菜单，Apple 图标居中。
 
-**`global-nav`** — Persistent, ultra-thin black nav bar pinned to the top of every page. Background `{colors.surface-black}`, height 44px, text `{colors.on-dark}` in `{typography.nav-link}` (12px / 400 / -0.12px tracking). Links are quiet, spaced ~20px apart, running edge-to-edge across the top. Right-aligned cluster: Search, Bag icons — always visible. On mobile, collapses to hamburger at ~834px and the Apple logo centers.
-
-**`sub-nav-frosted`** — Surface-specific nav that sticks below the global nav. Background `{colors.canvas-parchment}` at 80% opacity with backdrop-filter blur, creating a frosted-glass effect. Height 52px. Content on left: product category name ("iPhone", "Store", "Accessories") in `{typography.tagline}` (21px / 600). Content right: inline nav links in `{typography.button-utility}` (14px), ending in a persistent `{component.button-primary}` ("Buy") or a utility link.
+**`sub-nav-frosted`** — 针对界面的导航栏，固定在全局导航之下。背景为 `{colors.canvas-parchment}`，透明度 80%，配合 backdrop-filter 模糊效果，形成磨砂玻璃效果。高度 52px。左侧内容：产品分类名称（“iPhone”、“Store”、“Accessories”）使用 `{typography.tagline}`（21px / 600）。右侧内容：内联导航链接使用 `{typography.button-utility}`（14px），以持久的 `{component.button-primary}`（“购买”）或功能链接结尾。
 
 ### 按钮
 
-**`button-primary`** - 签字 Apple 行动。 `{colors.primary}` (蓝色行动) #0066cc),文本(第1行), `{colors.on-primary}` 输入 `{typography.body}` (SF Pro Text 17px / 400),四舍五入 `{rounded.pill}` (全胶囊形——胶囊形),垫装 11px × 22px. 完全溢出半径是品牌动作信号.
-- 活动状态 : `{component.button-primary-active}` — `transform: scale(0.95)` (全系统微观互动).
-- 焦点状态 : `{component.button-primary-focus}` — 2px 固态 `{colors.primary-focus}` 大纲。
+**`button-primary`** — 苹果标志性操作。背景 `{colors.primary}`（行动蓝色 #0066cc），文字 `{colors.on-primary}` 使用 `{typography.body}`（SF Pro Text 17px / 400），圆角 `{rounded.pill}`（完整胶囊形），内边距 11px × 22px。完整的胶囊圆角即为品牌操作信号。
+- 激活状态：`{component.button-primary-active}` — `transform: scale(0.95)`（系统级微交互）。
+- 聚焦状态：`{component.button-primary-focus}` — 2px 实线 `{colors.primary-focus}` 边框。
 
-**`button-secondary-pill`** — Used as the second CTA when two blue pills appear together ("Learn more" / "Buy"). Background transparent, text `{colors.primary}`, 1px solid `{colors.primary}` border, rounded `{rounded.pill}`, padding 11px × 22px. Reads as a "ghost pill."
+**`button-secondary-pill`** — 当两个蓝色胶囊并列出现时（“Learn more” / “Buy”）作为第二CTA使用。背景透明，文字 `{colors.primary}`，1px 实线 `{colors.primary}` 边框，圆角 `{rounded.pill}`，内边距 11px × 22px。呈现为“幽灵胶囊”。
 
-**`button-dark-utility`** — Global nav actions (Sign In, Bag, language selector). Background `{colors.ink}` (#1d1d1f), text `{colors.on-dark}` in `{typography.button-utility}` (14px / 400 / -0.224px tracking), rounded `{rounded.sm}` (8px), padding 8px × 15px. Active state shrinks via `transform: scale(0.95)`.
+**`button-dark-utility`** — 全局导航操作（登录、购物车、语言选择器）。背景 `{colors.ink}`（#1d1d1f），文字 `{colors.on-dark}` 使用 `{typography.button-utility}`（14px / 400 / -0.224px 字距），圆角 `{rounded.sm}`（8px），内边距 8px × 15px。激活状态通过 `transform: scale(0.95)` 缩小。
 
-**`button-pearl-capsule`** — Product-card 二级按钮。背景 `{colors.surface-pearl}` (#fafafc),文本(第1行), `{colors.ink-muted-80}` 输入 `{typography.caption}` (14px), 3px 固态 `{colors.divider-soft}` 边框(作为软环而非可见线的作用),四舍五入 `{rounded.md}` (11px), 贴 8px × 14px.
+**`button-pearl-capsule`** — 产品卡片的次要按钮。背景 `{colors.surface-pearl}` (#fafafc)，文字 `{colors.ink-muted-80}`，字体 `{typography.caption}` (14px)，3px 实线 `{colors.divider-soft}` 边框（作为柔和的环形效果而非可见线条），圆角 `{rounded.md}` (11px)，内边距 8px × 14px。
 
-**`button-store-hero`** 用于商店首屏表面的更大的初级CTA。同样动作蓝+纸张白色为 `{component.button-primary}`,但与 `{typography.button-large}` (18px / 300 - 注意难得的字重 300)和稍多点垫(14px × 28px曾经在商店落地时少用过
+**`button-store-hero`** — 用于商店首屏视觉的较大主操作按钮。与 `{component.button-primary}` 一致，使用 Action Blue + Paper White 配色，但采用 `{typography.button-large}`（18px / 300 — 注意罕见字重 300），并略微增加内边距（14px × 28px）。仅在商店首页稀少使用。
 
-**`button-icon-circular`** - 浮在摄影上。 44 × 44px,背景情况 `{colors.surface-chip-translucent}` 时 间 ~64% α, 图标在 `{colors.ink}`,四舍五入 `{rounded.full}`. 用于旋转木马控制,关闭按钮,以及内映控制(产品图像缩略图在iPhone购买页面上).
+**`button-icon-circular`** — 浮于摄影画面之上。44 × 44px，背景 `{colors.surface-chip-translucent}`，透明度约 64%，图标使用 `{colors.ink}`，圆角 `{rounded.full}`。用于轮播控件、关闭按钮以及画面内的控件（iPhone 购买页的产品图片缩略图）。
 
-**`text-link`** ——内置体链接于 `{colors.primary}` (行动蓝色),每个上下文下划线或非下划线。
+**`text-link`** — 正文中链接，使用 `{colors.primary}`（Action Blue）。根据上下文，可加下划线或不加下划线。
 
-**`text-link-on-dark`** —— 暗牌上内置体链接 `{colors.primary-on-dark}` (天空连线蓝色) #2997ff——行动蓝将消失,反对 `{colors.surface-tile-1}`.
+**`text-link-on-dark`** — 深色背景瓷砖上的正文中链接，使用 `{colors.primary-on-dark}`（Sky Link Blue #2997ff）—— 若使用 Action Blue 会与 `{colors.surface-tile-1}` 背景融合消失。
 
 ### 卡片与容器
 
-**`product-tile-light`** — Full-bleed light tile. Background `{colors.canvas}` (white), text `{colors.ink}`, rounded `{rounded.none}` (0 — tiles touch edges), vertical padding `{spacing.section}` (80px). Centered stack: product name in `{typography.display-lg}` (40px / 600) → one-line tagline in `{typography.lead}` (28px / 400) → two `{component.button-primary}` CTAs ("Learn more" / "Buy") → product render resting on the surface with the system shadow.
+**`product-tile-light`** — 全屏轻色块。背景 `{colors.canvas}`（白色），文字 `{colors.ink}`，圆角 `{rounded.none}`（0 — 色块贴边），垂直内边距 `{spacing.section}`（80px）。居中堆叠：产品名称用 `{typography.display-lg}`（40px / 600）→ 一行标语用 `{typography.lead}`（28px / 400）→ 两个 `{component.button-primary}` 的主操作按钮（“了解更多” / “购买”）→ 产品渲染置于表面并带有系统阴影。
 
-**`product-tile-parchment`** — Same as `{component.product-tile-light}` but on `{colors.canvas-parchment}` (#f5f5f7). Used to break two consecutive white tiles.
+**`product-tile-parchment`** — 与 `{component.product-tile-light}` 相同，但背景为 `{colors.canvas-parchment}`（#f5f5f7）。用于分隔两个连续的白色色块。
 
-**`product-tile-dark`** — Full-bleed dark tile. Background `{colors.surface-tile-1}` (#272729), text `{colors.on-dark}`, rounded `{rounded.none}`, vertical padding `{spacing.section}` (80px). Same content stack as the light tile but with `{component.text-link-on-dark}` for inline copy and `{component.button-primary}` (Action Blue still works on the dark surface). Used on the homepage product grid as the alternating dark band.
+**`product-tile-dark`** — 全屏深色块。背景 `{colors.surface-tile-1}`（#272729），文字 `{colors.on-dark}`，圆角 `{rounded.none}`，垂直内边距 `{spacing.section}`（80px）。与轻色块相同的内容堆叠，但使用 `{component.text-link-on-dark}` 作为行内文案，`{component.button-primary}`（行动蓝色在深色背景上依然有效）。用于首页产品网格中的交替深色带。
 
-**`product-tile-dark-2`** — Variant on `{colors.surface-tile-2}` (#2a2a2c). Used where a dark tile sits directly above or below `{component.product-tile-dark}` to create the faintest separation through micro-step lightness change.
+**`product-tile-dark-2`** — `{colors.surface-tile-2}`（#2a2a2c）的变体。用于深色色块直接位于 `{component.product-tile-dark}` 上下时，通过微小的明暗变化实现最细微的分隔。
 
-**`product-tile-dark-3`** - 备选案文 `{colors.surface-tile-3}` (#252527),在堆栈底部和嵌入式视频/游戏框中使用.
+**`product-tile-dark-3`** — `{colors.surface-tile-3}`（#252527）的变体。用于堆叠底部及嵌入式视频/播放器框内。
 
-**`store-utility-card`** — Used in store grid and accessories grid. Background `{colors.canvas}` (white), 1px solid `{colors.hairline}` border, rounded `{rounded.lg}` (18px), padding `{spacing.lg}` (24px). Top: product image (1:1 crop with `{rounded.sm}` (8px) inner image radius). Below: product name in `{typography.body-strong}` (17px / 600), price in `{typography.body}` (17px / 400), and a `{component.text-link}` ("Buy" or "Learn more"). No shadow by default; product render itself carries the system product-shadow.
+**`store-utility-card`** — 用于商店网格和配件网格。背景 `{colors.canvas}`（白色），1px 实线 `{colors.hairline}` 边框，圆角 `{rounded.lg}`（18px），内边距 `{spacing.lg}`（24px）。顶部：产品图片（1:1 截取，内图圆角 `{rounded.sm}`（8px））。下方：产品名称用 `{typography.body-strong}`（17px / 600），价格用 `{typography.body}`（17px / 400），以及一个 `{component.text-link}`（“购买”或“了解更多”）。默认无阴影；产品渲染自身携带系统产品阴影。
 
-**`configurator-option-chip`** — Pill-shaped tappable cell used in the iPhone 17 Pro buy page. Background `{colors.canvas}`, text `{colors.ink}` in `{typography.caption}`, rounded `{rounded.pill}`, padding 12px × 16px. Contains a small product thumbnail + label + price delta. Arranged in a grid of 4–5 options per row.
+**`configurator-option-chip`** — 胶囊形可点击单元格，用于 iPhone 17 Pro 购买页面。背景 `{colors.canvas}`，文字 `{colors.ink}` 用 `{typography.caption}`，圆角 `{rounded.pill}`，内边距 12px × 16px。包含一个小的产品缩略图 + 标签 + 价格变动。以每行 4–5 个选项的网格排列。
 
-**`configurator-option-chip-selected`** —— 选定状态。边境升级为 2px 固态 `{colors.primary-focus}`。形状相同,内容相同。
+**`configurator-option-chip-selected`** — 选中状态。边框升级为 2px 实线 `{colors.primary-focus}`。相同形状，相同内容。
 
-**`environment-quote-card`** — A photographic-canvas hero specific to the environment page. Dark photographic backdrop (mountain vista at dawn) with `{colors.surface-tile-1}` as the fallback color, centered white-text headline in `{typography.display-lg}` (40px), small green "Apple 2030" pictographic logo above the headline, single `{component.button-primary}` below. Padding `{spacing.section}` (80px).
+**`environment-quote-card`** — 专为环境页面设计的摄影画布首屏主视觉。深色摄影背景（黎明时分的山景），`{colors.surface-tile-1}` 作为备用颜色，居中白色文字标题用 `{typography.display-lg}`（40px），标题上方有一个小绿色“Apple 2030”图示标志，下方为单个 `{component.button-primary}`。内边距 `{spacing.section}`（80px）。
 
-**`floating-sticky-bar`** — Floats at the bottom of the viewport on the iPhone 17 Pro buy page during scroll. Background `{colors.canvas-parchment}` at 80% opacity with `backdrop-filter: blur(N)`, height 64px, padding 12px × 32px. Left: running price total in `{typography.body}`. Right: `{component.button-primary}` ("Add to Bag").
+**`floating-sticky-bar`** — 在 iPhone 17 Pro 购买页滚动时位于视口底部。背景 `{colors.canvas-parchment}`，透明度 80%，`backdrop-filter: blur(N)`，高度 64px，内边距 12px × 32px。左侧：显示当前价格总额，字体为 `{typography.body}`。右侧：`{component.button-primary}`（“加入购物车”）。
 
-### 输入框与表单
+### 输入与表单
 
-**`search-input`** — The accessories search input. Background `{colors.canvas}`, text `{colors.ink}` in `{typography.body}` (17px), 1px solid `rgba(0, 0, 0, 0.08)` border, rounded `{rounded.pill}` (full pill — search is also pill-shaped, matching the CTA grammar), padding 12px × 20px, height 44px. Leading icon: search glyph at 14px, muted tint.
+**`search-input`** — 配件搜索输入框。背景 `{colors.canvas}`，文字 `{colors.ink}`，字体为 `{typography.body}`（17px），1px 实线 `rgba(0, 0, 0, 0.08)` 边框，圆角 `{rounded.pill}`（完整胶囊形 — 搜索框也是胶囊形状，与 CTA 语义一致），内边距 12px × 20px，高度 44px。前置图标：搜索图标位于 14px，灰度色调。
 
-错误和验证状态没有在分析的页面中浮出水面。
+分析页面中未展示错误和验证状态。
 
-### Footer
+### 页脚
 
-**`footer`** — Background `{colors.canvas-parchment}` (#f5f5f7), text `{colors.ink-muted-80}`. Link columns in `{typography.dense-link}` (17px / 400 / 2.41 line-height — the relaxed leading is what makes the dense columns scannable). Column headings in `{typography.caption-strong}` (14px / 600). Legal row at the very bottom in `{typography.fine-print}` (12px / 400) with `{colors.ink-muted-48}` text. Vertical padding 64px.
+**`footer`** — 背景 `{colors.canvas-parchment}`（#f5f5f7），文字 `{colors.ink-muted-80}`。链接列使用 `{typography.dense-link}`（17px / 400 / 2.41 行高 — 松散的行高使密集列更易阅读）。列标题使用 `{typography.caption-strong}`（14px / 600）。底部法律条款行使用 `{typography.fine-print}`（12px / 400），文字为 `{colors.ink-muted-48}`。垂直内边距 64px。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到硬件展示时，保持“白场留白产品画廊”的视觉层次。用于数据监控前，先复核信息密度与主操作的可见性。
 
+### 做
+- 所有交互元素（链接、胶囊型 CTA、聚焦提示）均使用 `{colors.primary}`（行动蓝 #0066cc），仅此一种强调色，不可更改。
+- 标题使用 `{typography.hero-display}` 或 `{typography.display-lg}` 字体，负字间距（`-0.28 → -0.374px`）以获得标志性的“苹果紧凑”节奏。
+- 正文使用 `{typography.body}`（17px / 400 / 1.47 / -0.374px）—— 不使用 16px。额外的像素定义了品牌的阅读节奏。
+- 交替使用 `{component.product-tile-light}`（或羊皮纸）和 `{component.product-tile-dark}` 来形成全屏区域的节奏。颜色变化就是分隔线。
+- 将 `{rounded.pill}` 保留用于主要蓝色 CTA 及任何应被视为“操作”的元素（配置器芯片、搜索输入框、固定栏 CTA）。
+- 仅将单个产品阴影（`rgba(0, 0, 0, 0.22) 3px 5px 30px`）应用于放置在表面的产品渲染图——绝不应用于卡片、按钮或文本。
+- 所有按钮的激活/按下状态均使用 `transform: scale(0.95)` —— 这是系统级的微交互。
+- 保持全局导航栏使用 `{colors.surface-black}`（纯黑色）—— 它是大多数页面中唯一出现纯黑色的地方。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 使用 `{colors.primary}` (蓝色行动) #0066cc),对于每一个交互元素——链接,丸CTA,焦点信号——和别无其他,单调强调色是不可谈判的.
-- 设置标题 `{typography.hero-display}` 或 `{typography.display-lg}` 负数 letter-spacing (`-0.28 → -0.374px`) 获得签名 "Apple 紧紧的"卡登斯。
-- 运行复制体 。 `{typography.body}` (17px / 400 / 1.47 / -0.374px)——没有 16px. 附加像素定义了品牌的读取速度.
-- Alternate `{component.product-tile-light}` (or parchment) and `{component.product-tile-dark}` for full-bleed section rhythm. The color change IS the divider.
-- Reserve `{rounded.pill}` for the primary blue CTA and any other element that should read as an "action" (configurator chips, search input, sticky bar CTA).
-- 应用单一产品阴影( E)`rgba(0, 0, 0, 0.22) 3px 5px 30px`仅仅为了产品而使休息在表面——从不在牌、按钮或文字上。
-- Use `transform: scale(0.95)` as the active/press state on every button — it's the system-wide micro-interaction.
-- 保持全局导航 `{colors.surface-black}` (真黑)——这是大部分页上唯一出现纯黑的地方.
-
-### 应避免的做法
-- Don't introduce a second accent color; every "click me" signal is `{colors.primary}` (Action Blue).
-- Don't add shadows to cards, buttons, or text — shadow is reserved for product imagery.
-- Don't use gradients as decorative backgrounds; atmosphere comes from photography.
-- Don't set body copy at weight 500 — Apple's ladder is 300 / 400 / 600 / 700, with 500 deliberately absent. Body is always 400; strong inline is 600; display is 600.
-- Don't round full-bleed tiles — tiles are rectangular and edge-to-edge; the color change is the divider.
-- Don't tighten line-height below 1.47 for body copy — the editorial leading is part of the brand.
-- Don't mix radii grammars — use `{rounded.sm}` for compact utility, `{rounded.lg}` for utility cards, `{rounded.pill}` for pills, and nothing in between (except the rare `{rounded.md}` Pearl Button).
-- Don't use `{colors.primary-on-dark}` (Sky Link Blue) on light surfaces — it's the dark-tile-only variant. Action Blue is for light surfaces.
+### 不做
+- 不引入第二种强调色；所有“点击我”的信号均为 `{colors.primary}`（行动蓝）。
+- 不为卡片、按钮或文本添加阴影——阴影仅用于产品图像。
+- 不使用渐变作为装饰背景；氛围来自摄影。
+- 不将正文设置为 500 字重——苹果的字重阶梯为 300 / 400 / 600 / 700，其中 500 故意缺失。正文始终为 400；强行内文本为 600；标题显示为 600。
+- 不对满屏瓷砖进行圆角处理 — 瓷砖是矩形且边到边的；颜色变化是分隔线。
+- 不要将正文行高收紧到 1.47 以下 — 编辑行高是品牌的一部分。
+- 不要混合圆角语法规则 — 使用 `{rounded.sm}` 表示紧凑型工具，`{rounded.lg}` 表示工具卡片，`{rounded.pill}` 表示胶囊形按钮，中间不设任何过渡（除非极少数情况下的 `{rounded.md}` 珍珠按钮）。
+- 不要在浅色背景上使用 `{colors.primary-on-dark}`（天空链接蓝）—— 这是仅用于深色瓷砖的变体。行动蓝用于浅色背景。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Small phone | ≤ 419px | Single-column tiles; sub-nav collapses to category name + primary CTA only; hero typography drops to 28px |
-| Phone | 420–640px | Single-column stack; product renders scale to 80% of tile width; hero h1 drops to 34px |
-| Large phone | 641–735px | Tiles transition to tighter padding (48px vertical vs 80px); fine-print wraps |
-| Tablet portrait | 736–833px | Global nav collapses to hamburger; sub-nav hides category chips, keeps primary CTA |
-| Tablet landscape | 834–1023px | Global nav returns fully expanded; 3-column utility grids become 2-column |
-| Small desktop | 1024–1068px | Product tiles use 2/3 width with margin gutters; hero h1 stays at 40px |
-| Desktop | 1069–1440px | Full layout; 4–5 column store grids; 1440px content max |
-| Wide desktop | ≥ 1441px | Content locks at 1440px, margins absorb extra width |
+| 小手机 | ≤ 419px | 单列瓷砖；次导航折叠为分类名称 + 主操作按钮；首屏字体降为 28px |
+| 手机 | 420–640px | 单列堆叠；产品渲染缩放至瓷砖宽度的 80%；首屏 h1 降为 34px |
+| 大手机 | 641–735px | 瓷砖过渡到更紧凑的内边距（垂直 48px 对比 80px）；细小文字换行 |
+| 平板横屏 | 736–833px | 全局导航折叠为汉堡菜单；次导航隐藏分类标签，保留主操作按钮 |
+| 平板竖屏 | 834–1023px | 全局导航完全展开；3 列工具网格变为 2 列 |
+| 小桌面 | 1024–1068px | 产品瓷砖使用 2/3 宽度并带有栏间距；首屏 h1 保持在 40px |
+| 台式机 | 1069–1440px | 完整布局；4–5 列网格；1440px 内容最大宽度 |
+| 宽屏台式机 | ≥ 1441px | 内容在 1440px 处锁定，边距吸收多余宽度 |
 
-结构断点对物剂很重要: 1440px (内容锁定), 1068px (小桌面), 833px (表型景观切换), 734px (表画像), 640px (电话) 480px (小电话).
+代理场景中重要的结构断点：1440px（内容锁定）、1068px（小台式机）、833px（平板横屏切换）、734px（平板竖屏）、640px（手机）、480px（小手机）。
 
-### 触控区域
-- 最小值 44 × 44px. `{component.button-primary}` 土地在 ~44 × 100px (全溢半径使得可见的命中区比标签暗示的更慷慨).
-- `{component.button-icon-circular}` 完全就是这个意思 44 × 44px.
-- Global nav utility links are smaller (~32 × 80px) — they deliberately sit at a tighter target because they're precision desktop actions, and the mobile hamburger replaces them at ≤ 833px.
+### 触摸目标
+- 最小尺寸为 44 × 44px。`{component.button-primary}` 处尺寸约为 ~44 × 100px（全胶囊圆角使可见点击区域比标签所示更宽敞）。
+- `{component.button-icon-circular}` 恰好为 44 × 44px。
+- 全局导航工具链接更小（~32 × 80px）——它们刻意设置为更紧凑的目标，因为是精准的台式机操作，且在 ≤ 833px 时被移动端汉堡菜单替代。
 
-### 窄屏布局调整
-- **Global nav**: full horizontal link row on desktop → collapses to Apple logo + hamburger + bag icon at 834px and below.
-- **Sub-nav**: category name + inline links + primary CTA → category name + primary CTA only at mobile; inline links move into a hamburger tray.
-- **Product tiles**: stack from 2-column to 1-column at 834px; vertical padding tightens from 80px → 48px at small-phone.
-- **通用网格** (商店,配件): 5- 科尔 - 4-col( 双关)1440px) → 3-col( 双关)1068px) → 2-col( 双关)834px) → 1-col( 双关)640px).
-- **Hero typography**: `{typography.hero-display}` (56px) → `{typography.display-lg}` (40px) at 1068px → 34px at 640px → 28px at 419px.
+### 压缩策略
+- **全局导航**：台式机上为完整横向链接行 → 在 834px 及以下收缩为苹果标志 + 汉堡菜单 + 购物袋图标。
+- **子导航**：类别名称 + 内联链接 + 主操作按钮 → 移动端仅保留类别名称 + 主操作按钮；内联链接移入汉堡菜单中。
+- **产品卡片**：从 2 列堆叠到 1 列在 834px 处切换；在小手机端垂直间距从 80px 缩减至 48px。
+- **实用网格**（商品、配件）：5列 → 4列（1440px）→ 3列（1068px）→ 2列（834px）→ 1列（640px）。
+- **首屏字体**：`{typography.hero-display}`（56px）→ `{typography.display-lg}`（40px）在 1068px → 34px 在 640px → 28px 在 419px。
 
-### 图片适配
-- All product imagery uses responsive `srcset` with breakpoint-matched crops.
-- 首屏摄影可以在移动时切换艺术方向(例如,环境页的远景作物在移动上比高,设定对象不同).
-- 产品使这些产品得以维持 1:1 或 4:3 跨断点的大小比;只有比例变化。
-- 懒惰负载是默认的;上面的首屏负载是急切的.
+### 图片行为
+- 所有产品图片使用响应式 `srcset`，并匹配断点的裁剪。
+- 首屏摄影在移动端可能切换艺术方向（例如，环境页在移动端将远景裁剪为更长的宽高比，以不同方式构图主体）。
+- 产品渲染在断点之间保持其 1:1 或 4:3 的宽高比，仅尺寸变化。
+- 延迟加载为默认；首屏内容优先加载。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次聚焦一个组件。直接引用其 YAML 密钥( Q)`{component.product-tile-dark}`, `{component.search-input}`).
-2. 现有组成部分的备选案文(第2款)`-active`, `-focus`, `-2`, `-3`)作为单独的条目在 `components:`.
-3. 使用 `{token.refs}` 到处都是,从不内含六分法。
-4. 文档永远不要徘徊。 默认和主动状态/ 已显示状态 。
-5. 显示标题保留 SF Pro Display 600 负数 letter-spacing。身体停留状态 SF Pro Text 400 时 间 17px。边界是不可突破的。
-6. 单滴阴影( T)`rgba(0, 0, 0, 0.22) 3px 5px 30px`)只保留用于产品摄影.
-7. When in doubt about emphasis: alternate surface (light → dark tile) before adding chrome.
+1. 一次只聚焦一个组件。直接引用其 YAML 键名（`{component.product-tile-dark}`, `{component.search-input}`）。
+2. 已有组件的变体（`-active`、`-focus`、`-2`、`-3`）在 `components:` 中作为独立条目存在。
+3. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+4. 只记录默认和激活或按下状态，省略悬停状态。
+5. 标题展示保持 SF Pro Display 600，负字距。正文保持 SF Pro Text 400，字号为 17px。边界不可打破。
+6. 唯一的外阴影（`rgba(0, 0, 0, 0.22) 3px 5px 30px`）仅用于产品摄影。
+7. 在不确定如何强调时：先交替使用表面（浅色 → 深色背景）再添加铬色。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- 表格验证和错误状态没有在分析的页面上浮出;只有中性搜索输入被记录下来。
-- The homepage's embedded video/player frame uses `{colors.surface-black}`; interior player controls are not documented (they're a platform widget, not a web-design token).
-- Some component imagery is dynamic (rotating product hero) and its specific copy varies per surface — component specs name the structure, not the rotating content.
-- 储存和配件通用卡的暗模对等器没有出现在分析的页面上;记录的系统是白天/光线支配变体 Apple 默认的船舶。
-- 大气摄影(Environmental page mounta vista)是一种内容资产,而不是设计标志;文件记载 `{component.environment-quote-card}` 仅描述结构表面。
-- 准确 backdrop-filter 模糊半径在 `{component.sub-nav-frosted}` 和 `{component.floating-sticky-bar}` 依赖平台; 生产 CSS 用途 `saturate(180%) blur(20px)` 以作为典型的基线,但价值并没有正式化作为象征.
+- 分析页面中未体现表单验证和错误状态；仅记录了中性搜索输入。
+- 首页嵌入的视频/播放器框使用 `{colors.surface-black}`；内部播放控件未被记录（它们是平台组件，而非网页设计令牌）。
+- 部分组件图像为动态内容（旋转产品主视觉），其具体文案会随表面不同而变化——组件规格仅描述结构，不包含旋转内容。
+- 分析页面中未提供商店和配件工具卡片的深色模式版本；系统记录的是白天/浅色主导的版本，苹果默认提供。
+- 环境页面的氛围摄影（山脉远景）属于内容资产，而非设计令牌；记录的 `{component.environment-quote-card}` 仅描述表面结构。
+- `{component.sub-nav-frosted}` 和 `{component.floating-sticky-bar}` 上的背景滤镜模糊半径具体值依赖平台；生产 CSS 使用 `saturate(180%) blur(20px)` 作为典型基准值，但该数值未被正式化为设计令牌。
 
 ## 设计词元原值
 

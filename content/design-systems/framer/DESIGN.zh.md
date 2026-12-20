@@ -1,29 +1,25 @@
 # Framer · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　深色舞台让蓝色高光集中在运动主体上。不同过渡共用同一基线，便于比较。
 
+Framer 的营销画布是一个近乎纯黑的画板。主要背景色为 `{colors.canvas}`——几乎为纯黑，略带微暖——其上叠加了超大尺寸的白色展示文字，采用 **GT Walsheim Medium** 字体，字间距被拉至极端负值（-5.5px 在 110px 显示区，-4.25px 在 85px 首屏）。页面看起来像一张海报：每段文字仅表达一个明确主张，上下留有充足的留白空间。
 
+单一强调色是 `{colors.accent-blue}` — 使用极少，主要用在超链接、选中高光以及聚焦输入框的微妙蓝色阴影环上。品牌铬色本身是单色的：白色胶囊按钮、炭黑色卡片、灰色次要文字。Framer 的独特之处在于节奏的打破 — 每隔几节，页面会插入一个 **鲜艳渐变氛围卡片**：洋紫罗兰色的聚光灯、日落橙色的渲染、珊瑚粉面板。这些不是节背景，而是以卡片网格排列的独立卡片，每一张都像一个小型动态海报，展示 Framer 能够创造的内容。
 
-**中文初译与保留英文 · 待复核**
+正文字体是 **Inter Variable**，Framer 大力采用 Inter 的字符变体（`cv01`、`cv05`、`cv09`、`cv11`、`ss03`、`ss07`、`dlig`）—— 最终形成一种量身定制的正文语感，具有单层“a”、直腿“l”以及表格数字。营销网站上没有浅色模式；品牌本身就是深色。
 
-Framer's marketing canvas is a near-pure black artboard. The dominant surface is `{colors.canvas}` — almost pure black with a faint warmth — and on top of it sits oversized white display type set in **GT Walsheim Medium** with letter-spacing pulled to extreme negative values (-5.5px on the 110px display, -4.25px on the 85px hero). The page reads like a poster: one assertive statement per band, generous breathing room above and below.
-
-The single accent is `{colors.accent-blue}` — used scarcely, mostly for hyperlinks, selection halos, and a subtle blue-tinted shadow ring on focused inputs. The brand chrome itself is monochrome: white pill buttons, charcoal cards, gray secondary text. What makes Framer distinctive is the rhythm break — every few sections the page drops in a **vibrant gradient atmosphere card**: a magenta-violet spotlight, a sunset-orange wash, a coral-pink panel. These aren't section backgrounds; they're individual cards arranged in a card grid, each one a small living poster that shows what Framer can produce.
-
-Body type is **Inter Variable**, with Framer leaning hard into Inter's character variants (`cv01`, `cv05`, `cv09`, `cv11`, `ss03`, `ss07`, `dlig`) — the result is a body voice that feels custom-tuned, with single-storey "a", straight-leg "l", and tabular figures. There's no light mode on the marketing site; the brand IS dark.
-
-**关键特征 :**
-- 黑坎瓦斯营销系统: `{colors.canvas}` 首屏、身体、定价、FAQ和脚步的表面是相同的——没有光线插座。
-- 大规模负数 letter-spacing 显示大小( R)-5.5px / -4.25px / -3.1px) 创建海报级头条cadence.
-- 白药(`{components.button-primary}`)是整个场地中唯一主要的CTA形状;二次动作作为木炭丸(`{components.button-secondary}`)或文本链接。
-- 超规模 **梯度聚光灯卡** (紫色,红金色,橙色,珊瑚)作为展示砖块在暗网格内的作用;它们是单个的牌,而不是片段背景.
-- Inter Variable 带有发音的 OpenType 字符变体(`cv01/05/09/11`, `ss03/ss07`, `dlig`),在任何地方都出现身体类型——排字声是不可模糊的.
-- 边框半径尺度从 4px 功用芯片最多 100px 胶囊形和圆圈,用 15–20px 牌的默认值,以及 30px 用于大气梯度卡。
-- 单一的色调强调色 `{colors.accent-blue}` 用于超链接、焦点和选择——永远不装饰。
+**关键特性：**
+- 黑色画布营销系统：`{colors.canvas}` 是首屏、正文、定价、常见问题和页脚的底色 — 没有浅色过渡。
+- 在展示尺寸上采用巨大的负字间距（-5.5px / -4.25px / -3.1px），形成海报级标题节奏。
+- 白色胶囊形按钮（`{components.button-primary}`）是网站中唯一的主操作按钮形态；次要操作以灰黑色胶囊形按钮（`{components.button-secondary}`）或文本链接形式存在
+- 大尺寸的**渐变光斑卡片**（紫色、洋红、橙色、珊瑚色）作为暗色网格内的展示模块；它们是独立的卡片，而非区域背景
+- 使用定制的 OpenType 字形变体（`cv01/05/09/11`、`ss03/ss07`、`dlig`）于正文出现的每个位置——字体风格具有鲜明辨识度
+- 边界圆角尺度从 4px 工具类芯片延伸至 100px 胶囊形按钮及完整圆形，其中 15 至 20px 为卡片的默认值，30px 用于氛围渐变卡片
+- 一个单一的色相强调色 `{colors.accent-blue}`，专用于超链接、聚焦状态和选中状态——绝不会用于装饰。
 
 ## 配色
 
@@ -49,36 +45,34 @@ Body type is **Inter Variable**, with Framer leaning hard into Inter's character
 | `gradient-coral` | `#ff5577` | `渐变` |
 | `semantic-success` | `#22c55e` | `语义状态` |
 
-**中文初译与保留英文 · 待复核**
+> 来源页面：framer.com（首页）、/ai/、/startups/、/marketplace/templates/nudge/、/gallery/a16z-speedrun-×-tonik、/pricing。
 
-> Source pages: framer.com (home), /ai/, /startups/, /marketplace/templates/nudge/, /gallery/a16z-speedrun-×-tonik, /pricing.
+### 品牌与强调色
+- **纯白** ({colors.primary})：品牌主界面底色。每一个主操作按钮胶囊形、每一个展示标题、每一个画布正文行。
+- **天空蓝** ({colors.accent-blue})：唯一的色相强调色。用于超链接、聚焦输入框的环形边框以及少数选中状态。绝不用于背景或作为品牌填充色。
 
-### 品牌色与强调色
-- **纯白** ({colors.primary}:品牌主面,每粒主CTA胶囊形,每张显示头条,每张页面底色上的身体线.
-- **Sky Blue** ({colors.accent-blue}): The single chromatic accent. Hyperlinks, focused-input rings, and a few selection states. Never used for backgrounds or as a brand fill.
+### 界面底色
+- **画布** ({colors.canvas}): 默认页面背景 — 深黑色带微暖色调。页脚、定价信息、首屏主视觉和常见问题解答均置于其上。
+- **表面 1** ({colors.surface-1}): 比画布高一级 — 定价卡片、次级按钮、样片方块。
+- **表面 2** ({colors.surface-2}): 再高一级 — 精选定价卡片、首屏胶囊背景、已选定价标签。
+- **极细线** ({colors.hairline})：1px 用于输入组的边框、对比表格的分隔线。
+- **细线柔和** ({colors.hairline-soft}): 更细微的分隔线 — 位于常见问题解答行之间、页脚列规则之间。
+- **反画布** ({colors.inverse-canvas}): 纯白色 — 用于“浅色背景在深色背景上”的胶囊式CTA表面，以及少量浅色模式模板缩略图嵌入展示网格中。
 
-### 界面表面
-- **页面底色** ({colors.canvas}:默认页面背景——近黑带微弱的暖气,页脚,定价,首屏,FAQ都坐在上面.
-- **界面表面 1** ({colors.surface-1}:页面底色上方的一步——定价卡,二级按钮,模具瓦片.
-- **界面表面 2** ({colors.surface-2}:以上两步——特色定价卡,首屏丸背景,选价标签.
-- **细边线** ({colors.hairline}): 1px 输入组的边框, comparison-table 分数。
-- **柔软的细边线** ({colors.hairline-soft}:Subtler 划分器——在FAQ行和页脚列规则之间.
-- **反向画廊** ({colors.inverse-canvas}:纯白色 – 用作浅色暗色胶囊形CTA的表面,以及嵌入在显示网格中的一小组浅色模版模板缩略图.
-
-### 文字颜色
-- **墨水( 墨水 )** ({colors.ink}:所有头条和强调的体型——纯白色.
-- **Ink Muted** ({colors.ink-muted}): Secondary type — gray (#999999) used for meta info, footer columns, comparison-row labels, deselected pricing tabs. Hierarchy on the dark canvas is carried by ink → ink-muted contrast, not by weight changes.
+### 文字
+- **墨色** ({colors.ink}): 所有标题及强调正文字体 — 纯白色。
+- **墨色淡化** ({colors.ink-muted}): 次级字体 — 使用灰色 (#999999) 用于元信息、页脚列、对比行标签、未选中的定价标签。深色画布上的层级关系由墨色 → 墨色淡化对比构成，而非通过字重变化实现。
 
 ### 语义色
-- **成功绿色** ({colors.semantic-success}: 定价 comparison-table 支票标记 格氏填充,不是表面
+- **成功绿色** ({colors.semantic-success}): 定价对比表中的勾选标记。使用图形填充，而非表面填充。
 
-### 品牌渐变( 签名)
-- **渐变的紫红色** ({colors.gradient-magenta}: 焦点卡变型.
-- **渐变紫色** ({colors.gradient-violet}: 焦点卡变型——最常见的.
-- **渐变橙色** ({colors.gradient-orange}: 焦点卡变体——日落洗.
-- **渐变珊瑚** ({colors.gradient-coral}: 焦点卡变种——珊瑚/平克.
+### 品牌渐变（标志性设计）
+- **渐变洋红** ({colors.gradient-magenta}): 焦点卡片变体。
+- **渐变紫** ({colors.gradient-violet}): 聚焦卡片变体——最常见。
+- **渐变橙** ({colors.gradient-orange}): 聚焦卡片变体——日落色调。
+- **渐变珊瑚** ({colors.gradient-coral}): 聚焦卡片变体——珊瑚/粉红。
 
-These four sit as oversized atmospheric tiles inside otherwise monochrome card grids — a dark canvas with one or two glowing spotlight cards is a recurring page signature.
+这四个作为超大尺寸的氛围卡片，嵌入其他单色卡片网格中——一个深色画布上包含一个或两个发光的聚焦卡片，是页面的常见设计特征。
 
 ## 字体排版
 
@@ -99,41 +93,39 @@ These four sit as oversized atmospheric tiles inside otherwise monochrome card g
 | `micro` | `Inter Variable` | `12px` | `400` | `1.2` | `-0.12px` |
 | `button` | `Inter Variable` | `14px` | `500` | `1.0` | `-0.14px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-- **GT Walsheim Framer Medium** / **GT Walsheim Medium** — Framer's display typeface. Geometric, slightly humanist, very confident at large sizes with extreme negative tracking. Fallbacks: `GT Walsheim Medium Placeholder` system font.
-- **Inter Variable** ——系统车身型式。 使用时有广泛的 OpenType 字符变体 : `cv01` (候补)1"), `cv05` (备选案文"g"), `cv09` (备选案文"i"/"l"), `cv11` (候补)0"), `ss03` / `ss07` 结构化的套装, `dlig` 自由裁量结扎,以及 `tnum` 用于表格中的数字。结果是一个身体声音,它感觉自己说话时不使用自定义面孔。
-- **Inter** — Used selectively for `{typography.headline}` (the 22px / 20px tier). The non-variable cut catches small tracking targets that the variable file rounds.
+- **GT Walsheim Framer Medium** / **GT Walsheim Medium** — Framer 的显示字体。几何风格，略带人文主义，大尺寸下自信十足，负字距极强。备用字体：`GT Walsheim Medium Placeholder` 系统字体。
+- **Inter Variable** — 系统正文字体。配合广泛使用 OpenType 字符变体：`cv01`（替代 "1"），`cv05`（替代 "g"），`cv09`（替代 "i" / "l"），`cv11`（替代 "0"），`ss03` / `ss07` 风格集，`dlig` 可选连字，以及 `tnum` 用于表格场景中的数字。最终形成一种独特而专属的正文语感，无需定制专属字体。
+- **Inter** — 选择性用于 `{typography.headline}`（22px / 20px 级别）。非可变版本能捕捉可变文件无法精确匹配的小字距目标。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xxl}` | 110px | 500 | 0.85 | -5.5px | Largest hero headline (home, AI page) |
-| `{typography.display-xl}` | 85px | 500 | 0.95 | -4.25px | Section opener headlines |
-| `{typography.display-lg}` | 62px | 500 | 1.00 | -3.1px | Sub-section openers |
-| `{typography.display-md}` | 32px | 500 | 1.13 | -1.0px | Card titles, smaller display |
-| `{typography.headline}` | 22px | 700 | 1.20 | -0.8px | Pricing tier headlines, FAQ category titles |
-| `{typography.subhead}` | 24px | 400 | 1.30 | -0.01px | Lead body next to display headlines |
-| `{typography.body-lg}` | 18px | 400 | 1.30 | -0.18px | Hero subhead, lead paragraphs |
-| `{typography.body}` | 15px | 400 | 1.30 | -0.15px | Default body, card descriptions |
-| `{typography.body-sm}` | 14px | 500 | 1.40 | -0.14px | Pricing comparison rows, dense data |
-| `{typography.caption}` | 13px | 500 | 1.20 | -0.13px | Eyebrows, footer columns, meta |
-| `{typography.micro}` | 12px | 400 | 1.20 | -0.12px | Disclaimer, footnote |
-| `{typography.button}` | 14px | 500 | 1.0 | -0.14px | Pill buttons |
+| `{typography.display-xxl}` | 110px | 500 | 0.85 | -5.5px | 最大首屏标题（首页、AI 页面） |
+| `{typography.display-xl}` | 85px | 500 | 0.95 | -4.25px | 首屏主视觉标题 |
+| `{typography.display-lg}` | 62px | 500 | 1.00 | -3.1px | 子章节开启标题 |
+| `{typography.display-md}` | 32px | 500 | 1.13 | -1.0px | 卡片标题，较小显示 |
+| `{typography.headline}` | 22px | 700 | 1.20 | -0.8px | 价格层级标题，常见问题分类标题 |
+| `{typography.subhead}` | 24px | 400 | 1.30 | -0.01px | 主视觉标题旁的引导正文 |
+| `{typography.body-lg}` | 18px | 400 | 1.30 | -0.18px | 首屏副标题，引导段落 |
+| `{typography.body}` | 15px | 400 | 1.30 | -0.15px | 默认正文，卡片描述 |
+| `{typography.body-sm}` | 14px | 500 | 1.40 | -0.14px | 价格对比行，密集数据 |
+| `{typography.caption}` | 13px | 500 | 1.20 | -0.13px | 修饰标题，页脚列，元数据 |
+| `{typography.micro}` | 12px | 400 | 1.20 | -0.12px | 免责声明，脚注 |
+| `{typography.button}` | 14px | 500 | 1.0 | -0.14px | 胶囊按钮 |
 
-### 原则
+### 排版原则
 
-- **Letter-spacing scales with size, hard.** Display-xxl pulls -5.5px (5% of size); body sticks to about -1% (-0.15px on 15px). The result: posters at the top, comfortable reading at body.
-- **OpenType角色变体是品牌语音.** 正在关闭 `cv11`, `ss03`等,明显地改变了身体的声音——品牌依赖于它们.
-- **字重留在狭长的乐队里.** 显示位置 500,身体在 400, body-sm标题 500。分级由大小+跟踪来进行,而不是由 700/900 斜坡 斜坡
-- **紧行高处处.** 连身体都跑来跑去 1.30 — Framer编辑基调比典型的SaaS营销更密集.
+- **字距随尺寸变化，且为硬性规则。** 显示-xxl 采用 -5.5px (5% 的尺寸)；正文保持约 -1% (-0.15px 在 15px 上)。结果：顶部海报效果突出，正文阅读舒适。
+- **OpenType 字符变体是品牌声音。** 关闭 `cv11`、`ss03` 等会明显改变正文语气——品牌依赖它们。
+- **字重保持在狭窄范围内。** 显示文本为 500，正文为 400，正文小/标题为 500。层级由大小和字距决定，而非 700/900 的渐变。
+- **字间距处处紧凑。** 即使正文也采用 1.30 — Framer 的编辑语气比典型的 SaaS 营销内容更为密集。
 
-### 替代字体
+### 关于字体替代方案
 
-If implementing without GT Walsheim Medium, suitable open-source substitutes include **Mona Sans**, **Geist**, or **Inter** at weight 600–700 with manually tightened tracking. Mona Sans's hairline weights at 100–300 are particularly close to Framer's cleaner section openers. Inter Variable is open-source — keep it as-is and preserve the documented OpenType variants.
+若未使用 GT Walsheim Medium，合适的开源替代方案包括 **Mona Sans**、**Geist** 或 **Inter**，字重为 600–700，并需手动收紧字距。Mona Sans 的超细线字重 100–300 特别接近 Framer 更简洁的栏目开头。Inter Variable 是开源字体 — 保持原样，并保留文档中记录的 OpenType 变体。
 
 ## 布局与间距
 
@@ -151,48 +143,42 @@ If implementing without GT Walsheim Medium, suitable open-source substitutes inc
 | `xxl` | `40px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
 
-- **基地单位**: 5px (Framer 使用非标准 5/10/15/20/30 递增而不是更常见 4/8/16/24).
-- **托肯斯(前题)**: `{spacing.hair}` 1px · `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 15px · `{spacing.lg}` 20px · `{spacing.xl}` 30px · `{spacing.xxl}` 40px · `{spacing.section}` 96px.
-- 纸牌内部 padding: `{spacing.lg}` 20px 定价卡; `{spacing.xl}` 30px 渐变聚光灯卡。
-- 胶囊形按钮 padding: 10px vertical · 15px horizontal — `{components.button-primary}`.
-- Section padding (vertical): roughly `{spacing.section}` 96px on home; tighter (~64px) on pricing comparison.
+- **基础单位**：5px（Framer 使用非标准的 5/10/15/20/30 进阶值，而非更常见的 4/8/16/24）
+- **令牌（前端元数据）**: `{spacing.hair}` 1px · `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 15px · `{spacing.lg}` 20px · `{spacing.xl}` 30px · `{spacing.xxl}` 40px · `{spacing.section}` 96px.
+- 卡片内部内边距：定价卡片为 `{spacing.lg}` 20px；渐变高亮卡片为 `{spacing.xl}` 30px。
+- 胶囊按钮内边距：垂直方向 10px，水平方向 15px — `{components.button-primary}`。
+- 段落垂直间距：首页约为 `{spacing.section}` 96px；定价对比页更紧凑（约 64px）。
 
 ### 网格与容器
 
-- 最大内容宽度位于 1199px 断点,有侧沟 向着 `{spacing.xl}` 。在桌面上。
-- Card grids on the home gallery use 2-up at desktop, collapsing to 1-up below 810px.
-- 定价等级网格为 4- 横跨文件记录的断点;其下方的比较表使用带水平滚动的、宽度窄的左侧固定宽度列。
+- 最大内容宽度位于 1199px 断点附近，桌面端侧边栏间距向 `{spacing.xl}` 缩放。
+- 首页画廊的卡片网格在桌面端使用 2 列及以上，低于 810px 时收缩为 1 列及以上。
+- 价格层级网格在所有记录的断点上均使用 4 列及以上；其下方的对比表格采用固定宽度的左侧列，窄宽度下层级列水平滚动。
 
-### 留白规则
+### 空白空间设计哲学
 
-暗色的页面底色是白空间 轻点的品牌靠着白空气 分开的片段 Framer 偏倚黑色的长长的伸展,中间浮着一个单一的超大小的语句。通过模式变化将各部分分开:一串木炭卡,然后是一串带有梯度聚光灯的黑色卡,然后回到木炭——像暗片中的切片.
+深色画布就是空白区域。相较于轻量化品牌依赖白色空间来分隔区块，Framer 依靠长段黑色区域，中间仅悬浮一个超大陈述性元素。区块通过模式切换分隔：一排炭灰色卡片，接着一排黑色区域配以渐变光束，再回到炭灰色——如同黑暗电影中的切片。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 (flat) | No shadow, no border | Default for canvas-mounted display type, FAQ rows, footer |
-| 1 (charcoal) | `{colors.surface-1}` lift on canvas | Pricing cards, mockup tiles, secondary buttons |
-| 2 (light-edge) | `rgba(255,255,255,0.10)` 0.5px top edge + `rgba(0,0,0,0.25)` 0px 10px 30px drop | Floating product cards, modal cards |
-| 3 (selected) | `rgba(0,153,255,0.15)` 0px 0px 0px 1px ring | Focused inputs, selected option |
+| 0（平实） | 无阴影，无边框 | 适用于画布展示类型、FAQ 行、页脚 |
+| 1（炭灰） | `{colors.surface-1}` 抬升于画布 | 价格卡片、样片卡片、次级按钮 |
+| 2（轻边） | `rgba(255,255,255,0.10)` 0.5px 上边缘 + `rgba(0,0,0,0.25)` 0px 10px 30px 下落 | 浮动产品卡片、弹窗卡片 |
+| 3（选中） | `rgba(0,153,255,0.15)` 0px 0px 0px 1px 环形 | 聚焦输入框、选中选项 |
 
-四个阴影签名在主页上重复:a 1px 微妙的下降,一个半透明蓝环,一个厚厚的近黑 2px 大纲(用作在 sub-nav),和用于浮动卡片的层状光锋+滴影.
+首屏出现四种阴影签名：一个 1px 轻微下坠，一个半透明蓝色环，一个接近黑色的厚实 2px 边框（用于子导航中的激活元素标记），以及用于浮动卡片的分层光边加阴影效果。
 
 ### 装饰性深度
 
-- **渐变聚光灯** 它们是主要的深度装置——色素饱和度相对于黑页面底色替代阴影驱动的高程。
-- **层状产品模型** (浏览器框架包含活 Framer- 已建场地)坐在里面 `{colors.surface-1}` 带有级别-2 轻度尖端治疗。
-- **亚氏蓝环( 聚焦/ 选定)** 是唯一的色深信号——用于标记输入组和定价级切换的活跃状态,而不改变底面.
+- **渐变聚光卡片** 是主要的深度表现手段——在黑色背景上通过色彩饱和度替代阴影驱动的层级感。
+- **分层产品示意图**（包含实时构建的 Framer 网站的浏览器框架）置于 `{colors.surface-1}` 卡片内，并采用层级 2 光边处理。
+- **微妙的蓝色环（聚焦 / 选中）** 是唯一的色彩深度信号——用于标记输入组和价格层级切换的激活状态，而底层界面不变。
 
 ## 形状与圆角
 
@@ -209,28 +195,26 @@ If implementing without GT Walsheim Medium, suitable open-source substitutes inc
 | `pill` | `100px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
+Framer 提取的圆角集合异常细致（1px、4px、5px、6px、8px、10px、12px、15px、20px、30px、40px、100px）。以下命名的尺度选取了营销界面实际使用的层级。
 
-Framer提取的半径集异常颗粒( Q)1px, 4px, 5px, 6px, 8px, 10px, 12px, 15px, 20px, 30px, 40px, 100px)以下命名的尺度选择营销表面实际消耗的水平。
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Small chip / utility radius |
-| `{rounded.sm}` | 6px | Inline tag, badge |
-| `{rounded.md}` | 10px | Form input, list item |
-| `{rounded.lg}` | 15px | Template card thumbnails |
-| `{rounded.xl}` | 20px | Pricing cards, mockup tiles |
-| `{rounded.xxl}` | 30px | Gradient spotlight cards, oversized panels |
-| `{rounded.pill}` | 100px | All primary text CTAs |
-| `{rounded.full}` | 9999px | Circular icon buttons, avatar circles |
+| `{rounded.xs}` | 4px | 小型芯片 / 工具类圆角 |
+| `{rounded.sm}` | 6px | 行内标签、徽章 |
+| `{rounded.md}` | 10px | 表单输入框、列表项 |
+| `{rounded.lg}` | 15px | 模板卡片缩略图 |
+| `{rounded.xl}` | 20px | 价格卡片、示意图方块 |
+| `{rounded.xxl}` | 30px | 渐变光斑卡片，大尺寸面板 |
+| `{rounded.pill}` | 100px | 所有主文本CTA |
+| `{rounded.full}` | 9999px | 圆形图标按钮，头像圆圈 |
 
-### 摄影和图像几何
+### 摄影与插图的几何规则
 
-- 嵌入式站台模型(浏览器色版预览) Framer- 已建场地)坐到 `{rounded.xl}` 20px 瓷砖 `{spacing.md}` 15px 内部铺设.
-- 使用渐变聚光灯卡 `{rounded.xxl}` 30px 角——比 20px 内容卡通过设计,让他们感觉像大气面板而不是更紧的UI.
-- 图标格莱弗斯和 sub-nav 格言调和 `{rounded.full}` 圆圈在 32–40px 大小,请检查url=值 (帮助).
+- 嵌入式网站预览（Framer构建的网站在浏览器中带边框的预览）置于 `{rounded.xl}` 20px 卡片中，内部间距为 `{spacing.md}` 15px。
+- 渐变光斑卡片采用 `{rounded.xxl}` 30px 圆角——相较于 20px 内容卡片更柔和，旨在使其看起来像氛围感面板而非紧凑的UI。
+- 图标矢量和次导航图标以 `{rounded.full}` 圆圈呈现，尺寸为 32–40px。
 
 ## 组件与状态
 
@@ -260,175 +244,157 @@ Framer提取的半径集异常颗粒( Q)1px, 4px, 5px, 6px, 8px, 10px, 12px, 15p
 | `faq-row` | `背景色 {colors.canvas} · 文字色 {colors.ink} · 排版 {typography.body} · 圆角 {rounded.md} · 内边距 24px` |
 | `footer` | `背景色 {colors.canvas} · 文字色 {colors.ink-muted} · 排版 {typography.caption} · 圆角 {rounded.xs} · 内边距 64px 32px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** 白胶囊形在暗布上 家庭、价格、人工智能和画廊的首选CTA
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}`, padding 10px 15px, rounded `{rounded.pill}`.
-- 国家住在这里 `button-primary-pressed` (现场使用变形尺度的缩水而不是变暗的填充).
+**`button-primary`** — 白色胶囊在深色画布上。在首页、定价页、AI页和画廊页中的主操作CTA。
+- 背景 `{colors.primary}`，文字颜色 `{colors.on-primary}`，排版 `{typography.button}`，内边距 10px 15px，圆角 `{rounded.pill}`。
+- 按下状态位于 `button-primary-pressed`（实际网站使用 transform-scale 缩小而非深色填充）。
 
-**`button-secondary`** ——炭丸 用于二次导航动作("签入","谈销售"),并作为初级药的视觉对应物.
-- Background `{colors.surface-1}`, text `{colors.ink}`, type `{typography.button}`, padding 10px 15px, rounded `{rounded.pill}`.
+**`button-secondary`** — 深灰胶囊。用于次要导航操作（“登录”、“联系销售”），作为主胶囊的视觉对应。
+- 背景 `{colors.surface-1}`，文字颜色 `{colors.ink}`，排版 `{typography.button}`，内边距 10px 15px，圆角 `{rounded.pill}`。
 
-**`button-translucent`** ——半透明 / 升起二级,用于繁忙背景(gallery hero,梯度卡)之上.
-- Background `{colors.surface-2}`, text `{colors.ink}`, type `{typography.button}`, rounded `{rounded.xxl}`, padding 8px 14px.
+**`button-translucent`** — 透明/抬升的次要元素，用于在背景繁忙的区域（画廊首屏、渐变卡片）上。
+- 背景 `{colors.surface-2}`，文字颜色 `{colors.ink}`，排版 `{typography.button}`，圆角 `{rounded.xxl}`，内边距 8px 14px。
 
-**`button-icon-circular`** — 40px 用于内置图标动作的圆(木马箭头,社交链接).
-- Background `{colors.surface-1}`, text `{colors.ink}`, rounded `{rounded.full}`, size 40px.
+**`button-icon-circular`** — 40px 圆形用于内联图标操作（轮播箭头、社交链接）。
+- 背景 `{colors.surface-1}`，文字 `{colors.ink}`，圆角 `{rounded.full}`，大小 40px。
 
-### 定价标签
+### 价格标签切换卡
 
-**`pricing-tab-default`** + **`pricing-tab-selected`** - 基本/正/企业/企业之间的避孕切换器 `/pricing`.
-- Default: `{colors.canvas}` background, `{colors.ink-muted}` text, rounded `{rounded.pill}`.
-- Selected: `{colors.surface-2}` background, `{colors.ink}` text — selected = lift, not color. Surface depth communicates "active" without needing a chromatic fill.
+**`pricing-tab-default`** + **`pricing-tab-selected`** — 在 `/pricing` 上切换基本版 / 专业版 / 企业版 / 企业版的胶囊开关。
+- 默认：背景 `{colors.canvas}`，文字 `{colors.ink-muted}`，圆角 `{rounded.pill}`。
+- 选中状态：背景 `{colors.surface-2}`，文字 `{colors.ink}` —— 选中为抬升效果，而非颜色变化。界面层级传达“激活”状态，无需使用色块填充。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** + **`text-input-focused`** - 表格字段在 `/pricing` (座标,货币转换器)和产品预览表面.
-- Background `{colors.surface-1}`, text `{colors.ink}`, type `{typography.body}`, rounded `{rounded.md}`, padding 10px 14px.
-- 焦点状态保留着相同的表面;焦点环是水平-3 蓝色丁丁型阴影 `rgba(0,153,255,0.15)` 0 0 0 1px.
+**`text-input`** + **`text-input-focused`** — 在 `/pricing`（座位数、货币切换器）上的表单字段以及产品内预览界面。
+- 背景 `{colors.surface-1}`，文字颜色 `{colors.ink}`，排版 `{typography.body}`，圆角 `{rounded.md}`，内边距 10px 14px。
+- 聚焦状态保持相同底色；聚焦环为层级 3 的蓝色调阴影 `rgba(0,153,255,0.15)` 0 0 0 1px。
 
 ### 卡片与容器
 
-**`pricing-card`** - 每一级 `/pricing`.
-- Background `{colors.surface-1}`, text `{colors.ink}`, type `{typography.body}`, rounded `{rounded.xl}`, padding 24px.
+**`pricing-card`** — 每个层级在 `/pricing` 上。
+- 背景 `{colors.surface-1}`，文字颜色 `{colors.ink}`，排版 `{typography.body}`，圆角 `{rounded.xl}`，内边距 24px。
 
-**`pricing-card-featured`** 方案一级(视线突出)。
-- Background `{colors.surface-2}`, otherwise identical structure. The lift is one surface step up — no chromatic outline.
+**`pricing-card-featured`** — 专业版（视觉上突出强调）。
+- 背景 `{colors.surface-2}`，其余结构完全一致。抬升为一个界面层级提升 —— 无色边轮廓。
 
-**`template-card`** 家中的缩略图砖“用 Framer" 画廊和 `/marketplace`.
-- Background `{colors.surface-1}`, text `{colors.ink}`, type `{typography.body-sm}`, rounded `{rounded.lg}`, padding 12px.
+**`template-card`** — 家页“使用 Framer 构建”图库中的缩略图卡片以及 `/marketplace`。
+- 背景 `{colors.surface-1}`，文字颜色 `{colors.ink}`，排版 `{typography.body-sm}`，圆角 `{rounded.lg}`，内边距 12px。
 
-**`product-mockup-tile`** 更大的瓦片,用于装配活产品UI模拟(Framer 页面底色、讲习班录像、AI翻译面板。
-- Background `{colors.surface-1}`, text `{colors.ink}`, type `{typography.body-sm}`, rounded `{rounded.xl}`, padding 16px.
+**`product-mockup-tile`** — 更大的卡片，用于框住实时产品 UI 模拟（Framer 画布、Workshop 视频、AI 翻译面板）。
+- 背景 `{colors.surface-1}`，文字颜色 `{colors.ink}`，排版 `{typography.body-sm}`，圆角 `{rounded.xl}`，内边距 16px。
 
-### 渐变显卡(签名)
+### 渐变光斑卡片（标志性设计）
 
-装饰的表面 Framer营销——超大大气瓦片投放到否则的单色卡网格中。
+Framer 品牌营销的标志性装饰表面——将超大尺寸的氛围感瓷砖嵌入原本单色的卡片网格中。变体：
 
-**`gradient-spotlight-card`** — violet ground (most common).
-- Background `{colors.gradient-violet}`, text `{colors.ink}`, type `{typography.subhead}`, rounded `{rounded.xl}`, padding 32px. (The on-site card often pushes to `{rounded.xxl}` 30px when it spans a wider tile.)
+**`gradient-spotlight-card`** — 紫色底色（最常见）。
+- 背景 `{colors.gradient-violet}`，文字 `{colors.ink}`，字体 `{typography.subhead}`，圆角 `{rounded.xl}`，内边距 32px。（当卡片横跨更宽瓷砖时，页面上的卡片通常扩展至 `{rounded.xxl}` 30px。）
 
-**`gradient-spotlight-card-magenta`** ——红金粉粉地.
-- Background `{colors.gradient-magenta}`, otherwise identical.
+**`gradient-spotlight-card-magenta`** — 玫红色底色。
+- 背景 `{colors.gradient-magenta}`，其余完全相同。
 
-**`gradient-spotlight-card-orange`** - 日落 - 橙色洗涤。
-- Background `{colors.gradient-orange}`, otherwise identical.
+**`gradient-spotlight-card-orange`** — 日落橙色渐变。
+- 背景 `{colors.gradient-orange}`，其余完全相同。
 
-(Coral粉红色跟随同样的形状,与 `{colors.gradient-coral}`.)
+（珊瑚粉采用相同形状，底色为 `{colors.gradient-coral}`。）
 
-### 比较和FAQ
+### 对比与常见问题
 
-**`feature-row`** + **`comparison-row`** ——定价比较表内的单行.
-- `feature-row`: `{colors.canvas}` background, `{colors.ink}` text. Header rows.
-- `comparison-row`: `{colors.canvas}` background, `{colors.ink-muted}` text. Data rows with `{typography.body-sm}` and 1px `{colors.hairline-soft}` underlines.
+**`feature-row`** + **`comparison-row`** — 价格对比表内的单行。
+- `feature-row`：背景 `{colors.canvas}`，文字 `{colors.ink}`。表头行。
+- `comparison-row`：背景 `{colors.canvas}`，文字 `{colors.ink-muted}`。数据行，带有 `{typography.body-sm}` 和 1px `{colors.hairline-soft}` 下划线。
 
-**`faq-row`** ——定价页FAQ中每条手风琴线.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body}`, rounded `{rounded.md}`, padding 24px.
+**`faq-row`** — 价格页常见问题中的每个折叠条目。
+- 背景 `{colors.canvas}`，文字颜色 `{colors.ink}`，排版 `{typography.body}`，圆角 `{rounded.md}`，内边距 24px。
 
 ### 导航
 
-**`top-nav`** — Sticky bar on `{colors.canvas}` with the Framer wordmark left, primary nav links centered, and a `button-secondary` ("Sign in") + `button-primary` ("Get started for free") pair right.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-sm}`, height 56px.
-- 移动:将主连结倒塌成汉堡;两片胶囊形CTA倒塌成条条上单片主连结.
+**`top-nav`** — 固定栏位于 `{colors.canvas}`，Framer 标识靠左，主要导航链接居中，右侧配对显示 `button-secondary`（“登录”）和 `button-primary`（“免费开始”）。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，高度 56px。
+- 移动端：将主要链接折叠为汉堡菜单；两个胶囊型CTA按钮合并为一个主胶囊按钮。
 
-### Footer
+### 页脚
 
-**`footer`** —— 电网上线 `{colors.canvas}` 与 Framer 左侧的字标记和 5–6 标题大小链接的列。
-- Background `{colors.canvas}`, text `{colors.ink-muted}`, type `{typography.caption}`, padding 64px 32px.
+**`footer`** — 在 `{colors.canvas}` 上采用密集的链接网格，左侧为 Framer 标识，右侧包含 5–6 列的标题字号链接。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-muted}`，字体 `{typography.caption}`，内边距 64px 32px。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到建站工具时，保持“蓝黑舞台式动效风”的视觉层次。用于静态法条前，先复核信息密度与主操作的可见性。
 
+### 做
 
+- 保留 `{colors.primary}`（白色）和 `{colors.canvas}`（近黑色）作为系统的两个基础界面底色。页面的每个区块均选择其一。
+- 强烈压缩显示尺寸的字间距 — `{typography.display-xxl}` 在 -5.5px 处是品牌标志性设计，而非风格性偶然。
+- 仅将 `{colors.accent-blue}` 用于超链接、聚焦环和选中指示器。绝不用于背景或按钮填充。
+- 在卡片网格中使用一个或两个 `gradient-spotlight-card` 变体；它们是品牌的氛围表达元素。不要过度使用 — 同一视口内三个或以上会显得像情绪板，而非系统设计。
+- 所有CTA均设计为胶囊形（`{rounded.pill}`）；次要操作以炭黑色胶囊呈现，绝不使用带边框的透明按钮。
+- 正文字体始终使用 Inter Variable，启用字符变体 `cv01`、`cv05`、`cv09`、`cv11`、`ss03`、`ss07` — 品牌语调依赖于这些变体。
+- 使用表面抬升（canvas → surface-1 → surface-2）在深色背景下标记层级，而非在白色文字上改变透明度。
 
-**中文初译与保留英文 · 待复核**
+### 不做
 
-### 建议做法
-
-- 准备金 `{colors.primary}` (白话)和 `{colors.canvas}` (近黑)作为系统的两个锚面,页面的每个带选择一个或另一个.
-- 推动显示大小 letter-spacing 强烈的负面- `{typography.display-xxl}` 时 间 -5.5px 是一个品牌签名,而不是一个结构上的意外。
-- 使用 `{colors.accent-blue}` 仅用于超链接、焦点环和选定的指标。从不作为背景或按钮填充。
-- 丢一两个 `gradient-spotlight-card` 变体成卡网;它们是品牌的大气装置,不要过度做——同一景点中三个或三个以上读作情绪板,而不是系统.
-- 将每颗CTA作为胶囊形(`{rounded.pill}`);次要动作作为木炭丸活,从来作为边框的鬼按钮活.
-- 保持车体类型 Inter Variable 带有字符变体 `cv01`, `cv05`, `cv09`, `cv11`, `ss03`, `ss07` 启用——品牌声音取决于他们.
-- Use surface lift (canvas → surface-1 → surface-2) to mark hierarchy on dark, not opacity changes on white type.
-
-### 应避免的做法
-
-- Don't ship a light-mode marketing page. Framer's identity is dark.
-- 外面不要介绍中音灰色文字 `{colors.ink-muted}`。等级为二进制 : `ink` 或 `ink-muted`.
-- Don't use `{colors.accent-blue}` as a brand fill (e.g., a blue CTA pill). The blue is a signal color, not a surface.
-- Don't square off CTAs. Pill (`{rounded.pill}`) or full circle is the brand vocabulary.
-- Don't reduce the negative letter-spacing on display sizes "for accessibility". The compression is intrinsic to the brand voice; reduce the SIZE if needed, but keep the percentage.
-- 梯度背景不要应用到整个区段。梯度是CARDS,不是区段的基点。
-- Don't combine more than one chromatic accent. The palette is monochrome plus one blue plus the gradient family — not "blue, green, and red".
+- 不发布轻模式营销页面。Framer 的身份是深色。
+- 不在 `{colors.ink-muted}` 外部引入中灰文字。层级是二元的：`ink` 或 `ink-muted`。
+- 不将 `{colors.accent-blue}` 用作品牌填充色（例如蓝色 CTA 胶囊）。蓝色是信号色，而非表面色。
+- 不将 CTA 设计成方形。胶囊形（`{rounded.pill}`）或完整圆形是品牌语汇。
+- 不减少显示尺寸的负字距“以提升可访问性”。这种压缩是品牌语调的内在特征；若需调整，应减小尺寸，但保持百分比不变。
+- 不将整个区域使用渐变背景。渐变属于卡片，而非区域底色。
+- 不同时使用多种色相的强调色。配色方案是单色加一种蓝色加上渐变家族——不是“蓝色、绿色和红色”。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Desktop | 1199px | Default desktop layout |
-| Tablet | 810px | Card grids collapse 4-up → 2-up; nav becomes hamburger |
-| Mobile-Lg | 809px | Pricing comparison table becomes per-tier accordion |
-| Mobile-XS | 98px | Smallest documented breakpoint — single-column everything |
+| 桌面端 | 1199px | 默认桌面布局 |
+| 平板端 | 810px | 卡片网格在 4 列以上合并为 2 列；导航变为汉堡菜单 |
+| 大屏移动端 | 809px | 价格对比表变为按层级展开的折叠面板 |
+| 小屏移动端 | 98px | 最小文档断点——所有内容为单列布局 |
 
-### 触控区域
+### 触摸目标
 
-- 胶囊形按钮( Name`button-primary`, `button-secondary`保持最低限度 44px 跨所有视门的自带高度——组合 `{typography.button}` 14px line-height 与文件 10px 垂直粘贴。
-- Circular 图标按钮(`button-icon-circular`)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是(或是)是(或是)是)是(或是)是(或是)是(或是(或是)是(或是)是(或是( 40px 并成长为 44px 触摸视点
-- Pricing-tab pills hold ≥40px tap height; below 810px they may collapse into a horizontal-scroll row instead of stacking.
+- 胶囊形按钮 (`button-primary`, `button-secondary`) 在所有视口下保持最小 44px 的点击高度 —— 结合文档中的 `{typography.button}` 14px 行高与规定的 10px 垂直内边距。
+- 圆形图标按钮 (`button-icon-circular`) 在桌面端为 40px，在触控视口端扩展为 44px。
+- 价格标签胶囊按钮保持 ≥40px 的点击高度；低于 810px 时可能折叠为水平滚动行而非堆叠。
 
-### 窄屏布局调整
+### 压缩策略
 
-- **导航**: 水平导航, 带中心连接组 + 右安眠药对 崩溃到下面的汉堡包上 810px。该词 `button-primary` 保持可见的在酒吧。
-- **Card grids**: the gallery and template-card grids go 2-up on desktop → 1-up on mobile. Gradient spotlight cards retain `{rounded.xxl}` corners at every viewport — they don't bleed.
-- **定价比较表**: 下方每级手风琴发生坍塌 810px 以避免横向滚动。
-- **显示类型**: `{typography.display-xxl}` 110px 缩放 `{typography.display-lg}` 62px 平板电脑和 `{typography.display-md}` 32px 移动中,保留百分比负数 letter-spacing.
+- **导航栏**：水平导航包含居中的链接组 + 右对齐的胶囊按钮对，会在低于 810px 时折叠为汉堡菜单覆盖层。`button-primary` 保持在栏内可见。
+- **卡片网格**：画廊和模板卡片网格在桌面端为 2 列布局 → 移动端为 1 列布局。渐变高亮卡片在所有视口下保留 `{rounded.xxl}` 圆角 —— 不会溢出。
+- **价格对比表**：在低于 810px 时折叠为每层级的折叠面板，以避免水平滚动。
+- **显示类型**：`{typography.display-xxl}` 110px 在平板端向 `{typography.display-lg}` 62px 缩小，在移动端向 `{typography.display-md}` 32px 缩小，保持负百分比字间距。
 
-### 图片适配
+### 图片行为
 
-- 嵌入式产品模型(包含活性浏览器框架) Framer——建成的工地)保持其尺寸比,永远不收成.
-- 渐变聚光灯卡保持其跨断点的梯度方向——梯度方向是品牌光谱的一部分.
+- 嵌入式产品预览（包含实时 Framer 构建网站的浏览器框架）保持其宽高比且不会裁剪。
+- 渐变高亮卡片在断点之间保持其渐变方向 —— 渐变方向属于品牌规范。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. Focus on ONE component at a time and reference it by its `components:` token name (e.g., `{components.button-primary}`, `{components.gradient-spotlight-card}`).
-2. When introducing a new section on the dark canvas, decide first which surface lift it lives on — `{colors.canvas}` for hero/FAQ, `{colors.surface-1}` for cards, `{colors.surface-2}` for featured cards. The depth choice is the most consequential decision.
-3. 默认正文为 `{typography.body}` 包含所有已记录的 OpenType 变体; 覆盖 `{typography.subhead}` 只在聚光灯内
-4. 运行 `npx @google/design.md lint DESIGN.md` 编辑后 - `broken-ref`, `contrast-ratio`,以及 `orphaned-tokens` 自动发出警告。
-5. 添加新的变体作为单独的组件条目( Q)`-pressed`, `-featured`, `-selected`)——不要用散文埋没.
-6. 处理 `{colors.accent-blue}` 以示单发信号 color: hyperlinks, focus, and selection — that's it. If you find yourself reaching for a second blue, the brand is drifting.
-7. 渐变聚光卡按设计来说是稀缺的,每长页一两是谱;三是情绪板.
+1. 一次只聚焦一个组件，并以其 `components:` token 名称引用（例如：`{components.button-primary}`，`{components.gradient-spotlight-card}`）。
+2. 在暗色背景上引入新板块时，首先需确定该板块所依附的表面层级——`{colors.canvas}`用于首屏/常见问题，`{colors.surface-1}`用于卡片，`{colors.surface-2}`用于重点卡片。深度选择是最重要的决策。
+3. 正文默认使用 `{typography.body}`，包含所有已文档化的 OpenType 变体；仅在 spotlight 卡片内部使用 `{typography.subhead}`。
+4. 编辑后运行 `npx @google/design.md lint DESIGN.md` — `broken-ref`、`contrast-ratio` 和 `orphaned-tokens` 警告会自动标记问题。
+5. 新增变体作为独立组件条目 (`-pressed`, `-featured`, `-selected`) — 不要埋藏在正文内容中。
+6. 将 `{colors.accent-blue}` 视为单一信号色：链接、聚焦和选中状态 — 就这些。如果你发现自己需要第二个蓝色，品牌就偏离了方向。
+7. 渐变光斑卡片是按设计稀少的。长页面中一个或两个为规范；三个属于 moodboard。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- The exact gradient stops for the spotlight cards are derived from screenshot pixels rather than from CSS variables — the production gradients are likely defined as `linear-gradient` strings on individual elements rather than as design tokens. Treat the documented `{colors.gradient-*}` hex values as base anchors, not as exact gradient specs.
-- Form-field validation / error styling is not visible on the inspected pages because no error states render in the static screenshots.
-- 暗模式是唯一的模式——没有记录光模的适应,因为营销网站没有运送一个.
-- 市场模板细节页面比其他页面返回了数量较少的CSS变量数据;该页面的表面符号是从匹配的家/画廊处理中推断出来的,而不是直接提取的。
+- spotlight 卡片的精确渐变停点源自截图像素，而非 CSS 变量——实际的渐变很可能被定义为单个元素上的 `linear-gradient` 字符串，而非设计令牌。将文档中的 `{colors.gradient-*}` 十六进制值视为基础锚点，而非精确的渐变规范。
+- 表单字段验证/错误样式在检查页面上不可见，因为静态截图中没有渲染错误状态。
+- 深色模式是唯一模式——未记录光照模式适配，因为营销网站不提供该模式。
+- 市场场模板详情页返回的 CSS 变量数据比其他页面更稀疏；该页面的 surface tokens 是从匹配的首页 / 图集处理中推断出来的，而不是直接提取的。
 
 ## 设计词元原值
 

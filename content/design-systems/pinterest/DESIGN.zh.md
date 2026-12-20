@@ -1,29 +1,25 @@
 # Pinterest · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　错落图片列保持自然比例。红色操作键叠在图片上，保存时明确显示目标画板。
 
+Pinterest 的营销系统围绕一个核心原则构建：让画面本身脱颖而出。chrome 采用低调的暖奶油中性色调（`{colors.surface-soft}`、`{colors.surface-card}`、`{colors.canvas}`），搭配 Pinterest 自研的 Pin Sans 字体，Pinterest 红色（`{colors.primary}` — `#e60023`）仅用于“注册”主操作按钮、当前标签页指示器以及固定顶部导航锚点。其他所有界面底色均退居画面之后——包括贴片、分类贴片、内容缩略图、个人头像——这些才是实际产品本身。
 
+设计系统在首页采用两种不同的界面模式交替呈现：**首屏主视觉/CTA 配色**（奶油色背景，大号 70px Pin Sans 显示标题，左右交替的图文插画式功能卡片）和**内容拼图布局**（基于列的网格，16px 半径的 Pin 卡片，`{colors.surface-card}` 背景下无内部边距——卡片即为 Pin 本身）。搜索结果页几乎完全是拼图布局：紧凑的列网格，混合比例的 Pin 图片，顶部配有小型筛选标签条，右上角固定显示红色的“注册”CTA。`create.pinterest.com` 业务界面将网格结构恢复为更传统的编辑布局，但保留了系统中的所有其他规则：Pin Sans 字体、奶油色背景、红色 CTA、16px 半径的胶囊形按钮。
 
-**中文初译与保留英文 · 待复核**
+系统的标志性交互是**形状几何**：几乎所有界面元素（按钮、输入框、Pin 卡片、功能卡片）均采用 16px 半径（`{rounded.md}`），而 32px 半径（`{rounded.lg}`）仅用于 Pin 卡片大尺寸和模态卡片。系统中仅使用三种半径值：16px、32px 和胶囊形（9999px）。系统从不采用平面（锐角）设计，也从不使用中等半径——这两个值是整个形状语言的全部构成。
 
-Pinterest营销系统是围绕一个单一的教学原则构建的: 走出照片的路. 界面框架是一种静静的温和的乳汁中性调色板(英语:`{colors.surface-soft}`, `{colors.surface-card}`, `{colors.canvas}`) 携带印刷机 Pinterest专有 Pin Sans 脸,与 Pinterest 红色( R)`{colors.primary}` — `#e60023`) 专用于“签名”CTA、活动Tab指标和 sticky top-nav 锚。 图像后面的每一个表面都可以淡出, 即针片、 类片、 内容缩略图、 剖面图—— 构成实际产品。
-
-The design system has two distinct surface modes that alternate down the home page: the **hero/CTA chrome** (cream surfaces, large 70px Pin Sans display headlines, alternating left/right photo-illustrated feature cards) and the **content masonry** (a column-based grid of 16px-radius pin cards on `{colors.surface-card}` with no internal padding — the pin is the card). The search results page is almost pure masonry: a tight column grid of pin imagery in mixed aspect ratios, with a small filter-chip strip at the top and the sticky red Sign-up CTA in the upper-right corner. The `create.pinterest.com` business surface inverts the grid back to a more traditional editorial layout but keeps every other rule of the system: Pin Sans, cream chrome, red CTA, 16px-radius pills.
-
-The system's signature gesture is **shape geometry**: 16px radius (`{rounded.md}`) for nearly every surface — buttons, inputs, pin cards, feature cards — and 32px radius (`{rounded.lg}`) reserved for pin-card-large and modal cards. There are exactly three radius values in active use: 16px, 32px, and pill (9999px). The system never goes flat (sharp corners) and never goes radius-medium — those two values are the entire shape vocabulary.
-
-**关键特征 :**
-- 单倍分数CTA: Pinterest 红色( R)`{colors.primary}`) 携带每个主动作;其他一切都是单色
-- Pin Sans proprietary typography across every text role from `{typography.display-xl}` (70px) down to `{typography.caption-sm}` (12px) — no serif, no monospace anywhere
-- Two-radius shape system: `{rounded.md}` (16px) for most components, `{rounded.lg}` (32px) for large cards and modals, `{rounded.full}` for circular elements
-- 共济会针网格作为负载视觉元素——以柱为主的布局,其中保留每个针的自然侧比
-- 暖乳中性界面框架(`{colors.surface-card}` — #f6f6f3)在图像后轻轻退却而不相竞
-- Sticky 上导航,每断点右上方都挂着总红的签名 CTA
-- 使用软缩的页面内容而不是导航跳跃的 Modal 覆盖( login/ signup)
+**关键特性：**
+- 单一主色调 CTA：Pinterest 红色 (`{colors.primary}`) 负责所有主要操作；其余部分均为单色
+- 全文所有文本角色均采用 Pin Sans 字体，从 `{typography.display-xl}` (70px) 到 `{typography.caption-sm}` (12px) —— 无衬线字体，无等宽字体
+- 两圆角形状系统：`{rounded.md}` (16px) 用于大多数组件，`{rounded.lg}` (32px) 用于大卡片和模态框，`{rounded.full}` 用于圆形元素
+- 采用马赛克式图钉网格作为主要视觉承载元素 —— 基于列的布局，每个图钉保持其自然的宽高比
+- 温暖奶油色中性铬色 (`{colors.surface-card}` — #f6f6f3)，在图像背后柔和退后，不产生视觉竞争
+- 固定在顶部的导航栏，每个断点位置均以始终为红色的注册 CTA 固定在右上角
+- 登录/注册模态框采用页面内容上的软遮罩，而非跳转导航
 
 ## 配色
 
@@ -63,46 +59,44 @@ The system's signature gesture is **shape geometry**: 16px radius (`{rounded.md}
 | `error` | `#9e0a0a` | `错误` |
 | `error-deep` | `#cc001f` | `错误` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** `/`（首页），`/search/pins/?q=bold lip`（搜索结果），`create.pinterest.com/`（创作者营销），`create.pinterest.com/product-features/how-to-create-boards/`（创作者文章）。铬色调色板在所有四个页面中完全一致
 
-> **Source pages:** `/` (home), `/search/pins/?q=bold lip` (search results), `create.pinterest.com/` (creator marketing), `create.pinterest.com/product-features/how-to-create-boards/` (creator article). The chrome palette is identical across all four pages.
+### 品牌与强调色
+- **Pinterest 红色** (`{colors.primary}` — `#e60023`)：品牌的唯一高饱和度颜色。注册 CTA、固定顶部导航锚点、标签栏的激活状态以及品牌标识均使用该颜色
+- **Pinterest 红色压印** (`{colors.primary-pressed}` — `#cc001f`): 主按钮的压印状态 — 比品牌红色深一个凹槽。
 
-### 品牌色与强调色
-- **Pinterest 红色** (`{colors.primary}` — `#e60023`:该品牌是唯一高度饱和的颜色. 注册CTAs, sticky top-nav 锚,在标签条中活动状态,以及品牌字号.
-- **Pinterest 红色按下** (`{colors.primary-pressed}` — `#cc001f`:按下状态为主按钮——一个比品牌红色更深的单音节.
+### 界面底色
+- **画布** (`{colors.canvas}` — `#ffffff`): 纯白色。用于主导航、弹窗、功能卡片和内容正文的基础背景色。
+- **柔和背景** (`{colors.surface-soft}` — `#fbfbf9`): 微带奶油色调的浅灰白色，用于首页首屏背景的铺陈。
+- **表面卡片** (`{colors.surface-card}` — `#f6f6f3`): 温暖奶油色的卡片与贴纸背景。承载分类标签、搜索栏默认填充、次级按钮默认样式以及贴纸卡片背景。
+- **次级背景** (`{colors.secondary-bg}` — `#e5e5e0`): 用于 `{component.button-secondary}` ("我已有账户") 的填充色 — 比 `{colors.surface-card}` 深一个凹槽。
+- **次级压印** (`{colors.secondary-pressed}` — `#c8c8c1`): 次级按钮的压印状态。
+- **深色背景** (`{colors.surface-dark}` — `#262622`): 温暖的近黑色，用于 `create.pinterest.com` 中罕见的深色 CTA 条。
+- **细线** (`{colors.hairline}` — `#dadad3`): 1px 行分隔线、页脚列规则。
+- **柔和细线** (`{colors.hairline-soft}` — `#e5e5e0`): 更浅的内联分隔线；同时作为次级按钮的背景色。
 
-### 界面表面
-- **Canvas** (`{colors.canvas}` — `#ffffff`): true white. The base surface for the primary nav, modals, feature cards, and content body.
-- **软表面** (`{colors.surface-soft}` — `#fbfbf9`:微弱的奶油丁丁脱白,用于主页首屏的页体洗涤.
-- **表面卡片** (`{colors.surface-card}` — `#f6f6f3`: 暖心卡和皮夹背景. Carrys 分类瓷砖, search-bar 默认填充, button-secondary 默认,以及 pin-card 背景。 。
-- **中学学士学位** (`{colors.secondary-bg}` — `#e5e5e0`: 用于 `{component.button-secondary}` ("我已经有一个账户")填充——比 `{colors.surface-card}`.
-- **中学** (`{colors.secondary-pressed}` — `#c8c8c1`:按下状态为二级按钮.
-- **表面暗色( T)** (`{colors.surface-dark}` — `#262622`: 热近黑色,用于罕见的深色CTA条上 `create.pinterest.com`.
-- **Hairline** (`{colors.hairline}` — `#dadad3`): 1px row dividers, footer column rules.
-- **柔软的细边线** (`{colors.hairline-soft}` — `#e5e5e0`:较轻的内线分解器;双倍作为二级按钮背景.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#000000`:主头条,按钮文本,主导航链接.
-- **墨水软** (`{colors.ink-soft}` — `#211922`: 内线链接的体质改编中的颜色,品牌仅"色彩"超越 Pinterest 红在界面框架中使用——一种带有微弱暖铸的近黑.
-- **体质** (`{colors.body}` — `#33332e`: 默认段落文本于 `{colors.canvas}`.
-- **木炭矿** (`{colors.charcoal}` — `#262622`: 纯墨太重的地方,潜柔软的体型.
-- **静音** (`{colors.mute}` — `#62625b`:元数据文本,页脚链接,副标题.
-- **灰尘** (`{colors.ash}` — `#91918c`: 已禁用按钮文本, 输入中的占位符文本 。
-- **石头** (`{colors.stone}` — `#c8c8c1`: 最小强调的公用文字, 禁用状态边框 。
-- **On Dark** (`{colors.on-dark}` — `#ffffff`): primary text on `{colors.surface-dark}`.
+### 文字
+- **墨色** (`{colors.ink}` — `#000000`): 主标题、按钮文字、主导航链接。
+- **Ink Soft** (`{colors.ink-soft}` — `#211922`): 正文中的内链颜色。品牌在 Chrome 中使用的唯一一种“颜色”之外的 Pinterest Red —— 一种接近黑色且略带暖调的深色。
+- **Body** (`{colors.body}` — `#33332e`): `{colors.canvas}` 上的默认段落文本。
+- **Charcoal** (`{colors.charcoal}` — `#262622`): 比纯黑更柔和的正文，避免纯黑显得过于沉重。
+- **Mute** (`{colors.mute}` — `#62625b`): 元数据文本、页脚链接、次要字幕。
+- **Ash** (`{colors.ash}` — `#91918c`): 禁用按钮文本、输入框中的占位符文本。
+- **Stone** (`{colors.stone}` — `#c8c8c1`): 最弱的辅助文本、禁用状态的边框。
+- **On Dark** (`{colors.on-dark}` — `#ffffff`): 在 `{colors.surface-dark}` 上的主文本。
 
 ### 语义色
-- **错误** (`{colors.error}` — `#9e0a0a`:验证消息,破坏性确认副本.
-- **Error Deep** (`{colors.error-deep}` — `#cc001f`): deepened error background where the regular error tone needs more contrast. Note: this matches the primary-pressed value but in error context represents semantic destructiveness.
-- **成功 深处** (`{colors.success-deep}` — `#103c25`:产品成功信息.
-- **成功阴影** (`{colors.success-pale}` — `#c7f0da`:苍白的成功-泄漏背景.
-- **聚焦外部** (`{colors.focus-outer}` — `#435ee5`: 系统 focus-ring 蓝色——以 2px 外框围绕焦点输入和按钮.
-- **焦点内在** (`{colors.focus-inner}` — `#ffffff`: 内部白色间隙 focus-ring 堆栈。
+- **Error** (`{colors.error}` — `#9e0a0a`): 验证消息、破坏性确认文案。
+- **Error Deep** (`{colors.error-deep}` — `#cc001f`): 在常规错误色调基础上加深的错误背景，以提供更强对比度。注意：此颜色与主按钮按下色一致，但在错误语境下代表语义上的破坏性。
+- **Success Deep** (`{colors.success-deep}` — `#103c25`): 产品内的成功提示信息。
+- **Success Pale** (`{colors.success-pale}` — `#c7f0da`): 浅色成功胶囊背景。
+- **Focus Outer** (`{colors.focus-outer}` — `#435ee5`): 系统的聚焦环蓝色 —— 出现在聚焦输入框和按钮周围的 2px 外轮廓。
+- **Focus Inner** (`{colors.focus-inner}` — `#ffffff`): 聚焦环堆叠内的白色内边距。
 
-### 编辑版Accents(在内容图像和类别徽章中很少使用)
-- **青色压蓝** (`{colors.accent-pressed-blue}` — `#617bff`:按下状态,用于蓝信息徽章和编辑针芯片.
-- **紫色铜色** (`{colors.accent-purple}` — `#7e238b`:编辑建议徽章,产品 "Pinterest 预言"呼唤.
-- **紫深号** (`{colors.accent-purple-deep}` — `#6845ab`:配对为暗色,用于紫色锁和"Performance+"图标.
+### 编辑性强调色（仅在内容图像和分类徽章中少量使用）
+- **强调蓝色（按下状态）** (`{colors.accent-pressed-blue}` — `#617bff`)：蓝色信息徽章和编辑推荐标签的按下状态。
+- **强调紫色** (`{colors.accent-purple}` — `#7e238b`)：编辑推荐徽章，产品内的“Pinterest预测”提示。
+- **深紫色强调色** (`{colors.accent-purple-deep}` — `#6845ab`)：紫色锁屏和“性能+”图标配色的深色搭配。
 
 ## 字体排版
 
@@ -125,35 +119,33 @@ The system's signature gesture is **shape geometry**: 16px radius (`{rounded.md}
 | `button-md` | `Pin Sans` | `14px` | `700` | `1` | `0` |
 | `button-sm` | `Pin Sans` | `12px` | `700` | `1` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**Pin Sans** is Pinterest's proprietary geometric sans-serif used across every text role on every page. It carries weights 400 (regular), 500 (medium), 600 (semibold), and 700 (bold), and falls back through a long stack — `-apple-system` → `system-ui` → `Segoe UI` → `Roboto` → `Helvetica Neue` → `Arial` plus emoji fallbacks. The face's distinctive trait is its tight letter-spacing at display sizes (-1.2px on `{typography.display-xl}` and `{typography.heading-xl}`), which gives 70px headlines a confident, friendly density rather than the airy spread of more conventional display geometric sans faces.
+**Pin Sans** 是 Pinterest 自研的几何无衬线字体，应用于页面上所有文本角色。该字体包含字重 400（常规）、500（中等）、600（半粗）、700（粗体），并依次回退至长级栈 — `-apple-system` → `system-ui` → `Segoe UI` → `Roboto` → `Helvetica Neue` → `Arial`，并支持 emoji 回退。该字体的独特特征是其在显示尺寸下（-1.2px 在 `{typography.display-xl}` 和 `{typography.heading-xl}`）的紧密字间距，使 70px 标题呈现出自信且友好的密度，而非传统几何无衬线字体常见的松散排版。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 70px | 600 | 1.1 | -1.2px | Marketing hero headline ("Create the life you love on Pinterest") |
-| `{typography.display-lg}` | 44px | 700 | 1.15 | -0.8px | "Where your content can thrive" creator hero |
-| `{typography.heading-xl}` | 28px | 700 | 1.2 | -1.2px | Section heading ("Bring your favorite ideas to life", "Pinterest for your brand") |
-| `{typography.heading-lg}` | 22px | 600 | 1.25 | 0 | Sub-section heading, modal title ("Welcome to Pinterest") |
-| `{typography.heading-md}` | 18px | 600 | 1.3 | 0 | Card title, in-grid pin label |
-| `{typography.body-md}` | 16px | 400 | 1.4 | 0 | Body copy, modal body, default paragraph |
-| `{typography.body-strong}` | 16px | 600 | 1.4 | 0 | Inline emphasis, primary nav link, form label |
-| `{typography.body-sm}` | 14px | 400 | 1.4 | 0 | Footer copy, in-grid pin metadata, helper text |
-| `{typography.body-sm-strong}` | 14px | 700 | 1.4 | 0 | Search-result count label, table-header text |
-| `{typography.caption-md}` | 12px | 500 | 1.5 | 0 | Caption text, link metadata |
-| `{typography.caption-sm}` | 12px | 400 | 1.4 | 0 | Smallest utility text, copyright |
-| `{typography.link-md}` | 16px | 600 | 1.4 | 0 | Inline anchor link in body prose |
-| `{typography.button-md}` | 14px | 700 | 1 | 0 | Standard primary/secondary button label |
-| `{typography.button-sm}` | 12px | 700 | 1 | 0 | Compact pill chip, in-card button |
+| `{typography.display-xl}` | 70px | 600 | 1.1 | -1.2px | 市场营销首屏标题（“在 Pinterest 上创造你热爱的生活”） |
+| `{typography.display-lg}` | 44px | 700 | 1.15 | -0.8px | “内容可以茁壮成长”的创作者首屏标题 |
+| `{typography.heading-xl}` | 28px | 700 | 1.2 | -1.2px | 首屏主视觉标题（“将你最喜欢的创意变为现实”，“为你的品牌打造 Pinterest”）|
+| `{typography.heading-lg}` | 22px | 600 | 1.25 | 0 | 子标题，模态框标题（“欢迎来到 Pinterest”）|
+| `{typography.heading-md}` | 18px | 600 | 1.3 | 0 | 卡片标题，网格中的贴纸标签|
+| `{typography.body-md}` | 16px | 400 | 1.4 | 0 | 正文内容，模态框正文，默认段落|
+| `{typography.body-strong}` | 16px | 600 | 1.4 | 0 | 行内强调，主导航链接，表单标签|
+| `{typography.body-sm}` | 14px | 400 | 1.4 | 0 | 页脚内容，网格贴纸元数据，辅助文本|
+| `{typography.body-sm-strong}` | 14px | 700 | 1.4 | 0 | 搜索结果数量标签，表格表头文本|
+| `{typography.caption-md}` | 12px | 500 | 1.5 | 0 | 标注文本，链接元数据|
+| `{typography.caption-sm}` | 12px | 400 | 1.4 | 0 | 最小的辅助文本，版权信息|
+| `{typography.link-md}` | 16px | 600 | 1.4 | 0 | 正文段落中的行内锚链接|
+| `{typography.button-md}` | 14px | 700 | 1 | 0 | 标准主按钮/次按钮标签|
+| `{typography.button-sm}` | 12px | 700 | 1 | 0 | 紧凑型胶囊按钮，卡片内的按钮|
 
-### 原则
-The system has an unusually steep size jump between display and body — `{typography.display-xl}` (70px) drops directly to `{typography.body-md}` (16px) on the home hero with no intermediate tier between. The negative tracking on the largest tiers (-1.2px / -0.8px) creates a tighter, more confident headline than a default geometric sans would deliver, and the body copy sits at a generous 1.4 line-height to keep multi-line descriptions breathing.
+### 排版原则
+系统在显示文本与正文之间存在异常陡峭的尺寸跳跃——`{typography.display-xl}` (70px) 在首屏主视觉首页直接降至 `{typography.body-md}` (16px)，中间无任何过渡层级。最大层级（-1.2px / -0.8px）的负字距创造出比默认几何无衬线字体更紧凑、更有自信的标题，正文部分采用充裕的 1.4 行高，以确保多行描述内容有充足呼吸空间。
 
-### 替代字体
-Pin Sans is proprietary. The closest open-source substitute is **Inter** (weights 400 / 500 / 600 / 700) — its geometry, x-height, and metric balance match Pin Sans within ~3% at body sizes. **Manrope** is a strong secondary substitute for the display tier where slightly tighter letterspacing helps the 70px headline feel weighted. Apply -1.2px tracking on the substitute at display sizes regardless of which substitute is chosen.
+### 关于字体替代方案
+Pin Sans 为自有字体。最接近的开源替代方案是 **Inter**（字重 400 / 500 / 600 / 700）——其字形、x高度及度量平衡在正文尺寸下与 Pin Sans 差异控制在约 3% 内。**Manrope** 是显示层级的优质替代方案，稍紧的字距有助于让 70px 标题更具重量感。无论选择何种替代方案，在显示尺寸下均需应用 -1.2px 字距。
 
 ## 布局与间距
 
@@ -170,45 +162,39 @@ Pin Sans is proprietary. The closest open-source substitute is **Inter** (weight
 | `xxl` | `32px` |
 | `section` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 8px (加细 4/6/7px 用于紧凑的内含缺口的避孕药按钮和芯片。
-- **托肯斯(前题):** `{spacing.xxs}` (4px) · `{spacing.xs}` (6px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (64px).
-- **通用节奏 :** 设定中的每个页面 `{spacing.section}` (64px)作为主要内容块之间的垂直差距。 `{spacing.sm}` (8px)瓷砖之间的沟槽——系统最紧的网状沟槽,设计时的图像可以有效触碰横跨柱状.
-- **调制解调器 padding:** `{component.modal-card}` 使用情况 32px 内部粘贴( E)`{spacing.xxl}`)四面无边.
+- **基线单位：** 8px（支持更细的 4/6/7px 步长，用于胶囊按钮和标签等紧凑行内间距场景）。
+- **令牌（前置内容）：** `{spacing.xxs}` (4px) · `{spacing.xs}` (6px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (64px)。
+- **通用板块节奏：** 该系列中的每一页均使用 `{spacing.section}` (64px) 作为主要内容区块之间的垂直间距。固定网格在方块之间使用 `{spacing.sm}` (8px) 栏间距——系统中最紧凑的网格栏间距，设计使图像在列间有效相接。
+- **模态框内边距：** `{component.modal-card}` 在所有方向使用 32px 内边距 (`{spacing.xxl}`)。
 
 ### 网格与容器
-- **最大 width:** ~1280px content area at desktop with 24px gutters (~48px at ultrawide).
-- **平板砖 grid:** auto-fitting column-based layout — 5–6 columns at ultrawide, 4 columns at desktop, 3 at tablet, 2 at mobile-landscape, 1 at mobile. Each tile preserves its natural aspect ratio (square / 2:3 / 3:4 / 4:5 portrait — never landscape because pins are vertically-oriented). Gutters are `{spacing.sm}` (8px) 水平和垂直。
-- **家首屏特征行 :** 不对称 2-柱子在文本和图像左/右对页的位置进行分割(文本左+图像右,然后图像左+文本右等).
-- **Footer:** 4-column link grid at desktop, collapsing to 2-up at tablet, 1-up at mobile.
+- **最大宽度：** 桌面端内容区域约为 1280px，栏间距为 24px（超宽屏下约为 48px）。
+- **固定砖块网格布局：** 基于列的自适应布局——超宽屏下为 5–6 列，桌面端为 4 列，平板端为 3 列，横屏移动端为 2 列，竖屏移动端为 1 列。每个方块保持其自然宽高比（正方形 / 2:3 / 3:4 / 4:5 景观——永不采用横屏，因为标签是垂直方向的）。栏间距为 `{spacing.sm}` (8px) 水平和垂直。
+- **首页主视觉功能行：** 非对称的 2 列分割，文本与图像在页面上左右交替（文本左 + 图像右，然后图像左 + 文本右，以此类推）。
+- **页脚：** 桌面端为 4 列链接网格，平板端收缩为 2 列，移动端收缩为 1 列。
 
-### 留白规则
-Whitespace is generous on the marketing surfaces and tight on the discovery surfaces. The home page sits sections 64px apart with photo-illustrated feature cards using 32px internal padding, while the search results page collapses to an 8px-gutter masonry grid that tiles imagery edge-to-edge. The system reads as two tools sharing the same chrome: a magazine (hero / feature / CTA / footer) and a search engine (top nav / filter row / pin grid / load more).
+### 空白空间设计哲学
+空白在营销界面中较为宽松，在发现界面中则较为紧凑。首页各板块间距为 64px，采用图文结合的特色卡片，内部填充为 32px；搜索结果页则压缩为 8px-间距的砖墙网格，图片边缘对齐铺满整个页面。系统呈现出两种工具共享同一界面风格：杂志（首屏/特色内容/主操作按钮/页脚）和搜索引擎（顶部导航/筛选行/固定网格/加载更多）。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — Flat | No border, no shadow | Default for pin cards, feature cards, footer — the dominant treatment |
-| 1 — Hairline border | 1px solid `{colors.hairline}` | Inputs, footer column dividers, in-list rows |
-| 2 — Modal scrim + soft shadow | Modal sits on a dark scrim over the page content with a soft 16px ambient shadow | Login / signup modal, image preview modal |
-| 3 — Pin hover lift | (intentionally undocumented per system policy) | n/a |
+| 0 — 实心 | 无边框，无阴影 | 适用于固定卡片、特色卡片、页脚——为主要设计风格 |
+| 1 — 轻边框 | 1px 实线 `{colors.hairline}` | 输入框、页脚列分隔线、列表中的行项 |
+| 2 — 模态层遮罩 + 轻柔阴影 | 模态层位于页面内容之上，覆盖一层深色遮罩，并带有轻柔的 16px 环境阴影 | 登录/注册模态框、图片预览模态框 |
+| 3 — 固定卡片悬停抬升 | （根据系统政策，故意未记录） | 无 |
 
-Pinterest's system has effectively no shadow elevation in its content surfaces. Pin cards sit flat on the canvas; the only "elevation" appears on the modal layer where a 16px ambient shadow paired with a 50%-opacity scrim lifts the modal above the page content.
+Pinterest 的系统在内容界面中几乎不使用阴影层级。固定卡片平铺在画布上；唯一的“层级感”出现在模态层，其通过 16px 环境阴影与 50% 不透明度的遮罩，使模态层从页面内容中抬升出来。
 
 ### 装饰性深度
-深度完全来自图像本身,而不是来自CSS效应:
-- **Pin photography** carries cinematic depth through composition (food photography, fashion close-ups, interior shots) — the design lets each tile's image speak rather than adding chrome to it.
-- **Category tile thumbnails** in the home page's feature rows use Pinterest's own pin imagery as composition assets, often with a small `{component.pin-overlay-pill}` ("Cherry red", "Preppy look", "Earthy space inspo") overlaid in the corner of the image.
-- **Modal scrim** — a 50%-opacity dark overlay over the entire page content when the login modal opens, with a 16px ambient shadow underneath the modal card lifting it to the visual top.
+深度完全来自图像本身，而非 CSS 效果：
+- **拼图摄影** 通过构图实现电影感的深度（食物摄影、时尚特写、室内场景）——设计让每个卡片的图像自行表达，而非为其添加装饰元素。
+- **首页特征行中的分类卡片缩略图** 使用 Pinterest 自身的拼图图像作为构图元素，通常在图像角落叠加一个 `{component.pin-overlay-pill}`（“樱桃红”、“预ppy 风格”、“大地色空间灵感”）。
+- **模态遮罩** — 登录模态打开时，整个页面内容上覆盖一层 50% 透明度的深色遮罩，模态卡片下方带有 16px 的环境阴影，使卡片在视觉上浮起至顶部。
 
 ## 形状与圆角
 
@@ -222,25 +208,23 @@ Pinterest's system has effectively no shadow elevation in its content surfaces. 
 | `lg` | `32px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Footer, primary nav, page sections — all flat structural surfaces |
-| `{rounded.sm}` | 8px | Rare medium-radius surface (e.g., editorial tooltip) |
-| `{rounded.md}` | 16px | Buttons, inputs, pin cards, feature cards, category tiles — the dominant component radius |
-| `{rounded.lg}` | 32px | Large pin cards, modal cards — used sparingly for "big" content surfaces |
-| `{rounded.full}` | 9999px | Search bar, filter chips, pin overlay pills, icon-circular buttons, avatars |
+| `{rounded.none}` | 0px | 底部、主要导航、页面区块 — 所有平面结构表面 |
+| `{rounded.sm}` | 8px | 罕见的中等圆角表面（例如，编辑类提示框） |
+| `{rounded.md}` | 16px | 按钮、输入框、拼图卡片、特性卡片、分类卡片 — 主要组件的圆角 |
+| `{rounded.lg}` | 32px | 大型拼图卡片、模态卡片 — 极少使用，用于“大”内容表面 |
+| `{rounded.full}` | 9999px | 搜索栏、筛选标签、拼图叠加胶囊、图标圆形按钮、头像 |
 
-The radius vocabulary is essentially three values: 16px for most things, 32px for big cards and modals, and pill for circular elements. There are no sharp-cornered buttons or sharp-cornered pin cards.
+圆角的词汇本质上是三个值：16px 适用于大多数元素，32px 适用于大卡片和弹窗，pill 用于圆形元素。系统中没有尖角按钮或尖角的标签卡片。
 
-### 图片形状
-- **Pin imagery:** mixed aspect ratios — square (1:1), portrait (3:4, 2:3, 4:5), and rare landscape — preserved at their natural ratio inside `{rounded.md}` (16px) corners on small tiles and `{rounded.lg}` (32px) on large feature pins.
-- **Category tile thumbnails:** square (1:1) with `{rounded.md}` corners.
-- **幻象圆:** 32–48px 时 间 `{rounded.full}` 用于内端属性和配置芯片。
-- **特性卡图像 :** 常规 4:5 照片包含在主页分类卡上的肖像画 ~60% 中,并标出卡片和头条+CTA。
+### 摄影几何
+- **标签图片：** 混合纵横比——正方形（1:1）、竖向（3:4、2:3、4:5）以及罕见的横向——在小标签中保持其自然比例，位于 `{rounded.md}`（16px）角落，在大特色标签中位于 `{rounded.lg}`（32px）角落。
+- **分类标签缩略图：** 正方形（1:1），带有 `{rounded.md}` 圆角。
+- **头像圆圈：** 32–48px 在 `{rounded.full}` 处，用于标签内的归属标识和头像标签。
+- **特色卡片图片：** 通常在首页分类卡片中为 4:5 竖向，图片占据卡片约 ~60%，标题与 CTA 堆叠在下方。
 
 ## 组件与状态
 
@@ -274,202 +258,184 @@ The radius vocabulary is essentially three values: 16px for most things, 32px fo
 | `footer-section` | `背景色 {colors.canvas} · 文字色 {colors.mute} · 排版 {typography.body-sm} · 圆角 {rounded.none} · 内边距 32px 24px` |
 | `link-inline` | `文字色 {colors.ink-soft} · 排版 {typography.link-md}` |
 
-**中文初译与保留英文 · 待复核**
-
-> **No hover states documented** per system policy. Each spec covers Default and Active/Pressed only.
+> **根据系统政策，未记录悬停状态**。每个设计规范仅包含默认状态和激活/按下状态。
 
 ### 按钮
 
-**`button-primary`** ——普及性 Pinterest 反恐中心
-- Background `{colors.primary}` (Pinterest Red), text `{colors.on-primary}`, type `{typography.button-md}`, padding `6px 14px`, height ~40px, rounded `{rounded.md}` (16px).
-- 用来"签名","Join" Pinterest 免费),"开始"——系统内每个表面的每一个主动作.
-- 国家住在这里 `button-primary-pressed` - 后台空降为 `{colors.primary-pressed}` (`#cc001f`).
+**`button-primary`** — Pinterest 的通用行动号召
+- 背景 `{colors.primary}`（Pinterest 红色），文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `6px 14px`，高度 ~40px，圆角 `{rounded.md}`（16px）。
+- 用于“注册”、“免费加入 Pinterest”、“开始使用”——系统中每个界面的每一个主要操作。
+- 按下状态在 `button-primary-pressed` 中体现——背景变为 `{colors.primary-pressed}`（`#cc001f`）。
 
-**`button-secondary`** 灰色乳油替代品
-- Background `{colors.secondary-bg}` (`#e5e5e0`), text `{colors.on-secondary}`, type `{typography.button-md}`, padding `6px 14px`, height ~40px, rounded `{rounded.md}`.
-- "我已经有一个账户","Continue","Cancel"——二级动作与红色主机对齐.
-- 国家住在这里 `button-secondary-pressed` - 后台空降为 `{colors.secondary-pressed}`.
+**`button-secondary`** — 灰奶油色替代方案
+- 背景 `{colors.secondary-bg}` (`#e5e5e0`)，文字 `{colors.on-secondary}`，字体 `{typography.button-md}`，内边距 `6px 14px`，高度 ~40px，圆角 `{rounded.md}`。
+- "我已有账户"，"继续"，"取消" — 与红色主色配对的二级操作。
+- 按下状态存在于 `button-secondary-pressed` — 背景变为 `{colors.secondary-pressed}`。
 
-**`button-tertiary`** - 鬼灵链接
-- Background transparent, text `{colors.ink}`, type `{typography.button-md}`, rounded `{rounded.md}`.
-- 用于低亮度动作在对话框内部("读到文件","多学~"用小切夫龙).
+**`button-tertiary`** — 鬼魂链接
+- 背景透明，文字 `{colors.ink}`，字体 `{typography.button-md}`，圆角 `{rounded.md}`。
+- 用于对话框内的低强调操作（"阅读文档"，"了解更多 →" 带小箭头）。
 
-**`button-icon-circular`** — circular 图标按钮
-- Background `{colors.surface-card}`, icon `{colors.ink}`, rounded `{rounded.full}`, size 40px.
-- Carousel paddles, modal close button, and small floating action buttons in pin imagery.
+**`button-icon-circular`** — 圆形图标按钮
+- 背景 `{colors.surface-card}`，图标 `{colors.ink}`，圆角 `{rounded.full}`，尺寸 40px。
+- 轮播指示器、模态关闭按钮以及在固定场景中的小型浮行动作按钮。
 
-**`button-pill-on-image`** — small overlay pill on photography
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.button-md}`, rounded `{rounded.full}`, padding `8px 14px`.
-- 签名"樱桃红"/"Preppy look"/"地球空间 Inspo" 覆盖了将角点锁定的胶囊形 category-tile 针头图像。
+**`button-pill-on-image`** — 在摄影场景中的小叠加胶囊
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.button-md}`，圆角 `{rounded.full}`，内边距 `8px 14px`。
+- 标志性“樱桃红” / “预ppy风格” / “大地色系太空灵感”叠加胶囊，固定在分类卡片图片的角落。
 
 **`button-disabled`**
-- Background `{colors.surface-card}`, text `{colors.ash}` — flat soft-cream.
+- 背景 `{colors.surface-card}`，文字 `{colors.ash}` — 平面柔和米白。
 
-### 过滤标签芯片( T)
+### 过滤与标签芯片
 
 **`filter-chip`** + **`filter-chip-active`**
-- Default: background `{colors.surface-card}`, text `{colors.ink}`, type `{typography.button-md}`, rounded `{rounded.full}`, padding `8px 16px`.
-- 活动:背景 `{colors.ink}`文本中,请输入 `{colors.on-dark}` ——芯片翻转在选择上完全倒置.
-- 在整个搜索结果页面过滤条("Beauty coup","Lipstick","Editorial coup...")中使用.
+- 默认状态：背景 `{colors.surface-card}`，文字 `{colors.ink}`，字体 `{typography.button-md}`，圆角 `{rounded.full}`，内边距 `8px 16px`。
+- 激活状态：背景 `{colors.ink}`，文字 `{colors.on-dark}` — 选择时芯片完全翻转。
+- 广泛应用于搜索结果页的筛选条（“美妆化妆”、“口红”、“编辑部美妆”……）。
 
-### 输入框与表单
+### 输入与表单
 
 **`text-input`** + **`text-input-focused`**
-- Default: background `{colors.canvas}`, text `{colors.ink}`, 1px solid `{colors.ash}`, type `{typography.body-md}`, padding `11px 15px`, height ~44px, rounded `{rounded.md}`.
-- 重点: 2px `{colors.ink}` 内边框+ 4px `{colors.focus-outer}` 外框——签名双环聚焦信号.
-- 电子邮件、密码、出生日期、国家字段的登录/签名模式。
+- 默认：背景 `{colors.canvas}`，文字 `{colors.ink}`，1px 实线 `{colors.ash}`，字体 `{typography.body-md}`，内边距 `11px 15px`，高度 ~44px，圆角 `{rounded.md}`。
+- 聚焦状态：2px `{colors.ink}` 内边框 + 4px `{colors.focus-outer}` 外轮廓 —— 标志性的双环聚焦信号。
+- 广泛应用于登录/注册弹窗中的邮箱、密码、出生日期、国家字段。
 
 **`search-bar`** + **`search-bar-focused`**
-- Default: background `{colors.surface-card}`, text `{colors.ink}`, type `{typography.body-md}`, padding `11px 15px`, height ~48px, rounded `{rounded.full}`.
-- 焦点: 相同的尺寸,背景翻转到 `{colors.canvas}` 含a 1px `{colors.ash}` 边框。
-- 悬浮在主导航中心 左边缘有放大镜 以及"寻找想法 时尚..."的占位符
+- 默认：背景 `{colors.surface-card}`，文字 `{colors.ink}`，字体 `{typography.body-md}`，内边距 `11px 15px`，高度 ~48px，圆角 `{rounded.full}`。
+- 聚焦状态：尺寸相同，背景变为 `{colors.canvas}`，并带有 1px `{colors.ash}` 边框。
+- 固定在主导航栏中央，左侧带有放大镜图标，以及“搜索灵感、时尚……”的占位文本。
 
 ### 卡片与容器
 
-**`pin-card`** ——标准石柱瓦片
-- 集装箱:背景 `{colors.surface-card}`,四舍五入 `{rounded.md}` (16px), 贴 0.
-- Layout: full-bleed image at the card's natural aspect ratio with no internal padding. Optional `{component.pin-overlay-pill}` anchored to one corner of the image, optional 32px circular avatar with profile name in `{typography.body-sm-strong}` overlaid at the bottom-left.
+**`pin-card`** — 标准的拼图式标签卡片
+- 容器：背景 `{colors.surface-card}`，圆角 `{rounded.md}` (16px)，内边距 0。
+- 布局：以卡片自然宽高比全屏展示图片，无内部内边距。可选 `{component.pin-overlay-pill}` 固定在图片一角，可选 32px 圆形头像，头像下方叠加显示姓名，字体为 `{typography.body-sm-strong}`。
 
-**`pin-card-large`** ——主页特征标针.
-- 与《联合国宪章》和《联合国宪章》 `pin-card` 已四舍五入 `{rounded.lg}` (32px)——用于主页专题栏目主播的大型编辑标语.
+**`pin-card-large`** — 首页特色标签
+- 与 `pin-card` 相同，但圆角为 `{rounded.lg}` (32px) —— 用于固定首页特色行中的大型编辑标签。
 
-**`pin-overlay-pill`** ——固定在针形图象上的芯片
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.button-sm}`, rounded `{rounded.full}`, padding `6px 12px`.
-- 浮在针的左下角或左上角,上面有搜索时标注,如果针与搜索("切里红","前置外观","地球空间 Inspo")匹配,则会浮出水面.
+**`pin-overlay-pill`** — 固定在图标上的芯片视觉
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.button-sm}`，圆角 `{rounded.full}`，内边距 `6px 12px`。
+- 浮现在图标左下角或左上角，若图标匹配搜索项则显示搜索关键词标签（“樱桃红”、“复古风格”、“大地色太空灵感”）。
 
 **`category-tile`**
-- Background `{colors.surface-card}`, rounded `{rounded.md}`, padding 16px.
-- 3- 或 说 4- 将主页“将你最喜欢的想法带给生活”部分的小类缩略图上网格。每块砖头都包含一个类别图标或组成照片+一个短标签。 `{typography.body-strong}`.
+- 背景 `{colors.surface-card}`，圆角 `{rounded.md}`，内边距 16px。
+- 在首页“将你喜爱的想法变为现实”区域，采用 3 或 4 列的网格布局，包含小型分类缩略图。每个卡片包含一个分类图标或构图照片 + 一个 `{typography.body-strong}` 字体的短标签。
 
 **`feature-card`** + **`feature-card-soft`**
-- Standard: background `{colors.canvas}`, rounded `{rounded.md}`, padding 32px. Pairs a 4:5 portrait pin image (left or right) with a `{typography.heading-xl}` headline + body copy + `{component.button-primary}` red CTA.
-- 软:背景 `{colors.surface-card}` 用于交替排列的变体,其中奶油表面需要分解内容.
+- 标准版：背景 `{colors.canvas}`，圆角 `{rounded.md}`，内边距 32px。搭配一个 4:5 的人物图标（左或右）与一个 `{typography.heading-xl}` 标题 + 正文内容 + `{component.button-primary}` 红色 CTA。
+- 软性版：在交替行变体中，背景为 `{colors.surface-card}`，以奶油色背景打破内容的视觉密度。
 
-**`modal-card`** ——登录/签名覆盖
-- Background `{colors.canvas}`, rounded `{rounded.lg}` (32px), padding 32px.
-- 版式: 标题 英寸 `{typography.heading-lg}` (欢迎你) Pinterest),字幕输入 `{typography.body-md}`,叠叠 `{component.text-input}` 字段(电子邮件、密码、出生日期、国家),主 `{component.button-primary}` 继续,小"已经是成员了吗?登录"链接下.
-- Floats over a 50%-opacity scrim covering the entire page content with a 16px ambient shadow.
+**`modal-card`** — 登录/注册覆盖层
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`（32px），内边距 32px。
+- 布局：标题用 `{typography.heading-lg}`（“欢迎来到 Pinterest”），副标题用 `{typography.body-md}`，堆叠排列 `{component.text-input}` 字段（邮箱、密码、出生日期、国家），主按钮用 `{component.button-primary}` “继续”，下方小链接“已有账号？登录”。
+- 浮现在一个覆盖全页面内容的 50% 透明度遮罩层之上，带有 16px 的环境阴影。
 
-**`hero-cta-strip`** 深色的CTA条 `create.pinterest.com`
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, type `{typography.heading-xl}`, padding `48px 32px`, rounded `{rounded.none}`.
-- 坐在创作者营销页面的顶端 单曲 `{component.button-primary}` 红色CTA在右边。
+**`hero-cta-strip`** — 深色 CTA 条在 `create.pinterest.com`
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`，字体 `{typography.heading-xl}`，内边距 `48px 32px`，圆角 `{rounded.none}`。
+- 位于创作者营销页面顶部，右侧有一个单一的 `{component.button-primary}` 红色 CTA。
 
 ### 导航
 
 **`primary-nav`**
-- Background `{colors.canvas}`, text `{colors.ink}`, height ~64px, type `{typography.body-strong}`, rounded `{rounded.none}`, with a 1px `{colors.hairline}` bottom rule on inner pages (no rule on the home hero).
-- 版式( 桌面主机): Pinterest 红色字标记,位于左方+“爆炸”链接,居中 `{component.search-bar}`,右组("About / business / create / Log in")+ 总是红色 `{component.button-primary}` "签名"CTA.
-- Layout (search results): Pinterest red P-logo at left, centered search bar with the active query, right cluster ("Log in" + red Sign-up button).
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，高度 ~64px，字体 `{typography.body-strong}`，圆角 `{rounded.none}`，在内部页面带有 1px `{colors.hairline}` 底部分隔线（首页 hero 无分隔线）。
+- 布局（桌面首页）：左侧 Pinterest 红色字标 + “探索”链接，居中 `{component.search-bar}`，右侧集群（“关于 / 企业 / 创建 / 登录” + 始终为红色的 `{component.button-primary}` “注册” CTA）。
+- 布局（搜索结果页）：左侧 Pinterest 红色 P 标志，居中搜索栏并显示当前查询词，右侧集群（“登录” + 红色注册按钮）。
 
-**顶部导航( 移动)**
-- 汉堡菜单图标位于左,P-logo位于中,搜索-glyph + 签名 CTA位于右. 搜索栏崩溃为放大器图标,在被点击时扩展为全宽.
+**顶部导航（移动端）**
+- 左侧为汉堡菜单图标，中央为 P 标志，右侧为搜索图标 + 注册 CTA。搜索栏点击后缩进至放大镜图标，再次点击展开为全宽。
 
-### Footer
+### 页脚
 
 **`footer-section`**
-- Background `{colors.canvas}`, text `{colors.mute}` in `{typography.body-sm}`, padding `32px 24px`, rounded `{rounded.none}`, with a 1px `{colors.hairline}` top rule.
-- 版式 : 4-栏链接网格(Get the app - iOS / Android / 快速链接 / Explore / Shop / 用户 / 收藏 / 购物 ) ! Pinterest 有关——隐私/术语/帮助中心),列标题在 `{typography.body-sm-strong}` 和链接列表 `{typography.body-sm}` `{colors.mute}`.
-- 下行 : Pinterest 红色字标记+“ ” 2026 Pinterest" , 以 `{typography.caption-sm}` `{colors.mute}`.
+- 背景 `{colors.canvas}`，文字 `{colors.mute}` 用 `{typography.body-sm}`，内边距 `32px 24px`，圆角 `{rounded.none}`，带有 1px `{colors.hairline}` 顶部分隔线。
+- 布局：4 列链接网格（获取应用 — iOS / Android · 快捷链接 — 探索 / 购物 / 用户 / 收藏 / 购物 · Pinterest for · 关于 — 隐私 / 条款 / 帮助中心），列标题用 `{typography.body-sm-strong}`，链接列表用 `{typography.body-sm}` `{colors.mute}`。
+- 底行：Pinterest 红色字标 + "© 2026 Pinterest" 使用 `{typography.caption-sm}` `{colors.mute}`。
 
-### 内置
+### 行内
 
-**`link-inline`** ——体质-导引主机链接.
-- `{colors.ink-soft}` 文本中默认没有下划线。 Pinterest'"除了染色体上的品牌红色之外,只有"颜色"——一种近黑的暖色锡,用来区分连接与身体,没有色彩对比.
+**`link-inline`** — 正文段落中的锚点链接
+- `{colors.ink-soft}` 文字默认无下划线。Pinterest 在 Chrome 中除品牌红之外的唯一“颜色”——一种接近黑色的暖色调，用于内联区分链接与正文，而无需颜色对比。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到灵感图库时，保持“红色操作图片瀑布流”的视觉层次。用于逐列数据比较前，先复核信息密度与主操作的可见性。
 
+### 做
+- 仅将 `{colors.primary}`（Pinterest 红）用于主操作按钮、当前标签页指示器以及品牌字标，绝不用于装饰。
+- 所有交互元素和标准卡片使用 `{rounded.md}`（16px）；大型贴片卡片和弹窗保留 `{rounded.lg}`（32px）；圆形元素（搜索框、标签、头像）保留 `{rounded.full}`。
+- 每张贴片图片均置于 `{component.pin-card}` 内，且无内部内边距——照片本身即为卡片。
+- 内容区块按 `{spacing.section}`（64px）的节奏堆叠；将贴片网格间距收紧至 `{spacing.sm}`（8px）以实现图像有效接触。
+- 在分类标签贴片照片的角落使用 `{component.pin-overlay-pill}` 固定搜索关键词标签——这是系统的标志性装饰动作。
+- 通过字重（400 → 600 → 700）和尺寸构建层级，而非通过颜色调性。正文始终为 `{colors.body}`，无论所在部分。
+- 对 `{typography.display-xl}` 和 `{typography.heading-xl}` 应用 -1.2px 字间距。负字距是品牌语调的一部分。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` (Pinterest Red),用于初级CTA,活动-tab指标,以及仅用于品牌字签,从不装饰.
-- Use `{rounded.md}` (16px) on every interactive element and standard card; reserve `{rounded.lg}` (32px) for large pin cards and modals; reserve `{rounded.full}` for circular elements (search bar, chips, avatars).
-- 将每个针头图像插到 a 内 `{component.pin-card}` 里面没有内垫 照片就是卡片
-- Stack content sections at `{spacing.section}` (64px) rhythm; tighten pin grids to `{spacing.sm}` (8px) gutters so imagery effectively touches.
-- 使用 `{component.pin-overlay-pill}` 以锁定搜索时的标签 category-tile 针形照片——系统标志装饰手势.
-- Build hierarchy from font weight (400 → 600 → 700) and size, not from color tinting. Body stays `{colors.body}` regardless of section context.
-- 应用 -1.2px letter-spacing 打开 `{typography.display-xl}` 和 `{typography.heading-xl}`. 负面追踪是品牌声音的一部分.
-
-### 应避免的做法
-- Don't use sharp-cornered buttons or cards. There are no `{rounded.none}` interactive elements in the system.
-- 系统里唯一的影子就是... 16px 环境 `{component.modal-card}`.
-- Don't pad `{component.pin-card}` internally. The image is full-bleed; metadata sits over the image as an overlay pill, not below it.
-- Don't replace `{colors.primary}` with another red. The brand red is precise — `#e60023`.
-- Don't use `{colors.ink-soft}` (the body-prose link tint) outside of inline body anchor links. It is not a chrome color.
-- Don't introduce a third radius value between 16px and 32px. The system jumps directly from md to lg with nothing in between.
+### 不做
+- 不使用尖角的按钮或卡片。系统中没有 `{rounded.none}` 交互元素。
+- 不在卡片上添加阴影。系统中唯一的阴影是 16px 环境光下的 `{component.modal-card}`。
+- 不在 `{component.pin-card}` 内部添加内边距。图片为全屏填充；元数据以叠加式胶囊形元素呈现于图片之上，而非置于其下方。
+- 不用其他红色替代 `{colors.primary}`。品牌红色是精确的 —— `#e60023`。
+- 不在行内正文锚链接之外使用 `{colors.ink-soft}`（正文段落链接色调）。它不是 Chrome 颜色。
+- 不引入 16px 与 32px 之间的第三个圆角值。系统直接从 md 跳转到 lg，中间无任何过渡值。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| ultrawide | 1920px+ | Pin grid expands to 5–6 columns; content max-width holds at ~1280px |
-| desktop-large | 1440px | Default — 4-column pin grid, full primary nav |
-| desktop | 1280px | Same layout with narrower outer gutters |
-| desktop-small | 1024px | Pin grid collapses to 3 columns; sub-nav remains horizontal |
-| tablet | 768px | Pin grid collapses to 2 columns; primary nav becomes hamburger drawer; search bar becomes icon-only |
-| mobile | 480px | Single-column pin grid; hero `{typography.display-xl}` scales 70px → ~44px |
-| mobile-narrow | 320px | Hero further scales to ~36px; section padding tightens to 32px |
+| ultrawide | 1920px+ |  pin 网格扩展至 5–6 列；内容最大宽度保持在 ~1280px |
+| desktop-large | 1440px | 默认 — 4-列 pin 网格，完整主导航 |
+| desktop | 1280px | 与桌面大屏相同布局，但外边距更窄 |
+| desktop-small | 1024px | pin 网格收缩至 3 列；次导航保持横向 |
+| tablet | 768px | pin 网格收缩至 2 列；主导航变为汉堡菜单抽屉；搜索栏变为仅图标形式 |
+| mobile | 480px | 单列 pin 网格；首屏 `{typography.display-xl}` 缩放 70px → ~44px |
+| 移动端窄屏 | 320px | 首屏主视觉进一步扩展至 ~36px；板块内边距收紧至 32px |
 
-### 触控区域
-All interactive elements meet WCAG AA (≥ 44×44px). `{component.button-primary}` and `{component.button-secondary}` sit at ~40px height with 14px horizontal padding (effective ~40×80px tappable). `{component.search-bar}` sits at 48px. `{component.text-input}` sits at 44px. `{component.filter-chip}` is ~36–40px height with 16px padding — extends to 44px tappable via inline padding. `{component.button-icon-circular}` is exactly 40×40 with extended hit-target padding to 48×48 inside the parent.
+### 触摸目标
+所有交互元素符合 WCAG AA 标准（≥ 44×44px）。`{component.button-primary}` 和 `{component.button-secondary}` 高度约为 ~40px，水平内边距为 14px（实际可点击区域约为 ~40×80px）。`{component.search-bar}` 位于 48px。`{component.text-input}` 位于 44px。`{component.filter-chip}` 高度约为 ~36–40px，内边距为 16px —— 通过内联边距扩展至 44px 可点击区域。`{component.button-icon-circular}` 正好为 40×40，在父容器内扩展可点击区域至 48×48。
 
-### 窄屏布局调整
-- **Primary nav:** desktop horizontal cluster → tablet hamburger drawer at 768px. The red Sign-up CTA stays visible at every breakpoint.
-- **Search bar:** desktop centered (~480px wide) → tablet compressed (~320px) → mobile collapses to a magnifier icon that expands to a full-width overlay on tap.
-- **平板砖 grid:** 5/6-up → 4-up → 3-up → 2-up → 1-up at 1920, 1024, 768, and 480px. Gutters drop from 8px to 6px on mobile.
-- **Home feature row:** desktop alternating left/right 2-column → tablet vertical stack with text above image → mobile single-column with full-bleed image.
-- **模式 :** 桌面居中 ~480px- 宽卡 ~ 移动全宽纸,四舍五入 `{rounded.lg}` 上下游CTA 上下游游荡
-- **科 科 padding:** `{spacing.section}` (64px(台式计算机) – 48px 平板电脑 32px 移动。
-- **Hero headline:** `{typography.display-xl}` (70px) at desktop, scaling 56px / 44px / 36px down the breakpoint stack.
-- **Footer:** 4-up link columns → 2-up at tablet → full accordion at mobile (each header becomes a tap-to-expand row).
+### 压缩策略
+- **主导航栏：** 桌面端水平集群 → 平板端转为汉堡菜单抽屉，位于 768px。红色“注册”CTA 在所有断点均保持可见。
+- **搜索栏：** 桌面端居中（~480px 宽）→ 平板端压缩（~320px）→ 移动端收缩为放大镜图标，点击后展开为全宽覆盖层。
+- **标签页网格布局：** 5/6 列 → 4 列 → 3 列 → 2 列 → 1 列，分别在 1920、1024、768 和 480px 处调整。移动端栏间距从 8px 缩减至 6px。
+- **首页功能行：** 桌面端左右交替 2 列 → 平板端图文垂直堆叠，文字位于图片上方 → 移动端单列布局，图片全屏覆盖。
+- **弹窗：** 桌面端居中，宽度约为 ~480px 的卡片 → 移动端全宽面板，顶部仅圆角 `{rounded.lg}`，底部固定 CTA。
+- **板块内边距：** 桌面端 `{spacing.section}`（64px）→ 平板端 48px → 移动端 32px。
+- **首屏标题：** `{typography.display-xl}` (70px) 在桌面端，按断点层级缩放 56px / 44px / 36px。
+- **页脚：** 4及以上链接列 → 2及以上在平板端 → 移动端全展开accordion（每个标题变为点击展开行）。
 
-### 图片适配
-- 平图在每一个断点上都保留自然的纵宽比;柱数变化,而不是侧面.
-- 维护类片缩略图 1:1 跨越各种大小。
-- 首屏特色图像使用移动上的艺术引导作物(4:5 肖像 ~ 平方),所以当布局崩溃到单柱时,主题会保持中心.
-- All non-critical imagery is lazy-loaded as the user scrolls into the next grid row.
+### 图片行为
+- 固定图片保持自然宽高比在所有断点下；列数变化，宽高比不变。
+- 分类卡片缩略图在所有尺寸下保持 1:1。
+- 首屏功能图片在移动端采用艺术化裁剪（4:5 横向 → 正方形），以便布局坍缩为单列时主体居中。
+- 所有非关键图片在用户滚动进入下一行网格时延迟加载。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次聚焦一个组件。 调用其 YAML 条目并验证每个属性解析 。
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.md}`)——不要用句子解释.
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后 - `broken-ref`, `contrast-ratio`,以及 `orphaned-tokens` 自动发出警告。
-4. 添加新的变体作为单独的组件条目( Q)`-pressed`, `-disabled`, `-focused`()——不要把他们埋在传言里.
-5. 默认正文为 `{typography.body-md}`; 联系范围 `{typography.body-strong}` 用于强调; 储备金 `{typography.display-xl}` 严格地说,首屏首屏头条。
-6. 保留 `{colors.primary}` 稀缺——最多一个 Pinterest- 红色每叠(计算导航、首屏和 feature-card 共同的CTAs(CTAs together)). 星洲网.
-7. When introducing a new component, ask whether it can be expressed with the existing pin-card + 16px-radius + cream-surface vocabulary before adding new tokens. The system's strength is that it almost never needs new ones.
+1. 一次只聚焦一个组件。提取其 YAML 配置并验证每个属性均能正确解析。
+2. 直接引用组件名称和令牌（`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.md}`）—— 不作同义改写。
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md` — `broken-ref`、`contrast-ratio` 和 `orphaned-tokens` 警告自动标记问题。
+4. 新增变体作为独立组件条目（`-pressed`, `-disabled`, `-focused`）—— 不将其嵌入正文内容中。
+5. 正文默认使用 `{typography.body-md}`；强调时使用 `{typography.body-strong}`；`{typography.display-xl}` 严格保留用于首页首屏标题。
+6. 保持 `{colors.primary}` 的稀缺性——每个折叠区域最多一个 Pinterest 红色 CTA（包含导航、首屏和功能卡片 CTA 一起计数）。
+7. 在引入新组件时，需先确认是否能使用现有的 pin-card + 16px-radius + cream-surface 语义组合来表达，再考虑添加新 token。系统的强大之处在于几乎无需新增词汇。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- **Mobile screenshots not captured** — responsive behavior synthesizes Pinterest's known mobile pattern (hamburger drawer, single-column grid, hero downscale) from desktop evidence and the documented breakpoint stack.
-- **Hover states not documented** by system policy.
-- **平底特写( 单边针覆盖)** 不属于捕获的集中——产品中 Pin 细节视图(带有注释,相关标点,保存板拾)可能引入此处没有记载的组件.
-- **认证的界面框架** (登录的家用饲料,板页,剖面页)没有在被捕获的页面中——被捕获的表面是登录的外销和搜索体验.
-- **Pinterest 移动应用程序屏幕** 并非在此处所记载的系统中——这是只有网络的界面框架.
-- **Form validation states** (success / error inline messages) not documented; only the focused-state field is captured.
+- **移动端截图未捕获** — 响应式行为基于桌面证据和已知的断点堆栈，合成 Pinterest 的移动端已知模式（汉堡菜单、单列网格、首屏缩放）。
+- **悬停状态未按系统政策记录**。
+- **Pin 详情特写（单个 Pin 叠加）** 未包含在捕获集合中 — 产品内的 Pin 详情视图（含评论、相关 Pin、保存画板选择器）可能引入此处未记录的组件。
+- **已认证界面**（登录后主页、画板页面、个人主页）未包含在捕获页面中 — 捕获的界面仅包含未登录状态下的营销与搜索体验。
+- **Pinterest 移动端应用界面** 未在本系统中记录 — 这是仅限网页端的界面。
+- **表单验证状态**（成功/错误提示信息）未被记录；仅捕获了聚焦状态的字段。
 
 ## 设计词元原值
 

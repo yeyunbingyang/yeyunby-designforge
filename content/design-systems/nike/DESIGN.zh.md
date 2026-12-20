@@ -1,29 +1,25 @@
 # Nike · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　让通栏运动照片承接重黑标题。选择尺码时保持白底、清晰边框和大点击区域。
 
+Nike 的商业系统基于一个单一、近乎暴力简单的理念：摄影说话，金属质感不发声。每一页都像体育专题杂志——巨大的全大写 Futura 字体标题 (`{typography.display-campaign}`) 被直接烧入全屏广告图像中，其余所有元素（导航栏、筛选器、按钮、卡片、页脚）均简化为中性字体与胶囊形几何结构，置于 `{colors.canvas}` 和 `{colors.soft-cloud}` 上。没有装饰性渐变，没有柔和阴影的怀旧感，也没有用于“氛围”的强调色——系统将所有色彩能量都保留给产品摄影，以及那些真正需要传递信号的少数时刻（促销价 `{colors.sale}`、成功状态 `{colors.success}`、色样点）。
 
+所得布局呈现出实体感——广告主视觉、产品网格、运动板块、页脚——如同印刷目录般层层堆叠，而非像典型的 SaaS 登录页那样动态呈现。密度很高但从未拥挤，因为系统依赖三种坚定不移的设计手段：在 `{colors.soft-cloud}` 上采用正方形或近正方形 1:1 的产品图像，每个可操作区域都以胶囊形黑色 CTA (`{rounded.full}`) 固定锚点，以及严格的 8px 基础间距系统，确保卡片与筛选器在 PLP、PDP 和专题页面中始终保持数学对齐。
 
-**中文初译与保留英文 · 待复核**
+在`/men`的越野跑商品页、Zegama 详情页`/membership`、乔丹高尔夫页面中，相同的铬色以完全一致的比例呈现——仅摄影与文案发生变化。这是系统的核心特征：影像中拥有最大程度的编辑表达，其余所有部分则保持最大程度的机械克制。
 
-Nike's commerce system is built on a single, almost violently simple idea: photography speaks, the chrome doesn't. Every page reads as an athletic editorial — towering uppercase Futura display lockups (`{typography.display-campaign}`) burned into full-bleed campaign imagery, with everything else (nav, filters, buttons, cards, footer) reduced to neutral typography and pill geometry on `{colors.canvas}` and `{colors.soft-cloud}`. There is no decorative gradient, no soft shadow nostalgia, no accent color used for "tone" — the system saves all chromatic energy for product photography and the small handful of moments that actually need to signal (sale price `{colors.sale}`, success `{colors.success}`, swatch dots).
-
-The result is a layout that feels physical — campaign hero, product grid, sport tile, footer — stacked like a printed catalog rather than animated like a typical SaaS landing page. Density is high but never crowded, because the system relies on three relentless devices: square or near-square 1:1 product imagery on `{colors.soft-cloud}`, pill-shaped black CTAs (`{rounded.full}`) anchoring every actionable surface, and a tight 8px-base spacing scale that keeps cards and filters mathematically aligned across PLP, PDP, and editorial pages.
-
-横跨 `/men`追踪的列表 泽伽玛PDP `/membership`, 和乔丹高尔夫, 同样的界面框架在比例上出现,只有摄影和复制的改变。这就是系统的标志: 图像中的最大编辑表达, 其它任何地方的最大机械约束。
-
-**关键特征 :**
-- Editorial campaign hero with `{typography.display-campaign}` (Nike Futura ND, 96px, line-height 0.9, uppercase) burned directly into full-bleed photography
-- 纯黑/白/单灰色UI调色板 : `{colors.ink}`, `{colors.canvas}`,以及 `{colors.soft-cloud}` 携带 ~95% 界面框架表面面积
-- Pill geometry everywhere: every CTA, search field, filter chip, and badge uses `{rounded.lg}` (30px) or `{rounded.md}` (24px) — there are no sharp-cornered buttons in the system
-- 产品卡片半径为零,阴影为零,直接坐上 `{colors.soft-cloud}` 监视背景——照片是卡片
-- Two-tone CTA hierarchy: `{component.button-primary}` (black on anything light) versus `{component.button-secondary}` (`{colors.soft-cloud}` on anything bright) — never both at once on the same surface
-- 8px spacing system with section rhythm at `{spacing.section}` (48px) creating consistent vertical breathing across PLP, PDP, and editorial pages
-- 销售信号是零售界面框架中唯一出现非中性颜色的地方: `{colors.sale}` 价格+通过原价,无徽章背景
+**关键特性：**
+- 新闻专题活动首屏主视觉，`{typography.display-campaign}`（Nike Futura ND，96px，行高 0.9，大写）直接烧入全屏摄影画面
+- 纯黑/白/单灰色 UI 色板：`{colors.ink}`、`{colors.canvas}` 和 `{colors.soft-cloud}` 占 chrome 表面面积的约 95%
+- 全场景采用胶囊形几何结构：所有 CTA、搜索框、筛选标签和徽章均使用`{rounded.lg}`（30px）或`{rounded.md}`（24px）——系统中不存在任何尖角按钮
+- 产品卡片无圆角、无阴影，直接置于`{colors.soft-cloud}`色块背景上——照片本身即为卡片
+- 双色调 CTA 层级：`{component.button-primary}`（黑色置于任何浅色背景）对比`{component.button-secondary}`（`{colors.soft-cloud}`置于任何亮色背景）——同一界面中绝不同时出现两种状态
+- 8px间距系统，以`{spacing.section}`（48px）为节律单元，在 PLP、PDP 以及编辑页中实现垂直空间的统一呼吸感
+- 销售信号是零售 chrome 中唯一出现非中性色的地方：`{colors.sale}` 价格 + 原价划掉，无徽章背景
 
 ## 配色
 
@@ -55,42 +51,40 @@ The result is a layout that feels physical — campaign hero, product grid, spor
 | `accent-teal` | `#0a7281` | `强调` |
 | `accent-pink-deep` | `#4c012d` | `强调` |
 
-**中文初译与保留英文 · 待复核**
+> **来源页面：** `/men`（主），`/w/mens-acg-trail-running-shoes-…`，`/t/acg-zegama-…`，`/membership`，`/w/jordan-golf-…`。铬色调在所有五个页面中完全一致——仅摄影部分有差异。
 
-> **Source pages:** `/men` (primary), `/w/mens-acg-trail-running-shoes-…`, `/t/acg-zegama-…`, `/membership`, `/w/jordan-golf-…`. The chrome palette is identical across all five — only photography varies.
+### 品牌与强调色
+- **耐克黑**（`{colors.ink}` — `#111111`）：品牌的唯一“颜色”。它是主操作按钮、色样圆点、活动过滤器芯片、活动叠加层、标题颜色以及正文文字。当耐克想要表达任何立场时，都会选择黑色。
+- **纯白**（`{colors.on-primary}`，`{colors.canvas}` — `#ffffff`）：与黑色同等重要。承载所有页面背景、页面内的主操作按钮，以及在 `{colors.ink}` 表面的反色文字。
 
-### 品牌色与强调色
-- **Nike Black** (`{colors.ink}` — `#111111`): The brand's only "color." It is the primary CTA, the swatch dot, the active filter chip, the campaign overlay, the headline color, and the body text. When Nike wants to assert anything, it goes black.
-- **纯白** (`{colors.on-primary}`, `{colors.canvas}` — `#ffffff`: 黑方为平等的合伙人。 载录每页背景、 图像 CTA 和反向文本 `{colors.ink}` 表面, 显示
+### 界面底色
+- **软云**（`{colors.soft-cloud}` — `#f5f5f5`）：整个系统中使用频率最高的非白色表面。产品卡片图像背景、搜索胶囊、次级操作按钮、工具栏、运动类别的色样方块。它是每张产品照片场景中的“颜色”。
+- **细线**（`{colors.hairline}` — `#cacacb`）：1px 用于过滤行之间、页脚列之间以及产品详情页披露行之间的分隔线。
+- **细线软**（`{colors.hairline-soft}` — `#e5e5e5`）：在固定栏和标签条内嵌的 1px 阴影，是系统中唯一使用的“阴影”。
 
-### 界面表面
-- **软云** (`{colors.soft-cloud}` — `#f5f5f5`:整个系统中最常用的非白色表面. 产品卡图像背景,搜索胶囊形,二级CTA,公用事业栏,运动类的表牌,是每张产品照片舞台的"颜色".
-- **细边线** (`{colors.hairline}` — `#cacacb`): 1px 过滤行、页脚列和 PDP 披露行之间的分隔。
-- **柔软的细边线** (`{colors.hairline-soft}` — `#e5e5e5`: 内置 1px 阴影在下面 sticky 条和标签条,是系统唯一使用的"阴影".
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#111111`: 光表面的主要文字——头条,产品名称,价格,导航.
-- **木炭矿** (`{colors.charcoal}` — `#39393b`:墨水太重的地方,身体略微柔软.
-- **灰尘** (`{colors.ash}` — `#4b4b4d`: 暗面残缺二级边框和极低强调的效用文本.
-- **静音** (`{colors.mute}` — `#707072`:产品分类字幕("男人的拖车跑鞋"),页脚链接文本,二级元数据.
-- **石头** (`{colors.stone}` — `#9e9ea0`: 反向二次文本在暗面和最小强调的效用文本上.
+### 文字
+- **墨色** (`{colors.ink}` — `#111111`): 在浅色背景上的主要文字 — 标题、产品名称、价格、导航。
+- **炭黑** (`{colors.charcoal}` — `#39393b`): 在墨色过重时稍作柔和的正文文字。
+- **灰** (`{colors.ash}` — `#4b4b4d`): 在深色背景上禁用的次要边框及极低优先级的辅助文本。
+- **中性** (`{colors.mute}` — `#707072`): 产品类别副标题（“男款越野跑鞋”）、页脚链接文字、次要元数据。
+- **石色** (`{colors.stone}` — `#9e9ea0`): 在深色背景上的反色次要文字及最低优先级的辅助文本。
 
 ### 语义色
-- **销售** (`{colors.sale}` — `#d30005`:折扣价格颜色和"%关闭"副本——整个零售界面框架中唯一的红色.
-- **深销** (`{colors.sale-deep}` — `#780700`:销售价格徘徊/压抑和暗模式销售主播.
-- **成功** (`{colors.success}` — `#007d48`:确认信息,库存指标,资格勾选.
-- **成功亮点** (`{colors.success-bright}` — `#1eaa52`:在暗面上反向成功.
-- **信息** (`{colors.info}` — `#1151ff`: 成员经验点名中的信息链接/标语.
-- **信息深处** (`{colors.info-deep}` — `#0034e3`:按州为信息强调色.
+- **促销** (`{colors.sale}` — `#d30005`): 促销价格颜色及“% off”文案 — 整个零售界面中唯一的红色。
+- **促销深色** (`{colors.sale-deep}` — `#780700`): 促销价格悬停/点击状态及深色模式下的促销锚点。
+- **成功** (`{colors.success}` — `#007d48`): 确认消息、有货标识、资格勾选。
+- **成功亮色** (`{colors.success-bright}` — `#1eaa52`): 在深色背景上的反色成功状态。
+- **信息** (`{colors.info}` — `#1151ff`): 成员体验提示中信息类链接/徽章的强调色。
+- **信息深色** (`{colors.info-deep}` — `#0034e3`): 信息强调色的按下状态。
 
-### 类 丙烯(运动/收集芯片)
-These appear sparingly — almost exclusively as small chip backgrounds, swatch dots, or category illustrations in editorial tiles. They are never used as text or primary CTA color.
-- **粉红色** (`{colors.accent-pink}` — `#ed1aa0`: SKIMS / 女性收藏时刻.
-- **粉红色软** (`{colors.accent-pink-soft}` — `#ffb0dd`: 成员经验牌上软的锡化.
-- **紫色圆软** (`{colors.accent-purple-soft}` — `#beaffd`:编辑swatch点,软类芯片.
-- **紫色圆光** (`{colors.accent-purple-pale}` — `#d6d1ff`:最轻的软瓦填充.
-- **调和Teal** (`{colors.accent-teal}` — `#0a7281`: 轨迹/户外/ACG 锁内编辑强调色.
-- **粉红色深处** (`{colors.accent-pink-deep}` — `#4c012d`:最深的编辑上覆锡,用作遗产/约旦瓷砖上的洗涤.
+### 类别强调色（运动 / 收藏标签）
+这些颜色仅偶尔出现——几乎 出现在小芯片背景、色块点或编辑类模块的分类插图中。它们从不用于文字或主操作按钮的颜色。
+- **强调粉** (`{colors.accent-pink}` — `#ed1aa0`): SKIMS / 女装系列的场景时刻。
+- **柔和强调粉** (`{colors.accent-pink-soft}` — `#ffb0dd`): 会员体验模块中的柔色填充。
+- **柔和紫** (`{colors.accent-purple-soft}` — `#beaffd`): 编辑类色块点，柔和的分类芯片。
+- **浅紫** (`{colors.accent-purple-pale}` — `#d6d1ff`): 最浅的柔色模块填充。
+- **青色强调** (`{colors.accent-teal}` — `#0a7281`): 户外 / ACG 编辑类内容中的标题配色。
+- **深粉强调** (`{colors.accent-pink-deep}` — `#4c012d`): 最深的编辑类叠加色，用于 heritage / Jordan 模块的晕染效果。
 
 ## 字体排版
 
@@ -112,41 +106,39 @@ These appear sparingly — almost exclusively as small chip backgrounds, swatch 
 | `caption-sm` | `Helvetica Now Text Medium` | `12px` | `500` | `1.5` | `0` |
 | `utility-xs` | `Helvetica Neue` | `9px` | `500` | `1.75` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **Nike Futura ND** (仅限播放)——为高耸的大写头条所制作的专有几何色标,被烧成了竞选首屏摄影。 Helvetica Now Text Medium → Helvetica → Arial.
-- **Helvetica Now Display Medium** (标题) 16–32px)——现代 Helvetica 切换显示大小; 包含每个区域的标题, PDP 产品名称, 以及对话框头条 。
-- **Helvetica Now Text Medium** (UI) (英语). 12–16px)——按钮,标题,监视标签,徽章文本. 系统UI工作马.
-- **Helvetica Now Text** (体和链接)——长形体和下划线内链.
-- **Neue Frutiger 阿拉伯语** 阿拉伯语语言的RTL配对, `{typography.heading-lg}` 和标题大小。
-- **Helvetica Neue 9px** ——仅限合法印刷的实用行(`{typography.utility-xs}`).
+- **Nike Futura ND**（仅限宣传活动）——专有几何无衬线字体，用于将大型大写标题直接烧入宣传主视觉摄影中。降级为 Helvetica Now Text Medium → Helvetica → Arial。
+- **Helvetica Now Display Medium**（标题 16–32px）——针对显示尺寸优化的现代 Helvetica 字体切片，承载所有章节标题、产品详情页产品名称及对话标题。
+- **Helvetica Now Text Medium**（UI 12–16px）——按钮、副标题、色块标签、徽章文字。系统的 UI 核心组件。
+- **Helvetica Now Text**（正文和链接）—— 长段落正文及带下划线的内联链接。
+- **Neue Frutiger Arabic** — 阿拉伯语地区在 `{typography.heading-lg}` 和标题字号下的 RTL 配对。
+- **Helvetica Neue 9px** — 法律免责声明行仅使用 (`{typography.utility-xs}`)。
 
-When substituting on systems without proprietary Nike fonts: pair **Inter** (Display 700 for body chrome, Display 500 for buttons) with **Bebas Neue** or **Anton** at 96px/0.9 line-height for the campaign headline tier. Tighten letter-spacing slightly (-0.5%) on the substitute to approximate Futura ND's optical weight.
+当系统中无专有 Nike 字体时：搭配 **Inter**（正文 chrome 使用 Display 700，按钮使用 Display 500）与 **Bebas Neue** 或 **Anton** 在 96px/0.9 行高处用于活动主标题层级。在替代字体上略微收紧字间距 (-0.5%)，以模拟 Futura ND 的视觉字重。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-campaign}` | 96px | 500 | 0.9 | 0 | Editorial campaign headline burned into hero photography (uppercase) |
-| `{typography.heading-xl}` | 32px | 500 | 1.2 | 0 | Section headers — "FEATURED FOOTWEAR", "LATEST IN CLOTHING", PDP product title block |
-| `{typography.heading-lg}` | 24px | 500 | 1.2 | 0 | Subsection / member-benefit card title, large CTA label, PDP price |
-| `{typography.heading-md}` | 16px | 500 | 1.75 | 0 | Card title, FAQ row label, filter group header |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Body copy, search-pill placeholder, product description |
-| `{typography.body-strong}` | 16px | 500 | 1.5 | 0 | Product card name, filter row label, primary nav link |
-| `{typography.button-lg}` | 24px | 500 | 1.2 | 0 | Pressed-letter campaign CTA inside hero blocks |
-| `{typography.button-md}` | 16px | 500 | 1.5 | 0 | Standard pill CTAs across the system |
-| `{typography.button-sm}` | 14px | 500 | 1.5 | 0 | Compact pill CTA, badge label, geo-selector button |
-| `{typography.link-md}` | 16px | 500 | 1.75 | 0 | Underlined inline link, "View Product Details" |
-| `{typography.caption-md}` | 14px | 500 | 1.5 | 0 | Product subtitle ("Men's Trail Running Shoes"), filter count, footer link |
-| `{typography.caption-sm}` | 12px | 500 | 1.5 | 0 | Filter chip label, badge text, color count |
-| `{typography.utility-xs}` | 9px | 500 | 1.75 | 0 | Legal copyright / fine-print row at the very bottom |
+| `{typography.display-campaign}` | 96px | 500 | 0.9 | 0 | 主视觉摄影中嵌入的编辑活动主标题（大写） |
+| `{typography.heading-xl}` | 32px | 500 | 1.2 | 0 | 标题行 — “FEATURED FOOTWEAR”，“LATEST IN CLOTHING”，产品详情页产品标题块 |
+| `{typography.heading-lg}` | 24px | 500 | 1.2 | 0 | 子栏目/会员权益卡片标题，大型 CTA 标签，产品详情页价格 |
+| `{typography.heading-md}` | 16px | 500 | 1.75 | 0 | 卡片标题，FAQ 行标签，筛选组标题 |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 正文内容，搜索胶囊占位符，产品描述 |
+| `{typography.body-strong}` | 16px | 500 | 1.5 | 0 | 产品卡片名称，筛选行标签，主导航链接 |
+| `{typography.button-lg}` | 24px | 500 | 1.2 | 0 | 首屏主视觉区块内的按压字母活动 CTA |
+| `{typography.button-md}` | 16px | 500 | 1.5 | 0 | 系统中标准的胶囊形 CTA |
+| `{typography.button-sm}` | 14px | 500 | 1.5 | 0 | 紧凑型胶囊 CTA，徽章标签，地理选择器按钮 |
+| `{typography.link-md}` | 16px | 500 | 1.75 | 0 | 下划线内联链接，“查看产品详情” |
+| `{typography.caption-md}` | 14px | 500 | 1.5 | 0 | 产品副标题（“男款越野跑鞋”），筛选数量，页脚链接 |
+| `{typography.caption-sm}` | 12px | 500 | 1.5 | 0 | 筛选标签文字，徽章文本，颜色数量 |
+| `{typography.utility-xs}` | 9px | 500 | 1.75 | 0 | 最底部的法律版权/细小印刷行 |
 
-### 原则
-The system runs on extreme typographic contrast: a single 96px uppercase display tier reserved for editorial campaign moments, and a quiet 12–16px Helvetica Now Text/Medium tier carrying everything else. There is almost no middle ground — the jump from `{typography.heading-xl}` (32px) directly to `{typography.body-strong}` (16px) is intentional and creates the "billboard above, catalog below" effect across every page. Letter-spacing is left at 0 (Futura ND and Helvetica Now are both cut for tight optical fit at scale).
+### 排版原则
+系统采用极端的字型对比：专为编辑活动时刻保留一个 96px 大写显示层级，其余内容则由安静的 12–16px Helvetica Now Text/Medium 层级承载。几乎没有中间过渡——从 `{typography.heading-xl}` (32px) 直接跳转到 `{typography.body-strong}` (16px) 是有意为之，从而在每一页都形成“上方是广告牌，下方是目录”的视觉效果。字间距保持在 0（Futura ND 和 Helvetica Now 在大尺寸下均经过紧致光学匹配处理）。
 
-### 替代字体
-The closest open-source path to Nike's display tier is **Bebas Neue** (free, geometric condensed) at 96px / 0.9 / uppercase / 500. For UI text, **Inter** is the safest substitute — match weights 400/500 and the system reads almost identically at button and caption sizes.
+### 关于字体替代方案
+距离 Nike 显示层级最近的开源字体是 **Bebas Neue**（免费，几何风格紧凑）96px / 0.9 / 大写 / 500。对于 UI 文字，**Inter** 是最稳妥的替代方案——匹配字重 400/500，在按钮和标题尺寸下系统读感几乎完全一致。
 
 ## 布局与间距
 
@@ -163,43 +155,37 @@ The closest open-source path to Nike's display tier is **Bebas Neue** (free, geo
 | `xxl` | `30px` |
 | `section` | `48px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 8px
-- **托肯斯(前题):** `{spacing.xxs}` (2px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (18px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (30px) · `{spacing.section}` (48px+)
-- **通用节奏 :** 设定中的每个页面 `{spacing.section}` (48px)作为主要内容块(运动首屏 – 趋势排行 – 特色排行 – 逐店逐店 – 最新上衣 – foder)之间的垂直差距. PLP卡网格使用 `{spacing.sm}` (8px) 沟槽。PDP 披露行堆叠在 `{spacing.xl}` (24px)垂直贴垫.
-- **Card internal padding:** product cards use 0px internal padding — image is full-bleed; metadata rows sit directly below with `{spacing.sm}` (8px) gap between name, subtitle, and price.
+- **基础单位：** 8px
+- **令牌（前置内容）：** `{spacing.xxs}` (2px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (18px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (30px) · `{spacing.section}` (48px+)
+- **通用节奏：** 集合中每一页内容区块之间的垂直间距均使用 `{spacing.section}` (48px)，即从活动主视觉 → 趋势行 → 推荐行 → 按运动分类 → 最新服饰 → 底部栏。PLP 卡片网格使用 `{spacing.sm}` (8px) 的栏间距。PDP 的披露行垂直间距为 `{spacing.xl}` (24px)。
+- **卡片内部间距：** 产品卡片使用 0px 的内部间距——图片为全屏填充；元数据行位于其下方，名称、副标题与价格之间间距为 `{spacing.sm}` (8px)。
 
 ### 网格与容器
-- **最大 width:** ~1440px content area with edge gutters that grow to ~80px at 1920px (the system lets very wide viewports breathe rather than stretch).
-- **Column patterns:** PLP listing uses 3-up at desktop, collapsing to 2-up at 1023px and 1-up at 599px. The men's home `/men` mixes a 2-up campaign hero row, a 3- or 4-up "Trending Now" row, a horizontal-scroll "Shop by Sport" rail, and a 4-up "Latest in Clothing" thumbnail grid.
-- **过滤侧边栏 :** ~220px 固定宽度左侧铁轨在桌面上被制成 `Hide Filters` 切换宽度较小的按钮。
+- **最大宽度：** ~1440px 的内容区域，边缘栏间距随视口扩展至 ~80px 在 1920px 时（系统允许超宽视口自然扩展，而非强行拉伸）。
+- **列式布局：** PLP 列表在桌面端使用 3 列，缩放到 2 列在 1023px，再缩放到 1 列在 599px。男装家居 `/men` 混合了 2 列的活动主视觉行、3 或 4 列的“现在热卖”行、一个横向滚动的“按运动类型浏览”栏，以及 4 列的“最新服饰”缩略图网格。
+- **筛选侧边栏：** 在桌面端 PLP 页面使用固定宽度的左侧栏 220px，在窄屏下收缩为一个 `Hide Filters` 切换按钮。
 
-### 留白规则
-Whitespace is a tool for separation, not for breath. Sections butt directly against each other vertically with `{spacing.section}` rhythm, and product photos tile edge-to-edge inside their grid — there is no padding wrapped around the product image itself. The "air" comes from the `{colors.soft-cloud}` background of the photograph, not from layout margin. Headlines do not have decorative whitespace above them; they sit immediately under the section divider line.
+### 空白空间设计哲学
+空白空间是用于分隔，而非用于呼吸。各部分在垂直方向上直接相邻，以 `{spacing.section}` 的节奏排列，产品图片在网格内边缘对齐排列——产品图片本身没有额外的内边距。图片的“空间感”来自 `{colors.soft-cloud}` 背景，而非布局边距。标题不会在上方留有装饰性空白；它们直接位于板块分隔线之下。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — Flat | No shadow, no border | Default for cards, buttons, sections — the dominant treatment |
-| 1 — Hairline divider | 1px solid `{colors.hairline}` | Filter row separators, footer column borders, PDP disclosure-row separators |
-| 2 — Inset bottom-line | `box-shadow: inset 0 -1px 0 {colors.hairline-soft}` | Sticky utility/sub-nav bar bottom edge, tab strip underline |
+| 0 — 平面 | 无阴影，无边框 | 适用于卡片、按钮、板块的默认样式——为主流设计 |
+| 1 — 薄边线 | 1px 实线 `{colors.hairline}` | 过滤行分隔线、页脚列边框、产品详情页披露行分隔线 |
+| 2 — 内嵌底边线 | `box-shadow: inset 0 -1px 0 {colors.hairline-soft}` | 固定工具栏或子导航栏底部边缘、标签栏底边线 |
 
-The system has no drop-shadow elevation in its retail chrome at all. Cards do not lift on the page. The only depth cue is the 1px inset hairline on sticky strips and the contrast between full-bleed photography and `{colors.soft-cloud}` product backdrops.
+系统在零售铬合金材质中完全没有深度阴影层级。卡片不会在页面上产生抬升效果。唯一的深度提示是粘性条上的 1px 内嵌细线，以及全幅摄影与 `{colors.soft-cloud}` 产品背景之间的对比。
 
 ### 装饰性深度
-深度为 Nike系统完全来自摄影,而不是CSS效果:
-- **编辑活动牌** 透过电影视角创造深度——在小径上跑步,在庭院中建模——富图拉显示头条,用白色或白色覆盖,或 `{colors.ink}` 直接在图像上。
-- **产品卡摄影** 被射中平面 `{colors.soft-cloud}` 以去除任何背景深度,所以产品本身是页面上唯一有形式的东西.
-- **运动类牌** 电影摄影的首页是满腔热血的电影摄影 `{component.button-outline-on-image}` 胶囊形停在左下方 给一瞬间 白胶囊形与大气影像相对
+Nike 系统中的深度完全来自摄影，而非 CSS 效果：
+- **专题活动卡片** 通过电影级视角营造深度——例如 trail 上的跑者、庭院中的模特——并在图像上叠加白色或 `{colors.ink}` 的 Futura 字体标题。
+- **产品卡片摄影** 采用平铺 `{colors.soft-cloud}` 拍摄，以消除任何背景深度，因此页面上唯一具有形态的是产品本身。
+- **首页运动类别卡片** 采用全幅电影级摄影，底部左角设置一个小型 `{component.button-outline-on-image}` 胶囊按钮，形成画面氛围中一个清晰的白色胶囊对比。
 
 ## 形状与圆角
 
@@ -213,24 +199,22 @@ The system has no drop-shadow elevation in its retail chrome at all. Cards do no
 | `lg` | `30px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Cards, campaign tiles, product imagery, navigation, footer — every container in the system |
-| `{rounded.sm}` | 18px | Avatar / icon container in member-benefit lockups |
-| `{rounded.md}` | 24px | Search pill, search submit, filter input |
-| `{rounded.lg}` | 30px | Every CTA pill — primary, secondary, on-image, filter chip, geo-selector, "Notify Me" |
-| `{rounded.full}` | 9999px | Color swatch dots and circular icon buttons (back, share, favorite, carousel paddle) |
+| `{rounded.none}` | 0px | 卡片、专题活动卡片、产品图像、导航、页脚——系统中的每一个容器 |
+| `{rounded.sm}` | 18px | 成员权益组合中头像/图标容器 |
+| `{rounded.md}` | 24px | 搜索胶囊、搜索提交按钮、筛选输入框 |
+| `{rounded.lg}` | 30px | 每个 CTA 胶囊按钮——主按钮、次级按钮、图片上的按钮、筛选标签、地理选择器、“通知我” |
+| `{rounded.full}` | 9999px | 颜色样本圆点和圆形图标按钮（返回、分享、收藏、轮播滑块） |
 
-### 图片形状
-- **Product cards:** consistent 1:1 square or near-square (~4:5 portrait on tall product crops), full-bleed within the card with no padding, sitting on `{colors.soft-cloud}` backdrop.
-- **编辑活动首屏:** ~16:9 或更宽广的电影作物, 充血在内容 max-width,随着富图拉显示头条被烧成左下位或左上位第三位.
-- **Sport-category rail:** 4:5 portrait full-bleed thumbnails with a small CTA pill anchored bottom-left.
-- **PDP main image:** square primary image with vertical thumbnail rail to its left (~5–7 thumbnails stacked at small size), enabling rapid color/angle browsing without leaving the page.
-- **象形图案/ 类图标卡 :** 居中显示的图标 ~80–96px 打开 `{colors.canvas}` 配合 `{typography.caption-md}` 标签下面。
+### 摄影几何
+- **产品卡片：** 一致的 1:1 正方形或近正方形（~4:5 横向产品裁剪），在卡片内全屏显示，无内边距，置于 `{colors.soft-cloud}` 背景上。
+- **专题活动首屏：** ~16:9 或更宽的电影式裁剪，内容最大宽度全屏覆盖，Futura 显示标题烧入左下角或左上角三分之一处。
+- **运动类目栏：** 4:5 横向全屏缩略图，底部左角固定一个小型 CTA 胶囊按钮。
+- **产品详情页主图：** 正方形主图，左侧配垂直缩略图栏（~5–7 缩略图堆叠在小尺寸下），实现无需离开页面即可快速浏览颜色与角度。
+- **头像/分类图标卡片：** 中心位置的插画图标，尺寸为 ~80–96px，置于 `{colors.canvas}` 上，下方带有 `{typography.caption-md}` 标签。
 
 ## 组件与状态
 
@@ -263,204 +247,186 @@ The system has no drop-shadow elevation in its retail chrome at all. Cards do no
 | `filter-sidebar` | `背景色 {colors.canvas} · 文字色 {colors.ink} · 排版 {typography.body-strong} · 圆角 {rounded.none}` |
 | `footer` | `背景色 {colors.canvas} · 文字色 {colors.mute} · 排版 {typography.caption-md} · 圆角 {rounded.none}` |
 
-**中文初译与保留英文 · 待复核**
-
-> **No hover states documented** per system policy. Each spec covers Default and Active/Pressed only; variants live as separate `components:` entries in the front matter.
+> **根据系统政策，未记录悬停状态。** 每个规范仅包含默认态和激活/按下态；变体以独立的 `components:` 条目存在于前言部分。
 
 ### 按钮
 
-**`button-primary`** ——普及性 Nike 反恐中心
-- Background `{colors.ink}`, text `{colors.on-primary}`, type `{typography.button-md}`, padding `16px 32px`, height `{spacing.section}` (48px), rounded `{rounded.lg}` (30px pill).
-- 系统每一次主动作上都使用:"签名","通知我","Buy","Türkiye"地理确认,"Shop"在运动瓦片上覆盖,"Contue".
-- Pressed state lives in `button-primary-active` — the bg stays `{colors.ink}` while the surface shrinks to `scale(0.5)` with `opacity: 0.5` (Nike's signature "tap collapse" feedback that's extracted across all five pages).
+**`button-primary`** — Nike 的通用 CTA
+- 背景 `{colors.ink}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `16px 32px`，高度 `{spacing.section}`（48px），圆角 `{rounded.lg}`（30px 胶囊形）。
+- 用于系统中的每一个主要操作：「注册」、「通知我」、「购买」、「土耳其」地理确认、「购物」在运动板块上的覆盖层、「继续」。
+- 被点击状态存在于 `button-primary-active` — 背景保持 `{colors.ink}`，而界面底色收缩至 `scale(0.5)`，间距为 `opacity: 0.5`（Nike 的标志性「点击坍缩」反馈，已跨所有五页统一提取）。
 
-**`button-secondary`** 光表面的软替代品
-- Background `{colors.soft-cloud}`, text `{colors.ink}`, type `{typography.button-md}`, padding `16px 32px`, rounded `{rounded.lg}`.
-- Used as the lower-emphasis alternate when a primary CTA already exists, e.g., "United States" geo-decline next to the black "Türkiye" confirm; "Cancel" or "Discover More" on light cards.
+**`button-secondary`** — 在浅色背景上的柔和替代方案
+- 背景 `{colors.soft-cloud}`，文字 `{colors.ink}`，字体 `{typography.button-md}`，内边距 `16px 32px`，圆角 `{rounded.lg}`。
+- 当已有主要 CTA 时，作为低强调的替代方案使用，例如「美国」地理拒绝与黑色「土耳其」确认并列；轻色卡片上的「取消」或「了解更多」。
 
-**`button-outline-on-image`** - 覆盖摄影的CTA
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.button-md}`, padding `12px 24px`, rounded `{rounded.lg}`.
-- 白白的胶囊形 将每个 运动类和编辑运动的牌子 放在左下方
+**`button-outline-on-image`** — 在摄影内容上的覆盖层 CTA
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.button-md}`，内边距 `12px 24px`，圆角 `{rounded.lg}`。
+- 每个全屏运动分类和专题活动卡片底部左角的清晰白色胶囊形按钮。
 
-**`button-icon-circular`** ——界面框架图标控制器
-- Background `{colors.soft-cloud}` or transparent, icon `{colors.ink}`, rounded `{rounded.full}`, size 40px.
-- 用于背面的旋转木桨(左/右),希望主义者心,分享,以及"隐藏过滤器"切换.
+**`button-icon-circular`** — 铬色图标控制
+- 背景 `{colors.soft-cloud}` 或透明，图标 `{colors.ink}`，圆角 `{rounded.full}`，尺寸 40px。
+- 用于返回箭头、轮播滑块（左/右）、收藏心形、分享，以及「隐藏筛选器」切换按钮。
 
 **`filter-chip`** + **`filter-chip-active`**
-- Default: background `{colors.canvas}`, text `{colors.ink}`, 1px hairline `{colors.hairline}`, type `{typography.button-md}`, rounded `{rounded.lg}`, padding `8px 16px`.
-- 活动:背景 `{colors.ink}`文本中,请输入 `{colors.on-primary}` ——芯片在选中时完全反转,没有中间状态.
+- 默认：背景 `{colors.canvas}`，文字 `{colors.ink}`，1px 线宽 `{colors.hairline}`，字体 `{typography.button-md}`，圆角 `{rounded.lg}`，内边距 `8px 16px`。
+- 激活状态：背景 `{colors.ink}`，文字 `{colors.on-primary}` —— 选择时芯片完全翻转。无中间状态。
 
-### 输入框与表单
+### 输入与表单
 
 **`search-pill`** + **`search-pill-focused`**
-- Default: background `{colors.soft-cloud}`, text `{colors.ink}`, type `{typography.body-md}`, rounded `{rounded.md}` (24px), padding `8px 16px`, height `40px`. Anchored to the right of the primary nav with a small magnifier icon.
-- Focused: background `{colors.canvas}`, 2px solid border `{colors.ink}`, with a 12px outer halo of `{colors.soft-cloud}` (the system's only "focus ring" effect). The pill shape stays `{rounded.md}` so the halo reads as a soft glove, not a hard outline.
+- 默认：背景 `{colors.soft-cloud}`，文字 `{colors.ink}`，字体 `{typography.body-md}`，圆角 `{rounded.md}`（24px），内边距 `8px 16px`，高度 `40px`。固定在主导航右侧，带有小放大镜图标。
+- 聚焦状态：背景 `{colors.canvas}`，2px 实心边框 `{colors.ink}`，带有 12px 外层光环 `{colors.soft-cloud}`（系统唯一的“聚焦环”效果）。胶囊形状保持 `{rounded.md}`，使光环呈现柔和手套状，而非硬边轮廓。
 
 ### 卡片与容器
 
 **`product-card`**
-- Container: background `{colors.canvas}`, rounded `{rounded.none}`, padding 0, no shadow.
-- Image area: `{component.product-card-image}` — full-bleed product photo on `{colors.soft-cloud}` square.
-- 下方图像( 以此顺序排列 ) `{spacing.sm}` 之间: 监视点行( 秒) (3–6 点数 : 12px circular),在适用的情况下,宣传徽章(`{component.badge-promo}` "Just In","Comeing Soon","回收材料",产品名称 . `{typography.body-strong}` `{colors.ink}`分类字幕 `{typography.caption-md}` `{colors.mute}`价格一行 价钱一行
-- 价格行:正常价格 `{typography.body-strong}` `{colors.ink}`。如果在出售:折扣价格 `{colors.sale}` 之后是原创的打击 `{colors.mute}` 之后是% 关闭在 `{colors.sale}`.
+- 容器：背景 `{colors.canvas}`，圆角 `{rounded.none}`，内边距 0，无阴影。
+- 图片区域：`{component.product-card-image}` —— 在 `{colors.soft-cloud}` 方形区域上全铺产品照片。
+- 图片下方（按此顺序，`{spacing.sm}` 位于中间）：色样点行（3–6 个点，12px 圆形），如有促销标签则显示（`{component.badge-promo}` “新品上市”、“即将推出”、“回收材料”），产品名称 `{typography.body-strong}` `{colors.ink}`，类别副标题 `{typography.caption-md}` `{colors.mute}`，价格行。
+- 价格行：原价 `{typography.body-strong}` `{colors.ink}`。若促销：折扣价 `{colors.sale}`，后跟划掉的原价 `{colors.mute}`，再跟“折扣”`{colors.sale}`。
 
-**`campaign-tile`** ——品牌签名编辑单位.
-- 完全流畅的摄影 `{typography.display-campaign}` 头条被烧伤(上部, 96px, line-height 0.9).
-- 标题颜色为 `{colors.canvas}` 或 `{colors.ink}` 以基本图像为参照,而不是参数化; 选择每资产。
-- 单人 `{component.button-outline-on-image}` 胶囊形锚在瓷砖的左下方 带有呼叫动作
+**`campaign-tile`** —— 品牌标志性编辑单元
+- 全屏摄影配 `{typography.display-campaign}` 标题烧入（大写，96px，行高 0.9）
+- 标题颜色为 `{colors.canvas}` 或 `{colors.ink}` 中能与底层图像形成对比的那一种——非参数化；根据具体资产选择
+- 一个位于瓷砖底部左角的`{component.button-outline-on-image}`胶囊形按钮承载行动号召。
 
 **`category-icon-card`**
-- 集装箱:背景 `{colors.canvas}`,四舍五入 `{rounded.none}`.
-- 居中类别说明( Q)~80px+ 标签 `{typography.caption-md}` `{colors.ink}` 直接在下面,在"衣着最后"里用过 4–8- 上图条 `/men`.
+- 容器：背景`{colors.canvas}`，圆角`{rounded.none}`。
+- 中心对齐的类别示意图（~80px）+ 标签`{typography.caption-md}` `{colors.ink}`，位于其正下方。用于“最新服饰”4–8-up图标条在`/men`中的展示。
 
 **`member-benefit-card`**
-- Full-bleed photographic card on a dark image background; copy slot at the bottom-left with `{typography.heading-lg}` headline `{colors.on-primary}` and a `{component.button-outline-on-image}` "Explore" pill below.
-- 用于 `/membership` "会员福利" 3- 电网上
+- 一张全屏照片卡片置于深色背景上；底部左侧的文案区域包含`{typography.heading-lg}`标题`{colors.on-primary}`，下方是一个`{component.button-outline-on-image}`“探索”胶囊形按钮。
+- 用于`/membership`“会员权益”3-up网格布局。
 
 **`swatch-dot`** + **`swatch-dot-active`**
-- 12px circle, rounded `{rounded.full}`, no border in default state. Renders the colorway options on every product card and PDP color picker.
-- 默认:填充彩道实际产品颜色(从产品图像中在运行时间中提取), 1px 微妙的外环在 `{colors.hairline}` 白色/ 浅色的颜色通道, 使其保持可见 `{colors.canvas}`.
-- 活动: 以 A 填充相同的 2px `{colors.ink}` 外环和 2px 白色内间间隙, 创建 Nike签名的同心环“ 选定” 状态。 默认和活动之间的大小不变 。
+- 12px 圆形，圆角 `{rounded.full}`，默认状态下无边框。在每个产品卡片和PDP配色选择器中展示配色选项。
+- 默认：填充产品配色的实际颜色（在运行时从产品图片中提取），1px 轻微的外环在 `{colors.hairline}`，白色/浅色配色以确保在 `{colors.canvas}` 上仍可辨识。
+- 激活状态：填充与激活状态相同，带有 2px `{colors.ink}` 外环和 2px 白色内部间隙，形成耐克标志性的同心环“已选择”状态。默认与激活状态尺寸无变化。
 
 **`badge-promo`**
-- Background `{colors.canvas}` with 1px hairline `{colors.hairline}`, text `{colors.ink}`, type `{typography.caption-sm}`, rounded `{rounded.lg}`, padding `4px 12px`.
-- 坐在产品图像(卡片的左上方)的顶部,上面有"Just In","Coming Soon","回收材料","Member Enterpress"等拷贝.
+- 背景 `{colors.canvas}`，带有 1px 发丝线 `{colors.hairline}`，文字 `{colors.ink}`，字体 `{typography.caption-sm}`，圆角 `{rounded.lg}`，内边距 `4px 12px`。
+- 位于产品图片上方左上角，文案如“刚刚到货”、“即将上线”、“回收材料”、“会员专属”。
 
 **`badge-sale-text`**
-- Inline price-row text in `{colors.sale}` with no background — the only "badge" in the system that has no container.
+- 行内价格行文字使用 `{colors.sale}`，无背景——系统中唯一没有容器的“标签”。
 
 ### 导航
 
-**`utility-bar`** ——顶端电线条
-- Background `{colors.soft-cloud}`, text `{colors.ink}`, type `{typography.caption-sm}`, height ~36px, rounded `{rounded.none}`.
-- 右对齐的集群:“寻找存储 ” 帮助 —— 加入我们 —— 签名 ” 。 总是在列; 永远不会崩溃 。
+**`utility-bar`** — 主工具条
+- 背景 `{colors.soft-cloud}`，文字 `{colors.ink}`，字体 `{typography.caption-sm}`，高度约 36px，圆角 `{rounded.none}`。
+- 右对齐组： “查找门店 · 帮助 · 加入我们 · 登录”。始终存在，永不折叠。
 
-**`primary-nav`** ——主导航.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-strong}` for nav links, height 56–64px, rounded `{rounded.none}`.
-- Layout: Nike swoosh logo at left (32×32), centered nav row ("New & Featured · Men · Women · Kids · Jordan · Nike SKIMS · Sport"), right cluster (search pill, wishlist heart icon, bag icon).
-- 活动区域得到一个 2px- 下划线在 `{colors.ink}` - 没有任何背景填充。
+**`primary-nav`** — 主导航
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，导航链接字体 `{typography.body-strong}`，高度 56–64px，圆角 `{rounded.none}`。
+- 布局：左侧 Nike 标志（32×32），居中导航行（“新品推荐 · 男装 · 女装 · 儿童 · Jordan · Nike SKIMS · 运动”），右侧组（搜索胶囊按钮、收藏心形图标、购物袋图标）。
+- 当前选中部分获得 2px 底部下划线，颜色为 `{colors.ink}` —— 无背景填充。
 
-**Sub-nav 脱光** (PLP) ——出现在主导航下,带有面包屑+排序+隐藏式过滤器控制.
-- 一样 `{colors.canvas}` 带有背景 1px 设置 hairline-soft 底边.
-- 左侧:面包屑 `{typography.caption-md}` `{colors.mute}` 由 " / " 分隔开。
-- 右:"隐藏过滤器"切换+"Sort By:..." 滴滴——均在 `{typography.button-md}` 带有切夫龙图标.
+**子导航条**（产品列表页）——位于主导航下方，包含面包屑 + 排序 + 隐藏筛选控件。
+- 同样的 `{colors.canvas}` 背景，底部添加 1px 内嵌边线，柔和过渡。
+- 左侧：面包屑以 `{typography.caption-md}` `{colors.mute}` 显示，用“ / ”分隔。
+- 右侧：“隐藏筛选器”切换按钮 + “按：…排序”下拉菜单 — 两者均在 `{typography.button-md}` 中，并带有箭头图标。
 
-**顶部导航( 移动)**
-- Hamburger menu icon (left), Nike swoosh (center), search + bag icons (right).
-- 搜索胶囊形在窄宽处崩溃成只限图标的按钮; 点击可扩展全宽覆盖的搜索胶囊形 `{rounded.md}`.
-- 初等导航崩溃成一个从左侧滑入的全高抽屉,上面列出自上而下带有的导航行 `{spacing.xl}` 垂直粘贴。
+**顶部导航（移动端）**
+- 左侧为汉堡菜单图标，中央为 Nike 标志，右侧为搜索和购物袋图标。
+- 在窄宽度下，搜索胶囊组件收缩为仅图标按钮；点击后展开一个全宽的覆盖层搜索胶囊，使用 `{rounded.md}`。
+- 主导航折叠为一个全高度抽屉，从左侧滑入，导航行自上而下排列，每行之间使用 `{spacing.xl}` 垂直间距。
 
 ### 标志性组件
 
-**`pdp-disclosure-row`** ——PDP信息手风琴排.
-- 堆叠的行,用于“查看产品细节”、“测试和返回”、“审查(n)” `{spacing.xl}` 垂直粘贴和 a 1px `{colors.hairline}` 下方为分隔符。
-- 标签 `{typography.body-strong}` `{colors.ink}` 左对齐; 切夫龙 `{colors.ink}` 右对齐。
+**`pdp-disclosure-row`** — 产品详情信息折叠面板行
+- “查看产品详情”、“配送与退货”、“评论（n）”等行堆叠排列，每行之间使用 `{spacing.xl}` 垂直间距，并在每项下方添加 1px `{colors.hairline}` 分隔线。
+- 标签 `{typography.body-strong}` `{colors.ink}` 左对齐；箭头图标 `{colors.ink}` 右对齐。
 
-**`faq-row`** — `/membership` 风琴
-- Identical pattern to `pdp-disclosure-row` but with `{typography.heading-md}` label weight; 1px `{colors.hairline}` divider below each.
+**`faq-row`** — `/membership` 常见问题（FAQ）折叠面板
+- 与 `pdp-disclosure-row` 相同的模式，但标签字重为 `{typography.heading-md}`；每项下方使用 1px `{colors.hairline}` 分隔线。
 
-**`filter-sidebar`** - 进工党左侧栏
-- 集装箱 `{colors.canvas}`,四舍五入 `{rounded.none}`.
-- Section headers `{typography.body-strong}` `{colors.ink}` with `{spacing.lg}` (18px) vertical gap between groups.
-- 活动过滤器获得一个 1px 墨水下划线; 括号内的计数 `{colors.mute}`.
+**`filter-sidebar`** — 搜索结果页左侧栏
+- 容器使用 `{colors.canvas}`，圆角为 `{rounded.none}`。
+- 小节标题使用 `{typography.body-strong}` `{colors.ink}`，各组之间垂直间距为 `{spacing.lg}`（18px）。
+- 激活的筛选器带有 1px 墨色下划线；括号内的计数使用 `{colors.mute}`。
 
 **`footer`**
-- Background `{colors.canvas}` with a single 1px `{colors.hairline}` top divider.
-- Four columns: Resources / Help / Company / Promotions & Discounts, each with column header `{typography.body-strong}` `{colors.ink}` and link list `{typography.caption-md}` `{colors.mute}`.
-- 列下方:水平规则,然后是 fine-print 与 `{typography.utility-xs}` `{colors.mute}` (版权、地方性转换器、术语、隐私、供应链行为)。
+- 背景使用 `{colors.canvas}`，顶部添加一条单条 1px `{colors.hairline}` 分隔线。
+- 四列：资源 / 帮助 / 公司 / 促销与折扣，每列包含列标题 `{typography.body-strong}` `{colors.ink}` 和链接列表 `{typography.caption-md}` `{colors.mute}`。
+- 列下方：一条水平线，然后是一行细字体行，包含 `{typography.utility-xs}` `{colors.mute}`（版权信息、区域切换器、条款、隐私政策、供应链法案）。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到运动新品时，保持“重黑字通栏运动摄影”的视觉层次。用于研究文献前，先复核信息密度与主操作的可见性。
 
+### 做
+- 仅将 `{typography.display-campaign}` 用于编辑专题活动首屏视觉锁定 —— 严禁将 96px Futura 用于板块标题或产品标题。
+- 每个视口仅使用 `{component.button-primary}`（`{colors.ink}` 胶囊形）作为唯一主操作按钮。最多搭配 `{component.button-secondary}`（`{colors.soft-cloud}` 胶囊形）作为柔和替代。
+- 每个产品照片均需置于 `{colors.soft-cloud}` 上 —— 浅灰色是系统的“摄影棚”。
+- 所有 CTA 均保持为胶囊形 `{rounded.lg}`（30px）。严禁引入方形或 `{rounded.sm}` 按钮。
+- 仅在价格行使用 `{colors.sale}` —— 严禁用于背景、徽章或边框。
+- 内容板块以 `{spacing.section}`（48px）的节奏堆叠，其间不得添加装饰性分隔线；摄影画面的溢出边缘即为分隔线。
+- 将图像内 CTA 固定于左下角的 `{component.button-outline-on-image}`（白色胶囊形）—— 这是系统的通用“查看此图片”位置。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{typography.display-campaign}` 专供编辑运动首屏关卡——永远不要使用 96px Futura)用于区划标题或产品标题.
-- 使用 `{component.button-primary}` (`{colors.ink}` 胶囊形)作为每个景点的单项主动作。 `{component.button-secondary}` (`{colors.soft-cloud}` 胶囊形),作为柔软的替代品.
-- 开始拍摄每张产品照片 `{colors.soft-cloud}` ——灰色是系统"studio".
-- 保持所有CTA的胶囊形形状 `{rounded.lg}` (30px。从不引入正方形或 `{rounded.sm}` 按钮。
-- 使用 `{colors.sale}` 只在价格行上——从不在背景,徽章,或界面框架上.
-- 堆叠内容部分 : `{spacing.section}` (48px)节奏,没有装饰性的划分它们之间的分;摄影的血缘是分化者.
-- 以图像为主的 CTAs `{component.button-outline-on-image}` (白丸)在下左——系统普遍"处理这个图像"的位置.
-
-### 应避免的做法
-- Don't introduce drop shadows or card elevation. Cards sit flat on the page; the only depth cue is the 1px inset hairline on sticky bars.
-- Don't use any of the category accent colors (`{colors.accent-pink}`, `{colors.accent-purple-soft}`, `{colors.accent-teal}`) for primary chrome — they belong to swatch dots, soft tile fills, and editorial moments only.
-- Don't replace `{colors.ink}` with a near-black gray like `{colors.charcoal}` for a CTA — Nike's primary pill is true `#111111`.
-- Don't pad inside product cards. The image is full-bleed; metadata sits directly below with `{spacing.sm}` (8px) between rows.
-- Don't put two campaign-tile lockups in the same row at the same scale — Nike alternates a single full-bleed editorial tile with a 2-up or 4-up product/category grid.
-- Don't underline anything other than `{typography.link-md}` inline links and the active primary-nav indicator. Buttons, headings, and prices stay un-underlined.
-- Don't introduce a third button shape. Pill or icon-circular — that's the entire button shape vocabulary.
+### 不做
+- 不引入阴影或卡片层级。卡片平铺在页面上；唯一深度提示是粘性栏上的 1px 内嵌细线。
+- 不得将任何类别强调色（`{colors.accent-pink}`、`{colors.accent-purple-soft}`、`{colors.accent-teal}`）用于主边框 —— 它们仅适用于色块点、柔和的瓷砖填充和编辑内容瞬间。
+- 不要将 `{colors.ink}` 替换为类似 `{colors.charcoal}` 的近黑色灰色作为 CTA —— Nike 的主按钮是真正的 `#111111`。
+- 不要在产品卡片内添加内边距。图片为全屏填充；元数据直接位于其下方，行间以 `{spacing.sm}`（8px）分隔。
+- 不要在同一行中使用相同尺度的两个活动宣传图块 —— Nike 会交替使用一个全屏填充的编辑图块，以及一个 2-列或 4-列的产品/分类网格。
+- 不要为除 `{typography.link-md}` 内联链接和当前主导航指示器外的任何元素添加下划线。按钮、标题和价格保持无下划线。
+- 不要引入第三种按钮形状。仅限胶囊形或图标圆形 —— 这是按钮形状的全部词汇。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| ultrawide | 1920px+ | Content max-width holds at ~1440px; outer gutters grow to ~80px on each side |
-| desktop-large | 1440px | Default desktop layout — 3-up product grid, 4-up clothing strip, full primary nav |
-| desktop | 1200px | Same as large with slightly narrower outer gutters |
-| desktop-small | 1024px | Filter sidebar starts compressing; sport rail shows ~3 visible tiles |
-| tablet | 1023–961px | 3-up PLP collapses to 2-up; "Hide Filters" becomes a default toggle |
-| tablet-narrow | 960–640px | Primary nav center cluster collapses to a hamburger drawer; search pill becomes icon-only |
-| mobile-landscape | 639–600px | 2-up PLP collapses to 1-up; product cards become full-width with image and metadata stacking |
-| mobile | 599–320px | Single-column everything; campaign tiles render at full screen width with shorter Futura sizes (~64px) |
+| ultrawide | 1920px+ | 内容最大宽度保持在约 1440px；两侧外边距扩展至约 80px |
+| desktop-large | 1440px | 默认桌面布局 —— 3-列产品网格，4-列服装条，全主导航 |
+| desktop | 1200px | 与大型布局相同，但外边距稍窄 |
+| desktop-small | 1024px | 过滤侧边栏开始压缩；运动轨道显示约 3 个可见图块 |
+| tablet | 1023–961px | 3-列 PLP 压缩为 2-列；“隐藏筛选”变为默认切换项 |
+| 表板窄屏 | 960–640px | 主导航中心集群折叠为汉堡菜单；搜索胶囊变为仅图标 |
+| 横向移动设备 | 639–600px | 2 及以上PLP收缩至 1 及以上；产品卡片变为全宽，图片与元数据堆叠显示 |
+| 移动端 | 599–320px | 单列布局；活动卡片以全屏宽度呈现，使用较小的 Futura 字体大小（约 64px）|
 
-### 触控区域
-All interactive elements meet WCAG AAA (44×44px minimum). Pills (`{component.button-primary}`, `{component.button-secondary}`) sit at 48px height with 32px horizontal padding. Icon-circular buttons (`{component.button-icon-circular}`) sit at 40px — Nike's PDP carousel paddle and wishlist heart sit just under AAA but above AA at 40×40, with hit-target padding extending the tappable area to 48px+. Filter-chip pills are 40px height with 16px padding.
+### 触摸目标
+所有交互元素符合 WCAG AAA 标准（44×44px 最低要求）。胶囊按钮（`{component.button-primary}`、`{component.button-secondary}`）高度为 48px，水平内边距为 32px。图标圆形按钮（`{component.button-icon-circular}`）高度为 40px —— Nike 的产品详情页轮播滑块和心愿单心形图标略低于 AAA 但高于 AA，位于 40×40，并配有触点区域扩展的内边距，使其可点击区域达到 48px 及以上。筛选标签胶囊按钮高度为 40px，内边距为 16px。
 
-### 窄屏布局调整
-- **初等导航 :** 桌面中心集群 – 由汉堡在swoush左侧触发的移动抽屉.
-- **进工党 grid:** 3-up → 2-up → 1-up at 1023, 599, and below; 沟槽从 `{spacing.sm}` 改为: `{spacing.xs}` 手机上,我刚从电话里找到的
-- **过滤侧边栏 :** 220px fixed ~"隐藏过滤器"切换 ~ 关闭扫描屏全屏过滤抽屉在移动中.
-- **体育栏杆:** 桌面水平滚动 ~5 可见 ~ 移动水平滚动 ~1.5 可见( peek- next- card 模式)。
-- **区域间距 :** `{spacing.section}` 48px 桌面 – 数据 32px 平板电脑 24px 移动,以保持编辑节奏紧凑在小屏幕上.
-- **编辑活动标题:** 桌面 96px · 平板电脑 64px ■ 流动 48px, line-height 留在原点 0.9 跨越各种大小。
+### 压缩策略
+- **主导航：** 桌面中心集群 → 移动端通过左侧swoosh处的汉堡菜单触发折叠为抽屉
+- **产品列表网格：** 3 列及以上 → 2 列及以上 → 1 列及以上，分别在 1023、599 及以下布局；移动端栏间距从 `{spacing.sm}` 缩减至 `{spacing.xs}`。
+- **筛选侧边栏：** 220px固定显示 → “隐藏筛选”切换按钮 → 移动端弹出全屏筛选抽屉
+- **运动轨道：** 桌面端水平滚动，显示约 5 个 → 移动端水平滚动，显示约 1.5 个（peek-next-card 模式）。
+- **板块间距：** `{spacing.section}` 48px 桌面端 → 32px 平板端 → 24px 移动端，以保持小屏幕上的编排节奏紧凑。
+- **编排活动标题：** 桌面端 96px → 平板端 64px → 移动端 48px，行高始终为 0.9，所有尺寸下保持一致。
 
-### 图片适配
-- 产品图像具有反应能力 1:1 在所有断点上的比例——图像尺度,比例不.
-- 编辑运动用艺术指导作物:a 16:9 桌面交换中的宽首屏 4:5 移动上的照片,所以图保持中心,标题仍然有燃烧空间。
-- All non-critical product imagery is lazy-loaded as the user scrolls into the next grid row.
+### 图片行为
+- 产品图片在所有断点处保持相同的 1:1 比例 — 图片缩放，比例不变。
+- 编排活动卡片采用艺术构图裁剪：桌面端使用 16:9 宽的首屏主图，切换到移动端的 4:5 纵向图，以确保人物居中，标题仍保留足够的突出空间。
+- 所有非关键产品图片在用户滚动进入下一行网格时延迟加载。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次聚焦一个组件。 将 YAML 输入从前置事务中拉出, 并验证每个属性解析 。
-2. 直接引用组件名称和符号( Q)`{colors.ink}`, `{component.button-primary-active}`, `{rounded.lg}`)——在散文中不要用复写颜色名称或弧度来解释.
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后 - `broken-ref`, `contrast-ratio`,以及 `orphaned-tokens` 自动发出警告。
-4. Add new variants as separate component entries (`-active`, `-disabled`, `-focused`) — do not bury them inside prose. Nike's pressed state (`scale(0.5) opacity 0.5`) is intentional and must be its own entry, not a hover stand-in.
-5. 默认正文为 `{typography.body-md}`; 联系范围 `{typography.body-strong}` 用于产品名称和主导航链接; 保留 `{typography.display-campaign}` 严格地说,是首屏竞选的锁。
-6. 保留 `{colors.ink}` 很少的每个视图——如果一个以上的固黑胶囊形或块在同一折叠中出现,则将一个中和到 `{component.button-secondary}` 或 `{component.button-outline-on-image}`.
-7. 引入新组件时,询问是否可以用现有的避孕药+平卡+摄影-上-上表示.`{colors.soft-cloud}` 词汇表在添加新符号之前。系统的力量在于它几乎永远不需要新的符号。
+1. 一次只聚焦一个组件。从前端元数据中提取其 YAML 配置，验证每个属性均能正确解析。
+2. 直接引用组件名称和变量（`{colors.ink}`, `{component.button-primary-active}`, `{rounded.lg}`）—— 不用用文字描述颜色或圆角。
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md` — `broken-ref`、`contrast-ratio` 和 `orphaned-tokens` 警告自动标记问题。
+4. 添加新变体作为独立组件条目 (`-active`, `-disabled`, `-focused`) — 不要将其嵌套在正文内容中。Nike 的按压状态 (`scale(0.5) opacity 0.5`) 是有意设计的，必须作为独立条目存在，不能用悬停状态替代。
+5. 正文默认使用 `{typography.body-md}`；产品名称和一级导航链接使用 `{typography.body-strong}`；`{typography.display-campaign}` 严格保留用于首屏活动视觉。
+6. 每视口保持`{colors.ink}`个稀有性 — 若同一折叠区域内出现超过一个实心黑色胶囊或区块，则需中和其中一个至`{component.button-secondary}`或`{component.button-outline-on-image}`。
+7. 在引入新组件时，需先确认是否能用现有的胶囊形 + 平面卡片 +  photography-on-`{colors.soft-cloud}` 词汇体系来表达，再添加新token。系统的强大之处在于几乎不需要新增词汇。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- **Mobile screenshots not captured** — responsive behavior described above synthesizes Nike's known mobile pattern (hamburger drawer, 1-up grid, headline downscale) from desktop evidence and the breakpoint list extracted from tokens.
-- **Hover states not documented** by system policy — Nike's CSS uses `--pds-color-element-hover` and `--pds-color-text-hover` tokens but these are not included here.
-- **对话框/ 模式样式** 无法从捕获的表面确认除地理选择器和国证药配对之外的其他情况;没有记录袋、愿望清单和登录表。
-- **窗体字段样式** 用于检查、注册和地址表的表格没有在捕获的表面中存在——只有搜索胶囊形有记录。
-- **袋和许愿名单** 图标状态变体(填充的计数徽章)在捕获的页面中不可见。
+- **移动端截图未捕获** — 上述响应式行为基于桌面证据及从token中提取的断点列表，推导出Nike已知的移动端模式（汉堡菜单、1向上网格、标题缩小）。
+- **悬停状态未由系统政策记录** — Nike的CSS使用`--pds-color-element-hover`和`--pds-color-text-hover` token，但这些内容未包含在此处。
+- **对话框/模态框样式** 超出地理选择器和国家确认胶囊对的部分无法从捕获的界面中确认；购物车、愿望清单和登录弹窗未被记录。
+- **表单字段样式** 用于结账、注册和地址表单的部分未出现在捕获的界面中——仅搜索胶囊被记录。
+- **购物车和愿望清单** 图标状态变体（带填充数量徽章）在捕获页面中不可见。
 
 ## 设计词元原值
 

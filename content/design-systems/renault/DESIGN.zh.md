@@ -1,43 +1,39 @@
 # Renault · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　黑白车型图录使用一条明黄强调线提示当前选项，续航信息按对齐的数字列显示。
 
+Renault 在土耳其市场的营销界面采用毫不妥协的高对比度设计：一个
+浏览场景使用白色画布，产品故事场景使用黑色画布，且
+仅保留一个阳光黄色强调色（`{colors.primary}` — `#ffed00`）用于
+最具决定性的行动。品牌的现代化扁平菱形标志定下基调——几何感、自信、略带工业风——整个系统也相应遵循。方形角占主导，细线边框罕见，层级通过色彩块表达而非阴影。
+风格 — 几何感、自信、略带工业风 — 且系统设计遵循这一风格
+无次级衬线字体，无装饰斜体，无手写体——这种纪律性正是其标志。
+通过色彩区块表达，而非阴影
 
+字体设计具有整体性。网站上的所有文字均使用 **NouvelR**
+Renault 的定制显示家族，强烈偏好字重 700 在
+文字尺寸（搭配紧密的 `lineHeight: 0.95`）和字重 400 用于正文。There
+无次要衬线，无装饰斜体，无手写体——设计的纪律是签名。
+标志性元素。
 
-**中文初译与保留英文 · 待复核**
+页面节奏在三种表面模式之间循环：一种是**白色目录模式**用于
+列表和配置器 (`{colors.canvas}` 采用极细线宽
+`{colors.hairline}` 分割线)，首屏主视觉的**黑色叙事模式**
+生活方式图片，以及活动页面下半部分的黑色叙事模式，以及点缀在整体中性配色中的短暂黄色涂鸦)
+**黄色强调时刻**（`{colors.primary}` 图片块、"NEW" 标签、R5编码的黄色画面截图）点缀在整体中性配色中。
+黄色油漆斑点）点缀在整体中性色系之中。
 
-Renault营销表面的高度不光彩:a
-白帆画 黑色页面底色画 产品故事 和
-单色太阳光黄色强调色( Sunlight Yellow ) (`{colors.primary}` — `#ffed00`预留
-品牌的现代化平面钻石标志
-语气——几何、自信、略为工业化——和系统遵循
-方角占优势,细边线边界很少,而且高程是
-以颜色屏蔽而不是阴影表达。
-
-打印为单文。 网站上的每个文本都设置在 **NouvelR**,
-Renault举手展示家庭, 强烈的偏重字重 700 时 间
-显示大小( 紧凑) `lineHeight: 0.95`)和字重 400 给尸体,这里
-并非中学 serif,没有装饰性的斜体,没有脚本——学科是
-签名。
-
-三个表面模式之间的页节奏周期:a **白色目录模式** 资源
-列表和配置符(`{colors.canvas}` 带毛线的深线
-`{colors.hairline}` 平分),a **黑色故事讲述模式** 给首屏
-以及竞选版的下半页和短篇
-**黄色强调色瞬间** (`{colors.primary}` 瓷砖,"NEW"徽章,R5- 编码
-黄色彩色镜头),可以弹出原本中性调色板.
-
-**关键特征 :**
-- 双托式页面底色系统 - `{colors.canvas}` 以浏览为目的, `{colors.surface-dark}` (black)用于讲故事——切换成满腔的乐队而不是微妙的等级.
-- 单一的品牌强调色—— `{colors.primary}` 阳光黄——很少用于初级CTA,"NEW"徽章,R5 首屏摄影,和配置点指标。
-- **NouvelR 到处**,与 `{typography.display-xl}` 头条在 56px / 字重 700 / `lineHeight: 0.95` 如此凝结多行头条 干净地堆积。
-- 方形几何 : `{rounded.xs}` (2px)在按钮上, `{rounded.none}` 上面有瓷砖和产品卡, `{rounded.pill}` 专为 sub-nav 芯片和装饰徽章.
-- 摄影第一产品瓦片——车辆照片在本来中性卡片内满身血,拷贝堆在下面而不是上覆.
-- 页面级节奏周期 白色 黑色 黄色 强调色 黑色 字印和页脚总是会关闭 `{colors.surface-dark}`.
+**关键特性：**
+- 两色画布系统 — `{colors.canvas}`（白色）用于浏览，`{colors.surface-dark}`（黑色）用于叙事 — 以全屏条带形式切换，而非渐变过渡。
+- 一种单一品牌强调色 — `{colors.primary}` Sunlight Yellow — 仅用于主要CTA、"NEW"徽章、R5首屏摄影以及配置器点状指示器。
+- **NouvelR无处不在**，`{typography.display-xl}` 标题采用 56px 字重 700 / `lineHeight: 0.95`，使多行标题紧凑排列且整齐堆叠。
+- 方形几何结构：`{rounded.xs}` (2px) 用于按钮，`{rounded.none}` 用于卡片和产品卡片，`{rounded.pill}` 专用于次导航芯片和装饰性徽章。
+- 以摄影为核心的卡片设计 — 车辆照片完整填充在原本中性的卡片内，文案堆叠在下方而非覆盖其上。
+- 页面级节奏循环为白色 → 黑色 → 黄色强调色 → 黑色，品牌标识和页脚始终以 `{colors.surface-dark}` 结尾。
 
 ## 配色
 
@@ -71,38 +67,36 @@ Renault举手展示家庭, 强烈的偏重字重 700 时 间
 | `success` | `#8dc572` | `成功` |
 | `info` | `#337ab7` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **Sunlight Yellow** (`{colors.primary}` — `#ffed00`)：品牌强调色。专用于主要CTA、"NEW" / "yeni"徽章、配置器点状指示器以及全屏覆盖的促销卡片。绝不用于装饰。
+- **Sunlight Yellow Pressed** (`{colors.primary-deep}` — `#e6d200`)：`{colors.primary}` 按钮和卡片的激活/按下状态。
+- **On-Primary** (`{colors.on-primary}` — `#000000`)：在 `{colors.primary}` 背景上显示的标签颜色。黄色始终搭配黑色文字 —— 从不使用白色。
 
-### 品牌色与强调色
-- **Sunlight Yellow** (`{colors.primary}` — `#ffed00`): the brand accent. Reserved for primary CTAs, "NEW" / "yeni" badges, configurator dot indicators, and full-bleed promotional tiles. Never decorative.
-- **日光黄色按下** (`{colors.primary-deep}` — `#e6d200`: 活动/压力状态 `{colors.primary}` 按钮和瓷砖。
-- **On-Primary** (`{colors.on-primary}` — `#000000`: 标签颜色, 上方 `{colors.primary}` 表面。黄色总是与黑色文字成对,从不白色。
+### 界面底色
+- **Canvas** (`{colors.canvas}` — `#ffffff`)：页面默认背景和卡片背景。
+- **界面底色浅** (`{colors.surface-soft}` — `#f7f7f7`): 用于分组配置项行和非激活表单字段的轻微层级提升。
+- **界面底色深** (`{colors.surface-dark}` — `#000000`): 替代画布，用于首屏带状区域、页脚和全屏叙事区域。
+- **界面底色深** (`{colors.surface-deep}` — `#111111`): 在 `{colors.surface-dark}` 区域内，为嵌套卡片和表单面板提供一级层级提升。
+- **细线** (`{colors.hairline}` — `#f2f2f2`): 白色背景上行之间的柔和 1px 分隔线。
+- **细线强** (`{colors.hairline-strong}` — `#000000`): 白色背景上的完整强度分隔线，以及所有卡片和按钮的轮廓线。
+- **分隔线深** (`{colors.divider-dark}` — `rgba(255,255,255,0.16)`): 在 `{colors.surface-dark}` 区域内使用的对应低对比度分隔线。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#ffffff`:默认的页面背景和卡片表面.
-- **表面软** (`{colors.surface-soft}` — `#f7f7f7`: 组合配置行和不活动形式字段的微妙高程步骤。
-- **表面暗色( T)** (`{colors.surface-dark}` — `#000000`:另作页面底色,用于首屏乐队,脚步,和全能的故事讲述部分.
-- **地表深处** (`{colors.surface-deep}` — `#111111`: 内部单步高程 `{colors.surface-dark}` 区域用于套卡和窗体面板。
-- **细边线** (`{colors.hairline}` — `#f2f2f2`: 软 1px 白色表面的行间分隔器。
-- **发条坚固** (`{colors.hairline-strong}` — `#000000`: 白色上满分音符,加上所有卡/按钮大纲.
-- **暗号** (`{colors.divider-dark}` — `rgba(255,255,255,0.16)`: 内部使用的相应低相位分隔器 `{colors.surface-dark}` 区域。
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#000000`: 白色表面的首字母颜色,同样值也驱动着标志,图标,和边框的大纲——黑色是结构的,而不是装饰的.
-- **体质** (`{colors.body}` — `#222222`: 次级正文,纯黑色在长段落中会感到太重.
-- **木炭矿** (`{colors.charcoal}` — `#333333`: 标题,元数据,以及小标签.
-- **静音** (`{colors.mute}` — `#666666`:支持文本和不活跃的导航标签.
-- **灰尘** (`{colors.ash}` — `#8a8a8a`:占位符文本,已禁用标签.
-- **石头** (`{colors.stone}` — `#c4c4c4`: 残废状态前缘.
-- **On-Dark** (`{colors.on-dark}` — `#ffffff`): primary text on `{colors.surface-dark}` surfaces.
-- **On-Dark 静音** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.72)`:暗区二级文字;保留品牌高调的感官,而不诉诸中灰色.
+### 文字
+- **墨色** (`{colors.ink}` — `#000000`): 白色背景上的主文本颜色。该值也用于logo、图标和轮廓边框——黑色为结构色，非装饰色。
+- **正文** (`{colors.body}` — `#222222`): 次级正文文本，避免在长段落中使用纯黑色显得过于沉重。
+- **灰黑色** (`{colors.charcoal}` — `#333333`): 标题、元数据和小标签。
+- **中性色** (`{colors.mute}` — `#666666`): 辅助文本和非激活导航标签。
+- **灰白** (`{colors.ash}` — `#8a8a8a`): 占位文本和禁用标签。
+- **石色** (`{colors.stone}` — `#c4c4c4`): 禁用状态下的前景色。
+- **深色背景** (`{colors.on-dark}` — `#ffffff`): 主文本在 `{colors.surface-dark}` 背景表面上的显示。
+- **深色弱色** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.72)`): 在深色区域中的次要文本；保持品牌高对比度风格，而不使用中灰。
 
 ### 语义色
-- **错误** (`{colors.error}` — `#be6464`: 用于内含形式错误的变形脱饱和红色。 显著的比典型的纯红色错误状态更温暖 。
-- **警告** (`{colors.warning}` — `#f0ad4e`琥珀警报。
-- **成功** (`{colors.success}` — `#8dc572`: 哑绿色确认.
-- **信息** (`{colors.info}` — `#337ab7`:一种用于信息芯片的脱饱和中蓝.
-- **Link** (`{colors.link}` — `#0000ee`): the unstyled-anchor default kept for fallback inline text links — production links inherit `{colors.ink}` and rely on underline/weight rather than colour.
+- **错误** (`{colors.error}` — `#be6464`): 用于表单内联错误的淡化去饱和红色。明显比典型纯红色错误状态更温暖。
+- **警告** (`{colors.warning}` — `#f0ad4e`): 橙色警示。
+- **成功** (`{colors.success}` — `#8dc572`): 淡化绿色确认。
+- **信息** (`{colors.info}` — `#337ab7`): 用于信息标签的去饱和中蓝色。
+- **链接** (`{colors.link}` — `#0000ee`): 保留未加样式锚点的默认值，用于备用内联文本链接——生产环境中的链接继承 `{colors.ink}`，依赖下划线和字重而非颜色。
 
 ## 字体排版
 
@@ -126,54 +120,52 @@ Renault举手展示家庭, 强烈的偏重字重 700 时 间
 | `caption` | `NouvelR` | `12px` | `400` | `1.4` | `0` |
 | `overline` | `NouvelR` | `10px` | `700` | `1.45` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-整个系统都设置在 **NouvelR**, Renault专有显示
-家族,跨越导航、头条、身体、标题和按钮使用
-标签 家族带有略微几何、半凝固的个性
-高的X高跟方尖顶 与钻石自然对齐
-标记。
+整个系统采用 **NouvelR**，雷诺的专有显示字体族，应用于导航、标题、正文、图注及按钮标签。
+该字体族具有略微几何化、半紧凑的个性，拥有较高的 x 高度和方形顶端，与菱形标志自然搭配。
+标签。该系列具有略微几何化、半紧凑的个性
+采用高x轴高度和方形顶端，与菱形标志自然搭配
+当无法获得NouvelR授权时，合适的开源替代字体包括
 
-何时 NouvelR 无法获得许可, 合适的开源替代品包括
-**Inter 紧紧**, **曼罗普**,或 **香港格罗捷斯克半凝固** ——全部分担.
-几何和温暖的感受 和适应 干净的重量 400 / 600 / 700.
-Tighten `lineHeight` on display sizes to ~0.95 to match the original; do not
-放松点
+当无法获得 NouvelR 授权时，合适的开源替代方案包括
+**Inter Tight**，**Manrope**，或 **HK Grotesk Semi Condensed** — 所有字体均
+几何感中带有温暖的质感，能干净适配字重 400 / 600 / 700。
+在显示尺寸上将 `lineHeight` 紧凑至 ~0.95，以匹配原始设计；不要
+放松它。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 56px | 700 | 0.95 | 0 | Hero headlines, campaign titles ("E-TECH ELEKTRİKLİ", "REVOLUTION"). |
-| `{typography.display-lg}` | 40px | 700 | 0.95 | 0 | Secondary section titles. |
-| `{typography.display-md}` | 32px | 700 | 0.95 | 0 | Page-level H1 on sub-pages and configurator panels. |
-| `{typography.heading-lg}` | 24px | 700 | 0.95 | 0 | Section headers, card titles. |
-| `{typography.heading-md}` | 20px | 700 | 0.95 | 0 | Sub-section headers, prominent labels. |
-| `{typography.heading-sm}` | 18px | 700 | 1.0 | 0 | Tile titles, list group headers. |
-| `{typography.subtitle}` | 19.2px | 600 | 1.3 | 0 | Lead paragraphs, hero subtitles. |
-| `{typography.body-lg}` | 18px | 400 | 1.5 | 0 | Long-form body. |
-| `{typography.body-md}` | 16px | 400 | 1.4 | 0 | Default body and form fields. |
-| `{typography.body-sm}` | 14px | 400 | 1.57 | 0 | Captions, metadata. |
-| `{typography.button-lg}` | 16px | 700 | 1.0 | 0 | Large CTAs in hero bands. |
-| `{typography.button-md}` | 14.4px | 700 | 1.0 | 0.144px | Default button label across the system. |
-| `{typography.button-sm}` | 13px | 600 | 1.2 | 0.13px | Sub-nav pills, small in-card actions. |
-| `{typography.caption}` | 12px | 400 | 1.4 | 0 | Footer disclosure, regulatory text. |
-| `{typography.overline}` | 10px | 700 | 1.45 | 0 | Short uppercase labels above titles. |
+| `{typography.display-xl}` | 56px | 700 | 0.95 | 0 | 首屏主视觉标题、活动标题（"E-TECH ELEKTRİKLİ", "REVOLUTION"）。 |
+| `{typography.display-lg}` | 40px | 700 | 0.95 | 0 | 次级部分标题。 |
+| `{typography.display-md}` | 32px | 700 | 0.95 | 0 | 子页面及配置面板中的页面级 H1。 |
+| `{typography.heading-lg}` | 24px | 700 | 0.95 | 0 | 部分标题、卡片标题。 |
+| `{typography.heading-md}` | 20px | 700 | 0.95 | 0 | 子部分标题、显著标签。 |
+| `{typography.heading-sm}` | 18px | 700 | 1.0 | 0 | 卡片标题、列表组标题。 |
+| `{typography.subtitle}` | 19.2px | 600 | 1.3 | 0 | 引言段落、首屏副标题。 |
+| `{typography.body-lg}` | 18px | 400 | 1.5 | 0 | 长段落正文。 |
+| `{typography.body-md}` | 16px | 400 | 1.4 | 0 | 默认正文和表单字段。 |
+| `{typography.body-sm}` | 14px | 400 | 1.57 | 0 | 图注、元数据。 |
+| `{typography.button-lg}` | 16px | 700 | 1.0 | 0 | 首屏带中的大型 CTA。 |
+| `{typography.button-md}` | 14.4px | 700 | 1.0 | 0.144px | 系统中默认按钮标签。 |
+| `{typography.button-sm}` | 13px | 600 | 1.2 | 0.13px | 二级导航胶囊、卡片内的小型操作。 |
+| `{typography.caption}` | 12px | 400 | 1.4 | 0 | 首页底部披露信息，法规文本。|
+| `{typography.overline}` | 10px | 700 | 1.45 | 0 | 标题上方的短大写标签。|
 
-### 原则
-- Display sizes always weight 700, always at `lineHeight: 0.95`. The tightness is what makes the brand feel confident rather than corporate.
-- 体型保持字重 400 - 从来没有 500,身体与显示的对比是系统的一部分.
-- 按钮标签带有微小的正数 letter-spacing (`0.144px` 打开 `{typography.button-md}`)——几乎无法理解,但它增加了品牌在CTAs上想要的微小的机械精度.
-- No italics, no script, no decorative ligatures.
+### 排版原则
+- 显示字号始终为 700，始终为 `lineHeight: 0.95`。紧凑的字形让品牌显得自信而非刻板。
+- 正文保持 400 字重——从不使用 500。正文与显示文字之间的对比是系统的一部分。
+- 按钮文字采用微小的正字距（`0.144px`在`{typography.button-md}`上）——几乎不可察觉，但为品牌在号召性用语（CTAs）上所追求的细微机械精确性提供了补充。
+- 不斜体，不手写体，不使用装饰性连字。
 
-### 替代字体
+### 关于字体替代方案
 
-NouvelR 已获得许可证; 替代品(Inter 紧身/曼罗佩/香港格罗特斯克半身
-凝固)保留几何字符,但一般渲染为
-显示大小时略松的行高——夹式显示
-`lineHeight` 改为: 0.95 明确与源头匹配。
+NouvelR 已授权；替代字体（Inter Tight / Manrope / HK Grotesk Semi
+压缩版）保留了几何特征，但通常呈现为
+在显示尺寸下略微放宽行高——限制显示
+`lineHeight` 到 0.95 明确设定，以匹配源文件。
 
 ## 布局与间距
 
@@ -191,48 +183,42 @@ NouvelR 已获得许可证; 替代品(Inter 紧身/曼罗佩/香港格罗特斯�
 | `xxxl` | `40px` |
 | `section` | `80px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4px,工作规模建立在多种工作基础上, 4 和 8.
-- **脚本**: `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.xxxl}` 40px · `{spacing.section}` 80px.
-- 节垫( 满额带 ) : `{spacing.section}` (80px)桌面上,崩溃为 `{spacing.xxxl}` (40px)在移动中.
-- 内部宣传 padding: `{spacing.xxl}` (32px)桌面上所有侧面。
-- 垂直配置行 padding: `{spacing.xl}` (24px)上/下,各行间有细边线分隔符.
+- **基础单位**：4px，工作尺度基于 4 和 8 的倍数构建。
+- **令牌**：`{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.xxxl}` 40px · `{spacing.section}` 80px。
+- 段落内边距（全 bleed 区域 → 下一区域）：`{spacing.section}` (80px) 在桌面端，移动端收缩为 `{spacing.xxxl}` (40px)。
+- 首屏促销卡片内部间距：`{spacing.xxl}` (32px) 在桌面端所有方向。
+- 配置器行垂直间距：`{spacing.xl}` (24px) 顶部/底部，行之间以细线分隔。
 
 ### 网格与容器
-- **Max content width** ≈ 1440px. Beyond that, content remains centred and the dark/light bands extend full-bleed.
-- **宣传网格** 页面上:a 2- 桌面上的柱形瓦网格, 降为 1- 移动上,每块砖块都是方角(`{rounded.none}`),以摄影或固体颜色为背景.
-- **Vehicle range grids**: 3 to 4 cars per row at desktop, collapsing 2-up at tablet and 1-up at small mobile.
-- **配置符** 使用a fixed 左视窗格( 右视窗格) (~60% 宽度),带有右手滚动选项列表(~40% 宽度),位于桌面上.
+- **最大内容宽度** ≈ 1440px。超出该范围后，内容保持居中，深色/浅色条带延伸至全屏。
+- **首页促销网格**：在桌面端为 2 列的卡片网格，移动设备上缩进至 1 列及以上。每个卡片为方形圆角 (`{rounded.none}`)，背景为摄影图或纯色。
+- **车辆范围网格**：在桌面端每行 3 至 4 辆车，平板设备上缩进至 2 列及以上，小移动设备上缩进至 1 列及以上。
+- **配置器** 在桌面端使用固定左侧可视化面板（~60% 宽度），右侧为可滚动的选项列表（~40% 宽度）。
 
-### 留白规则
-- 白空间是结构的,不是装饰性的. 部分通过颜色阻隔(白 → 黑色) 而不是软垫坡道来分隔.
-- 内置牌和配置列,贴板慷慨但从来不是空洞——品牌是大众市场,因此密度是可以接受的.
-- Hairline `{colors.hairline}` dividers on white surfaces create the sense of catalogue precision; on dark surfaces, `{colors.divider-dark}` carries the same role.
+### 空白空间设计哲学
+- 空白空间是结构性的，而非装饰性的。各部分通过色彩阻隔（白色 → 黑色）分隔，而非软性间距渐变。
+- 在卡片和配置器行内部，间距充足但绝不空旷——品牌定位为大众市场，因此密度是可接受的。
+- 在白色背景上使用细线 `{colors.hairline}` 分隔线，营造目录的精准感；在深色背景上，`{colors.divider-dark}` 扮演相同角色。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — flat | No shadow, no border | Default page surface, full-bleed bands. |
-| 1 — outline | 1px solid `{colors.hairline-strong}` or `{colors.hairline}` | Promo tiles on light, vehicle cards, configurator panels. |
-| 2 — colour-blocked elevation | Surface colour shift (e.g. `{colors.canvas}` card sitting inside a `{colors.surface-soft}` band) | Configurator detail cards, related-content rows. |
-| 3 — dark inversion | Card swaps to `{colors.surface-dark}` against a `{colors.canvas}` band | "Ticari araç" hero promo tiles, lifestyle storytelling cards. |
+| 0 — 平面 | 无阴影，无边框 | 默认页面底色，全开幅带状区域。|
+| 1 — 轮廓线 | 1px 实线 `{colors.hairline-strong}` 或 `{colors.hairline}` | 促销卡片在浅色背景上，车辆卡片，配置面板。|
+| 2 — 颜色块层级 | 底色变化（例如 `{colors.canvas}` 卡片置于 `{colors.surface-soft}` 带状区域内部）| 配置详情卡片，相关内容行。|
+| 3 — 深色反转 | 卡片切换为 `{colors.surface-dark}`，背景为 `{colors.canvas}` 带状区域 | “Ticari araç” 首屏促销卡片，生活方式叙事卡片。|
 
-Drop shadows are extracted from the system but rarely visible on the marketing
-表面,当它们出现时,它们非常微妙(如:~10% 透明度, 2–4px 模糊)
-并用于浮点如配置器的 sticky 简列条。
+虽然能从设计系统中提取投影参数，但在营销页面上
+很少看到投影。即使出现也非常轻微（不透明度约 10%，模糊半径 2–4px），
+用于配置器中吸附的摘要栏等浮层元素。
 
 ### 装饰性深度
-- 红5 首屏乐队使用大气网格化的背景——汽车硅胶后面的紫色至黄色的光线,作为系统唯一的真正的大气深度。 其他地方,深度都是结构(颜色阻塞+轮廓),而不是大气。
-- E-TECH电力列车页面使用光线紫红色对紫色梯度,在切开图后,保留给电动子品牌.
+- R5 首屏用网格渐变营造纵深，车身剪影后方的光晕由紫转粉再转黄。只有这里依靠光影表现空间，其他区域均用色块和轮廓线区分层次。
+- E-TECH 电动动力系统页面在剖面图后方使用明亮的粉到紫渐变，专用于电动子品牌。
 
 ## 形状与圆角
 
@@ -247,23 +233,21 @@ Drop shadows are extracted from the system but rarely visible on the marketing
 | `pill` | `46px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Tiles, vehicle cards, dividers, banner bands, full-bleed images. |
-| `{rounded.xs}` | 2px | Default buttons (primary yellow, secondary black, outline). |
-| `{rounded.sm}` | 3px | Tab panels, small chips. |
-| `{rounded.md}` | 4px | Form labels, inline tags. |
-| `{rounded.pill}` | 46px | Sub-nav pills, "yeni" / "NEW" badges, decorative carousel chips. |
-| `{rounded.full}` | 9999px | Configurator colour swatches, avatar dots. |
+| `{rounded.none}` | 0px | 图片瓷砖、车辆卡片、分隔线、横幅带、全屏图片。|
+| `{rounded.xs}` | 2px | 默认按钮（主色黄色、次色黑色、轮廓按钮）。|
+| `{rounded.sm}` | 3px | 选项卡面板、小型标签。|
+| `{rounded.md}` | 4px | 表单标签、内联标签。|
+| `{rounded.pill}` | 46px | 二级导航胶囊按钮、"yeni" / "NEW" 标记、装饰性轮播标签。|
+| `{rounded.full}` | 9999px | 配置器颜色色块、头像圆点。|
 
-### 图片形状
-- 车辆摄影是 **总是方角** (`{rounded.none}`),没有圆形的车辆首屏镜头,没有软套车卡.
-- 相邻的光谱比组 **16:9** (首屏乐队), **1:1** (平面宣传瓦),和 **4:3** (车辆行距卡) **2:1 宽** 给满血的乐队。
-- 虚构和小剖面提示(如果有的话) `{rounded.full}` 圆形,以与平方几何相对。
+### 摄影几何
+- 车辆摄影始终为**方角**（`{rounded.none}`）。不允许使用圆角车辆首屏图片，不允许使用软边车卡。
+- 长宽比围绕 **16:9**（首屏带），**1:1**（正方形推广卡片），以及 **4:3**（车辆续航卡片）集中分布。生活方式图片有时为 **2:1** 宽度，用于全屏带。
+- 头像和小型头像提示——当存在时——使用 `{rounded.full}` 圆形，以对比整体的方形几何结构。
 
 ## 组件与状态
 
@@ -291,185 +275,167 @@ Drop shadows are extracted from the system but rarely visible on the marketing
 | `sub-nav-pill` | `背景色 {colors.canvas} · 文字色 {colors.ink} · 排版 {typography.button-sm} · 圆角 {rounded.pill} · 内边距 8px 16px` |
 | `footer` | `背景色 {colors.surface-dark} · 文字色 {colors.on-dark} · 排版 {typography.body-sm} · 圆角 {rounded.none} · 内边距 64px 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** ——黄CTA
-- Background `{colors.primary}`, label `{colors.on-primary}`, type `{typography.button-md}`, padding `14px 24px`, `rounded: {rounded.xs}`.
-- 页面上唯一最重要的动作(如"Hemen randevu al","Hesapla","Konfigüratörü başlat").
-- 国家住在这里 `button-primary-pressed` (背景情况) `{colors.primary-deep}`).
+**`button-primary`** — 黄色 CTA
+- 背景 `{colors.primary}`，标签 `{colors.on-primary}`，类型 `{typography.button-md}`，内边距 `14px 24px`，`rounded: {rounded.xs}`。
+- 页面上最重要的单个操作（例如：“立即预约”，“计算”，“启动配置器”）。
+- 按下状态存在于 `button-primary-pressed`（背景 `{colors.primary-deep}`）。
 
-**`button-secondary-dark`** ——固态黑色CTA
-- Background `{colors.surface-dark}`, label `{colors.on-dark}`, type `{typography.button-md}`, `rounded: {rounded.xs}`.
-- 同等字重的二级动作配对 `{component.button-primary}`,或使用黄瓦背景时的主要动作。
+**`button-secondary-dark`** — 实体黑色 CTA
+- 背景 `{colors.surface-dark}`，标签 `{colors.on-dark}`，字体 `{typography.button-md}`，`rounded: {rounded.xs}`。
+- 等字重的次级操作按钮搭配 `{component.button-primary}`，或在黄色背景卡片上使用时作为主操作按钮
 
-**`button-outline-dark`** ——概述光线CTA.
-- Background `{colors.canvas}`, label `{colors.ink}`, 1px solid `{colors.hairline-strong}`, type `{typography.button-md}`, `rounded: {rounded.xs}`.
-- Tertiary action; appears alongside primary/secondary for "Detayları gör", "Modeller", etc.
+**`button-outline-dark`** — 在浅色背景上的轮廓型 CTA
+- 背景 `{colors.canvas}`，标签 `{colors.ink}`，1px 实线 `{colors.hairline-strong}`，类型 `{typography.button-md}`，`rounded: {rounded.xs}`
+- 次级操作；与主操作/次级操作并列出现，用于“Detayları gör”、“Modeller”等场景
 
-**`button-outline-light`** —— 概述暗色的CTA.
-- Background `{colors.surface-dark}`, label `{colors.on-dark}`, 1px solid `{colors.on-dark}`, type `{typography.button-md}`, `rounded: {rounded.xs}`.
-- 暗黑的黑幕对等 `{component.button-outline-dark}`.
+**`button-outline-light`** — 在深色背景上的轮廓型 CTA
+- 背景 `{colors.surface-dark}`，标签 `{colors.on-dark}`，1px 实线 `{colors.on-dark}`，类型 `{typography.button-md}`，`rounded: {rounded.xs}`
+- `{component.button-outline-dark}` 的深色画布对应版本
 
-**`button-pill`** — sub-nav 芯片
-- Background `{colors.canvas}`, label `{colors.ink}`, 1px solid `{colors.hairline-strong}`, type `{typography.button-sm}`, `rounded: {rounded.pill}`, height 36px.
-- The only place the system uses a pill — for top-level filter chips ("Servis & randevu", "Sahiplik dönemi geçişi", "Kampanyalar") and configurator tab switches.
+**`button-pill`** — 二级导航标签
+- 背景 `{colors.canvas}`，标签 `{colors.ink}`，1px 实线 `{colors.hairline-strong}`，类型 `{typography.button-sm}`，`rounded: {rounded.pill}`，高度 36px
+- 系统中唯一使用胶囊形的场景 — 用于顶级筛选标签（“Servis & randevu”、“Sahiplik dönemi geçişi”、“Kampanyalar”）和配置器标签切换
 
-**`button-icon-square`** — small icon button
-- Background `{colors.canvas}`, 1px solid `{colors.hairline-strong}`, `rounded: {rounded.xs}`, 40×40px square.
-- 木马箭,合用,语言切换器.
+**`button-icon-square`** — 小型图标按钮
+- 背景 `{colors.canvas}`，1px 实线 `{colors.hairline-strong}`，`rounded: {rounded.xs}`，40×40px 正方形
+- 轮播图箭头、分享按钮、语言切换器
 
 ### 卡片与容器
 
-**`promo-tile-light`** ——白宣传瓦
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.heading-lg}`, padding `{spacing.xxl}`, `rounded: {rounded.none}`.
-- 使用在主页 2- 上面的"Hybrid araç modeleri","binek araç sat kampanyalar"的牌子。
+**`promo-tile-light`** — 白色推广卡片
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.heading-lg}`，内边距 `{spacing.xxl}`，`rounded: {rounded.none}`
+- 用于首页 2 及以上网格中的“Hybrid araç modelleri”、“binek araç satış kampanyaları”卡片
 
-**`promo-tile-dark`** ——黑色宣传瓦片
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, type `{typography.heading-lg}`, padding `{spacing.xxl}`, `rounded: {rounded.none}`.
-- Lifestyle / commercial-vehicle storytelling tiles ("ticari araç satış kampanyaları").
+**`promo-tile-dark`** — 黑色促销卡片
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`，类型 `{typography.heading-lg}`，内边距 `{spacing.xxl}`，`rounded: {rounded.none}`。
+- 生活方式/商用车辆叙事卡片（"ticari araç satış kampanyaları"）。
 
-**`promo-tile-yellow`** ——强调色促销瓦片
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.heading-lg}`, padding `{spacing.xxl}`, `rounded: {rounded.none}`.
-- 单曲"PARLAK SARI" / "Sunlight Yellow" 关注瓦,主播一个竞选乐队. Reserved——通常每页最多一首.
+**`promo-tile-yellow`** — 强调色促销卡片
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，类型 `{typography.heading-lg}`，内边距 `{spacing.xxl}`，`rounded: {rounded.none}`。
+- 唯一的“PARLAK SARI”/“阳光黄”注意力卡片，用于锚定活动带。预留 — 通常每页最多一个。
 
-**`vehicle-card`** ——汽车上市卡
-- Background `{colors.canvas}`, full-bleed product photography on top, text below, `rounded: {rounded.none}`, no outer border.
-- 包括车辆名称(`{typography.heading-md}`),变体字幕(`{typography.body-sm}`),并有一个跟踪箭头的图标。
+**`vehicle-card`** — 车辆列表卡片
+- 背景 `{colors.canvas}`，顶部为全屏产品摄影，下方为文字，`rounded: {rounded.none}`，无外边框。
+- 包含车辆名称（`{typography.heading-md}`），变体副标题（`{typography.body-sm}`），以及一个尾部箭头图标。
 
-**`hero-banner`** ——满血首屏.
-- Background `{colors.surface-dark}` with full-bleed photo or atmospheric gradient, content stacked left, type `{typography.display-xl}` for the title.
-- "SCENIC E-TECH ELEKTRİKLİ" hero on the homepage.
+**`hero-banner`** — 全屏主视觉
+- 背景 `{colors.surface-dark}`，包含全屏图片或氛围渐变，内容左对齐堆叠，标题使用 `{typography.display-xl}` 字体。
+- 首页的“SCENIC E-TECH ELEKTRİKLİ”主视觉。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——默认输入
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, 1px bottom border `{colors.hairline-strong}`, `rounded: {rounded.none}`, padding `{spacing.sm} {spacing.md}`, height 48px.
-- 输入故意最小——上边和侧边无边,下边单细边线——保持目录感.
+**`text-input`** — 默认输入框
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.body-md}`，1px 底部边框 `{colors.hairline-strong}`，`rounded: {rounded.none}`，内边距 `{spacing.sm} {spacing.md}`，高度 48px。
+- 输入框刻意保持极简 — 顶部和侧面无边框，底部仅有一条细线 — 保持目录感。
 
-### 配置符
+### 配置器
 
-**`configurator-row`** — option list row
-- Background `{colors.canvas}`, separator hairline `{colors.hairline}` between rows, padding `{spacing.xl}` top/bottom, type `{typography.body-md}`.
-- 配置器上的右侧滚动列表:"kasa tipi","motor seçimi","versiyon seçimi","renk seçenekleri"等.
+**`configurator-row`** — 选项列表行
+- 背景 `{colors.canvas}`，行间分隔线为 `{colors.hairline}`，上下内边距 `{spacing.xl}`，字体 `{typography.body-md}`。
+- 配置器中的右侧滚动列表：“kasa tipi”，“motor seçimi”，“versiyon seçimi”，“renk seçenekleri” 等。
 
-**`configurator-swatch`** — circular 颜色选择
-- Background `{colors.surface-soft}` (or the actual car colour), `rounded: {rounded.full}`, 56×56px.
-- 用于彩色选择。 活动状态添加 a 1px 固态 `{colors.hairline-strong}` 戒指,你给我打电话
+**`configurator-swatch`** — 圆形颜色选择器
+- 背景 `{colors.surface-soft}`（或实际车辆颜色），`rounded: {rounded.full}`，56×56px。
+- 用于油漆颜色选择。激活状态添加一个 1px 的实心 `{colors.hairline-strong}` 圆环。
 
 ### 导航
 
-**`nav-bar`** ——顶端导航(桌面).
-- Background `{colors.canvas}`, type `{typography.button-md}`, height 60px, hairline `{colors.hairline}` bottom border.
-- Left: diamond logomark. Centre: top-level nav ("Modeller", "Hizmetler", "Renault Yaşamı", "MyRenault"). Right: language switcher + login icon.
+**`nav-bar`** — 顶部导航（桌面端）
+- 背景 `{colors.canvas}`，字体 `{typography.button-md}`，高度 60px，底部为 `{colors.hairline}` 的细线边框。
+- 左侧：菱形Logo。中央：一级导航（“Modeller”，“Hizmetler”，“Renault Yaşamı”，“MyRenault”）。右侧：语言切换器 + 登录图标。
 
-**`nav-bar`** (移动)
-- 同样的高度 60px,将中心导航崩溃成汉堡图标。Logo 左边,登录右边。
+**`nav-bar`**（移动端）
+- 高度相同 60px，中心导航折叠为汉堡图标。Logo 保持在左侧，登录按钮保持在右侧。
 
-**`sub-nav-pill`** 避孕药型 sub-nav
-- Pill chips set in a horizontal scroll bar between hero and content body (e.g. "Servis & randevu", "Sahiplik dönemi geçişi", "Kampanyalar"), `{component.button-pill}` styling.
+**`sub-nav-pill`** — 胶囊式子导航
+- 胶囊芯片水平排列在首屏主视觉与正文内容之间（例如：“Servis & randevu”，“Sahiplik dönemi geçişi”，“Kampanyalar”），采用 `{component.button-pill}` 样式。
 
 ### 标志性组件
 
-**`badge-new`** -"yeni"徽章 - 亚尼徽章
-- Background `{colors.primary}`, label `{colors.on-primary}`, type `{typography.button-md}`, `rounded: {rounded.full}`, padding `6px 14px`.
-- 被困在新车卡左下方
+**`badge-new`** — “yeni” 标签
+- 背景 `{colors.primary}`，标签内容 `{colors.on-primary}`，字体 `{typography.button-md}`，`rounded: {rounded.full}`，内边距 `6px 14px`。
+- 固定在新车卡片左下角。
 
-**`footer`** ——全球页脚
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, type `{typography.body-sm}`, padding `64px 24px`.
-- 由三栏法律/快速链接/本地网格在单行版权行上方分隔 `{colors.divider-dark}`.
+**`footer`** — 全局页脚
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`，字体 `{typography.body-sm}`，内边距 `64px 24px`。
+- 三列法律/快捷链接/语言区域，上方以 `{colors.divider-dark}` 分隔，下方为单行版权行。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到汽车选购时，保持“黑白亮黄汽车图录”的视觉层次。用于低刺激阅读前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}` 专用于主操作按钮、"yeni"/"NEW" 标签，以及每个区块最多一个强调促销卡片 — `{component.promo-tile-yellow}` 故意罕见。
+- 仅将 `{colors.primary}` 与 `{colors.on-primary}` 文字搭配使用。黄色加白色组合被禁止。
+- 所有内容使用 **NouvelR** 字体 — 不使用次级衬线体，不使用手写体，不使用装饰性斜体。
+- 大标题保持 `{typography.display-xl}` 字重 700，字距 `lineHeight: 0.95`，以确保多行换行时紧密堆叠。
+- 所有标准按钮使用 `{rounded.xs}`（2px） — 近乎扁平的圆角是品牌特征的一部分。
+- 在 `{colors.canvas}` 与 `{colors.surface-dark}` 之间切换完整区块，以形成叙事节奏。避免使用中灰作为板块背景。
+- 车辆摄影以全屏形式展示于 `{component.vehicle-card}` 内，文字内容堆叠在下方，绝不叠加。
+- 仅将 `{component.sub-nav-pill}`（`{rounded.pill}`）用于次级导航和小型筛选行 — 绝不允许用于主操作按钮。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 仅限初级CTA,"yeni"/"NEW"徽章,每个乐队最多一个强调色促动瓦片—— `{component.promo-tile-yellow}` 故意难得的
-- 平对 `{colors.primary}` 仅使用 `{colors.on-primary}` 文本。黄+白是被禁止的。
-- Set everything in **NouvelR** — no secondary serif, no script, no decorative italic.
-- Hold display headlines at `{typography.display-xl}` weight 700 with `lineHeight: 0.95` so they stack tightly on multi-line wraps.
-- 使用 `{rounded.xs}` (2px)在每个标准按钮上——近平角是品牌的一部分.
-- 切换到间距的完整带 `{colors.canvas}` 和 `{colors.surface-dark}` 避免中灰作为节拍的背景
-- Show vehicle photography full-bleed inside `{component.vehicle-card}` with copy stacked beneath, never overlaid.
-- 使用 `{component.sub-nav-pill}` (`{rounded.pill}`仅用于 sub-nav 和小滤波行——从不为主 CTA 。
-
-### 应避免的做法
-- Don't introduce a secondary accent colour. Yellow is the only brand accent; semantic colours (`{colors.error}`, `{colors.success}`, `{colors.warning}`) are functional, not decorative.
-- Don't round vehicle cards or promo tiles. Square-cornered photography is core to the brand expression.
-- Don't soften body weights to 500 or 600 — the system relies on the 400 / 700 contrast.
-- 不许申请 `{colors.primary}` 以每个波段的单音片以外的文字或大表面表示。
-- Don't add atmospheric gradient washes outside the dedicated R5 / E-TECH hero contexts.
-- Don't pair light grey text on white. Body text steps through `{colors.body}`, `{colors.charcoal}`, `{colors.mute}` — `{colors.ash}` and `{colors.stone}` are reserved for placeholders and disabled states.
-- 车辆卡或宣传牌上不要加入投影——系统在目录级别上是无阴影的.
+### 不做
+- 不引入次级强调色。黄色是唯一品牌强调色；语义色（`{colors.error}`，`{colors.success}`，`{colors.warning}`）仅具功能性，不具装饰性。
+- 不对车辆卡片或促销卡片做圆角处理。方形边角是品牌表达的核心。
+- 不将正文字重软化至 500 或 600 — 系统依赖于 400 / 700 的对比度。
+- 不将 `{colors.primary}` 应用于正文文本或超出单个强调卡片的大型表面。
+- 不在除专用 R5 / E-TECH 首屏场景外添加氛围渐变效果。
+- 不将浅灰色文本置于白色背景上。正文文本逐步过渡于 `{colors.body}`、`{colors.charcoal}`、`{colors.mute}` — `{colors.ash}` 和 `{colors.stone}` 仅用于占位符及禁用状态。
+- 不为车辆卡片或促销卡片添加阴影 — 系统在目录层级上无阴影。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Desktop XL | ≥ 1440px | Full max-width container, 3–4 column vehicle grid, 2-up promo tile grid. |
-| Desktop | 1280–1439px | Same layout, container shrinks to viewport with `{spacing.xl}` side padding. |
-| Tablet Large | 1024–1279px | Vehicle grid drops to 3-up, configurator left/right panes resize to 55/45. |
-| Tablet | 768–1023px | Promo tile grid collapses to 2-up, sub-nav pills become horizontal scroll. |
-| Mobile Large | 426–767px | Vehicle grid 2-up, configurator switches to stacked panes (visualisation on top, options below), nav collapses to hamburger. |
-| Mobile | ≤ 425px | All grids 1-up, hero `{typography.display-xl}` clamps to ~40px, section padding `{spacing.section}` collapses to `{spacing.xxxl}`. |
+| 桌面 XL | ≥ 1440px | 全宽容器，3–4 列车辆网格，2 及以上促销卡片网格。 |
+| 桌面 | 1280–1439px | 相同布局，容器缩小至视口，左右各保留 `{spacing.xl}` 侧边间距。 |
+| 大平板 | 1024–1279px | 车辆网格降至 3 列以上，配置器左右面板调整为 55/45。 |
+| 平板 | 768–1023px | 促销卡片网格收缩至 2 列以上，子导航胶囊变为水平滚动。 |
+| 大手机 | 426–767px | 车辆网格降至 2 列以上，配置器切换为堆叠面板（可视化在上，选项在下），导航折叠为汉堡菜单。 |
+| 移动端 | ≤ 425px | 所有网格 1 列及以上，首屏主视觉 `{typography.display-xl}` 被限制至 ~40px，节区内边距 `{spacing.section}` 缩小至 `{spacing.xxxl}`。|
 
-### 触控区域
-- 最少所有按钮 44×44px 移动; 默认 `{component.button-primary}` 谓 48px 高高,舒适地超过WCAG AAA.
-- `{component.sub-nav-pill}` (36px) 被撞到(或) 40px 高的移动通过增加的垂直垫。
-- `{component.button-icon-square}` (40px) 处于WCAG AA的最低水平,并且仍然可以开采,但应当成长为 44px 用作主要导航控制。
+### 触摸目标
+- 所有按钮在移动端的最小尺寸为 44×44px；默认尺寸 `{component.button-primary}` 为 48px 高，舒适地满足 WCAG AAA 标准。
+- `{component.sub-nav-pill}` (36px) 在移动端通过增加垂直内边距被提升至 40px 高。
+- `{component.button-icon-square}` (40px) 保持在 WCAG AA 最低标准且仍可点击，但当作为主要导航控件使用时应扩展至 44px。
 
-### 窄屏布局调整
-- 顶级导航崩溃到汉堡 < 1024px; 标志和登录图标仍固定在上。
-- 2- 上推网格崩溃 1- 上边 < 768px; 砖块垫片缩进 `{spacing.xxl}` 改为: `{spacing.lg}`.
-- 配置器从侧面切换到堆叠 < 1024px,可视化 钉在卷轴上的视门顶端。
-- 显示头条夹 : `{typography.display-xl}` 56px → 40px → 32px 穿过断点梯子
-- Sub-nav 胶囊形从包装行转换为水平滚动扶轮, 位置为 < 768px.
+### 压缩策略
+- 一级导航在小于 1024px 时折叠为汉堡菜单；logo 和登录图标保持固定位置。
+- 促销网格在小于 768px 时从 2 列缩减为 1 列；卡片内边距从 `{spacing.xxl}` 缩减至 `{spacing.lg}`。
+- 配置器在 < 1024px 时从并排切换为堆叠布局，视觉化内容在滚动时始终固定在视口顶部。
+- 标题显示截断：`{typography.display-xl}` 56px → 40px → 32px 在断点层级中依次变化。
+- 二级导航胶囊按钮在 < 768px 时从包裹行转换为水平滚动轨道。
 
-### 图片适配
-- Vehicle photography is served at 1.5× and 2× DPR; below 768px, the system swaps to a portrait-oriented composition where art direction allows.
-- Hero atmospheric gradients (R5, E-TECH) load lazily after primary content; they are not blocking.
-- 生命风格/商业摄影 `{component.promo-tile-dark}` 保持不变 16:9 横跨断点架设,切入而非信箱.
+### 图片行为
+- 车辆摄影以 1.5× 和 2× 的 DPR 加载；在 768px 以下，系统切换为竖向构图，由艺术指导决定。
+- 首屏氛围渐变（R5，E-TECH）在主内容加载后延迟加载；不会造成阻塞。
+- 生活方式/商业摄影在 `{component.promo-tile-dark}` 中保持各断点下的相同 16:9 构图，向内裁剪而非加黑边。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次关注一个组件。大多数组件共享 `{rounded.xs}`, `{colors.canvas}` / `{colors.surface-dark}`,以及 NouvelR ——只有角色特定标志(.`{colors.primary}`, `{component.promo-tile-yellow}`)变体之间的移位.
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.pill}`)——不要用句子解释.
-3. 运行 `npx @google/design.md lint DESIGN.md` ; 孤箱警告会在未使用条目上船前捕获。
-4. 添加新的变体作为单独的条目( Q) :`-pressed`, `-disabled`, `-outline`)——不要用散文埋没.
-5. 默认体型为 `{typography.body-md}`; 联系范围 `{typography.subtitle}` 只在首屏字幕和领头段落上
-6. 保留 `{colors.primary}` 稀有——如果每个视图中出现一个以上的黄色元素,询问其中之一是否应降为 `{colors.surface-dark}` 或 `{colors.canvas}` 换成是的
+1. 一次只聚焦一个组件。大多数组件共享 `{rounded.xs}`、`{colors.canvas}` / `{colors.surface-dark}`，以及 NouvelR —— 只有角色特定的令牌（`{colors.primary}`、`{component.promo-tile-yellow}`）在变体之间发生变化。
+2. 直接引用组件名称和令牌 (`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.pill}`) — 不得改写。
+3. 编辑后运行`npx @google/design.md lint DESIGN.md`；孤儿令牌警告将在内容发布前捕获未使用的条目。
+4. 新增变体作为独立条目 (`-pressed`, `-disabled`, `-outline`) — 不要埋藏在正文之中。
+5. 默认正文类型为 `{typography.body-md}`；仅在首屏副标题和首段段落中使用 `{typography.subtitle}`。
+6. 保持 `{colors.primary}` 的稀有性 — 如果每个视口出现超过一个黄色元素，需确认是否其中一个应降级为 `{colors.surface-dark}` 或 `{colors.canvas}`。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- 活动/压电的视觉状态在静态表面没有始终一致的观测; `button-primary-pressed` 文档中提取的暗黄色值,但没有任何其他组件有被按下被提升到YAML的变体。
-- Drop-shadow values exist in the extracted tokens but are rarely surfaced visually; only the configurator's sticky summary bar uses them on the captured pages.
-- MyRenault应用表面(登录产品)是这种提取的超出范围——只有公共营销布有记载.
-- Form-field 焦点样式不提取;系统可能依赖于更厚的底边框, 位置为 `{colors.ink}`,但从图像上看,这些内容在被捕获的页面上并未得到证实。
+- 活跃/按下状态在静态界面中无法一致观察到；`button-primary-pressed` 记录了提取出的深黄色值，但其他组件未将按下变体提升至 YAML。
+- 投影值存在于提取的令牌中，但很少在视觉上呈现；仅配置器的固定摘要栏在捕获页面中使用它们。
+- MyRenault 应用程序的登录产品界面（已登录状态）不包含在本次提取范围内——仅对公开营销视图进行记录。
+- 表单字段聚焦样式未被提取；系统可能依赖于底部更粗的边框在 `{colors.ink}`，但该视觉效果在捕获页面中未得到确认。
 
 ## 设计词元原值
 

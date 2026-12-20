@@ -1,29 +1,25 @@
 # DJI · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　高亮背景上放大设备实拍，镜头参数使用紧凑分组。操作区与影像区域边界明确。
 
+大疆官网的设计如同一个明亮照明的产品展厅。页面是一张纯白色的页面底色（`{colors.canvas}`），从边缘到边缘铺满工作室摄影：一个全高度的首屏轮播图，展示单一主力产品，背景为深色或天空色，随后是两列并列的方形产品卡片，卡片之间以细窄的白色栏间距（gutter）分隔，每个卡片为无人机、稳定器或麦克风的柔和灰度渲染图，其名称以大号、轻量级的字型风格文字置于上方。文本从不使用纯黑色；采用 Open Sans 字体，以接近黑色的墨色（`{colors.ink}`）呈现，通过分层透明度处理，并略微收紧字距，使标题显得紧凑且经过精心设计。
 
+色彩几乎仅用于表示操作。每一个交互式胶囊按钮（导航栏的“商店”按钮、“立即购买”、型号选择器、“在哪里购买”）均填充单一工程蓝（`{colors.primary}`），而次要操作则为细黑边胶囊。商店以稍亮的蓝色（`{colors.store-blue}`）和“加入购物车”的浅色搭配标签，强化了这一理念。一个微小的焦糖橙标签（`{colors.tier-orange}`）标注产品等级，如“旗舰”或“高级”；这是品牌网站上唯一的暖色强调色。
 
-**中文初译与保留英文 · 待复核**
+页面保持清晰的节奏：顶部公告栏和白色导航栏、摄影风格的图块、居中的标题区域、对比或编辑类网格、浅灰色功能链接带，以及深灰底栏（`{colors.footer}`）。商店保留这一基本结构，增加了商业元素：8px 选项卡片配以 2px 蓝色选择环、橙色角落徽章、固定白色购买栏、方形黑色媒体图块用于功能叙事，以及浅灰色底栏。
 
-DJI's site works like a brightly lit product showroom. The page is a white canvas (`{colors.canvas}`) tiled edge to edge with studio photography: a full-height hero carousel of a single hero product over dark or sky backdrops, then a two-up grid of square-cornered product tiles separated by thin white gutters, each tile a soft grey render of a drone, gimbal or microphone with its name set as large, light-weight wordmark-style type above it. Text is never pure black; it is Open Sans in a near-black ink (`{colors.ink}`) at stepped opacities, tracked slightly tight so headings read compact and engineered.
-
-颜色几乎只用于动作。每颗交互式胶囊形(导航存储按钮“Buy Now”,模型选择器“Where to Buy”)都装有单一的工程蓝色(`{colors.primary}`),而次要动作则是薄的黑线胶囊形. 店家用略亮的蓝色(英语:`{colors.store-blue}`)和"加到卡"的苍白色伴奏,一个小的烧橙标签(英语:`{colors.tier-orange}`),标注"旗舰"或"先进"等产品等级;是品牌网站唯一热门强调色.
-
-页面有明确的节奏:公告栏和白色导航、照相瓦、以中心为主的节点、比较或编辑网格、灰色的特征链接带和木炭页脚(`{colors.footer}`商店保存着骨架,但增加了商业家具: 8px 带有一个选项卡 2px 蓝色选择戒指 橙角徽章 蓝色选择戒指 sticky 白色购买栏,方形黑色介质瓦片用于故事故事,以及一个浅灰色页脚.
-
-**关键特征 :**
-- Photography-first: full-bleed hero carousel and square, gutter-separated product tiles on `{colors.canvas}`; UI chrome stays out of the way.
-- One action colour: `{colors.primary}` on the brand site and `{colors.store-blue}` in the store; every CTA is a pill (`{rounded.xl}`, `{rounded.xxl}`, `{rounded.full}`).
-- 次要行动是: 1px `{colors.ink}` 轮廓胶囊形(`button-outline`首屏CTA是白鬼胶囊形 而不是摄影`button-hero-ghost`).
-- Open Sans 整个过程中,跟踪紧凑(大约 −0.02em 身体,为 −0.03em 标题),加字重 600 标题和标题 400 其它一切的都一样
-- 墨水在顶端的不透明度 : `{colors.ink}`, `{colors.ink-secondary}`, `{colors.ink-tertiary}`.
-- Small `{colors.tier-orange}` eyebrows mark product rank; orange never fills a button.
-- 页面节奏:公告栏,导航,图片首屏,产品牌,以网格为中心标题, `{colors.canvas-soft}` 功能链接带, `{colors.footer}` 脚足.
+**关键特性：**
+- 摄影优先：全屏首屏轮播图和在 `{colors.canvas}` 上以栏间距分隔的方形产品图块；UI 元素保持低调不突兀。
+- 单一操作色：品牌网站使用 `{colors.primary}`，商店使用 `{colors.store-blue}`；每个 CTA 均为胶囊按钮（`{rounded.xl}`、`{rounded.xxl}`、`{rounded.full}`）。
+- 次要操作为 1px `{colors.ink}` 轮廓胶囊形（`button-outline`）；首屏主操作按钮为白色透明胶囊形叠加在摄影图上（`button-hero-ghost`）。
+- 全文使用 Open Sans，字距紧凑（正文约 −0.02em，标题约 −0.03em），标题字重为 600，其余部分字重为 400。
+- 墨色采用阶梯透明度：`{colors.ink}`，`{colors.ink-secondary}`，`{colors.ink-tertiary}`。
+- 小型 `{colors.tier-orange}` 眉毛标记产品排名；橙色绝不填满按钮。
+- 页面节奏：公告栏、导航栏、摄影首屏、产品卡片、居中标题搭配网格，`{colors.canvas-soft}` 特性链接带，`{colors.footer}` 底部栏。
 
 ## 配色
 
@@ -64,42 +60,40 @@ DJI's site works like a brightly lit product showroom. The page is a white canva
 | `input-border` | `#d4d7d9` | `专用色，参照下文` |
 | `control-border` | `#cccccc` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+参考页面：dji.com 首页、相机-无人机分类页、店铺产品页。
 
-Source pages: dji.com home, the camera-drones category page, and a store product page.
+### 品牌与强调色
+- **DJI蓝**（`{colors.primary}` — #0070d5）：品牌站点操作色：导航栏“店铺”胶囊、"Buy Now" 胶囊、激活型号选择器、"Where to Buy" 胶囊以及公告栏链接。
+- **店铺蓝**（`{colors.store-blue}` — #0060ef）：店铺操作色：Buy Now、加入购物车标签、选中选项环、DJI Care 标签以及内联店铺链接。
+- **店铺蓝浅调**（`{colors.store-blue-tint}` — #deeafd）：加入购物车的浅色填充。
+- **在蓝**（`{colors.on-primary}`）：蓝色背景上的白色标签和深色胶囊，以及摄影图上的首屏文字。
+- **链接蓝**（`{colors.link-blue}` — #1890ff）：产品与探索卡片上的“Learn More ›”和“Buy Now ›”文本链接。
+- **橙色层级** (`{colors.tier-orange}` — #be4e04): 标记产品排名的细小眉线。
+- **徽章橙色** (`{colors.badge-orange}` — #fa8c16): 高亮店铺选项上的角落徽章。
 
-### 品牌色与强调色
-- **DJI 蓝色** (`{colors.primary}` — #0070d5:品牌现场动作颜色:Nav Store胶囊形,"买现在"胶囊形,主动型号选择器,"买哪里"胶囊形和"买哪里"胶囊形. announcement-bar 链接。
-- **存储蓝色** (`{colors.store-blue}` — #0060ef:商店的动作颜色: 购买, 添加到墨盒标签, 选中的选项环, 以及 DJI 护理标签和内置商店链接。
-- **存储蓝丁** (`{colors.store-blue-tint}` — #deeafd: 给Cart添加的苍白填充.
-- **蓝色** (`{colors.on-primary}`:蓝色和深色胶囊形上的白色标签,以及首屏文字比摄影更优美.
-- **Link Blue** (`{colors.link-blue}` — #1890ff): "Learn More ›" and "Buy Now ›" text links on product and explore cards.
-- **橙色水平** (`{colors.tier-orange}` — #be4e04:小眉纹,标出产品等级.
-- **徽章橙色** (`{colors.badge-orange}` — #fa8c16: 突出显示的商店选项上的角徽章.
+### 界面底色
+- **画布** (`{colors.canvas}`): 页面背景、导航栏、卡片、购买条。
+- **软画布** (`{colors.canvas-soft}` — #f7f9fa): 特性链接带、店铺面板、In the Box 图片块、脚注面板和店铺底部。
+- **面板** (`{colors.panel}` — #f6f8f9): 产品优势面板。
+- **雾化** (`{colors.fog}` — #f5f5f5): 探索更多带、产品卡片背景和“其他地区”胶囊形按钮。
+- **公告** (`{colors.announce}` — #fafafa): 公告栏和分类图标条。
+- **媒体黑色** (`{colors.media-black}`): 店铺特色媒体图块。
+- **底部栏** (`{colors.footer}` — #272727)，含 **底部胶囊** (`{colors.footer-pill}` — #383838) 和 **底部分隔线** (`{colors.footer-divider}` — #414141)。
+- **线条**: `{colors.hairline}` (#f0f0f0) 选项标签轨道，`{colors.divider}` (#e8e8e8) 常见问题和购买条规则，`{colors.card-border}` (#d9d9d9) 选项卡片，`{colors.dashed-border}` (#dddddd) 不可用选项，`{colors.input-border}` (#d4d7d9) 店铺邮箱字段，`{colors.control-border}` (#cccccc) 步进器和复选框。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}`:页背景,导航,卡片,购买栏.
-- **软画帘** (`{colors.canvas-soft}` — #f7f9fa: 特性链接带,存储面板,在Box牌片中,脚注面板和存储页脚.
-- **小组讨论会** (`{colors.panel}` — #f6f8f9:产品收益面板.
-- **雾** (`{colors.fog}` — #f5f5f5:探索更多乐队, product-card 其它地区胶囊形
-- **宣布内容** (`{colors.announce}` — #fafafa: 公告栏和分类图标条.
-- **黑色媒体** (`{colors.media-black}`:存储特性介质牌.
-- **Footer** (`{colors.footer}` — #272727), with **Footer Pill** (`{colors.footer-pill}` — #383838) and **Footer Divider** (`{colors.footer-divider}` — #414141).
-- **Lines**: `{colors.hairline}` (#f0f0f0) tab track, `{colors.divider}` (#e8e8e8) FAQ and purchase-bar rules, `{colors.card-border}` (#d9d9d9) option cards, `{colors.dashed-border}` (#dddddd) unavailable option, `{colors.input-border}` (#d4d7d9) store email field, `{colors.control-border}` (#cccccc) steppers and checkboxes.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #262626:标题和身体在白色上.
-- **墨水中学** (`{colors.ink-secondary}` — #595959: 二级副本,不活动标签.
-- **墨水第三层** (`{colors.ink-tertiary}` — #8c8c8c): product-tile 眉间.
-- **存储墨水** (`{colors.store-ink}` — #333333: 存储产品和选项标题.
-- **Graphite** (`{colors.graphite}` — #3b3e40): store body copy and section headings.
-- **导航墨水** (`{colors.nav-ink}` — #303233:白色头部的导航标签.
-- **标 题** (`{colors.slate}` — #6c7073:存储页脚链接和暗页脚的野外边界.
-- **钢** (`{colors.steel}` — #9fa3a6: 比较表中的 spec 标题。
-- **Footer Link** (`{colors.footer-link}` — #b3b3b3): links on the charcoal footer.
+### 文字
+- **墨色** (`{colors.ink}` — #262626): 白底上的标题和正文。
+- **次墨色** (`{colors.ink-secondary}` — #595959): 次要文案、未激活的标签。
+- **三墨色** (`{colors.ink-tertiary}` — #8c8c8c): 产品图块的眉线。
+- **店铺墨色** (`{colors.store-ink}` — #333333): 店铺产品和选项标题。
+- **Graphite** (`{colors.graphite}` — #3b3e40): 存储正文内容和栏目标题。
+- **Nav Ink** (`{colors.nav-ink}` — #303233): 白色头部导航标签。
+- **Slate** (`{colors.slate}` — #6c7073): 存储页脚链接和深色页脚的字段边框。
+- **Steel** (`{colors.steel}` — #9fa3a6): 比较表中的规格说明。
+- **Footer Link** (`{colors.footer-link}` — #b3b3b3): 黑色页脚上的链接。
 
 ### 语义色
-- **错误** (`{colors.error}` — #f5222d):"Out of Stock"在无法使用的商店选项上.
+- **Error** (`{colors.error}` — #f5222d): “缺货”显示在不可用的商店选项上。
 
 ## 字体排版
 
@@ -129,44 +123,42 @@ Source pages: dji.com home, the camera-drones category page, and a store product
 | `footer-heading` | `Open Sans` | `12px` | `500` | `2.0` | `0` |
 | `micro` | `Open Sans` | `10px` | `600` | `1.8` | `-0.2px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**Open Sans** 分级来自大小和狭小的字重范围(400 用于身体、链接和按钮; 500 特征标题; 600 标题和存储标题)。 Letter-spacing 持续为负数: −0.02em 体型和体型 −0.03em ,在标题大小上,它使类型具有紧凑的技术感觉。照片牌上较大的产品名称作为标志型的艺术品出现,而不是类型尺度的一部分。
+**Open Sans** 是品牌网站和商店中唯一的字体族。层级通过大小和狭窄的字重范围实现（400 用于正文、链接和按钮；500 用于功能标题；600 用于标题和商店名称）。字间距始终为负值：正文尺寸约为 −0.02em，标题尺寸约为 −0.03em，使字体呈现出紧凑、技术感的风格。照片卡片上的大产品名称作为标志艺术呈现，不属于字体层级。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 48px | 600 | 1.08 | −1.44px | Category page title ("Camera Drones") |
-| `{typography.display}` | 40px | 600 | 1.2 | −1.2px | Section headings ("Popular Drone Comparisons", "Explore More") |
-| `{typography.spec-value}` | 40px | 400 | 1.2 | −1.2px | Comparison spec values ("1063 g", "100 MP") |
-| `{typography.heading}` | 32px | 600 | 1.125 | −0.96px | Store product title, store and home section headings |
-| `{typography.card-title-lg}` | 32px | 500 | 1.125 | 0 | Field-card titles over photography |
-| `{typography.news-title}` | 28px | 600 | 1.14 | 0 | Editorial/news card titles |
-| `{typography.title-md}` | 24px | 600 | 1.17 | −0.72px | Explore card titles |
-| `{typography.product-name}` | 24px | 400 | 1.17 | −0.72px | Model names in the comparison table |
-| `{typography.price}` | 20px | 600 | 1.2 | −0.4px | Purchase-bar price |
-| `{typography.subhead}` | 20px | 600 | 1.2 | −0.6px | Store sub-sections ("Select Option") |
-| `{typography.feature-title}` | 20px | 500 | 1.4 | 0 | Feature-link band titles |
-| `{typography.option-title}` | 18px | 600 | 1.33 | −0.36px | Store option titles |
-| `{typography.body}` | 16px | 400 | 1.5 | −0.32px | Body copy, card text links |
-| `{typography.button}` | 16px | 400 | 1.25 | −0.32px | Pill button labels |
-| `{typography.faq}` | 16px | 600 | 1.5 | −0.32px | FAQ questions |
-| `{typography.ui}` | 14px | 400 | 1.43 | −0.28px | Tabs, store lists, hero ghost labels, inline links |
-| `{typography.nav}` | 14px | 400 | 1.0 | −0.28px | Top navigation and nav pills |
-| `{typography.caption}` | 12px | 400 | 1.33 | −0.24px | Tier eyebrows, category labels, footnotes |
-| `{typography.badge}` | 12px | 600 | 1.33 | −0.24px | Option corner badge |
-| `{typography.footer-heading}` | 12px | 500 | 2.0 | 0 | Footer column headings |
-| `{typography.micro}` | 10px | 600 | 1.8 | −0.2px | DJI Care tag |
+| `{typography.display-xl}` | 48px | 600 | 1.08 | −1.44px | 分类页标题（“相机无人机”） |
+| `{typography.display}` | 40px | 600 | 1.2 | −1.2px | 栏目标题（“热门无人机对比”、“探索更多”） |
+| `{typography.spec-value}` | 40px | 400 | 1.2 | −1.2px | 对比规格值（“1063 g”，“100 MP”） |
+| `{typography.heading}` | 32px | 600 | 1.125 | −0.96px | 商品标题，店铺与首页部分标题 |
+| `{typography.card-title-lg}` | 32px | 500 | 1.125 | 0 | 图片上方的字段卡片标题 |
+| `{typography.news-title}` | 28px | 600 | 1.14 | 0 | 新闻/专题卡片标题 |
+| `{typography.title-md}` | 24px | 600 | 1.17 | −0.72px | 探索卡片标题 |
+| `{typography.product-name}` | 24px | 400 | 1.17 | −0.72px | 比较表中的型号名称 |
+| `{typography.price}` | 20px | 600 | 1.2 | −0.4px | 购买栏价格 |
+| `{typography.subhead}` | 20px | 600 | 1.2 | −0.6px | 店铺子栏目（“选择选项”） |
+| `{typography.feature-title}` | 20px | 500 | 1.4 | 0 | 特性链接带标题 |
+| `{typography.option-title}` | 18px | 600 | 1.33 | −0.36px | 店铺选项标题 |
+| `{typography.body}` | 16px | 400 | 1.5 | −0.32px | 正文内容，卡片中的文本链接 |
+| `{typography.button}` | 16px | 400 | 1.25 | −0.32px | 胶囊按钮标签 |
+| `{typography.faq}` | 16px | 600 | 1.5 | −0.32px | 常见问题问答 |
+| `{typography.ui}` | 14px | 400 | 1.43 | −0.28px | 选项卡，店铺列表，首屏虚标，内联链接 |
+| `{typography.nav}` | 14px | 400 | 1.0 | −0.28px | 顶部导航和导航胶囊按钮 |
+| `{typography.caption}` | 12px | 400 | 1.33 | −0.24px | 等级顶部边框，分类标签，脚注 |
+| `{typography.badge}` | 12px | 600 | 1.33 | −0.24px | 选项角落徽章 |
+| `{typography.footer-heading}` | 12px | 500 | 2.0 | 0 | 首屏栏目标题 |
+| `{typography.micro}` | 10px | 600 | 1.8 | −0.2px | DJI Care 标签 |
 
-### 原则
-- 严格跟踪每个大小,使长的产品名称和光谱值作为紧凑块坐落.
-- Weight is used sparingly: headings at 600, everything functional at 400, so blue pills and photography carry the emphasis.
-- Spec values use the display size at regular weight, letting numbers like "1063 g" read as large, calm data rather than shouting headlines.
+### 排版原则
+- 所有尺寸下均采用紧密字距，使长产品名称和规格值呈现紧凑区块。
+- 字重使用克制：标题采用 600，所有功能性内容采用 400，因此蓝色胶囊按钮和摄影相关元素承担强调作用。
+- 规格值使用常规字重的显示尺寸，让如 "1063 g" 这样的数值呈现为大而平静的数据，而非喧闹的标题。
 
-### 替代字体
-Open Sans is open source on Google Fonts. Keep the negative tracking (−0.02em to −0.03em); without it the type looks noticeably looser than the brand.
+### 关于字体替代方案
+Open Sans 在 Google Fonts 上开源。保持负字距（−0.02em 到 −0.03em）；否则字体看起来明显比品牌风格更松散。
 
 ## 布局与间距
 
@@ -185,62 +177,56 @@ Open Sans is open source on Google Fonts. Keep the negative tracking (−0.02em 
 | `huge` | `48px` |
 | `section` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4px,主要在 8px 步骤。
-- **托肯斯(前题)**: `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.xxxl}` 40px · `{spacing.huge}` 48px · `{spacing.section}` 64px.
-- Product tiles are separated by `{spacing.md}` white gutters; option cards pad `{spacing.xl}`; the feature-link band pads `{spacing.section}` vertically; the footer pads `{spacing.xxl}` by `{spacing.md}`.
+- **基础单位**：4px，主要以 8px 为步长。
+- **令牌（前置内容）**：`{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.xxxl}` 40px · `{spacing.huge}` 48px · `{spacing.section}` 64px。
+- 产品卡片之间间距为 `{spacing.md}` 白色栏间距；选项卡片内边距为 `{spacing.xl}`；功能链接带垂直间距为 `{spacing.section}`；页脚间距为 `{spacing.xxl}`，额外增加 `{spacing.md}`。
 
 ### 网格与容器
-- 家牌和类牌均全宽减去一个小的外沟,在首屏下面两高;编辑和场牌则跑两高三高.
-- 比较表为四栏;探索和辅助卡为一栏内双升 1200px 容器。
-- 商店产品页分成一个左侧的大图片廊和一个 500px 右侧的购买栏。
+- 首页和分类卡片横跨全宽，减去一个微小的外侧栏间距，位于首屏下方以两列排列；编辑内容和现场卡片以两列和三列形式排列。
+- 对比表格为四列；探索和支持卡片在 1200px 容器内呈两栏布局。
+- 店铺商品页左侧为大图相册，右侧为 500px 购买栏。
 
-### 留白规则
-Photography fills the tiles; whitespace appears as consistent gutters and generous gaps above centred section headings. Inside the store, whitespace groups options into cards and panels rather than separating long sections.
+### 空白空间设计哲学
+摄影填充卡片；空白区域表现为一致的栏间距和中心标题上方充足的间隙。在店铺内，空白区域将选项分组为卡片和面板，而非分割长段落。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Wide | ≥ 1200px | Full desktop grids, 1200px store container |
-| Desktop | 1024–1199px | Store gallery and purchase column tighten |
-| Tablet | 769–1023px | Nav condenses; two-up tiles remain |
-| Mobile | ≤ 768px | Nav collapses to a menu; tiles, comparison columns and the store split stack to one column |
-| Small | ≤ 456px | Compact type and tile heights |
+| 宽屏 | ≥ 1200px | 全桌面网格，1200px 店铺容器 |
+| 桌面端 | 1024–1199px | 店铺相册和购买栏紧凑 |
+| 平板端 | 769–1023px | 导航栏收窄；两栏卡片保持不变 |
+| 移动端 | ≤ 768px | 导航栏折叠为菜单；卡片、对比栏以及店铺分栏堆叠为一列 |
+| 小屏 | ≤ 456px | 字体和卡片高度紧凑 |
 
-#### 触控区域
-Store CTAs (`button-store-buy`, `button-store-cart`) and `button-outline-lg` are 48px tall; `button-primary` and `button-outline` are 40px; nav pills are 32px and rely on generous horizontal padding. FAQ rows are about 49px tall.
+#### 触摸目标
+店铺操作按钮（`button-store-buy`、`button-store-cart`）和 `button-outline-lg` 高度为 48px；`button-primary` 和 `button-outline` 高度为 40px；导航胶囊按钮高度为 32px，并依赖充足的横向内边距。FAQ 行高约为 49px。
 
-#### 窄屏布局调整
-- 导航崩溃到菜单; Store 胶囊形保持可见.
-- 双升产品瓦片和场卡堆叠为一列;比较表变为水平可滚动列.
-- 商店展廊堆放在购买栏上方; sticky `purchase-bar` 保持价格和CTA都能达到。
+#### 压缩策略
+- 导航栏折叠为菜单；店铺胶囊按钮保持可见。
+- 两栏商品卡片和字段卡片堆叠为一列；对比表格变为水平滚动的列。
+- 商店画廊堆叠在购买列之上；固定定位的 `purchase-bar` 保证价格和两个操作按钮始终可触达。
 
-#### 图片适配
-Hero images are full-bleed carousels with slide titles at the lower left; tile renders are centred studio cut-outs on soft grey; editorial cards use cropped landscape photography. Images load lazily as tiles scroll into view.
+#### 图片行为
+首屏图片为全屏轮播，标题位于左下方；板块渲染为居中放置的柔和灰底工作室剪影；专题卡片采用裁剪后的横版摄影。图片在板块滚动进入视图时懒加载。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat | No shadow | Tiles, cards, bands, footer |
-| Outlined | 1px border (`{colors.card-border}`, `{colors.divider}`, ink outline pills) | Option cards, FAQ rows, outline buttons |
-| Selected | 2px `{colors.store-blue}` ring | Selected store option |
-| Floating | Soft shadow, 0 8px 16px at 10% black | Floating circular buttons (support, back to top), the sticky purchase bar |
+| 平面 | 无阴影 | 板块、卡片、条带、页脚 |
+| 虚线 | 1px 边框（`{colors.card-border}`、`{colors.divider}`、墨色胶囊按钮） | 选项卡片、常见问题行、虚线按钮 |
+| 选中 | 2px `{colors.store-blue}` 轨道 | 选中店铺选项 |
+| 浮动 | 软阴影，0 8px 16px 位于 10% 黑色 | 浮动圆形按钮（支持、返回顶部），固定购买栏 |
 
-高度是罕见的。 网站依靠摄影和平面灰色带进行深度测量, 并且保留真正浮在内容上的元素的阴影 。
+层级使用较少。网站通过摄影和纯灰色条带营造深度，仅对真正浮于内容之上的元素保留阴影。
 
 ### 装饰性深度
-深度来自产品让自己: 软光工作室拍摄的画面,灰色梯度上带有温柔的地板阴影,以及戏剧性的黑暗首屏背景. Store 特征瓦片使用纯黑色(英语:`{colors.media-black}`产品制作和生活方式摄影背后。
+深度来源于产品渲染本身：柔和照明的工作室照片，带有柔和的地面阴影在灰度渐变上，以及强烈的深色首屏背景。店铺特色板块在产品渲染和生活方式摄影后方使用纯黑（`{colors.media-black}`）。
 
 ## 形状与圆角
 
@@ -256,24 +242,22 @@ Hero images are full-bleed carousels with slide titles at the lower left; tile r
 | `pill` | `100px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Photo tiles, cards, media tiles, bands |
-| `{rounded.xs}` | 4px | DJI Care tag |
-| `{rounded.sm}` | 8px | Store option cards, benefits panel, Compare Options |
-| `{rounded.xl}` | 60px | Product-card Buy Now / Learn More pills |
-| `{rounded.xxl}` | 64px | Hero ghost pills |
-| `{rounded.pill}` | 100px | Region pill, media toggle, Download App |
-| `{rounded.full}` | 9999px | Store pill, store CTAs, large outline pill, dark pill |
+| `{rounded.none}` | 0px | 图片板块、卡片、媒体板块、条带 |
+| `{rounded.xs}` | 4px | 大疆护航标签 |
+| `{rounded.sm}` | 8px | 首屏主视觉的选项卡片、权益面板、选项对比 |
+| `{rounded.xl}` | 60px | 产品卡片的“立即购买”/“了解更多”胶囊按钮 |
+| `{rounded.xxl}` | 64px | 首屏幽灵胶囊按钮 |
+| `{rounded.pill}` | 100px | 区域胶囊按钮、媒体切换、下载应用 |
+| `{rounded.full}` | 9999px | 店铺胶囊按钮、店铺CTA、大轮廓胶囊按钮、深色胶囊按钮 |
 
-Floating support and back-to-top buttons are perfect circles. The orange option badge rounds only its bottom-left corner (8px), and email fields round only their left corners (4px) where they meet a square submit button.
+浮动支持和返回顶部按钮均为完美圆形。橙色选项徽章仅圆角其左下角（8px），邮箱字段仅在其与方形提交按钮相接处圆角左端（4px）。
 
-### 图片形状
-Product tiles are square-cornered and close to 1:1 on the home page; category cards are similar large squares on a grey backdrop. Field and editorial cards use landscape crops. Store galleries use a large landscape frame with thumbnail strips; In the Box tiles are square.
+### 摄影几何
+产品图块为方形角，首页接近 1:1；分类卡片为灰色背景上的相似大正方形。字段与编辑卡片采用横幅裁剪。店铺相册使用大横幅框架搭配缩略图条；“在盒”图块为方形。
 
 ## 组件与状态
 
@@ -342,212 +326,206 @@ Product tiles are square-cornered and close to 1:1 on the home page; category ca
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.canvas-soft} · 圆角 {rounded.sm} · 内边距 {spacing.huge} · 图注排版 {typography.body}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.canvas} · 圆角 {rounded.sm} · 内边距 {spacing.sm} {spacing.md} · 排版 {typography.body}` |
 
-**中文初译与保留英文 · 待复核**
-
-> **No hover states documented.** Each component below documents its resting state only.
+> **未记录悬停状态。** 下列每个组件仅记录其静止状态。
 
 ### 导航
 
-**`announcement-bar`** 导航上方的细条
-- Background `{colors.announce}`, text `{colors.ink}` in `{typography.ui}`, a `text-link` ("Shop Now ›") and a close icon.
+**`announcement-bar`** — 导航上方的细条
+- 背景 `{colors.announce}`，文字 `{colors.ink}`，字体 `{typography.ui}`，一个 `text-link`（“立即购物 ›”）和一个关闭图标。
 
-**`nav-bar-overlay`** 首屏照片上的家航
-- Transparent, white `{typography.nav}` labels, 64px tall; logo left, category links, then search, account, `region-pill` and `button-store-pill` at right.
+**`nav-bar-overlay`** — 首页导航覆盖在首屏图片上
+- 透明，白色 `{typography.nav}` 标签，高 64px；logo 在左，分类链接，然后是搜索、账户，`region-pill` 和 `button-store-pill` 在右。
 
-**`nav-bar`** ——内页的白色导航
-- Background `{colors.canvas}`, labels in `{colors.nav-ink}` `{typography.nav}`, 64px tall.
+**`nav-bar`** — 首页内部页面的白色导航栏
+- 背景 `{colors.canvas}`，标签使用 `{colors.nav-ink}` `{typography.nav}` 字体，高度 64px。
 
-**`button-store-pill`** ——导航中的蓝色存储按钮
-- Background `{colors.primary}`, text `{colors.on-primary}` in `{typography.nav}`, `{rounded.full}`, padding 8px 16px 8px 34px (room for a bag icon), 32px tall.
+**`button-store-pill`** — 导航栏中的蓝色“商店”按钮
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}` 使用 `{typography.nav}` 字体，高度 `{rounded.full}`，内边距 8px 16px 8px 34px（留出购物袋图标空间），高度 32px。
 
-**`region-pill`** ——"其他地区"选用者.
-- Background `{colors.fog}`, text `{colors.ink}` in `{typography.nav}`, `{rounded.pill}`, padding 0 `{spacing.sm}`, 32px tall, with a globe icon.
+**`region-pill`** — “其他地区”选择器
+- 背景 `{colors.fog}`，文字 `{colors.ink}` 使用 `{typography.nav}` 字体，高度 `{rounded.pill}`，内边距 0 `{spacing.sm}`，高度 32px，带有地球图标。
 
-**`store-nav`** ——仓库头
-- Background `{colors.canvas}`, `{typography.ui}` category links with a 2px indicator, a `care-tag` beside "Services", and search, cart and account icons.
+**`store-nav`** — 商店头部区域
+- 背景 `{colors.canvas}`，`{typography.ui}` 类别链接带有 2px 指示器，"服务" 旁边有 `care-tag`，以及搜索、购物车和账户图标。
 
-**`category-strip`** ——分类页面导航下的图标行
-- Background `{colors.announce}`, 124px tall, product icons over `{typography.caption}` labels.
+**`category-strip`** — 类别页导航下方的图标行
+- 背景 `{colors.announce}`，高度 124px，产品图标位于 `{typography.caption}` 标签之上。
 
 ### 按钮
 
-**`button-primary`** ——蓝丸("买现在",活跃的模特选手,"买哪里") .
-- Background `{colors.primary}`, text `{colors.on-primary}` in `{typography.button}`, `{rounded.xl}`, padding 0 `{spacing.md}`, 40px tall.
+**`button-primary`** — 较大的蓝色胶囊按钮（“立即购买”、激活模型选择器、“在哪里购买”）
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}` 使用 `{typography.button}` 字体，高度 `{rounded.xl}`，内边距 0 `{spacing.md}`，高度 40px。
 
-**`button-outline`** — outline pill ("Learn More", inactive model selector)
-- Transparent, 1px `{colors.ink}` 边框,文本 `{colors.ink}` 输入 `{typography.button}`, `{rounded.xl}`, 编译 0 15px, 40px 高个子。
+**`button-outline`** — 边框胶囊按钮（“了解更多”，非激活模型选择器）
+- 透明背景，1px `{colors.ink}` 边框，文字 `{colors.ink}` 使用 `{typography.button}` 字体，高度 `{rounded.xl}`，内边距 0 15px，高度 40px。
 
-**`button-outline-lg`** 大型轮廓胶囊形(“Compare”) DJI 摄像机无人机... ... ... ...")
-- 1px `{colors.ink}` 边框, `{typography.button}`, `{rounded.full}`, 编译 14px `{spacing.md}`, 48px 高个子。
+**`button-outline-lg`** — 更大的边框胶囊按钮（“对比 DJI 相机无人机 ›”）
+- 1px `{colors.ink}` 边框，`{typography.button}`，`{rounded.full}`，内边距 14px `{spacing.md}`，高度 48px。
 
-**`button-hero-ghost`** — white ghost pill over hero photography ("Learn More ›", "Buy Now ›")
-- Transparent, 1px `{colors.on-primary}` 边框和文本, `{typography.ui}`, `{rounded.xxl}`, 编译 5px `{spacing.md}`, 32px 高个子。
+**`button-hero-ghost`** — 白色胶囊形图标覆盖首屏摄影画面（“了解更多 ›”，“立即购买 ›”）
+- 透明，1px `{colors.on-primary}` 边框和文字，`{typography.ui}`，`{rounded.xxl}`，内边距 5px `{spacing.md}`，高 32px。
 
-**`button-store-buy`** ——现在商店买
-- Background `{colors.store-blue}`, text `{colors.on-primary}` in `{typography.button}`, `{rounded.full}`, padding 14px `{spacing.xxl}`, 48px tall.
+**`button-store-buy`** — 店铺“立即购买”
+- 背景 `{colors.store-blue}`，文字 `{colors.on-primary}` 使用 `{typography.button}`，`{rounded.full}`，内边距 14px `{spacing.xxl}`，高 48px。
 
-**`button-store-cart`** ——存储添加到墨盒中
-- Background `{colors.store-blue-tint}`, text `{colors.store-blue}`, same shape as `button-store-buy`. The pair always sits side by side, cart first.
+**`button-store-cart`** — 店铺“加入购物车”
+- 背景 `{colors.store-blue-tint}`，文字 `{colors.store-blue}`，形状与 `button-store-buy` 相同。这对元素始终并排显示，购物车在前。
 
-**`button-dark-pill`** 紧凑的暗药("现在抽搐")
-- Background `{colors.ink}`, text `{colors.on-primary}` in `{typography.ui}`, `{rounded.full}`, padding 6px `{spacing.sm}`, 32px tall.
+**`button-dark-pill`** — 紧凑型深色胶囊（“立即切换”）
+- 背景 `{colors.ink}`，文字 `{colors.on-primary}` 使用 `{typography.ui}`，`{rounded.full}`，内边距 6px `{spacing.sm}`，高 32px。
 
-**`button-download-app`** ——脚踏车药("下载App").
-- Background `{colors.footer-pill}`, text `{colors.on-primary}` in `{typography.button}`, `{rounded.pill}`, padding 10px `{spacing.md}`, 40px tall.
+**`button-download-app`** — 页脚胶囊（“下载应用”）
+- 背景 `{colors.footer-pill}`，文字 `{colors.on-primary}` 使用 `{typography.button}`，`{rounded.pill}`，内边距 10px `{spacing.md}`，高 40px。
 
-**`compare-options-button`** ——全宽存储面板按钮(“Compare 选项”)
-- Background `{colors.canvas-soft}`, text `{colors.ink}` in `{typography.ui}`, `{rounded.sm}`, padding `{spacing.xl}`, with a blue circular chevron at right.
+**`compare-options-button`** — 全宽店铺面板按钮（“对比选项”）
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}` 使用 `{typography.ui}`，`{rounded.sm}`，内边距 `{spacing.xl}`，右侧带有蓝色圆形箭头。
 
-**`text-link`**, **`text-link-store`**, **`card-text-link`** ——内置链接
-- `{colors.primary}` on the brand site, `{colors.store-blue}` in the store, and `{colors.link-blue}` "Learn More ›" on product and explore cards; all followed by a small chevron.
+**`text-link`**，**`text-link-store`**，**`card-text-link`** — 行内链接
+- `{colors.primary}` 在品牌官网，`{colors.store-blue}` 在店铺，`{colors.link-blue}` “了解更多 ›” 出现在产品和探索卡片上；所有链接后均跟随一个小型箭头。
 
 ### 卡片与容器
 
-**`product-tile`** 家庭及类别照片瓦
-- `{colors.fog}`- 录音室的制作 `{rounded.none}`,由 `{spacing.md}` 白色的沟槽, 以中心为中心 `tile-eyebrow`,标志型产品名称,短标签线和两个文本链接或胶囊形坐落在渲染物之上。
+**`product-tile`** — 首页和分类图片卡片
+- `{colors.fog}` 色调的摄影渲染，尺寸为 `{rounded.none}`，由 `{spacing.md}` 白色栏间距分隔。中央位置为 `tile-eyebrow`，品牌标志产品名称，短标语，以及两个文本链接或胶囊图标位于渲染上方。
 
-**`tile-eyebrow`** ——瓦片踢球手("初相机友好无人机").
-- `{colors.ink-tertiary}` 输入 `{typography.ui}`.
+**`tile-eyebrow`** — 主视觉卡片（“新手友好型无人机相机”）
+- `{colors.ink-tertiary}` 在 `{typography.ui}` 中。
 
-**`tier-eyebrow`** ——产品等级标签("旗舰","三联旗舰相机无人机").
-- `{colors.tier-orange}` 输入 `{typography.caption}`.
+**`tier-eyebrow`** — 产品排名标签（“旗舰款”，“三摄旗舰无人机相机”）
+- `{colors.tier-orange}` 在 `{typography.caption}` 中。
 
-**`product-card`** ——分类页产品卡.
-- `{colors.fog}` backdrop, square corners, `tier-eyebrow` above the logotype name, a tagline, then `button-primary` + `button-outline` side by side over the render.
+**`product-card`** — 类别页产品卡片
+- `{colors.fog}` 背景，方形圆角，`tier-eyebrow` 位于品牌名称上方，配以标语，然后在渲染图下方并列显示 `button-primary` 与 `button-outline`。
 
-**`comparison-tabs`** + **`comparison-tab-active`** ——台式机("空中影像","瞬间飞行").
-- Inactive tabs in `{colors.ink-secondary}`, active tab in `{colors.ink}` with an ink underline, on a 1px `{colors.hairline}` track, `{typography.ui}`.
+**`comparison-tabs`** + **`comparison-tab-active`** — 表格切换器（“空中影像”，“沉浸式飞行”）
+- 未激活的标签使用 `{colors.ink-secondary}`，激活标签使用 `{colors.ink}` 并带有墨色下划线，位于 1px `{colors.hairline}` 字距的 `{typography.ui}` 上。
 
-**`spec-column`** + **`spec-caption`** ——比较栏
-- 产品制成, `tier-eyebrow`,模型名称 `{typography.product-name}`, a `button-primary` "哪里买"和 `card-text-link`,然后堆叠的光谱行:图标,值在 `{typography.spec-value}` 和标题 `{colors.steel}`.
+**`spec-column`** + **`spec-caption`** — 对比列
+- 产品渲染图，`tier-eyebrow`，型号名称在 `{typography.product-name}` 中，一个 `button-primary` “购买渠道” 和一个 `card-text-link`，随后是堆叠的规格行：图标，值在 `{typography.spec-value}`，说明文字在 `{colors.steel}`。
 
-**`explore-card`** - 白牌上,我给你 `{colors.fog}` 带
-- Background `{colors.canvas}`, square corners, photo on top, centred title in `{typography.title-md}`, one-line description and a `card-text-link`.
+**`explore-card`** — 白色卡片置于 `{colors.fog}` 条带上
+- 背景 `{colors.canvas}`，方形圆角，顶部放置照片，居中标题在 `{typography.title-md}`，一行描述和一个 `card-text-link`。
 
-**`field-card`** ——带有上贴标题的图片卡("影视制作","企业").
-- Full photo, white title in `{typography.card-title-lg}`, subtitle and "Learn More ›" in white, square corners.
+**`field-card`** — 带叠加标题的照片卡片（“视频制作”，“企业级”）
+- 全景照片，白色标题在 `{typography.card-title-lg}`，副标题和“了解更多 ›”为白色，方形圆角。
 
-**`news-card`** ——编辑照片卡.
-- 带有光线的照片 `tile-eyebrow`标题 `{typography.news-title}` 和文字链接,方圆角。
+**`news-card`** — 新闻稿照片卡片
+- 浅色照片，带有 `tile-eyebrow`，标题在 `{typography.news-title}`，配以文本链接，方形圆角。
 
-**`feature-link-band`** ——"哪里买/支持/飞行安全"乐队.
-- Background `{colors.canvas-soft}`, padding `{spacing.section}` vertical, three centred columns of outline icon, title in `{typography.feature-title}` and a link.
+**`feature-link-band`** — “哪里购买 / 支持 / 安全飞行”条带
+- 背景 `{colors.canvas-soft}`，垂直内边距 `{spacing.section}`，三个居中的轮廓图标，标题使用 `{typography.feature-title}` 字体，配一个链接。
 
-**`media-tile`** ——存储特性瓦
-- Background `{colors.media-black}`, white heading and paragraph over product renders or lifestyle photography, square corners, arranged in mixed one- and two-column rows.
+**`media-tile`** — 店铺功能卡片
+- 背景 `{colors.media-black}`，白色标题和段落置于产品渲染图或生活方式摄影之上，方形圆角，以混合的一列和两列排列。
 
-**`in-box-tile`** ——"箱中"项目.
-- Background `{colors.canvas-soft}`, square product cut-out, name below in `{typography.ui}` and a "× 1" count.
+**`in-box-tile`** — “盒内物品”项
+- 背景 `{colors.canvas-soft}`，方形产品剪裁图，名称下方使用 `{typography.ui}` 字体，配一个“× 1”数量。
 
-**`footnote-panel`** ——编号的标注
-- Background `{colors.canvas-soft}`, `{typography.caption}` in `{colors.ink-secondary}`.
+**`footnote-panel`** — 编号规格脚注
+- 背景 `{colors.canvas-soft}`，`{typography.caption}` 使用 `{colors.ink-secondary}` 字体。
 
-### 储存采购部件
+### 店铺购买组件
 
-**`benefits-panel`** ——航运和专题摘要,标题旁
-- Background `{colors.panel}`, text `{colors.graphite}` in `{typography.ui}`, padding `{spacing.md}`, `{rounded.sm}` container, icon-led lists with a chevron.
+**`benefits-panel`** — 配在标题旁的物流与功能摘要
+- 背景 `{colors.panel}`，文本 `{colors.graphite}` 使用 `{typography.ui}` 字体，内边距 `{spacing.md}`，`{rounded.sm}` 容器，带箭头的图标列表。
 
-**`option-card`** + **`option-card-active`** + **`option-card-disabled`** ——可选产品选项.
-- Background `{colors.canvas}`, `{rounded.sm}`, title in `{typography.option-title}` `{colors.store-ink}` beside a product thumbnail, price below. Default has a 1px `{colors.card-border}` border and `{spacing.xl}` padding; selected has a 2px `{colors.store-blue}` ring with 23px padding; unavailable has a 1px dashed `{colors.dashed-border}` border and a red "Out of Stock" line in `{colors.error}`.
+**`option-card`** + **`option-card-active`** + **`option-card-disabled`** — 可选择的产品选项
+- 背景 `{colors.canvas}`，`{rounded.sm}`，标题使用 `{typography.option-title}` `{colors.store-ink}`，位于产品缩略图旁，价格在下方。默认带有 1px `{colors.card-border}` 边框和 `{spacing.xl}` 内边距；选中状态带有 2px `{colors.store-blue}` 环形边框和 23px 内边距；不可用状态带有 1px 虚线 `{colors.dashed-border}` 边框，以及红色“缺货”文字使用 `{colors.error}` 字体。
 
-**`option-badge`** 角徽章上突出的选项
-- Background `{colors.badge-orange}`, white `{typography.badge}`, padding 2px `{spacing.xs}`, rounded only at the bottom-left (8px), pinned to the card's top-right corner.
+**`option-badge`** — 高亮选项上的角落徽章
+- 背景 `{colors.badge-orange}`，白色 `{typography.badge}`，内边距 2px `{spacing.xs}`，仅在左下角圆角（8px），固定在卡片右上角。
 
-**`care-tag`** ——小 "DJI 店里挂着"关照"标签
-- Background `{colors.store-blue}`, white `{typography.micro}`, `{rounded.xs}`, padding 0 `{spacing.xxs}`.
+**`care-tag`** — 店铺导航栏中的小型“DJI Care”标签
+- 背景 `{colors.store-blue}`，白色 `{typography.micro}`，`{rounded.xs}`，内边距 0 `{spacing.xxs}`。
 
-**`media-toggle`** + **`media-toggle-active`** ——画廊开关("图片"/"Intro").
-- `{rounded.pill}`, 编译 `{spacing.xs}` 由 `{spacing.md}`, 32px 高; 活动填充 `{colors.ink}` 带有白色标签,非活动是纯文本。
+**`media-toggle`** + **`media-toggle-active`** — 图库切换（“照片” / “介绍”）
+- `{rounded.pill}`，内边距 `{spacing.xs}` 为 `{spacing.md}`，高度 32px；激活时填充 `{colors.ink}` 并带有白色标签，未激活时为普通文本。
 
-**`quantity-stepper`** 辅助数量控制
-- 中概述的减值、值和加值单元格 `{colors.control-border}`, `{typography.ui}`.
+**`quantity-stepper`** — 配件数量控制
+- 减号、数值和加号单元格以 `{colors.control-border}`、`{typography.ui}` 为边框。
 
-**`purchase-bar`** — sticky 带交货、价格和合同的
-- Background `{colors.canvas}`, 1px `{colors.divider}` rule, soft shadow, padding `{spacing.md}` vertical; delivery selector at left, price in `{typography.price}`, then `button-store-cart` + `button-store-buy` at right.
+**`purchase-bar`** — 带有配送、价格和CTA的固定栏
+- 背景 `{colors.canvas}`，1px `{colors.divider}` 线条，柔和阴影，垂直内边距 `{spacing.md}`；左侧为配送选择器，价格以 `{typography.price}` 显示，然后是 `button-store-cart` + `button-store-buy` 在右侧。
 
-**`region-banner`** ——店顶区域建议栏.
-- Background `{colors.canvas}`, text `{colors.graphite}` in `{typography.ui}`, padding `{spacing.lg}` by `{spacing.sm}`, close icon at left and a `button-dark-pill` at right.
+**`region-banner`** — 店铺顶部的区域建议栏
+- 背景 `{colors.canvas}`，文字 `{colors.graphite}` 以 `{typography.ui}` 显示，内边距 `{spacing.lg}` 为 `{spacing.sm}`，左侧为关闭图标，右侧为一个 `button-dark-pill`。
 
-**`faq-row`** ——FAQ问题行.
-- 问题 `{typography.faq}` `{colors.ink}`切夫龙右转 1px `{colors.divider}` 规则在下面。
+**`faq-row`** — 常见问题（FAQ）问题行
+- 问题以 `{typography.faq}` `{colors.ink}` 显示，右侧为箭头，下方有 1px `{colors.divider}` 线条。
 
-### 输入框与表单
+### 输入与表单
 
-**`newsletter-input`** – 深页脚上的页脚电子邮件字段
-- Transparent, white `{typography.ui}` text, 1px `{colors.slate}` border rounded only on the left (4px), padding 4px 0 4px `{spacing.sm}`, 32px tall, joined to a square grey submit button.
+**`newsletter-input`** — 深色页脚中的邮箱输入框
+- 透明，白色 `{typography.ui}` 文字，1px `{colors.slate}` 边框，仅左侧圆角 (4px)，内边距 4px 0 4px `{spacing.sm}`，高度 32px，与一个方形灰色提交按钮相连。
 
 ### 标志性组件
 
-**`floating-circle-button`** ——浮动支持和后向上按钮
-- 40px 圆圈 `{colors.canvas}` 以墨水图标和软浮影,固定在右边缘.
+**`floating-circle-button`** — 浮动支持和返回顶部按钮
+- 40px 圆形，以 `{colors.canvas}` 为背景，带有墨色图标和柔和浮动阴影，固定在右侧边缘。
 
-### Footer
+### 页脚
 
-**`footer`** ——品牌站脚
-- Background `{colors.footer}`, padding `{spacing.xxl}` by `{spacing.md}`. A "Only in the DJI Store App" row with `button-download-app` sits above `{colors.footer-divider}` rules, then six link columns with `{typography.footer-heading}` headings in white and links in `{colors.footer-link}`, a subscribe field, social icons and a legal row.
+**`footer`** — 品牌官网页脚
+- 背景 `{colors.footer}`，内边距 `{spacing.xxl}` × `{spacing.md}`。顶部“仅限 DJI 商城应用”一行使用 `button-download-app`，下方是 `{colors.footer-divider}` 分隔线。接着排列六列链接，白色标题用 `{typography.footer-heading}`，链接用 `{colors.footer-link}`，另有订阅框、社交图标和法律信息栏。
 
-**`footer-store`** ——仓库页脚
-- Background `{colors.canvas-soft}`, headings in `{colors.graphite}`, links in `{colors.slate}` `{typography.caption}`, a subscribe field outlined in `{colors.input-border}` and a legal row.
+**`footer-store`** — 商店页脚
+- 背景 `{colors.canvas-soft}`，标题颜色为 `{colors.graphite}`，链接颜色为 `{colors.slate}` `{typography.caption}`，订阅输入框以 `{colors.input-border}` 为描边，包含一条法律条款行。
 
-### 组合示例
+### 示例（示意性）
 
-> 说明性演示表面。 `ex-*` 条目仅由上面的品牌原始人组成(商店) `option-card` 形状, `button-primary` / `button-store-buy` 胶囊形, `canvas` / `canvas-soft` 表面和地表 Open Sans ,所以,同一个十例 不断的出现皮肤 DJI颜色,光度和间隔。
+> 演示性界面示例。每个 `ex-*` 项仅由上述品牌原生组件构成（商店 `option-card` 形状、`button-primary` / `button-store-buy` 胶囊形、`canvas` / `canvas-soft` 界面底色以及 Open Sans 字体角色），因此相同的十个示例界面在 DJI 的配色、圆角和间距下保持一致。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`** ——彩色/大小采摘者染色体——时尚/DTC变种选择器.
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 颜色/尺寸选择器外壳 — 时尚/直接面向消费者（DTC）变体选择器。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`** ——购物车抽屉 DTC/时尚品牌 实际车型为界面框架.
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 购物车抽屉 — DTC/时尚品牌实际购物车外壳。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到器材商城时，保持“亮白影棚设备展陈”的视觉层次。用于后台工单前，先复核信息密度与主操作的可见性。
 
+### 做
+- 让产品摄影填充正方形，各单元格之间以 gutter 分隔；保持文字居中于渲染区域上方。
+- 所有主要操作均使用 `{colors.primary}`（品牌官网）或 `{colors.store-blue}`（商店）样式，始终以胶囊形呈现。
+- 二级操作搭配一个实心蓝色胶囊与一个 1px `{colors.ink}` 轮廓胶囊。
+- 在深色首屏摄影背景上使用白色 `button-hero-ghost` 胶囊。
+- 所有文本使用 Open Sans 字体，轻微负字距，采用墨量透明度阶梯（`{colors.ink}`、`{colors.ink-secondary}`、`{colors.ink-tertiary}`）体现层级。
+- 用一个小型 `tier-eyebrow` 标注产品排名，颜色为 `{colors.tier-orange}`。
+- 在店铺中，将选项分组为 `{rounded.sm}` 个选项卡片，并通过一个 2px `{colors.store-blue}` 形环展示选择状态。
+- 在品牌官网关闭页面时使用 `{colors.footer}` 底部导航，在店铺中使用 `{colors.canvas-soft}`。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- Let product photography fill square, gutter-separated tiles; keep text centred above the render.
-- Use `{colors.primary}` (brand site) or `{colors.store-blue}` (store) for every primary action, always as a pill.
-- 给一个装满的蓝色胶囊形加一个 1px `{colors.ink}` 二级手术的避孕药
-- 使用白话 `button-hero-ghost` 胶囊形 黑暗首屏摄影。
-- 将全部文本设置在 Open Sans 微弱负跟踪,并使用墨水不透明步骤(`{colors.ink}`, `{colors.ink-secondary}`, `{colors.ink-tertiary}`)为分级.
-- 标记产品等级, 并小 `tier-eyebrow` 输入 `{colors.tier-orange}`.
-- In the store, group choices into `{rounded.sm}` option cards and show selection with a 2px `{colors.store-blue}` ring.
-- Close pages with the `{colors.footer}` footer on the brand site and `{colors.canvas-soft}` in the store.
-
-### 应避免的做法
-- Don't round photo tiles, cards or media tiles; only pills, option cards and small tags are rounded.
-- Don't use more than one blue on the same surface; the brand site and the store each have their own.
-- 切勿用橙色来扣扣或大填充;它保留给小排位标签和选项徽章.
-- 文本不要使用纯黑色; 使用 `{colors.ink}`.
-- Don't add drop shadows to tiles or cards; keep shadows for floating buttons and the sticky purchase bar.
-- 标题不要重于 600 或音轨类型正数。
+### 不做
+- 不对照片卡片、卡片或媒体卡片做圆角处理；仅胶囊形、选项卡片和小标签有圆角。
+- 同一界面底色中不要使用超过一种蓝色；官网和店铺各自拥有独立的蓝色。
+- 不要在按钮或大面积填充中使用橙色；橙色仅用于小排名标签和选项徽章。
+- 不要使用纯黑色文本；使用 `{colors.ink}`。
+- 不要在卡片或图块上添加阴影；仅保留浮动按钮和固定购买栏的阴影。
+- 不要将标题字重设置得比 600 更重，也不允许正向调整字距。
 
 ## 设计词元原值
 

@@ -24,6 +24,8 @@ python -B tools/designforge_verify.py --all --database --json
 
 ## 运行时验证
 
+对已确认可信的全库交付文件，执行 `python -B tools/check_v3_css.py .runtime/css-check.json --chrome $chrome`，其中 `$chrome` 为非系统盘 Chromium 可执行文件。用 `--root` 指定暂存库可先验证副本。检查结果中的 failures、review 和受检套数分别报告。此检查对照已对齐的中英文章节、两页说明与展开的样张，不能代替交互状态、视觉和翻译语义复核。
+
 先审查目标 HTML 与依赖。未知来源仅静态检查。只对已确认可信的单套页面运行[离线实测](../../../tools/designforge_verify_browser.py)，使用 Playwright、markdown-it-py、非系统盘 Chromium 和项目内临时副本。不会写系统剪贴板。
 
 ```powershell

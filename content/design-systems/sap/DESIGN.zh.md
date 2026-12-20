@@ -1,29 +1,25 @@
 # SAP · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　白色工作台使用企业蓝区分主操作和导航，审批状态与单据名称保持对齐。
 
+SAP 的网页界面设计如同应用程序框架，而非营销站点。顶部设置一个 60px 条在 `{colors.chrome}` 中，而在任何产品或服务页面下方又延伸出第二栏，包含面包屑导航和一排标签页。这种双层铬色结构是设计的首要承诺：在用户阅读标题之前，他们已明确知晓自己处于庞大目录的哪个位置，页面下方的内容则如同该目录的展示内容区。
 
+首屏主要由 `{colors.canvas}` 填充。白色覆盖每页 57 到 69 百分比的区域，设计通过插入 **宽泛的平直条带** 来划分内容，而非通过边框或抬升元素。共有四个条带，各自承担不同功能：`{colors.chrome}` 用于中性区域，`{colors.band}` 用于页脚，`{colors.band-blue}` 用于突出显示条带，`{colors.band-lavender}` 用于柔和区域。它们从边缘到边缘延伸，具有方形角，使页面呈现为一组完整的全宽水平区域。
 
-**中文初译与保留英文 · 待复核**
+蓝色是唯一具有视觉作用的颜色。`{colors.primary}` 填充所有按钮和所有内联链接；`{colors.primary-deep}` 填充内部页面的实心首屏条带，同时也是轮廓按钮内部的标签颜色。首页首屏区域则与之不同，采用深海军绿渐变，背景锚定在 `{colors.navy}` 产品标识之后，使其成为网站上唯一具有氛围感而非平面感的表面。所有角落始终保持紧致：`{rounded.md}` 用于所有控件，`{rounded.lg}` 用于媒体元素，其他位置均无更圆润的圆角。
 
-SAP's web surface is built like an application frame rather than a marketing site. A 60px bar in `{colors.chrome}` sits across the top, and on any product or services page a second rail drops beneath it carrying a breadcrumb and a row of tabs. That two-storey chrome is the first thing the design commits to: before a visitor reads a headline they have been told where they are in a very large catalogue, and the page below behaves like the content pane of that catalogue.
-
-What fills the pane is mostly `{colors.canvas}`. White covers between 57 and 69 percent of every page, and the design separates content by dropping in **broad flat bands** rather than by bordering or elevating anything. There are four of them and each does a different job: `{colors.chrome}` for a neutral section, `{colors.band}` for the footer, `{colors.band-blue}` for a highlighted strip, and `{colors.band-lavender}` for a softer one. They run edge to edge with square corners, so the page reads as a stack of full-width horizontal zones.
-
-Blue is the only colour that acts. `{colors.primary}` fills every button and every inline link; `{colors.primary-deep}` fills the solid hero band on interior pages and is also the label colour inside an outline button. The home page hero departs from both, running a deep navy gradient anchored on `{colors.navy}` behind a product lockup, which makes it the one surface on the site that is atmospheric rather than flat. Corners stay tight throughout: `{rounded.md}` on every control, `{rounded.lg}` on media, and nothing rounder anywhere.
-
-**关键特征 :**
-- 一层两层界面框架-a `{colors.chrome}` 产品标签栏上方的全局栏杆——该栏杆将页面设定为应用程序。
-- 白色页面底色被四个全宽的平面带断开(`{colors.chrome}`, `{colors.band}`, `{colors.band-blue}`, `{colors.band-lavender}`),带有方边.
-- 一种演绎颜色 : `{colors.primary}` 用于控制和链接, `{colors.primary-deep}` 给内部首屏乐队。
-- A five-tier text ladder (`{colors.ink}` → `{colors.ink-lead}` → `{colors.ink-body}` → `{colors.ink-list}` → `{colors.ink-meta}`) that shifts hue as it descends, from pure black through warm grey into slate.
-- The brand's own variable typeface across a 350-to-700 weight range, so a 15px list item and a 15px nav link read as different classes at identical size.
-- 深度由波段和梯度而不是阴影所携带;控制器平坐在他们的地上.
-- 角落盖住 `{rounded.md}` 控制设备 `{rounded.lg}` 媒体认为,
+**关键特性：**
+- 一个两层铬色设计——一个位于产品标签栏上方的 `{colors.chrome}` 全局栏——使页面如同应用程序一般被框住。
+- 白色画布被四个全宽平直条带（`{colors.chrome}`、`{colors.band}`、`{colors.band-blue}`、`{colors.band-lavender}`）分割，具有方形边缘。
+- 一种主作用色：`{colors.primary}` 用于控件和链接，`{colors.primary-deep}` 用于内部首屏区域。
+- 五级文本层级（`{colors.ink}` → `{colors.ink-lead}` → `{colors.ink-body}` → `{colors.ink-list}` → `{colors.ink-meta}`），随着层级下降色调渐变，从纯黑过渡到暖灰，再进入灰蓝。
+- 品牌自研的可变字体，在 350 到 700 字重范围内使用，因此一个 15px 列表项和一个 15px 导航链接在相同尺寸下呈现不同的类名。
+- 深度通过带状区域和渐变实现，而非阴影；控件平铺于其背景之上。
+- 角落最大值为 `{rounded.md}` 用于控件，`{rounded.lg}` 用于媒体内容——网站上没有任何元素为胶囊形。
 
 ## 配色
 
@@ -49,32 +45,30 @@ Blue is the only colour that acts. `{colors.primary}` fills every button and eve
 | `ink-nav` | `#545454` | `文字与图形` |
 | `hairline` | `#475e75` | `细边线` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **SAP蓝**（`{colors.primary}` — #0057d2）：主作用色。每个填充按钮、每个内联文本链接，以及激活的产品标签页。
+- **深蓝**（`{colors.primary-deep}` — #0040b0）：内部页面中固态首屏带色，以及放置在白色背景上的轮廓按钮内的标签色。
+- **主色上色**（`{colors.on-primary}` — #ffffff）：每个蓝色填充元素的标签，以及首屏带内所有文本内容。
+- **海军蓝**（`{colors.navy}` — #022879）：首页首屏渐变的基准色，系统中唯一的氛围感表面。
+- **天空蓝**（`{colors.sky}` — #6bc0ff）：用于服务布局内部的浅蓝色面板。
 
-### 品牌色与强调色
-- **SAP Blue** (`{colors.primary}` — #0057d2): the acting colour. Every filled button, every inline text link, and the active product tab.
-- **深蓝** (`{colors.primary-deep}` — #0040b0:内页上坚固的首屏乐队,以及贴在白色上的大纲按钮内标签颜色.
-- **小学** (`{colors.on-primary}` — #ffffff:每个蓝色填充物的标签以及首屏乐队内部的所有类型.
-- **海军** (`{colors.navy}` — #022879:主页首屏梯度的锚,系统中的大气表面之一.
-- **天空( S)** (`{colors.sky}` — #6bc0ff:服务布局内部使用的浅蓝色面板.
+### 界面底色
+- **画布** (`{colors.canvas}` — #ffffff): 工作基础。内容面板、卡片和大多数区域都置于其上，保持不变。
+- **Chrome** (`{colors.chrome}` — #f5f6f7): 全局导航栏，以及用于区分区域的中性条带。
+- **Band** (`{colors.band}` — #eaecee): 页脚基础，主页上最大的单一非白色表面。
+- **Band Blue** (`{colors.band-blue}` — #ebf8ff): 一条浅蓝色条带，用于从白色背景中突出某个区域。
+- **Band Lavender** (`{colors.band-lavender}` — #f7f4ff): 更柔和的色调，用于产品页面中起到相同作用，上边缘呈曲线而非方形。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #ffffff:工作场地。内容窗格、卡片和大部分部分坐落在该平台上。
-- **颜色** (`{colors.chrome}` — #f5f6f7:环球导航栏,中性带曾将一段分开.
-- **带** (`{colors.band}` — #eaecee:脚踏实地,也是主页上最大的单非白色表面.
-- **蓝色乐队** (`{colors.band-blue}` — #ebf8ff: 一条苍白的蓝色条纹,用来将一段从白色跑道上抬出来.
-- **带状薰衣草** (`{colors.band-lavender}` — #f7f4ff: 一种在产品页上服务同样角色的软洗,上缘为弯曲而不是平面.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #000000: 标题为各级。 SAP 把它的头条头条写成真正的黑色,而不是软化的近黑色。
-- **墨铅** (`{colors.ink-lead}` — #3c3c3c: 计数器 28px 标题下显示标题。
-- **墨水体** (`{colors.ink-body}` — #223548: 体型复制。 片段而不是灰色, 也就是段落层次与铅层次之间的区别。
-- **墨水列表** (`{colors.ink-list}` — #354a5f:列表项目,设置比体更轻的一步.
-- **墨水( 墨水 ) Meta** (`{colors.ink-meta}` — #475e75:标题和脚注,最安静的可辨读的层次.
-- **墨水导航** (`{colors.ink-nav}` — #545454:导航链接,面包屑和标签。唯一一种文本颜色是中性灰色而不是板块,这就是界面框架如何与内容保持视觉分离。
+### 文字
+- **Ink** (`{colors.ink}` — #000000): 所有层级的标题。SAP 使用真正的黑色，而非浅化后的近黑色。
+- **Ink Lead** (`{colors.ink-lead}` — #3c3c3c): 随着展示标题出现的 28px 首段段落。
+- **Ink Body** (`{colors.ink-body}` — #223548): 正文内容。使用 slate 而非灰色，这使得段落层级与首段层级得以区分。
+- **Ink List** (`{colors.ink-list}` — #354a5f): 列表项，比正文轻一级。
+- **Ink Meta** (`{colors.ink-meta}` — #475e75): 标题说明和脚注，最安静且可读的层级。
+- **Ink Nav** (`{colors.ink-nav}` — #545454): 导航链接、面包屑和标签页标签。唯一使用中性灰而非灰调的颜色，以确保 Chrome 在视觉上与内容区分开来。
 
 ### 语义色
-- **细边线** (`{colors.hairline}` — #475e75: 大纲按钮上的规则。与 `{colors.ink-meta}`,用作边框而不是类型。
+- **Hairline** (`{colors.hairline}` — #475e75): 框架按钮上的分隔线。值与 `{colors.ink-meta}` 相同，作为边框使用，而非作为文本样式。
 
 ## 字体排版
 
@@ -95,39 +89,37 @@ Blue is the only colour that acts. `{colors.primary}` fills every button and eve
 | `list-item` | `72 Brand Variable` | `15px` | `350` | `21px` | `0` |
 | `caption` | `72 Brand Variable` | `14px` | `400` | `21px` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-The whole system is set in SAP's own variable typeface, 72 Brand Variable. There is no second family and no monospace. What the variable axis buys is a weight range wider than most corporate systems use — 350, 400, 500 and 700 all appear — and the design leans on it hardest at the small end, where three roles share the 14–16px range and are separated by weight alone.
+整个系统采用 SAP 自有的可变字体 72 Brand Variable。没有第二个字体族，也没有等宽字体。可变轴带来的优势是，其字重范围比大多数企业系统更宽 —— 350、400、500 和 700 均有体现 —— 而设计在小字号端尤为依赖这一点，其中三个角色共享 14 到 16px 的字重范围，仅通过字重差异进行区分。
 
-The clearest example is at 15px. `{typography.nav-link}` is 400 in `{colors.ink-nav}` grey; `{typography.list-item}` is 350 in `{colors.ink-list}` slate. Same size, same family, and yet a reader parses one as chrome and the other as content. A system without a sub-400 weight could not make that distinction without changing size or colour.
+最清晰的例子出现在 15px。`{typography.nav-link}` 为 400，使用 `{colors.ink-nav}` 灰色；`{typography.list-item}` 为 350，使用 `{colors.ink-list}` 灰调。字号相同，字体族相同，但读者会将前者识别为 Chrome，后者识别为内容。一个没有子 400 字重的系统，若不改变字号或颜色，就无法实现这种区分。
 
-线身高度按角色清净划分,标题大致排列为 1.1 — `{typography.display}` 运行 57px 打开 62.7px, `{typography.section-title}` 32px 打开 35.2px ——身体角色开放给: 1.5,与 `{typography.body-lg}` 时 间 20px 打开 30px. `{typography.button}` 设置为固态 16px 打开 17.6px,这就是让我们 44px 按钮在不垂直漂移的情况下按住其标签。
+行高根据角色清晰划分。标题设置紧凑，约为 1.1 — `{typography.display}` 在 57px 上运行 62.7px，`{typography.section-title}` 在 32px 上运行 35.2px；正文角色则扩展至 1.5，其中 `{typography.body-lg}` 在 20px 上运行 30px。`{typography.button}` 设置为固定值 16px 在 17.6px 上，这使得 44px 按钮能保持标签不发生垂直偏移。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display}` | 57px | 700 | 62.7px | 0 | Home page display headline |
-| `{typography.hero-title}` | 36px | 500 | 39.6px | 0 | Interior page hero title |
-| `{typography.section-title}` | 32px | 500 | 35.2px | 0 | Section headings |
-| `{typography.lead}` | 28px | 400 | 30.8px | 0 | Lead paragraph |
-| `{typography.subhead}` | 20px | 500 | 22px | 0 | Feature titles, active tab |
-| `{typography.body-lg}` | 20px | 400 | 30px | 0 | Large body copy |
-| `{typography.body}` | 18px | 400 | 27px | 0 | Body copy |
-| `{typography.button}` | 16px | 500 | 17.6px | 0 | Button labels |
-| `{typography.link}` | 16px | 400 | 24px | 0 | Inline text links |
-| `{typography.nav-link}` | 15px | 400 | 21px | 0 | Navigation, breadcrumb |
-| `{typography.list-item}` | 15px | 350 | 21px | 0 | List items |
-| `{typography.caption}` | 14px | 400 | 21px | 0 | Captions, tab labels, footnotes |
+| `{typography.display}` | 57px | 700 | 62.7px | 0 | 首页展示标题 |
+| `{typography.hero-title}` | 36px | 500 | 39.6px | 0 | 内页首屏标题 |
+| `{typography.section-title}` | 32px | 500 | 35.2px | 0 | 小节标题 |
+| `{typography.lead}` | 28px | 400 | 30.8px | 0 | 引言段落 |
+| `{typography.subhead}` | 20px | 500 | 22px | 0 | 特性标题、激活标签页 |
+| `{typography.body-lg}` | 20px | 400 | 30px | 0 | 大段正文内容 |
+| `{typography.body}` | 18px | 400 | 27px | 0 | 正文内容 |
+| `{typography.button}` | 16px | 500 | 17.6px | 0 | 按钮标签 |
+| `{typography.link}` | 16px | 400 | 24px | 0 | 行内文本链接 |
+| `{typography.nav-link}` | 15px | 400 | 21px | 0 | 导航、面包屑 |
+| `{typography.list-item}` | 15px | 350 | 21px | 0 | 列表项 |
+| `{typography.caption}` | 14px | 400 | 21px | 0 | 标题说明、标签页标签、脚注 |
 
-### 原则
-标题是黑色的和紧凑的;下面的一切都是板块和开的。这个单一的对比对大多数的等级工作都起作用,这就是为什么系统需要如此少的尺寸——十二个角色覆盖三个页面模板。
+### 排版原则
+标题为黑色且紧凑；其下方所有内容均为灰 slate 且宽松。这种单一对比度完成了大部分层级结构工作，也正是系统仅需少数尺寸——十二个角色覆盖了三种页面模板。
 
-Tracking is left at zero everywhere. For a typeface designed in-house that is a statement of confidence: the metrics are already tuned for the sizes the system uses, so nothing needs correcting.
+字距在所有地方保持为零。对于一款由公司内部设计的字体，这体现了一种自信：其度量值已经针对系统使用的尺寸进行了优化，因此无需调整。
 
-### 替代字体
-72 Brand Variable is proprietary. A substitute needs a genuine variable weight axis reaching below 400, because the 350 list-item weight is load-bearing — collapsing it to 400 erases the distinction between a list item and a nav link at 15px. Among open faces, Inter Variable or Source Sans 3 Variable come closest in width and x-height; whichever is used, carry the line heights in the table across verbatim rather than accepting the substitute's defaults, since the tight heading leading is what keeps the display sizes from feeling loose.
+### 关于字体替代方案
+72 品牌可变字体为专有产权。替代字体必须具备真正延伸至 400 的可变字重轴，因为 350 列表项的字重具有承重作用——将其缩小至 400 会抹除列表项与导航链接在 15px 处的区分。在开源字体中，Inter 可变字体或 Source Sans 3 可变字体在宽度和 x 高度上最为接近；无论选用哪一种，都必须在表格中逐字逐句地保留行高，而非采用替代字体的默认值，因为紧凑的标题字间距才是维持显示尺寸不松散的关键。
 
 ## 布局与间距
 
@@ -151,64 +143,58 @@ Tracking is left at zero everywhere. For a typeface designed in-house that is a 
 | `band` | `56px` |
 | `page` | `72px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px,在小端有一个精细的子步骤用于控制垫。
-- **脚本**: `{spacing.xxs}` 2px · `{spacing.xs}` 3px · `{spacing.sm}` 8px · `{spacing.md}` 9px · `{spacing.lg}` 10px · `{spacing.xl}` 12px · `{spacing.xxl}` 15px · `{spacing.wide}` 16px · `{spacing.section}` 20px · `{spacing.giant}` 24px · `{spacing.max}` 32px · `{spacing.huge}` 40px · `{spacing.hero}` 48px · `{spacing.band}` 56px · `{spacing.page}` 72px
-- 控制器位于紧端: `{component.button-primary}` 垫子 `12px 14px` 和 `{component.button-outline}` `8px 9px`。从 `{spacing.max}` 向上保留用于波段之间的垂直节奏.
+- **基础单位**：8px，在小尺寸端设置精细的子步以实现控制间距。
+- **变量**：`{spacing.xxs}` 2px · `{spacing.xs}` 3px · `{spacing.sm}` 8px · `{spacing.md}` 9px · `{spacing.lg}` 10px · `{spacing.xl}` 12px · `{spacing.xxl}` 15px · `{spacing.wide}` 16px · `{spacing.section}` 20px · `{spacing.giant}` 24px · `{spacing.max}` 32px · `{spacing.huge}` 40px · `{spacing.hero}` 48px · `{spacing.band}` 56px · `{spacing.page}` 72px
+- 控件位于紧凑端：`{component.button-primary}` 对 `12px 14px` 和 `{component.button-outline}` `8px 9px` 进行填充。从 `{spacing.max}` 开始向上的大步长保留用于各区块之间的垂直节奏。
 
 ### 网格与容器
-The content column is centred and capped, with the chrome running full-bleed above it. Product pages centre their hero — headline, subcopy and a single button stacked on the axis — while the services hero splits left-text against a right-hand image. Feature content resolves into two columns; the services page runs a 2×2 grid separated by hairlines rather than by card edges. The footer divides into link columns above a legal strip.
+内容列居中并对齐，上方的 chrome 全屏延伸。产品页的首屏主视觉将标题、副文本和一个按钮沿轴线堆叠居中；服务页的首屏主视觉则采用左文右图的布局。功能内容分为两列；服务页采用 2×2 网格，以细线分隔而非卡片边框。页脚分为链接列，下方为法律条文条带。
 
-Hero treatment is the clearest per-template difference. The home page runs a full-bleed navy gradient, the services page a flat `{colors.primary-deep}` band at 450px, and the product page no band at all — just centred type on `{colors.canvas}` above an illustration. Three templates, three hero strategies, one chrome.
+首屏主视觉是各模板间最明显的差异。首页采用全屏深蓝渐变，服务页为平铺的 `{colors.primary-deep}` 色块，位于 450px 处，产品页则完全无色块，仅在 `{colors.canvas}` 上居中排版文字，搭配一张插图。三个模板，三种首屏策略，统一 chrome。
 
-### 留白规则
-Because nothing is bordered and nothing is elevated, the gap between blocks is what groups them. Sections are separated by large vertical intervals and, where a stronger break is needed, by switching the band colour. The bands are the punctuation of the page: a run of white, a grey interval, more white, a pale blue strip. Within a band the spacing tightens considerably, which is what keeps a dense feature grid readable directly beneath an open hero.
+### 空白空间设计哲学
+因为没有任何边框和层级，区块之间的间距决定了它们的分组关系。各部分通过较大的垂直间隔分隔，当需要更强的断开效果时，会切换带色。这些带是页面的标点：一段白色，一段灰色间隔，再一段白色，接着是一条浅蓝色条带。在带内，间距显著收紧，这使得密集的特征网格能够清晰可读，直接位于开放首屏之下。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Small mobile | < 480px | Single column; tab rail scrolls horizontally; hero type drops to the 36px tier |
-| Mobile | 480–767px | Single column; nav collapses to a menu; two-column features stack |
-| Tablet | 768–1023px | Two-column features hold; breadcrumb truncates; hero image moves below its text |
-| Laptop | 1024–1279px | Full grid; tab rail shows all tabs; hero returns to side-by-side |
-| Desktop | 1280–1439px | Centred content column at full width |
-| Wide | ≥ 1440px | Gutters absorb the extra width; bands stay full-bleed |
+| 小尺寸手机 | < 480px | 单列布局；标签栏横向滚动；首屏文字层级降至 36px 级 |
+| 手机 | 480–767px | 单列布局；导航折叠为菜单；两列特性内容堆叠 |
+| 平板 | 768–1023px | 两列特性内容保持不变；面包屑截断；首屏图片移至其文字下方 |
+| 台式机 | 1024–1279px | 完整网格布局；标签栏显示所有标签；首屏恢复为并列布局 |
+| 桌面端 | 1280–1439px | 全宽居中内容列 |
+| 宽屏 | ≥ 1440px | 间距吸收额外宽度；带保持全屏覆盖 |
 
-该系统宣布一套异常密集的媒体查询——三个模板的查询量远远超过30个——这是这样一个庞大的目录,当同一个染色体必须托管非常不同的页面机构时,它需要这个目录。
+系统声明了一组异常密集的媒体查询——在三个模板中超过三十个——这是如此庞大的目录所必需的，因为相同的界面需要承载截然不同的页面内容。
 
-#### 触控区域
-`{component.button-floating}` 清除 44×44 安全地在WCAG -AAA 上 58px,以及 `{component.button-primary}` 碰见它时 44px. `{component.product-tab-active}` 达到 44px 时,不活动者 `{component.product-tab}` 坐在这 32px,以及 `{component.breadcrumb}` 时 间 17px 是一个查找标签而不是一个主要目标。在触摸宽度时,不活动标签是首先应该生长的标签。
+#### 触摸目标
+`{component.button-floating}` 在 44×44 的 WCAG-AAA 标准下表现优异，达到 58px，而 `{component.button-primary}` 正好满足 44px。`{component.product-tab-active}` 达到 44px，而未激活的 `{component.product-tab}` 保持在 32px，`{component.breadcrumb}` 在 17px 处为引导标签而非主要目标。在触摸宽度上，未激活的标签应是首先扩展的部分。
 
-#### 窄屏布局调整
-The global bar collapses its links behind a menu but keeps the logo, search and account affordances at every width. The product tab rail becomes a horizontal scroller rather than wrapping, so the active tab stays anchored. Two-column feature blocks stack, the 2×2 grid becomes a single column with its hairlines retained, and the hero image moves below its text rather than shrinking beside it. Bands keep their full-bleed width at every size; only their inner padding compresses.
+#### 压缩策略
+全局栏在折叠其链接至菜单的同时，始终保持 logo、搜索和账户功能在所有宽度下可见。产品标签栏变为横向滚动而非换行，因此激活标签保持锚定。双列特性区块堆叠，2×2 网格变为单列并保留其细线间距，首屏主图移至其文本下方而非缩小并并列。各区块在所有尺寸下保持全宽，仅其内边距压缩。
 
-#### 图片适配
-产品图像是复合的,而不是仅以照片为主:照片位于一个 `{rounded.lg}` 框架用浮动的UI卡和点状连接线排列在它周围,因此插图解释一个工作流程而不是装饰这个部分. 视频缩略图带有一个中心圆形的播放负担. 合伙人和顾客的标志在图像本身内以小的单色锁出现. 任何事物都没有被裁剪成一个统一的比例;每个框架大小与其组成成份相同。
+#### 图片行为
+产品图像采用合成方式而非纯摄影：一张照片置于 `{rounded.lg}` 框架内，周围环绕着浮动的 UI 卡片和虚线连接线，以示意图解释工作流程而非单纯装饰该部分。视频缩略图中央设有圆形播放提示。合作伙伴和客户Logo以小尺寸单色徽标形式嵌入图像内部。没有任何画面被裁剪至统一比例；每个框架均根据其构图进行尺寸设定。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 | Canvas, no border | Content panes, most sections |
-| 1 | Flat band — `{colors.chrome}`, `{colors.band}`, `{colors.band-blue}` or `{colors.band-lavender}` | Section separation, footer |
-| 2 | Solid colour band — `{colors.primary-deep}` | Interior page hero |
-| 3 | Gradient — navy anchored on `{colors.navy}`, or the purple-to-blue promo strip | Home hero, event strip |
-| 4 | Soft drop shadow | Floating UI cards inside product illustrations |
+| 0 | 画布，无边框 | 内容面板，大多数部分 |
+| 1 | 平面条带 — `{colors.chrome}`、`{colors.band}`、`{colors.band-blue}` 或 `{colors.band-lavender}` | 部分分隔，页脚 |
+| 2 | 实心色条带 — `{colors.primary-deep}` | 页面内部首屏区 |
+| 3 | 渐变 — 以 `{colors.navy}` 为锚点的深蓝色，或紫色到蓝色的促销条带 | 首页首屏区，活动条带 |
+| 4 | 轻柔的外阴影 | 产品示意图中的浮动 UI 卡片 |
 
-系统默认为平型. 按钮没有高架,卡片没有边框,各节没有规则. 设计中唯一真正的影子生活在产品插图中,小白卡浮在照片上方——这正是重点:阴影是用来描绘一个界面的,而不是用来建造一个界面的.
+系统默认为扁平化。按钮没有层级，卡片没有边框，区块没有分隔线。设计中唯一的真正阴影存在于产品插图内部，其中小块白色卡片浮于照片之上——而这正是要点：阴影仅用于表现界面，而非构建界面本身。
 
 ### 装饰性深度
-大气工作有两个梯度,主首屏在海上 拥有一个深水的海军基地 `{colors.navy}`左边暗黑,在产品锁后打开蓝色。 `{colors.band-lavender}` 产品页上的部分带有一个曲线的上缘而不是直缘,即系统原本是方形带几何软化的单一位置。
+两个渐变负责营造氛围感。首页首屏采用深海军蓝底色，以`{colors.navy}`为锚点，左侧偏暗，向产品标识后方渐变为蓝色。活动推广条则在一条短而全宽的条带上由紫色过渡至蓝色。除此之外，产品页面中的`{colors.band-lavender}`区域采用弧形上边缘，而非直线，这是系统整体方形带状结构中唯一一处柔和的例外。
 
 ## 形状与圆角
 
@@ -221,21 +207,19 @@ The global bar collapses its links behind a menu but keeps the logo, search and 
 | `md` | `8px` |
 | `lg` | `12px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Every band, the chrome, the tab rail, the footer |
-| `{rounded.sm}` | 4px | Inline anchor surfaces |
-| `{rounded.md}` | 8px | Every button and control |
-| `{rounded.lg}` | 12px | Media frames and illustration surfaces |
+| `{rounded.none}` | 0px | 每个带状区域、金属色元素、标签栏、页脚 |
+| `{rounded.sm}` | 4px | 行内锚点表面 |
+| `{rounded.md}` | 8px | 每个按钮和控件 |
+| `{rounded.lg}` | 12px | 媒体框和插图表面 |
 
-The scale is short and it stops early. Nothing on this site is a pill, and nothing is a circle except the play affordance on a video thumbnail. Controls get 8px, media gets 12px, and full-width regions get nothing at all — which is the rule that gives the page its horizontal, banded character. A rounded band would read as a card; a square one reads as a zone, and zones are what this layout is made of.
+尺寸较短且提前结束。本网站没有任何元素是胶囊形，除了视频缩略图上的播放交互。控件使用 8px，媒体内容使用 12px，全宽区域则完全不设置——这正是赋予页面横向带状结构的规则。圆形带会显得像卡片；方形带则被视为区域，而这种布局正是由区域构成的。
 
-### 图片形状
-Photographs appear inside `{rounded.lg}` frames, never full-bleed and never cropped to a fixed ratio. The signature treatment surrounds a photograph with small white UI cards on dotted connector lines, so the image and the interface elements together describe a task. Logos are small monochrome lockups placed inside the frame rather than in a separate strip.
+### 摄影几何
+相片被放置在 `{rounded.lg}` 框内，从不全屏铺满，也从不裁剪成固定比例。标志性处理方式是用细点连接线将相片周围包裹上小型白色UI卡片，使图像与界面元素共同表达一个任务。标志以小型单色图标形式置于框内，而非单独置于一条条带中。
 
 ## 组件与状态
 
@@ -280,149 +264,143 @@ Photographs appear inside `{rounded.lg}` frames, never full-bleed and never crop
 | `ex-empty-state-card` | `description Empty-state frame on the canvas ground. · 背景色 {colors.canvas} · 圆角 {rounded.lg} · 内边距 {spacing.huge} · 图注排版 {typography.body}` |
 | `ex-toast` | `description Toast surface close to the primary button's own proportions. · 背景色 {colors.canvas} · 圆角 {rounded.md} · 内边距 {spacing.xl} {spacing.wide} · 排版 {typography.body}` |
 
-**中文初译与保留英文 · 待复核**
+> **未记录悬停状态。** 所有下方组件仅描述其默认状态。变体作为 `components:` 前置内容中的独立条目存在，并在各自的子区块中进行描述。
 
-> **No hover states documented.** Every component below documents its default state only. Variants live as separate entries in the `components:` front matter and are described in their own sub-blocks.
+### 界面框架
 
-### 颜色
+**`nav-bar`** — 全局栏。
+- 背景 `{colors.chrome}`，文字 `{colors.ink-nav}`，字体 `{typography.nav-link}`，圆角 `{rounded.none}`，高度 60。全屏铺满，方形，且在所有模板中保持一致。
 
-**`nav-bar`** -全球酒吧
-- Background `{colors.chrome}`, text `{colors.ink-nav}`, type `{typography.nav-link}`, rounded `{rounded.none}`, height 60. Full-bleed, square, and the same on every template.
+**`nav-link`** — 其中的一个项目。
+- 背景 `{colors.chrome}`，文字 `{colors.ink-nav}`，类型 `{typography.nav-link}`，圆角 `{rounded.none}`。
 
-**`nav-link`** - 里面有东西
-- Background `{colors.chrome}`, text `{colors.ink-nav}`, type `{typography.nav-link}`, rounded `{rounded.none}`.
+**`breadcrumb`** — 产品标签栏上方的轨迹。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-nav}`，类型 `{typography.nav-link}`，圆角 `{rounded.none}`，高度 17。
 
-**`breadcrumb`** ——产品标签栏杆上方的痕迹.
-- Background `{colors.canvas}`, text `{colors.ink-nav}`, type `{typography.nav-link}`, rounded `{rounded.none}`, height 17.
+**`product-tab`** — 产品标签栏中的非激活标签。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-nav}`，类型 `{typography.caption}`，圆角 `{rounded.none}`，高度 32。
 
-**`product-tab`** ——产品栏杆不活跃的标签.
-- Background `{colors.canvas}`, text `{colors.ink-nav}`, type `{typography.caption}`, rounded `{rounded.none}`, height 32.
+**`product-tab-active`** — 当前选中的标签。
+- 背景 `{colors.canvas}`，文字 `{colors.primary}`，类型 `{typography.subhead}`，圆角 `{rounded.none}`，高度 44。带有蓝色下划线以及尺寸和字重的提升，因此无需填充即可读作选中状态。
 
-**`product-tab-active`** ——选中的标签 。
-- Background `{colors.canvas}`, text `{colors.primary}`, type `{typography.subhead}`, rounded `{rounded.none}`, height 44. Marked by a blue underline and a step up in both size and weight, which is why it reads as selected without any fill.
+### 首屏主视觉
 
-### Heroes
+**`hero-band`** — 实心内部的首屏主视觉。
+- 背景 `{colors.primary-deep}`，文字 `{colors.on-primary}`，类型 `{typography.body}`，圆角 `{rounded.none}`，高度 450。全屏展示且为方形。
 
-**`hero-band`** - 扎实的内部首屏。
-- Background `{colors.primary-deep}`, text `{colors.on-primary}`, type `{typography.body}`, rounded `{rounded.none}`, height 450. Full-bleed and square.
+**`hero-title`** — 其标题。
+- 背景 `{colors.primary-deep}`，文字 `{colors.on-primary}`，类型 `{typography.hero-title}`，圆角 `{rounded.none}`，高度 40。
 
-**`hero-title`** - 头条
-- Background `{colors.primary-deep}`, text `{colors.on-primary}`, type `{typography.hero-title}`, rounded `{rounded.none}`, height 40.
+**`hero-display`** — 首页标题，置于白色背景而非带状区域中。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.display}`，圆角 `{rounded.none}`，高度 188。系统中最大的文字类型，且是唯一使用字重 700 的角色。
 
-**`hero-display`** ——主页头条,设定在白色而不是在乐队中.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.display}`, rounded `{rounded.none}`, height 188. The largest type in the system and the only role at weight 700.
-
-**`navy-hero`** ——主页首屏场.
-- Background `{colors.navy}`, text `{colors.on-primary}`, type `{typography.body}`, rounded `{rounded.none}`. A gradient anchored on navy rather than a flat fill, carrying a product lockup on its right.
+**`navy-hero`** — 首页主视觉区域。
+- 背景 `{colors.navy}`，文字 `{colors.on-primary}`，类型 `{typography.body}`，圆角 `{rounded.none}`。以深海军蓝为锚点的渐变，而非纯色填充，并在右侧包含产品标识。
 
 ### 按钮
 
-**`button-primary`** - 标准填充动作。
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}`, rounded `{rounded.md}`, padding `12px 14px`, height 44.
+**`button-primary`** — 标准的填充型操作按钮。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，类型 `{typography.button}`，圆角 `{rounded.md}`，内边距 `12px 14px`，高度 44。
 
-**`button-outline`** 安静的搭档,在首屏的扣子旁边
-- Background `{colors.canvas}`, text `{colors.primary-deep}`, type `{typography.button}`, rounded `{rounded.md}`, padding `8px 9px`. Bounded by a `{colors.hairline}` rule; the label is the deeper blue rather than the standard one.
+**`button-outline`** — 它安静的搭档，用于在首屏主视觉中与填充按钮并列出现。
+- 背景 `{colors.canvas}`，文字 `{colors.primary-deep}`，类型 `{typography.button}`，圆角 `{rounded.md}`，内边距 `8px 9px`。由一条 `{colors.hairline}` 线框包围；标签使用更深的蓝色，而非标准色。
 
-**`button-floating`** 持续接触的承受力被固定在右下方。
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.caption}`, rounded `{rounded.md}`, padding `16px 20px`, height 58. The tallest control in the system and the only one that follows the page.
+**`button-floating`** — 持续存在的联系操作，固定在右下角。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，类型 `{typography.caption}`，圆角 `{rounded.md}`，内边距 `16px 20px`，高度 58。系统中最高的控件，且是唯一一个跟随页面布局的控件。
 
 ### 内容
 
-**`section-heading`** - 一节标题。
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.section-title}`, rounded `{rounded.none}`, height 35.
+**`section-heading`** — 一个板块标题。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.section-title}`，圆角 `{rounded.none}`，高度 35。
 
-**`lead-paragraph`** ——显示标题后的段落.
-- Background `{colors.canvas}`, text `{colors.ink-lead}`, type `{typography.lead}`, rounded `{rounded.none}`. Set at 28px in the one grey that appears nowhere else.
+**`lead-paragraph`** — 随着展示标题出现的段落。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-lead}`，类型 `{typography.lead}`，圆角 `{rounded.none}`。设置在 28px 这种灰色，且该灰色在其他地方均不出现。
 
-**`body-copy`** ——标准传言.
-- Background `{colors.canvas}`, text `{colors.ink-body}`, type `{typography.body}`, rounded `{rounded.none}`.
+**`body-copy`** — 标准的正文内容。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-body}`，类型 `{typography.body}`，圆角 `{rounded.none}`。
 
-**`feature-title`** ——特征块内的方向.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.subhead}`, rounded `{rounded.none}`, height 22.
+**`feature-title`** — 特色区块内的标题。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.subhead}`，圆角 `{rounded.none}`，高度 22。
 
-**`list-item`** 链接列表中的条目。
-- Background `{colors.canvas}`, text `{colors.ink-list}`, type `{typography.list-item}`, rounded `{rounded.none}`, height 38. Weight 350, the lightest setting in the system.
+**`list-item`** — 链接列表中的一个条目。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-list}`，字体 `{typography.list-item}`，圆角 `{rounded.none}`，高度 38。字重 350，系统中最轻的设置。
 
-**`meta-note`** 说明和脚注。
-- Background `{colors.canvas}`, text `{colors.ink-meta}`, type `{typography.caption}`, rounded `{rounded.none}`.
+**`meta-note`** — 标题和脚注。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-meta}`，字体 `{typography.caption}`，圆角 `{rounded.none}`。
 
-**`text-link`** ——内线链接.
-- Background `{colors.canvas}`, text `{colors.primary}`, type `{typography.link}`, rounded `{rounded.none}`. Usually trailed by a chevron.
+**`text-link`** — 一个内联链接。
+- 背景 `{colors.canvas}`，文字 `{colors.primary}`，类型 `{typography.link}`，圆角 `{rounded.none}`。通常后接一个箭头。
 
-**`inline-anchor`** ——运行内容内置小锚面.
-- Background `{colors.canvas}`, text `{colors.primary}`, type `{typography.caption}`, rounded `{rounded.sm}`. The only place the 4px corner is used.
+**`inline-anchor`** — 在连续内容中嵌入的一个小型固定区域。
+- 背景 `{colors.canvas}`，文字 `{colors.primary}`，类型 `{typography.caption}`，圆角 `{rounded.sm}`。唯一使用 4px 角的情况。
 
-**`media-frame`** 照片或插图周围的容器。
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.caption}`, rounded `{rounded.lg}`.
+**`media-frame`** — 包裹一张照片或插图的容器。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.caption}`，圆角 `{rounded.lg}`。
 
-### 带
+### 区域
 
-**`band-neutral`** - 一块放在界面框架灰上的
-- Background `{colors.chrome}`, text `{colors.ink-body}`, type `{typography.body}`, rounded `{rounded.none}`.
+**`band-neutral`** — 在铬灰色背景上独立设置的一栏。
+- 背景 `{colors.chrome}`，文字 `{colors.ink-body}`，类型 `{typography.body}`，圆角 `{rounded.none}`。
 
-**`band-blue`** ——苍蓝变种.
-- Background `{colors.band-blue}`, text `{colors.ink-body}`, type `{typography.body}`, rounded `{rounded.none}`.
+**`band-blue`** — 浅蓝色变体。
+- 背景 `{colors.band-blue}`，文字 `{colors.ink-body}`，类型 `{typography.body}`，圆角 `{rounded.none}`。
 
-**`band-lavender`** ——最软的变体,用于产品页.
-- Background `{colors.band-lavender}`, text `{colors.ink-body}`, type `{typography.body}`, rounded `{rounded.none}`. The one band whose upper edge curves.
+**`band-lavender`** — 最柔和的变体，用于产品页面。
+- 背景 `{colors.band-lavender}`，文字 `{colors.ink-body}`，类型 `{typography.body}`，圆角 `{rounded.none}`。唯一一条上边缘呈曲线的带状区域。
 
-**`sky-panel`** ——服务布局内设浅蓝色面板.
-- Background `{colors.sky}`, text `{colors.ink}`, type `{typography.body}`, rounded `{rounded.none}`.
+**`sky-panel`** — 服务布局内的一个浅蓝色面板。
+- 背景 `{colors.sky}`，文字 `{colors.ink}`，字体 `{typography.body}`，圆角 `{rounded.none}`。
 
-**`footer`** ——链接栏和法定条.
-- Background `{colors.band}`, text `{colors.ink-nav}`, type `{typography.nav-link}`, rounded `{rounded.none}`. The largest single non-white surface on the home page.
+**`footer`** — 链接列和法律条文区域。
+- 背景 `{colors.band}`，文字 `{colors.ink-nav}`，字体 `{typography.nav-link}`，圆角 `{rounded.none}`。首页上最大的单一非白色界面区域。
 
-### 组合示例
+### 示例（示意性）
 
-> Kit-mirror demonstration surfaces. These are not brand-native components — they are the ten SaaS UI patterns downstream consumers re-skin, stamped here with this brand's own primitives so every example surface resolves against the documented spec rather than a template default.
+> 套件镜像演示界面。这些不是品牌原生组件——它们是下游消费者重新包装的十种 SaaS UI 模式，此处使用该品牌的原生组件进行标注，以确保每个示例界面都符合文档规范，而非模板默认值。
 
-**`ex-pricing-tier`** 页面底色地面的一层卡片 `{colors.hairline}` 规则, `{rounded.md}` 转角和 `{spacing.giant}` 内地.
+**`ex-pricing-tier`** — 画布底图上的一个层级卡片，带有 `{colors.hairline}` 边框，`{rounded.md}` 角度和 `{spacing.giant}` 内部样式。
 
-**`ex-pricing-tier-featured`** ——升格的极性浮出水面. `{colors.ink}` 配合 `{colors.on-primary}` 文本中选择的文本。
+**`ex-pricing-tier-featured`** — 推广层级，极性反转至 `{colors.ink}`，文字为 `{colors.on-primary}`。
 
-**`ex-product-selector`** ——包含的即兴卡,因为品牌销售的是企业软件而不是可配置商品. `{rounded.md}` 时 间 `{spacing.giant}`.
+**`ex-product-selector`** — 产品包含内容摘要卡片，因为该品牌销售的是企业级软件而非可配置商品。`{rounded.md}` 在 `{spacing.giant}`。
 
-**`ex-cart-drawer`** - 订阅摘要 `{colors.hairline}` 规则在行项之间,与服务页面的细边线分隔功能网格相呼应.
+**`ex-cart-drawer`** — 一个订阅摘要，行项目之间使用 `{colors.hairline}` 边框，呼应服务页面中以细线分隔的特性网格。
 
-**`ex-app-shell-row`** - 侧边边导航列 `{rounded.md}`,以 `{colors.primary}` ——活性产品标签使用的同样蓝色.
+**`ex-app-shell-row`** — 侧边栏导航行位于 `{rounded.md}`，通过 `{colors.primary}` 标记为激活状态——与激活产品标签使用的同一种蓝色。
 
-**`ex-data-table-cell`** - 配有界面框架的表 `{typography.subhead}` 头部过 `{typography.caption}` 单元格和 `{colors.hairline}` 列规则, 添加 `{spacing.xl} {spacing.wide}`.
+**`ex-data-table-cell`** — 表格边框，带有 `{typography.subhead}` 表头覆盖 `{typography.caption}` 单元格，以及 `{colors.hairline}` 行边框，内边距为 `{spacing.xl} {spacing.wide}`。
 
-**`ex-auth-form-card`** - 一张在页面底色地面上的签到卡,在 `{rounded.md}` 配合 `{spacing.giant}` 室内房间。
+**`ex-auth-form-card`** — 画布地面上的一个登录卡片，位于 `{rounded.md}`，房间内部为 `{spacing.giant}`。
 
-**`ex-modal-card`** - 模式表面,在 `{rounded.lg}`媒体的角落,与 `{spacing.max}` 内地.
+**`ex-modal-card`** — 位于 `{rounded.lg}` 处的模态界面底面，处于媒体框的角落，内部为 `{spacing.max}`。
 
-**`ex-empty-state-card`** - 空状态框架, 位于 `{rounded.lg}` 配合 `{spacing.huge}` 房间。
+**`ex-empty-state-card`** — 位于 `{rounded.lg}` 的空状态框架，房间内部为 `{spacing.huge}`。
 
-**`ex-toast`** - 敬酒,请 `{rounded.md}` 添加 `{spacing.xl} {spacing.wide}`,接近主按钮本身的比例。
+**`ex-toast`** — 位于 `{rounded.md}` 处的提示条，内边距为 `{spacing.xl} {spacing.wide}`，接近主按钮本身的尺寸比例。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到企业门户时，保持“白底企业蓝区块”的视觉层次。用于个人影展前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}` 用于具有交互行为的元素 —— 按钮、内联链接、当前激活的标签页 —— 其余元素保持中性。
+- 使用全宽条带分隔区域，而非边框或阴影。这些条带是该布局的标点。
+- 所有条带必须保持正方形。`{rounded.none}` 在全宽下才构成一个区域的视觉完整性。
+- 在小尺寸下使用字重轴。`{typography.list-item}` 在 350 处，`{typography.nav-link}` 在 400 处，两者尺寸相同是刻意设计。
+- 标题使用真正的 `{colors.ink}` 黑色，正文内容下移至 `{colors.ink-body}` 蓝灰色。色调变化体现层级关系。
+- 保持 chrome 为 `{colors.ink-nav}` 灰色，使导航文本在视觉上与内容文本区分开来。
+- 控件上限为 `{rounded.md}`，媒体内容上限为 `{rounded.lg}`。
+- 让产品插图承担阴影效果。图像内部浮动的 UI 卡片是在表现界面，而非装饰某个区域。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 保留 `{colors.primary}` 用于操作的东西——按钮、内置链接、活动标签,并让其他所有东西保持中立。
-- 带宽的带宽与边框或阴影的带宽不同,带宽就是这种布局的圆点.
-- 运行每个乐队方。 `{rounded.none}` 完全宽度就是将一个区域读作一个区域。
-- 使用字重轴在小尺寸. `{typography.list-item}` 时 间 350 和 `{typography.nav-link}` 时 间 400 有意的大小是一样的。
-- 设置正中标题 `{colors.ink}` 黑色和步进身体复制到 `{colors.ink-body}` 血脉变化会带去等级
-- 保持界面框架英寸 `{colors.ink-nav}` 灰色所以导航与内容文本保持视觉区别 。
-- 控制顶端 `{rounded.md}` 媒体与媒体 `{rounded.lg}`.
-- Let the product illustrations carry the shadows. Floating UI cards inside an image are depicting an interface, not decorating a section.
-
-### 应避免的做法
-- Don't elevate a button or a card. Depth in this system is band and gradient, not shadow.
-- Don't round a full-width region. It becomes a card and the banded rhythm collapses.
-- Don't introduce a second accent hue. `{colors.sky}` and `{colors.navy}` are scoped to specific surfaces and are not general-purpose.
-- Don't set body copy in `{colors.ink-nav}`. That grey belongs to the chrome; content uses the slate tiers.
-- Don't flatten the weight range to 400 and 700. Losing 350 and 500 collapses three distinct roles in the 14–16px band.
-- Don't add letter-spacing. The typeface is metrically tuned for these sizes and needs no correction.
-- Don't crop the product illustrations to a uniform ratio. Each composition is sized to what it explains.
-- Don't let a hero band and a content band sit adjacent without a white interval. The rhythm depends on white returning between coloured zones.
+### 不做
+- 不对按钮或卡片进行层级提升。该系统中的深度由条带和渐变构成，而非阴影。
+- 不要对全宽度区域进行圆角处理。它会变成卡片，带状节奏将被破坏。
+- 不要引入第二种强调色。`{colors.sky}` 和 `{colors.navy}` 仅适用于特定界面，不具备通用性。
+- 不要把正文内容设置为 `{colors.ink-nav}`。那种灰色属于铬色系；内容文本使用 slate 级别。
+- 不要把字重范围简化为 400 和 700。丢失 350 和 500 会削弱 14 到 16px 带状区域中三个独立的角色。
+- 不要添加字距。该字体在这些尺寸下已按计量标准进行优化，无需调整。
+- 不要将产品插图裁剪到统一的宽高比。每个构图都根据其表达内容进行尺寸调整。
+- 不要让首屏主视觉和内容区域相邻而无白色间隔。节奏依赖于彩色区域之间返回的白色空间。
 
 ## 设计词元原值
 

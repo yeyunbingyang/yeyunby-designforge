@@ -1,33 +1,29 @@
 # Cal.com · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　日历用等宽格线对齐日期，白底黑键突出可用时段，选中态保持高反差。
 
+Cal.com 的营销界面是一个简洁、友好且现代的 SaaS 风格界面 — 白色画布（`{colors.canvas}` — #ffffff），搭配黑色主操作按钮（`{colors.primary}` — #111111），采用自定义 **Cal Sans** 显示字体，以及 `{colors.surface-card}`（#f5f5f5）浅灰色卡片展示产品 UI 元素。该系统看起来自信且经过精心设计，却并不刻意炫技 — 每个层级都清晰明确，留白充足，且仅有一个主操作动作。
 
+字体风格明确分为两个角色：**Cal Sans**（品牌自定义的几何风格显示字体 — 用于 h1、h2、h3 及首屏标题）和 **Inter**（用于其余所有内容 — 正文、按钮、导航、图注）。Cal Sans 采用字重 600，并带有负字距（-0.5px 至 -2px，根据尺寸变化）—— 整体风格现代、略显紧凑，具有鲜明的 Cal.com 特征。
 
-**保留英文原文 · 待复核**
+组件电压来源于**直接嵌入卡片中的产品 UI 片段**——日历小部件、排期表单、自动化流程图、集成模块。Cal.com 不绘制产品营销插图；它展示实际产品界面，在营销流程中以小规模嵌入呈现。
 
-Cal.com's marketing surface is a clean, friendly modern-SaaS interface — white canvas (`{colors.canvas}` — #ffffff) with black primary CTAs (`{colors.primary}` — #111111), custom **Cal Sans** display typography, and `{colors.surface-card}` (#f5f5f5) light-gray cards holding product UI fragments. The system reads as confidently engineered without trying to impress — every band has clear hierarchy, generous whitespace, and a single primary action.
+底部翻转为 `{colors.surface-dark}` (#101010) — 一种深近黑色，视觉上闭合了所有长滚动页面。底部是系统中唯一的深色界面；上方所有内容保持白色搭配浅灰色卡片。
 
-Type voice splits cleanly into two roles: **Cal Sans** (the brand's custom geometric display face — used for h1, h2, h3, and hero headlines) and **Inter** (used for everything else — body, buttons, nav, captions). Cal Sans uses weight 600 with negative letter-spacing (-0.5px to -2px depending on size) — it feels modern, slightly condensed, distinctly Cal.com.
-
-Component voltage comes from **product UI fragments shown directly inside cards** — calendar widgets, scheduling forms, automation diagrams, integration tiles. Cal.com doesn't paint marketing illustrations of the product; it shows the actual product chrome at small scale embedded in the marketing flow.
-
-The footer flips to `{colors.surface-dark}` (#101010) — a deep near-black that visually closes every long-scroll page. The footer is the only dark surface in the system; everything above stays white-with-light-gray-cards.
-
-**Key Characteristics:**
-- White canvas with black primary CTA (`{colors.primary}` — #111111). Buttons are `{rounded.md}` (8px) with confident weight-600 labels. Standard friendly-SaaS button.
-- Custom `Cal Sans` display typeface for headlines (substituted with Inter weight 600 here). Negative letter-spacing on display sizes — geometric, precise, slightly condensed.
-- Light-gray card surfaces (`{colors.surface-card}` — #f5f5f5) for feature cards, testimonials, and pricing tiers (non-featured). The featured pricing tier flips to `{colors.surface-dark}` (the only dark card on light pages).
-- Product UI fragments embedded directly in cards — Cal.com shows real schedule pickers, calendar widgets, integration grids inside its marketing cards. Brand voltage from real product chrome at small scale.
-- Nav-pill-group (`{component.nav-pill-group}`) — a small pill-radius wrapper around grouped nav segments (e.g., the sub-nav switcher between product views). The pill wrapper is one of the system's signature interactive components.
-- Avatars are circular (`{rounded.full}`), 36px diameter, used in testimonial rows and team-listing surfaces.
-- Footer is dark navy (`{colors.surface-dark}` — #101010) with light text (`{colors.on-dark-soft}` — #a1a1aa). The dark footer closes every page even though the body above is white.
-- Spacing rhythm is `{spacing.section}` (96px) between major bands — tight enough to feel modern-SaaS but generous enough to breathe.
-- Border radius is hierarchical: `{rounded.md}` (8px) for buttons + inputs, `{rounded.lg}` (12px) for content cards, `{rounded.xl}` (16px) for the hero app-mockup container, `{rounded.pill}` for nav-pill-group + badges, `{rounded.full}` for avatars + icon buttons.
+**关键特性：**
+- 白色画布，搭配黑色主操作按钮 (`{colors.primary}` — #111111)。按钮为 `{rounded.md}` (8px)，字重为 600，标签清晰有力。标准友好的 SaaS 按钮。
+- 为标题定制的 `Cal Sans` 字体（此处替换为 Inter 字重 600）。在显示尺寸上采用负字距 — 几何感、精准、略微紧凑。
+- 特征卡片、用户评价和定价层级使用浅灰色卡片背景 (`{colors.surface-card}` — #f5f5f5)。主打定价层级翻转为 `{colors.surface-dark}`（轻色页面中唯一的深色卡片）。
+- 产品 UI 元素直接嵌入卡片中 — Cal.com 展示真实的日程选择器、日历组件、集成网格，嵌入其营销卡片内。通过小型真实产品金属质感体现品牌张力。
+- 导航胶囊组 (`{component.nav-pill-group}`) — 围绕一组导航段落（例如产品视图间的子导航切换器）设计的小胶囊圆角包装。胶囊包装是系统中的标志性交互组件之一。
+- 头像为圆形（`{rounded.full}`），36px 直径，用于评测行和团队列表界面。
+- 底部为深海军蓝（`{colors.surface-dark}` — #101010），文字为浅色（`{colors.on-dark-soft}` — #a1a1aa）。深色底部使每个页面都显得完整，尽管页面上方正文为白色。
+- 间距节奏为 `{spacing.section}`（96px）之间主要区块——足够紧凑以呈现现代 SaaS 风格，又足够宽松以保证呼吸感。
+- 圆角具有层级性：`{rounded.md}` (8px) 用于按钮 + 输入框，`{rounded.lg}` (12px) 用于内容卡片，`{rounded.xl}` (16px) 用于首屏应用预览容器，`{rounded.pill}` 用于导航胶囊组 + 标签，`{rounded.full}` 用于头像 + 图标按钮。
 
 ## 配色
 
@@ -62,35 +58,33 @@ The footer flips to `{colors.surface-dark}` (#101010) — a deep near-black that
 | `badge-violet` | `#8b5cf6` | `专用色，参照下文` |
 | `badge-emerald` | `#34d399` | `专用色，参照下文` |
 
-**保留英文原文 · 待复核**
+### 品牌与强调色
+- **主要色** (`{colors.primary}` — #111111)：主导行动颜色。所有主要 CTA、h1/h2 文字类型均使用此色。点击状态变为 `{colors.primary-active}` (#242424)。
+- **品牌强调色** (`{colors.brand-accent}` — #3b82f6)：仅用于内联链接和小型徽章/“客户故事”高亮部分。Cal.com 是近单色品牌——蓝色出现频率极低。
+- **徽章柔和色** — 一组小型柔和色，用于分类徽章和头像填充：`{colors.badge-orange}` (#fb923c)，`{colors.badge-pink}` (#ec4899)，`{colors.badge-violet}` (#8b5cf6)，`{colors.badge-emerald}` (#34d399)。这些颜色仅出现在标签胶囊和产品 UI 片段中的小强调位置，绝不用于首屏 CTA。
 
-### Brand & Accent
-- **Primary** (`{colors.primary}` — #111111): The dominant action color. All primary CTAs, h1/h2 display type. Press state shifts to `{colors.primary-active}` (#242424).
-- **Brand Accent** (`{colors.brand-accent}` — #3b82f6): Used sparely on inline links and on a small badge / "Customer story" highlight. Cal.com is a near-monochrome brand — the blue appears rarely.
-- **Badge Pastels** — A small pastel set for category badges and avatar fills: `{colors.badge-orange}` (#fb923c), `{colors.badge-pink}` (#ec4899), `{colors.badge-violet}` (#8b5cf6), `{colors.badge-emerald}` (#34d399). These appear on tag pills and small accent moments inside product UI fragments — never on hero CTAs.
+### 界面底色
+- **画布色** (`{colors.canvas}` — #ffffff)：页面的默认背景色。
+- **界面底色 软** (`{colors.surface-soft}` — #f8f9fa): 导航胶囊组背景，非常柔和的区域分隔线。
+- **界面底色 卡片** (`{colors.surface-card}` — #f5f5f5): 功能卡片、评价卡片、徽章胶囊、默认头像填充。
+- **界面底色 强** (`{colors.surface-strong}` — #e5e7eb): 裁剪线边框的替代方案；禁用按钮背景。
+- **界面底色 深** (`{colors.surface-dark}` — #101010): 页脚背景——页面中唯一的深色界面底色。也用于主打定价层级卡片。
+- **界面底色 深层级** (`{colors.surface-dark-elevated}` — #1a1a1a): 用于深色页脚或主打定价卡片内的嵌套卡片。
+- **裁剪线** (`{colors.hairline}` — #e5e7eb): 在浅色界面底色上使用的 1px 边框色调。用于输入框边框、表格分隔线、内容卡片轮廓（有时）。
+- **裁剪线 软** (`{colors.hairline-soft}` — #f3f4f6): 用于共享白色画布的区域之间的几乎不可见分隔线。
 
-### Surface
-- **Canvas** (`{colors.canvas}` — #ffffff): The default page floor.
-- **Surface Soft** (`{colors.surface-soft}` — #f8f9fa): Nav-pill-group background, very-soft section dividers.
-- **Surface Card** (`{colors.surface-card}` — #f5f5f5): Feature cards, testimonial cards, badge pills, default avatar fills.
-- **Surface Strong** (`{colors.surface-strong}` — #e5e7eb): Hairline border alternative; disabled button background.
-- **Surface Dark** (`{colors.surface-dark}` — #101010): The footer background — the only dark surface on every page. Also used for the featured pricing tier card.
-- **Surface Dark Elevated** (`{colors.surface-dark-elevated}` — #1a1a1a): Used for nested cards inside the dark footer or featured pricing card.
-- **Hairline** (`{colors.hairline}` — #e5e7eb): The 1px border tone on light surfaces. Used on input borders, table dividers, content card outlines (sometimes).
-- **Hairline Soft** (`{colors.hairline-soft}` — #f3f4f6): A barely-visible divider used between sections that share the white canvas.
+### 文字
+- **墨色** (`{colors.ink}` — #111111): 所有标题和主文本。
+- **正文** (`{colors.body}` — #374151): 默认的行文本颜色。
+- **弱化色** (`{colors.muted}` — #6b7280): 次级文本——副标题、面包屑导航、页脚正文。
+- **弱化色 软** (`{colors.muted-soft}` — #898989): 三级文本——说明文字、细小印刷、版权行。
+- **在主色 / 在深色上** (`{colors.on-primary}` / `{colors.on-dark}` — #ffffff): 主按钮和深色页脚上的文字。
+- **深色柔和模式** (`{colors.on-dark-soft}` — #a1a1aa): 底部正文文字 — 链接行使用略微淡化白色。
 
-### Text
-- **Ink** (`{colors.ink}` — #111111): All headlines and primary text.
-- **Body** (`{colors.body}` — #374151): Default running-text color.
-- **Muted** (`{colors.muted}` — #6b7280): Secondary text — sub-headings, breadcrumbs, footer body.
-- **Muted Soft** (`{colors.muted-soft}` — #898989): Tertiary text — captions, fine-print, copyright lines.
-- **On Primary / On Dark** (`{colors.on-primary}` / `{colors.on-dark}` — #ffffff): Text on primary buttons and dark footer.
-- **On Dark Soft** (`{colors.on-dark-soft}` — #a1a1aa): Footer body text — slightly muted white for the link rows.
-
-### Semantic
-- **Success** (`{colors.success}` — #10b981): Confirmation states, success badges in product UI.
-- **Warning** (`{colors.warning}` — #f59e0b): Warning callouts.
-- **Error** (`{colors.error}` — #ef4444): Validation errors.
+### 语义色
+- **成功状态** (`{colors.success}` — #10b981): 确认状态、产品界面中的成功徽章。
+- **警告** (`{colors.warning}` — #f59e0b): 警告提示。
+- **错误状态** (`{colors.error}` — #ef4444): 表单验证错误。
 
 ## 字体排版
 
@@ -112,40 +106,38 @@ The footer flips to `{colors.surface-dark}` (#101010) — a deep near-black that
 | `button` | `Inter, sans-serif` | `14px` | `600` | `1` | `0` |
 | `nav-link` | `Inter, sans-serif` | `14px` | `500` | `1.4` | `0` |
 
-**保留英文原文 · 待复核**
+### 字体族
+系统使用 **Cal Sans** 作为显示文本和品牌标志，使用 **Inter** 作为其余内容。Cal Sans 是 Cal.com 自定义的几何风格显示字体 —— 略微紧凑，字重 600，负字距。Inter 用于正文、按钮、导航、标题和表格代码块。两种字体的后备层级依次为 `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`。
 
-### Font Family
-The system runs **Cal Sans** for display + brand wordmark and **Inter** for everything else. Cal Sans is Cal.com's custom geometric display typeface — slightly condensed, weight 600, negative letter-spacing. Inter handles body, buttons, navigation, captions, and tabular code blocks. The fallback stack walks `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif` for both families.
+字体划分具有功能性：
+- Cal Sans（显示文本，字重 600，字距 -0.5 到 -2px）—— h1、h2、h3
+- Inter（正文与 UI，字重 400-600，字距 0）—— 段落、标签、按钮、导航
 
-The split is functional:
-- Cal Sans (display, 600 weight, -0.5 to -2px tracking) — h1, h2, h3
-- Inter (body + UI, 400-600 weight, 0 letter-spacing) — paragraphs, labels, buttons, nav
+### 层级
 
-### Hierarchy
-
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 64px | 600 | 1.05 | -2px | Homepage h1 ("The better way to schedule your meetings") — Cal Sans |
-| `{typography.display-lg}` | 48px | 600 | 1.1 | -1.5px | Section heads ("Your all-purpose scheduling app") — Cal Sans |
-| `{typography.display-md}` | 36px | 600 | 1.15 | -1px | Sub-section heads, card titles — Cal Sans |
-| `{typography.display-sm}` | 28px | 600 | 1.2 | -0.5px | CTA-band heads, pricing tier prices — Cal Sans |
-| `{typography.title-lg}` | 22px | 600 | 1.3 | -0.3px | Pricing plan names — Inter |
-| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | Feature card titles, intro paragraphs |
-| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | Small card titles, list labels |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Default running-text |
-| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | Footer body, fine-print |
-| `{typography.caption}` | 13px | 500 | 1.4 | 0 | Badge labels, captions |
-| `{typography.code}` | 14px | 400 | 1.5 | 0 | Code snippets, API examples — JetBrains Mono |
-| `{typography.button}` | 14px | 600 | 1.0 | 0 | Standard button labels |
-| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu items |
+| `{typography.display-xl}` | 64px | 600 | 1.05 | -2px | 首页 h1（“更高效地安排你的会议”）—— Cal Sans |
+| `{typography.display-lg}` | 48px | 600 | 1.1 | -1.5px | 区域标题（“你的万能日程应用”）—— Cal Sans |
+| `{typography.display-md}` | 36px | 600 | 1.15 | -1px | 子区域标题、卡片标题 — Cal Sans |
+| `{typography.display-sm}` | 28px | 600 | 1.2 | -0.5px | CTA 区域标题、定价层级价格 — Cal Sans |
+| `{typography.title-lg}` | 22px | 600 | 1.3 | -0.3px | 定价计划名称 — Inter |
+| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | 特性卡片标题，简介段落 |
+| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | 小型卡片标题，列表标签 |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 默认运行文本 |
+| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | 页脚正文，细小说明文字 |
+| `{typography.caption}` | 13px | 500 | 1.4 | 0 | 标签文字，图注 |
+| `{typography.code}` | 14px | 400 | 1.5 | 0 | 代码片段，API 示例 — JetBrains Mono |
+| `{typography.button}` | 14px | 600 | 1.0 | 0 | 普通按钮标签 |
+| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | 顶部导航菜单项 |
 
-### Principles
-Cal Sans is the brand voice — every display headline uses it. Inter handles the supporting type. The boundary is strict: never put body copy in Cal Sans, never put a display headline in Inter. Cal Sans without negative letter-spacing reads as off-brand — the -0.5 to -2px tracking is part of the voice.
+### 排版原则
+Cal Sans 是品牌声音 — 所有展示型标题均使用它。Inter 负责辅助文本。边界严格：绝不将正文内容放入 Cal Sans，绝不将展示型标题放入 Inter。Cal Sans 若无负字距，则会显得偏离品牌 — -0.5 至 -2px 的字距是品牌声音的一部分。
 
-Display weight stays at 600 across all sizes — never 700, never 500. The middle weight is what makes Cal Sans feel modern and confident without becoming bombastic.
+展示字重在所有尺寸中始终为 600 — 决不使用 700，决不用 500。中等字重让 Cal Sans 既显得现代又自信，而不至于显得夸张。
 
-### Note on Font Substitutes
-If Cal Sans is unavailable, **Inter** at weight 600 with -0.04em letter-spacing is a usable approximation. The geometric character of Cal Sans differs from Inter's humanist forms, but the substitution preserves the weight + tracking signature. **Manrope** at weight 700 is another close alternative.
+### 关于字体替代方案
+如果不可用 Cal Sans，**Inter** 字重 600、字距 -0.04em 是一个可用的近似方案。Cal Sans 的几何风格与 Inter 的人文风格不同，但该替换保留了字重与字距的特征。**Manrope** 字重 700 是另一个接近的替代方案。
 
 ## 布局与间距
 
@@ -162,46 +154,40 @@ If Cal Sans is unavailable, **Inter** at weight 600 with -0.04em letter-spacing 
 | `xxl` | `48px` |
 | `section` | `96px` |
 
-**保留英文原文 · 待复核**
+### 间距系统
+- **基线单位：** 4px。
+- **令牌：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px。
+- **板块间距：** `{spacing.section}` (96px) — 编辑内容板块之间的通用垂直节奏。
+- **卡片内部间距：** 特性卡片和定价层级卡片为 `{spacing.xl}` (32px)；评价卡片和产品示意图卡片为 `{spacing.lg}` (24px)。
+- **栏间距：** 在 3 列布局中卡片之间为 `{spacing.lg}`（24px）；在页脚列内为 `{spacing.md}`（16px）。
 
-### Spacing System
-- **Base unit:** 4px.
-- **Tokens:** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.
-- **Section padding:** `{spacing.section}` (96px) — the universal vertical rhythm between editorial bands.
-- **Card internal padding:** `{spacing.xl}` (32px) for feature cards and pricing tier cards; `{spacing.lg}` (24px) for testimonial and product-mockup cards.
-- **Gutters:** `{spacing.lg}` (24px) between cards in 3-up grids; `{spacing.md}` (16px) inside footer columns.
+### 网格与容器
+- **最大内容宽度：** 在营销页面中约 1200px，居中显示。
+- **正文内容：** 单列 12 网格；首屏板块常采用 7/5 分栏布局（左为 h1，右为应用示意图卡片）。
+- **特性卡片网格：** 桌面端 3 列以上，平板端 2 列以上，移动端 1 列以上。
+- **定价卡片网格：** 桌面端 4 列以上，平板端 2 列以上，移动端 1 列以上。
+- **页脚：** 桌面端以 4 列链接列表呈现，平板端在 2 屏幕以上换行，移动端在 1 屏幕以上换行。
 
-### Grid & Container
-- **Max content width:** ~1200px centered on marketing pages.
-- **Editorial body:** Single 12-column grid; hero band often uses 7/5 split (h1 left, app mockup card right).
-- **Feature card grids:** 3-up at desktop, 2-up at tablet, 1-up at mobile.
-- **Pricing grid:** 4-up at desktop, 2-up at tablet, 1-up at mobile.
-- **Footer:** 4-column link list at desktop, wrapping to 2-up at tablet, 1-up at mobile.
-
-### Whitespace Philosophy
-Cal.com uses generous but not excessive whitespace — section padding sits at 96px (modern-SaaS standard), and card internal padding stays at 32px. The rhythm is calibrated for fast scanning: every band has a single h1 + h2 + supporting cards, never densely packed lists. The result reads as confident-not-shouting.
+### 空白空间设计哲学
+Cal.com 使用充裕但不过度的空白空间——各部分内边距设定为 96px（现代 SaaS 标准），卡片内部边距保持在 32px。节奏经过校准，便于快速浏览：每个板块均包含一个 h1 + h2 加若干辅助卡片，从不密集堆叠列表。整体呈现自信而不喧宾夺主的效果。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**保留英文原文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat | No shadow, no border | Body sections, top nav, hero bands |
-| Soft hairline | 1px `{colors.hairline}` border | Inputs, table dividers, occasionally on cards |
-| Card surface | `{colors.surface-card}` background — no shadow | Feature cards, testimonials |
-| Subtle drop shadow | Faint shadow at low alpha | Pricing tier cards, hover-elevated states (the system uses `0 1px 2px rgba(0,0,0,0.05)` and `0 4px 12px rgba(0,0,0,0.08)`) |
-| Featured tier | `{colors.surface-dark}` background, no shadow needed | The featured pricing tier inverts to dark surface — color contrast does the elevation work |
+| 平面 | 无阴影，无边框 | 正文区域、顶部导航、首屏主视觉板块 |
+| 轻柔细线 | 1px `{colors.hairline}` 边框 | 输入框、表格分隔线，偶尔用于卡片 |
+| 卡片底色 | `{colors.surface-card}` 背景色——无阴影 | 功能卡片、用户评价卡片 |
+| 轻微投影阴影 | 低透明度的微弱阴影 | 价格层级卡片、悬停提升状态（系统使用 `0 1px 2px rgba(0,0,0,0.05)` 和 `0 4px 12px rgba(0,0,0,0.08)`） |
+| 精选层级 | `{colors.surface-dark}` 背景色，无需阴影 | 精选价格层级翻转为深色底面——色彩对比完成视觉抬升效果 |
 
-The elevation philosophy is **soft and modern** — small drop shadows on elevated cards, color-block contrast for emphasis. No heavy shadows, no neumorphism, no glassmorphism.
+抬升设计哲学是 **柔和且现代** 的——提升状态的卡片仅使用微小投影阴影，重点内容通过色块对比强调。不使用厚重阴影，不采用拟物化设计，不使用玻璃态设计。
 
-### Decorative Depth
-- Calendar widgets and product UI fragments embedded inside marketing cards carry their own internal shadows from the product UI itself — these are not system tokens, they're product chrome shown as content.
-- Avatar circles in testimonial sections sometimes carry pastel fill colors (`{colors.badge-orange}`, `{colors.badge-pink}`, etc.) — adds a small chromatic flourish without breaking the monochrome brand voice.
+### 装饰性深度
+- 日历组件和产品 UI 片段嵌入营销卡片中时，会继承产品 UI 本身自带的内部阴影——这些并非系统色值，而是产品界面的视觉元素作为内容呈现。
+- 评测部分的头像圆圈有时会使用柔和填充色（`{colors.badge-orange}`、`{colors.badge-pink}` 等）——在不破坏品牌单色调的前提下，增添细微的色彩点缀。
 
 ## 形状与圆角
 
@@ -217,22 +203,20 @@ The elevation philosophy is **soft and modern** — small drop shadows on elevat
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**保留英文原文 · 待复核**
+### 圆角尺寸层级
 
-### Border Radius Scale
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Almost no use — reserved for badge accents |
-| `{rounded.sm}` | 6px | Small inline buttons, dropdown items |
-| `{rounded.md}` | 8px | Standard CTA buttons, text inputs, category tabs |
-| `{rounded.lg}` | 12px | Content cards (feature cards, testimonial cards, pricing tier cards) |
-| `{rounded.xl}` | 16px | Hero app-mockup card (a slightly larger radius for the marquee component) |
-| `{rounded.pill}` | 9999px | Nav-pill-group, badge pills |
-| `{rounded.full}` | 9999px / 50% | Avatars, icon buttons |
+| `{rounded.xs}` | 4px | 几乎不使用 — 仅保留用于徽章强调色 |
+| `{rounded.sm}` | 6px | 小型内联按钮、下拉菜单项 |
+| `{rounded.md}` | 8px | 标准 CTA 按钮、文本输入框、分类标签页 |
+| `{rounded.lg}` | 12px | 内容卡片（特性卡片、评测卡片、定价层级卡片） |
+| `{rounded.xl}` | 16px | 首屏应用预览卡片（marquee 组件采用略微更大的圆角） |
+| `{rounded.pill}` | 9999px | 导航胶囊组、徽章胶囊 |
+| `{rounded.full}` | 9999px / 50% | 头像、图标按钮 |
 
-### Photography Geometry
-Avatar photos use `{rounded.full}` (perfect circles) at 36px or 40px. Product UI fragments inside marketing cards retain their native chrome (which often has its own internal radii — e.g., calendar grid cells, button rows). Hero illustration zones use 16:9 or 4:3 ratios with `{rounded.xl}` corners.
+### 摄影几何
+头像照片使用 `{rounded.full}`（完美圆形）在 36px 或 40px 处。营销卡片内的产品 UI 片段保留其原生视觉风格（通常自带内部圆角，例如日历格子、按钮行）。首屏插画区域使用 16:9 或 4:3 的比例，搭配 `{rounded.xl}` 圆角。
 
 ## 组件与状态
 
@@ -267,161 +251,143 @@ Avatar photos use `{rounded.full}` (perfect circles) at 36px or 40px. Product UI
 | `cta-band-light` | `背景色 {colors.surface-card} · 文字色 {colors.ink} · 排版 {typography.display-sm} · 圆角 {rounded.lg} · 内边距 48px` |
 | `footer` | `背景色 {colors.surface-dark} · 文字色 {colors.on-dark-soft} · 排版 {typography.body-sm} · 内边距 64px` |
 
-**保留英文原文 · 待复核**
+### 顶部导航
 
-### Top Navigation
+**`top-nav`** — 顶部固定于每页的白色导航栏。64px 高，`{colors.canvas}` 背景。左侧显示 Cal.com 品牌标识（小写“Cal.com”搭配品牌圆圈），中间为水平主菜单（产品、解决方案、资源、定价、企业），右侧为“登录”文本链接、“免费注册”`{component.button-primary}`，语言选择器有时可见。菜单项使用 `{typography.nav-link}`（Inter 14px / 500）字重。
 
-**`top-nav`** — White nav bar pinned to the top of every page. 64px tall, `{colors.canvas}` background. Carries the Cal.com wordmark + logo at left (the lowercase "Cal.com" with the brand circle), primary horizontal menu (Product, Solutions, Resources, Pricing, Enterprise) center, right-side cluster with "Sign in" text-link, "Sign up free" `{component.button-primary}`, and a sometimes-visible language selector. Menu items in `{typography.nav-link}` (Inter 14px / 500).
+**`nav-pill-group`** — 包裹 2-3 子导航段的胶囊形圆角容器（例如“个人”/“团队”/“企业”模式切换器）。背景为 `{colors.surface-soft}`，内部填充 6px，圆角为 `{rounded.pill}`。当前激活的段落以白色画布的胶囊形显示，并在容器内带有轻微阴影。胶囊嵌套胶囊是 Cal.com 的标志性交互组件之一。
 
-**`nav-pill-group`** — A small pill-radius wrapper around 2-3 sub-nav segments (e.g., the product-mode switcher between "Personal" / "Teams" / "Enterprise"). Background `{colors.surface-soft}` with internal padding 6px, rounded `{rounded.pill}`. Active segment renders as a white-canvas pill with a subtle drop shadow inside the wrapper. The pill-in-pill treatment is one of Cal.com's signature interactive components.
+### 按钮
 
-### Buttons
+**`button-primary`** — 标志性的主操作按钮。背景 `{colors.primary}`（#111111），文字 `{colors.on-primary}`，字体 `{typography.button}`（Inter 14px / 600），内边距 12px × 20px，高度 40px，圆角 `{rounded.md}`（8px）。激活状态 `button-primary-active` 转为 `{colors.primary-active}`（#242424）。
 
-**`button-primary`** — The signature primary CTA. Background `{colors.primary}` (#111111), text `{colors.on-primary}`, type `{typography.button}` (Inter 14px / 600), padding 12px × 20px, height 40px, rounded `{rounded.md}` (8px). Active state `button-primary-active` shifts to `{colors.primary-active}` (#242424).
+**`button-secondary`** — 白色按钮，带有细线边框。背景为 `{colors.canvas}`，文字为 `{colors.ink}`，1px 细线边框，内边距、高度和圆角与主按钮一致。
 
-**`button-secondary`** — White button with hairline outline. Background `{colors.canvas}`, text `{colors.ink}`, 1px hairline border, same padding + height + radius as primary.
+**`button-icon-circular`** — 36 × 36px 圆形图标按钮。背景 `{colors.canvas}`，细线边框，墨色图标。用于分享、“查看更多”、轮播图箭头。
 
-**`button-icon-circular`** — 36 × 36px circular icon button. Background `{colors.canvas}`, hairline border, ink-color icon. Used for share, "view more", carousel arrows.
+**`button-text-link`** — 行内文本按钮，无背景。用于顶部导航栏的“登录”以及卡片内的行内CTA链接。
 
-**`button-text-link`** — Inline text button, no background. Used for "Sign in" in the top nav and inline CTA links inside cards.
+**`text-link`** — `{colors.ink}`（品牌保持行内链接单色）中的行内正文链接。悬停时加下划线（根据无悬停政策未文档化，但为上下文提及）。
 
-**`text-link`** — Inline body links in `{colors.ink}` (the brand keeps inline links monochrome). Underlined on hover (not documented per the no-hover policy, but mentioned for context).
+### 卡片与容器
 
-### Cards & Containers
+**`hero-band`** — 白底首屏，采用 7-5 网格布局：左侧为 h1 + 副标题 + 按钮行，右侧为 `{component.hero-app-mockup-card}`。垂直内边距 `{spacing.section}`（96px）。
 
-**`hero-band`** — White-canvas hero with a 7-5 grid: h1 + sub-headline + button row on the left, `{component.hero-app-mockup-card}` on the right. Vertical padding `{spacing.section}` (96px).
+**`hero-app-mockup-card`** — 一个较大的产品UI示例卡片，展示实际的Cal.com预约组件，包含日历网格、时间槽以及内部的主“确认”按钮。背景 `{colors.canvas}`，1px 细线边框，圆角 `{rounded.xl}`（16px），轻微阴影。作为首屏右侧的辅助元素使用。
 
-**`hero-app-mockup-card`** — A larger product-UI mockup card showing the actual Cal.com booking widget with calendar grid, time slots, and a primary "Confirm" button inside. Background `{colors.canvas}`, 1px hairline border, rounded `{rounded.xl}` (16px), subtle drop shadow. Used as the hero's right-side artifact.
+**`feature-card`** — 用于 3 及以上特征网格（“与我们合作，预约安排变得简单”）。背景 `{colors.surface-card}`（#f5f5f5），圆角 `{rounded.lg}`（12px），内部填充 `{spacing.xl}`（32px）。顶部带有小图标，一个 `{typography.title-md}` 标题，以及 `{typography.body-md}` 颜色的正文描述。
 
-**`feature-card`** — Used in 3-up feature grids ("With us, appointment scheduling is easy"). Background `{colors.surface-card}` (#f5f5f5), rounded `{rounded.lg}` (12px), internal padding `{spacing.xl}` (32px). Carries a small icon at top, an `{typography.title-md}` headline, and a body description in `{typography.body-md}`.
+**`feature-icon-card`** — 一种更简洁的卡片变体，用于在密度较低的区域中 4 列布局。背景 `{colors.canvas}`，带有细线边框，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`（24px）。包含一个小图标，`{typography.title-sm}` 标题，简短描述。
 
-**`feature-icon-card`** — A simpler card variant used in 4-up feature grids on lower-density bands. Background `{colors.canvas}` with hairline border, rounded `{rounded.lg}`, padding `{spacing.lg}` (24px). Carries a small icon, `{typography.title-sm}` title, short description.
+**`product-mockup-card`** — 一张展示实际 Cal.com 产品 UI 组件的卡片（工作流编辑器、日历网格、集成网格、自动化流程）。背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`（24px）。产品内部 UI 本身具有独立的界面元素——这些卡片展示产品内容，不会对其进行装饰。
 
-**`product-mockup-card`** — A card showing actual Cal.com product UI fragments (workflow editor, calendar grid, integration grid, automation flow). Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.lg}` (24px). The product UI inside has its own internal chrome — these cards display the product, they don't decorate around it.
+**`testimonial-card`** — 用于客户报价网格中。背景 `{colors.surface-card}`，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`（24px）。第一行包含 `{component.avatar-circle}` + 名称 + 职位；下方为评论引语，使用 `{typography.body-md}` 字体。
 
-**`testimonial-card`** — Used in customer-quote grids. Background `{colors.surface-card}`, rounded `{rounded.lg}`, padding `{spacing.lg}` (24px). Top row carries a `{component.avatar-circle}` + name + role; below sits the testimonial quote in `{typography.body-md}`.
+**`pricing-tier-card`** — 标准层级卡片。背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`（32px）。包含计划名称（`{typography.title-lg}`）、价格（`{typography.display-sm}`）、功能清单（`{typography.body-md}`），底部带有 `{component.button-primary}`。
 
-**`pricing-tier-card`** — Standard tier card. Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}` (32px). Carries the plan name in `{typography.title-lg}`, price in `{typography.display-sm}`, feature checklist in `{typography.body-md}`, and a `{component.button-primary}` at the bottom.
+**`pricing-tier-card-featured`** — 特色层级卡片（通常为“Teams”）。背景切换为 `{colors.surface-dark}`（#101010），文字反转为 `{colors.on-dark}`。深色背景即为特色层级的信号——不添加强调边框、不加徽章、不进行层级缩放。
 
-**`pricing-tier-card-featured`** — The featured tier (typically "Teams"). Background flips to `{colors.surface-dark}` (#101010), text inverts to `{colors.on-dark}`. The dark surface IS the featured-tier signal — no accent border, no badge, no scale shift.
+### 输入与表单
 
-### Inputs & Forms
+**`text-input`** — 标准文本输入。背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.body-md}`，圆角 `{rounded.md}`（8px），内边距 10px × 14px，高度 40px。1px 线条边框，颜色 `{colors.hairline}`。
 
-**`text-input`** — Standard text input. Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, rounded `{rounded.md}` (8px), padding 10px × 14px, height 40px. 1px hairline border in `{colors.hairline}`.
+**`text-input-focused`** — 聚焦状态。边框变粗或移至 `{colors.ink}` 以突出强调。
 
-**`text-input-focused`** — Focus state. Border thickens or shifts to `{colors.ink}` for emphasis.
+### 标签 / 标记
 
-### Tags / Badges
+**`badge-pill`** — 小型胶囊标签，用于分类标签（“产品”、“文章”、“新品”）和柔和填充的头像替代。背景 `{colors.surface-card}` 或其中一个标记柔和色（`{colors.badge-orange}`、`{colors.badge-pink}` 等），文字 `{colors.ink}`，类型 `{typography.caption}`（13px / 500），圆角 `{rounded.pill}`，内边距 4px × 12px。
 
-**`badge-pill`** — Small pill label used for category tags ("Product", "Article", "New") and pastel-fill avatar substitutes. Background `{colors.surface-card}` or one of the badge pastels (`{colors.badge-orange}`, `{colors.badge-pink}`, etc.), text `{colors.ink}`, type `{typography.caption}` (13px / 500), rounded `{rounded.pill}`, padding 4px × 12px.
+**`avatar-circle`** — 36px 直径，圆角 `{rounded.full}`。可包含一张照片或一个柔和填充的头像，初始字母使用 `{typography.caption}` 颜色。
 
-**`avatar-circle`** — 36px diameter, rounded `{rounded.full}`. Either holds a photo or a pastel fill with initials in `{typography.caption}`.
+**`rating-stars`** — 行内星级评分，颜色 `{colors.badge-orange}`（#fb923c）。用于靠近评价头像处，显示 5 星满意度评分。
 
-**`rating-stars`** — Inline star rating in `{colors.badge-orange}` (#fb923c). Used near testimonial avatars to display a 5-star satisfaction score.
+### 选项卡 / 过滤器
 
-### Tab / Filter
+**`category-tab`** + **`category-tab-active`** — 用于导航胶囊组内部。非激活状态：透明背景，`{colors.muted}` 文字。激活状态：`{colors.canvas}` 背景，`{colors.ink}` 文字，胶囊组容器内有轻微阴影。内边距 8px × 14px，圆角 `{rounded.md}`。
 
-**`category-tab`** + **`category-tab-active`** — Used inside the nav-pill-group. Inactive: transparent background, `{colors.muted}` text. Active: `{colors.canvas}` background, `{colors.ink}` text, subtle drop shadow inside the pill-group wrapper. Padding 8px × 14px, rounded `{rounded.md}`.
+### CTA / 页脚
 
-### CTA / Footer
+**`cta-band-light`** — 位于页脚之前的“更智能、更简单的排程”操作按钮卡片。背景 `{colors.surface-card}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`（48px）。包含一个 `{typography.display-sm}` 的 h2，一条副文本，以及居中的 `{component.button-primary}`。
 
-**`cta-band-light`** — A pre-footer "Smarter, simpler scheduling" CTA card. Background `{colors.surface-card}`, rounded `{rounded.lg}`, padding `{spacing.xxl}` (48px). Carries an h2 in `{typography.display-sm}`, a sub-line, and a `{component.button-primary}` centered.
-
-**`footer`** — Dark navy footer that closes every page. Background `{colors.surface-dark}` (#101010), text `{colors.on-dark-soft}`. 4-column link list at desktop covering Product / Solutions / Company / Resources. Vertical padding 64px. The Cal.com wordmark sits at the top-left in `{colors.on-dark}`. The footer is the only dark surface on every page — the deliberate inversion visually closes the page.
+**`footer`** — 深海军蓝色页脚，贯穿所有页面。背景 `{colors.surface-dark}` (#101010)，文字 `{colors.on-dark-soft}`。桌面端采用 4 列链接列表，涵盖产品 / 解决方案 / 公司 / 资源。垂直内边距 64px。Cal.com 标识位于左上角，使用 `{colors.on-dark}`。页脚是每个页面中唯一深色背景，这种刻意的反色视觉上实现了页面的闭合。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到预约排期时，保持“白底黑键极简日历”的视觉层次。用于沉浸影展前，先复核信息密度与主操作的可见性。
 
+### 做
+- 将 `{colors.primary}` (#111111) 用于主操作按钮及 h1/h2 类型标题。Cal.com 的按钮为近黑色，而非蓝色。
+- 所有展示型标题均使用 Cal Sans。搭配 Inter 正文字体。始终保持两者边界清晰。
+- 在展示尺寸（-0.5 至 -2px）中应用负字距。Cal Sans 若无负字距，会显得品牌不符。
+- 有意使用 `{component.feature-card}`（浅灰色）和 `{component.product-mockup-card}`（带金属光泽的白色）——灰色卡片表示“抽象功能声明”，白色卡片表示“请查看实际产品”。
+- 在营销卡片中嵌入真实的产物品类界面片段。当可以展示产品本身时，不要绘制产品示意图。
+- 保持头像圆圈为 36px，完美圆形，有时带有柔和填充色。头像中是唯一出现徽章柔和色的位置。
+- 使用 `{component.nav-pill-group}` 用于分组子导航段。胶囊嵌套胶囊的设计是标志性特征。
+- 每页末尾均以深色页脚结束。从浅到深的过渡是编辑节奏的一部分。
 
-
-**保留英文原文 · 待复核**
-
-### Do
-- Reserve `{colors.primary}` (#111111) for primary CTAs and h1/h2 type. Cal.com's button is near-black, not blue.
-- Use Cal Sans for every display headline. Pair with Inter body. Never blur the boundary.
-- Apply negative letter-spacing on display sizes (-0.5 to -2px). Cal Sans without it reads as off-brand.
-- Use `{component.feature-card}` (light gray) and `{component.product-mockup-card}` (white with chrome) deliberately — the gray cards signal "abstract feature claim", white cards signal "look at the actual product".
-- Embed real product UI fragments inside marketing cards. Don't paint marketing illustrations of the product when you can show the product itself.
-- Keep avatar circles at 36px, perfect circles, sometimes with pastel fills. Avatars are the only place where badge pastels appear.
-- Use `{component.nav-pill-group}` for grouped sub-nav segments. The pill-in-pill treatment is signature.
-- End every page with the dark footer. The light-to-dark transition is part of the editorial rhythm.
-
-### Don't
-- Don't use accent colors (`{colors.brand-accent}`, badge pastels) on primary CTAs. The system is monochrome at the action layer.
-- Don't bold display weight beyond 600. Cal Sans at 700 reads as bombastic.
-- Don't use rounded radius beyond `{rounded.xl}` (16px) on cards. Larger radii read as consumer-app, not professional booking software.
-- Don't put dark surface cards anywhere except the footer and the featured pricing tier. The dark surface is a deliberate, scarce signal.
-- Don't repeat the same surface mode in two consecutive bands. Cal.com's pacing alternates white → light-gray → white → product-mockup-card → white → dark-footer.
-- Don't add hover state styling beyond what the system already encodes — primary darkens on press; nothing else changes.
+### 不做
+- 不要在主操作按钮上使用强调色（`{colors.brand-accent}`，徽章柔和色）。在操作层级上，系统为单色。
+- 不要在 600 以上加粗显示字重。Cal Sans 在 700 字重下显得过于张扬。
+- 不要在卡片上使用超过 `{rounded.xl}` (16px) 的圆角。较大的圆角会显得像消费者类应用，而非专业预订软件。
+- 除页脚和特色定价层级外，不要在任何位置使用深色底面卡片。深色底面是刻意设计的稀缺信号。
+- 不要在两个连续的区块中重复相同的底面模式。Cal.com 的节奏交替为白色 → 浅灰色 → 白色 → 产品示意图卡片 → 白色 → 深色页脚。
+- 不要在系统已编码的样式之外增加悬停状态设计——仅在点击时主色变深；其他部分均不变化。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
+### 断点
 
-
-**保留英文原文 · 待复核**
-
-### Breakpoints
-
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 768px | Hamburger nav; hero h1 64→32px; hero-app-mockup-card stacks below content; feature grids 1-up; pricing 1-up; footer 4 cols → 1 |
-| Tablet | 768–1024px | Top nav stays horizontal but tightens; nav-pill-group wraps; feature cards 2-up; pricing 2-up |
-| Desktop | 1024–1440px | Full top-nav with all menu items; 3-up feature cards; 4-up pricing tiers |
-| Wide | > 1440px | Same as desktop with more outer breathing room; max content width caps at 1200px |
+| 移动端 | < 768px | 悬挂菜单；首屏 h1 64→32px；首屏应用示意图卡片堆叠在内容下方；功能网格 1 列以上；定价 1 列以上；页脚 4 列 → 1 |
+| 平板 | 768–1024px | 顶部导航保持横向但更紧凑；导航胶囊组包裹；功能卡片 2 列以上；定价 2 列以上 |
+| 台式机 | 1024–1440px | 包含全部菜单项的全宽顶部导航；3个及以上特性卡片；4个及以上定价层级 |
+| 宽屏 | > 1440px | 与台式机相同，但留有更多外部空间；内容最大宽度限制为 1200px |
 
-### Touch Targets
-- `{component.button-primary}` at minimum 40 × 40px.
-- `{component.button-icon-circular}` at exactly 36 × 36 — slightly under WCAG's 44 × 44 but the centered icon and full-circle silhouette compensate.
-- `{component.text-input}` height is 40px.
-- `{component.category-tab}` rendered inside nav-pill-group has 8 × 14 padding; effective tap area meets 44px+ with the surrounding pill.
+### 触摸目标
+- `{component.button-primary}` 在最小 40 × 40px 时生效。
+- `{component.button-icon-circular}` 在恰好 36 × 36 时生效 —— 略低于 WCAG 的 44 × 44，但居中的图标和完整的圆形轮廓得以补偿。
+- `{component.text-input}` 的高度为 40px。
+- `{component.category-tab}` 在导航胶囊组内渲染时具有 8 × 14 的内边距；有效点击区域与周围胶囊组合达到 44px+。
 
-### Collapsing Strategy
-- Top nav collapses to hamburger at < 768px; menu opens as a full-screen sheet.
-- Hero band's 7-5 grid collapses to single-column on mobile — h1 + sub-head + buttons first, then the app-mockup card below.
-- Feature grids reduce columns rather than scaling cards down.
-- Pricing tier cards collapse 4 → 2 → 1; featured-tier dark surface stays visually distinct at every breakpoint.
-- Nav-pill-group wraps to multi-row on tablet if the segments don't fit horizontally.
-- Avatar + testimonial card layouts stay grid-aligned at every breakpoint.
+### 压缩策略
+- 顶部导航在小于 768px 时折叠为汉堡菜单；菜单以全屏弹出层形式展开。
+- 首屏带的 7-5 网格在移动端收缩为单列 —— 先显示 h1 + 副标题 + 按钮，然后是下方的应用预览卡片。
+- 特性网格减少列数，而非缩小卡片尺寸。
+- 定价层级卡片收缩 4 → 2 → 1；特色层级的深色底面在每个断点处仍保持视觉区分度。
+- 当段落无法水平容纳时，导航胶囊组在平板设备上换行显示为多行。
+- 头像 + 用户评价卡片布局在每个断点处保持网格对齐。
 
-### Image Behavior
-- Product UI fragments inside cards retain native aspect ratios; the cards themselves resize.
-- Avatar photos crop to circles at every breakpoint.
-- Hero app-mockup card scales proportionally on mobile — the calendar grid stays legible.
+### 图片行为
+- 卡片内的产品 UI 组件保留其原始宽高比；卡片本身会进行缩放。
+- 头像图片在每个断点处均裁剪为圆形。
+- 首屏应用预览卡片在移动端会按比例缩放——日历网格保持可读性。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**保留英文原文 · 待复核**
-
-1. Focus on ONE component at a time. Reference its YAML key directly (`{component.feature-card}`, `{component.pricing-tier-card-featured}`).
-2. Variants of an existing component (`-active`, `-disabled`, `-focused`) live as separate entries in `components:`.
-3. Use `{token.refs}` everywhere — never inline hex.
-4. Never document hover. Default and Active/Pressed states only.
-5. Display headlines stay Cal Sans 600 with negative letter-spacing. Body stays Inter 400. The trinity does not blur.
-6. The dark footer is the only dark surface on most pages. Don't add other dark cards casually.
-7. When in doubt about emphasis: bigger Cal Sans before bolder Cal Sans.
+1. 一次聚焦一个组件。直接引用其 YAML 键（`{component.feature-card}`，`{component.pricing-tier-card-featured}`）。
+2. 已有组件的变体（`-active`、`-disabled`、`-focused`）在 `components:` 中作为独立条目存在。
+3. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+4. 只记录默认和激活或按下状态，省略悬停状态。
+5. 标题展示保持 Cal Sans 600，负字距。正文保持 Inter 400。三者不模糊。
+6. 深色页脚是大多数页面中唯一的深色背景。不要随意添加其他深色卡片。
+7. 在不确定强调重点时：优先使用更大尺寸的 Cal Sans，而非更粗的 Cal Sans。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**保留英文原文 · 待复核**
-
-- The dembrandt frequency analyzer captured `Buttons: 0 variants` — Cal.com renders most CTAs as styled `<a>` link elements rather than `<button>` tags, which dembrandt's button selector doesn't capture. Button styles are documented from screenshot ground-truth + standard Cal Sans / Inter baselines.
-- Cal Sans is licensed to Cal.com and not available as a public web font; substitutes are documented in the typography section.
-- The badge pastel set (orange / pink / violet / emerald) is documented from observed avatar fill colors; exact hex values may shift seasonally.
-- Animation and transition timings (calendar slot picker, schedule confirmation, integration grid hover-reveal) are not in scope.
-- Form validation states beyond `{component.text-input-focused}` are not extracted — error / success states would need a sign-up or booking flow to confirm.
-- The actual booking widget surface (cal.com/{username}) is the product, not a marketing surface; its spec is out of scope.
-- Avatar photos in testimonial sections sometimes carry pastel circular fills with initials instead of photographs; both treatments coexist on the same page.
+- dembrandt 频率分析器捕获到 `Buttons: 0 variants` —— Cal.com 将大多数 CTA 渲染为带样式 `<a>` 的链接元素，而非 `<button>` 标签，dembrandt 的按钮选择器无法捕获此类内容。按钮样式基于截图真实数据与标准 Cal Sans / Inter 基线文档。
+- Cal Sans 由 Cal.com 授权使用，不可作为公共网页字体获取；替代字体已在排版部分有记录。
+- 奖章柔和色系（橙色 / 粉色 / 紫色 / 绿色）基于观察到的头像填充颜色记录；具体十六进制值可能随季节变化。
+- 动画与过渡时长（日历时间槽选择器、预约确认、集成网格悬停揭示）不在范围内。
+- 超出 `{component.text-input-focused}` 的表单验证状态未被提取——错误/成功状态需要注册或预约流程来确认。
+- 实际的预约组件界面（cal.com/{username}）是产品本身，而非营销界面；其规格超出范围。
+- 评测部分的头像照片有时采用柔和的圆形填充并配以首字母，而非真实照片；两种处理方式在同一页面中并存。
 
 ## 设计词元原值
 

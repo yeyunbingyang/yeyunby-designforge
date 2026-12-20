@@ -1,28 +1,24 @@
 # Webflow · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　黑白工具栏包围多色内容画布。设备切换只影响预览区域，网格提供稳定对齐线。
 
+Webflow 定位为视觉化的网页开发平台——其营销内容呈现出专业自信的产品形象，而非科技初创公司。默认页面是一个宽敞的白色画布（`{colors.canvas}`），搭配深近黑色（`{colors.primary}`）（`#080808`）作为品牌主 CTA、字体和墨色。在这一克制的主色基础上，品牌叠加了五级色彩强调系统——`{colors.accent-purple}` `#7a3dff`，`{colors.accent-pink}` `#ed52cb`，`{colors.accent-blue}` `#3b89ff`，`{colors.accent-orange}` `#ff6b00`，`{colors.accent-green}` `#00d722`——每种色彩对应平台的一个产品类别（设计、CMS、托管、电商等）。这些强调色以完整卡片填充的形式出现在产品类别网格中，而非按钮颜色；品牌主 CTA 仍保持为深近黑色。
 
+字体承载着第二重要的表达。专有 `WF Visual Sans Variable` 字体族承担所有展示、正文和标签角色，字重为 500 / 600——品牌从未使用比粗体更重的字重，也从未使用比常规更轻的字重。首屏展示字重为 80 px / 字重 600 / `-0.8 px` 字距——自信但不喧哗。每个章节标题的首字母采用 15 px 字重 500，并带有 `1.5 px` 正向字距标记。
 
-**中文初译与保留英文 · 待复核**
+形状系统保持克制。按钮采用紧致的 `{rounded.sm}` 4 px 圆角——既非胶囊形也非方形；品牌呈现出工程感。卡片圆角提升至 `{rounded.md}` 8 px。胶囊形（`{rounded.full}` 9999 px）仅用于圆形图标容器。在重点卡片上叠加层叠式阴影，增加适度层级，但绝不显得材质厚重。
 
-Webflow 定位自己为视觉网络开发平台——营销表面读作自信的专业产品,而不是技术启动. 默认的页面是宽宏大量白页面底色(英语:`{colors.canvas}`有着深厚的近黑 `{colors.primary}` (`#080808`),为品牌的初级CTA,排版和墨水. 围绕这个受约束的初级,品牌层层一个五站式的色调强调色系统—— `{colors.accent-purple}` `#7a3dff`, `{colors.accent-pink}` `#ed52cb`, `{colors.accent-blue}` `#3b89ff`, `{colors.accent-orange}` `#ff6b00`, `{colors.accent-green}` `#00d722` ——每个都映射到平台的产品类别(设计,CMS,托管,电子商务等)中的一个,这些强调色作为全卡填充在产品类网格内,而不是按键颜色;品牌的初级CTA保持近黑.
-
-Type carries the second decisive voice. The proprietary `WF Visual Sans Variable` family carries every display, body, and label role at weight 500 / 600 — the brand never goes heavier than semibold, never lighter than regular. Hero display sits at 80 px / weight 600 / `-0.8 px` tracking — confident but not shouting. Uppercase eyebrows in 15 px weight 500 with `1.5 px` positive tracking mark every section header.
-
-形状系统是受约束的 按钮要紧 `{rounded.sm}` 4 px 半径——既不是胶囊形,也不是方块;品牌读作设计。 `{rounded.md}` 8 px. 胶囊形(Pill)`{rounded.full}` 9999 px)为 circular 图标容器。在特殊卡片上加层的投影会增加适度的高度,但从未感到物质重。
-
-**关键特征 :**
-- A two-colour conversion hierarchy — `{colors.primary}` near-black for every primary CTA, white-on-hairline for every secondary. Chromatic accents are used as full surface fills on category cards, never as button backgrounds.
-- The brand's signature is its **five-stop chromatic category palette**: purple / pink / blue / orange / green, each tied to a product surface. Used at full saturation as card fills.
-- 首屏打字机在以下地点 80 px 字重 600 配合 `-0.8 px` 追踪——有约束,自信,从来不会打广告牌.
-- WF Visual Sans Variable 是一个家族; 品牌没有单独使用 sans 来表示身体 / 显示。 WFVisualSans-Mono / Inconsolata 仅用于技术标题。
-- Tight `{rounded.sm}` 4 px button geometry; cards at `{rounded.md}` 8 px. The brand never uses pill CTAs.
-- 将多面面面的投影带分层在特色牌上——该品牌唯一的高架提示.
+**关键特性：**
+- 两色转换层级——`{colors.primary}` 使用近黑色，所有主操作按钮；白色搭配极细边框，所有次级按钮。色彩强调色用于类别卡片的全表面填充，绝不用于按钮背景。
+- 品牌标志性特征是其 **五色类别色板**：紫色 / 粉色 / 蓝色 / 橙色 / 绿色，每种颜色与特定产品表面关联。在全饱和度下作为卡片填充使用。
+- 首屏字体采用 80 px 字重 600，字距为 `-0.8 px` ——克制而自信，绝不会喧宾夺主。
+- WF Visual Sans Variable 为唯一字体族；品牌不使用独立的正文或展示字体。WFVisualSans-Mono / Inconsolata 仅用于技术说明文字。
+- 紧凑的 `{rounded.sm}` 4 px 按钮几何结构；卡片圆角为 `{rounded.md}` 8 px。品牌从未使用胶囊形 CTA。
+- 重点卡片上采用层叠多偏移阴影——这是品牌唯一的层级提示。
 
 ## 配色
 
@@ -50,37 +46,35 @@ Type carries the second decisive voice. The proprietary `WF Visual Sans Variable
 | `accent-yellow` | `#ffae13` | `强调` |
 | `accent-red` | `#ee1d36` | `强调` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **墨黑** (`{colors.primary}` — `#080808`): 品牌的核心转化色。所有主操作按钮、所有标题、所有文字标志。深于纯黑，以呈现品牌识别感。
+- **强调紫** (`{colors.accent-purple}` — `#7a3dff`): 五大色系类别之一 — 用于设计/构建产品表面。
+- **强调粉** (`{colors.accent-pink}` — `#ed52cb`): 玫瑰色强调色 — 用于动画/交互产品表面。
+- **强调蓝** (`{colors.accent-blue}` — `#3b89ff`): 明亮青蓝色 — 用于SEO/分析产品表面。
+- **深蓝强调** (`{colors.accent-blue-deep}` — `#006acc`): 用于强调链接的更深蓝色。
+- **信息蓝** (`{colors.accent-blue-info}` — `#146ef5`): 标签信息蓝。
+- **强调橙** (`{colors.accent-orange}` — `#ff6b00`): 用于托管/基础设施产品表面。
+- **强调绿** (`{colors.accent-green}` — `#00d722`): 用于电商/状态成功表面。
+- **强调黄** (`{colors.accent-yellow}` — `#ffae13`): 用于警告/协作产品表面。
+- **强调红** (`{colors.accent-red}` — `#ee1d36`): 用于错误/破坏性状态。
 
-### 品牌色与强调色
-- **Ink Black** (`{colors.primary}` — `#080808`): The brand's primary conversion colour. Every primary CTA, every heading, every wordmark. Deeper than pure black to read as branded.
-- **紫色铜色** (`{colors.accent-purple}` — `#7a3dff`:五色类强调色之一——用于设计/制造产品表面.
-- **粉红色** (`{colors.accent-pink}` — `#ed52cb`: 紫红强调色——用于动画/交互产品表面.
-- **蓝天** (`{colors.accent-blue}` — `#3b89ff`:亮色青蓝色——用于SEO/分析产品表面.
-- **深蓝** (`{colors.accent-blue-deep}` — `#006acc`: 用于强调链接的深蓝色.
-- **Accent Blue Info** (`{colors.accent-blue-info}` — `#146ef5`): The badge-info blue.
-- **亚青橙** (`{colors.accent-orange}` — `#ff6b00`: 用于托管/基础设施产品表面。
-- **青绿** (`{colors.accent-green}` — `#00d722`:用于电子商务/状态-成功表面.
-- **黄褐色** (`{colors.accent-yellow}` — `#ffae13`:用于警告/协作产品表面.
-- **红调** (`{colors.accent-red}` — `#ee1d36`: 用于错误/ 破坏性状态。
+### 界面底色
+- **画布** (`{colors.canvas}` — `#ffffff`)：页面的默认背景色。
+- **细线** (`{colors.hairline}` — `#d8d8d8`): 1 px 实线边框 — 输入框边框、卡片边框、分隔线。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#ffffff`: 默认的页面背景.
-- **细边线** (`{colors.hairline}` — `#d8d8d8`): 1 px 固态边框——输入边框,卡色素,分界线.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#080808`: 默认文本和标题.
-- **墨水坚固** (`{colors.ink-strong}` — `#222222`:近黑强调.
-- **体质** (`{colors.body}` — `#363636`: 默认正文段落颜色.
-- **体中点** (`{colors.body-mid}` — `#5a5a5a`:中强调的副文本——页脚行,标题.
-- **静音** (`{colors.mute}` — `#898989`: 低优先级文本.
-- **静音软音** (`{colors.mute-soft}` — `#ababab`:最轻的文本角色——占位符文本,精细印刷.
+### 文字
+- **墨色** (`{colors.ink}` — `#080808`): 默认文本和标题颜色。
+- **墨色强** (`{colors.ink-strong}` — `#222222`): 接近黑色的强调色。
+- **正文** (`{colors.body}` — `#363636`): 默认正文段落颜色。
+- **正文中等** (`{colors.body-mid}` — `#5a5a5a`): 中等强调的次要文本 — 尾部行文、标题说明。
+- **静音** (`{colors.mute}` — `#898989`): 优先级较低的文本。
+- **静音浅** (`{colors.mute-soft}` — `#ababab`): 最轻的文本角色 — 占位文本、细小印刷。
 
 ### 语义色
-- **信息蓝** (`{colors.accent-blue-info}` — `#146ef5`:信息徽章/通知.
-- **成功绿色** (`{colors.accent-green}` — `#00d722`: 成功指标。
-- **警告黄色** (`{colors.accent-yellow}` — `#ffae13`: 警告状态.
-- **红字错误** (`{colors.accent-red}` — `#ee1d36`: 验证/破坏性.
+- **信息蓝** (`{colors.accent-blue-info}` — `#146ef5`): 信息标签 / 通知。
+- **成功绿** (`{colors.accent-green}` — `#00d722`): 成功状态指示。
+- **警告黄** (`{colors.accent-yellow}` — `#ffae13`): 警告状态。
+- **错误红** (`{colors.accent-red}` — `#ee1d36`): 验证 / 破坏性操作。
 
 ## 字体排版
 
@@ -105,42 +99,40 @@ Type carries the second decisive voice. The proprietary `WF Visual Sans Variable
 | `caption-mono` | `WFVisualSans-Mono, Inconsolata, ui-monospace, SFMono-Regular, Menlo, monospace` | `12px` | `400` | `18px` | `未指定` |
 | `button-md` | `WF Visual Sans Variable, Inter, system-ui, sans-serif` | `16px` | `500` | `25.6px` | `-0.16px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-A single proprietary family carries every typographic role: **WF Visual Sans Variable** (with `Arial` system fallback). Weights 400 / 500 / 550 / 600 are present; the brand never uses 700 / 800 / 900. A monospace variant — **WFVisualSans-Mono** with `Inconsolata` fallback — handles rare technical caption moments and code-style labels. OpenType features `"ss02"`, `"ss10"`, `"zero"` are enabled in the mono variant for the styled zero glyph.
+一个专有字体族承载所有文本角色：**WF Visual Sans Variable**（系统备用字体为 `Arial`）。字重 400 / 500 / 550 / 600 均存在；品牌从未使用 700 / 800 / 900。一个等宽变体 — **WFVisualSans-Mono**（备用字体为 `Inconsolata`）— 用于处理罕见的技术说明和代码风格标签。等宽变体中启用 OpenType 特性 `"ss02"`、`"ss10"`、`"zero"` 以支持样式零字符。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xxl}` | 80px | 600 | 83.2px | -0.8px | Hero headline. |
-| `{typography.display-xl}` | 56px | 600 | 58.24px | 0 | Sub-hero displays. |
-| `{typography.display-lg}` | 44.8px | 600 | 46.6px | 0 | Section headlines. |
-| `{typography.display-md}` | 32px | 500 | 41.6px | 0 | Card-cluster headlines. |
-| `{typography.display-sm}` | 24px | 500 | 31.2px | 0 | Sub-section displays. |
-| `{typography.display-xs}` | 20px | 500 | 28px | 0 | Inline display micro-headings. |
-| `{typography.eyebrow-uppercase}` | 15px | 500 | 19.5px | 1.5px | UPPERCASE eyebrow tags above sections. |
-| `{typography.eyebrow-uppercase-sm}` | 12px | 500 | 12px | 0.6px | Small uppercase metadata. |
-| `{typography.body-lg}` | 28.8px | 400 | 46.08px | -0.288px | Lead paragraphs. |
-| `{typography.body-md}` | 16px | 400 | 25.6px | -0.16px | Default body. |
-| `{typography.body-md-strong}` | 16px | 500 | 25.6px | -0.16px | Bolded inline body. |
-| `{typography.body-sm}` | 14px | 400 | 22.4px | 0 | Secondary body. |
-| `{typography.body-sm-strong}` | 14px | 500 | 22.4px | 0 | Bold caption / nav-link. |
-| `{typography.caption}` | 12.8px | 550 | 15.36px | 0 | Badge labels (the brand's signature 550 weight). |
-| `{typography.caption-mono}` | 12px | 400 | 18px | 0 | Mono code captions. |
-| `{typography.button-md}` | 16px | 500 | 25.6px | -0.16px | Button labels. |
+| `{typography.display-xxl}` | 80px | 600 | 83.2px | -0.8px | 首屏标题。 |
+| `{typography.display-xl}` | 56px | 600 | 58.24px | 0 | 次级首屏展示。 |
+| `{typography.display-lg}` | 44.8px | 600 | 46.6px | 0 | 小节标题。 |
+| `{typography.display-md}` | 32px | 500 | 41.6px | 0 | 卡片组标题。 |
+| `{typography.display-sm}` | 24px | 500 | 31.2px | 0 | 子小节展示。 |
+| `{typography.display-xs}` | 20px | 500 | 28px | 0 | 行内显示的微标题。|
+| `{typography.eyebrow-uppercase}` | 15px | 500 | 19.5px | 1.5px | 每个部分上方的全大写标题标签。|
+| `{typography.eyebrow-uppercase-sm}` | 12px | 500 | 12px | 0.6px | 小型全大写元数据。|
+| `{typography.body-lg}` | 28.8px | 400 | 46.08px | -0.288px | 引导段落。|
+| `{typography.body-md}` | 16px | 400 | 25.6px | -0.16px | 默认正文。|
+| `{typography.body-md-strong}` | 16px | 500 | 25.6px | -0.16px | 加粗的行内正文。|
+| `{typography.body-sm}` | 14px | 400 | 22.4px | 0 | 次要正文。|
+| `{typography.body-sm-strong}` | 14px | 500 | 22.4px | 0 | 加粗的副标题 / 导航链接。|
+| `{typography.caption}` | 12.8px | 550 | 15.36px | 0 | 标签（品牌标志性的 550 字重）。|
+| `{typography.caption-mono}` | 12px | 400 | 18px | 0 | 等宽代码副标题。|
+| `{typography.button-md}` | 16px | 500 | 25.6px | -0.16px | 按钮标签。|
 
-### 原则
-- **字重上限, 600.** 品牌从不使用 700+. 自信,不响.
-- **Negative tracking at display sizes.** `-0.8 px` at 80 px, scaling through. Tight kerning is part of the voice.
-- **Uppercase eyebrows mark every section.** 15 px / weight 500 / `1.5 px` positive tracking is the brand's signature label style.
-- **Single family across the system.** No separate display vs body face. The variable axes do the work.
+### 排版原则
+- **字重上限为 600。** 品牌从未使用 700+。自信，而非喧闹。
+- **在显示尺寸中采用负字距。** `-0.8 px` 在 80 px，持续缩放。紧密字距是品牌语调的一部分。
+- **每节标题均以大写斜杠标记。** 15 px / 字重 500 / `1.5 px` 正字距是品牌标志性的标签样式。
+- **系统内统一使用单一字体族。** 无独立的显示字体与正文字体之分。变量轴承担起所有工作。
 
-### 替代字体
-WF Visual Sans Variable 专有。开源替代品 :
-- **显示 + 体** — *Inter* 重量 400 / 500 / 600 配合 `font-feature-settings: "ss01"` 启用是最接近的样式匹配 。
-- **单声道** — *Inconsolata* (文件记载的倒计时)或 *DM Mono*.
+### 关于字体替代方案
+WF Visual Sans Variable 为专有字体。开源替代方案：
+- **显示 + 正文** — *Inter* 字重 400 / 500 / 600，启用 `font-feature-settings: "ss01"` 后风格匹配度最高。
+- **等宽字体** — *Inconsolata*（文档中指定的后备字体）或 *DM Mono*。
 
 ## 布局与间距
 
@@ -157,62 +149,56 @@ WF Visual Sans Variable 专有。开源替代品 :
 | `2xl` | `24px` |
 | `3xl` | `32px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4 px (经常出现) 0.4 / 0.8 用于细垫的子倍数).
-- **脚本**: `{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 20 px · `{spacing.2xl}` 24 px · `{spacing.3xl}` 32 px.
-- **分区编栏**: 首屏/ 内容带使用 `{spacing.3xl}` 32 px 垂直间隔宽大的沟槽.
-- **纸牌内部贴纸**: 特性和定价卡 `{spacing.3xl}` 32 px.
+- **基础单位**：4 px（常用 0.4 / 0.8 的子倍数用于精细的内边距）。
+- **设计单元**: `{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 20 px · `{spacing.2xl}` 24 px · `{spacing.3xl}` 32 px。
+- **区块内边距**：首屏 / 内容区块使用 `{spacing.3xl}` 32 px 的栏间距，垂直间距充足。
+- **卡片内部内边距**：功能卡片和定价卡片间距为 `{spacing.3xl}` 32 px。
 
 ### 网格与容器
-- 销售集装箱很宽(实际上与 `{spacing.3xl}` 沟渠).
-- 类别卡 grid: 2 / 3-up at desktop with mixed sizing (some larger feature cards span 2 columns).
-- 定价等级 grid: 3-up at desktop, 1-up at mobile.
+- 营销容器宽度较大（实际效果为边缘到边缘，栏间距为 `{spacing.3xl}`）。
+- 类别卡片网格：桌面端为 2 / 3 列，混合尺寸（部分大功能卡片跨越 2 列）。
+- 定价层级网格：桌面端为 3 列及以上，移动端为 1 列及以上。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 479px | Hero stacks; all grids 1-up. |
-| Mobile-Large | 479–767px | Same as Mobile. |
-| Tablet | 768–991px | 2-up grids. |
-| Desktop | ≥ 992px | Full multi-up grids. |
+| 移动端 | < 479px | 首屏堆叠；所有网格为 1 列及以上。 |
+| 移动端大屏 | 479–767px | 与移动端相同。 |
+| 平板 | 768–991px | 2 列及以上网格。 |
+| 桌面端 | ≥ 992px | 完整的多列网格。 |
 
-#### 触控区域
-Buttons render at ~44 px (12 px vertical padding + 25.6 px line-height). WCAG AAA met.
+#### 触摸目标
+按钮尺寸约为 44 px（垂直内边距 12 px + 行高 25.6 px）。符合 WCAG AAA 标准。
 
-#### 窄屏布局调整
-- 导航: 桌面全链接行。 移动式汉堡 。
-- 类别卡 grid: 2 / 3 / 4-up at desktop, drops to 1-up at mobile.
-- Pricing tier: 3 / 4-up at desktop, 1-up at mobile.
+#### 压缩策略
+- 导航：桌面端为完整链接行；移动端为汉堡菜单。
+- 类别卡片网格：桌面端为 2 / 3 / 4 列及以上，移动端降为 1 列及以上。
+- 定价层级：桌面端为 3 / 4 列及以上，移动端为 1 列及以上。
 
-#### 图片适配
-- Category cards: full-bleed solid colour fills (no photography).
-- 产品截图 : 16:9 内 `{rounded.md}` 硬币卡。
-- 市场表面没有肖像画
+#### 图片行为
+- 分类卡片：全屏实色填充（不含摄影）
+- 产品截图：16:9 放置于 `{rounded.md}` 卡片边框内
+- 市场界面中不使用人物图像
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Level 0 — Flat | No shadow, no border. | Default bands. |
-| Level 1 — Hairline | 1 px solid `{colors.hairline}` border on `{colors.canvas}`. | Default card chrome and input borders. |
-| Level 2 — Layered Drop | Multi-stop layered shadow with subtle warm offsets — `0 84px 24px rgba(0,0,0,0), 0 54px 22px rgba(0,0,0,0.01), 0 30px 18px rgba(0,0,0,0.04), 0 13px 13px rgba(0,0,0,0.08), 0 3px 7px rgba(0,0,0,0.09)`. | Featured cards needing visible lift. |
-| Level 3 — Layered Drop Strong | Deeper version of Level 2 with `0.12` final offset opacity. | Pricing / modal-level emphasis. |
-| Level 4 — Heavy Modal | Extremely heavy multi-stop — `0 24px 24px rgba(0,0,0,0.26), 0 6px 13px rgba(0,0,0,0.29)` final stops. | Modal / dialog surfaces. |
+| 级别 0 — 平面 | 无阴影，无边框。| 默认条带样式。|
+| 级别 1 — 薄边线 | 1 px 实线 `{colors.hairline}` 边框置于 `{colors.canvas}`。| 默认卡片边框和输入框边框。|
+| 级别 2 — 分层阴影 | 多级分层阴影，带有微妙的暖色调偏移 — `0 84px 24px rgba(0,0,0,0), 0 54px 22px rgba(0,0,0,0.01), 0 30px 18px rgba(0,0,0,0.04), 0 13px 13px rgba(0,0,0,0.08), 0 3px 7px rgba(0,0,0,0.09)`。| 需要明显立体感的推荐卡片。|
+| 级别 3 — 分层阴影强化版 | 比级别 2 更深，最终偏移透明度为 `0.12`。| 价格页或模态层重点强调。|
+| 级别 4 — 重模态 | 极其厚重的多级阴影 — `0 24px 24px rgba(0,0,0,0.26), 0 6px 13px rgba(0,0,0,0.29)` 最终停靠层。| 模态框 / 对话框界面。|
 
 ### 装饰性深度
-- 色谱类卡(全饱和紫色/粉色/蓝色/橙色/绿色填充)通过纯色对比白色页面底色提供视觉深度.
-- 层层的阴影食谱是品牌唯一真正的大气效应——它们是 5- 停止投影堆积 极低的个体不透明。
+- 色彩分类卡片（全饱和度紫色 / 粉色 / 蓝色 / 橙色 / 绿色填充）通过纯色对比在白色背景上形成视觉深度
+- 分层阴影配方是品牌独有的真实氛围效果 — 它们是 5-级阴影堆叠，各层透明度极低
 
 ## 形状与圆角
 
@@ -226,17 +212,15 @@ Buttons render at ~44 px (12 px vertical padding + 25.6 px line-height). WCAG AA
 | `md` | `8px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Full-bleed bands. |
-| `{rounded.xs}` | 2px | Tight inline pills. |
-| `{rounded.sm}` | 4px | The brand's canonical button + badge + small-element radius. |
-| `{rounded.md}` | 8px | Card chrome and feature / category cards. |
-| `{rounded.full}` | 9999px | Circular icon containers only. |
+| `{rounded.none}` | 0px | 全屏带状区域。|
+| `{rounded.xs}` | 2px | 紧凑的内联胶囊按钮。|
+| `{rounded.sm}` | 4px | 品牌标准按钮 + 标签 + 小元素圆角。|
+| `{rounded.md}` | 8px | 卡片的 chrome 和功能/分类卡片。|
+| `{rounded.full}` | 9999px | 仅圆形图标容器。|
 
 ## 组件与状态
 
@@ -276,133 +260,127 @@ Buttons render at ~44 px (12 px vertical padding + 25.6 px line-height). WCAG AA
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.canvas} · 圆角 {rounded.md} · 内边距 {spacing.3xl} · 图注排版 {typography.body-md}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.canvas} · 圆角 {rounded.md} · 内边距 {spacing.md} {spacing.lg} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** ——舟曲近黑CTA.
-- Background `{colors.primary}` (`#080808`), text `{colors.on-primary}` white, label `{typography.button-md}` (16 px weight 500), padding `{spacing.md} {spacing.xl}`, shape `{rounded.sm}` 4 px.
+**`button-primary`** — 标准的近黑色主操作按钮。
+- 背景 `{colors.primary}` (`#080808`)，文字 `{colors.on-primary}` 白色，标签 `{typography.button-md}` (16 px 字重 500)，内边距 `{spacing.md} {spacing.xl}`，形状 `{rounded.sm}` 4 px。
 
-**`button-secondary`** ——白色轮廓CTA.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.hairline}` border, same typography + padding + shape.
+**`button-secondary`** — 白色轮廓主操作按钮。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.hairline}` 边框，相同字体样式 + 内边距 + 形状。
 
-**`button-text-arrow`** - 下划线 text-link 长形部分使用的箭头为CTA.
-- Background `{colors.canvas}`, text `{colors.ink}`, no border, body in `{typography.button-md}`, padding `{spacing.xl}` 0.
+**`button-text-arrow`** — 用于长篇内容区的带箭头下划线文本链接主操作按钮。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，无边框，正文使用 `{typography.button-md}`，内边距 `{spacing.xl}` 0。
 
-**`button-icon-circular`** - 电话 circular 图标按钮用于旋转木马控件。
-- Background `{colors.canvas}`, ink icon, shape `{rounded.full}`.
+**`button-icon-circular`** — 用于轮播图控制的圆形图标按钮。
+- 背景 `{colors.canvas}`，墨色图标，形状 `{rounded.full}`。
 
 ### 卡片与容器
 
-**`card-feature`** ——页面底色上的犬科特征卡.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.hairline}`, padding `{spacing.3xl}`, shape `{rounded.md}`. Often elevated to Level 2 shadow when featured.
+**`card-feature`** — 画布上的标准特性卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.hairline}`，内边距 `{spacing.3xl}`，形状 `{rounded.md}`。当被突出显示时，通常提升至 2 级阴影。
 
-**`card-feature-dark`** ——极性飞腾的特征卡在近黑上.
-- Background `{colors.primary}`, text `{colors.on-primary}`, padding `{spacing.3xl}`, shape `{rounded.md}`.
+**`card-feature-dark`** — 靠近深黑背景上的极性反转特征卡片。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，内边距 `{spacing.3xl}`，形状 `{rounded.md}`。
 
-**`card-pricing`** - 电话 pricing-tier 纸牌。
-- Background `{colors.canvas}`, text `{colors.ink}`, hairline border, padding `{spacing.3xl}`, shape `{rounded.md}`. Layered shadow on the featured tier.
+**`card-pricing`** — 价格层级卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，细线边框，内边距 `{spacing.3xl}`，形状 `{rounded.md}`。特色层级带有叠加阴影。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——文体文字输入.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.hairline}`, body in `{typography.body-md}`, padding `{spacing.md} {spacing.lg}`, shape `{rounded.sm}`.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.hairline}`，正文在 `{typography.body-md}`，内边距 `{spacing.md} {spacing.lg}`，形状 `{rounded.sm}`。
 
 ### 导航
 
-**`nav-bar`** - 电话 sticky 顶级导航
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.lg} {spacing.3xl}`.
+**`nav-bar`** — 固定在顶部的导航栏。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.lg} {spacing.3xl}`。
 
-**`nav-link`** ——内部链接项目 `nav-bar`.
-- 文字颜色 `{colors.ink}`,设置在 `{typography.body-sm-strong}`.
+**`nav-link`** — 位于 `nav-bar` 内的链接项。
+- 文字 `{colors.ink}`，使用 `{typography.body-sm-strong}` 字体。
 
-**`footer`** - 脚步乐队。
-- Background `{colors.canvas}`, text `{colors.body-mid}`, padding `{spacing.3xl} {spacing.3xl}`. Body in `{typography.body-sm}`.
+**`footer`** — 页脚区域
+- 背景 `{colors.canvas}`，文字 `{colors.body-mid}`，内边距 `{spacing.3xl} {spacing.3xl}`。正文在 `{typography.body-sm}`。
 
 ### 标志性组件
 
-**`hero-band`** - 白色首屏乐队
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.3xl} {spacing.3xl}`. Headline in `{typography.display-xxl}` (80 px weight 600).
+**`hero-band`** — 白色首屏主视觉带。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.3xl} {spacing.3xl}`。标题在 `{typography.display-xxl}`（80 px 字重 600）。
 
-**`hero-band-dark`** ——极性飞跃的近黑首屏乐队(在一些竞选网页上使用).
-- Background `{colors.primary}`, text `{colors.on-primary}`, same padding / headline scale.
+**`hero-band-dark`** — 极性反转的近黑色首屏主视觉带（用于部分活动页面）。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，相同内边距/标题层级。
 
-**`content-band`** ——页面底色上的标准内容带.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.3xl} {spacing.3xl}`. Section headline in `{typography.display-lg}`.
+**`content-band`** — 画布上的标准内容带。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.3xl} {spacing.3xl}`。小节标题在 `{typography.display-lg}`。
 
-**`category-card-purple`** ——满装紫色类卡.
-- Background `{colors.accent-purple}`, text white, padding `{spacing.3xl}`, shape `{rounded.md}`.
+**`category-card-purple`** — 全填充紫色分类卡片。
+- 背景 `{colors.accent-purple}`，文字白色，内边距 `{spacing.3xl}`，形状 `{rounded.md}`。
 
-**`category-card-pink`** ——满粉类卡.
-- Background `{colors.accent-pink}`, text white, padding `{spacing.3xl}`, shape `{rounded.md}`.
+**`category-card-pink`** — 全填充粉色分类卡片。
+- 背景 `{colors.accent-pink}`，文字白色，内边距 `{spacing.3xl}`，形状 `{rounded.md}`。
 
-**`category-card-blue`** ——满载蓝类卡.
-- Background `{colors.accent-blue}`, text white, padding `{spacing.3xl}`, shape `{rounded.md}`.
+**`category-card-blue`** — 全填充蓝色分类卡片。
+- 背景 `{colors.accent-blue}`，文字白色，内边距 `{spacing.3xl}`，形状 `{rounded.md}`。
 
-**`category-card-orange`** ——满装橙色类卡.
-- Background `{colors.accent-orange}`, text white, padding `{spacing.3xl}`, shape `{rounded.md}`.
+**`category-card-orange`** — 全填充橙色分类卡片。
+- 背景 `{colors.accent-orange}`，文字白色，内边距 `{spacing.3xl}`，形状 `{rounded.md}`。
 
-**`category-card-green`** ——满装绿色类卡(使用墨水文字对较轻的绿色进行辨别).
-- Background `{colors.accent-green}`, text `{colors.primary}` (ink), padding `{spacing.3xl}`, shape `{rounded.md}`.
+**`category-card-green`** — 全填充绿色分类卡片（为提升在较浅绿色背景上的可读性，使用墨色文字）。
+- 背景 `{colors.accent-green}`，文字 `{colors.primary}`（墨色），内边距 `{spacing.3xl}`，形状 `{rounded.md}`。
 
-**`badge-info`** + **`badge-info-soft`** ——以固蓝或软轮廓为信息徽章.
-- 已填充: bg `{colors.accent-blue-info}` 文字白。软: bg 页面底色,文本 `{colors.accent-blue-info}`。在两个地点 `{typography.caption}` (12.8 px 字重 550)——品牌的签名. 550- 重度字幕 - 重度字幕 - 重度字幕 - 重度字幕
+**`badge-info`** + **`badge-info-soft`** — 信息标签使用实心蓝色或浅轮廓。
+- 填充态：背景 `{colors.accent-blue-info}`，文字白色。柔和态：背景为画布色，文字 `{colors.accent-blue-info}`。两者均在 `{typography.caption}`（12.8 px 字重 550）——品牌的标志性 550 字重标题字。
 
-### 组合示例
+### 示例（示意性）
 
-> 以下组合场景由 `scripts/derive-examples-block.mjs` 生成。各 `ex-*` 条目复用品牌基础样式，供 `/preview-design` 和 `/generate-kit` 以统一风格呈现同一套 10 个示例。`TO_FILL` 提示有待核对的基础样式。
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游消费者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。`TO_FILL` 标记表示缺失的组件 —— 在 LLM 判断阶段解决。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`**：面向 SaaS / B2B 场景的套餐权益摘要卡。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`**：SaaS / B2B 订阅摘要，每个附加项单独列出。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到建站平台时，保持“黑白骨架多色分区”的视觉层次。用于单色公文前，先复核信息密度与主操作的可见性。
 
+### 做
+- 每个主操作按钮、每个标题、每个文字标志均保留 `{colors.primary}`（`#080808`）。近黑色是转化色。
+- 使用五种色彩强调色（紫色 / 粉色 / 蓝色 / 橙色 / 绿色）作为完整类卡片填充，而非按钮背景。
+- 在首屏主视觉中使用 `{typography.display-xxl}` 字重的 600 字体，字距为 `-0.8 px`。
+- 在所有排版角色中搭配专有的 WF Visual Sans 字体族。
+- 按钮使用 `{rounded.sm}` 4 px，卡片使用 `{rounded.md}` 8 px。品牌从未使用胶囊形 CTA。
+- 在重点卡片上使用分层多段阴影——这是品牌的独特层级配方。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` (`#080808`),每个主CTA,每个标题,每个词标,近黑是转换颜色.
-- 使用五色调的强调色(purple / p粉红 / 蓝色 / 橙色 / 绿色)作为满分类卡,不作为按钮背景.
-- 设置首屏头条 `{typography.display-xxl}` 字重 600 配合 `-0.8 px` 追踪。
-- 给所有WF视觉圣人家族 分配每个印刷角色
-- 使用 `{rounded.sm}` 4 px 按钮, `{rounded.md}` 8 px 牌子上从不使用避孕药CTA
-- Use layered multi-stop drop-shadows on featured cards — the brand's distinctive elevation recipe.
-
-### 应避免的做法
-- Don't promote button-medium weight to 700+. The brand's weight ceiling is 600.
-- Don't use chromatic accents as button backgrounds. They're surface fills, not actions.
-- Don't render CTAs as pills. The brand's button geometry is tight 4 px rectangle.
-- Don't introduce a sixth accent colour. The 5-stop palette is the system.
+### 不做
+- 不将按钮字重提升至 700+。品牌的字重上限为 600。
+- 不要将色相变化的强调色用作按钮背景。它们是界面填充色，而非操作动作。
+- 不要将 CTA 设计成胶囊形。品牌的按钮几何形状是紧致的 4 px 矩形。
+- 不要引入第六种强调色。5 点色相调色板是系统规范。
 
 ## 设计词元原值
 

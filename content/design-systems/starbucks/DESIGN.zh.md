@@ -1,34 +1,30 @@
 # Starbucks · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　米白与层次丰富的绿色交替铺底。咖啡实拍旁保留足够空间呈现杯型与口味选项。
 
+星巴克的设计系统是一个**温暖自信的零售旗舰**，其店铺围裙上的绿色贯穿所有界面元素。画布在中性暖奶油色（`#f2f0eb`）与陶瓷浅灰白（`#edebe9`）之间交替——这些颜色呼应了实际店铺材料：纸巾、咖啡馆墙壁、木饰面——而标志性的**星巴克绿色**（`#006241`）则锚定品牌时刻，出现在首屏主视觉、CTA按钮以及会员奖励体验中。绿色分为四种精确调校的色调（星巴克绿、强调绿、家居绿、提升绿），每种颜色对应特定的界面角色，金色（`#cba258`）仅出现在会员等级仪式场景中，而非作为通用点缀。
 
+字体承载了品牌的核心声音。专有定制的 **SoDoSans** 字体（专为星巴克设计）几乎覆盖所有界面，采用紧密的 `-0.16px` 字间距——读起来自信且亲切，而非时尚杂志那种严苛的风格。特别之处在于：奖励页面在特定标题时刻切换为温暖的衬线字体（`"Lander Tall", "Iowan Old Style", Georgia`），微妙地呼应了咖啡馆黑板的怀旧感；而职业页面则使用手写体（`"Kalam", "Comic Sans MS", cursive`）来点缀个人杯名。三种字体，三种场景——系统对每种字体的使用时机都保持了严谨性。
 
-**中文初译与保留英文 · 待复核**
+界面通过圆润的几何形态展现呼吸感。每个按钮均为 50px 胶囊形；卡片采用 12px 圆角矩形；“Frap”悬浮操作按钮——一个 56px 圆形下单按钮，使用强调色（`#00754A`）——是产品的标志性深度设计：它悬浮在右下角，带有分层阴影堆叠（`0 0 6px rgba(0,0,0,0.24)` 基础层 + `0 8px 12px rgba(0,0,0,0.14)` 环境层），按压时通过 `scale(0.95)` 压缩；其他层级则保持克制——卡片阴影仅维持在轻柔的 `0.14/0.24` 透明度，全局导航获得一个安静的三层阴影堆叠。整个系统如同干净的咖啡店标识：清晰、温暖，但从不喧宾夺主。
 
-Starbucks设计系统是一个 **温暖,自信的零售旗舰** 页面底色在中温奶油之间(`#f2f0eb`和陶瓷脱白(`#edebe9`——参考实际储存材料的颜色:纸巾、咖啡厅墙、木头完成——而签名 **Starbucks 绿色** (`#006241`)将品牌时刻锁定在首屏乐队,CTA,以及"奖赏"体验上,绿化会以四个校准的阴影(英语:Greens comes in four colubed shadow)为主线.Starbucks、Accent、House、Uplift),每个都绘制到特定的表面角色,以及黄金(`#cba258`)只出现在"奖励-地位"仪式上——而不是作为一般的强调色.
+**关键特性：**
+- 四级绿色品牌体系（星巴克绿 / 强调绿 / 家居绿 / 提升绿），每种颜色对应特定的界面角色——并非单一“品牌绿”
+- 金色仅用于会员等级时刻，绝非通用点缀
+- 采用温暖中性画布（`#f2f0eb` / `#edebe9`）而非冷白色——呼应咖啡馆实际材料
+- 自研专有字体（SoDoSans）搭配紧密的 `-0.16px` 字距作为统一声音
+- 根据场景切换的字体：衬线体（Lander Tall）用于奖励模块，手写体（Kalam）用于职业发展模块的杯名
+- 全胶囊形按钮（`50px` 圆角）为通用设计，`scale(0.95)` 状态激活时触发标志性微交互
+- 浮动的“Frap”圆形主操作按钮（`56px`，强调色填充，叠加阴影层）——产品标志性层级元素
+- 礼品卡界面设计为 **拍摄的真实产品照片** —— 每张卡片均为独立绘制的插画照片，而非生成图形
+- 12px 卡片圆角 + 轻柔阴影 保持内容卡片平实+略带抬升感
+- 基于 rem 的间距尺度，以 1.6rem (~16px) = `--space-3` 为基准，逐步递进至 6.4rem (~64px)
 
-Typography carries most of the brand voice. The proprietary **SoDoSans** typeface (custom to Starbucks) sits across nearly every surface with a tight `-0.16px` letter-spacing — it reads confident and friendly rather than fashion-magazine severe. What's unusual: the Rewards page switches to a warm serif (`"Lander Tall", "Iowan Old Style", Georgia`) for specific headline moments, subtly echoing the nostalgic feel of a coffeehouse chalkboard. And the Careers pages use a handwritten script (`"Kalam", "Comic Sans MS", cursive`) for personal cup-name touches. Three typefaces, three contexts — the system is disciplined about when each appears.
-
-表面通过圆形几何呼吸。每个按钮都是一个 50px 满溢,牌要一张 12px 圆形矩形。“ Frap” 浮式 CTA —— a 56px circular 排序在绿色 ACCent 中的按钮(`#00754A`)——是产品标志深度移动:它用一层的阴影堆放在右下方(即:`0 0 6px rgba(0,0,0,0.24)` 碱基+ `0 8px 12px rgba(0,0,0,0.14)` 环境)和压缩通过 `scale(0.95)` 高度被限制 暗影被隐蔽在低声 `0.14/0.24` 阿尔法,全球导航得到一个安静的三层阴影堆。整个系统感觉像干净的咖啡馆标志:清晰,温暖,而且从来不喊叫。
-
-**关键特征 :**
-- Four-tier green brand system (Starbucks / Accent / House / Uplift) each mapped to a distinct surface role — not a single "brand green"
-- Gold reserved for Rewards-status moments only; never a general-purpose accent
-- Warm-neutral canvas (`#f2f0eb` / `#edebe9`) instead of cold white — references café materials
-- Custom proprietary typeface (SoDoSans) with tight `-0.16px` letter-spacing as the universal voice
-- 特定背景类型开关 : serif (Lander Tall) 奖励, 脚本 (Kalam) 职业杯名
-- 完全溢出按钮( E)`50px` 半径) 通用, `scale(0.95)` 正在按下签名微互动
-- 飘扬"垃圾" circular 中直省(`56px`,绿色的Accent填充,层层的阴影堆栈)——产品标志的高架元素
-- 礼品卡表面设计为 **相片实物产品** ——每张卡片都是一张鲜明的插图照片,而不是生成的图形.
-- 12px 纸牌半径+低声软阴影使内容卡保持平面加闪光
-- Rem-based spacing scale anchored at 1.6rem (~16px) = `--space-3`, stepping to 6.4rem (~64px)
-
-**颜色块页面节奏 :** 奶油首屏 白话内容部分 暗绿( / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / / /`#1E3932`) 带有白文本的特色带 → 奶油通用区 → 暗绿色( )`#1E3932`)页脚有金色/白文本——一个围绕亮身的浓郁的深色书架.
+**色块页面节奏：** 奶白色首屏主视觉 → 白色内容区 → 深绿色（`#1E3932`）特征带搭配白色文字 → 奶白色功能区 → 深绿色（`#1E3932`）底部搭配金色/白色文字 —— 以深咖啡色作为明亮主体内容的两端收束。
 
 ## 配色
 
@@ -53,56 +49,54 @@ Typography carries most of the brand voice. The proprietary **SoDoSans** typefac
 | `palette-15` | `#c82014` | `原文色板` |
 | `palette-16` | `#fbbc05` | `原文色板` |
 
-**中文初译与保留英文 · 待复核**
+**分析来源页面：** 首页、奖励活动页、礼品卡页、产品详情页（粉色能量饮料）、产品营养信息页（冷萃）。
 
-**Source pages analyzed:** homepage, rewards, gift cards, product detail (Pink Energy Drink), product nutrition (Cold Brew).
+### 主要颜色
 
-### 主要
+- **星巴克绿色**（`#006241`）：品牌历史色。用于首页 h1 标题、奖励页主内容区标题，以及需要单一主色突出的场景中。
+- **绿色强调色**（`#00754A`）：略亮、更明亮的绿色。作为主要填充型 CTA 颜色（“探索我们的下午菜单”、“查看春季菜单”），以及悬浮 Frap 圆形按钮的填充色。
+- **门店绿色**（`#1E3932`）：接近黑色的深品牌绿。用于页脚底色、特征带背景、奖励状态深色区域，以及奖励页标题“免费咖啡只是开始”主视觉带。
+- **绿色提升色**（`#2b5148`）：一种次要的中深绿色，仅在装饰性元素或深渐变场景中少量使用。
+- **绿光** (`#d4e9e2`): 一种浅薄荷色，用于表单验证状态的 tint 和浅绿色功能表面。
 
-- **Starbucks 绿色** (`#006241`: 历史品牌绿色. used on h1 标题,主节标题在Rewards页面,在需要单一主导颜色的地方作为主品牌信号.
-- **Green Accent** (`#00754A`): A slightly brighter, more luminous green. The primary filled-CTA color ("Explore our afternoon menu", "See the spring menu") and the fill of the floating Frap circular button.
-- **绿屋** (`#1E3932`深黑色的绿色,页脚表面 feature-band 背景,奖励地位暗淡的表面,以及标题"自由咖啡只是开始"的"Rewards上的首屏乐队".
-- **绿色提升** (`#2b5148`:一种二级中深绿色在装饰性强调色和暗淡渐变的时刻中被节制使用.
-- **绿光** (`#d4e9e2`:一种用于形式验证态锡和浅绿色公用表面的淡薄荷洗涤.
+### 次要色与强调色
 
-### 中学和中学
+- **金色**（`#cba258`）：几乎只用于突出会员奖励身份，例如金卡等级提示、合作伙伴徽章（SkyMiles、Bonvoy）和体现高级感的点缀。不得用作通用品牌色。
+- **金光** (`#dfc49d`): 更柔和的金色，用于金级区域的背景晕染。
+- **金光最浅** (`#faf6ee`): 一种奶油金色页面底色，用于奖励页面的合作伙伴区域下方 — 将金色强调色与温暖中性系统相连接。
 
-- **黄金** (`#cba258`:几乎完全保留给奖励-地位仪式——黄金级点名,合伙牌(SkyMiles,Bonvoy),以及溢价感应强调色,从未出现通用品牌颜色.
-- **Gold Light** (`#dfc49d`): Softer gold for background washes on gold-tier sections.
-- **Gold Lightest** (`#faf6ee`): Cream-gold page-surface wash used under partnership sections on the Rewards page — ties the gold accent back into the warm neutral system.
+### 界面底色与背景
 
-### 表面背景( B)
+- **白色** (`#ffffff`): 主卡片和模态框的底色，也用于礼品卡卡片的填充。
+- **中性冷色** (`#f9f9f9`): 一种微妙的冷灰色表面，用于下拉菜单（“账户”下拉菜单）、表单卡片包裹和安静的工具容器。
+- **中性暖色** (`#f2f0eb`): 奖励功能区域和首屏主视觉带的**主要页面底色**。
+- **陶瓷色** (`#edebe9`): 稍微更暖或更深的奶油色，用于区域分隔线、柔和的页面区域晕染以及奖励合作伙伴带。
+- **黑色** (`#000000`): 深色墨迹，仅用于页面顶部的深色 CTA 条（“立即加入”）和高对比度顶部导航的登录按钮。
 
-- **白色** (`#ffffff`:主牌和模式表面,还有卡片填充在礼品卡的牌片上.
-- **中性凉爽** (`#f9f9f9`: 降下菜单("账"降下)中使用的浅凉灰色表面,窗体卡包装,以及静态的通用容器.
-- **Neutral Warm** (`#f2f0eb`): The warm cream **primary page canvas** for Rewards utility zones and hero bands.
-- **陶瓷** (`#edebe9`:一种稍暖的/达克奶油,用于区隔离器,软页段洗涤,以及Rewards合伙乐队.
-- **黑色** (`#000000`:深墨预留深色顶部CTA条("Join now")和高孔纹 top-nav 签名按钮。
+### 中性色与文本
 
-### 中立文本( T)
+- **文本黑色** (`rgba(0, 0, 0, 0.87)`): 在浅色背景上主标题和正文文字的颜色。并非纯黑——是一种 87% 透明度的黑色，视觉上更温暖。
+- **文本黑色柔和** (`rgba(0, 0, 0, 0.58)`): 在浅色背景上的次要/元数据文字。
+- **文本白色** (`rgba(255, 255, 255, 1)`): 在深绿色背景上主标题和正文文字的颜色。
+- **文本白色柔和** (`rgba(255, 255, 255, 0.70)`): 在深绿色背景上的次要文字——页脚链接描述、图注文字。
+- **奖励绿色** (`#33433d`): 专用于奖励页文字区块的浅灰绿色——比文本黑色略显“灰暗”，用于表示“奖励区域”而不使用完整的星巴克绿色。
 
-- **Text Black** (`rgba(0, 0, 0, 0.87)`): Primary heading and body text color on light surfaces. Not pure black — an 87%-opacity black that reads warmer.
-- **文字 黑色软** (`rgba(0, 0, 0, 0.58)`: 光表面的二级/元数据文本.
-- **文字白** (`rgba(255, 255, 255, 1)`: 暗绿色表面的主标题/体文字.
-- **文字 白软** (`rgba(255, 255, 255, 0.70)`: 暗绿色表面的副文本——页脚链接描述,标题文本.
-- **奖励绿色** (`#33433d`: 专用的哑音的板绿色,仅用于 Rewards-page文本块上——比文本黑略微"dustier"读色,表示"报酬表面"而不使用全色 Starbucks 绿色的。
+### 语义与强调色
 
-### 语义和调值
+- **红色** (`#c82014`): 错误和破坏性状态（表单无效、破坏性操作）。
+- **黄色** (`#fbbc05`): 警告状态，传统品牌触点。
+- **绿色浅色** (`#d4e9e2` 在 33% 透明度 = `hsl(160 32% 87% / 33%)`): 表单有效字段的背景色调。
+- **红色色调** (`hsl(4 82% 43% / 5%)`): 表单无效字段的背景色调。
 
-- **红色** (`#c82014`:错误和破坏性状态(形成无效的,破坏性的行动).
-- **黄色** (`#fbbc05`:警告状态,遗产品牌触摸.
-- **绿光** (`#d4e9e2` 时 间 33% 透明度= `hsl(160 32% 87% / 33%)`: 格式有效字段锡背景.
-- **红丁** (`hsl(4 82% 43% / 5%)`:表单上无效的字段锡。
+### 黑白透明度梯度
 
-### 黑色/ 白色阿尔法梯
-
-用于叠加和二次文本的平行半透明比例表:
-- `rgba(0,0,0,0.06)` 结束 `rgba(0,0,0,0.90)` 输入 10% 步骤——用于光表面的暗面覆盖
-- `rgba(255,255,255,0.10)` 结束 `rgba(255,255,255,0.90)` 输入 10% 步骤——用于暗表面的光线覆盖
+两个并行的半透明色阶，用于叠加和次要文字：
+- `rgba(0,0,0,0.06)` 到 `rgba(0,0,0,0.90)`，共 10% 步 —— 用于浅色背景上的深色叠加
+- `rgba(255,255,255,0.10)` 到 `rgba(255,255,255,0.90)`，共 10% 步 —— 用于深色背景上的浅色叠加
 
 ### 渐变系统
 
-No structural gradient tokens observed. Surface hierarchy is solid-color-block throughout — the system relies on its five-tier cream/green surface palette rather than gradients.
+未观察到结构渐变色标记。界面层级采用纯色块设计——系统依赖其五级米色/绿色底色调色板，而非渐变。
 
 ## 字体排版
 
@@ -112,59 +106,57 @@ No structural gradient tokens observed. Surface hierarchy is solid-color-block t
 |---|---|---|---|---|---|
 | `heading` | `SoDoSans` | `24px` | `600` | `36px` | `-0.16px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-- **小学:** `SoDoSans, "Helvetica Neue", Helvetica, Arial, sans-serif` — Starbucks几乎每层都使用的专有型公司型号
-- **正在装入退步 :** `"Helvetica Neue", Helvetica, Arial, sans-serif` ——用户在 SoDoSans 装入前看到的内容
-- **奖励 Serif:** `"Lander Tall", "Iowan Old Style", Georgia, serif` ——在具体的"奖励"-页面标题片段上用,以表达热烈的社论感受.
-- **事业文稿 :** `"Kalam", "Comic Sans MS", cursive` ——专用于职业页面"cup name"装饰触摸,参考手写名称. Starbucks 杯子( 杯子)
+- **主要字体：** `SoDoSans, "Helvetica Neue", Helvetica, Arial, sans-serif` — 星巴克的专有企业字体，几乎应用于所有界面元素
+- **加载备用字体：** `"Helvetica Neue", Helvetica, Arial, sans-serif` — 用户在 SoDoSans 加载前看到的字体
+- **奖励系列衬线体：** `"Lander Tall", "Iowan Old Style", Georgia, serif` — 用于奖励页面特定标题时刻，营造温暖的编辑风格
+- **招聘手写体：** `"Kalam", "Comic Sans MS", cursive` — 专用于招聘页面“杯名”装饰性细节，呼应星巴克杯子上的手写名称
 
-No OpenType stylistic sets explicitly activated at `:root`.
+在 `:root` 处未显式激活任何 OpenType 风格集合。
 
-### 字号层级
+### 层级
 
-| Role | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字号 | 字重 | 行高 | 字距 | 说明 |
 |------|------|--------|-------------|----------------|-------|
-| Display (text-10) | 5.0rem / 80px | 400–600 | 1.2 | -0.16px | Largest Rewards/hero display |
-| Jumbo (text-9) | 3.6rem / 58px | 400–600 | 1.2 | -0.16px | Secondary hero headings |
-| Hero Large (text-8) | 2.8rem / 45px | 400–600 | 1.2–1.5 | -0.16px | Landing section headlines |
-| H1 | 24px | 600 | 36px | -0.16px | Starbucks-Green primary heading |
-| H2 | 24px | 400 | 36px | -0.16px | Regular-weight section title in Text Black |
-| Body Large | 19px | 400–600 | 33.25px (~1.75) | -0.16px | Hero intro copy, feature-band body |
-| Body (text-3) | 1.6rem / 16px | 400 | 1.5 (24px) | -0.01em | Default body copy |
-| Small (text-2) | 1.4rem / ~14px | 400–600 | 1.5 | -0.01em | Button label, metadata, form labels |
-| Micro (text-1) | 1.3rem / ~13px | 400 | 1.5 | -0.01em | Active float-label state, caption micro-copy |
-| Button Label | 14–16px | 400–600 | 1.2 | -0.01em | All pill-button labels |
+| 展示文本（text-10） | 5.0rem / 80px | 400–600 | 1.2 | -0.16px | 最大奖励/首屏展示 |
+| 大号（text-9） | 3.6rem / 58px | 400–600 | 1.2 | -0.16px | 次级首屏标题 |
+| 首屏大号（text-8） | 2.8rem / 45px | 400–600 | 1.2–1.5 | -0.16px | 首页区域标题 |
+| H1 | 24px | 600 | 36px | -0.16px | 星巴克绿色主标题 |
+| H2 | 24px | 400 | 36px | -0.16px | 正常字重的章节标题，使用 Text Black 字体 |
+| 正文大号 | 19px | 400–600 | 33.25px (~1.75) | -0.16px | 首屏引言内容、功能条正文 |
+| 正文 (text-3) | 1.6rem / 16px | 400 | 1.5 (24px) | -0.01em | 默认正文内容 |
+| 小号 (text-2) | 1.4rem / ~14px | 400–600 | 1.5 | -0.01em | 按钮标签、元数据、表单标签 |
+| 微型 (text-1) | 1.3rem / ~13px | 400 | 1.5 | -0.01em | 活跃的浮标标签状态、副标题微型文本 |
+| 按钮标签 | 14–16px | 400–600 | 1.2 | -0.01em | 所有胶囊按钮的标签 |
 
-**Letter-spacing 符号 :**
-- `letterSpacingNormal`: `-0.01em` (默认——紧,特征).
-- `letterSpacingLoose`: `0.1em` (强调上限)
-- `letterSpacingLooser`: `0.15em` (上层标签,极重)
+**字距 tokens：**
+- `letterSpacingNormal`: `-0.01em` (默认 — 紧凑，具有特征性)
+- `letterSpacingLoose`: `0.1em` (强调大写)
+- `letterSpacingLooser`: `0.15em` (大写风格标签，极端强调)
 
-**Line-height 符号 :**
-- `lineHeightNormal`: `1.5` (身体) 爱丽丝·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西德·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西德·卡西尔·卡西德·卡西尔·卡西尔·卡西尔·卡西尔·卡西尔·卡西德·卡西德·卡西德·卡西德·卡西德·卡西德·
-- `lineHeightCompact`: `1.2` (播放/按钮)
+**行高 tokens：**
+- `lineHeightNormal`: `1.5` (正文)
+- `lineHeightCompact`: `1.2` (展示/按钮)
 
-### 原则
+### 排版原则
 
-- **紧负跟踪( Q)`-0.01em`)** 几乎被普遍应用——整个产品读取略为压缩,这使得SoDoSans在不感到被挤压的情况下,有自信的存在.
-- **Weight shifts carry hierarchy, not size shifts.** H1 and H2 share the same 24px/36px size; only weight (600 vs 400) and color (Starbucks-Green vs Text Black) separate them.
-- **Size tokens use rem, anchored to `1rem = 10px`** on this site (via a `font-size: 62.5%` root trick). So `1.6rem` = 16px, `2.4rem` = 24px, etc. The scale is semantic (textSize-1 through textSize-10), not arbitrary pixel values.
-- **特定背景的字型交换** — serif 奖励,事业的脚本——是刻意的,是本地化的,绝不要与同一面的原始桑混在一起。
-- **Body text never goes pure black** — it sits at `rgba(0,0,0,0.87)` to match the warm-neutral canvas temperature.
+- **紧致负字距 (`-0.01em`)** 几乎普遍应用 — 整个产品呈现略微压缩的视觉效果，使 SoDoSans 具备自信的气质，又不显得被挤压。
+- **字重变化体现层级，而非尺寸变化。** H1 和 H2 使用相同的 24px/36px 尺寸；仅通过字重 (600 vs 400) 和颜色（Starbucks-Green vs Text Black）区分。
+- **尺寸 tokens 使用 rem，以本页面的 `1rem = 10px` 为基准（通过 `font-size: 62.5%` 根技巧实现）。因此 `1.6rem` = 16px，`2.4rem` = 24px 等。该比例是语义化的（textSize-1 至 textSize-10），而非任意像素值。**
+- **根据场景切换字体** — 奖励页使用衬线字体，职业页使用手写体 — 是有意为之且本地化的设计。绝不将这些字体与主无衬线字体在同一界面中混合使用。
+- **正文文本绝不使用纯黑色** — 保持在 `rgba(0,0,0,0.87)`，以匹配温暖中性背景的色调温度。
 
-### 替代字体
+### 关于字体替代方案
 
-SoDoSans is proprietary to Starbucks (licensed from House Industries, not publicly available). Reasonable open-source substitutes:
-- **Inter** (Google字体)——类似的人文几何比例,宽重范围.
-- **曼罗普** 稍稍圆润, 相似自信的感觉
-- **南多三世** ——暖和,适合"咖啡馆"品牌代用品.
+SoDoSans 是星巴克的专有字体（授权自 House Industries，不公开提供）。合理的开源替代方案：
+- **Inter**（Google Fonts）——具有相似的人文几何比例，字重范围广泛
+- **Manrope** ——略显圆润，整体风格相似，充满自信
+- **Nunito Sans** ——更温暖，适合作为“咖啡馆”品牌风格的替代
 
-If substituting, verify the tight `-0.01em` / `-0.16px` tracking still reads well; some open-source fonts need `-0.005em` instead.
+若进行替换，需确保 `-0.01em` 与 `-0.16px` 的字距仍能清晰可读；部分开源字体需要使用 `-0.005em`。
 
-高地(赏金) serif)是自定义的——开源替代: **木卫一旧样式** (已经是倒计时), **洛拉,你好吗?**,或 **来源 Serif 专业版**. Kalam(护理员脚本)直接在Google字体上提供.
+Lander Tall（奖励页面的衬线字体）为定制字体——开源替代方案：**Iowan Old Style**（已作为降级字体存在），**Lora**，或 **Source Serif Pro**。Kalam（职业页面的手写体）可直接在 Google Fonts 上获取。
 
 ## 组件与状态
 
@@ -174,270 +166,268 @@ If substituting, verify the tight `-0.01em` / `-0.16px` tracking still reads wel
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-50} · 背景色 #00754A · 文字色 #ffffff · 内边距 7px 16px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**1。初等填充——“免费探索我们的下午菜单/签字”**
-- Background: `#00754A` (Green Accent)
-- 文本 : `#ffffff`
-- 边框 : `1px solid #00754A`
-- 半径 : `50px` (满药)
-- 铺垫: `7px 16px`
-- Font: SoDoSans, 16px, weight 600, letter-spacing `-0.01em`
-- 活动状态 : `transform: scale(0.95)` 途经 `--buttonActiveScale`
-- 过渡 : `all 0.2s ease`
+**1. 主要填充按钮 — “探索我们的下午菜单 / 免费注册”**
+- 背景：`#00754A`（绿色强调色）
+- 文字: `#ffffff`
+- 边框：`1px solid #00754A`
+- 圆角：`50px`（完整胶囊形）
+- 内边距：`7px 16px`
+- 字体：SoDoSans，16px，字重 600，字间距 `-0.01em`
+- 激活状态：`transform: scale(0.95)` 通过 `--buttonActiveScale` 实现
+- 过渡：`all 0.2s ease`
 
-**2。主大纲 —— “给他们一个尝试/开始命令 ”**
-- Background: transparent
-- 文本 : `#00754A` (绿色安分)
-- 边框 : `1px solid #00754A`
-- 半径/铺设/活动/过渡与初等填充相同
+**2. 主要虚线样式 — "试一试 / 开始下单"**
+- 背景：透明
+- 文字：`#00754A`（绿色强调色）
+- 边框：`1px solid #00754A`
+- 圆角、内边距、激活状态、过渡效果与主要填充样式相同
 
-**3. Black Filled — "Join now"**
-- Background: `#000000`
-- 文本 : `#ffffff`
-- 边框 : `1px solid #000000`
-- 半径 : `50px`,铺垫: `7px 16px`
-- Font: 14px, weight 600
-- Used on the top-of-page join strip and similar conversion moments
+**3. 黑色填充样式 — "立即加入"**
+- 背景：`#000000`
+- 文字: `#ffffff`
+- 边框：`1px solid #000000`
+- 圆角：`50px`，内边距：`7px 16px`
+- 字体：14px，字重 600
+- 用于页面顶部的加入条和类似转化时刻
 
-**4. 黑暗轮廓——"签名".**
-- Background: transparent
-- 文本 : `rgba(0, 0, 0, 0.87)` (图文黑).
-- 边框 : `1px solid rgba(0, 0, 0, 0.87)`
-- 半径 : `50px`,铺垫: `7px 16px`
-- Font: 14px, weight 600
+**4. 深色虚线样式 — "登录"**
+- 背景：透明
+- 文字：`rgba(0, 0, 0, 0.87)`（文本黑色）
+- 边框：`1px solid rgba(0, 0, 0, 0.87)`
+- 圆角：`50px`，内边距：`7px 16px`
+- 字体：14px，字重 600
 
-**5. 绿色上绿色倒置——"见春季菜单"**
-- Background: `#ffffff`
-- 文本 : `#00754A`
-- 边框 : `1px solid #ffffff`
-- 按钮后面的表面是深绿色的绿色带子时使用——白色的按钮,上面是绿色文字,而不是绿色bg上的填充绿色胶囊形
+**5. 绿色对绿色反色 — "查看春季菜单"**
+- 背景: `#ffffff`
+- 文字：`#00754A`
+- 边框：`1px solid #ffffff`
+- 用于按钮后方背景为深绿色 House Green 条带时 — 按钮为白色背景带绿色文字，而非在绿色背景上填充绿色胶囊形按钮
 
-**6. 黑暗上的大纲——"多学/现在就秩序"**
-- Background: transparent
-- 文本 : `#ffffff`
-- 边框 : `1px solid #ffffff`
-- 用于二次动作的深绿色特性带, 配对为白色填充的 CTA
+**6. 线性样式（深色背景）——“了解更多 / 立即订购”**
+- 背景：透明
+- 文字: `#ffffff`
+- 边框：`1px solid #ffffff`
+- 用于深绿色特性条带上的次要操作，搭配白色填充的主操作按钮
 
-**7. Consent Agree (dark-green variant)**
-- Background: `rgb(0, 130, 72)` (a specific variant green used in the cookie-consent module)
-- 文本 : `#ffffff`
-- No border, `50px` radius, `7px 16px` padding, 14px / weight 400
-- 略微亮于绿色角——留给同意方-同意方的行动
+**7. 同意（深绿色变体）**
+- 背景：`rgb(0, 130, 72)`（Cookie 同意模块中使用的特定绿色变体）
+- 文字: `#ffffff`
+- 无边框，`50px` 圆角，`7px 16px` 内边距，14px / 字重 400
+- 比绿色强调色稍亮 — 专用于同意弹窗中的“同意”操作
 
-**8. 垃圾-漂浮 Circular 顺序按钮**
-- Background: `#00754A` (Green Accent)
-- 图标 : `#ffffff`
-- 大小 : `5.6rem / 56px` (标准), `4rem / 40px` (最小变种)
-- Radius: `50%` (full circle)
-- Fixed 右下方,请检查date=中的日期值 (帮助) `-0.8rem` 额外水龙头舒适度的触摸偏移
-- 阴影堆栈: 底盘 `0 0 6px rgba(0,0,0,0.24)` + 环境 `0 8px 12px rgba(0,0,0,0.14)`
-- 活动状态:环境阴影淡化为 `0 8px 12px rgba(0,0,0,0)`
-- This is the product's signature elevation element — it floats over every scrolled surface
+**8. Frap — 浮动圆形订购按钮**
+- 背景：`#00754A`（绿色强调色）
+- 图标：`#ffffff`
+- 尺寸：`5.6rem / 56px`（标准），`4rem / 40px`（迷你变体）
+- 圆角：`50%`（完整圆形）
+- 固定在右下角，`-0.8rem` 触摸偏移以提供额外点击舒适度
+- 阴影堆叠：基础 `0 0 6px rgba(0,0,0,0.24)` + 环境光 `0 8px 12px rgba(0,0,0,0.14)`
+- 激活状态：环境光阴影渐变为 `0 8px 12px rgba(0,0,0,0)`
+- 这是产品的标志性层级元素 — 它会浮现在所有滚动背景之上
 
-**9。全宽反馈标签——"提供反馈"**
-- Background: `#00754A`
-- 文本 : `#ffffff`
-- 半径 : `12px 12px 0px 0px` (仅上四舍五入)
-- 铺垫: `8px 16px`
-- Font: 14px, weight 400
-- 已定位 fixed 右下方, 连接在视图边缘
+**9. 全宽反馈标签 — “提供反馈”**
+- 背景：`#00754A`
+- 文字: `#ffffff`
+- 圆角：`12px 12px 0px 0px`（仅顶部圆角）
+- 内边距：`8px 16px`
+- 字体：14px，字重 400
+- 固定定位，位于右下内侧，贴合视口边缘
 
 ### 卡片与容器
 
-**内容卡( 默认)**
-- Background: `#ffffff` (`--cardBackgroundColor`)
-- 半径 : `12px` (`--cardBorderRadius`)
-- 阴影 : `0px 0px .5px 0px rgba(0,0,0,0.14), 0px 1px 1px 0px rgba(0,0,0,0.24)` (`--cardBoxShadow`)
-- 用于: 特性卡、菜单项目牌、奖励状态面板
+**内容卡片（默认）**
+- 背景：`#ffffff`（`--cardBackgroundColor`）
+- 圆角：`12px`（`--cardBorderRadius`）
+- 阴影：`0px 0px .5px 0px rgba(0,0,0,0.14), 0px 1px 1px 0px rgba(0,0,0,0.24)`（`--cardBoxShadow`）
+- 用于：功能卡片、菜单项图块、奖励状态面板
 
-**礼品卡片**
-- Background: illustrated photography fills the card (no solid bg)
-- 半径:类似于卡( )`~12px`角落稍紧一点)
-- 阴影:比默认卡轻——这些被当成贴在页面底色上的物理卡处理
-- Labeled by category above the card grid (Spring, Thank You, Birthday, Celebration, Mother's Day, Appreciation, Encouragement, Milestones, Anytime)
+**礼品卡图块**
+- 背景：采用插画摄影填充卡片（无实底背景）
+- 圆角：与卡片类似（`~12px`，角落略收紧）
+- 阴影：比默认卡片轻——这些卡片被视为实际卡片放置在画布上
+- 通过卡片网格上方标注类别（春季、感谢、生日、庆祝、母亲节、感谢、鼓励、里程碑、随时）
 
-**奖励状况卡(奖励页面签名)**
-- Three-column grid: Bronze / Gold / Silver-ish — each a dark-green (`#1E3932`) panel with:
-  - 彩色渐变/ 彩色页眉环
-  - 编号的“ 等级” 徽章
-  - 大型索多桑斯字重级的状态头衔 600
-  - 白/透明-白文本中的星/ 福利列表
-  - 底部"随着你赚更多的星星..." 进步标题
+**奖励状态卡片（奖励页面标志）**
+- 三列网格：青铜色 / 金色 / 银色系 — 每个为深绿色（`#1E3932`）面板，包含：
+  - 顶部环形装饰采用渐变色或纯色。
+  - 带数字的“等级”徽章。
+  - 会员等级标题采用大号 SoDoSans，字重 600。
+  - 星星和权益列表采用白色或半透明白色文字。
+  - 底部显示“随着你获得更多星星……”的升级说明。
 
-**合伙卡(奖励)**
-- Background: `#faf6ee` (Gold Lightest) warm-cream surface
-- 内容:合作伙伴标志("SkyMiles","Bonvoy")以中心为中心,下面是描述性文字.
-- 半径和阴影跟随默认的卡片光谱
+**合作伙伴卡片（奖励）**
+- 背景：`#faf6ee`（金色最浅）暖奶油色界面底色
+- 内容：合作伙伴标志（“SkyMiles”、“Bonvoy”）居中，下方配有描述性文字
+- 圆角和阴影遵循默认卡片规范
 
-**下调菜单( 账户下调, ) top-nav)**
-- Background: `#f9f9f9` (Neutral Cool)
-- 菜单项 `24px / weight 400` 文本黑点
-- No border — just background surface shift against white nav
+**下拉菜单（账户下拉菜单，顶部导航）**
+- 背景：`#f9f9f9`（中性冷色）
+- 菜单项使用 `24px / weight 400` 的文字黑色
+- 无边框 — 仅通过背景色变化与白色导航栏形成对比
 
-**调制解调器**
-- 铺垫: `2.4rem` (`--modalPadding`)
-- 顶端 padding: `8.8rem` (`--modalTopPadding`)——留有空间关闭按钮/头部.
-- 合并垂直 padding: `11.2rem`
-- 半径继承了卡片的光谱( R)`12px`)
+**弹窗**
+- 内边距：`2.4rem`（`--modalPadding`）
+- 上边距：`8.8rem` (`--modalTopPadding`) — 为关闭按钮/标题留出空间
+- 垂直总边距：`11.2rem`
+- 圆角继承自卡片规范 (`12px`)
 
-### 输入框与表单
+### 输入与表单
 
 **浮动标签输入**
-- 标签在焦点/填充时浮在输入边框上方
-- 桌面标签字体大小 : `1.9rem` 默认, 动画为 `1.4rem` 活动时
-- 移动标签字体大小 : `1.6rem` 默认, 动画为 `1.3rem` 活动
-- Label horizontal offset: `12px` from left
-- 活动标签翻译:最多 `-12px` 配合 `-50%` Y 翻译
-- 外地 padding: `12px`
-- 水平窗体 padding: `1.6rem`
-- 验证: 有效字段获得 `rgba(green-light, 0.33)` 锡特; 无效字段获得 `rgba(red, 0.05)` 锡特
-- 过渡 : `0.3s option-label-marker-expansion cubic-bezier(0.32, 2.32, 0.61, 0.27)` 输入
+- 标签在聚焦或填入时浮于输入框边框之上
+- 桌面端标签字体大小：`1.9rem` 默认，激活时动画变为 `1.4rem`
+- 移动端标签字体大小：`1.6rem` 默认，激活时动画变为 `1.3rem`
+- 标签水平偏移：距左侧 `12px`
+- 激活标签位移：向上移动至 `-12px`，Y 方向位移为 `-50%`
+- 字段内边距：`12px`
+- 表单水平内边距：`1.6rem`
+- 验证状态：有效字段获取 `rgba(green-light, 0.33)` 色调；无效字段获取 `rgba(red, 0.05)` 色调
+- 过渡效果：`0.3s option-label-marker-expansion cubic-bezier(0.32, 2.32, 0.61, 0.27)` 在选中输入项时触发
 
-**选项图标( 检查框/ 电台)**
-- 铺垫: `3px` 内
-- 使用上面的检查输入立方位比齐尔动画(略为“春季”) 2.32 超射曲线)
+**选项图标（复选框/单选按钮）**
+- 内边距：`3px`
+- 使用上述选中输入项的 cubic-bezier 动画（略微“弹跳”的 2.32 超调曲线）
 
 ### 导航
 
-**Global Nav (top bar)**
-- Fixed 具有渐进高度的位置: `64px` · 国家 `72px` 移动电话 ∗∗ `83px` 平板电脑 `99px` 桌面
-- 阴影堆栈 : `0 1px 3px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.06), 0 0 2px rgba(0,0,0,0.07)` ——三级软升降机.
-- Left: Starbucks wordmark logo, offsetting by `99px` (md) / `131px` (lg) from left edge
-- 索多桑斯字重中的主链接 400–600: 菜单 : 奖励 : 礼品卡
-- 右侧: 查找存储链接 + 签名于( 外延) + 加入( 黑色已填充)
+**全局导航（顶部栏）**
+- 固定位置，渐进式高度：`64px` xs → `72px` 移动端 → `83px` 平板 → `99px` 台式机
+- 阴影堆叠：`0 1px 3px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.06), 0 0 2px rgba(0,0,0,0.07)` — 三层柔和抬升
+- 左侧：Starbucks 字体标志，距左侧边缘偏移 `99px`（md）/ `131px`（lg）
+- 主链接以 SoDoSans 字重 400–600 平行排列：菜单 · 奖励 · 礼品卡
+- 右侧：查找门店链接 + 登录（轮廓线）+ 立即加入（黑色实心）
 
-**Sub-nav (第二栏,例如内部奖励)**
-- 高度 : `53px` (全球潜水) / `48px` (内部潜水)
-- 通常水平标签组位于全局导航下
+**子导航（第二栏，例如奖励类内部导航）**
+- 高度：`53px`（全局子导航）/ `48px`（内部子导航）
+- 通常位于全局导航下方，为横向标签组
 
-**移动导航**
-- 折叠到平板断点下面的汉堡抽屉中
-- Frap floating button persists at bottom-right regardless of nav state
+**移动端导航**
+- 在平板断点以下折叠为汉堡菜单抽屉
+- Frap 浮动按钮始终位于右下角，无论导航状态如何
 
-### 图像处理
+### 图片处理规范
 
-- **首屏摄影**:产品照片(有色背景的清净玻璃中的饮料——珊瑚、圣人、温暖琥珀) ~40vw ; 文本占据另一个 60vw (`--headerCrateProportion: 40vw` / `--contentCrateProportion: 60vw`)
-- **礼品卡插图**:每张卡片都是一张鲜明的插图照片(漆-feel,手绘外观,温暖的色调). 永不通用生成的图形.
-- **奖励仪式图像**照片: 照片: 照片: 照片: Starbucks 奖励App屏幕手持,角度组成——产品内文本摄影.
-- **菜单缩略图**: 平方或 4:3 产品摄影,带有干净的白色/乳汁背景,玻璃周围微软的滴影.
-- **图像淡出**: `opacity 0.3s ease-in` 图像负载的过渡( E)`--imageFadeTransition`).
+- **首屏摄影**：产品图片（透明玻璃杯中饮品，配彩色背景 — 珊瑚色、鼠尾草绿、暖琥珀色）占据分屏布局约 40vw；文字占据其余 60vw（`--headerCrateProportion: 40vw` / `--contentCrateProportion: 60vw`）
+- **礼品卡插画**：每张卡片均为独立手绘风格插图（具绘画质感，手绘感，暖色调）。绝不使用通用生成图形。
+- **奖励活动画面**：手持星巴克奖励App屏幕照片，斜角构图——产品在场景中的摄影。
+- **菜单缩略图**：方形或 4:3 产品的摄影，搭配干净的白色/米色背景，玻璃周围略带柔和的下投阴影。
+- **图片淡入**：图片加载时使用 `opacity 0.3s ease-in` 过渡效果 (`--imageFadeTransition`)。
 
-### 特色乐队(深绿色首屏带)
+### 功能条（深绿色首屏条）
 
-Full-width `#1E3932` (House Green) band with:
-- 左:白头线+子头+CTA行
-- 右:产品摄影或插图
-- 拆分比例 ~40/60 或 50/50 视各节而定
-- 白文本全用 `rgba(255,255,255,0.70)` 备查副本
-- CTA 遵循绿色对绿色的反转( 白色填充) + 暗色( 白色大纲) 配对的大纲
+全宽 `#1E3932`（门店绿色）条带，包含：
+- 左侧：白色标题 + 副标题 + 主操作按钮行
+- 右侧：产品摄影或插画
+- 分割比例约为 40/60 或 50/50，根据页面部分而定
+- 全部文字为白色，次要文案使用 `rgba(255,255,255,0.70)`
+- 按钮遵循绿色对绿色反色（白色填充）+ 边框为深色（白色边框）的配对
 
-### 扩展/ 连接
+### 展开/折叠组件
 
-- 持续时间 : `300ms` (`--expanderDuration`)
-- 时间曲线 : `cubic-bezier(0.25, 0.46, 0.45, 0.94)` ——计量 ease-out
-- 用于奖励和礼品页面的FAQ部分
+- 持续时间：`300ms` (`--expanderDuration`)
+- 动画曲线：`cubic-bezier(0.25, 0.46, 0.45, 0.94)` —— 一种可控的缓动减速效果
+- 用于奖励和礼品页面的常见问题部分
 
-### Cookie 同意模块
+### 面包屑同意模块
 
-暗绿色模式卡在页面顶端有"Agree"(绿色填充)和"Manage偏好"(外延)按钮,首次访问时出现;不可拒绝.
+页面顶部的深绿色弹窗卡片，包含“同意”（绿色填充）和“管理偏好”（带边框）按钮。首次访问时出现，可关闭
 
-### 产品细节组件( PDP 签名集群)
+### 产品详情组件（PDP 签名集群）
 
-菜单产品页面上重复使用的组件集群(例如: `/menu/product/40498/iced` 以饮料的精华为饮料, `/menu/product/.../nutrition` 用于补充营养事实。这些内容将不改变符号而扩展成份清单。
+用于菜单产品页面的重复组件集群（例如：`/menu/product/40498/iced` 为饮品详情，`/menu/product/.../nutrition` 为营养成分）。这些组件扩展了组件库，而无需更改 token。
 
-**大小选项选择器**
-- Horizontal row of 4 cup-icon buttons (Tall / Grande / Venti / Trenta)
-- Each item: cup silhouette icon on top, size name below (16/700 in Starbucks-Green), fluid-ounce caption (13/400 in Text Black Soft)
-- 活动状态:绿色 circular 环线轮廓( R)`2px solid #00754A`) 围绕选定的杯图标
-- Inactive: no ring, same typography
-- Full-width row, equal spacing
-- 容器半径 : `12px` 或平; 单个图标为 `50%` circular
-- 铺垫: `16px 24px` 内部
+**尺寸选项选择器**
+- 水平排列的 4 杯形图标按钮（大杯 / 格兰德 / 通风 / 特朗塔）
+- 每个项目：图标位于上方，尺寸名称位于下方（16/700 为星巴克绿色），盎司数值标注（13/400 为文本黑色柔和）
+- 选中状态：在选定杯形图标周围添加绿色圆形环线（`2px solid #00754A`）
+- 未选中状态：无环线，字体相同
+- 全宽行，等间距排列
+- 容器圆角：`12px` 或平角；单个图标为 `50%` 圆形
+- 内部间距：`16px 24px`
 
-**添加/ 牛奶选择( 外延矩形)**
-- Background: `#ffffff`
-- 边框 : `1px solid #d6dbde` (输入边框)
-- 半径 : `4px`
-- 其栏中全宽
-- 上方浮标 border: "Add-ins" / "Milk" / "Add-ins" — 13/700 in Text Black, uppercase, `0.325px` letter-spacing
-- 显示的数值以中心(例如“冰”、“椰子”、“草莓水果包容之声”): 16/400 文字黑
-- 文本中右侧的雪佛龙下方图标
-- 重点:边界向绿色角的转移(`#00754A`)
+**加料/奶类选择（轮廓矩形）**
+- 背景: `#ffffff`
+- 边框：`1px solid #d6dbde`（输入边框）
+- 圆角：`4px`
+- 在其列中为全宽
+- 顶部边框上方浮动标签：“加料” / “奶类” / “加料” — 13/700 为黑色文本，大写，`0.325px` 字间距
+- 显示值居中（例如：“冰”、“椰奶”、“草莓果料勺”）：16/400 黑色文本
+- 右侧的向下箭头图标，使用文本黑色软体
+- 聚焦状态：边框变为绿色强调色 (`#00754A`)
 
 **数字步进器**
-- Embedded inside an Add-in row when a quantity is required (e.g., Strawberry Fruit Inclusions scoop)
-- `−` minus button + count number + `+` plus button, all inline right of the label
-- 按钮 : circular `32×32px` 配合 `1px solid #d6dbde` 边框, 中性灰色图标
-- 数 : 16/700 文字黑点居中
+- 当需要指定数量时嵌入到插件行中（例如：草莓果料勺）
+- `−` 减号按钮 + 数字计数 + `+` 加号按钮，全部与标签位于右侧 inline
+- 按钮：圆形 `32×32px`，边框为 `1px solid #d6dbde`，使用中性灰色图标
+- 数字计数：16/700 文本黑色，居中显示
 
-**Customize Button**
-- Background: `#ffffff`
-- 文本 : `#00754A` (绿色安分)
-- 边框 : `1.5px solid #00754A`
-- 半径 : `50px` (满药)
-- 铺垫: `14px 40px` (比默认胶囊形大得多——这是次要的初级手术)
-- Label: "Customize" with a gold sparkle ✨ icon inset left
-- 用于:在大小/牛奶选择后输入饮用定制流程
+**自定义按钮**
+- 背景: `#ffffff`
+- 文字：`#00754A`（绿色强调色）
+- 边框：`1.5px solid #00754A`
+- 圆角：`50px`（完整胶囊形）
+- 内边距：`14px 40px`（明显大于默认胶囊按钮——这是次要主操作）
+- 标签：“自定义”搭配左侧嵌入的金色闪光 ✨ 图标
+- 用途：在选择尺寸/奶量后进入饮品自定义流程
 
-**添加到顺序按钮( PDP)**
-- Background: `#00754A` (Green Accent)
-- 文本 : `#ffffff`
-- 半径 : `50px`
-- 铺垫: `14px 32px`
-- 产品卡的顶端右侧和/或库存可用性带内的对齐右侧
-- 一样 scale(0.95) 活跃行为作为其他主要 CTA
+**加入订单按钮（产品详情页）**
+- 背景：`#00754A`（绿色强调色）
+- 文字: `#ffffff`
+- 圆角：`50px`
+- 内边距：`14px 32px`
+- 固定在产品卡片右上角，或对齐在店铺可用性区域的右侧
+- 与其它主操作按钮相同的比例(0.95)激活行为
 
-**Rewards Cost Pill — "200★ item"**
-- Background: transparent
-- 边框 : `1px solid #cba258` (金刚)
-- 文本 : `#cba258` (金刚)
-- 半径 : `50px` (满药)
-- 铺垫: `4px 12px`
-- Content: "200★ item" where `★` is a small filled star glyph — indicates the Rewards Stars required to redeem this item
-- 字体: 近似新星 13/700 配合 `0.5px` letter-spacing
-- 仅用于可奖励的产品
+**奖励成本胶囊 — "200★ 项目"**
+- 背景：透明
+- 边框：`1px solid #cba258`（金色）
+- 文字：`#cba258`（金色）
+- 圆角：`50px`（完整胶囊形）
+- 内边距：`4px 12px`
+- 内容：“200★ 项目”，其中 `★` 是一个小型实心星形图标 — 表示兑换该项目所需的奖励星数
+- 字体：Proxima Nova 13/700，字间距 `0.5px`
+- 仅用于可使用奖励兑换的产品
 
-**产品描述带**
-- Full-width dark-green band (`#1E3932` House Green)
-- 包含上下层:
-  1. 酌情支付胶囊形(金)
-  2. 产品描述体复制品,白文本(16/400/1.5)
-  3. Nutritional summary inline ("140 calories, 25g sugar, 2.5g fat") with info-icon tooltip — 14/700 white
-  4. 营养和成分清单 绿色的白色避孕药按钮
-- 铺垫: `32px` 垂直
-- 出现在初级产品标题带下
+**产品描述条**
+- 全宽深绿色条 (`#1E3932` 房屋绿色)
+- 包含自上而下的内容：
+  1. 适用时展示金色胶囊标签，标明兑换所需星数。
+  2. 产品描述使用白色正文（16/400/1.5）。
+  3. 行内展示营养摘要（“140 卡路里、25g 糖、2.5g 脂肪”），配信息图标和提示框，使用 14/700 白色文字。
+  4. “完整营养和配料表”胶囊按钮采用绿色底、白色描边。
+- 垂直内边距：`32px`
+- 位于主产品标题栏下方
 
-**成份/营养表**
-- 营养页面上的双栏布局
-- 左栏: "Infedients"标题+列表或“不可用于此项目”占位符文本块,在文本黑软中加一个解释段落 14/400
-- 右栏:"Nutrition"标题+标签/值行
-- Each row: nutrient label (Proxima Nova 14/400) on the left, value (e.g., "140 calories", "25g", "205 mg**") on the right, separated by a `1px solid #e7e7e7` hairline below
-- 咖啡因/安全标记的脚注 13/400 底部的黑软文字
-- 营养事实可重复使用的符合规定情况的表格
+**成分 / 营养表**
+- 在营养页面采用两栏布局
+- 左栏：标题“成分” + 列表 或 “本商品不可用”的占位文本块，配以解释性段落，字体为 Text Black Soft 14/400
+- 右栏：标题“营养” + 标签/数值行
+- 每行：营养标签（Proxima Nova 14/400）在左，数值（例如：“140 千卡”，“25g”，“205 mg**”）在右，下方以 `1px solid #e7e7e7` 为线的细线分隔
+- 茶因/星号标记在 13/400 处，以 Text Black Soft 字体在底部添加脚注
+- 可复用的营养成分表模式，符合营养信息法规要求
 
-**存储可用性选择器**
-- 显示在大小选项行上的深绿色特征带
-- Full-width rounded rectangle with transparent-white interior
-- 文字: "关于物品可用性,选择一个仓库",白文本, 14/400
-- 右侧: 雪佛龙下架 + 购物袋 SVG 图标用白色轮廓
-- 半径 : `4px`
-- 高度 : ~48px
+**门店可用性选择器**
+- 出现在深绿色功能带，位于尺寸选项行上方
+- 全宽圆角矩形，内部为透明白色
+- 文字：“选择门店以查看商品可用性”，白色，14/400
+- 右侧：向下箭头交互元素 + 白色轮廓的购物袋 SVG 图标
+- 圆角：`4px`
+- 高度：约 48px
 
-**PDP 面包屑**
-- 产品标题之上的"Menu / 刷新器 / Pink Energy Drink"线索
-- 分隔符 : `/` 文本中黑软斜线字符
-- Current page is unlinked, prior pages are underlined green-accent links
-- 字体 : 14/400 近新星
-- Appears on all PDP pages
+**产品详情页面包屑**
+- “菜单 / 刷新饮品 / 粉色能量饮料”路径位于产品标题上方
+- 分隔线：`/` 字符，使用 Text Black Soft 字体
+- 当前页面未链接，前序页面为绿色强调色链接
+- 字体：14/400 Proxima Nova
+- 出现在所有产品详情页
 
-**后雪佛龙链接(PDP营养/细节子页)**
-- "← Back" text link above section headings on the nutrition page
-- 绿色调值文字( Q)`#00754A`) 14/700 近新星
-- 左切夫龙 `<` 在同一绿色中
-- 深层分页上完整的面包屑的替代品
+**返回箭头链接（PDP营养/详情子页面）**
+- 在营养页面的各节标题上方显示“← 返回”文本链接
+- 文字使用绿色强调色（`#00754A`），14/700 Proxima Nova 字体
+- 左侧箭头 `<` 使用相同绿色
+- 深层级子页面的全面包屑链的替代方案
 
 ## 布局与间距
 
@@ -455,216 +445,198 @@ Full-width `#1E3932` (House Green) band with:
 | `space-48` | `48px` |
 | `space-64` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
 
-语义尺度( 定值) `1rem = 10px`):
+基于 rem 的语义层级（锚定 `1rem = 10px`）：
 
-| Token | Rem | Pixels | Typical Use |
+| 令牌 | rem | 像素 | 典型用途 |
 |-------|-----|--------|-------------|
-| `--space-1` | `0.4rem` | 4px | Tightest inline padding |
-| `--space-2` | `0.8rem` | 8px | Small gap, button vertical padding |
-| `--space-3` | `1.6rem` | 16px | Default — card padding, outer gutter xs |
-| `--space-4` | `2.4rem` | 24px | Section inner spacing, outer gutter md |
-| `--space-5` | `3.2rem` | 32px | Major between-section spacing |
-| `--space-6` | `4rem` | 40px | Large gaps, outer gutter lg, header crate |
-| `--space-7` | `4.8rem` | 48px | Section-to-section spacing |
-| `--space-8` | `5.6rem` | 56px | Very large breathing — Frap height |
-| `--space-9` | `6.4rem` | 64px | Widest section padding |
+| `--space-1` | `0.4rem` | 4px | 最紧凑的行内内边距 |
+| `--space-2` | `0.8rem` | 8px | 小间距，按钮垂直内边距 |
+| `--space-3` | `1.6rem` | 16px | 默认值——卡片内边距，外边距 xs |
+| `--space-4` | `2.4rem` | 24px | 小节内部间距，外边距 md |
+| `--space-5` | `3.2rem` | 32px | 主要节间间距 |
+| `--space-6` | `4rem` | 40px | 大间距，外栏距 lg，头部卡片 |
+| `--space-7` | `4.8rem` | 48px | 段落间间距 |
+| `--space-8` | `5.6rem` | 56px | 非常大的呼吸空间 —— Frap 高度 |
+| `--space-9` | `6.4rem` | 64px | 最宽的段落内边距 |
 
-**盖特的标志:**
-- `--outerGutter: 1.6rem` (16px,默认/移动)
-- `--outerGutterMedium: 2.4rem` (24px,平板电脑)
-- `--outerGutterLarge: 4.0rem` (40px, 桌面) (中文(简体) ).
+**栏距 token：**
+- `--outerGutter: 1.6rem` (16px，默认/移动端)
+- `--outerGutterMedium: 2.4rem` (24px，平板端)
+- `--outerGutterLarge: 4.0rem` (40px，桌面端)
 
-**通用节奏常数 :** `1.6rem` (16px)作为默认的外侧沟槽、卡片贴垫基线和文本大小出现在每一页中 3 体 —— 系统最频繁的间隔单元。
+**通用节奏常量：** `1.6rem` (16px) 出现在每一页作为默认外栏距、卡片内边距基准和正文字号 3 —— 系统中最频繁的间距单位。
 
 ### 网格与容器
 
-- 列宽度尺度 : `--columnWidthSmall: 343px` / `Medium: 500px` / `Large: 720px` / `XLarge: 1440px`
-- 礼品卡网格使用一个 3-5- 电网的响应性电网 `~343px` 瓷砖
-- 奖励状态部分 : 3- 上深绿色面板 `lg+` 断点
-- 首屏:不对称分裂 40% (图) / 60% (内容)通过 `--headerCrateProportion` / `--contentCrateProportion`
+- 列宽比例：`--columnWidthSmall: 343px` / `Medium: 500px` / `Large: 720px` / `XLarge: 1440px`
+- 优惠券网格采用 3-5-列响应式网格，包含 `~343px` 个方块
+- 奖励状态区域：3 列以上深绿色面板，在 `lg+` 断点处
+- 首屏：非对称分割 40%（图片）/ 60%（内容）通过 `--headerCrateProportion` / `--contentCrateProportion`
 
-### 留白规则
+### 空白空间设计哲学
 
-白空间带有"咖啡馆里空间充裕"的感觉. 部分贴补倾斜(英语:40–64px。内容块由白空而不是分隔符分隔。`#f2f0eb`)本身是白色卡片和绿色特征带之间的视觉呼吸.
+空白空间传递“咖啡馆里空间充足”的感觉。段落内边距偏宽松（40–64px）。内容区块之间以空白而非分隔线进行分隔。奶油底色（`#f2f0eb`）本身是白色卡片与绿色功能条带之间的视觉呼吸。
 
-### 圆角层级
+### 圆角尺寸层级
 
-| Value | Use |
+| 项目 | 用途 |
 |-------|-----|
-| `12px` | Cards, modals, menu-item tiles (`--cardBorderRadius`) |
-| `12px 12px 0 0` | Full-width feedback tab (top-rounded only) |
-| `50px` | All buttons — full-pill radius (`--buttonBorderRadius`) |
-| `50%` | Circular icons, Frap floating button, avatar thumbnails |
-| Specialty | `3.3333%/5.298%` elliptical for Starbucks-Visa-Card mockups (`--svcRoundedCorners`) |
+| `12px` | 卡片、弹窗、菜单项方块（`--cardBorderRadius`） |
+| `12px 12px 0 0` | 全宽反馈标签（仅顶部圆角）|
+| `50px` | 所有按钮——全胶囊圆角（`--buttonBorderRadius`）|
+| `50%` | 圆形图标、Frap 浮动按钮、头像缩略图|
+| 特色 | `3.3333%/5.298%` 椭圆形用于星巴克-Visa-卡示例图（`--svcRoundedCorners`）|
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |-------|-----------|-----|
-| Card | `0 0 0.5px rgba(0,0,0,0.14), 0 1px 1px rgba(0,0,0,0.24)` | Default content cards — a whisper-soft dual-shadow |
-| Global Nav | `0 1px 3px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.06), 0 0 2px rgba(0,0,0,0.07)` | Triple-layer soft lift on the fixed top bar |
-| Frap Base | `0 0 6px rgba(0,0,0,0.24)` | Base halo around the floating circular CTA |
-| Frap Ambient | `0 8px 12px rgba(0,0,0,0.14)` | Stacked directional ambient — floats the Frap forward |
-| Gift Card | Light drop shadow around illustrated photograph | Physical-card feel for gift tiles |
-| Starbucks Card (SVC) | `drop-shadow(0 4px 1px rgba(0,0,0,0.11)) drop-shadow(0 0 2px rgba(0,0,0,0.24))` | Stacked SVG drop shadows for Starbucks Card visuals |
+| 卡片 | `0 0 0.5px rgba(0,0,0,0.14), 0 1px 1px rgba(0,0,0,0.24)` | 默认内容卡片——轻柔的双层阴影|
+| 全局导航 | `0 1px 3px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.06), 0 0 2px rgba(0,0,0,0.07)` | 固定顶部栏的三层柔和抬升效果|
+| Frap 基础 | `0 0 6px rgba(0,0,0,0.24)` | 浮动圆形主操作按钮周围的基底光环|
+| Frap 环境光 | `0 8px 12px rgba(0,0,0,0.14)` | 堆叠的定向环境光——使 Frap 按钮向前浮起|
+| 礼品卡 | 画作周围轻度投影 | 礼品卡片项呈现实体卡片质感|
+| 星巴克卡（SVC） | `drop-shadow(0 4px 1px rgba(0,0,0,0.11)) drop-shadow(0 0 2px rgba(0,0,0,0.24))` | 星巴克卡视觉采用堆叠的 SVG 投影|
 
-**影子哲学:** 微声柔软,分层叠加的固体——系统从未到达一个重的投影。相反,它堆叠着 2–3 低α阴影, 具有不同的偏移, 模拟真实世界环境+直接照明。 Frap 按钮是任意页面中最高的元素 。
+**阴影理念：** 轻柔、分层叠加在实色之上——系统从不使用单一厚重阴影。相反，它堆叠 2 至 3 低透明度阴影，通过不同偏移量模拟真实世界中的环境光与直接光照。任何页面中 Frap 按钮都是最突出的元素。
 
 ### 装饰性深度
 
-- **No gradient system** — surfaces are solid color-block
-- **颜色块条条** 带深(深绿色带在奶油/白色身体段之间读作“后继特征区”)
-- **SVG 过滤阴影** 打开 Starbucks-卡片视觉会增加一点 3D 物理无 box-shadow
+- **无渐变系统** — 表面为实色块
+- **色块条带** 赋予视觉深度（深绿色条带被感知为“嵌入式区域”，位于奶油/白色主体部分之间）
+- 星巴克卡片图像采用 **SVG 滤镜阴影**表现轻微的 3D 立体感，无须使用 box-shadow。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到饮品菜单时，保持“米白阶梯绿菜单风”的视觉层次。用于科技终端前，先复核信息密度与主操作的可见性。
 
+### 做
+- 使用中性暖色（`#f2f0eb`）或陶瓷色（`#edebe9`）作为页面背景，而非纯白色——温暖的奶油色是标志性设计
+- 将绿色层级映射到其预期的界面角色——星巴克绿色用于标题，绿色强调色用于主操作按钮，门店绿色用于深色条带，提升色用于装饰
+- 在整个系统中，SoDoSans 字体的字距始终保持在 `-0.01em` / `-0.16px`
+- 所有按钮必须使用 50px 全胶囊圆角，无例外
+- 将 `transform: scale(0.95)` 作为通用按钮的激活状态
+- 仅在奖励状态的仪式性时刻使用金色
+- 几乎所有内容使用 SoDoSans；仅在奖励类编辑标题中切换为 Lander Tall  serif；将 Kalam 脚本保留用于“职位名称”类场景
+- 使用 2–3 低透明度阴影叠加，而非单一厚重的投影，以实现层级感
+- 在所有购物界面中，始终使用 Frap 圆形主操作按钮作为浮动订单入口
+- 让奶油背景在内容卡片之间“呼吸”——使用留白，而非分隔线
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 使用中性温暖( U)`#f2f0eb`)或陶瓷(`#edebe9`)作为页面页面底色而不是纯白色——温暖的奶油是签名.
-- 将绿色的层次绘制到其预期的表面作用上—— Starbucks 绿色为标题,绿色ACCENTAs, 绿色为深带, 提升为装饰
-- 继续追踪 `-0.01em` / `-0.16px` 整个系统
-- Use 50px full-pill radius on every button without exception
-- Apply `transform: scale(0.95)` as the universal button active state
-- 仅供奖励状态仪式使用
-- Use SoDoSans for nearly everything; switch to Lander Tall serif only for Rewards editorial headlines; reserve Kalam script for Careers "cup name" moments
-- Layer 2–3 low-alpha shadows instead of one heavier drop shadow for elevation
-- Use the Frap circular CTA as the persistent floating order entry on every shopping surface
-- Let the cream canvas breathe between content cards — use whitespace, not dividers
-
-### 应避免的做法
-- 勿用纯白色作为页页面底色——温暖的奶油温度是载荷的
-- Don't pick "one brand green" — the four-green system is intentional; using only `#006241` everywhere flattens the brand
-- Don't use Gold as a general-purpose accent — it's a Rewards signal only
-- Don't square the corners on buttons — the 50px pill is universal
-- Don't introduce gradient fills — the system is color-block throughout
-- Don't weight-contrast h1 and h2 by size — the hierarchy comes from weight + color (600 Starbucks-Green vs 400 Text Black)
-- Don't use pure black for body text — `rgba(0,0,0,0.87)` matches the warm canvas
-- Don't skip the `scale(0.95)` active feedback on buttons — it's a signature micro-interaction
-- Don't stack single heavy shadows; always layer 2–3 low-alpha ones
-- Don't introduce serifs or scripts into the main shopping flow — they belong to Rewards and Careers contexts respectively
+### 不做
+- 不要使用纯白色作为页面背景 — 温暖的米色调更具有承载感
+- 不要只选用“一个品牌绿” — 四绿系统是刻意设计的；在所有地方统一使用 `#006241` 会削弱品牌辨识度
+- 不要将金色作为通用强调色 — 它仅是奖励类信号
+- 不要给按钮做方形圆角 — 50px 胶囊形是通用方案
+- 不要引入渐变填充 — 系统整体采用色块设计
+- 不要仅通过大小来区分 h1 和 h2 的层级 — 层级来自字重 + 颜色（600 星巴克绿 vs 400 正文黑）
+- 不要使用纯黑色作为正文文字 — `rgba(0,0,0,0.87)` 与温暖背景相匹配
+- 不要跳过按钮上的 `scale(0.95)` 活跃反馈 — 这是标志性微交互
+- 不要堆叠单一厚重阴影；始终使用 2 到 3 的低透明度分层阴影
+- 不要在主购物流程中引入衬线或手写体 — 它们分别属于奖励和职业发展场景
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-Inferred from component width tokens and progressive nav heights:
+根据组件宽度 token 和渐进式导航高度推导得出：
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |------|-------|-------------|
-| xs | < 480px | Global nav 64px; hamburger menu; single-column layouts; pill buttons full-width |
-| Mobile | 480–767px | Global nav 72px; gift-card grid 2-up; card padding tightens |
-| Tablet | 768–1023px | Global nav 83px; gift-card grid 3-up; hero split begins to appear |
-| Desktop | 1024–1439px | Global nav 99px; gift-card grid 4-up; full asymmetric hero 40/60 |
-| XLarge | 1440px+ | Content caps at `--columnWidthXLarge`; gift-card grid 5-up; extra cream margin |
+| xs | < 480px | 全局导航 64px；汉堡菜单；单列布局；胶囊按钮全宽 |
+| 移动端 | 480–767px | 全局导航 72px；礼品卡网格 2 列以上；卡片内边距收紧 |
+| 平板 | 768–1023px | 全局导航 83px；礼品卡网格 3列及以上；首屏主视觉开始出现 |
+| 台式机 | 1024–1439px | 全局导航 99px；礼品卡网格 4列及以上；完整非对称首屏 40/60 |
+| 超大屏 | 1440px+ | 内容高度限制在 `--columnWidthXLarge`；礼品卡网格 5列及以上；额外奶油边距 |
 
-### 触控区域
+### 触摸目标
 
-- 胶囊形按钮在 `7px 16px` 贴纸量度 ~32px 高-以下( 下) 44px WCAG AAA 最小的触摸表面。在移动时,按钮垫面可视似扩展以达到最小值 。
-- 浮起来的垃圾 circular 按钮在 `56px` 远远高于最低水平。
-- 废物用途 `--frapTouchOffset: calc(-1 * .8rem)` 以扩展水龙头区域 8px 超越视觉边缘。
-- 表格浮标输入器在移动上增大标签字体大小( Q)1.6rem 基础对 1.9rem 桌面)——以臂长的手拍和读取比较容易.
+- 胶囊按钮在 `7px 16px` 内边距，高度约 ~32px，低于 44px WCAG AAA 触摸表面最小标准。在移动端，按钮内边距可能视觉上扩展以满足最小标准。
+- Frap 浮动圆形按钮在 `56px` 处明显高于最小标准。
+- Frap 使用 `--frapTouchOffset: calc(-1 * .8rem)` 扩展点击区域 8px 超出视觉边缘。
+- 表单浮标输入框在移动端增大标签字体大小（1.6rem 基础 vs 1.9rem 台式机）——在伸手距离下更易点击和阅读。
 
-### 窄屏布局调整
+### 压缩策略
 
-- **Global nav height scales progressively**: 64 → 72 → 83 → 99px across breakpoints, not a single value
-- **首屏分裂崩溃**: 40/60 移动时不对称的分割 ~ 堆叠(图像顶部,下方内容)
-- **Gift-card grid**: 5-up → 4-up → 3-up → 2-up → 1-up across breakpoints with adjusted card widths
-- **Feature bands**: Stay full-width but text + imagery stack vertically on mobile
-- **Outer gutter scales**: 16px → 24px → 40px as viewport grows
-- **奖励 3-列状态面板**: 移动时堆叠到单列
+- **全局导航高度渐进缩放**：64 → 72 → 83 → 99px 在断点间逐步变化，而非单一值
+- **首屏分屏坍缩**：40/60 非对称分屏 → 移动端变为堆叠（图像在上，内容在下）
+- **礼品卡网格**：5列及以上 → 4列及以上 → 3列及以上 → 2列及以上 → 1列及以上 在断点间逐步变化，卡片宽度相应调整
+- **功能条带**：保持全宽，但在移动端文本与图像垂直堆叠
+- **外边距间距渐进缩放**：16px → 24px → 40px 随视口增大而变化
+- **奖励 3-列状态面板**：在移动端堆叠为单列
 
-### 图片适配
+### 图片行为
 
-- 首屏产品摄影作物在移动上垂直收紧;内容成为视觉主播
-- 礼品卡插图 保存宽度比; 纸牌网格重流
-- `opacity 0.3s ease-in` 图像负荷上的淡入式过渡( 防止 jaring 流行)
-- 按比例奖励应用摄影尺度; 永远不伸缩
+- 首屏产品摄影在移动端垂直裁剪更紧；内容成为视觉焦点
+- 礼品卡插画保持宽高比；卡片网格重新布局
+- `opacity 0.3s ease-in` 图片加载时淡入过渡（避免突兀弹出）
+- 奖励应用手持摄影按比例缩放；绝不拉伸
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
+### 快速颜色参考
 
-
-**中文初译与保留英文 · 待复核**
-
-### 快速颜色引用
-
-- 初级CTA: "绿色中枢(CTA):`#00754A`)"
-- 主要的CTA文本:"White (White) (英语:`#ffffff`)"
-- 品牌标题: "Starbucks 绿色( G)`#006241`)"
-- 特色乐队/脚步:"House Green (英语:`#1E3932`)"
-- 页面页面底色:"Neutral Warm (`#f2f0eb`)"
-- 纸板页面底色: "白色( Name`#ffffff`)"
-- 光线标题文字: "Text Black (Text Black)"(Text Black) 光线文字:`rgba(0,0,0,0.87)`)"
-- 光线上的正文:"Text Black Soft (Text Black Soft (英语:`rgba(0,0,0,0.58)`)"
-- 深绿色的正文: "Text White Soft (Text White Soft (Text) ) :"(Text White Soft (Text) :"(Text White Soft (Text)) :"(Text White Soft (Text)) :"(Text White Soft (Text) :"(Text White Soft (T) :"(Text White Soft (T) :"White Sweet(Tright) :","Wh] ,"(Text ) :","Wh] ,",",","W",",",",",",",",",",",",",",",",",",",",",",",",",",",",",",",",",",",",","`rgba(255,255,255,0.70)`)"
-- 赏重强调色:"金色(`#cba258`)"
-- 奖励文本:"奖励绿色(`#33433d`)"
-- 贬曰:"红(......`#c82014`)"
+- 主操作按钮：绿色强调色 (`#00754A`)
+- 主操作按钮文字：白色 (`#ffffff`)
+- 品牌标题：星巴克绿色 (`#006241`)
+- 功能条/页脚：房屋绿色 (`#1E3932`)
+- 页面画布：中性暖色 (`#f2f0eb`)
+- 卡片画布：白色 (`#ffffff`)
+- 浅色背景上的标题文字：黑色文字 (`rgba(0,0,0,0.87)`)
+- 浅色背景上的正文文字：浅黑色文字 (`rgba(0,0,0,0.58)`)
+- 深绿色背景上的正文文字：白色浅文字 (`rgba(255,255,255,0.70)`)
+- 奖励强调色：金色 (`#cba258`)
+- 奖励文字：奖励绿色 (`#33433d`)
+- 破坏性：红色（`#c82014`）
 
 ### 示例组件提示
 
-1. "Create a primary Starbucks CTA pill button with Green Accent (`#00754A`) background, white text 'Explore our afternoon menu', SoDoSans font at 16px weight 600 with `-0.01em` letter-spacing, `50px` border-radius (full pill), `7px 16px` padding. Apply `transform: scale(0.95)` as the active state with a `0.2s ease` transition."
+1. 创建一个星巴克主行动号召（CTA）胶囊按钮，背景为绿色主调（`#00754A`），文字为白色，“探索我们的下午菜单”，使用 SoDoSans 字体，16px 权重 600，字距为 `-0.01em`，圆角为 `50px`（完整胶囊形状），内边距为 `7px 16px`。在激活状态下应用 `transform: scale(0.95)`，并带有 `0.2s ease` 的过渡效果。
 
-2. "设计与怀特的"内容卡"("White").`#ffffff`)背景情况 `12px` border-radius,分层阴影 `0 0 0.5px rgba(0,0,0,0.14), 0 1px 1px rgba(0,0,0,0.24)`。 标本内容 `16–24px` (`--space-3` 改为: `--space-4`。 设置在中立的温暖上( ) 。`#f2f0eb`页面页面底色与 `16px` 和兄弟姐妹的距离" ("我和兄弟的距离")
+2. 设计一个内容卡片，背景为白色（`#ffffff`），圆角为`12px`，叠加阴影`0 0 0.5px rgba(0,0,0,0.14), 0 1px 1px rgba(0,0,0,0.24)`。内容区域内边距为`16–24px`（`--space-3`至`--space-4`）。放置在中性暖色（`#f2f0eb`）的页面画布上，与同级元素间距为`16px`。
 
-3. "制造了浮着的废墟 circular 命令按钮... `56px` 直径,绿色`#00754A`)填充,白色购物袋图标居中。层层阴影: `0 0 6px rgba(0,0,0,0.24)` + `0 8px 12px rgba(0,0,0,0.14)`. Fixed 右下位置为 `-0.8rem` 触摸偏移。活动状态会崩溃环境阴影到 `0 8px 12px rgba(0,0,0,0)` 配合 `scale(0.95)`."
+3. 构建 Frap 浮动圆形订单按钮 — 直径为`56px`，填充色为绿色主调（`#00754A`），中心放置白色购物袋图标。叠加阴影：`0 0 6px rgba(0,0,0,0.24)` + `0 8px 12px rgba(0,0,0,0.14)`。固定定位在右下角，触控偏移为`-0.8rem`。激活状态下，将环境阴影坍缩至`0 8px 12px rgba(0,0,0,0)`，阴影强度为`scale(0.95)`。
 
-4. " 打造了深绿色的特色乐队——与House Green(英语:House Green (film))的全线段.`#1E3932`)背景。左栏:白色SoDoSans h2 时 间 24px 字重 600,然后是文字白软(`rgba(255,255,255,0.70)`) 身体段落和一个带有两个按钮的 CTA 列( 初等版的白文本为绿色 ACCent 文本, 中等版的深白边框为外观 ) 。 右栏: 产品摄影 。 分割比例 。 40/60,垂直于下方 `768px`."
+4. “制作深绿色通栏功能区，背景为 House Green（`#1E3932`）。左栏用白色 SoDoSans 二级标题，字号 24px，字重 600。下接 Text White Soft（`rgba(255,255,255,0.70)`）正文以及两个操作按钮。主按钮白底配 Green Accent 文字，次按钮在深色底上用白色描边。右栏放产品照片。两栏比例 40/60，宽度低于 `768px` 时上下排列。”
 
-5. "创造奖励地位卡——豪斯格林(英语:House Green (film)).`#1E3932`) 面板与 `12px` border-radius,颜色梯度顶端 stripe (铜/银/金),SoDoSans中的标题 24px 字重 600 白话中,作为白话的白话 `rgba(255,255,255,0.70)` 次要标题。在文本 White Soft 中,从下到下向文本。 Stack 3 网格中的面板, 位于 `lg+`,移动的单列。"
+5. 创建一个奖励状态卡片 —— 房屋绿色（`#1E3932`）面板，边框半径为 `12px`，顶部采用颜色渐变条（青铜/银/金等级）。标题使用 SoDoSans 字体 24px 权重 600，颜色为白色。益处列表以白色项目符号呈现，辅以 `rgba(255,255,255,0.70)` 个次要说明文字。底部进度文字使用「文本白色柔和」。将 3 个面板以网格形式堆叠，布局间距为 `lg+`，在移动端显示为单列。
 
-6. "设计礼品卡片——卡片半径匹配 `12px`,填充整个表面的插图照片(手绘水彩绘感觉)。低沉的阴影让它感觉像在奶油页面底色上贴上一张物理卡。在SoDoSans的分类标签(“Spring”、“Thank You”、“Birthday”)下组 24px 字重 400 超过电网。"
+6. 设计一张礼品卡卡片——卡片圆角与 `12px` 一致，整个表面填充一幅手绘水彩风格的插图。轻微的投影效果使其在奶油色背景上呈现出实体卡片的质感。卡片归类于类别标签（“春季”、“感谢”、“生日”）之下，标签使用 SoDoSans 24px 字重 400，置于网格上方。
 
-7. "Create a Starbucks product-detail header — House Green (`#1E3932`) band with breadcrumb 'Menu / Refreshers / Pink Energy Drink' in 14/400 white above the product title in SoDoSans 32/700 uppercase white. Product photograph centered below title. Below photo: a 4-up size selector row — each cup-icon button shows a vertical cup silhouette, size name ('Tall' / 'Grande' / 'Venti' / 'Trenta') in 16/700 white, and fluid-ounce in 13/400 Text White Soft. Selected size wraps the cup icon in a `2px solid #00754A` circular ring."
+7. 打造一杯星巴克产品详情页的首屏头部——采用「原生绿」(`#1E3932`) 色带，面包屑导航「菜单 / 饮品 / 粉色能量饮料」以 14/400 白色显示，置于产品标题上方，使用 SoDoSans 32/700 字体风格的全大写白色文字。产品图片居中置于标题下方。图片下方为 4 可选杯型尺寸行——每个杯形按钮均展示一个竖立的杯体轮廓，尺寸名称（'大杯' / '中杯' / '大杯' / '超大杯'）以 16/700 白色显示，容量单位（盎司）以 13/400 文字白色（柔和）显示。所选尺寸会将杯体图标包裹在 `2px solid #00754A` 的圆形环内。
 
-8. "Build a Starbucks customize flow — under the size selector, 3 stacked outlined-rectangle input rows (white bg, `1px solid #d6dbde` border, `4px` radius). Each has a floating label ('Add-ins', 'Milk', 'Add-ins') above the top border in 13/700 Text Black uppercase. Value centered (e.g., 'Ice', 'Coconut'). Right side: chevron-down in Text Black Soft. For the scoop row, embed a numeric stepper (`−` `1` `+` with circular `32px` outlined buttons). Below all three fields: outlined green 'Customize' pill with gold sparkle icon, `50px` radius, `14px 40px` padding. Pair with a Green Accent filled 'Add to Order' pill in the same row."
+8. “构建一个星巴克个性化流程——在尺寸选择器下方，3 堆叠的空心矩形输入行（白色背景，`1px solid #d6dbde` 边框，`4px` 圆角）。每行上方有一个悬浮标签（'Add-ins'、'Milk'、'Add-ins'），使用 13/700 文字黑色上置字母。值居中显示（例如，'Ice'、'Coconut'）。右侧：下箭头，使用文字黑色柔和色。对于勺子行，嵌入一个数字滑块组件（`−` `1` `+`，带有圆形 `32px` 空心按钮）。在所有三个字段下方：空心绿色‘Customize’胶囊按钮，`50px` 圆角，`14px 40px` 内边距。搭配同一行的绿色强调色实心‘Add to Order’胶囊按钮。”
 
-9. "Design a Starbucks product description band — full-width House Green (`#1E3932`) below product header. Top: a gold-outlined '200★ item' Rewards Cost Pill (`50px` radius, `4px 12px` padding, gold `#cba258` border and text). Below: product description in white 16/400/1.5. Nutritional inline summary in white 14/700 ('140 calories, 25g sugar, 2.5g fat') with info-icon tooltip. Outlined-white-on-green pill button 'Full nutrition &amp; ingredients list'. 32px vertical padding."
+9. 设计一款星巴克产品描述条带——在产品标题下方以全宽展示「家绿」(`#1E3932`)。顶部：带有金色边框的「200★ 项目」奖励费用胶囊按钮（`50px`半径，`4px 12px`内边距，金色 `#cba258` 边框与文字）。下方：白色 16/400/1.5 字体的产品描述。白色 14/700 区域内嵌营养信息（'140 卡路里，25克糖，2.5克脂肪’），并配有信息图标悬浮提示。带有白色边框的绿色背景胶囊按钮「完整营养成分及配料表」。32px 垂直边距。
 
-10. "Create a Starbucks nutrition facts table — two-column layout inside a White card. Left column: 'Ingredients' header (24/400 Text Black), followed by ingredient list or 'Not available for this item' placeholder paragraph in 14/400 Text Black Soft. Right column: 'Nutrition' header, then label/value rows (nutrient name left, value right) separated by `1px solid #e7e7e7` hairlines. Typography: labels in 14/400 Text Black, values in 14/700 Text Black right-aligned. Footnote asterisk markers in 13/400 Text Black Soft at the bottom."
+10. “在星巴克白色卡片内制作双栏营养表。左栏为‘配料’标题（24/400，Text Black），下方列出配料或显示‘该商品暂无信息’，使用 14/400，Text Black Soft。右栏为‘营养’标题，下方每行左侧为营养素，右侧为数值，行间用 `1px solid #e7e7e7` 细线分隔。标签用 14/400 Text Black，数值用 14/700 Text Black 并右对齐。底部星号脚注使用 13/400 Text Black Soft。”
 
 ### 迭代指南
 
-When refining existing screens generated with this design system:
-1. 一次集中关注一个部分
-2. Reference specific color names and hex codes from this document
-3. Use natural language descriptions ("warm cream canvas," "four-tier green system") alongside exact values
-4. 保护 50px 胶囊形+ `scale(0.95)` 普遍活跃状态
-5. 检查是否绘制了绿色图,以正确定位其角色(CTA的绿色ACCent, Starbucks 绿色为领头, 绿色为乐队).
-6. Don't introduce gradients — the system is color-block
-7. 保持SoDoSans的跟踪 `-0.01em` / `-0.16px` 全面发展
+在使用本设计系统生成的现有屏幕进行优化时：
+1. 一次只聚焦一个组件
+2. 引用本文件中特定的颜色名称和十六进制代码
+3. 使用自然语言描述（“温暖的奶油底色”、“四层绿色系统”）结合精确数值
+4. 在所有场景中保持 50px 胶囊形 + `scale(0.95)` 激活状态
+5. 确保绿色配色对应其正确角色（CTA 使用绿色强调色，标题使用星巴克绿色，板块使用房屋绿色）
+6. 不引入渐变——该系统为色块设计
+7. 保持 SoDoSans 字距始终为 `-0.01em` / `-0.16px`
 
-### 已知缺口
+### 已知缺失
 
-- SoDoSans is a proprietary typeface not available on Google Fonts — when implementing publicly, use Inter or Manrope as a substitute and document the swap
-- 高地( 奖励) serif)也是自定义的——用Iowan Old Style, Lora, 或源代码代替 Serif 专业版
-- 每一组成部分的具体动画时间超出少数记录的时间(`--duration: 0.4s`, `--iconTransition: all ease-out 0.2s`, `--expanderDuration: 300ms`) 不被捕获到每个交互表面
-- 格式错误状态全样式(红色边框字重,图标放置)可见于锡词元上,但并非详尽提取
-- 职业页特定组件(cup-name card, 搜索无线电网格)以符号名称引用,但本提取内容未涵盖
-- Starbucks 签证卡/ Starbucks-卡(SVC) 详细的模拟规格提示如下: `--svcRoundedCorners` 和 `--svcShadowFilter` 符号,但未充分记录
+- SoDoSans 是一款专有字体，不在 Google Fonts 上提供——在公开实现时，使用 Inter 或 Manrope 作为替代，并记录替换方案
+- Lander Tall（奖励体 serif）也是自定义字体——使用 Iowan Old Style、Lora 或 Source Serif Pro 作为替代
+- 超出少数已记录（`--duration: 0.4s`、`--iconTransition: all ease-out 0.2s`、`--expanderDuration: 300ms`）的组件动画时长，未对每个交互表面进行完整捕获
+- 表单错误状态的完整样式（红色边框字重、图标位置）在色调令牌中可见，但未全面提取
+- 职业页面特定组件（杯名卡片、搜索单选网格）在令牌名称中被引用，但未被本次提取覆盖
+- 星巴克维萨卡 / 星巴克卡（SVC）的详细原型规格由 `--svcRoundedCorners` 和 `--svcShadowFilter` 令牌暗示，但未完全文档化
 
 ## 设计词元原值
 

@@ -62,10 +62,10 @@ relations:
   instances: []
 sync:
   status: review
-  htmlHash: 5adf281d4f1685c0269f2559cc5366bcdbf8beac74c95c338a684edfa5a695dc
+  htmlHash: c89a25f9f1a3450633bc630e0a54ff105830b9aee5d03b9d5bfe36282bd56a2a
   specificationHash: 28dab306d0f7e6be4b3fd95734319b05dfc138809afcbc220caf147e57a07592
-  translationHash: 4bc4d62b4a053f7799b68e7721d99596985d9bca1a9c83d1a60c2f3755e93da3
-  coverSourceHash: 5adf281d4f1685c0269f2559cc5366bcdbf8beac74c95c338a684edfa5a695dc
+  translationHash: 75910d87798aae2e43935e40f757bee92d0a2c164489fdf0950f9f65adf76a52
+  coverSourceHash: c89a25f9f1a3450633bc630e0a54ff105830b9aee5d03b9d5bfe36282bd56a2a
 cover:
   source: index.html
   hash: 86bbcaa3eac960384f3199f40df4bc903e3f799cb633375dd3d8d8e038ab3645

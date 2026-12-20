@@ -4,6 +4,8 @@
 
 ## 可重复执行的检查
 
+v3 双语和样张复测使用 `python -B tools/check_v3_css.py .runtime/css-check.json --chrome $chrome`，仅运行已确认可信的资产。逐章译文与英文主体保持逐行对应，附加导读置于章首。参数页和阅读页的共用说明从对应章节提取，检查英文正文、中文正文、说明和实际计算样式。详见[第三阶段报告](../validation/v3-css.md)。
+
 ```powershell
 $env:PYTHONIOENCODING = 'utf-8'
 python -B tools/designforge_check.py airbnb

@@ -1,0 +1,6184 @@
+[
+ {
+  "batch": 0,
+  "slug": "airbnb",
+  "sha256": {
+   "DESIGN.md": "db33bcc347660884410855f4d479f9cb15eb66be53d52e5b6b130cf7a4ea3aa3",
+   "DESIGN.zh.md": "5e50bb5659f037640547cfd25ea109d2475dff0db9430a01c969905798a09f26",
+   "index.html": "90b461f69f558549af58bc720b5b59b4e6064e657f8046eb7d116083fc01eda2",
+   "cover.webp": "8dd602899eb78ee7820733471662087e9c0cf755d9e8f7384860d8968ad5febe",
+   "metadata.yaml": "78447f3abfce6a1c3a256c41a91b69346b59b101fb743b899cda40ebe4049e20"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    15,
+    45
+   ],
+   [
+    "Colors",
+    "配色",
+    32,
+    47
+   ],
+   [
+    "Typography",
+    "字体排版",
+    35,
+    102
+   ],
+   [
+    "Layout",
+    "布局",
+    15,
+    51
+   ],
+   [
+    "Elevation",
+    "视觉层级与阴影",
+    7,
+    4
+   ],
+   [
+    "Components",
+    "组件",
+    67,
+    113
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    18,
+    28
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    4
+   ]
+  ]
+ },
+ {
+  "batch": 0,
+  "slug": "linear.app",
+  "sha256": {
+   "DESIGN.md": "28dab306d0f7e6be4b3fd95734319b05dfc138809afcbc220caf147e57a07592",
+   "DESIGN.zh.md": "75910d87798aae2e43935e40f757bee92d0a2c164489fdf0950f9f65adf76a52",
+   "index.html": "dc000d7648a7c81b2807a15996cb964b0afde0db6d1d914749d356f18a3f4b66",
+   "cover.webp": "86bbcaa3eac960384f3199f40df4bc903e3f799cb633375dd3d8d8e038ab3645",
+   "metadata.yaml": "72da8b9f177369f999c03820c83fca16c5a0737942f9338f85426c3942a7bb8b"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    16,
+    42
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    38
+   ],
+   [
+    "Typography",
+    "字体排版",
+    36,
+    78
+   ],
+   [
+    "Layout",
+    "布局",
+    18,
+    37
+   ],
+   [
+    "Elevation & Depth",
+    "层次与深度",
+    15,
+    17
+   ],
+   [
+    "Shapes",
+    "形状",
+    18,
+    25
+   ],
+   [
+    "Components",
+    "组件",
+    68,
+    129
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    9
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    28
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    11
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 0,
+  "slug": "dell-1996",
+  "sha256": {
+   "DESIGN.md": "3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca",
+   "DESIGN.zh.md": "d8b7b3bdc5d0eebccc46823cc02925ca7b3b7de9909084fcfe7d7a6a8016ffb9",
+   "index.html": "fa1bba3be0b0b714a245177d76ff2f221e6dcb64d891d2155a72f618220c8cc3",
+   "cover.webp": "4f875ce68b186444bbefa71631991c9812ffd92b852ef775b88bef2acf97429c",
+   "metadata.yaml": "ee1e8a314df773d49dcdee28b55e122684ee1f06c9c393e6da429dffbbec0329"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    11,
+    24
+   ],
+   [
+    "Colors",
+    "配色",
+    25,
+    33
+   ],
+   [
+    "Typography",
+    "字体排版",
+    30,
+    47
+   ],
+   [
+    "Layout",
+    "布局",
+    36,
+    68
+   ],
+   [
+    "Elevation & Depth",
+    "层次与深度",
+    14,
+    10
+   ],
+   [
+    "Shapes",
+    "形状",
+    11,
+    10
+   ],
+   [
+    "Components",
+    "组件",
+    118,
+    196
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    19
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "1win",
+  "sha256": {
+   "DESIGN.md": "33d539e3ab40e9a507f38f73bad4541ad18c2f4f35be9ae8941d522758e34b5d",
+   "DESIGN.zh.md": "f8e8af8b9912b449d2c2adc64d69a361703e52ad397301819f2cd671fc21e8fa",
+   "index.html": "26f932f9f0fd26a0a0d5e8ff7745c83cae12f215af2d5ba91db95e517a686649",
+   "cover.webp": "bd63548bc5bfda769881b58199cd2fd1a681d98be73429ee91a8c5ff23238fc8",
+   "metadata.yaml": "5dc722755d8eca46cd7fed884dda7c6b4496919d45db9f4da7a146a28b6eee4a"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    32
+   ],
+   [
+    "Colors",
+    "配色",
+    17,
+    22
+   ],
+   [
+    "Typography",
+    "字体排版",
+    19,
+    38
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    29,
+    49
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    10,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    18
+   ],
+   [
+    "Components",
+    "组件与状态",
+    96,
+    170
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    14,
+    17
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "airtable",
+  "sha256": {
+   "DESIGN.md": "7b32869de7c2ab3829f9b9defa43032672b17065ea15d099fd71d9eaf71f6368",
+   "DESIGN.zh.md": "6649bd0112eef25d2bc5cd647cef4f87eb9c4fbcb3afb598dc51138376fd3e30",
+   "index.html": "069ba8e11589a48f80f1f2c1ea88399aa578defc26d6b2f933f78c6ab562e0ed",
+   "cover.webp": "60fe7fa4ebb42cbee10e1508bc5d5cafc488d7bca9cd89e6a9b103e819609dee",
+   "metadata.yaml": "e7fcce72c8195aff80e96ef87568c03f3860d9ce520cb613bd5283d1c30c5a8f"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    32
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    59
+   ],
+   [
+    "Typography",
+    "字体排版",
+    31,
+    85
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    45
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    4
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    13,
+    22
+   ],
+   [
+    "Components",
+    "组件与状态",
+    66,
+    175
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    18,
+    24
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    24,
+    30
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    21
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    7
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "aljazeera",
+  "sha256": {
+   "DESIGN.md": "e2f077c2dec150402f153640a75d4403182b3bfe3c754550d594def0052301fc",
+   "DESIGN.zh.md": "935400f0d6f87079cf0c84d2d4cfe271d49fa83fa25a00d1ce6bad2603595818",
+   "index.html": "312c2d3797e3c211038afb4360e5d29d7965e702f2bb7949e376a2eb4a13681e",
+   "cover.webp": "227c75cb8ce3d1e4c8accccd0df93b3e6f8a09e3d7618e9cfa491bb9d45b56a1",
+   "metadata.yaml": "f20d39e3f5fbf80b20e6446540c8e81fb08958cc24682e2fe8b42b76ef37b487"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    29
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    37
+   ],
+   [
+    "Typography",
+    "字体排版",
+    26,
+    65
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    32,
+    45
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    19,
+    26
+   ],
+   [
+    "Components",
+    "组件与状态",
+    103,
+    145
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    13
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "apple",
+  "sha256": {
+   "DESIGN.md": "3557249da1dfed62898fef8847e4f8a970d7c44bde95930b7a23b64170fb7608",
+   "DESIGN.zh.md": "cf148ba416301e5ef5168aa626b96333daeb8d4f1cd2747b7973e8e73cf249e2",
+   "index.html": "69ea85d0cc8398908dbaeaaaef0e4d7cf6a5dc95c23bb9e27c619d84166f1333",
+   "cover.webp": "7a198e2d3e58460aec6795f32adffe641029d291e527fb5e267cf6383bf53a30",
+   "metadata.yaml": "1d8c4101d6a0232475dc4ee2c99160c93e7cd9ce491f197e64ebde382094f3d1"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    15,
+    10
+   ],
+   [
+    "Colors",
+    "配色",
+    31,
+    52
+   ],
+   [
+    "Typography",
+    "字体排版",
+    42,
+    126
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    50
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    29
+   ],
+   [
+    "Components",
+    "组件与状态",
+    57,
+    200
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    33
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    32,
+    74
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    19
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    5
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "binance",
+  "sha256": {
+   "DESIGN.md": "562884b026861862a69079e91eeafbccd5a0afa0fdf0f29a55ca2e698a32583f",
+   "DESIGN.zh.md": "b4b496b141c3dc9dbdd3890ed754b7ba011d61d17600177cebd37c8eeec7f169",
+   "index.html": "9f1136ef816925a36b56c9718c50082dec5c6f342cb802265d05833ab50faa2f",
+   "cover.webp": "7decaa288ecfe73b4f86bd3b3ef419e604ac28442999235a565575b1c7294a0b",
+   "metadata.yaml": "eb6e3feee6bffd6dbe1e66dc87f17bbaae1b3d5c9cc6f505a22fafcd7bf9fd23"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    15,
+    36
+   ],
+   [
+    "Colors",
+    "配色",
+    40,
+    52
+   ],
+   [
+    "Typography",
+    "字体排版",
+    36,
+    88
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    43
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    13
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    25
+   ],
+   [
+    "Components",
+    "组件与状态",
+    79,
+    201
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    17
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    25,
+    33
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    13
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    5
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "bmw",
+  "sha256": {
+   "DESIGN.md": "177c8ba82a48e831253c507bec0171026aa01123e5c91cd74248d8ffd8dee85a",
+   "DESIGN.zh.md": "7bf371f0ae26d7ffb775106763c3defe85cfc84ae74adf2d0afaa5518b85b235",
+   "index.html": "4398d0018b63597c2ad0cb24a246fb95fc166709e7ca6c50072dc9eb6c9b8790",
+   "cover.webp": "ad6b5774901b9373dd1af868aca611898ef7593636a122f9c4c45cf9122e7447",
+   "metadata.yaml": "8b06bc2461e549e901bb453b85d109ba9ba70043bf8bc6213275edb74d858014"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    17,
+    27
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    50
+   ],
+   [
+    "Typography",
+    "字体排版",
+    38,
+    77
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    33
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    8
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    22
+   ],
+   [
+    "Components",
+    "组件与状态",
+    57,
+    155
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    18,
+    20
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    25,
+    37
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    19
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    3
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "bmw-m",
+  "sha256": {
+   "DESIGN.md": "67961d8e1ea2acace102df2053b27946c6e396e8edab01e6fc6a95876272344c",
+   "DESIGN.zh.md": "e34370792faa491b7eab9edc0f00eb4873391cd89b52f5eaf7630fc5c321ea48",
+   "index.html": "c7dcf2706bd24b93a29b67026525da3af002973586dd5c28645cc260429e8e00",
+   "cover.webp": "a4122082c0403ea826e69ac3af8ac066962067f55ff4512ccc18b7afd45f58d1",
+   "metadata.yaml": "03ef503b18b88031e6aa8b591b89a156bc612a605ff11983f9277a7b855495fc"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    29
+   ],
+   [
+    "Colors",
+    "配色",
+    27,
+    39
+   ],
+   [
+    "Typography",
+    "字体排版",
+    34,
+    78
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    16,
+    40
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    11
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    19
+   ],
+   [
+    "Components",
+    "组件与状态",
+    51,
+    124
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    18
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    26,
+    35
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    8,
+    19
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    7,
+    6
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "bugatti",
+  "sha256": {
+   "DESIGN.md": "324ca5c176eead9d36fe793bcf28b43ae11a0b70acc278c9e65432f1964deaa3",
+   "DESIGN.zh.md": "5ae44da299dc655352ace60191e1ca3580006a40a6f57448e87d3f291e63e81a",
+   "index.html": "a0259c162b12dfae3d5544957de2b7cade5590d8ba1b850190991e315311adba",
+   "cover.webp": "19a916e24c0956e358d0a9029f035a8b377f58ca93516b4143fb2dea043e8091",
+   "metadata.yaml": "22e1ec0caf8ed3fabe4539cf8ca261fafb6a3dcd954f06e84d5ee6335ff4c6bb"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    20
+   ],
+   [
+    "Colors",
+    "配色",
+    22,
+    33
+   ],
+   [
+    "Typography",
+    "字体排版",
+    45,
+    82
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    33
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    4
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    12,
+    17
+   ],
+   [
+    "Components",
+    "组件与状态",
+    43,
+    105
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    16
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    25,
+    34
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    19
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    7,
+    9
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "cal",
+  "sha256": {
+   "DESIGN.md": "ac36710e4847cf378c868ac6b126cf5bf8f8f706011bfdbcfdb08867b8586096",
+   "DESIGN.zh.md": "257b514bb656939b04dbd60163ffac7f39c00fd9d5439b2ca7ebb794ceb9457b",
+   "index.html": "b53c6e2b1496e07f1c1650e2d715a7923fb0d92312ff804e56880381dcbf8d02",
+   "cover.webp": "70bcd0c794e5ea8156174a8b6838ce8c6d04eb860319b4ed73411efd0bf3f331",
+   "metadata.yaml": "14b5c33d14ad0a8b52a5875ec300f7861c1852f56d5ad9589e6f073f7ec411ee"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    18,
+    38
+   ],
+   [
+    "Colors",
+    "配色",
+    27,
+    50
+   ],
+   [
+    "Typography",
+    "字体排版",
+    32,
+    81
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    16,
+    43
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    8
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    23
+   ],
+   [
+    "Components",
+    "组件与状态",
+    59,
+    146
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    13
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    37
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    16
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    7,
+    5
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "claude",
+  "sha256": {
+   "DESIGN.md": "64bb619392894ea804b261db7732cb56d0225c9ac63a297807290a4adbb3b194",
+   "DESIGN.zh.md": "26e04c109c724bd2bad62d7d44fd0ee10af95a5d56a44812f65d6c41b3383903",
+   "index.html": "77f82ee7c10afba3c8821dbf1843342ca32d15515d033d35ad911036c9b850a3",
+   "cover.webp": "088965d10f6a745d9a22b85802c1f63cba735e55b4f86e5fd88bdc642014c707",
+   "metadata.yaml": "fc323b5832160487fbe1c869b3b46e8d0ae55149af7310d1e1c5f38eb0705023"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    20,
+    34
+   ],
+   [
+    "Colors",
+    "配色",
+    32,
+    52
+   ],
+   [
+    "Typography",
+    "字体排版",
+    34,
+    82
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    16,
+    41
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    8
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    20,
+    16
+   ],
+   [
+    "Components",
+    "组件与状态",
+    65,
+    164
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    10
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    26,
+    37
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    16
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    1
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "clay",
+  "sha256": {
+   "DESIGN.md": "bd98d2b1884cf88290c160e3263e24f4180adfdfa812570280dc2384ed2466ce",
+   "DESIGN.zh.md": "63d83fabbc6abf7c184ad1b3751ba7c11542913f5b2b1fad4ecafded0c557f9f",
+   "index.html": "60e0936467be7c791108faa4c4d2c2109d95f0ea2a095047341f84de9dc5ef4c",
+   "cover.webp": "b55ba0f178cbf0cefaabd9cc15ac2d2643f0048d15cc81c356252507e2ee6051",
+   "metadata.yaml": "f41b015232553db230d9fa7fa84cc65d023be4fb11df7b9b6b3d291a97ad0ed9"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    16,
+    35
+   ],
+   [
+    "Colors",
+    "配色",
+    31,
+    49
+   ],
+   [
+    "Typography",
+    "字体排版",
+    28,
+    72
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    34
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    5
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    11,
+    15
+   ],
+   [
+    "Components",
+    "组件与状态",
+    53,
+    106
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    12
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    19,
+    26
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    14
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    4
+   ]
+  ]
+ },
+ {
+  "batch": 1,
+  "slug": "clickhouse",
+  "sha256": {
+   "DESIGN.md": "4aafbc64048dbdae82db2ff15937c456bd63ff5223795efa13581a6414061a6a",
+   "DESIGN.zh.md": "114ee606cd210a38f8f894d270af5b656cd575397687358536ee3ef1bdc1021d",
+   "index.html": "1f6e25769c7652b018ea3a203bc85290d0b718f909d363e76fedacb441feb28e",
+   "cover.webp": "95b5a9e65252a6d436fc13b84de36f5cad5ecbdb853e52e155953a9bce222b04",
+   "metadata.yaml": "36a4ed57ffa136ae98615630524988c26fdc9c93d4e96cac23adbe889b6d8f60"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    15,
+    34
+   ],
+   [
+    "Colors",
+    "配色",
+    26,
+    40
+   ],
+   [
+    "Typography",
+    "字体排版",
+    32,
+    88
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    35
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    5
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    10,
+    13
+   ],
+   [
+    "Components",
+    "组件与状态",
+    61,
+    116
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    11
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    24,
+    31
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    16
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    6
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "cohere",
+  "sha256": {
+   "DESIGN.md": "cca2fc9a59a893424562569dfed4f22ddeac29911314e078379f6631f77da357",
+   "DESIGN.zh.md": "250b1e83670bc472a7876df25934e3eb0009b9ffc666a2cb4395e70807262463",
+   "index.html": "024e3184cca94b8a8a4699a8d9aa02dcec7334b34edf9d1b7252e05c7b49c7fe",
+   "cover.webp": "64692719b1243f87af4e38598b8643708fe46d054713dc00bd7b6e270637bf0a",
+   "metadata.yaml": "e7b304de730e19194bbcbb5963a841626f50c5dd302e98cb225635a6a7f155bb"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    12,
+    3
+   ],
+   [
+    "Colors",
+    "配色",
+    35,
+    22
+   ],
+   [
+    "Typography",
+    "字体排版",
+    31,
+    64
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    18,
+    21
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    8,
+    3
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    15,
+    17
+   ],
+   [
+    "Components",
+    "组件与状态",
+    55,
+    29
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    2
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    22,
+    17
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    5,
+    12
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    3,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "coinbase",
+  "sha256": {
+   "DESIGN.md": "cafa76255876efe759e0bf1d4c339a11e056666f533f13b3fd0f1a84870ed25e",
+   "DESIGN.zh.md": "82db9d7b79ed28809269a8c643d1bc6f8e1cc5a0bc7f8d33f9151b421f8acf83",
+   "index.html": "cb2cb60ca3162cdc891b271d4e6e3b231e231d22fb04076789afe9c5c7fba146",
+   "cover.webp": "773ef1adaa5efe3a502f4c1f960ef7ddecefa44d2ed7dd67c12a563b6964d745",
+   "metadata.yaml": "0fc9ff3a93905b34b20d65d046d7facdaca5331f4923ea80948468e203afd27a"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    22
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    45
+   ],
+   [
+    "Typography",
+    "字体排版",
+    36,
+    90
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    30
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    10,
+    5
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    17
+   ],
+   [
+    "Components",
+    "组件与状态",
+    71,
+    124
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    9
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    21,
+    32
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    17
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "composio",
+  "sha256": {
+   "DESIGN.md": "47e99b1f98c243fce4bff230287b15df9aa87f070587a7d3529ec60a697317ef",
+   "DESIGN.zh.md": "11bf38ce0fe3b3e661464a94734e19561ea26a41c07f68189d7578982147d590",
+   "index.html": "5e8e099130d7595ee6375704563d298e1b0b8fa5c6b82876338cd44e98cf8bc4",
+   "cover.webp": "4a56fd823291a65706a9830e8f2858b6d83213b7815da43de1a9a630e26e0a8f",
+   "metadata.yaml": "e0d62ab9df1c01c3b45417b0396c07010c4ada075a5e2f77278736161e6bbd99"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    17
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    43
+   ],
+   [
+    "Typography",
+    "字体排版",
+    29,
+    74
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    31
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    11
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    19
+   ],
+   [
+    "Components",
+    "组件与状态",
+    57,
+    109
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    8
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    18,
+    26
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    16
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "cursor",
+  "sha256": {
+   "DESIGN.md": "1a91c81636c7f5d22fe1cbf74f41c1741009688948fe30d00352b4b1d491f686",
+   "DESIGN.zh.md": "7e2b8c94c9fe22b5afae26ad66ae4bfad67fe32051eb7cfb0f42f000ac7db666",
+   "index.html": "25e7f0a8920916ed4b678b3c2626303541dc3b94d7af3c8e3bc51dbb27eb7551",
+   "cover.webp": "cd1db1de45419512014e3c40825d76d3ffc6eea389cf03388846b6dd3fd48c32",
+   "metadata.yaml": "8941f76606d6c9097ee6a2b055a15f1ea003f609700a1c3ee57e2e31f1bed5fd"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    19
+   ],
+   [
+    "Colors",
+    "配色",
+    33,
+    45
+   ],
+   [
+    "Typography",
+    "字体排版",
+    29,
+    76
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    27
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    9
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    12,
+    16
+   ],
+   [
+    "Components",
+    "组件与状态",
+    67,
+    131
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    13,
+    5
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    17,
+    20
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    8,
+    18
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "discord",
+  "sha256": {
+   "DESIGN.md": "b4be872ea66e4c285aa3c1d9ba954335622913edda916fe035bbd9dfbc545ec9",
+   "DESIGN.zh.md": "5625698962ef42605ab6a84997496861a40c7ef1e5ecaa2e33c1fb6442801173",
+   "index.html": "88599d4ae3ae8e7c26e1b4fbbe70aa3eb4965b23556a49110af0eca8b4576c04",
+   "cover.webp": "714c7811b23483a2334a670a3ef3f33d9e63717e513e6cfd805e059c2cab06ff",
+   "metadata.yaml": "f610c65df740fd9ab007684d83852602e07ff240abb1d32bbf09b899805f349d"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    30
+   ],
+   [
+    "Colors",
+    "配色",
+    21,
+    26
+   ],
+   [
+    "Typography",
+    "字体排版",
+    26,
+    63
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    33,
+    41
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    4
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    15,
+    19
+   ],
+   [
+    "Components",
+    "组件与状态",
+    107,
+    170
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    15
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "dji",
+  "sha256": {
+   "DESIGN.md": "09305f2fbccbffd250fdc7760b992142cf5b34fbf333904fe664620188ac9ed7",
+   "DESIGN.zh.md": "dc60e5bbd3c4b37177f42cd9e58bc7fd7f36607add0ae668989997e0bb0a7415",
+   "index.html": "370d5ea59a3f251f0f5e602fdc96c6711d4379e59afed889a92b287f87908b42",
+   "cover.webp": "75ac3bcd2c04ce6be41b755974283186347ff1f348ae44362b0cf86f975c37f7",
+   "metadata.yaml": "6b3ac3598ba262ce9073cc5fe8a95b7c232af85c305ae891afdb86e2208eebff"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    28
+   ],
+   [
+    "Colors",
+    "配色",
+    34,
+    61
+   ],
+   [
+    "Typography",
+    "字体排版",
+    36,
+    117
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    34,
+    47
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    18
+   ],
+   [
+    "Components",
+    "组件与状态",
+    178,
+    316
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    17
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "elevenlabs",
+  "sha256": {
+   "DESIGN.md": "60ba6b6dd588f1ccde8273cfe2b28bb69dde8769eff0e904eee7e9d8a187493b",
+   "DESIGN.zh.md": "8e375b277236368fc52ab363fc61eca70d3ad45e23b5b23d7c3abf12bda5c6c2",
+   "index.html": "95153d3fcc72eb5a18548741b9b7fe7469e213bfeac4937db89e4ee415ddd2e3",
+   "cover.webp": "ff282052d5c975e9cb8b53ad44b8e55815dfb7f52a96f4b26d99830e21533ab0",
+   "metadata.yaml": "5dd6924b56aa0e48d342524a46be28e62f7530ee8cf1cbafa6b01f50009f8ade"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    17
+   ],
+   [
+    "Colors",
+    "配色",
+    40,
+    56
+   ],
+   [
+    "Typography",
+    "字体排版",
+    29,
+    79
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    28
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    9
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    13,
+    18
+   ],
+   [
+    "Components",
+    "组件与状态",
+    55,
+    106
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    14,
+    10
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    17,
+    21
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    14
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "expo",
+  "sha256": {
+   "DESIGN.md": "f3660ec8bc207fee491f0fe6cc21573dadb75947f12aba928090d0758391ab6e",
+   "DESIGN.zh.md": "77c3f70f3b40218527c8590dcc9ad8e691a6800007de8080c9e99e13219ee89a",
+   "index.html": "9222f7db55b4a3862dc111ac317d656957ce050caec9165c7ec2c1218c9fe3f7",
+   "cover.webp": "9ceef0bb9c5cf9e4320e64cde2a5990f1b613f21aa581d63ee64981afc267af1",
+   "metadata.yaml": "095652604c03e647db601442196444bc02b7a7c8517bbf66f0fc06168dc4e734"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    15,
+    14
+   ],
+   [
+    "Colors",
+    "配色",
+    38,
+    57
+   ],
+   [
+    "Typography",
+    "字体排版",
+    29,
+    76
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    28
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    9
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    15,
+    20
+   ],
+   [
+    "Components",
+    "组件与状态",
+    61,
+    118
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    9
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    18,
+    24
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    14
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "ferrari",
+  "sha256": {
+   "DESIGN.md": "05678e98b32ff14b2ba6b50c70a9c3c9ec11d4b1f63de165dfe5a7feed204403",
+   "DESIGN.zh.md": "46e7b6c19d2ea8e72e344da549cdc5067d4d7239740e58bb002f42d87a123a76",
+   "index.html": "3dfdf96d7a7a0cae0d31b97586d65d88327c41e4871f295b4fc21d84e02e89c4",
+   "cover.webp": "77fa6a3d7880d832e8e183bf4a9526fa4782d00a731babb6fb70078e249e393f",
+   "metadata.yaml": "9f38441d232fd9167a4337c1a13d82863026c44dd98bd7942fcf08ed12ae2fad"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    16,
+    36
+   ],
+   [
+    "Colors",
+    "配色",
+    32,
+    51
+   ],
+   [
+    "Typography",
+    "字体排版",
+    29,
+    74
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    29
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    15,
+    13
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    13,
+    15
+   ],
+   [
+    "Components",
+    "组件与状态",
+    63,
+    110
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    12
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    18,
+    29
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    8,
+    17
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    1
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "figma",
+  "sha256": {
+   "DESIGN.md": "fd94d345dd976e5c8cf5bb4ce2017cb21c5348f9e69e327403235df0788591fe",
+   "DESIGN.zh.md": "4c912e027fcbec40f35e788729d40c7d832479e12e11653da4dcc48daee9d00d",
+   "index.html": "b00ca36442b7bee63c2cf340c037020d49838b6ff72d8633492537d1370fd0e9",
+   "cover.webp": "33b57749126c93707d33c92efdbbb0e86f6f484bdbc93ecb3f43f81ceb618d3f",
+   "metadata.yaml": "cab5b926a4b5091ea4ad573007d021f80bffea0f44f25793a3df3bdcae4a53aa"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    34
+   ],
+   [
+    "Colors",
+    "配色",
+    29,
+    27
+   ],
+   [
+    "Typography",
+    "字体排版",
+    34,
+    81
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    19,
+    41
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    12
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    19
+   ],
+   [
+    "Components",
+    "组件与状态",
+    85,
+    130
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    22
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    31,
+    40
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    24
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    4
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "framer",
+  "sha256": {
+   "DESIGN.md": "fa54398f20e9f79fd75c227ef9f1a8759223b63ed113eeb3c3fb2f80ccaae0e8",
+   "DESIGN.zh.md": "2c7a27bb5c2992ce05deadcee0c858d80e7b91ebc6441949d5b25319ea1a2d35",
+   "index.html": "29d3f1dd43986e28c7ee585998094affd81c6fbba3f084d491dc75703b0408d0",
+   "cover.webp": "9e16773af5d51a5a05b548ee4f94db46f117466651ecde5874895e98d96e1576",
+   "metadata.yaml": "9f666866a10f2a285d3b82b3208ed050811585c5d5178ae72837458dcf3b712e"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    28
+   ],
+   [
+    "Colors",
+    "配色",
+    28,
+    19
+   ],
+   [
+    "Typography",
+    "字体排版",
+    33,
+    91
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    17,
+    44
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    20
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    20,
+    38
+   ],
+   [
+    "Components",
+    "组件与状态",
+    75,
+    120
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    20
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    26,
+    29
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    23
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 2,
+  "slug": "hashicorp",
+  "sha256": {
+   "DESIGN.md": "0d9c700ddb27beb9682ff149cde490ea78e9b012bd63b13e95371e61e8e2681e",
+   "DESIGN.zh.md": "4fdd986fc48c972018e1bd52646dd27cbd66f3804b170a8cc9bf3c5b87fe15fc",
+   "index.html": "e68cfb8800305643bf97ac22ccf5ed4a053233c9948875120342529b84a7d765",
+   "cover.webp": "5140bfde22c27a5c9989b84f62118b3a50d3650c10811e2bfb6feb82db81cc92",
+   "metadata.yaml": "a9778ab4fbde0e043bf8ba4f0a3399ed9d9e6df5957168fee570e16c85f620af"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    38
+   ],
+   [
+    "Colors",
+    "配色",
+    41,
+    41
+   ],
+   [
+    "Typography",
+    "字体排版",
+    33,
+    77
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    18,
+    50
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    13
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    22
+   ],
+   [
+    "Components",
+    "组件与状态",
+    82,
+    129
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    21
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    29
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    15
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    3
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "hp",
+  "sha256": {
+   "DESIGN.md": "9c47a0d3900942f452f31678df6ac76eb167d45690ca8483857a0391ac555315",
+   "DESIGN.zh.md": "1a7df967fcc3fbba7cbd52ea9fa918146d85a9d4cd4b23549bdfec4b811fe40e",
+   "index.html": "36bccf0b26daf661e8d51ac2fbb81ad17d124c27e89f6e82bffb0df972d7f626",
+   "cover.webp": "0db81bb0d8c3aaad7023eb12d54e637aa55024cdd448f0fe62c7bc16baf59ea5",
+   "metadata.yaml": "de6f6cfeda7ba7cdc04bd1b9fd2e9d372b14cda8be03d40fca8c74ec9e6957d4"
+  },
+  "pairs": 10,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    33
+   ],
+   [
+    "Colors",
+    "配色",
+    28,
+    48
+   ],
+   [
+    "Typography",
+    "字体排版",
+    41,
+    114
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    21,
+    59
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    13
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    17,
+    26
+   ],
+   [
+    "Components",
+    "组件与状态",
+    130,
+    204
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    18,
+    25
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    26,
+    47
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    25
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "ibm",
+  "sha256": {
+   "DESIGN.md": "435881f55ac62cd0adbf9b1f27e78da42d7e6d5b8a4e742626c19a50ff558e3b",
+   "DESIGN.zh.md": "79a5175d42f012607c80f8a63237339bfea9bc1edf69660ceaac25167f539cfc",
+   "index.html": "10377358768160ffa3aa857572cf119312c6c294eac1471e0d76619d533ab868",
+   "cover.webp": "46cb3a6714fc6be9ebb7414956e3bf75ee2647170447238c2e9e9533bc6e400f",
+   "metadata.yaml": "9f393bfe3462269e83896b3f4d29a47f7026bdef80a291295b21b06a73fdce52"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    17,
+    30
+   ],
+   [
+    "Colors",
+    "配色",
+    29,
+    36
+   ],
+   [
+    "Typography",
+    "字体排版",
+    35,
+    74
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    18,
+    37
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    12
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    16
+   ],
+   [
+    "Components",
+    "组件与状态",
+    69,
+    137
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    17
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    28,
+    32
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    18
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    1
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "intercom",
+  "sha256": {
+   "DESIGN.md": "f466784f0100063342cf3fee4b137351923c02fecb1efe97ef3884eac594fd9b",
+   "DESIGN.zh.md": "605c2597300c2da3d7438a06bdb322ff07e9288352518c74aac899ab871bd21f",
+   "index.html": "88c0262f78f17aa4944b3ee93c50c066861bd06c1d847568c49e3dcbf33a8e6e",
+   "cover.webp": "4085e1a002d790f94971f15af6faf304dcdc1fe35901fdbcf53dbcc027e687aa",
+   "metadata.yaml": "ac0bcbf66d9c006cb8ce323832e34be737427ba231058ce52ac43c4c92bf2a63"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    16,
+    32
+   ],
+   [
+    "Colors",
+    "配色",
+    35,
+    36
+   ],
+   [
+    "Typography",
+    "字体排版",
+    36,
+    80
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    17,
+    32
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    24
+   ],
+   [
+    "Components",
+    "组件与状态",
+    66,
+    114
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    20,
+    9
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    27
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    13
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "jobright",
+  "sha256": {
+   "DESIGN.md": "e5b5881d6ee72250ed13790b1043295884a848022ac411b78a79abe87ca40051",
+   "DESIGN.zh.md": "024ff7521467e683d295574a6d46978d0c64d35cce99a1e3d90c09f0590f5d7a",
+   "index.html": "437907f780a86356a05370ec56447e8ac7634b83843a84e1d5ba1e9bb086280c",
+   "cover.webp": "31fc29294ee2effc3be5ff921989c1206e407abb309a4c11c4e2d91d3add45d3",
+   "metadata.yaml": "4d079574cb2c84dc37dcc9873e391114d882f682a69006bda3c833369850198b"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    21
+   ],
+   [
+    "Colors",
+    "配色",
+    16,
+    19
+   ],
+   [
+    "Typography",
+    "字体排版",
+    24,
+    56
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    29,
+    44
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    10,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    15,
+    25
+   ],
+   [
+    "Components",
+    "组件与状态",
+    100,
+    172
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    10
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "mercury",
+  "sha256": {
+   "DESIGN.md": "6c75643d30f70102765b9e533dd155e104e543cf4663ed970199b4239757c6f4",
+   "DESIGN.zh.md": "6c1da10aa9297519201d3fd6d54920d64dca69f59b3b655e66e22a6faace6579",
+   "index.html": "fa6c26a536e4afcc553da779eae2439dbdeabda92da5ffad9f788b63c68a003d",
+   "cover.webp": "3d5efd7fed7e183597bb2ea9e139a8710b3f46bfb4ed539a1048b07332d178b2",
+   "metadata.yaml": "efcf64c42f2bcc7328e4c9cc6e29f2ae2446e102bde7c5ad4cecd5ff0bf21341"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    25
+   ],
+   [
+    "Colors",
+    "配色",
+    21,
+    32
+   ],
+   [
+    "Typography",
+    "字体排版",
+    27,
+    67
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    34,
+    45
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    10,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    15,
+    18
+   ],
+   [
+    "Components",
+    "组件与状态",
+    89,
+    160
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    14
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "meta",
+  "sha256": {
+   "DESIGN.md": "5a7f88cc3a97517f550e39b1b9685fff6d847695ddef3a14ab1e2c96a42d51f1",
+   "DESIGN.zh.md": "e243ee4f832404b75f44c0e51f74187c8536a3c44812f6394d64c16bf52ea8ed",
+   "index.html": "11bd403b55a93e76e8c17daa37fe74a57ccac4f335fe2b3a7cc490e330ccd760",
+   "cover.webp": "0caa12428c701484d2ea648a64fc5fad17505220991fb57eeb6a78a2d8ef2b18",
+   "metadata.yaml": "041f59bbd48c8f65b396bce9cbf685a3e9bff0762b58ba8b0fb06098b0df40af"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    11,
+    17
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    27
+   ],
+   [
+    "Typography",
+    "字体排版",
+    30,
+    92
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    55
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    20,
+    31
+   ],
+   [
+    "Components",
+    "组件与状态",
+    132,
+    236
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    15
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    58
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    20
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    4
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "minimax",
+  "sha256": {
+   "DESIGN.md": "510f797e730a8dc439820bcc2a6080f32e887c8d7ce4d6cc1bb09951aad9457e",
+   "DESIGN.zh.md": "4d67160695987de4bacb83f23158fc0b22964f8191d06f22503d704c3fced983",
+   "index.html": "955293c9593f950f3ee54b429c273e5ea70593a57d15b47128283c3fffaa5f2f",
+   "cover.webp": "a63007cf8895a0d6718f484e59d928b3078e1d24bf4445aa0e422a2a63c582a2",
+   "metadata.yaml": "4b44801fd5056c4f43a038107b46056278091adb7e975e21c5cebcc701dffa60"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    12,
+    20
+   ],
+   [
+    "Colors",
+    "配色",
+    32,
+    28
+   ],
+   [
+    "Typography",
+    "字体排版",
+    30,
+    89
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    65
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    11
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    21
+   ],
+   [
+    "Components",
+    "组件与状态",
+    159,
+    250
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    16
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    28,
+    53
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    19
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "mintlify",
+  "sha256": {
+   "DESIGN.md": "87bc025751a4d0d83fb89ee70a140d35d891a4fb7474d5908b97a23d7c8c3e29",
+   "DESIGN.zh.md": "8e87fe1f9fb7db4008f93e6a493e4b2359bf3b45cdf6fe06b80685683c67ee2c",
+   "index.html": "b829e2324f673f37381b58c13ab5088550d8f4dc5bc30e9f6f15c5ce385bf861",
+   "cover.webp": "72209033f64ed0e38f61a0c0832b60afec6af2f2690b4de29b67bc0a46b5ccd9",
+   "metadata.yaml": "ba33a83b1aa8cd6b8ca657890527864958eec28f729fa37796159a63f6e300cf"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    12,
+    13
+   ],
+   [
+    "Colors",
+    "配色",
+    37,
+    30
+   ],
+   [
+    "Typography",
+    "字体排版",
+    38,
+    115
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    57
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    19,
+    29
+   ],
+   [
+    "Components",
+    "组件与状态",
+    176,
+    296
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    13
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    29,
+    50
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    8,
+    25
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    5
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "miro",
+  "sha256": {
+   "DESIGN.md": "7020259dd4344dbd2bf30c70e56996451325d4970bac6a02f5095105a46084ea",
+   "DESIGN.zh.md": "ae78f2220bc8eefbad871072e539cb8cc931933d94c74d7fd28caf06e2feb8e5",
+   "index.html": "c69f4fc4b59cd637ddd0c2c37c2e219f6f8efed162d4b7dc033b3fe69a8dec51",
+   "cover.webp": "4e50832309f3441486f9f3b479e4f91f4a541b06bdebd6ba71a4626fea196a44",
+   "metadata.yaml": "8f7b43b3baa797d8d50b836453f2d1456cab26308ccefa6178f781120e139187"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    12,
+    11
+   ],
+   [
+    "Colors",
+    "配色",
+    44,
+    38
+   ],
+   [
+    "Typography",
+    "字体排版",
+    31,
+    104
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    44
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    19,
+    25
+   ],
+   [
+    "Components",
+    "组件与状态",
+    165,
+    255
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    7
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    28,
+    46
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    8,
+    14
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "mistral.ai",
+  "sha256": {
+   "DESIGN.md": "ce3f0bba49b1f067c0dc9309f85f581de446f66015fc388a4fe38909211ba19c",
+   "DESIGN.zh.md": "cdb1d03c323935a334ff66006349f58bbb8c91d29423d274926a7078f7e40b3e",
+   "index.html": "bf2fe5d457a4ad9e01442d2a5c5221bc4e6ba5746cf527870829fbdd8a3a4b92",
+   "cover.webp": "36187c5ece2a377f3ca8bfcc91e2302212e89eb2fc8e9450319ae050ded45eab",
+   "metadata.yaml": "49e0d467962380899ab29c3b73b1e763901bd71f3c1831c232d3fe2984823638"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    11,
+    18
+   ],
+   [
+    "Colors",
+    "配色",
+    42,
+    46
+   ],
+   [
+    "Typography",
+    "字体排版",
+    37,
+    106
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    47
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    19,
+    24
+   ],
+   [
+    "Components",
+    "组件与状态",
+    146,
+    227
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    9
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    28,
+    42
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    8,
+    21
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "mongodb",
+  "sha256": {
+   "DESIGN.md": "431a51e8dd0be9e49b88181a8cd04942bf86d598d1fe3b241e6be1220084bd53",
+   "DESIGN.zh.md": "889ad615ed06fd576dbe062fcbe75b9ebc21e3f52b33e6a88830d997e9722162",
+   "index.html": "c9fdcc3cb2a98d4c06fb2301b2f2345c2879865a941446e9712e260b03082771",
+   "cover.webp": "fdf28f0abf2955f041f5570923758b429b737374290df7635881b6436002a1b8",
+   "metadata.yaml": "40d290a4af11e25d584fb880fe6a748d3b40441cd0c74db7d356d4fbb4ec67fe"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    11,
+    11
+   ],
+   [
+    "Colors",
+    "配色",
+    41,
+    33
+   ],
+   [
+    "Typography",
+    "字体排版",
+    29,
+    81
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    18
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    17
+   ],
+   [
+    "Components",
+    "组件与状态",
+    153,
+    228
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    4
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    28,
+    43
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    8,
+    13
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 3,
+  "slug": "mydealz",
+  "sha256": {
+   "DESIGN.md": "dad6819f7d7812153c516f19e6abd7a894009173a25c08e81ed2192dd806079d",
+   "DESIGN.zh.md": "0aca642dd8a242efa1d6a2d62b3c2f8569a50b905d57ffd05ad9496d99750601",
+   "index.html": "8c922c88818b7d0d943eda8e0ea803a3e560f54352c7c4487cd8d2df90b635ad",
+   "cover.webp": "018957853b14b8813c9ec3d2c24fa09378d2000677bb1b58b59912034d0d8d66",
+   "metadata.yaml": "37b9b479ffed5526173d3a3c3b178a4a311bfa3caa95c43a96d656326515b3fc"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    26
+   ],
+   [
+    "Colors",
+    "配色",
+    21,
+    19
+   ],
+   [
+    "Typography",
+    "字体排版",
+    25,
+    51
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    27,
+    24
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    11
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    12,
+    12
+   ],
+   [
+    "Components",
+    "组件与状态",
+    109,
+    162
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    19
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "nerdwallet",
+  "sha256": {
+   "DESIGN.md": "b9edc88be752b09a7fa278619c3f4ea3c10b176720886b7c98835953dc0e001b",
+   "DESIGN.zh.md": "51e21a562ddcac56ec150de584e9842428f6da6b524c9ae6647b20f7c432688a",
+   "index.html": "a22502a108e4842e3fe2f07e9254053133ceee86c2544b6d7412c4aa5c5bc02d",
+   "cover.webp": "28cf918890108cfe9f74cd7f1fdf9d6872eb350a54f8065653815337bf2233d2",
+   "metadata.yaml": "4f87fb9117dfd3c4a113ea718c4cb8255c54147ef6d8fe13321552abf5e58d56"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    21
+   ],
+   [
+    "Colors",
+    "配色",
+    35,
+    62
+   ],
+   [
+    "Typography",
+    "字体排版",
+    33,
+    92
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    39,
+    55
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    21
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    21,
+    45
+   ],
+   [
+    "Components",
+    "组件与状态",
+    153,
+    212
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    21,
+    24
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "nike",
+  "sha256": {
+   "DESIGN.md": "280df042b18b03ae3c6bb9e473de0b32ba7678cf5be3e56b1e93226273f08259",
+   "DESIGN.zh.md": "79e51cb95708e92c12bd1d567bc432f6566b246dc7f5a8ced5ba78f40f0ac15c",
+   "index.html": "496b904f71bf8aac95ad887f73a810286723ba63bd8ed24601ffc16b993e9cf2",
+   "cover.webp": "b8399375a9d748b093771b899787a9bbd31e2613582ad807eba62a1c18216da2",
+   "metadata.yaml": "0bb6ebaf67c14ecf7c41f62a486a21ccc2f40559dae6df17da5c3c49bd47dd8e"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    31
+   ],
+   [
+    "Colors",
+    "配色",
+    34,
+    53
+   ],
+   [
+    "Typography",
+    "字体排版",
+    33,
+    90
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    43
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    13,
+    11
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    25
+   ],
+   [
+    "Components",
+    "组件与状态",
+    103,
+    175
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    26
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    28,
+    59
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    25
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    3
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "nintendo-2001",
+  "sha256": {
+   "DESIGN.md": "498fde164afb8ccc8211f3b3546c5b4a48566a1493c7babfe561da3e7e396bd3",
+   "DESIGN.zh.md": "2fb29f50118f0ad08541ea9b248ea2411d92dd4c2c1da3ab8bddf5a438372119",
+   "index.html": "e8dbff8253c5746bcb1586207aa98b83ea7d112c9544b2127c620f4824ed725a",
+   "cover.webp": "f6ece5a08b05efb2aa0295f67619d4dfb3108f0d6813c72e1d09a2dfa073c596",
+   "metadata.yaml": "71865a6bff15fbd7b7beea2d0d8e66007007bb00ac7236ad4d2598ed1899df20"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    24
+   ],
+   [
+    "Colors",
+    "配色",
+    28,
+    39
+   ],
+   [
+    "Typography",
+    "字体排版",
+    24,
+    43
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    33,
+    43
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    15,
+    25
+   ],
+   [
+    "Components",
+    "组件与状态",
+    138,
+    230
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    14
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "notion",
+  "sha256": {
+   "DESIGN.md": "34be1727ab1765f211b53e2ee5f316c92b600d624e53e4d335776d186c3e8435",
+   "DESIGN.zh.md": "bb91ee5c9671a176326b72f259d1594131c864aa0e44bf26051375e2e30e0c24",
+   "index.html": "d82294f9636d664bb9f53109e42ffb5ff69ad305334ea352787820dbe3f5e296",
+   "cover.webp": "6c6fc40ea17b45d3fe0a77a8e4fdd3b5711311c661b923d1e5414d2c24f3c8b7",
+   "metadata.yaml": "539e5005cb90f9151905ab181998b45aaee0ea72a853337d167366c7949959a6"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    16,
+    17
+   ],
+   [
+    "Colors",
+    "配色",
+    59,
+    50
+   ],
+   [
+    "Typography",
+    "字体排版",
+    27,
+    80
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    12,
+    13
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    11
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    18
+   ],
+   [
+    "Components",
+    "组件与状态",
+    150,
+    231
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    9
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    38
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    15
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "nvidia",
+  "sha256": {
+   "DESIGN.md": "019a8832676046d51c5700e576f3eaaff8f1c540f47c9acf19e2e28143bd843d",
+   "DESIGN.zh.md": "a924a6b611435007c4255191e556f236b9c403237c096d2755321d1b40f9cd30",
+   "index.html": "2785f8a515f703478332d8ff8342832a6f8a8e34c3820b88a46d076debc2c197",
+   "cover.webp": "564945709147e480df1503de669f20d8bba6b0c76f1171229706d8807f92cca2",
+   "metadata.yaml": "f35a9a35bb1731af42e793dc1ccd947003205f35d7caacbd553248f24692f722"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    30
+   ],
+   [
+    "Colors",
+    "配色",
+    37,
+    60
+   ],
+   [
+    "Typography",
+    "字体排版",
+    34,
+    106
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    16,
+    55
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    18
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    28
+   ],
+   [
+    "Components",
+    "组件与状态",
+    114,
+    172
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    26
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    28,
+    67
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    23
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    1
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "ollama",
+  "sha256": {
+   "DESIGN.md": "a6f825214e49adbba75fa5be4d130a3c3662142958e7e3990037ece629ce5040",
+   "DESIGN.zh.md": "bc8e38aaa53948773c9ff032d2fba44784c02c83091bbec7ff3da7d678b43836",
+   "index.html": "bf858cdafb36adb88cc5438d76fed5c811cdd2882dd78de31568dee375b77e3a",
+   "cover.webp": "7e785370b314c128c4e4289b28d538584b81c25484bf447ad2af95c610d9d3aa",
+   "metadata.yaml": "c1c35e0da9baf9f9cb5f0552587a63507a0ebe4acab3aaaae9cf4c0867d366b8"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    26
+   ],
+   [
+    "Colors",
+    "配色",
+    32,
+    39
+   ],
+   [
+    "Typography",
+    "字体排版",
+    30,
+    91
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    36
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    17,
+    19
+   ],
+   [
+    "Components",
+    "组件与状态",
+    88,
+    151
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    26
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    24,
+    62
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    21
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    1
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "opencode.ai",
+  "sha256": {
+   "DESIGN.md": "faaec3b3467aa495987d426ca5492cc06d56b27a4a5c79304732e9e018f57eec",
+   "DESIGN.zh.md": "38c310b8af76f95066553eab35b964f35f35f03a5c40b5afd23e1f153bf59543",
+   "index.html": "54054c943070edd0a71825aceac42ed27637b8049418d5c3ba85967033f88b23",
+   "cover.webp": "cf22a21a7735e5323ff0186247730aea7b9579852a8f9a0414d8486493184310",
+   "metadata.yaml": "901df37b7e4836267312f15a977a71ca5b0b862c3656080907870ca8052551dc"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    42
+   ],
+   [
+    "Colors",
+    "配色",
+    37,
+    58
+   ],
+   [
+    "Typography",
+    "字体排版",
+    28,
+    56
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    39
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    20
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    11
+   ],
+   [
+    "Components",
+    "组件与状态",
+    92,
+    165
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    24
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    24,
+    44
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    21
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    5,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "oracle",
+  "sha256": {
+   "DESIGN.md": "c608db1cbc44c5d6a6409be82340c28fed83863fd3f0a1d4f57327a964ac8938",
+   "DESIGN.zh.md": "45e3068751de4f8afccd0d755fcfb132cd685c467381fe2956f2f620558326f5",
+   "index.html": "1d762cb0e0c293837e0d9e1a731851c0dd5e3ee754e16582a9816389621734da",
+   "cover.webp": "eb9fddbec805eae035df76a1f780512ccbbcac146e5e4f124620cce0ae5f0d76",
+   "metadata.yaml": "25acad0f69ab50448d4d0462b03bc747673924481bdc2af06684b08e85a6fe32"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    15,
+    25
+   ],
+   [
+    "Colors",
+    "配色",
+    34,
+    56
+   ],
+   [
+    "Typography",
+    "字体排版",
+    40,
+    126
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    39,
+    78
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    26
+   ],
+   [
+    "Components",
+    "组件与状态",
+    167,
+    250
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    20
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "oura",
+  "sha256": {
+   "DESIGN.md": "55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12",
+   "DESIGN.zh.md": "fbb4dfd8029406f9a2cb55e430963791df1b4473fa3ff8511944b1c167d9d7f2",
+   "index.html": "b06c41b60ee2093350d7b35d9484cc310dac6d5709b16ac305eefc34ae7c77dd",
+   "cover.webp": "d653469e9c81ee8446ced99fb3523e150e8275ae478a3e181592f4a117920d98",
+   "metadata.yaml": "b2887f2ae56939454da74b59591742d799108142e30c7cdedafe0776e6024997"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    25
+   ],
+   [
+    "Colors",
+    "配色",
+    28,
+    57
+   ],
+   [
+    "Typography",
+    "字体排版",
+    32,
+    74
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    36,
+    46
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    20
+   ],
+   [
+    "Components",
+    "组件与状态",
+    107,
+    163
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    11
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "pinterest",
+  "sha256": {
+   "DESIGN.md": "fe00554e380e6d004ed94e742c2ad79d7c9bf6c3920295eff6ce6c4cb8e6e132",
+   "DESIGN.zh.md": "e8d786b70289f4f25449fb9565f605dc8d88f46f200d7910d174150c642acf1b",
+   "index.html": "c97f1b320b1dea1c3fce142e20409e26c83e217a9d03810d9ad16d4b3d8e4415",
+   "cover.webp": "7fc47455c7340899df30b63651e683b12d8c3504d65a6fa13b2e7373d04c4c16",
+   "metadata.yaml": "6d25ba44b0d530cc00abb99c8990b53709fc33015c2fa70aeb7fdc560a886e84"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    29
+   ],
+   [
+    "Colors",
+    "配色",
+    38,
+    65
+   ],
+   [
+    "Typography",
+    "字体排版",
+    27,
+    98
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    51
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    12
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    17,
+    33
+   ],
+   [
+    "Components",
+    "组件与状态",
+    99,
+    154
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    28
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    30,
+    73
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    22
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "playstation",
+  "sha256": {
+   "DESIGN.md": "f6217bf5ec7ee2fc0c1194bc167ef46e0b4af3587653cc6fd50da4d360e562aa",
+   "DESIGN.zh.md": "fcf964529d00e509a582336a8936ada5f82500be9b6ab547fbb9ee32abb56d00",
+   "index.html": "b90a6cb0a8ee28dad2d5c5199d937c3b5ccb07a137d4c1f8fd651ce68285a168",
+   "cover.webp": "979de6b3ebfc17d004d06e68a6781bdbf984785f7e4693d1331513a28fa163fd",
+   "metadata.yaml": "7987dbca9adc90d88bac2efc91d6b40961dc434fbc86c697e5d1657138aaacb8"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    40
+   ],
+   [
+    "Colors",
+    "配色",
+    40,
+    72
+   ],
+   [
+    "Typography",
+    "字体排版",
+    33,
+    94
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    52
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    15,
+    16
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    27
+   ],
+   [
+    "Components",
+    "组件与状态",
+    119,
+    168
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    22
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    30,
+    62
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    24
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    3
+   ]
+  ]
+ },
+ {
+  "batch": 4,
+  "slug": "posthog",
+  "sha256": {
+   "DESIGN.md": "d4896f4429e0e57e193a429c999a423f3045b1cbb66fa14a57fd7afd62fb9ac6",
+   "DESIGN.zh.md": "dc65918ae343416df9da730b98166cfad59332f1c8dc744dfaf91398651270dd",
+   "index.html": "b70001a25b84403c4dffd4bfec59655341df5df5ef103099b15873e780ff5770",
+   "cover.webp": "9b9b0ff497ceebb8cc3e4fe779320584dcc1b97417dafc0cb63b0e3589deff30",
+   "metadata.yaml": "00e9e9c22570aa10aec1999901b8f6a16e093a776dc8bd82d6554bd75e95cfb5"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    42
+   ],
+   [
+    "Colors",
+    "配色",
+    33,
+    64
+   ],
+   [
+    "Typography",
+    "字体排版",
+    37,
+    127
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    14,
+    61
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    15,
+    14
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    19,
+    22
+   ],
+   [
+    "Components",
+    "组件与状态",
+    112,
+    170
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    18,
+    26
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    64
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    27
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "raycast",
+  "sha256": {
+   "DESIGN.md": "1b409535ba29a8726dabd5e0747dd7c316eb51d4d8e81122c8e588e20730b5b9",
+   "DESIGN.zh.md": "0f37c2b7e0d52ff32ea7416bafb9e36d6c6dc9c33eb7fb8549bec3eda301c167",
+   "index.html": "3ef8e1b6c4a12b8e3980319506c3812d10063fc945135da6cc9084c1e0668beb",
+   "cover.webp": "e413baf73843868ab5e5c0b72100f4c7483d2bc3d9250550221e7e0fb8613510",
+   "metadata.yaml": "ed76a3eeff64984163e12cd93006279ed4bb27318c8b83247c229f729c6d7f2f"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    45
+   ],
+   [
+    "Colors",
+    "配色",
+    36,
+    70
+   ],
+   [
+    "Typography",
+    "字体排版",
+    30,
+    99
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    45
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    15,
+    21
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    20,
+    33
+   ],
+   [
+    "Components",
+    "组件与状态",
+    117,
+    184
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    18,
+    26
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    30,
+    62
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    25
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    6,
+    0
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "renault",
+  "sha256": {
+   "DESIGN.md": "d1dfb43d9ee268a113c3047f25c9a844fabdea17aa6dad2d9c9d7125b68445cb",
+   "DESIGN.zh.md": "9c8a80a8705f3d211b324d39a6bf973cb9517a33383f0d9e9c77be8f4d1c2fd0",
+   "index.html": "7daf316fcf1d29515f20eeef4890ac044f8574861cae22eab3d92c5d0d8ff4eb",
+   "cover.webp": "577dc71e796c3f2f65575ce607dc8e0055e7ee5f716897ebca65515b542bf464",
+   "metadata.yaml": "f4c8155889850c52ea6d5154e34c8cd336b5515989f61e114029868a5bf7a0da"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    28,
+    20
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    53
+   ],
+   [
+    "Typography",
+    "字体排版",
+    46,
+    88
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    17,
+    41
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    14
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    15,
+    22
+   ],
+   [
+    "Components",
+    "组件与状态",
+    86,
+    113
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    18,
+    27
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    52
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    6,
+    23
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "replicate",
+  "sha256": {
+   "DESIGN.md": "1c543fcf279a197cc42cb8baaa48fed33129a7a0b1470f59f8ee2de59540acc1",
+   "DESIGN.zh.md": "656188e3513edc8b5468abe2dc5f69348768b9556e83ff89d22777e1789ee3ce",
+   "index.html": "959a90565af0b83ba041850f4b73c1d50cf75dc5fe994cfb370e7ae8782089ff",
+   "cover.webp": "a4fe3bb552de8658c8d15c65a9dd20fb9889ae3f10e2f008eb17a697076b60c1",
+   "metadata.yaml": "4ede9fdd00404d04cd9c89bfd38ce7cf151a9f0424821e511b80a932327b8ff8"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    32,
+    31
+   ],
+   [
+    "Colors",
+    "配色",
+    31,
+    57
+   ],
+   [
+    "Typography",
+    "字体排版",
+    41,
+    102
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    16,
+    51
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    18
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    23
+   ],
+   [
+    "Components",
+    "组件与状态",
+    88,
+    142
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    28
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    53
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    6,
+    22
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    2
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "resend",
+  "sha256": {
+   "DESIGN.md": "7e3db0fba54006e97ef2cb828eac6df22df0a804a45992c102584ef366b83d1a",
+   "DESIGN.zh.md": "628b947fa0f486e26b16a9af4979e50e68e73dec62d35e7ba4d0a53300733d9d",
+   "index.html": "074c3aab19e2acd0639e87f3331485d9d07eb6fab0510d6ed188990fe2994cd3",
+   "cover.webp": "7c87ff4daff91d2a54e0f5ac7ebb3c36f0e14701983e515e2821b347350064e8",
+   "metadata.yaml": "9e8fd8e841c46bd76034648ddacc05276bacef788764805db4c8c393201d5774"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    30,
+    30
+   ],
+   [
+    "Colors",
+    "配色",
+    31,
+    61
+   ],
+   [
+    "Typography",
+    "字体排版",
+    39,
+    84
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    17,
+    48
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    23
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    19
+   ],
+   [
+    "Components",
+    "组件与状态",
+    84,
+    141
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    20
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    27,
+    43
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    6,
+    22
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    1
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "revolut",
+  "sha256": {
+   "DESIGN.md": "83612891b690e4f50ebfd291ad608d085c97c5d18bc379abc84c12676b4b50d0",
+   "DESIGN.zh.md": "03da7c9ddc55f3ded302e0daab7118b43c9efa681b55fe143f0b73cc797a1efe",
+   "index.html": "cbf28fcf53b285cac3893074b12045efee39db6096fad34ab2e86d61c42a7dcb",
+   "cover.webp": "b2240b41a3b555a3431896a28c7e2e4b702d72128ad86e7ad4c866da38301274",
+   "metadata.yaml": "34ab1c2b973723506d28391ca06a2bccf78bdcabc0d44ab562a8a44b4a23bc03"
+  },
+  "pairs": 11,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    30,
+    28
+   ],
+   [
+    "Colors",
+    "配色",
+    41,
+    74
+   ],
+   [
+    "Typography",
+    "字体排版",
+    39,
+    101
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    16,
+    49
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    14,
+    17
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    24
+   ],
+   [
+    "Components",
+    "组件与状态",
+    92,
+    136
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    28
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    26,
+    49
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    6,
+    23
+   ],
+   [
+    "Known Gaps",
+    "已知缺口",
+    4,
+    3
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "sap",
+  "sha256": {
+   "DESIGN.md": "c53bee0a4c18633fa323ab6486c5e1fcb125666538b5377831b34beff1d2c3fd",
+   "DESIGN.zh.md": "533aabb9eaf035dd3d658a1e6ff04fe380c6298e2fecfb42f3e2701cae116968",
+   "index.html": "8cbaef1a68aac50c3de6225fff1de0cee007597df9eb7d382ef1a836f2bdb8c4",
+   "cover.webp": "0c96ef9b36cf626107c0ec056b7fed334292def34224da982a6201e4e82d5d6c",
+   "metadata.yaml": "6eb6d287063d28c7a61dc379e7e2155a88b6bcd5f78a8ec9b3b8f4b7bb6f9814"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    32
+   ],
+   [
+    "Colors",
+    "配色",
+    24,
+    36
+   ],
+   [
+    "Typography",
+    "字体排版",
+    31,
+    96
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    35,
+    67
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    12,
+    13
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    13,
+    11
+   ],
+   [
+    "Components",
+    "组件与状态",
+    113,
+    183
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    20
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "sentry",
+  "sha256": {
+   "DESIGN.md": "236737d73ea8319402b67aacc2eaad0eccce863c5f14a852193fd923ee4392cc",
+   "DESIGN.zh.md": "17737c15523318d43f7aa98ea8dfb0f1de31529d291a548cfc190c460c906a55",
+   "index.html": "2b5324f577fd81da8f153aa2f1480b27e9a53a9147279c2faf152ad659d99edc",
+   "cover.webp": "3e437e9b4f373f279a6a53d622ec5113a170b88ebd99bf3199be62de1b4a4075",
+   "metadata.yaml": "ec78ffc8891234eda694ad28c1df6af4fa01a0f924bf94376cdc9796ce675cc5"
+  },
+  "pairs": 10,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    18
+   ],
+   [
+    "Colors",
+    "配色",
+    29,
+    47
+   ],
+   [
+    "Typography",
+    "字体排版",
+    36,
+    88
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    15,
+    43
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    10,
+    9
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    16
+   ],
+   [
+    "Components",
+    "组件与状态",
+    80,
+    159
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    17
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    28,
+    44
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    22
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "shopify",
+  "sha256": {
+   "DESIGN.md": "6ffd39973d44ec9ce6496b7c057b635f86a35b918be3c25d4b54738623c5c7a4",
+   "DESIGN.zh.md": "e8b5d406a4196e6875a5b9df6541745423e9ecd482ca42b67feabf61da8055e5",
+   "index.html": "f22d6a7056d6175a8b6e6d73fb810bd5ae8d8aeffea2342ab96738f0d6cb9855",
+   "cover.webp": "f88bde385291d4a4d53e1f4f80f4b6f066ad98630dfc8b4171d48311180fda8c",
+   "metadata.yaml": "541ebf9a603a44abb9c297140cabd3e2189e9b0daad096acf8c25c6d053a92d7"
+  },
+  "pairs": 10,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    28
+   ],
+   [
+    "Colors",
+    "配色",
+    26,
+    52
+   ],
+   [
+    "Typography",
+    "字体排版",
+    37,
+    93
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    40
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    10,
+    10
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    13,
+    15
+   ],
+   [
+    "Components",
+    "组件与状态",
+    67,
+    103
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    14,
+    11
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    21,
+    27
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    13
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "slack",
+  "sha256": {
+   "DESIGN.md": "ba4b0ec9b2816043ce840b76d3cdd61967bbc6561101cc901bf67def3d4b9e2f",
+   "DESIGN.zh.md": "24214f47e437de6fb65cfdacdfe7e1a07e81d74a182c07ceace0d5870a11661e",
+   "index.html": "a8af38c4049d6c4edc3bba132530bb1f111b3443b48f71e79ad533e701e59a8e",
+   "cover.webp": "d993a7a15d7211268fbd131e8ec7212981aaeb70f35057d6fa0664a0ae75c1c1",
+   "metadata.yaml": "3d125fc2d758e7dde0ede66786e2f025900c74c88f5df6f57fbaeb23e928aca5"
+  },
+  "pairs": 10,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    27
+   ],
+   [
+    "Colors",
+    "配色",
+    26,
+    40
+   ],
+   [
+    "Typography",
+    "字体排版",
+    35,
+    84
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    35
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    10,
+    9
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    14,
+    17
+   ],
+   [
+    "Components",
+    "组件与状态",
+    63,
+    98
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    14,
+    8
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    22,
+    25
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    13
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "spacex",
+  "sha256": {
+   "DESIGN.md": "130cad7b7c858137e4bbcf3d0649cb06bbddfd954a9ad647eda67ab547a732fa",
+   "DESIGN.zh.md": "7e67abaf899b20a6853703f2b17195b11937d674d25f801eecc7599b8f96f50d",
+   "index.html": "667326920f435d49b3bbaae1a5d6423228751c103f38bcfd41eec24cfeccb9ba",
+   "cover.webp": "eb7f16b73e20654ae738200200b6557e683eb999c8d12cd1d87243ede2570c39",
+   "metadata.yaml": "bda66c0a548f9ee8c3f61f8628cb23669ce7a918d8c57bac78b1d8eea4e5632b"
+  },
+  "pairs": 10,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    22
+   ],
+   [
+    "Colors",
+    "配色",
+    22,
+    31
+   ],
+   [
+    "Typography",
+    "字体排版",
+    29,
+    55
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    12,
+    29
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    9,
+    2
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    12,
+    12
+   ],
+   [
+    "Components",
+    "组件与状态",
+    43,
+    71
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    13,
+    3
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    23,
+    29
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    13
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "stripe",
+  "sha256": {
+   "DESIGN.md": "bfa168997e37c23571aeaeb8ace2deb4ff19c5d84c6b28897d0d976292556039",
+   "DESIGN.zh.md": "483120f72eb22b33fa92318165068e9b427e1f5257c0c65d276d8f0d6dd61219",
+   "index.html": "ebd6e8c786c55162fca3c3256ecc7ae775e5f541adc0dda78ab178bc912f8cdd",
+   "cover.webp": "f5cb4a83379236221846e91a31f63bf6005bdab1963dd4b4d3d9b769a2f33c37",
+   "metadata.yaml": "dc9b5f399d628ed4fee30f18aaa4fc54a4109af8527730f5378824130df808ac"
+  },
+  "pairs": 10,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    27
+   ],
+   [
+    "Colors",
+    "配色",
+    29,
+    45
+   ],
+   [
+    "Typography",
+    "字体排版",
+    34,
+    98
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    36
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    9,
+    6
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    13,
+    17
+   ],
+   [
+    "Components",
+    "组件与状态",
+    58,
+    94
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    9
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    21,
+    26
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    7,
+    16
+   ]
+  ]
+ },
+ {
+  "batch": 5,
+  "slug": "supabase",
+  "sha256": {
+   "DESIGN.md": "663c67f77c950a16f6d2e9b69b309763d75a43ce863e1cb1c3f77661d43c8cd0",
+   "DESIGN.zh.md": "ddc7be862e98969febe590af5e4033b46a53b1a81ed090a75b2e89dbc0ea016b",
+   "index.html": "51d62b8a1bff865b29afa420b54046bbb22236958c84f787c12ac50e0e5738cd",
+   "cover.webp": "dd099fbb8c31615c6379b45cf0572dfaacbbd8efc86b197292f6854cbc9e26ba",
+   "metadata.yaml": "5a1b16fe9ccd89517c4021d15317a88d25d0c4b575317eafc84ee7ca5a760165"
+  },
+  "pairs": 10,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    14,
+    27
+   ],
+   [
+    "Colors",
+    "配色",
+    28,
+    52
+   ],
+   [
+    "Typography",
+    "字体排版",
+    32,
+    70
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    32
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    9,
+    9
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    13,
+    17
+   ],
+   [
+    "Components",
+    "组件与状态",
+    59,
+    93
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    14,
+    10
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    20,
+    23
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    6,
+    9
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "superhuman",
+  "sha256": {
+   "DESIGN.md": "89f4ce01718f7b4f674b1cb6f57352a74455479889b67647be2ff2c473fa1805",
+   "DESIGN.zh.md": "e3c056cad758bba1c7e030b6e9620c5c9ea4bf1253c7f32e8ea47f764680bff9",
+   "index.html": "f07fec245ad20aa3d9886a2fff08b66d85c4f94c1e382a5dcf6f44fc332fb4ea",
+   "cover.webp": "27f3d9c5733beb257400ad61f24585b8d9271e71afed6970def113b405f950c2",
+   "metadata.yaml": "10fe94a59398a886699bf7ce623c9b56f1251cd99fc244d306a3a1a34c203e0a"
+  },
+  "pairs": 10,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    16,
+    32
+   ],
+   [
+    "Colors",
+    "配色",
+    22,
+    34
+   ],
+   [
+    "Typography",
+    "字体排版",
+    30,
+    82
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    13,
+    36
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    9,
+    6
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    13,
+    12
+   ],
+   [
+    "Components",
+    "组件与状态",
+    61,
+    98
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    14,
+    9
+   ],
+   [
+    "Responsive Behavior",
+    "响应式布局",
+    22,
+    29
+   ],
+   [
+    "Iteration Guide",
+    "迭代指南",
+    6,
+    9
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "together.ai",
+  "sha256": {
+   "DESIGN.md": "1523b9aaece6164a92a03e974961c9f0a6cd44798f158975f028f32638687832",
+   "DESIGN.zh.md": "0d8b4bc96f10db805510c4160fa044723ff5a42445679ec765767dd5e38aac2f",
+   "index.html": "a6c4acd65cabcb8c17ce44dd67c764b0dd2c3860002291033e9f2edb72dcf877",
+   "cover.webp": "2619c2c0f27f66502ec327b205e1bdbc3076ae41aa0e35a409d2c918fb26de67",
+   "metadata.yaml": "2c2d72adb3e02a7419854d30ed5357bbc0a8380fc6946a69eab240c582d09244"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    29
+   ],
+   [
+    "Colors",
+    "配色",
+    26,
+    42
+   ],
+   [
+    "Typography",
+    "字体排版",
+    34,
+    94
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    46,
+    96
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    14
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    15,
+    18
+   ],
+   [
+    "Components",
+    "组件与状态",
+    118,
+    226
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    17
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "uber",
+  "sha256": {
+   "DESIGN.md": "251ea40ead2d37007cbf0f53d08d3aeb46c56d6e786a8ef1f801765eb665ee6a",
+   "DESIGN.zh.md": "5bf8c720b72c413c8b7e5e35fdb45c05d8d2d9b3a43de0b187917dfcf6f7b8cd",
+   "index.html": "ae5b41a96cd32a76d427464c43735963ab270f8aa5d9867aca67c4b390423bbf",
+   "cover.webp": "8f0d8cc4e0ce133cbc2341991038bc280640ef23d520b7a3dfb9264379390965",
+   "metadata.yaml": "5169ac0c362e40421492d3f2941d8687ee4a39fde25f5e6b534064d08dea6175"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    37
+   ],
+   [
+    "Colors",
+    "配色",
+    19,
+    24
+   ],
+   [
+    "Typography",
+    "字体排版",
+    36,
+    76
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    44,
+    75
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    12
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    18,
+    30
+   ],
+   [
+    "Components",
+    "组件与状态",
+    132,
+    213
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    16,
+    19
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "vercel",
+  "sha256": {
+   "DESIGN.md": "90490a5f921964e18175cdad895b355ee55b0346806182e4ef44e31ac9eb9f14",
+   "DESIGN.zh.md": "384c4e355747e1a192093bfe9f4efd0d08f94afb621577fc0571f47abdca9ccd",
+   "index.html": "159b90001fbaff685f638f86e4150f6aeba3d08c5c17d5a9ac7c36dfbe094243",
+   "cover.webp": "deba090e42538dcfe448e5a5c1be353b7cfd6615146cf6af7ad09c6a5f736169",
+   "metadata.yaml": "8b54248730993368887801733db300f2ac1f8eff7163c65dd6996ea1967b6a47"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    36
+   ],
+   [
+    "Colors",
+    "配色",
+    37,
+    65
+   ],
+   [
+    "Typography",
+    "字体排版",
+    37,
+    98
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    46,
+    99
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    15,
+    18
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    20,
+    39
+   ],
+   [
+    "Components",
+    "组件与状态",
+    135,
+    255
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    17
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "vodafone",
+  "sha256": {
+   "DESIGN.md": "0f5a1811b2fdbeae8920f88365b719460995d4264151417a643055ecb5ef7b41",
+   "DESIGN.zh.md": "0e3035aad4328d7fc48c3cd8c329925c9f3be542a49be41cfd5c03a566a1bf57",
+   "index.html": "66fd48590c23134827246e41b1895449e41d12fa2efc873ed942bb24beb87e7e",
+   "cover.webp": "7c84c6591a8c8396c1b14a8c666e7db52939c0daccaf568bc78af43d5ce7ac6d",
+   "metadata.yaml": "7cd79478f599328e0543f7bce278481c7afec2a6866572bad3a18a3341f9f2a8"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    35
+   ],
+   [
+    "Colors",
+    "配色",
+    16,
+    17
+   ],
+   [
+    "Typography",
+    "字体排版",
+    37,
+    105
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    40,
+    62
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    11
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    23
+   ],
+   [
+    "Components",
+    "组件与状态",
+    91,
+    147
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    15,
+    16
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "voltagent",
+  "sha256": {
+   "DESIGN.md": "59f2785632f26fbd0ab1cbaf3f84adb99e94b0c94c66d355b072fdaa1499d99e",
+   "DESIGN.zh.md": "e9a20e124c6980ec7b0f018f920d05518d6b9496e5fd376326653f84a02beb6b",
+   "index.html": "ad62a961302e67370d6f72614c2896069a6cb849a580b2ef50608a01fb7f0e26",
+   "cover.webp": "5bbdd6bd415a0657c49b44ccc0d82f404ef4f9bb8e5d93d1943bf58cf0989fb0",
+   "metadata.yaml": "d531ad03d0c2c84d0771d9c75ee48fc0168a7e9af148ec3490c5513482a0b5d6"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    26
+   ],
+   [
+    "Colors",
+    "配色",
+    20,
+    25
+   ],
+   [
+    "Typography",
+    "字体排版",
+    34,
+    98
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    28,
+    48
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    13
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    10,
+    12
+   ],
+   [
+    "Components",
+    "组件与状态",
+    88,
+    146
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    13,
+    16
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "warp",
+  "sha256": {
+   "DESIGN.md": "44aee091e778aa3bba5c3cf6feaf1ae75d4cf38b5ee1791536f513a92c93dbf9",
+   "DESIGN.zh.md": "a7a52e0b2ef147e64227cdd38eadaccef2a851904cdf72abf9dc1732f31fd095",
+   "index.html": "7e7da76cbd86d2992a05fe41539230865c7a437904589cd665785e32a248d804",
+   "cover.webp": "20626abd6be06fe2775aea5ab5c66b61de16f5d9962e6fe77d31871fe2bbf91f",
+   "metadata.yaml": "952225814e4241094ca3632556dbd77f984835c8a4dff2e87128745bddbf7d38"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    18
+   ],
+   [
+    "Colors",
+    "配色",
+    16,
+    19
+   ],
+   [
+    "Typography",
+    "字体排版",
+    35,
+    80
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    34,
+    49
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    7,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    16,
+    22
+   ],
+   [
+    "Components",
+    "组件与状态",
+    91,
+    146
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    13,
+    10
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "webflow",
+  "sha256": {
+   "DESIGN.md": "5999263b6a568bb776cc4c7916ba6fd585c4d994070e95c606b1bc77888910f7",
+   "DESIGN.zh.md": "275762438bcbd9d379c31c6a9343b61faa201c49b3eea39855bb8c173bebb2a9",
+   "index.html": "f7c17850619f1047e59636fcdc0b72e2450d6c57395cedf41812c9d7c02e5d42",
+   "cover.webp": "d6b0520f132e8977ce4cd8c480e65f456fa335f41e6bbc48535aa7116f2eed88",
+   "metadata.yaml": "538a9ce5d42726e0d36e2d907f2a7db1d6346b7f61547d9221f0a67d4fa56a73"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    36
+   ],
+   [
+    "Colors",
+    "配色",
+    29,
+    45
+   ],
+   [
+    "Typography",
+    "字体排版",
+    34,
+    104
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    34,
+    50
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    11,
+    13
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    9,
+    10
+   ],
+   [
+    "Components",
+    "组件与状态",
+    103,
+    162
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    13,
+    13
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "wired",
+  "sha256": {
+   "DESIGN.md": "31515abe6c3763b2019e0b6630c4a28e79f54e9f6191c60c1101c5805ad67014",
+   "DESIGN.zh.md": "7f0c7bf15d866aa8deddec13b9a0cac50e31bd2a59da26348e72e0169fbda5d4",
+   "index.html": "8322f8fb13e911063397db397fab2f1208fe106b910c931d65e575420da6db5a",
+   "cover.webp": "7d454369a2bf5734f58977276392ef4fd7dccbbd3d4ea10c997ec7900b8b0b28",
+   "metadata.yaml": "080a79c96898ab46d3817af5a5c0f62a9c87b24e7457ec075e5c9a78611ea2b5"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    19
+   ],
+   [
+    "Colors",
+    "配色",
+    17,
+    17
+   ],
+   [
+    "Typography",
+    "字体排版",
+    37,
+    90
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    33,
+    43
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    7,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    12,
+    10
+   ],
+   [
+    "Components",
+    "组件与状态",
+    88,
+    141
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    13,
+    9
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "wise",
+  "sha256": {
+   "DESIGN.md": "dfa523b684c37c3b554cd3942d4f0635abb910991c243aef79ec71cb58151a9f",
+   "DESIGN.zh.md": "6e46bb9dc0537f9fd08dddbafc5ad8ad417b2f8866f42bf67f1e526a72ca746d",
+   "index.html": "84f10d74879c8d35c8b867cedf81a261babc3b7adf8c82f1a78cb88f7637f808",
+   "cover.webp": "383a2d3cd64591da2f07a72dd5c498d8028860ea72b8a5556cbcf42cf0215197",
+   "metadata.yaml": "40f7ce10b30e91c156b2320aef02428878d89fb8cf6dd8e687aac61771b3c3b9"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    25
+   ],
+   [
+    "Colors",
+    "配色",
+    30,
+    42
+   ],
+   [
+    "Typography",
+    "字体排版",
+    32,
+    82
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    26,
+    33
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    7,
+    8
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    11,
+    14
+   ],
+   [
+    "Components",
+    "组件与状态",
+    97,
+    145
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    13,
+    11
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "x.ai",
+  "sha256": {
+   "DESIGN.md": "7c37009677828bb86685d634d1d7e3a554846c8765b3a3cfef57a483bd6d1438",
+   "DESIGN.zh.md": "6bf1e80e51b3cf8f21739870aa252aa9dfefdd5d7977fdf8f81865d15e34a853",
+   "index.html": "8f4267f0d2c7b607d0bfdcbd7272c38c7cc5178819dba62ebc8a7f4a704fdd86",
+   "cover.webp": "eca6e873c8041fc7a3e9a06a5ac702a782fbc70ada98b92fcb013b08f5778d69",
+   "metadata.yaml": "3a864bf27112ffddf48edcf89174adf16b2ba6ff13cfb076bd5fb277d72e48af"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    24
+   ],
+   [
+    "Colors",
+    "配色",
+    24,
+    33
+   ],
+   [
+    "Typography",
+    "字体排版",
+    30,
+    67
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    24,
+    38
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    6,
+    4
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    8,
+    9
+   ],
+   [
+    "Components",
+    "组件与状态",
+    82,
+    125
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    13,
+    8
+   ]
+  ]
+ },
+ {
+  "batch": 6,
+  "slug": "zapier",
+  "sha256": {
+   "DESIGN.md": "8970cac5635585f8ad339ed0ebe7690221081aade7af56231fe148b4baa8fda2",
+   "DESIGN.zh.md": "f3fc8b79fa3d5f7885b3d9129f35125e24bbad50138ed126463041fb6356b19b",
+   "index.html": "c5d04aa1c2d2a24b8fcd87e808a5319fe8759022ba821630eb0a628f28edcaa3",
+   "cover.webp": "c666704583c7bf943a7f4d8633414cf943369fd0438c59f1770929867789d5ee",
+   "metadata.yaml": "70fdcf2700002ab12da2a388439a4e56d42b10000e08af9310b1ee6b05909f3a"
+  },
+  "pairs": 8,
+  "chapters": [
+   [
+    "Overview",
+    "概览",
+    13,
+    28
+   ],
+   [
+    "Colors",
+    "配色",
+    17,
+    18
+   ],
+   [
+    "Typography",
+    "字体排版",
+    35,
+    92
+   ],
+   [
+    "Layout",
+    "布局与间距",
+    26,
+    36
+   ],
+   [
+    "Elevation & Depth",
+    "层次与阴影",
+    5,
+    7
+   ],
+   [
+    "Shapes",
+    "形状与圆角",
+    9,
+    10
+   ],
+   [
+    "Components",
+    "组件与状态",
+    100,
+    149
+   ],
+   [
+    "Do's and Don'ts",
+    "设计建议与禁忌",
+    14,
+    9
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "kraken",
+  "sha256": {
+   "DESIGN.md": "ae50984f20c9c8d27d92c5867c2c0e83e54378527c5dfff7a326ef4b5fbd0855",
+   "DESIGN.zh.md": "a9d21769ef6f75bc1b2c0aa614c639e5c1cf2cd796726f43dc352353d0f5ec1c",
+   "index.html": "90f2e2e990df048ed6ae45d8e202d509b4b856e24447eb9cb187f28b46173a08",
+   "cover.webp": "274e5f06feda8bbc01feac041fdf9bc791a252974ffe3332d2125c12001f9a06",
+   "metadata.yaml": "18d011849885d6db0722468d476364937e1b76d51c3d4118e6b0777500540a1c"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    9,
+    11
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    16,
+    14
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    18,
+    41
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    34,
+    26
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    2,
+    23
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    2,
+    2
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    8,
+    3
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    1,
+    7
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    9,
+    12
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "lamborghini",
+  "sha256": {
+   "DESIGN.md": "c79cf8c501703c4c13f15453f986e86944281d3c17057eb29b435cb886d08ba9",
+   "DESIGN.zh.md": "bb8ddce506c02c15a3fe3dab557a77b24ba9cfefb9280a31e6005cb056e831fd",
+   "index.html": "f3f509137682b54f4018e223163b04c21ecb28ccf108ebbb654cd1e584bf1ee9",
+   "cover.webp": "b83d4e50688f7079f155781fb47c36504fe13ff1d416ec55c38eabda40a3c11b",
+   "metadata.yaml": "971ef835da84d2581e555123985b4d930399fab70c05401fdb1060c7dcc00cee"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    16,
+    16
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    37,
+    64
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    32,
+    89
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    58,
+    43
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    24,
+    29
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    16,
+    15
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    23,
+    6
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    30,
+    37
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    24,
+    38
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "lovable",
+  "sha256": {
+   "DESIGN.md": "aaa0e4512d7f95f09f5433eab6c600929612fb0a1b3c99568481661165832bfd",
+   "DESIGN.zh.md": "b707d0c2487c2090bfbef8ec2ad5fef4c108b32a3653fa85a821fff3e2fc5f78",
+   "index.html": "a72b25b252533fa64043d24d59bd5eb46313b687fe4c8a17b6e6309ddaaa43c9",
+   "cover.webp": "8d371172966228b5a62d98c780de1636edf9ab45af1851749c786d959ad7da6d",
+   "metadata.yaml": "efb663fcffc85365619d9e2f6e643c5a7e16b4eed33fbc91e0b9f4279046353f"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    15,
+    23
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    24,
+    23
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    27,
+    65
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    92,
+    58
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    24,
+    33
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    14,
+    11
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    15
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    31,
+    28
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    24,
+    74
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "mastercard",
+  "sha256": {
+   "DESIGN.md": "a10acc3a4a3f100a0013c3f7cab897d389207304a0b781311df8d9964e3055ad",
+   "DESIGN.zh.md": "14e396c0fa2c89e8d649d4ee640cb60375a8f911d9851f42c3ad0fec483990c7",
+   "index.html": "043f3008c8d765e062bf244d2a2d2d46d5be9b814eec004bff65b8776f2c21e7",
+   "cover.webp": "ee34eed7bb74d4e1c6865fe6a13ead945557d7db538d6a7ae61abd31e1893c50",
+   "metadata.yaml": "df0e068b68bf1ca0c83f46191cc62aef60cc922839fbdc217c3f39f8df7c43dc"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    15,
+    14
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    31,
+    19
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    32,
+    72
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    137,
+    120
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    31,
+    49
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    14,
+    12
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    22,
+    13
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    21,
+    29
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    34,
+    61
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "runwayml",
+  "sha256": {
+   "DESIGN.md": "f0d46bc29c491ddf0fe00067d8d13845dcb505001073f3f2f264ddd7c6d99c28",
+   "DESIGN.zh.md": "d011cb386fb5cdbeb37f22ab831a849859d4dda6c98be61ae693be91e4abf519",
+   "index.html": "30625925e7d70952850b49791b675040d9b106b4e56771ceed617c21d6010a62",
+   "cover.webp": "236cfaec63c13bbc558370439a088bf3eaa849ee627fdde67b8bd4f70e3c85f5",
+   "metadata.yaml": "8360ab659c1753869a1776807435618202e4390b8b9ea20a00e3655cddca56b5"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    15,
+    11
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    25,
+    17
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    25,
+    63
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    49,
+    13
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    23,
+    22
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    8,
+    7
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    21,
+    13
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    26,
+    14
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    24,
+    36
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "sanity",
+  "sha256": {
+   "DESIGN.md": "cc1b6fc9ec06ab8185735a73e2563f1fd68889aab5e62551f0479eb304ce0fa8",
+   "DESIGN.zh.md": "2d491ffac7ba459c02a36a800bc6ab2aa0a2fbd095712d86703e3b787deff939",
+   "index.html": "36c25e30035e2495dd66a59438d0ad76e183cb7b7c6ac023fc79365427cdcf41",
+   "cover.webp": "c1363006fdb894a0275cf75217cfa499ee916f717fbf9e980a2b9ff97b96e409",
+   "metadata.yaml": "77f6152450509cd4dff7deb174d9a8dfd5774bd30a73bea1ae5a6680133ef9a2"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    15,
+    21
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    36,
+    29
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    35,
+    103
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    109,
+    83
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    37,
+    43
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    13,
+    24
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    19,
+    22
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    28,
+    25
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    37,
+    79
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "spotify",
+  "sha256": {
+   "DESIGN.md": "cea50434e5a96e9af5e43bcacf6ddc812f51bb8908e1f5d342b9a555535f9120",
+   "DESIGN.zh.md": "38226b9de1ccb88958c80a03fb8ae0f4d7acae70e4d96b4abb30d56138382a0e",
+   "index.html": "c2ab11c287f21e395b23265f15a3d16af7a3f1bab49c99eb73fe25e6bba62274",
+   "cover.webp": "92ba3e49da7d40e46c3affc0c4f7e69773b95df8fec108ea056c0de7477bef04",
+   "metadata.yaml": "f87647eb2863447c27f50aadf846f86144626446c58775ed0116bc5213cd4a24"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    15,
+    27
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    30,
+    25
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    28,
+    65
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    55,
+    45
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    24,
+    24
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    9,
+    14
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    17,
+    11
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    17,
+    17
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    23,
+    56
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "starbucks",
+  "sha256": {
+   "DESIGN.md": "111fbf3b5cd4f1c89a82a2452e290331b50094d30dc38e92e6ea85ffd2a1bc4f",
+   "DESIGN.zh.md": "e0cf435313f2e455559b2adb61c7857702b37d5b77969c3656d6bdc1fd925f91",
+   "index.html": "99d6f33993016cdfd6c18e12403734cf083a6e39ebd6b0d31d25df7c4db3c605",
+   "cover.webp": "bb280e742ed796e5f0fade704f0364122d2ad289474c1ed731cf4267e7bf2b3b",
+   "metadata.yaml": "bcea66d242a6ed927f7d289865696a3ec2ef648a31275262409837c7cecb3736"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    19,
+    29
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    48,
+    31
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    51,
+    94
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    262,
+    202
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    43,
+    61
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    16,
+    8
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    23,
+    16
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    34,
+    43
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    56,
+    125
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "tesla",
+  "sha256": {
+   "DESIGN.md": "d847faf6bf98dd89dffbb1e80eca56d0c3e9a50f5920d37893d32a425df2a900",
+   "DESIGN.zh.md": "c110524719a73b4cc4499ad7c3a571d97bc05f4d6c3a9147d67f9a12acecf715",
+   "index.html": "fd9814ee84c0570c3585e0b0ee7fd2c550b59443424e8b89625330ef08b96e08",
+   "cover.webp": "0cacfc16810c36b9d1d5e5e3c8e7c7a4178ef83a898bfb14cf3a89af73412632",
+   "metadata.yaml": "679e5e3d81d4ed741500ec306b64fc3e9bad2238a819e172319e6690337bfebe"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    16,
+    10
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    30,
+    42
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    25,
+    47
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    74,
+    44
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    23,
+    21
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    17,
+    10
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    23,
+    7
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    26,
+    26
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    24,
+    32
+   ]
+  ]
+ },
+ {
+  "batch": 7,
+  "slug": "theverge",
+  "sha256": {
+   "DESIGN.md": "c92a73774e9cfba282857c2017da3bab26551dce2bd69d4986c1629f18729549",
+   "DESIGN.zh.md": "0c3cb3db9131b4b862ec726ac7116cf79004ac70ae221f6163a6cd6aa08be675",
+   "index.html": "bed1428c8285b92eeb5ba070b45a06065048313fe6189b5239e6941f06b04d6a",
+   "cover.webp": "478986b4bf5ae09ddbd46ebc8851c668f055cb45521098696f64ac2d039b5a73",
+   "metadata.yaml": "b877a4dead23966a60ad1f33028173b52853c0a1a0eef25ba6108103f3b9c795"
+  },
+  "pairs": 9,
+  "chapters": [
+   [
+    "1. Visual Theme & Atmosphere",
+    "概览",
+    14,
+    23
+   ],
+   [
+    "2. Color Palette & Roles",
+    "配色",
+    30,
+    23
+   ],
+   [
+    "3. Typography Rules",
+    "字体排版",
+    43,
+    131
+   ],
+   [
+    "4. Component Stylings",
+    "组件与状态",
+    99,
+    118
+   ],
+   [
+    "5. Layout Principles",
+    "布局与间距",
+    28,
+    65
+   ],
+   [
+    "6. Depth & Elevation",
+    "层次与阴影",
+    17,
+    27
+   ],
+   [
+    "7. Do's and Don'ts",
+    "设计建议与禁忌",
+    23,
+    23
+   ],
+   [
+    "8. Responsive Behavior",
+    "响应式布局",
+    31,
+    83
+   ],
+   [
+    "9. Agent Prompt Guide",
+    "提示词指南",
+    26,
+    90
+   ]
+  ]
+ }
+]

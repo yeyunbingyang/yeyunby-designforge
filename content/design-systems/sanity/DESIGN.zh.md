@@ -1,30 +1,26 @@
 # Sanity · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　深色编辑区用红色提示发布动作。草稿和预览并排，变更状态独立显示。
 
+Sanity 的网站是一个面向开发者的平台内容系统，被设计成一个夜间指挥中心——深色、精准且结构分明。整个体验建立在接近黑色的画布上（`#0b0b0b`），看起来不像一个“深色模式切换”，更像一个为终端用户打造的工具的自然状态。当大多数 CMS 市场页面追求友好的粉彩和柔和插画时，Sanity 走向自身产品的重量感：结构化内容理应拥有结构化的舞台。
 
+标志性的字体语调是 waldenburgNormal —— 一种独特且略带几何感的无衬线字体，负字间距紧凑（在显示尺寸中为 -0.32px 到 -4.48px），使标题呈现出压缩、工整的质感。在 112px 首屏规模下，字距为 -4.48px 时，字体几乎如同机械加工一般——仿佛是精密切割的钢材字形。搭配 IBM Plex Mono 用于代码和技术标签，形成双语调语感：编辑权威与开发者可信度并存。
 
-**保留英文原文 · 待复核**
+Sanity 的独特之处在于其单色深色调与鲜明饱和的强调色之间的相互作用。中性色系从纯黑开始，经过严格控制的灰度渐变（`#0b0b0b` -> `#212121` -> `#353535` -> `#797979` -> `#b9b9b9` -> `#ededed` -> `#ffffff`），无任何冷暖倾向——纯粹的无彩色精准表达。在此严谨的背景上，霓虹绿强调色（display-p3 green）和电光蓝（`#0052ef`）如同控制室中的信号灯般突出显现。橙红色 CTA（`#f36458`）是整个冷静系统中唯一的暖色触点。
 
-Sanity's website is a developer-content platform rendered as a nocturnal command center -- dark, precise, and deeply structured. The entire experience sits on a near-black canvas (`#0b0b0b`) that reads less like a "dark mode toggle" and more like the natural state of a tool built for people who live in terminals. Where most CMS marketing pages reach for friendly pastels and soft illustration, Sanity leans into the gravity of its own product: structured content deserves a structured stage.
-
-The signature typographic voice is waldenburgNormal -- a distinctive, slightly geometric sans-serif with tight negative letter-spacing (-0.32px to -4.48px at display sizes) that gives headlines a compressed, engineered quality. At 112px hero scale with -4.48px tracking, the type feels almost machined -- like precision-cut steel letterforms. This is paired with IBM Plex Mono for code and technical labels, creating a dual-register voice: editorial authority meets developer credibility.
-
-What makes Sanity distinctive is the interplay between its monochromatic dark palette and vivid, saturated accent punctuation. The neutral scale runs from pure black through a tightly controlled gray ramp (`#0b0b0b` -> `#212121` -> `#353535` -> `#797979` -> `#b9b9b9` -> `#ededed` -> `#ffffff`) with no warm or cool bias -- just pure, achromatic precision. Against this disciplined backdrop, a neon green accent (display-p3 green) and electric blue (`#0052ef`) land with the impact of signal lights in a dark control room. The orange-red CTA (`#f36458`) provides the only warm touch in an otherwise cool system.
-
-**Key Characteristics:**
-- Near-black canvas (`#0b0b0b`) as the default, natural environment -- not a dark "mode" but the primary identity
-- waldenburgNormal with extreme negative tracking at display sizes, creating a precision-engineered typographic voice
-- Pure achromatic gray scale -- no warm or cool undertones, pure neutral discipline
-- Vivid accent punctuation: neon green, electric blue (`#0052ef`), and coral-red (`#f36458`) against the dark field
-- Pill-shaped primary buttons (99999px radius) contrasting with subtle rounded rectangles (3-6px) for secondary actions
-- IBM Plex Mono as the technical counterweight to the editorial display face
-- Full-bleed dark sections with content contained in measured max-width containers
-- Hover states that shift to electric blue (`#0052ef`) across all interactive elements -- a consistent "activation" signal
+**关键特性：**
+- 近黑色画布（`#0b0b0b`）作为默认环境——并非“深色模式”，而是主要身份
+- waldenburgNormal 字体在显示尺寸下采用极端负字距，形成精准工程化的排版声音
+- 纯中性灰阶——无暖调或冷调偏色，纯粹的中性纪律
+- 明亮的强调标点：霓虹绿、电光蓝（`#0052ef`）和珊瑚红（`#f36458`）与深色背景形成对比
+- 胶囊形主操作按钮（99999px 圆角）与细微圆角矩形（3-6px）用于次要操作形成对比
+- IBM Plex Mono 作为编辑性显示字体的技术平衡力量
+- 全屏深色区域，内容被限制在固定最大宽度容器内
+- 悬停状态在所有交互元素中转变为电光蓝（`#0052ef`）——一致的“激活”信号
 
 ## 配色
 
@@ -48,44 +44,42 @@ What makes Sanity distinctive is the interplay between its monochromatic dark pa
 | `palette-14` | `#dd0000` | `原文色板` |
 | `palette-15` | `#37cd84` | `原文色板` |
 
-**保留英文原文 · 待复核**
+### 主品牌
+- **Sanity Black**（`#0b0b0b`）：主要画布和主导底色。并非纯黑，但接近绝对黑，是整个视觉体系的基础
+- **Pure Black**（`#000000`）：用于最大对比场景、深层叠加以及部分边框强调
+- **Sanity Red** (`#f36458`): 主操作按钮和品牌强调色——一种温暖的珊瑚红，作为主要的行动号召色。用于“开始使用”按钮和主要转化点。
 
-### Primary Brand
-- **Sanity Black** (`#0b0b0b`): The primary canvas and dominant surface color. Not pure black but close enough to feel absolute. The foundation of the entire visual identity.
-- **Pure Black** (`#000000`): Used for maximum-contrast moments, deep overlays, and certain border accents.
-- **Sanity Red** (`#f36458`): The primary CTA and brand accent -- a warm coral-red that serves as the main call-to-action color. Used for "Get Started" buttons and primary conversion points.
+### 强调色与交互
+- **Electric Blue** (`#0052ef`): 系统中所有交互元素的通用悬停/激活状态颜色。按钮、链接和交互组件在悬停时均变为该蓝色。也用作 `--color-blue-700` 用于聚焦环和激活状态。
+- **Light Blue** (`#55beff` / `#afe3ff`): 用于强调背景、徽章和浅蓝色表面的次要蓝色变体。
+- **Neon Green** (`color(display-p3 .270588 1 0)`): 一种鲜艳且覆盖色域广泛的绿色，用作 `--color-fg-accent-green` 用于成功状态和高端功能高亮。在 sRGB 下降回 `#19d600`。
+- **Accent Magenta** (`color(display-p3 .960784 0 1)`): 一种鲜艳且覆盖色域广泛的洋红，用于特定的强调时刻。
 
-### Accent & Interactive
-- **Electric Blue** (`#0052ef`): The universal hover/active state color across the entire system. Buttons, links, and interactive elements all shift to this blue on hover. Also used as `--color-blue-700` for focus rings and active states.
-- **Light Blue** (`#55beff` / `#afe3ff`): Secondary blue variants used for accent backgrounds, badges, and dimmed blue surfaces.
-- **Neon Green** (`color(display-p3 .270588 1 0)`): A vivid, wide-gamut green used as `--color-fg-accent-green` for success states and premium feature highlights. Falls back to `#19d600` in sRGB.
-- **Accent Magenta** (`color(display-p3 .960784 0 1)`): A vivid wide-gamut magenta for specialized accent moments.
+### 界面底色与背景
+- **Near Black** (`#0b0b0b`): 页面默认背景和主要界面底色。
+- **Dark Gray** (`#212121`): 用于卡片、次要容器、输入框背景以及基底画布之上细微层级的提升底色。
+- **Medium Dark** (`#353535`): 用于创建深色层级之间深度感的三级界面底色和边框颜色。
+- **纯白** (`#ffffff`): 用于反色区域、浅色文字在深色背景上的场景，以及特定按钮的表面。
+- **浅灰** (`#ededed`): 反色/浅色区域的轻表面，以及背景的细微色调。
 
-### Surface & Background
-- **Near Black** (`#0b0b0b`): Default page background and primary surface.
-- **Dark Gray** (`#212121`): Elevated surface color for cards, secondary containers, input backgrounds, and subtle layering above the base canvas.
-- **Medium Dark** (`#353535`): Tertiary surface and border color for creating depth between dark layers.
-- **Pure White** (`#ffffff`): Used for inverted sections, light-on-dark text, and specific button surfaces.
-- **Light Gray** (`#ededed`): Light surface for inverted/light sections and subtle background tints.
+### 中性色与文本
+- **白色** (`#ffffff`): 在深色背景上的主要文字颜色，确保最大可读性。
+- **银色** (`#b9b9b9`): 次要文字、深色背景上的正文内容、弱化描述和占位文本。
+- **中灰** (`#797979`): 三级文字、元数据、时间戳和弱化内容。
+- **炭黑** (`#212121`): 在浅色/反色背景上的文字。
+- **近黑色文字** (`#0b0b0b`): 在白色/浅色按钮背景上的主要文字。
 
-### Neutrals & Text
-- **White** (`#ffffff`): Primary text color on dark surfaces, maximum legibility.
-- **Silver** (`#b9b9b9`): Secondary text, body copy on dark surfaces, muted descriptions, and placeholder text.
-- **Medium Gray** (`#797979`): Tertiary text, metadata, timestamps, and de-emphasized content.
-- **Charcoal** (`#212121`): Text on light/inverted surfaces.
-- **Near Black Text** (`#0b0b0b`): Primary text on white/light button surfaces.
+### 语义色
+- **错误红色** (`#dd0000`): 破坏性操作、验证错误和关键警告——一种纯正、高饱和度的红色。
+- **GPC绿色** (`#37cd84`): 隐私/合规指示的绿色。
+- **聚焦环蓝色** (`#0052ef`): 无障碍聚焦环颜色，与交互蓝色一致。
 
-### Semantic
-- **Error Red** (`#dd0000`): Destructive actions, validation errors, and critical warnings -- a pure, high-saturation red.
-- **GPC Green** (`#37cd84`): Privacy/compliance indicator green.
-- **Focus Ring Blue** (`#0052ef`): Focus ring color for accessibility, matching the interactive blue.
-
-### Border System
-- **Dark Border** (`#0b0b0b`): Primary border on dark containers -- barely visible, maintaining minimal containment.
-- **Subtle Border** (`#212121`): Standard border for inputs, textareas, and card edges on dark surfaces.
-- **Medium Border** (`#353535`): More visible borders for emphasized containment and dividers.
-- **Light Border** (`#ffffff`): Border on inverted/light elements or buttons needing contrast separation.
-- **Orange Border** (`color(display-p3 1 0.3333 0)`): Special accent border for highlighted/featured elements.
+### 边框系统
+- **深色边框** (`#0b0b0b`): 深色容器上的主要边框——几乎不可见，保持最小的边界感。
+- **细微边框** (`#212121`): 在深色背景上的输入框、文本域和卡片边缘的标准边框。
+- **中等边框** (`#353535`): 用于强调内容区域和分隔线的更明显的边框。
+- **浅色边框** (`#ffffff`): 用于反色或浅色元素，或需要对比分离的按钮。
+- **橙色边框** (`color(display-p3 1 0.3333 0)`): 用于突出显示或重点元素的特殊强调边框。
 
 ## 字体排版
 
@@ -95,43 +89,41 @@ What makes Sanity distinctive is the interplay between its monochromatic dark pa
 |---|---|---|---|---|---|
 | `heading` | `waldenburgNormal` | `112px` | `400` | `1.0` | `-4.48px` |
 
-**保留英文原文 · 待复核**
+### 字体族
+- **标题/主视觉**：`waldenburgNormal`，备用：`waldenburgNormal Fallback, ui-sans-serif, system-ui`
+- **正文/UI**：`waldenburgNormal`，备用：`waldenburgNormal Fallback, ui-sans-serif, system-ui`
+- **代码/技术文本**：`IBM Plex Mono`，备用：`ibmPlexMono Fallback, ui-monospace`
+- **备用/中文简体**：`Helvetica`，备用：`Arial, Hiragino Sans GB, STXihei, Microsoft YaHei, WenQuanYi Micro Hei`
 
-### Font Family
-- **Display / Headline**: `waldenburgNormal`, fallback: `waldenburgNormal Fallback, ui-sans-serif, system-ui`
-- **Body / UI**: `waldenburgNormal`, fallback: `waldenburgNormal Fallback, ui-sans-serif, system-ui`
-- **Code / Technical**: `IBM Plex Mono`, fallback: `ibmPlexMono Fallback, ui-monospace`
-- **Fallback / CJK**: `Helvetica`, fallback: `Arial, Hiragino Sans GB, STXihei, Microsoft YaHei, WenQuanYi Micro Hei`
+*注意：waldenburgNormal 是一款自定义字体。外部实现时，建议使用 Inter 或 Space Grotesk 作为无衬线字体替代（几何风格，略显紧凑）。IBM Plex Mono 可在 Google Fonts 上获取。*
 
-*Note: waldenburgNormal is a custom typeface. For external implementations, use Inter or Space Grotesk as the sans substitute (geometric, slightly condensed feel). IBM Plex Mono is available on Google Fonts.*
+### 层级
 
-### Hierarchy
-
-| Role | Font | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字体 | 大小 | 字重 | 行高 | 字间距 | 说明 |
 |------|------|------|--------|-------------|----------------|-------|
-| Display / Hero | waldenburgNormal | 112px (7rem) | 400 | 1.00 (tight) | -4.48px | Maximum impact, compressed tracking |
-| Hero Secondary | waldenburgNormal | 72px (4.5rem) | 400 | 1.05 (tight) | -2.88px | Large section headers |
-| Section Heading | waldenburgNormal | 48px (3rem) | 400 | 1.08 (tight) | -1.68px | Primary section anchors |
-| Heading Large | waldenburgNormal | 38px (2.38rem) | 400 | 1.10 (tight) | -1.14px | Feature section titles |
-| Heading Medium | waldenburgNormal | 32px (2rem) | 425 | 1.24 (tight) | -0.32px | Card titles, subsection headers |
-| Heading Small | waldenburgNormal | 24px (1.5rem) | 425 | 1.24 (tight) | -0.24px | Smaller feature headings |
-| Subheading | waldenburgNormal | 20px (1.25rem) | 425 | 1.13 (tight) | -0.2px | Sub-section markers |
-| Body Large | waldenburgNormal | 18px (1.13rem) | 400 | 1.50 | -0.18px | Intro paragraphs, descriptions |
-| Body | waldenburgNormal | 16px (1rem) | 400 | 1.50 | normal | Standard body text |
-| Body Small | waldenburgNormal | 15px (0.94rem) | 400 | 1.50 | -0.15px | Compact body text |
-| Caption | waldenburgNormal | 13px (0.81rem) | 400-500 | 1.30-1.50 | -0.13px | Metadata, descriptions, tags |
-| Small Caption | waldenburgNormal | 12px (0.75rem) | 400 | 1.50 | -0.12px | Footnotes, timestamps |
-| Micro / Label | waldenburgNormal | 11px (0.69rem) | 500-600 | 1.00-1.50 | normal | Uppercase labels, tiny badges |
-| Code Body | IBM Plex Mono | 15px (0.94rem) | 400 | 1.50 | normal | Code blocks, technical content |
-| Code Caption | IBM Plex Mono | 13px (0.81rem) | 400-500 | 1.30-1.50 | normal | Inline code, small technical labels |
-| Code Micro | IBM Plex Mono | 10-12px | 400 | 1.30-1.50 | normal | Tiny code labels, uppercase tags |
+| 主视觉/首屏主视觉 | waldenburgNormal | 112px (7rem) | 400 | 1.00 | -4.48px | 最大冲击力，字距压缩 |
+| 次级主视觉 | waldenburgNormal | 72px (4.5rem) | 400 | 1.05 | -2.88px | 大型板块标题 |
+| 小节标题 | waldenburgNormal | 48px (3rem) | 400 | 1.08 | -1.68px | 主要板块锚点 |
+| 大标题 | waldenburgNormal | 38px (2.38rem) | 400 | 1.10 | -1.14px | 特色板块标题 |
+| 标题中等 | waldenburgNormal | 32px (2rem) | 425 | 1.24 (紧凑) | -0.32px | 卡片标题，小节标题 |
+| 标题小 | waldenburgNormal | 24px (1.5rem) | 425 | 1.24 (紧凑) | -0.24px | 较小的功能标题 |
+| 副标题 | waldenburgNormal | 20px (1.25rem) | 425 | 1.13 (紧凑) | -0.2px | 小节标识 |
+| 正文大 | waldenburgNormal | 18px (1.13rem) | 400 | 1.50 | -0.18px | 引言段落，描述文本 |
+| 正文 | waldenburgNormal | 16px (1rem) | 400 | 1.50 | 正常 | 标准正文文本 |
+| 正文小 | waldenburgNormal | 15px (0.94rem) | 400 | 1.50 | -0.15px | 紧凑的正文文本 |
+| 标注 | waldenburgNormal | 13px (0.81rem) | 400-500 | 1.30-1.50 | -0.13px | 元数据，描述，标签 |
+| 小标注 | waldenburgNormal | 12px (0.75rem) | 400 | 1.50 | -0.12px | 脚注，时间戳 |
+| 微型 / 标签 | waldenburgNormal | 11px (0.69rem) | 500-600 | 1.00-1.50 | 正常 | 大写标签，小型徽章 |
+| 代码正文 | IBM Plex Mono | 15px (0.94rem) | 400 | 1.50 | 正常 | 代码块，技术内容 |
+| 代码标注 | IBM Plex Mono | 13px (0.81rem) | 400-500 | 1.30-1.50 | 正常 | 行内代码，小型技术标签 |
+| Code Micro | IBM Plex Mono | 10-12px | 400 | 1.30-1.50 | normal | 小代码标签，大写标签 |
 
-### Principles
-- **Extreme negative tracking at scale**: Display headings at 72px+ use aggressive negative letter-spacing (-2.88px to -4.48px), creating a tight, engineered quality that distinguishes Sanity from looser editorial typography.
-- **Single font, multiple registers**: waldenburgNormal handles both editorial display and functional UI text. The weight range is narrow (400-425 for most, 500-600 only for tiny labels), keeping the voice consistent.
-- **OpenType feature control**: Typography uses deliberate feature settings including `"cv01", "cv11", "cv12", "cv13", "ss07"` for display sizes and `"calt" 0` for body text, fine-tuning character alternates for different contexts.
-- **Tight headings, relaxed body**: Headings use 1.00-1.24 line-height (extremely tight), while body text breathes at 1.50. This contrast creates clear visual hierarchy.
-- **Uppercase for technical labels**: IBM Plex Mono captions and small labels frequently use `text-transform: uppercase` with tight line-heights, creating a "system readout" aesthetic for technical metadata.
+### 排版原则
+- **在大规模下采用极端负字距**：标题在 72px+ 处使用强烈的负字符间距（-2.88px 到 -4.48px），形成紧凑、经过设计的视觉效果，使 Sanity 与松散的编辑性排版区分开来。
+- **单一字体，多种字重**：waldenburgNormal 同时用于编辑性展示和功能 UI 文本。字重范围较窄（大多数情况为 400-425，仅小标签为 500-600），保持整体语气一致。
+- **OpenType 特性控制**：排版使用刻意设置的特性，包括在展示尺寸中使用 `"cv01", "cv11", "cv12", "cv13", "ss07"`，在正文文本中使用 `"calt" 0`，根据不同场景精细调整字符替换。
+- **紧凑标题，宽松正文**：标题使用 1.00-1.24 行高（极为紧凑），正文则采用 1.50 的宽松行高。这种对比形成清晰的视觉层级。
+- **技术标签使用大写**：IBM Plex Mono 的标题和小标签频繁使用 `text-transform: uppercase`，并搭配紧凑行高，形成“系统读数”风格的技术元数据呈现。
 
 ## 组件与状态
 
@@ -141,117 +133,115 @@ What makes Sanity distinctive is the interplay between its monochromatic dark pa
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-99999} · 背景色 #f36458 · 文字色 #ffffff · 内边距 8px 16px` |
 
-**保留英文原文 · 待复核**
+### 按钮
 
-### Buttons
+**主操作按钮（胶囊形）**
+- 背景：Sanity Red (`#f36458`)
+- 文字：白色 (`#ffffff`)
+- 内边距：8px 16px
+- 圆角：99999px（胶囊形）
+- 边框：无
+- 悬停：电蓝色（`#0052ef`）背景，白色文字
+- 字体：16px waldenburgNormal，字重 400
 
-**Primary CTA (Pill)**
-- Background: Sanity Red (`#f36458`)
-- Text: White (`#ffffff`)
-- Padding: 8px 16px
-- Border Radius: 99999px (full pill)
-- Border: none
-- Hover: Electric Blue (`#0052ef`) background, white text
-- Font: 16px waldenburgNormal, weight 400
+**次要（深色胶囊）**
+- 背景：近黑色（`#0b0b0b`）
+- 文字：银色（`#b9b9b9`）
+- 内边距：8px 12px
+- 圆角：99999px（胶囊形）
+- 边框：无
+- 悬停：电蓝色（`#0052ef`）背景，白色文字
 
-**Secondary (Dark Pill)**
-- Background: Near Black (`#0b0b0b`)
-- Text: Silver (`#b9b9b9`)
-- Padding: 8px 12px
-- Border Radius: 99999px (full pill)
-- Border: none
-- Hover: Electric Blue (`#0052ef`) background, white text
+**轮廓（浅色胶囊）**
+- 背景：白色 (`#ffffff`)
+- 文字：近黑色（`#0b0b0b`）
+- 内边距：8px
+- 圆角：99999px（胶囊形）
+- 边框：1px 实线 `#0b0b0b`
+- 悬停：电蓝色（`#0052ef`）背景，白色文字
 
-**Outlined (Light Pill)**
-- Background: White (`#ffffff`)
-- Text: Near Black (`#0b0b0b`)
-- Padding: 8px
-- Border Radius: 99999px (full pill)
-- Border: 1px solid `#0b0b0b`
-- Hover: Electric Blue (`#0052ef`) background, white text
+**透明 / 轻盈**
+- 背景：深灰色（`#212121`）
+- 文字：银色（`#b9b9b9`）
+- 内边距：0px 12px
+- 圆角：5px
+- 边框：1px 实线 `#212121`
+- 悬停：电蓝色（`#0052ef`）背景，白色文字
 
-**Ghost / Subtle**
-- Background: Dark Gray (`#212121`)
-- Text: Silver (`#b9b9b9`)
-- Padding: 0px 12px
-- Border Radius: 5px
-- Border: 1px solid `#212121`
-- Hover: Electric Blue (`#0052ef`) background, white text
+**大写标签按钮**
+- 字体：11px waldenburgNormal，字重 600，大写
+- 背景：透明或 `#212121`
+- 文字：银色（`#b9b9b9`）
+- 字距：正常
+- 用于类似标签的导航和筛选控件
 
-**Uppercase Label Button**
-- Font: 11px waldenburgNormal, weight 600, uppercase
-- Background: transparent or `#212121`
-- Text: Silver (`#b9b9b9`)
-- Letter-spacing: normal
-- Used for tab-like navigation and filter controls
+### 卡片
 
-### Cards
+**深色内容卡片**
+- 背景：`#212121`
+- 边框：1px 实线 `#353535` 或 `#212121`
+- 圆角：6px
+- 内边距：24px
+- 文字：标题为白色（`#ffffff`），正文为银色（`#b9b9b9`）
+- 悬停：边框颜色轻微变化或层级变化
 
-**Dark Content Card**
-- Background: `#212121`
-- Border: 1px solid `#353535` or `#212121`
-- Border Radius: 6px
-- Padding: 24px
-- Text: White (`#ffffff`) for titles, Silver (`#b9b9b9`) for body
-- Hover: subtle border color shift or elevation change
+**功能卡片（全屏填充）**
+- 背景：`#0b0b0b` 或全屏图片/渐变
+- 边框：无或 1px 实线 `#212121`
+- 圆角：12px
+- 内边距：32-48px
+- 包含大尺寸图像叠加文字
 
-**Feature Card (Full-bleed)**
-- Background: `#0b0b0b` or full-bleed image/gradient
-- Border: none or 1px solid `#212121`
-- Border Radius: 12px
-- Padding: 32-48px
-- Contains large imagery with overlaid text
+### 输入项
 
-### Inputs
+**文本输入框 / 多行文本输入框**
+- 背景：近黑色（`#0b0b0b`）
+- 文字：银色（`#b9b9b9`）
+- 边框：1px 实线 `#212121`
+- 内边距：8px 12px
+- 圆角：3px
+- 聚焦状态：轮廓线为 `var(--focus-ring-color)`（蓝色），2px 实线
+- 聚焦背景：变为深青色（`#072227`）
 
-**Text Input / Textarea**
-- Background: Near Black (`#0b0b0b`)
-- Text: Silver (`#b9b9b9`)
-- Border: 1px solid `#212121`
-- Padding: 8px 12px
-- Border Radius: 3px
-- Focus: outline with `var(--focus-ring-color)` (blue), 2px solid
-- Focus background: shifts to deep cyan (`#072227`)
+**搜索输入框**
+- 背景：`#0b0b0b`
+- 文字：银色（`#b9b9b9`）
+- 内边距：0px 12px
+- 圆角：3px
+- 占位符：中灰色（`#797979`）
 
-**Search Input**
-- Background: `#0b0b0b`
-- Text: Silver (`#b9b9b9`)
-- Padding: 0px 12px
-- Border Radius: 3px
-- Placeholder: Medium Gray (`#797979`)
+### 导航
 
-### Navigation
+**顶部导航栏**
+- 背景：近黑色（`#0b0b0b`），带有背景模糊效果
+- 高度：自动，紧凑内边距
+- 标志：左对齐，Sanity 字体标志
+- 链接：waldenburgNormal 16px，银色（`#b9b9b9`）
+- 链接悬停：通过 `--color-fg-accent-blue` 变为电蓝色
+- 操作按钮：Sanity 红色胶囊按钮，右对齐
+- 分隔线：1px 底边 `#212121`
 
-**Top Navigation**
-- Background: Near Black (`#0b0b0b`) with backdrop blur
-- Height: auto, compact padding
-- Logo: left-aligned, Sanity wordmark
-- Links: waldenburgNormal 16px, Silver (`#b9b9b9`)
-- Link Hover: Electric Blue via `--color-fg-accent-blue`
-- CTA Button: Sanity Red pill button right-aligned
-- Separator: 1px border-bottom `#212121`
+**底部栏**
+- 背景：近黑色（`#0b0b0b`）
+- 多列链接布局
+- 链接：银色（`#b9b9b9`），悬停变蓝色
+- 小节标题：白色（`#ffffff`），13px 大写 IBM Plex Mono
 
-**Footer**
-- Background: Near Black (`#0b0b0b`)
-- Multi-column link layout
-- Links: Silver (`#b9b9b9`), hover to blue
-- Section headers: White (`#ffffff`), 13px uppercase IBM Plex Mono
+### 标签 / 胶囊形
 
-### Badges / Pills
+**中性微弱**
+- 背景：白色 (`#ffffff`)
+- 文字：近黑色（`#0b0b0b`）
+- 内边距：8px
+- 字体：13px
+- 圆角：99999px
 
-**Neutral Subtle**
-- Background: White (`#ffffff`)
-- Text: Near Black (`#0b0b0b`)
-- Padding: 8px
-- Font: 13px
-- Border Radius: 99999px
-
-**Neutral Filled**
-- Background: Near Black (`#0b0b0b`)
-- Text: White (`#ffffff`)
-- Padding: 8px
-- Font: 13px
-- Border Radius: 99999px
+**中性填充**
+- 背景：近黑色（`#0b0b0b`）
+- 文字：白色 (`#ffffff`)
+- 内边距：8px
+- 字体：13px
+- 圆角：99999px
 
 ## 布局与间距
 
@@ -268,142 +258,124 @@ What makes Sanity distinctive is the interplay between its monochromatic dark pa
 | `space-48` | `48px` |
 | `space-64` | `64px` |
 
-**保留英文原文 · 待复核**
+### 间距系统
+基础单位：**8px**
 
-### Spacing System
-Base unit: **8px**
-
-| Token | Value | Usage |
+| 令牌 | 值 | 用途 |
 |-------|-------|-------|
-| space-1 | 1px | Hairline gaps, border-like spacing |
-| space-2 | 2px | Minimal internal padding |
-| space-3 | 4px | Tight component internal spacing |
-| space-4 | 6px | Small element gaps |
-| space-5 | 8px | Base unit -- button padding, input padding, badge padding |
-| space-6 | 12px | Standard component gap, button horizontal padding |
-| space-7 | 16px | Section internal padding, card spacing |
-| space-8 | 24px | Large component padding, card internal spacing |
-| space-9 | 32px | Section padding, container gutters |
-| space-10 | 48px | Large section vertical spacing |
-| space-11 | 64px | Major section breaks |
-| space-12 | 96-120px | Hero vertical padding, maximum section spacing |
+| space-1 | 1px | 发丝间距，类似边框的间距 |
+| space-2 | 2px | 最小内部填充 |
+| space-3 | 4px | 紧凑组件内部间距 |
+| space-4 | 6px | 小元素间距 |
+| space-5 | 8px | 基础单位 -- 按钮内边距、输入框内边距、徽章内边距 |
+| space-6 | 12px | 标准组件间距，按钮水平内边距 |
+| space-7 | 16px | 模块内部内边距，卡片间距 |
+| space-8 | 24px | 大型组件内边距，卡片内部间距 |
+| space-9 | 32px | 模块外边距，容器栏间距 |
+| space-10 | 48px | 大型模块垂直间距 |
+| space-11 | 64px | 主要模块分隔 |
+| space-12 | 96-120px | 首屏垂直内边距，最大模块间距 |
 
-### Grid & Container
-- Max content width: ~1440px (inferred from breakpoints)
-- Page gutter: 32px on desktop, 16px on mobile
-- Content sections use full-bleed backgrounds with centered, max-width content
-- Multi-column layouts: 2-3 columns on desktop, single column on mobile
-- Card grids: CSS Grid with consistent gaps (16-24px)
+### 网格与容器
+- 最大内容宽度：~1440px（从断点推断得出）
+- 页面栏间距：桌面端 32px，移动端 16px
+- 内容模块使用全宽背景，内容居中对齐且最大宽度
+- 多列布局：桌面端 2-3 列，移动端单列
+- 卡片网格：CSS 网格，间距一致（16-24px）
 
-### Whitespace Philosophy
-Sanity uses aggressive vertical spacing between sections (64-120px) to create breathing room on the dark canvas. Within sections, spacing is tighter (16-32px), creating dense information clusters separated by generous voids. This rhythm gives the page a "slides" quality -- each section feels like its own focused frame.
+### 空白空间设计哲学
+Sanity 在模块间使用强烈的垂直间距（64-120px），在深色背景上营造出呼吸空间。模块内部间距更紧凑（16-32px），形成密集的信息集群，由充足的空白区域分隔。这种节奏使页面呈现出“滑动”效果——每个模块都像独立聚焦的帧。
 
-### Border Radius Scale
+### 圆角尺寸层级
 
-| Token | Value | Usage |
+| 令牌 | 值 | 用途 |
 |-------|-------|-------|
-| radius-xs | 3px | Inputs, textareas, subtle rounding |
-| radius-sm | 4-5px | Secondary buttons, small cards, tags |
-| radius-md | 6px | Standard cards, containers |
-| radius-lg | 12px | Large cards, feature containers, forms |
-| radius-pill | 99999px | Primary buttons, badges, nav pills |
+| 圆角-xs | 3px | 输入框、文本域、轻微圆角 |
+| 圆角-sm | 4-5px | 次要按钮、小卡片、标签 |
+| 圆角-md | 6px | 标准卡片、容器 |
+| 圆角-lg | 12px | 大卡片、功能容器、表单 |
+| 圆角-胶囊 | 99999px | 主要按钮、徽章、导航胶囊按钮 |
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
+### 影子系统
 
-
-**保留英文原文 · 待复核**
-
-### Shadow System
-
-| Level | Value | Usage |
+| 等级 | 值 | 使用场景 |
 |-------|-------|-------|
-| Level 0 (Flat) | none | Default state for most elements -- dark surfaces create depth through color alone |
-| Level 1 (Subtle) | 0px 0px 0px 1px `#212121` | Border-like shadow for minimal containment without visible borders |
-| Level 2 (Focus) | 0 0 0 2px `var(--color-blue-500)` | Focus ring for inputs and interactive elements |
-| Level 3 (Overlay) | Backdrop blur + semi-transparent dark | Navigation overlay, modal backgrounds |
+| 等级 0（平面） | 无 | 大多数元素的默认状态——通过颜色本身创造深度，无需边框 |
+| 等级 1（轻微） | 0px 0px 0px 1px `#212121` | 类似边框的阴影，实现最小化容器效果，但不显示可见边框 |
+| 等级 2（聚焦） | 0 0 0 2px `var(--color-blue-500)` | 输入框和交互元素的聚焦环 |
+| 等级 3（覆盖层） | 背景模糊 + 半透明深色 | 导航覆盖层、模态背景 |
 
-### Depth Philosophy
-Sanity's depth system is almost entirely **colorimetric** rather than shadow-based. Elevation is communicated through surface color shifts: `#0b0b0b` (ground) -> `#212121` (elevated) -> `#353535` (prominent) -> `#ffffff` (inverted/highest). This approach is native to dark interfaces where traditional drop shadows would be invisible. The few shadows that exist are ring-based (0px 0px 0px Npx) or blur-based (backdrop-filter) rather than offset shadows, maintaining the flat, precision-engineered aesthetic.
+### 深度设计哲学
+Sanity 的深度系统几乎完全基于**色度**而非阴影。层级通过表面颜色变化传达：`#0b0b0b`（地面）-> `#212121`（提升）-> `#353535`（突出）-> `#ffffff`（反转/最高）。这种方法适用于深色界面，传统阴影在此类界面中将不可见。存在的少数阴影为环形（0px 0px 0px Npx）或模糊阴影（backdrop-filter），而非偏移阴影，保持了平面化、精准设计的美学。
 
-Border-based containment (1px solid `#212121` or `#353535`) serves as the primary spatial separator, with the border darkness calibrated to be visible but not dominant. The system avoids "floating card" aesthetics -- everything feels mounted to the surface rather than hovering above it.
+基于边框的容器结构（1px 实线 `#212121` 或 `#353535`）作为主要空间分隔，边框深浅经过调校，确保可见但不夺目。系统避免“悬浮卡片”风格——所有元素都仿佛附着于表面，而非悬空于其上。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到内容平台时，保持“深色红标内容编辑风”的视觉层次。用于亲子绘本前，先复核信息密度与主操作的可见性。
 
+### 做
+- 以无彩色灰阶为基础——保持纯粹中性，不添加任何暖色或冷色调
+- 一致使用电蓝色（`#0052ef`）作为所有交互元素的通用悬停/激活状态
+- 在显示标题 48px 及以上层级使用极端负字距（-2px 到 -4.48px）
+- 保持主要 CTA 为完整胶囊形（99999px 圆角），使用珊瑚红（`#f36458`）
+- 使用 IBM Plex Mono 上划线字体用于技术标签、标签和系统元数据
+- 通过界面底色（深到浅）来传达层级，而非使用阴影
+- 在深色画布上保持充足的垂直区域间距（64-120px）
+- 使用 `"cv01", "cv11", "cv12", "cv13", "ss07"` OpenType 特性进行显示字体设计
 
-
-**保留英文原文 · 待复核**
-
-### Do
-- Use the achromatic gray scale as the foundation -- maintain pure neutral discipline with no warm/cool tinting
-- Apply Electric Blue (`#0052ef`) consistently as the universal hover/active state across all interactive elements
-- Use extreme negative letter-spacing (-2px to -4.48px) on display headings 48px and above
-- Keep primary CTAs as full-pill shapes (99999px radius) with the coral-red (`#f36458`)
-- Use IBM Plex Mono uppercase for technical labels, tags, and system metadata
-- Communicate depth through surface color (dark-to-light) rather than shadows
-- Maintain generous vertical section spacing (64-120px) on the dark canvas
-- Use `"cv01", "cv11", "cv12", "cv13", "ss07"` OpenType features for display typography
-
-### Don't
-- Don't introduce warm or cool color tints to the neutral scale -- Sanity's grays are pure achromatic
-- Don't use drop shadows for elevation -- dark interfaces demand colorimetric depth
-- Don't apply border-radius between 13px and 99998px -- the system jumps from 12px (large card) directly to pill (99999px)
-- Don't mix the coral-red CTA with the electric blue interactive color in the same element
-- Don't use heavy font weights (700+) -- the system maxes out at 600 and only for 11px uppercase labels
-- Don't place light text on light surfaces or dark text on dark surfaces without checking the gray-on-gray contrast ratio
-- Don't use traditional offset box-shadows -- ring shadows (0 0 0 Npx) or border-based containment only
-- Don't break the tight line-height on headings -- 1.00-1.24 is the range, never go to 1.5+ for display text
+### 不做
+- 不在中性色系中引入暖色或冷色色调——Sanity 的灰色是纯粹的无彩色
+- 不使用阴影来表现层级——深色界面需要色度深度
+- 不在 13px 和 99998px 之间添加圆角——系统直接从 12px（大卡片）跳转到胶囊形（99999px）
+- 不将珊瑚红 CTA 与电蓝色交互色应用于同一元素
+- 不使用重字重（700+）——系统最大只使用 600，且仅限于 11px 的大写标签
+- 不在浅色背景上放置浅色文字，或在深色背景上放置深色文字，除非检查灰-灰对比度比例
+- 不使用传统偏移盒阴影——仅使用环形阴影（0 0 0 Npx）或基于边框的容器
+- 不破坏标题的紧凑行高——1.00-1.24 是范围，显示文本绝不能超过 1.5+
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
+### 断点
 
-
-**保留英文原文 · 待复核**
-
-### Breakpoints
-
-| Name | Width | Behavior |
+| 名称 | 宽度 | 行为 |
 |------|-------|----------|
-| Desktop XL | >= 1640px | Full layout, maximum content width |
-| Desktop | >= 1440px | Standard desktop layout |
-| Desktop Compact | >= 1200px | Slightly condensed desktop |
-| Laptop | >= 1100px | Reduced column widths |
-| Tablet Landscape | >= 960px | 2-column layouts begin collapsing |
-| Tablet | >= 768px | Transition zone, some elements stack |
-| Mobile Large | >= 720px | Near-tablet layout |
-| Mobile | >= 480px | Single-column, stacked layout |
-| Mobile Small | >= 376px | Minimum supported width |
+| 桌面 XL | >= 1640px | 全布局，最大内容宽度 |
+| 桌面 | >= 1440px | 标准桌面布局 |
+| 桌面紧凑 | >= 1200px | 略微压缩的桌面布局 |
+| 笔记本 | >= 1100px | 列宽减少 |
+| 平板横屏 | >= 960px | 2 列布局开始坍缩 |
+| 平板 | >= 768px | 过渡区域，部分元素堆叠 |
+| 大手机 | >= 720px | 接近平板的布局 |
+| 手机 | >= 480px | 单列堆叠布局 |
+| 小手机 | >= 376px | 最小支持宽度 |
 
-### Collapsing Strategy
-- **Navigation**: Horizontal links collapse to hamburger menu below 768px
-- **Hero typography**: Scales from 112px -> 72px -> 48px -> 38px across breakpoints, maintaining tight letter-spacing ratios
-- **Grid layouts**: 3-column -> 2-column at ~960px, single-column below 768px
-- **Card grids**: Horizontal scrolling on mobile instead of wrapping (preserving card aspect ratios)
-- **Section spacing**: Vertical padding reduces by ~40% on mobile (120px -> 64px -> 48px)
-- **Button sizing**: CTA pills maintain padding but reduce font size; ghost buttons stay fixed
-- **Code blocks**: Horizontal scroll with preserved monospace formatting
+### 压缩策略
+- **导航**：水平链接坍缩为下方汉堡菜单 768px
+- **首屏文字**：在断点间从 112px -> 72px -> 48px -> 38px 缩放，保持紧密的字间距比例
+- **网格布局**：3 列 -> 2 列在 ~960px，小于 768px 时为单列
+- **卡片网格**：在手机端采用水平滚动而非换行（保持卡片宽高比）
+- **节区间距**：在手机端垂直内边距减少约 ~40%（120px -> 64px -> 48px）
+- **按钮尺寸**：CTA 胶囊按钮保持内边距但减小字体大小；透明按钮保持固定
+- **代码块**：水平滚动并保留等宽格式
 
-### Mobile-Specific Adjustments
-- Full-bleed sections extend edge-to-edge with 16px internal gutters
-- Touch targets: minimum 44px for all interactive elements
-- Heading letter-spacing relaxes slightly at mobile sizes (less aggressive negative tracking)
-- Image containers switch from fixed aspect ratios to full-width with auto height
+### 移动端特定调整
+- 全屏区域边缘到边缘延伸，内部栏间距为 16px
+- 触摸目标：所有交互元素的最小尺寸为 44px
+- 标题字间距在移动端尺寸下略微放松（负字距不那么强烈）
+- 图片容器从固定宽高比切换为全宽，高度自动适应
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
-
-
-**保留英文原文 · 待复核**
-
-### Quick Color Reference
+### 快速颜色参考
 ```
 Background:      #0b0b0b (near-black canvas)
 Surface:         #212121 (elevated cards/containers)
@@ -418,28 +390,28 @@ Error:           #dd0000 (pure red)
 Light Surface:   #ededed / #ffffff (inverted sections)
 ```
 
-### Example Prompts
+### 示例提示
 
-**Landing page section:**
-"Create a feature section with a near-black (#0b0b0b) background. Use a 48px heading in Inter with -1.68px letter-spacing, white text. Below it, 16px body text in #b9b9b9 with 1.50 line-height. Include a coral-red (#f36458) pill button with white text and a secondary dark (#0b0b0b) pill button with #b9b9b9 text. Both buttons hover to #0052ef blue."
+**首屏区域：**
+"创建一个背景近黑色（#0b0b0b）的特性区域。使用 Inter 字体的 48px 大标题，字间距为 -1.68px，白色文字。其下方为 16px 正文内容，使用 #b9b9b9 字体，行高为 1.50。包含一个品红红色（#f36458）的胶囊按钮，白色文字，以及一个次要深色（#0b0b0b）的胶囊按钮，文字为 #b9b9b9。两个按钮悬停时变为 #0052ef 蓝色。"
 
-**Card grid:**
-"Build a 3-column card grid on a #0b0b0b background. Each card has a #212121 surface, 1px solid #353535 border, 6px border-radius, and 24px padding. Card titles are 24px white with -0.24px letter-spacing. Body text is 13px #b9b9b9. Add a 13px IBM Plex Mono uppercase tag in #797979 at the top of each card."
+**卡片网格：**
+"构建一个 3 列的卡片网格，背景为 #0b0b0b。每个卡片具有 #212121 的界面底色，1px 实心 #353535 边框，6px 圆角，以及 24px 内边距。卡片标题为 24px 白色，字间距为 -0.24px。正文文字为 13px #b9b9b9。在每个卡片顶部添加一个 13px IBM Plex Mono 大写标签，颜色为 #797979。"
 
-**Form section:**
-"Design a contact form on a #0b0b0b background. Inputs have #0b0b0b background, 1px solid #212121 border, 3px border-radius, 8px 12px padding, and #b9b9b9 placeholder text. Focus state shows a 2px blue (#0052ef) ring. Submit button is a full-width coral-red (#f36458) pill. Include a 13px #797979 helper text below each field."
+**表单区域：**
+"在 #0b0b0b 背景上设计一个联系表单。输入框具有 #0b0b0b 背景，1px 实线 #212121 边框，3px 圆角，8px 12px 内边距，以及 #b9b9b9 占位符文本。聚焦状态显示一个 2px 蓝色（#0052ef）环。提交按钮是一个全宽的珊瑚红（#f36458）胶囊形按钮。每个字段下方包含一个 13px #797979 提示文本。"
 
-**Navigation bar:**
-"Create a sticky top navigation on #0b0b0b with backdrop blur. Left: brand text in 15px white. Center/right: nav links in 16px #b9b9b9 that hover to blue. Far right: a coral-red (#f36458) pill CTA button. Bottom border: 1px solid #212121."
+**导航栏：**
+"在 #0b0b0b 上创建一个固定在顶部的导航栏，带有背景模糊效果。左侧：品牌文字使用 15px 白色。中心/右侧：导航链接使用 16px #b9b9b9，悬停时变为蓝色。最右侧：一个珊瑚红（#f36458）胶囊形的 CTA 按钮。底部边框：1px 实线 #212121。"
 
-### Iteration Guide
-1. **Start dark**: Begin with `#0b0b0b` background, `#ffffff` primary text, `#b9b9b9` secondary text
-2. **Add structure**: Use `#212121` surfaces and `#353535` borders for containment -- no shadows
-3. **Apply typography**: Inter (or Space Grotesk) with tight letter-spacing on headings, 1.50 line-height on body
-4. **Color punctuation**: Add `#f36458` for CTAs and `#0052ef` for all hover/interactive states
-5. **Refine spacing**: 8px base unit, 24-32px within sections, 64-120px between sections
-6. **Technical details**: Add IBM Plex Mono uppercase labels for tags and metadata
-7. **Polish**: Ensure all interactive elements hover to `#0052ef`, all buttons are pills or subtle 5px radius, borders are hairline (1px)
+### 迭代指南
+1. **深色模式启动**：以 `#0b0b0b` 背景色，`#ffffff` 主体文字，`#b9b9b9` 次级文字为起点
+2. **添加结构**：使用 `#212121` 表面色和 `#353535` 边框进行容器界定——无需阴影
+3. **应用排版**：使用 Inter（或 Space Grotesk），标题采用紧密字距，正文采用 1.50 行高
+4. **色彩强调**：为 CTA 添加 `#f36458`，为所有悬停/交互状态添加 `#0052ef`
+5. **优化间距**：8px 基础单位，24-32px 用于模块内，64-120px 用于模块间
+6. **技术细节**：为标签和元数据添加 IBM Plex Mono 上划线标签
+7. **打磨细节**：确保所有交互元素悬停至 `#0052ef`，所有按钮为胶囊形或轻微 5px 圆角，边框为细线 (1px)
 
 ## 设计词元原值
 

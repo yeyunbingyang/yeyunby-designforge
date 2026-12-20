@@ -1,31 +1,27 @@
 # Tesla · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　让整幅汽车摄影承担页面背景，悬浮的精简配置控件随选择更新金额。
 
+特斯拉的网站是一场彻底的减法实践——一个数字展厅，产品是全部，界面几乎为零。页面以全视口首屏主视觉开启，整屏充满电影感的汽车摄影：三辆汽车排列在抛光混凝土地面上，背景是朦胧的城市天际线，上方悬浮着一个车型名称，采用半透明白色字体。没有装饰边框，没有渐变，没有图案，没有阴影。界面仅提供最基本的导航结构以不干扰用户。每一个非产品图像的像素都是留白，这种克制正是设计系统最有力的表达。
 
+色彩哲学几乎极简：主要操作按钮使用单一蓝色（`#3E6AE1`），文本层级采用三种深灰色，其余部分均为白色。全部情感张力由摄影承担——广阔的风景镜头、工作室灯光下的车辆特写、以及充满氛围的环境构图，贯穿每个视口高度的区域，从边缘延伸至边缘。UI元素融入画面之中。导航栏悬浮在首屏之上，无可见背景、边框或阴影——TESLA标识和五个导航标签仅存在于空间中，依靠其下方的内容提供足够的对比度。
 
-**中文初译与保留英文 · 待复核**
+字体最近从 Gotham 转换为 Universal Sans —— 一个自定义字体族，分为“显示”系列用于标题，“文本”系列用于正文和 UI 元素 —— 将网站、移动应用以及车载软件统一为一种一致的视觉语言。显示变体以 40px 字重 500 渲染首屏主视觉标题，而文本变体则负责导航（14px/500）和正文内容（14px/400）。该字体兼具几何精确性与略微的人文末端，呈现出一种精心设计而非随意创作的质感，完全契合特斯拉“技术无需自我宣告”的品牌调性。没有文字阴影，没有文字渐变，没有装饰性排版处理。每个字形仅通过清晰度获得其应有的位置。
 
-Tesla's website is an exercise in radical subtraction — a digital showroom where the product is everything and the interface is almost nothing. The page opens with a full-viewport hero that fills the entire screen with cinematic car photography: three vehicles arranged on polished concrete against a hazy cityscape sky, with a single model name floating above in translucent white type. There are no decorative borders, no gradients, no patterns, no shadows. The UI exists only to provide just enough navigational structure to get out of the way. Every pixel that isn't product imagery is white space, and that restraint is the design system's most powerful statement.
-
-颜色哲学几乎是 灰白:一个蓝色(`#3E6AE1`),对于主要的行动呼吁,对于文本等级来说,三阴暗灰色,对于其他一切来说,则白. 整个情感字重由摄影——漫展的景观镜头,工作室的光线车辆简介,以及大气环境组成,这些元素跨越每个景点-高通段,向边缘延伸至边缘. 紫外线界面框架溶解成图像 导航栏在首屏上方浮出水面,没有明显的背景,边框,或者阴影——即: TESLA 字标记和五个导航标签在空间中就存在,信任它们下面的内容来提供足够的对比.
-
-Typography recently transitioned from Gotham to Universal Sans — a custom family split into "Display" for headlines and "Text" for body/UI elements — unifying the website, mobile app, and in-car software into a single typographic voice. The Display variant renders hero titles at 40px weight 500, while the Text variant handles everything from navigation (14px/500) to body copy (14px/400). The font carries a geometric precision with slightly humanist terminals that feels engineered rather than designed — exactly matching Tesla's brand identity of technology that doesn't need to announce itself. There are no text shadows, no text gradients, no decorative type treatments. Every letterform earns its place through clarity alone.
-
-**关键特征 :**
-- Full-viewport hero sections (100vh) dominated by cinematic car photography with minimal overlay UI
-- Near-zero UI decoration: no shadows, no gradients, no borders, no patterns anywhere on the page
-- Single accent color — Electric Blue (`#3E6AE1`) — used exclusively for primary CTA buttons
-- 通用三指字体家族( Display + Text) 统一网络, app, 和车内接口
-- 摄影-第一演示,产品图像具有所有的情感字重
-- 冷冻玻璃导航概念 transparent/ 浮在首屏内容之上的白色导航
-- 0.33s 立方位比对转换为所有交互状态变化的通用时间
-- 由木马驱动的首屏, 带有点指标和边缘箭头导航, 用于多个车辆展示
-- “问一个问题” 持续聊天人栏, 固定在视图底端
+**关键特性：**
+- 全视口首屏区域（100vh）以电影级汽车摄影为主，UI 覆盖层极简
+- 接近零的 UI 装饰：页面任何位置均无阴影、无渐变、无边框、无图案
+- 单一强调色 —— 电蓝色（`#3E6AE1`）—— 仅用于主操作按钮
+- Universal Sans 字体族（显示 + 文本）统一网站、应用和车载界面
+- 以摄影为核心的表现形式，产品影像承载全部情感张力
+- 采用磨砂玻璃风格的导航概念，透明/白色导航栏浮于首屏内容之上
+- 0.33s 使用 cubic-bezier 过渡作为所有交互状态变化的通用时序
+- 以轮播驱动的首屏，配备圆点指示器和边缘箭头导航，用于展示多款车辆
+- “提问”持续存在的聊天机器人栏，固定在视口底部
 
 ## 配色
 
@@ -43,38 +39,36 @@ Typography recently transitioned from Gotham to Universal Sans — a custom fami
 | `palette-8` | `#EEEEEE` | `原文色板` |
 | `palette-9` | `#D0D1D2` | `原文色板` |
 
-**中文初译与保留英文 · 待复核**
+### 主要颜色
+- **电蓝色** (`#3E6AE1`): 主操作按钮背景色 —— 一种自信且中等饱和度的蓝色 (rgb 62, 106, 225)，在整个界面中是唯一具有色彩的元素。仅用于“立即订购”及其他主要操作按钮
+- **纯白色** (`#FFFFFF`): 所有界面底色、面板、导航栏及次级按钮填充的主背景色 —— 为摄影内容提供呼吸空间的画布
 
-### 主要
-- **Electric Blue** (`#3E6AE1`): Primary CTA button background — a confident, mid-saturation blue (rgb 62, 106, 225) that stands alone as the only chromatic color in the entire interface. Used exclusively for "Order Now" and other primary action buttons
-- **纯白** (`#FFFFFF`:所有表面,面板,导航,和二级按钮的主要背景颜色填充——让摄影呼吸的页面底色
+### 次要色与强调色
+- **促销蓝** (`#3E6AE1`): 蓝色也用于促销文本（"0% APR 可用"），在首屏影像上以与主操作按钮相同的色调呈现，建立激励信息与行动之间的视觉关联
+- 不存在次级强调色。特斯拉刻意避免色彩多样性，以维持极致的视觉纪律
 
-### 中学和中学
-- **宣传蓝** (`#3E6AE1`:蓝色也用于宣传文本(")0% 与CTA相同, 将首屏形象展示在影片上,
-- No secondary accent colors exist. Tesla deliberately avoids color variety to maintain extreme visual discipline
+### 界面底色与背景
+- **白画布** (`#FFFFFF`): 首屏背景、导航面板、下拉菜单以及所有界面底色容器
+- **浅灰** (`#F4F4F4`): 用于区隔板块的细微替代底色 —— 与纯白色几乎无差异的微弱变化 (rgb 244, 244, 244)
+- **碳黑** (`#171A20`): 用于首屏文字叠加和可能的深色模式场景的深色底色 (rgb 23, 26, 32) —— 带有蓝色底调的暖色近黑色
+- **磨砂玻璃** (`rgba(255, 255, 255, 0.75)`): 用于滚动时导航背景的半透明白色，配合 backdrop-filter 效果
 
-### 表面背景( B)
-- **White Canvas** (`#FFFFFF`): Page background, navigation panel, dropdown menus, and all surface containers
-- **浅灰** (`#F4F4F4`: 细微的可换表面,用于区块的分化——几乎看不到纯白色的转变(rgb) 244, 244, 244)
-- **碳暗线** (`#171A20`: 首屏文字覆盖和潜在暗模式背景的暗表面颜色(rgb) 23, 26, 32)——一个温暖的近黑,带有蓝色底色的.
-- **冰冻玻璃** (`rgba(255, 255, 255, 0.75)`: 用于导航的半透明白色 backdrop-filter 滚动上的效果
+### 中性色与文本
+- **碳黑** (`#171A20`): 主标题和导航文字 —— 最深的文字值 (rgb 23, 26, 32)，用于模型名称、导航标签和浅色背景上的首屏标题
+- **灰银** (`#393C41`): 正文内容和次要内容 (rgb 57, 60, 65) —— 默认段落颜色，略暖于纯灰色
+- **银灰** (`#5C5E62`): 三级文字，用于子链接和次要导航链接，如“学习”和“下单” (rgb 92, 94, 98)
+- **银雾** (`#8E8E8E`): 输入框中的占位文字及禁用状态下的文字 (rgb 142, 142, 142)
+- **云灰** (`#EEEEEE`): 浅色边框和分隔线 (rgb 238, 238, 238)
+- **浅银色** (`#D0D1D2`): 轻微的 UI 边框与分隔（rgb 208, 209, 210）
 
-### 中立文本( T)
-- **Carbon Dark** (`#171A20`): Primary heading and navigation text — the darkest text value (rgb 23, 26, 32), used for model names, nav labels, and hero titles on light backgrounds
-- **Graphite** (`#393C41`): Body text and secondary content (rgb 57, 60, 65) — the default paragraph color, slightly warmer than pure gray
-- **皮尔特** (`#5C5E62`: 子链接的三级文本,二级导航链接如"Learn"和"Order"(rgb) 92, 94, 98)
-- **银雾** (`#8E8E8E`: 输入字段和禁用状态中的占位符文本(rgb) 142, 142, 142)
-- **云灰色** (`#EEEEEE`: 轻边框和分隔线(rgb) 238, 238, 238)
-- **淡银** (`#D0D1D2`:亚基边界和划界(rgb) 208, 209, 210)
-
-### 语义和调值
-- Tesla's marketing site avoids semantic color coding (no green/red/yellow status indicators). Error, success, and warning states follow standard browser defaults in form contexts
-- 蓝色的CTA(`#3E6AE1`)作为唯一的交互式颜色信号
+### 语义与强调色
+- 特斯拉的营销网站避免使用语义化色彩编码（不使用绿色/红色/黄色状态指示）。错误、成功和警告状态在表单场景中遵循标准浏览器默认设置
+- 蓝色的主操作按钮 (`#3E6AE1`) 是唯一的交互性色彩信号
 
 ### 渐变系统
-- 接口中任何地方都不使用梯度
-- Depth is achieved entirely through photography, whitespace, and the binary contrast between full-bleed imagery and clean white surfaces
-- 导航通过不透明(冷冻玻璃效应)而不是梯度或阴影实现层化
+- 整个界面中不使用任何渐变
+- 深度感完全通过摄影、留白，以及全屏图像与纯净白色表面之间的二元对比实现
+- 导航通过透明度（磨砂玻璃效果）实现层级感，而非使用渐变或阴影
 
 ## 字体排版
 
@@ -84,33 +78,31 @@ Typography recently transitioned from Gotham to Universal Sans — a custom fami
 |---|---|---|---|---|---|
 | `heading` | `Universal Sans Display` | `40px` | `500` | `48px` | `normal` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **显示**: `Universal Sans Display`, -apple-system, Arial, sans-serif 用于首屏头衔和大型模型名称。 sans-serif 精确的工程比例,最近替换 Gotham 统一 Tesla数字生态系统(网站、移动应用程序、车辆界面)
-- **文本/UI 数据**: `Universal Sans Text`, -apple-system, Arial, sans-serif 用于导航、机身复制、按钮和所有UI文本。优化可视性,尺寸较小,比例略大于“显示”变体
-- **No OpenType features** detected — typography is completely unembellished
-- **No italic variants** observed on the marketing site
+- **显示字体**：`Universal Sans Display`, -apple-system, Arial, sans-serif — 用于首屏标题和大型型号名称。一种几何无衬线字体，比例经过精确设计，最近已取代 Gotham，以统一特斯拉的数字生态（网站、移动应用、车辆界面）
+- **文本/UI 字体**：`Universal Sans Text`, -apple-system, Arial, sans-serif — 用于导航、正文、按钮以及所有 UI 文本。在较小字号下优化可读性，字形比例略宽于显示字体版本
+- **未检测到 OpenType 特性** — 字体完全无修饰
+- **在营销网站上未观察到斜体变体**
 
-### 字号层级
+### 层级
 
-| Role | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字号 | 字重 | 行高 | 字距 | 说明 |
 |------|------|--------|-------------|----------------|-------|
-| Hero Title | 40px (2.50rem) | 500 | 48px (1.20) | normal | Universal Sans Display, white on dark hero imagery |
-| Product Name | 17px (1.06rem) | 500 | 20px (1.18) | normal | Universal Sans Text, model names in nav panel and cards |
-| Nav Item | 14px (0.88rem) | 500 | 16.8px (1.20) | normal | Universal Sans Text, primary navigation labels |
-| Body Text | 14px (0.88rem) | 400 | 20px (1.43) | normal | Universal Sans Text, paragraph and descriptive content |
-| Button Label | 14px (0.88rem) | 500 | 16.8px (1.20) | normal | Universal Sans Text, CTA button text |
-| Sub-link | 14px (0.88rem) | 400 | 20px (1.43) | normal | Tertiary links (Learn, Order, Experience) |
-| Promo Text | 22px (1.38rem) | 400 | 20px (0.91) | normal | White promotional text on hero ("0% APR Available") |
-| Category Label | 16px (est.) | 500 | — | normal | White text labels on category cards ("Sport Sedan") |
+| 首屏主标题 | 40px (2.50rem) | 500 | 48px (1.20) | 正常字重 | Universal Sans Display，深色背景上白色文字，搭配主视觉图片 |
+| 产品名称 | 17px (1.06rem) | 500 | 20px (1.18) | 正常字重 | Universal Sans Text，导航面板及卡片中的型号名称 |
+| 导航项 | 14px (0.88rem) | 500 | 16.8px (1.20) | 正常字重 | Universal Sans Text，主要导航标签 |
+| 正文 | 14px (0.88rem) | 400 | 20px (1.43) | 正常 | Universal Sans Text，段落和说明性内容 |
+| 按钮标签 | 14px (0.88rem) | 500 | 16.8px (1.20) | 正常 | Universal Sans Text，CTA按钮文字 |
+| 次级链接 | 14px (0.88rem) | 400 | 20px (1.43) | 正常 | 三级链接（学习、下单、体验） |
+| 促销文本 | 22px (1.38rem) | 400 | 20px (0.91) | 正常 | 首屏白色促销文本（“0% APR 可用”） |
+| 分类标签 | 16px (估) | 500 | — | 正常 | 分类卡片上的白色标签文字（“运动轿跑”） |
 
-### 原则
-- **"Normal" letter-spacing everywhere**: Unlike most modern tech brands that use negative tracking for headlines, Tesla uses default letter-spacing at every level. This reflects a philosophy that the typeface should speak for itself without manipulation
-- **字重限制**:只有两个字重出现—— 500 (中)标题/UI和 400 (正规)身体。700),无光(300)系统避免了打字剧情.
-- **统一字体大小**: 多数UI 文本集群, 地点: 14px 仅拥有首屏头衔( E)40px)和促销文本(22px) 断开。这种极端的统一性创造了一种设计的一致性感。
-- **显示文本分割**:双变体系统(Display for hero,Text for UI)产生细微的光学校正,没有明显的结构差异——它们在不同尺寸上作为相同的型号出现.
-- **No text transforms**: No uppercase text appears in the main navigation or CTAs — the lowercase approach reinforces Tesla's understated confidence
+### 排版原则
+- **“正常”字间距处处一致**：与大多数现代科技品牌在标题中使用负字距不同，特斯拉在所有层级均采用默认字间距。这体现了一种理念，即字体应独立表达自身，无需人为干预
+- **字重限制**：仅出现两种字重 — 500（中等）用于标题/UI，400（常规）用于正文。不使用粗体（700），不使用细体（300）。系统避免了字体上的戏剧性表现
+- **统一字体大小**：大多数 UI 文本集群采用 14px，仅有首屏标题（40px）和促销文本（22px）例外。这种极致的统一性带来了工程化一致性的感受
+- **显示体与文本体分离**：双变体系统（首屏使用显示体，UI使用文本体）在视觉上实现微妙的光学校正，而无明显的风格差异 — 它们看起来是同一种字体在不同尺寸下的表现
+- **无文本转换**：主导航或CTA中不出现大写文本 — 采用小写风格强化了特斯拉低调自信的气质
 
 ## 组件与状态
 
@@ -120,82 +112,80 @@ Typography recently transitioned from Gotham to Universal Sans — a custom fami
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-4} · 背景色 #3E6AE1 · 文字色 #FFFFFF · 内边距 4px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
-All buttons use barely-rounded rectangles (4px border-radius) — creating a sharp, technical aesthetic that mirrors the precision of the vehicles.
+所有按钮均使用几乎无圆角的矩形（4px 边距）—— 形成锐利、技术化的外观，呼应车辆的精准特性
 
-**Primary CTA** — The main action button:
-- Default: bg `#3E6AE1` (Electric Blue), text `#FFFFFF`, fontSize 14px, fontWeight 500, padding 4px with inner content centering, borderRadius 4px, minHeight 40px, width 200px
-- 边框 : 3px 固态 transparent (保留焦点/活动边框动画的空间)
-- 框阴影 : `rgba(0,0,0,0) 0px 0px 0px 2px inset` (静时隐身,动画显眼)
-- 过渡 : `border-color 0.33s, background-color 0.33s, color 0.33s, box-shadow 0.25s`
-- 弯腰:蓝色背景的微妙暗化
-- 用于: "现在命令"行动呼吁
+**主操作按钮** — 主要行动按钮：
+- 默认状态：背景色 `#3E6AE1`（电蓝色），文字 `#FFFFFF`，fontSize 14px，fontWeight 500，padding 4px，内容居中对齐，borderRadius 4px，minHeight 40px，width 200px
+- 边框：3px 实线透明（预留焦点/激活状态边框动画的空间）
+- 盒阴影：`rgba(0,0,0,0) 0px 0px 0px 2px inset`（未聚焦时不可见，聚焦时动画变为可见）
+- 过渡效果：`border-color 0.33s, background-color 0.33s, color 0.33s, box-shadow 0.25s`
+- 悬停状态：蓝色背景轻微变暗
+- 用途：用于“立即下单”的行动号召
 
-**中学** - 备选动作按钮:
-- 默认: bg `#FFFFFF`文本中,请输入 `#393C41` (图形),与主的尺寸和边框模式相同
-- 过渡:与初级(0.33s)
-- 用于: 与初级CTA同时进行的“View编目”
+**次要行动按钮** — 另一种行动按钮：
+- 默认状态：背景色 `#FFFFFF`，文字 `#393C41`（灰黑色），尺寸和边框样式与主按钮相同
+- 过渡效果：与主按钮完全一致（0.33s）
+- 用途：与主行动按钮并列使用，用于“查看库存”
 
-**导航按钮** ——顶部导航器件:
-- Default: bg transparent, text `#171A20` (Carbon Dark), fontSize 14px, fontWeight 500, borderRadius 4px, padding 4px 16px, minHeight 32px
-- 过渡 : `color 0.33s, background-color 0.33s`
-- 积极/扩大:微妙的背景突出
-- 用于:"汽车","能源","查尔格","发现","跳"
+**导航按钮** — 顶部导航项：
+- 默认状态：背景透明，文字 `#171A20`（碳黑色），字体大小 14px，字重 500，圆角 4px，内边距 4px 16px，最小高度 32px
+- 过渡效果：`color 0.33s, background-color 0.33s`
+- 激活/展开状态：背景轻微高亮
+- 用途：用于“车辆”、“能源”、“充电”、“探索”、“商店”等
 
-**文本链接** 内在行动:
-- Default: text `#5C5E62` (Pewter), fontSize 14px, fontWeight 400, no background, no border
-- 挂起: 下划线装饰 box-shadow 过渡
-- 过渡 : `box-shadow 0.33s cubic-bezier(0.5, 0, 0, 0.75), color 0.33s`
-- 用于: 滴水面板中的"Learn","Order","Experience","New","Pre-own"链接
+**文本链接** — 内容中的行动项：
+- 默认状态：文字 `#5C5E62`（银色），字体大小 14px，字重 400，无背景，无边框
+- 悬停状态：添加下划线装饰，并带有盒阴影过渡
+- 过渡：`box-shadow 0.33s cubic-bezier(0.5, 0, 0, 0.75), color 0.33s`
+- 用途：用于“Learn”、“Order”、“Experience”、“New”、“Pre-Owned”链接在下拉面板中的显示
 
 ### 卡片与容器
 
-**车辆卡** (导航仪):
-- Background: transparent (inherits panel white)
-- 边框:无
-- Shadow: none
-- 内容:车辆图像(transparent PNG)+ 模型名称以以下+两个文本链接为中心
-- 版式 : 3- 下拉面板内的柱状网格
-- 牌本身上没有悬浮动画——交互是通过下面的文本链接
+**车辆卡片**（导航面板）：
+- 背景：透明（继承面板白色）
+- 边框：无
+- 阴影：无
+- 内容：车辆图片（透明PNG）+ 模型名称居中置于其下方 + 两个文本链接
+- 布局：下拉面板内的 3 列网格
+- 车辆卡片本身无悬停动画——交互通过下方的文本链接完成
 
-**类别卡** (主页下一节):
-- Background: full-bleed landscape photography
-- 边界半径: 大约 12px (微细四舍五入)
-- 重叠流:隐藏( 剪切图像到圆角)
-- 文字:左上角的白色标签("运动轿车","Midsize SUV")
-- Size: large format, approximately 2:1 aspect ratio
-- No shadow, no border, no overlay gradient — text relies on image darkness for contrast
+**类别卡片**（首页下半部分）：
+- 背景：全屏横版摄影作品
+- 圆角：约 12px（轻微圆润）
+- 超出内容：隐藏（裁剪图像至圆角）
+- 文字：左上角白色标签（“Sport Sedan”、“Midsize SUV”）
+- 尺寸：大尺寸，约 2:1 的宽高比
+- 无阴影、无边框、无叠加渐变——文字依靠图像的深浅实现对比
 
-### 输入框与表单
-- Background: transparent
-- 文字颜色 color: `#171A20` (卡本黑暗)
-- 占位符 color: `#8E8E8E` (银雾)
-- 边框:最小, 继承浏览器默认的
-- 字体: 通用三色文字, 14px
-- "问一个问题"的聊天员输入栏坐落在景点底部,底部有干净的白色背景和微妙的边框
+### 输入与表单
+- 背景：透明
+- 文字颜色：`#171A20`（Carbon Dark）
+- 占位色：`#8E8E8E`（银雾）
+- 边框：极简，继承浏览器默认样式
+- 字体：Universal Sans Text，14px
+- “提问”聊天机器人输入栏位于视口底部，背景为纯净白色，带有细微边框
 
 ### 导航
-- **桌面**: 以水平导航为中心 TESLA 左侧的字签(空格大写字母),中和的5个类别按钮,以及右侧的3个图标按钮(帮助, global/language, count)
-- **Background**: White (transitions from transparent over dark hero to opaque white on scroll via class toggle `tds-site-header--white-background`)
-- **Dropdown panel**: Full-width white panel with 3-column vehicle grid + right sidebar text links, no shadow, no border — appears seamlessly below the nav
-- **Sticky behavior**: `sticky-without-slide` class — stays at top without slide-in animation
-- **手机**:汉堡崩塌模式
-- **No visible separator** between nav and content — the nav blends with the hero
+- **桌面端**：水平居中导航栏，左侧为 TESLA 字样标志（大写空格分隔字母），中间五个分类按钮居中对齐，右侧为三个图标按钮（帮助、地球/语言、账户）
+- **背景**：白色（通过类切换 `tds-site-header--white-background`，从透明的深色首屏渐变过渡到完全不透明的白色，随滚动触发）
+- **下拉面板**：全宽白色面板，包含 3 列车辆网格 + 右侧文本链接，无阴影，无边框 —— 无缝出现在导航栏下方
+- **固定行为**：`sticky-without-slide` 类 —— 固定在顶部，无滑入动画
+- **移动端**：汉堡菜单收起模式
+- **导航与内容之间无可见分隔线** —— 导航栏与首屏自然融合
 
-### 图像处理
-- **Hero**: Full-viewport (100vh) sections with cinematic photography — edge-to-edge, no padding, no margin
-- **车辆图像**: Transparent PNG 以白色背景制作 降级面板,工作室质量 3/4 角度射击
-- **类别卡**: 景观摄影, 大约 2:1 圆角比例(12px)
-- **木马**: 自动推进点指标(3 点)和左/右箭头在边缘导航
-- **Lazy loading**: Below-fold sections use lazy loading, rendering as blank white until scrolled into view
+### 图片处理规范
+- **首屏**：全视口（100vh）区域，采用电影级摄影，边缘到边缘，无内边距，无外边距
+- **车辆图片**：在下拉面板白色背景上以透明 PNG 形式呈现，为摄影级 3/4 角度拍摄画面
+- **分类卡片**：风光摄影，比例约为 2:1，圆角 (12px)
+- **轮播图**：自动前进，带有圆点指示器（3 个圆点），在边缘提供左右箭头导航
+- **懒加载**：折叠区域以下内容采用懒加载，直到滚动进入视图前显示为空白白色
 
-### 持续聊天栏
-- 连接到下方, 可见于所有区域
-- 白色背景, 带有细微的边框
-- 包含:聊天图标+“询问”标签+占位符文本(“什么是狗模式?” )+发送图标+“今天的驱动器时间表”二级 CMA
-- 计划CTA有带纹/蓝色图标的强调色
+### 持续存在的聊天栏
+- 固定在视口底部，所有部分均可见
+- 白色背景，带有细微边框
+- 包含：聊天图标 + “提问”标签 + 占位文本（“Dog Mode 是什么？”）+ 发送图标 + “今天预约试驾”次级 CTA
+- 预约 CTA 使用青色/蓝色图标强调色
 
 ## 布局与间距
 
@@ -208,157 +198,139 @@ All buttons use barely-rounded rectangles (4px border-radius) — creating a sha
 | `space-12` | `12px` |
 | `space-16` | `16px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px
-- **共同价值**: 8px (0.5rem), 16px (1rem), 21.44px (1.34rem)
-- **按钮绑定**: 4px 内容以弹性箱为中心, 4px 16px 导航项目
-- **分区编栏**: 内容垂直居中的全部视图端口部分
-- **纸牌间隙**大约 16px 类别卡之间的间距
+- **基础单位**：8px
+- **通用值**：8px (0.5rem)，16px (1rem)，21.44px (1.34rem)
+- **按钮内边距**：4px（最小外边距），通过 flexbox 实现内容居中，4px 16px 用于导航项
+- **节区内边距**：全视口区域，内容垂直居中
+- **卡片间距**：分类卡片之间间距约为 16px
 
 ### 网格与容器
-- **最大宽度**大约 1383px (大多数内容使用的全视图宽度)
-- **首屏们**:满血,边缘对尖, 100vh 节次
-- **导航面板**: 3- 右配文本边栏的车辆卡的列网格(~70/30 拆分)
-- **类别卡**: 2- 上水平布局(大左卡+小右卡)
+- **最大宽度**：约为 1383px（大多数内容使用全视口宽度）
+- **首屏主视觉**：全屏覆盖，边缘到边缘，100vh 区域
+- **导航面板**：车辆卡片采用 3 列网格，右侧对齐文本侧边栏（约 70/30 分割）
+- **分类卡片**：2及以上水平布局（左侧大卡片 + 右侧小卡片）
 
-### 留白规则
-Tesla uses whitespace as a luxury signal. The generous vertical spacing between sections (each section is a full viewport height) means you can only see one "message" at a time — one car, one model name, one CTA pair. This creates a gallery-like browsing experience where each scroll is a deliberate transition, not a continuous feed. White space is not empty — it's the frame that elevates each vehicle to the status of art piece.
+### 空白空间设计哲学
+特斯拉将空白空间作为奢华信号。各部分之间 generous 的垂直间距（每个部分高度为全视口高度）意味着你每次只能看到一条“信息”——一辆车、一个车型名称、一对主操作按钮。这营造出一种类似画廊的浏览体验，每一次滚动都是一次刻意的过渡，而非连续的流式内容。空白空间并非空无一物——它是提升每辆车至艺术品地位的框架。
 
-### 圆角层级
-| Value | Context |
+### 圆角尺寸层级
+| 价值 | 上下文 |
 |-------|---------|
-| 0px | Most elements — sharp edges are the default |
-| 4px | Buttons (primary, secondary, nav items) — barely perceptible rounding |
-| ~12px | Category cards — noticeable but restrained rounding on larger surfaces |
-| 50% | Carousel dot indicators — perfect circles |
+| 0px | 大多数元素——默认为锐利边缘 |
+| 4px | 按钮（主按钮、次按钮、导航项）——几乎不可察觉的圆角 |
+| ~12px | 分类卡片——在较大表面上有明显但克制的圆角 |
+| 50% | 轮播点指示器——完美的圆形 |
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |-------|-----------|-----|
-| Level 0 (Flat) | No shadow, no border | Default state for all elements — cards, panels, buttons at rest |
-| Level 1 (Frost) | `rgba(255,255,255,0.75)` backdrop | Navigation bar on scroll — frosted glass transparency |
-| Level 2 (Overlay) | `rgba(128,128,128,0.65)` | Modal overlays and region/cookie popups |
-| Level 3 (Subtle) | `rgba(0,0,0,0.05)` | Minimal shadow hints on rare hover states |
+| 第 0 级（平面）| 无阴影，无边框 | 所有元素的默认状态——卡片、面板、按钮在静止时的状态 |
+| 第 1 级（霜感）| `rgba(255,255,255,0.75)` 背景 | 滚动时导航栏——采用磨砂玻璃透明效果 |
+| 第 2 级（覆盖层）| `rgba(128,128,128,0.65)` | 用于模态覆盖层和区域/Cookie 弹窗 |
+| 第 3 级（轻微）| `rgba(0,0,0,0.05)` | 在极少数悬停状态下有极小的阴影提示 |
 
-### 影子哲学
-Tesla其高程方法本质上是"无"的,网站避免了完全在主界面中的框阴影. 深度通过三种备选策略进行沟通:
-1. **Z-index 层层**: 数据 sticky 导航通过定位而不是阴影 置于首屏的高度
-2. **Opacity-based transparency**: The frosted glass nav and overlay modals use background-color opacity rather than shadow to indicate layering
-3. **Photography-as-depth**: The full-bleed images create their own visual depth through perspective, lighting, and composition — making UI shadows redundant
+### 阴影哲学
+特斯拉对层级的处理本质上是“无”。网站在其主要界面中完全避免使用盒阴影。深度通过三种替代策略来传达：
+1. **Z轴分层**：固定导航通过定位置于首屏内容之上，而非依赖阴影
+2. **基于透明度的透明效果**：磨砂玻璃导航和覆盖层模态框使用背景色透明度而非阴影来表示层级
+3. **摄影作为深度表达**：全屏图片通过透视、光影和构图自身创造视觉深度，使UI阴影变得多余
 
 ### 装饰性深度
-- 铀浓缩物元素没有梯度、光线或大气影响
-- 首屏形象本身提供了所有视觉丰富的——日落天空,汽车表面反射光,工作室照明的地面阴影.
-- 旋转木马箭头按钮使用半透明的白色背景,在首屏图像上方漂浮,而不会破坏图像
+- 无任何UI元素的渐变、发光或大气效果
+- 首屏影像本身提供了全部视觉丰富性——夕阳天空、车辆表面的反射光、摄影棚灯光产生的地面阴影
+- 卡片箭头按钮使用半透明白色背景浮现在首屏影像之上，不破坏其视觉完整性
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到车型展示时，保持“全屏摄影极简浮控”的视觉层次。用于多列报表前，先复核信息密度与主操作的可见性。
 
+### 做
+- 让摄影主导每一屏——产品即是设计
+- 仅使用电蓝色（`#3E6AE1`）作为主操作按钮的颜色，绝不用于装饰用途
+- 保持全视口高度的主内容区块——每屏仅传达一个信息点
+- 字体字重仅使用 400-500 — 不使用粗体，不使用细体，不使用极端字重
+- 所有交互元素使用 4px 圆角 — 精准优于玩味
+- 信任留白作为高级信号 — 从未因为空间空置就填满可用空间
+- 所有过渡效果保持 0.33s — 动效的一致性与色彩的一致性同等重要
+- 产品展示使用透明 PNG 车辆图片置于白色背景上
+- 模型名称下方水平居中放置主操作按钮 — 垂直节奏为：模型 → 副标题 → 按钮
+- 保持显示字体/文本字体的区分 — 显示字体仅用于首屏级文本，文本字体用于其余所有内容
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- Let photography dominate every screen — the product IS the design
-- 使用电色蓝色( U)`#3E6AE1`专门用于初级协定——绝不用于装饰目的
-- 维护主要内容块的视图高强度区域——每个屏幕一个消息
-- 保持打字的字重 400-500 仅此而已,没有大胆,没有光线,没有极端
-- 使用 4px border-radius 对所有交互式要素的精确度而不是玩耍度
-- 相信白空间是一种奢侈的信号——永远不要因为空空而填充可用的空间
-- 保持所有过渡 0.33s ——运动的一致性与颜色的一致性同样重要.
-- 使用 transparent 白色背景的巴布亚新几内亚车辆图像,用于产品展示
-- 横向居于模型名称下的CTA中心——垂直节奏为模型 +字幕 → 按钮
-- Maintain the Display/Text font split — Display for hero-scale text only, Text for everything else
-
-### 应避免的做法
-- 将阴影添加到任何元素中——通过阴影的升华与平面,画廊美学相矛盾
-- Use more than one chromatic color besides the blue CTA — the palette is intentionally monochrome-plus-one
-- 将梯度,图案,或装饰背景应用到表面——白色和摄影是唯一的背景
-- 使用大于 40px 网络上——连首屏的尺度,印刷都刻意加以限制.
-- Add borders to cards or containers — separation is achieved through spacing, not lines
-- 使用大写文本转换—— Tesla'信心通过小写平静来表达
-- 引入圆形溢出按钮或大型边框线条—— 4px 半径是故意的,准确的
-- 以其他类型面来覆盖世界三星家族——跨平台一致性是一个核心品牌价值
-- 添加悬浮动画, 并带有缩放/翻译变换—— Tesla其交互是只显示颜色( 背景和边框过渡)
-- Clutter the viewport with multiple CTAs — every screen should have at most two action buttons
+### 不做
+- 为任何元素添加阴影 — 通过阴影实现层级感，与扁平化、画廊风格相悖
+- 除蓝色主操作按钮外，使用多种色彩 — 色彩方案本意是单色加一种
+- 为界面底色添加渐变、图案或装饰性背景 — 白色和摄影作品是唯一的背景
+- 网站上使用大于 40px 的文字大小 — 即使在首屏级文本中，字体设计也刻意克制
+- 为卡片或容器添加边框 — 分隔通过间距实现，而非通过线条
+- 使用大写文本变换——特斯拉的自信通过小写冷静来表达
+- 引入圆角胶囊按钮或大边距圆角——4px 的圆角是刻意且精准的
+- 用其他字体替代 Universal Sans 字体族——跨平台一致性是核心品牌价值
+- 添加悬停动画，使用缩放/平移变换——特斯拉的交互仅通过颜色变化（背景和边框过渡）实现
+- 在视口内堆叠多个行动号召（CTA）——每个屏幕最多仅允许两个操作按钮
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |------|-------|-------------|
-| Mobile | <768px | Single-column layout, hamburger nav replaces horizontal labels, hero text scales to ~28px, CTA buttons stack vertically, category cards become full-width |
-| Tablet | 768-1024px | 2-column nav panel, hero maintains full-viewport height, CTAs remain side-by-side, reduced horizontal padding |
-| Desktop | 1024-1440px | Full horizontal nav, 3-column vehicle grid in dropdown, hero at 40px, side-by-side CTAs at 200px/160px width |
-| Large Desktop | >1440px | Content remains centered, hero photography scales to fill wider viewports, max-width container for nav panel content |
+| 移动端 | <768px | 单列布局，汉堡菜单替代水平标签，首屏文字缩放至 ~28px，CTA 按钮垂直堆叠，分类卡片变为全宽 |
+| 平板端 | 768-1024px | 2-列导航面板，主视觉保持全视口高度，CTA 保持并列，水平内边距减少 |
+| 台式机 | 1024-1440px | 完整水平导航，下拉菜单中为 3 列车辆网格，首屏主视觉位于 40px，并列的主操作按钮位于 200px/160px 宽度 |
+| 大型台式机端 | >1440px | 内容保持居中，主视觉摄影缩放以填满更宽的视口，导航面板内容使用最大宽度容器 |
 
-### 触控区域
-- 初级 CTA 按钮 : 200px × 40px 最低(远高于) 44×44px 要求)
-- 导航按钮:最小值 32px 高与高与高 4px 16px 贴板——适当触摸目标
-- 木马箭: ~44px 视点边缘的平方白色半透明按钮
-- 文本链接("Learn","命令"): 14px 文本中应包含充分的内容 line-height 触摸间隔
+### 触摸目标
+- 主操作按钮：200px × 40px 最少（远高于 44×44px WCAG 要求）
+- 导航按钮：最小 32px 高度，带有 4px 16px 内边距 — 触摸目标足够大
+- 轮播箭头：视口边缘处约 44px 的正方形白色半透明按钮
+- 文字链接（“了解”、“下单”）：14px 字体，具备足够的行高间距以适应触摸操作
 
-### 窄屏布局调整
-- **导航**: 水平分类按钮( 车、 能源、 充电、 发现、 商店) 崩溃为移动上的汉堡/ 绘画菜单
-- **Hero CTA pair**: Side-by-side buttons on desktop stack vertically on mobile
-- **类别卡**: 2- 水平布局向单柱全宽移动倒塌
-- **车辆网**: 3-桌面导航面板中的列网格变为 2- 单柱在平板上,单柱在移动
-- **间距**: 节垂直贴补仍然慷慨( Viewport-hight 段),但水平贴补减少
+### 压缩策略
+- **导航**：水平类别按钮（车辆、能源、充电、探索、购物）在移动端折叠为汉堡菜单或抽屉菜单
+- **首屏 CTA 对**：桌面端并排显示，移动端垂直堆叠
+- **类别卡片**：2 个以内横向布局在移动端折叠为单列全宽布局
+- **车辆网格**：桌面导航面板中的 3 列网格在平板端变为 2 列，在移动端变为单列
+- **间距**：各板块的垂直内边距保持充足（视口高度的板块），水平内边距则减少
 
-### 图片适配
-- 首屏的画面反应充分,在每个断点上填满整个视门
-- 使用车辆木马图像 `object-fit: cover` 保持电影的跨宽度构成
-- Transparent PNG vehicle images in the nav panel scale proportionally within their grid cells
-- 分类卡图像保持其景观比和剪辑通过 `overflow: hidden` 配合 border-radius
+### 图片行为
+- 首屏图片完全响应式，并在所有断点下填满整个视口
+- 车辆轮播图片使用 `object-fit: cover` 以保持在不同宽度下的电影级构图
+- 导航面板中的透明 PNG 车辆图片在网格单元内按比例缩放
+- 分类卡片图片保持横向比例，并通过 `overflow: hidden` 截断，圆角处理
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-### 快速颜色引用
-- 初级CTA:"电蓝(英语:Electric Blue (film))"(Electronic Blue).#3E6AE1)"
-- Background: "Pure White (#FFFFFF)"
-- 标题文本: "Carbon Dark (#171A20)"
-- Body text: "Graphite (#393C41)"
-- Tertiary text: "Pewter (#5C5E62)"
-- 占位符:"银雾(Silver Fog)"#8E8E8E)"
-- 备用表面:"光灰(Light Ash)"(Light Ash).#F4F4F4)"
-- 暗色表面:"卡邦暗色(英语:#171A20)"
+### 快速颜色参考
+- 主操作按钮：「电蓝色 (#3E6AE1)」
+- 背景：「纯白色 (#FFFFFF)」
+- 标题文字：「碳黑 (#171A20)」
+- 正文文字：「灰银 (#393C41)」
+- 次级文字：「银灰 (#5C5E62)」
+- 占位符：「银雾 (#8E8E8E)」
+- 替代底色：「浅灰烬 (#F4F4F4)」
+- 深色底色：「碳黑 (#171A20)」
 
 ### 示例组件提示
-- "Create a hero section with a full-viewport background image, centered 'Model Y' title in Universal Sans Display at 40px weight 500 in white, a subtitle line below, and two buttons side by side: a primary Electric Blue (#3E6AE1) 'Order Now' button and a secondary white 'View Inventory' button, both with 4px border-radius and 40px height"
-- "Design a navigation bar with a spaced-letter wordmark on the left, five text buttons (14px, weight 500, Carbon Dark #171A20) centered, and three icon buttons on the right, all on a white background with no shadow or border"
-- "Build a vehicle card grid with 3 columns, each card showing a transparent-background car image above a model name (17px, weight 500, Carbon Dark) and two text links (14px, weight 400, Pewter #5C5E62) labeled 'Learn' and 'Order', on a pure white surface with no borders or shadows"
-- "Create a category card with full-bleed landscape photography, 12px border-radius, overflow hidden, and a white text label ('Sport Sedan') positioned in the top-left corner with no overlay gradient"
-- “设计一个带有聊天输入的持久底条(“请问”占位符)、一个发送图标和一个带有一个“今日驱动器”的二级CTA('Schedule a Drive Today')图标,将它固定在白色背景的视图底部。”
+- 「设计一个首屏主视觉，使用全视口背景图片，居中放置「Model Y」标题，使用 Universal Sans Display 字体，40px 字重 500，颜色为白色，下方添加副标题行，以及两个并排按钮：一个主操作按钮为电蓝色 (#3E6AE1) 的「立即订购」按钮，一个次级白色「查看库存」按钮，两者均具有 4px 圆角和 40px 高度」
+- 「设计一个导航栏，左侧为间距字母的标志，中间居中排列五个文本按钮（14px，字重 500，颜色为碳黑 #171A20），右侧为三个图标按钮，整体背景为白色，无阴影或边框」
+- “构建一个车辆卡片网格，包含 3 列，每个卡片上方显示一个透明背景的汽车图片，下方展示车型名称（17px，字重 500，碳黑色），以及两个文本链接（14px，字重 400，银色 #5C5E62），标签为‘学习’和‘订购’，背景为纯白色，无边框或阴影”
+- “设计一个类别卡片，采用全屏横版摄影，12px 圆角，溢出隐藏，顶部左角放置白色文本标签（‘运动轿跑’），无叠加渐变”
+- “设计一个持久的底部栏，包含聊天输入框（‘提问’占位符）、发送图标，以及一个次要操作按钮（‘今天预约试驾’），配以青色图标，固定在视口底部，背景为白色”
 
 ### 迭代指南
-When refining existing screens generated with this design system:
-1. Focus on ONE component at a time — Tesla's system is so minimal that each element must be pixel-perfect
-2. Reference specific color names and hex codes from this document — there are only 6-7 colors in the entire system
-3. Use natural language descriptions, not CSS values — "barely rounded corners" not "border-radius: 4px"
-4. 描述所期望的"feel"与具体的测量方法——"各节之间类似格莱利的沉默"比"边-底"更好地沟通白空间哲学: 100vh"
-5. 总是要验证摄影在做情感重力提升——如果UI本身感觉"设计",那太过分了.
+在使用本设计系统生成的现有屏幕进行优化时：
+1. 一次只聚焦一个组件——特斯拉的系统极为简洁，每个元素都必须精确到像素
+2. 参考本文件中指定的颜色名称和十六进制代码——整个系统中仅有 6 到 7 种颜色
+3. 使用自然语言描述，而非 CSS 值——‘几乎无圆角’而非‘border-radius: 4px’
+4. 描述所期望的“感受”并附上具体数值——“各部分之间的画廊式静谧”比“margin-bottom: 100vh”更能传达空白空间的设计理念
+5. 始终确认摄影是否承担了情感上的主要职责——如果界面本身显得“被精心设计”，那就已经过度了
 
 ## 设计词元原值
 

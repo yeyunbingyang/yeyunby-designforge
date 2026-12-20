@@ -63,15 +63,15 @@ relations:
   instances: []
 sync:
   status: review
-  htmlHash: b2c7ef8ea48d8aa307409df47336bd4784877f1e8f0593356fd89558e62b7b12
+  htmlHash: 0550c8b3afdce6013c0e749dc487d5d084f5f35794435386532ab154785ff3fa
   specificationHash: 55f1499221464ec3d99f3fc772d54d56b72db3a3ffa632279871382f21054b12
-  translationHash: 9bfa388d3b3784a90b523a7a401443e5405b1d2b91a8abc39772b55b823200cb
-  coverSourceHash: b2c7ef8ea48d8aa307409df47336bd4784877f1e8f0593356fd89558e62b7b12
+  translationHash: fbb4dfd8029406f9a2cb55e430963791df1b4473fa3ff8511944b1c167d9d7f2
+  coverSourceHash: 0550c8b3afdce6013c0e749dc487d5d084f5f35794435386532ab154785ff3fa
 cover:
   source: index.html
-  hash: d653469e9c81ee8446ced99fb3523e150e8275ae478a3e181592f4a117920d98
+  hash: 7300ebe0cdd8a2e7608235d12ca5213760cca618d8f5f63cdc3ae7f6ac7ae36b
   dependencies: {}
-  generatedAt: '2026-12-14T15:13:22+08:00'
+  generatedAt: '2026-12-20T12:26:33+00:00'
   status: ready
   viewport:
     width: 1440

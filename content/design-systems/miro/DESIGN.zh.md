@@ -1,27 +1,23 @@
 # Miro · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　以明黄和浅色便签区分讨论区域，细网格给自由排列的对象提供对齐参考。
 
+Miro 通过自信且略带俏皮的品牌语调，定位为 AI 驱动的可视化工作空间。首页以一块纯白色画布开场，左上角锚定一个小型的橙黄色 Miro 标识，搭配一个黑色胶囊形的主操作按钮“免费开始”以及一个“预约演示”的轮廓胶囊按钮，随后通过极具冲击力的真 Miro 白板模拟图像（便签、看板、思维导图）承担视觉主体。在更深层的界面中，系统展开呈现：柔和的特性卡片（玫瑰色、青绿色、珊瑚色、黄色）呼应了实际白板产品中便签的颜色调性，客户故事卡片则复用这些色调以区分品牌场景
 
+Roobert PRO — Miro 自定义显示字体 — 从 80px 首屏主视觉到 11px 微标签，锚定每一个排版表面。该字体略带圆润的几何风格，与活泼的产品摄影和亲和力强的产品定位自然契合。黑色胶囊形主操作按钮（`{rounded.full}`）主导营销的行动号召；品牌色、标志性柠檬黄（{colors.brand-yellow}）仅用于品牌标识、顶部促销横幅以及“黄色标签”功能胶囊，绝不作为主行动号召。4 级别定价对比（免费 / 入门版 / 企业版 / 企业版）引出系统中最密集的表面：一个跨越多个板块分隔线、深度约 80 行的特性对比表格。
 
-**中文初译与保留英文 · 待复核**
-
-Miro 以AI为动力的视觉工作空间,通过自信的、稍有乐趣的品牌声音。主页打开时,有一个小金丝雀-黄金丝雀支撑的赤白布。 Miro 左上方的文字标记,黑字主 CTA "免费开始", 和第二部"制作演示"的纲要胶囊形——然后戏剧性地真实的米罗板模拟图像(sticky 图片、卡班、心灵图)带有视觉字重。在更深的表面,系统打开:贴纸特征卡(玫瑰、泰尔、珊瑚、黄色)与活白色板产品的实际粘贴色调色板相呼应,客户故事卡重复使用这些色调来区分品牌。
-
-Roobert PRO — Miro's custom display face — anchors every typographic surface, from the 80px hero display down to 11px micro labels. The face's slightly rounded, geometric character pairs naturally with the playful product photography and the friendly product positioning. Black-pill primary buttons (`{rounded.full}`) dominate marketing CTAs; the brand color, signature canary yellow ({colors.brand-yellow}), is reserved for the wordmark, top promo banners, and "yellow tag" feature pills — never as a primary CTA. The 4-tier pricing comparison (Free / Starter / Business / Enterprise) leads into the densest surface in the system: a feature comparison table that runs ~80 rows deep across multiple section dividers.
-
-**关键特征 :**
-- 斯塔克白页面底色+ Miro 以金丝雀黄色标注字号({colors.brand-yellow})作为可辨认的开封签字
-- 黑泄漏初级CTA({colors.primary} + `{rounded.full}`)作为主要的交互要素
-- Pastel feature cards (yellow, rose, coral, teal, mint) that echo the actual sticky-note palette
-- Roobert PRO 跨越每个UI表面; 几何形状, 略微四舍五入的字符
-- 真实 Miro- 用作图案的板块模拟图像
-- 4- 一级定价卡网+密集特性比较表
-- 大规模黑页脚( M){colors.footer-bg}) 带有多栏链接+应用商店徽章
+**关键特性：**
+- 纯白画布 + Miro 品牌标识以柠檬黄（{colors.brand-yellow}）呈现，作为可识别的开篇标志
+- 黑色胶囊形主行动号召（{colors.primary} + `{rounded.full}`）作为主导交互元素
+- 轻柔色调的功能卡片（黄色、玫瑰色、珊瑚色、青绿色、薄荷绿），呼应实际便签板的配色方案
+- Roobert PRO 应用于所有 UI 表面；几何风格、略带圆润的字符
+- 使用真实的 Miro 板件示意图作为功能图示
+- 4 级别定价卡片网格 + 密集特性对比表格
+- 巨大的深色页脚 ({colors.footer-bg})，包含多列链接 + 应用商店徽标
 
 ## 配色
 
@@ -70,52 +66,50 @@ Roobert PRO — Miro's custom display face — anchors every typographic surface
 | `on-dark-muted` | `#a5a8b5` | `对应背景上的前景色` |
 | `footer-bg` | `#1c1c1e` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+> 源页面：miro.com/（首页），/pricing/（4 等级对比），/products/ai-workflows/（AI 产品），/agile/（垂直落地页），/customers/（案例目录）。五个页面的 Token 覆盖完全一致。
 
-> Source pages: miro.com/ (homepage), /pricing/ (4-tier comparison), /products/ai-workflows/ (AI product), /agile/ (vertical landing), /customers/ (story directory). Token coverage was identical across all five pages.
+### 品牌与强调色
+- **Miro 黄色** ({colors.brand-yellow})：品牌的标志性黄油色——标志文字颜色、顶部促销横幅、"黄色标签"胶囊按钮
+- **黄色深色** ({colors.brand-yellow-deep})：用于悬停状态和强调的深色变体
+- **黄色浅色** ({colors.yellow-light})：浅黄色背景色调用于标签芯片
+- **黄色深色** ({colors.yellow-dark})：标签文字颜色（深橄榄色）用于芯片前景
+- **品牌蓝色** ({colors.brand-blue})：用于内联链接和重点定价层级边框的行动蓝色
+- **蓝色按下态** ({colors.blue-pressed})：按钮被按下时的蓝色状态
+- **品牌珊瑚色** ({colors.brand-coral})：用于温暖提示的珊瑚色强调色
+- **珊瑚浅色** ({colors.coral-light})：用于功能卡片背景的浅珊瑚色
+- **珊瑚深色** ({colors.coral-dark})：珊瑚标签文字颜色（深酒红）
+- **品牌玫瑰色** ({colors.brand-rose})：用于功能卡片变体的柔和玫瑰粉
+- **品牌青色** ({colors.brand-teal})：品牌青色
+- **青色浅色** ({colors.teal-light})：用于功能卡片背景的浅青色
+- **苔藓深色** ({colors.moss-dark})：深青绿色文字颜色
+- **品牌粉** ({colors.brand-pink}): 浅粉色用于柔和的提示信息
+- **品牌橙色浅** ({colors.brand-orange-light}): 浅橙色用于功能卡片背景
 
-### 品牌色与强调色
-- **Miro 黄色** ({colors.brand-yellow}:品牌可识别金丝雀黄色——字标颜色,上标宣传旗,"黄牌"丸.
-- **黄深** ({colors.brand-yellow-deep}: 悬浮状态和突出度的变种变暗
-- **黄光** ({colors.yellow-light}:标签芯片的淡黄色背景锡
-- **黄暗** ({colors.yellow-dark}: 黄塔格文字颜色( 暗橄榄) 用于芯片前景
-- **蓝蓝** ({colors.brand-blue}: 行动蓝色,用于内含链接和特色定价级边界
-- **Blue Pressed** ({colors.blue-pressed}): Pressed-state blue
-- **布兰德·珊瑚** ({colors.brand-coral}: 珊瑚强调色用于暖暖的呼喊
-- **珊瑚光** ({colors.coral-light}: 用于特征卡背景的灰珊瑚
-- **珊瑚暗色( 暗色)** ({colors.coral-dark}:珊瑚塔格文字颜色(深酒)
-- **布兰德·罗斯** ({colors.brand-rose}: 特性卡变体的软玫瑰平克
-- **品牌提尔** ({colors.brand-teal}: 品牌茶叶
-- **提尔光** ({colors.teal-light}: 特征卡背景的淡色 Teal
-- **摩斯暗色( 暗色)** ({colors.moss-dark}:深色绿色文字颜色
-- **品牌粉红** ({colors.brand-pink}: 粉色淡粉色表示软调用
-- **橙色的光线** ({colors.brand-orange-light}: 特征卡背景的软橙色
+### 界面底色
+- **画布白色** ({colors.canvas}): 页面背景和主卡片底色
+- **界面底色** ({colors.surface}): 轻微的区域背景、搜索胶囊的默认状态
+- **界面底色浅** ({colors.surface-soft}): 更安静的区域分隔
+- **界面底色黄** ({colors.surface-yellow}): 带浅黄色调的界面底色用于标签芯片
+- **界面底色定价突出** ({colors.surface-pricing-featured}): 浅薰衣草色用于突出的定价层级
+- **细线** ({colors.hairline}): 1px 边框和主要分隔线
+- **细线浅** ({colors.hairline-soft}): 更安静的表格行分隔线
+- **细线强** ({colors.hairline-strong}): 输入框中更强的 1px 边框
 
-### 界面表面
-- **Canvas White** ({colors.canvas}): Page background and primary card surface
-- **界面表面** ({colors.surface}: 细小的一节背景, search-pill 休息时间
-- **表面软** ({colors.surface-soft}: 静静分科
-- **表面黄色** ({colors.surface-yellow}: 标签芯片的淡黄色丁丁表面
-- **表面定价特征** ({colors.surface-pricing-featured}: 彩色薰衣草,用于突出定价等级
-- **细边线** ({colors.hairline}): 1px 边界和主要分隔
-- **柔软的细边线** ({colors.hairline-soft}: 静点的桌排分隔器
-- **发条坚固** ({colors.hairline-strong}: 强壮 1px 输入边框
-
-### 文字颜色
-- **墨水深处** ({colors.ink-deep}: 轻便特性卡上的标题
-- **墨水( 墨水 )** ({colors.ink}:主要头条和正文
-- **木炭矿** ({colors.charcoal}: 机构重点案文
-- **标 题** ({colors.slate}: 次级文本,元数据
-- **Steel** ({colors.steel}): Tertiary text, footer links
-- **石头** ({colors.stone}: 说明, 变音标签
-- **静音** ({colors.muted}: 已禁用的标签、输入占位符
-- **黑暗时** ({colors.on-dark}: 暗面的白文本
-- **黑暗的静音** ({colors.on-dark-muted}: 暗色上减少不透明白色
+### 文字
+- **深墨色** ({colors.ink-deep}): 较浅功能卡片中的标题
+- **墨色** ({colors.ink}): 主标题和正文文本
+- **炭色** ({colors.charcoal}): 正文强调文本
+- **灰石色** ({colors.slate}): 次级文本、元数据
+- **钢色** ({colors.steel}): 三级文本、页脚链接
+- **石色** ({colors.stone}): 标题说明、弱化标签
+- **灰化** ({colors.muted}): 禁用标签，输入框占位符
+- **深色背景上** ({colors.on-dark}): 白色文字在深色背景上
+- **深色背景灰化** ({colors.on-dark-muted}): 在深色背景下使用降低透明度的白色
 
 ### 语义色
-- **成功成绩** ({colors.success-accent}:确认/成功指标绿色
-- **品牌红** ({colors.brand-red}: 错误背景的软红色
-- **品牌红色暗色** ({colors.brand-red-dark}: 错误边框的更强烈红色
+- **成功强调色** ({colors.success-accent}): 确认/成功提示的绿色
+- **品牌红色** ({colors.brand-red}): 错误背景使用柔和的红色
+- **品牌红色深色** ({colors.brand-red-dark}): 错误边框使用更强烈的红色
 
 ## 字体排版
 
@@ -142,39 +136,37 @@ Roobert PRO — Miro's custom display face — anchors every typographic surface
 | `button-md` | `Roobert PRO` | `14px` | `500` | `1.3` | `未指定` |
 | `stat-display` | `Roobert PRO` | `64px` | `500` | `1.1` | `-1.5px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**Roobert PRO** (小学): Miro定制几何 sans-serif 类型面。从超大小到每个UI表面使用 80px 显示为首屏 11px 微标签 面部具有略微圆形,友好的特征,与品牌的游戏产品定位相匹配. Fallbacks: Noto Sans,,. -apple-system, BlinkMacSystemFont, sans-serif.
+**Roobert PRO** (主色): Miro 的自定义几何无衬线字体。应用于所有 UI 表面，从超大 80px 首屏主视觉到 11px 微标签。该字体具有轻微圆润、友好的特征，与品牌活泼的产品定位相匹配。备用字体：Noto Sans, -apple-system, BlinkMacSystemFont, sans-serif。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.hero-display}` | 80px | 500 | 1.05 | -2px | Marketing hero ("See how teams get great done with Miro") |
-| `{typography.display-lg}` | 60px | 500 | 1.10 | -1.5px | Major section openers |
-| `{typography.heading-1}` | 48px | 500 | 1.15 | -1px | Page-level headlines |
-| `{typography.heading-2}` | 36px | 500 | 1.20 | -0.5px | Subsection headlines |
-| `{typography.heading-3}` | 28px | 500 | 1.25 | 0 | Card titles |
-| `{typography.heading-4}` | 22px | 500 | 1.30 | 0 | Feature tile titles |
-| `{typography.heading-5}` | 18px | 500 | 1.40 | 0 | FAQ questions, smaller cards |
-| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | Hero subtitle |
-| `{typography.body-md}` | 16px | 400 | 1.50 | 0 | Primary body text |
-| `{typography.body-md-medium}` | 16px | 500 | 1.50 | 0 | Logo wall labels |
-| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Secondary body, table cells |
-| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Filter dropdowns, button labels |
-| `{typography.caption}` | 13px | 400 | 1.40 | 0 | Helper text |
-| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | Badge labels, tag chips |
-| `{typography.micro}` | 12px | 500 | 1.40 | 0 | Footer microcopy |
-| `{typography.micro-uppercase}` | 11px | 600 | 1.40 | 0.5px | Section dividers in tables |
-| `{typography.button-md}` | 14px | 500 | 1.30 | 0 | Pill button labels |
-| `{typography.stat-display}` | 64px | 500 | 1.10 | -1.5px | "100M+ users" stat callouts |
+| `{typography.hero-display}` | 80px | 500 | 1.05 | -2px | 市场首屏（“看看团队如何用 Miro 高效完成工作”） |
+| `{typography.display-lg}` | 60px | 500 | 1.10 | -1.5px | 主要部分的开启标题 |
+| `{typography.heading-1}` | 48px | 500 | 1.15 | -1px | 页面级标题 |
+| `{typography.heading-2}` | 36px | 500 | 1.20 | -0.5px | 子部分标题 |
+| `{typography.heading-3}` | 28px | 500 | 1.25 | 0 | 卡片标题 |
+| `{typography.heading-4}` | 22px | 500 | 1.30 | 0 | 功能卡片标题 |
+| `{typography.heading-5}` | 18px | 500 | 1.40 | 0 | 常见问题列表，较小的卡片 |
+| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | 首屏副标题 |
+| `{typography.body-md}` | 16px | 400 | 1.50 | 0 | 主要正文文本 |
+| `{typography.body-md-medium}` | 16px | 500 | 1.50 | 0 | 标志墙标签 |
+| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | 次级正文，表格单元格 |
+| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | 过滤下拉菜单，按钮标签 |
+| `{typography.caption}` | 13px | 400 | 1.40 | 0 | 辅助文本 |
+| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | 标签标签，标签芯片 |
+| `{typography.micro}` | 12px | 500 | 1.40 | 0 | 页脚细小文字 |
+| `{typography.micro-uppercase}` | 11px | 600 | 1.40 | 0.5px | 表格中的分隔线 |
+| `{typography.button-md}` | 14px | 500 | 1.30 | 0 | 胶囊按钮标签 |
+| `{typography.stat-display}` | 64px | 500 | 1.10 | -1.5px | “100M+ 用户”统计数据提示 |
 
-### 原则
-- **紧紧的首屏领头** (1.05)在杂志上创建杂志级显示头条 80px 首屏( 首屏 )
-- **负数 letter-spacing 进展** —— 显示大小使用 -2px 改为: -1.5px;小标题放松到 0
-- **Stat-display 符号** (64px / 500)用于营销定点电
-- **Single weight scale** — 400 (body), 500 (medium emphasis + headings), 600 (badges and uppercase). Roobert PRO does not use 700 in this system.
+### 排版原则
+- **紧凑首屏行高** (1.05) 在 80px 首屏上形成杂志级展示标题
+- **负字距渐变** — 显示尺寸使用 -2px 到 -1.5px；较小标题放松至 0
+- **统计显示令牌** (64px / 500) 用于营销统计数据提示
+- **单字重体系** — 400（正文），500（中等强调 + 标题），600（标签和大写）。Roobert PRO 在此系统中不使用 700
 
 ## 布局与间距
 
@@ -195,45 +187,39 @@ Roobert PRO — Miro's custom display face — anchors every typographic surface
 | `section-lg` | `96px` |
 | `hero` | `120px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4px (8px 小学加薪)
-- **脚本**: `{spacing.xxs}` (4px) · `{spacing.xs}` (8px) · `{spacing.sm}` (12px) · `{spacing.md}` (16px) · `{spacing.lg}` (20px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.xxxl}` (40px) · `{spacing.section-sm}` (48px) · `{spacing.section}` (64px) · `{spacing.section-lg}` (96px) · `{spacing.hero}` (120px)
-- **节奏**: 销售页面使用 `{spacing.section-lg}` (96px),价格比较收紧到 `{spacing.section}` (64px); 客户故事堆栈使用 `{spacing.xxl}` (32px)
-- **Card internal padding**: `{spacing.xl}` (24px) for compact cards; `{spacing.xxl}` (32px) for feature panels
+- **基础单位**：4px（8px 主要增量）
+- **设计令牌**：`{spacing.xxs}`（4px）· `{spacing.xs}`（8px）· `{spacing.sm}`（12px）· `{spacing.md}`（16px）· `{spacing.lg}`（20px）· `{spacing.xl}`（24px）· `{spacing.xxl}`（32px）· `{spacing.xxxl}`（40px）· `{spacing.section-sm}`（48px）· `{spacing.section}`（64px）· `{spacing.section-lg}`（96px）· `{spacing.hero}`（120px）
+- **板块节奏**：营销页面使用 `{spacing.section-lg}`（96px）；价格对比页面收紧至 `{spacing.section}`（64px）；客户故事堆叠使用 `{spacing.xxl}`（32px）
+- **卡片内部内边距**：紧凑卡片使用 `{spacing.xl}`（24px）；功能面板使用 `{spacing.xxl}`（32px）
 
 ### 网格与容器
-- 营销页面使用情况 1280px max-width 配合 32px 沟槽
-- 定价页面 4- 桌面上的一级牌行( 自由/ 启动 / 商业/ 企业)
-- 客户故事页面使用 2- 带过滤器的列网
-- AI 工作流程页面使用 2- 柱子首屏,然后, 3- 上层特性网格
+- 营销页面使用 1280px 最大宽度，搭配 32px 栏间距
+- 价格页在桌面端展示 4 级别卡片行（免费 / 入门 / 企业 / 高级）
+- 客户故事页使用 2 列网格，并搭配筛选下拉菜单
+- AI 工作流页使用 2 列主视觉，随后为 3 列以上特性网格
 
-### 留白规则
-Marketing surfaces give content generous breathing room — `{spacing.hero}` (120px) hero padding gives the small wordmark room to breathe. Pricing surfaces tighten dramatically.
+### 空白空间设计哲学
+市场触点内容留出充足空间 —— `{spacing.hero}`（120px）主视觉内边距为小字标牌提供了呼吸空间。价格页面则空间大幅收紧。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
+系统整体以扁平化为主，仅在主视觉 Mockup 上加入策略性深度。
 
-
-**中文初译与保留英文 · 待复核**
-
-该系统主要运行平坦,在首屏模型上具有战略深度.
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 (flat) | No shadow; `{colors.hairline-soft}` border | Default cards, table rows, form inputs |
-| 1 (subtle) | `rgba(5, 0, 56, 0.04) 0px 1px 2px 0px` | Subtle hover-elevated tiles |
-| 2 (card) | `rgba(5, 0, 56, 0.06) 0px 4px 12px 0px` | Standard feature cards |
-| 3 (mockup) | `rgba(5, 0, 56, 0.08) 0px 12px 32px -4px` | Hero whiteboard mockup framing |
-| 4 (modal) | `rgba(5, 0, 56, 0.12) 0px 16px 48px -8px` | Modals, dropdowns |
+| 0（扁平） | 无阴影；`{colors.hairline-soft}` 边框 | 默认卡片、表格行、表单输入项 |
+| 1（轻微） | `rgba(5, 0, 56, 0.04) 0px 1px 2px 0px` | 轻微悬停抬升的卡片 |
+| 2（卡片） | `rgba(5, 0, 56, 0.06) 0px 4px 12px 0px` | 标准特性卡片 |
+| 3（Mockup） | `rgba(5, 0, 56, 0.08) 0px 12px 32px -4px` | 主视觉白板 Mockup 框架 |
+| 4（弹窗） | `rgba(5, 0, 56, 0.12) 0px 16px 48px -8px` | 弹窗、下拉菜单 |
 
 ### 装饰性深度
-- The atmospheric depth on Miro's hero comes from the live-product-board mockup illustrations — sticky notes layered at z-offsets, color-block tints behind whiteboard frames
-- 贴纸特征卡通过饱和背景颜色携带自己的视觉字重
-- 客户-故事卡片层深图片内容, 带有覆盖的片段
+- Miro 主视觉的氛围深度来自动态产品白板 Mockup 图示 —— 粘贴笔记以 z 偏移层叠，白板框架后方使用色块渐变
+- 软调特性卡片通过饱和背景色自带视觉重量
+- 客户故事卡片将深色摄影内容与叠加遮罩层结合
 
 ## 形状与圆角
 
@@ -251,27 +237,25 @@ Marketing surfaces give content generous breathing room — `{spacing.hero}` (12
 | `feature` | `32px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Small chips, micro-controls |
-| `{rounded.sm}` | 6px | Discount badges |
-| `{rounded.md}` | 8px | Inputs, search-pill |
-| `{rounded.lg}` | 12px | Standard cards, table containers |
-| `{rounded.xl}` | 16px | Pricing cards, feature panels |
-| `{rounded.xxl}` | 20px | Larger feature cards |
-| `{rounded.xxxl}` | 28px | Pastel feature cards (yellow, rose, coral, teal) |
-| `{rounded.feature}` | 32px | Hero CTA banner cards |
-| `{rounded.full}` | 9999px | All buttons, pill tabs, badges |
+| `{rounded.xs}` | 4px | 小型标签、微控件 |
+| `{rounded.sm}` | 6px | 优惠标签 |
+| `{rounded.md}` | 8px | 输入框，搜索胶囊 |
+| `{rounded.lg}` | 12px | 标准卡片，表格容器 |
+| `{rounded.xl}` | 16px | 价格卡片，功能面板 |
+| `{rounded.xxl}` | 20px | 更大的功能卡片 |
+| `{rounded.xxxl}` | 28px | 浅色功能卡片（黄色、玫瑰色、珊瑚色、青绿色） |
+| `{rounded.feature}` | 32px | 首屏CTA横幅卡片 |
+| `{rounded.full}` | 9999px | 所有按钮、胶囊标签、徽章 |
 
-### 图片形状
-- Real Miro board mockups render with `{rounded.xl}` (16px) corners and a subtle drop shadow
-- Customer story cards use `{rounded.xxxl}` (28px) corners with full-bleed photography
-- 使用模板卡缩略图 `{rounded.xl}` (16px) 图片内容
-- 客户标识墙以一致方式显示内含的字签 100px 高度( E)
+### 摄影几何
+- 实际 Miro 白板 mockup 使用 `{rounded.xl}` (16px) 圆角和轻微阴影效果
+- 客户故事卡片使用 `{rounded.xxxl}` (28px) 圆角并采用全屏摄影
+- 模板卡片缩略图使用 `{rounded.xl}` (16px) 并包含摄影内容
+- 客户Logo墙以一致的 100px 高度将文字标志并列呈现
 
 ## 组件与状态
 
@@ -328,265 +312,247 @@ Marketing surfaces give content generous breathing room — `{spacing.hero}` (12
 | `footer-link` | `背景色 transparent · 文字色 {colors.on-dark-muted} · 排版 {typography.body-sm} · 内边距 {spacing.xxs} 0` |
 | `app-store-badge` | `背景色 {colors.canvas} · 文字色 {colors.primary} · 排版 {typography.caption-bold} · 圆角 {rounded.md} · 内边距 {spacing.sm} {spacing.md}` |
 
-**中文初译与保留英文 · 待复核**
-
-> Per the no-hover policy, hover states are NOT documented. Default and pressed/active states only.
+> 根据无悬停政策，悬停状态未作文档。仅保留默认和按下/激活状态。
 
 ### 按钮
 
-**`button-primary`** ——黑丸主CTA,主动作("开始自由").
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `12px 24px`, rounded `{rounded.full}`.
-- Pressed state `button-primary-pressed` lifts to `{colors.charcoal}`.
-- 已禁用状态 `button-primary-disabled` 使用情况 `{colors.hairline}` 和背景 `{colors.muted}` 文本中选择的文本。
+**`button-primary`** — 黑色胶囊主CTA，主要行动（“免费开始”）。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `12px 24px`，圆角 `{rounded.full}`。
+- 按下状态 `button-primary-pressed` 会抬升至 `{colors.charcoal}`。
+- 禁用状态 `button-primary-disabled` 使用 `{colors.hairline}` 背景和 `{colors.muted}` 文字。
 
-**`button-yellow`** — Brand-yellow 胶囊形,为品牌强调的时刻。
-- Background `{colors.brand-yellow}`, text `{colors.primary}`, typography `{typography.button-md}`, padding `12px 24px`, rounded `{rounded.full}`.
+**`button-yellow`** — 品牌黄色胶囊，用于品牌强调时刻。
+- 背景 `{colors.brand-yellow}`，文字 `{colors.primary}`，字体 `{typography.button-md}`，内边距 `12px 24px`，圆角 `{rounded.full}`。
 
-**`button-blue`** — Brand-blue 内线动作胶囊形
-- Background `{colors.brand-blue}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `12px 24px`, rounded `{rounded.full}`.
+**`button-blue`** — 品牌蓝色胶囊，用于行内行动提示。
+- 背景 `{colors.brand-blue}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `12px 24px`，圆角 `{rounded.full}`。
 
-**`button-secondary`** ——二级动作的纲要药("制作演示").
-- Background transparent, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, typography `{typography.button-md}`, padding `12px 24px`, rounded `{rounded.full}`.
+**`button-secondary`** — 虚线胶囊按钮用于次要操作（“预约演示”）。
+- 背景透明，文字 `{colors.ink}`，边框 `1px solid {colors.hairline-strong}`，字体 `{typography.button-md}`，内边距 `12px 24px`，圆角 `{rounded.full}`。
 
-**`button-on-dark`** ——白丸,用于暗CTA旗.
-- Background `{colors.on-dark}`, text `{colors.primary}`, typography `{typography.button-md}`, padding `12px 24px`, rounded `{rounded.full}`.
+**`button-on-dark`** — 白色胶囊按钮用于深色CTA横幅。
+- 背景 `{colors.on-dark}`，文字 `{colors.primary}`，字体 `{typography.button-md}`，内边距 `12px 24px`，圆角 `{rounded.full}`。
 
-**`button-ghost`** ——静静的长方形鬼按键.
-- Background transparent, text `{colors.ink}`, typography `{typography.button-md}`, padding `8px 12px`, rounded `{rounded.md}`.
+**`button-ghost`** — 更安静的矩形透明按钮。
+- 背景透明，文字 `{colors.ink}`，字体 `{typography.button-md}`，内边距 `8px 12px`，圆角 `{rounded.md}`。
 
-**`button-link`** ——内含文本链接.
-- Background transparent, text `{colors.brand-blue}`, typography `{typography.body-sm-medium}`, padding `0`.
+**`button-link`** — 行内文本链接。
+- 背景透明，文字 `{colors.brand-blue}`，字体 `{typography.body-sm-medium}`，内边距 `0`。
 
-**`button-icon-circular`** — 36×36px circular 工具按钮。
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline}`, rounded `{rounded.full}`.
+**`button-icon-circular`** — 36×36px 的圆形工具按钮。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.hairline}`，圆角 `{rounded.full}`。
 
 ### 卡片与容器
 
-**`card-base`** ——标准内容卡.
-- Background `{colors.canvas}`, rounded `{rounded.xl}`, padding `{spacing.xl}`, border `1px solid {colors.hairline-soft}`.
+**`card-base`** — 标准内容卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xl}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline-soft}`。
 
-**`card-feature`** 白色特征卡,较大 28px 转角
-- Background `{colors.canvas}`, rounded `{rounded.xxxl}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline-soft}`.
+**`card-feature`** — 白色特性卡片，拥有更大的 28px 圆角。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xxxl}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline-soft}`。
 
-**`card-feature-yellow`** ——帕斯特尔黄特色卡.
-- Background `{colors.brand-yellow}`, text `{colors.primary}`, rounded `{rounded.xxxl}`, padding `{spacing.xxl}`.
+**`card-feature-yellow`** — 水彩黄色特性卡片。
+- 背景 `{colors.brand-yellow}`，文字 `{colors.primary}`，圆角 `{rounded.xxxl}`，内边距 `{spacing.xxl}`。
 
-**`card-feature-coral`** ——帕斯特尔-科罗拉特征卡变型.
-- Background `{colors.coral-light}`, text `{colors.primary}`, rounded `{rounded.xxxl}`, padding `{spacing.xxl}`.
+**`card-feature-coral`** — 水彩珊瑚色特性卡片变体。
+- 背景 `{colors.coral-light}`，文字 `{colors.primary}`，圆角 `{rounded.xxxl}`，内边距 `{spacing.xxl}`。
 
-**`card-feature-teal`** ——帕斯泰尔特征卡变型.
-- Background `{colors.teal-light}`, text `{colors.primary}`, rounded `{rounded.xxxl}`, padding `{spacing.xxl}`.
+**`card-feature-teal`** — 水彩青色特性卡片变体。
+- 背景 `{colors.teal-light}`，文字 `{colors.primary}`，圆角 `{rounded.xxxl}`，内边距 `{spacing.xxl}`。
 
-**`card-feature-rose`** ——帕斯特尔-罗斯特色卡变型.
-- Background `{colors.rose-light}`, text `{colors.primary}`, rounded `{rounded.xxxl}`, padding `{spacing.xxl}`.
+**`card-feature-rose`** — 轻粉玫瑰色特征卡片变体。
+- 背景 `{colors.rose-light}`，文字 `{colors.primary}`，圆角 `{rounded.xxxl}`，内边距 `{spacing.xxl}`。
 
-**`card-customer-story`** -客户故事卡
-- Background `{colors.canvas}`, rounded `{rounded.xxxl}`, padding `0` (image fills the card), border `1px solid {colors.hairline-soft}`.
+**`card-customer-story`** — 客户故事卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xxxl}`，内边距 `0`（图片填满卡片），边框 `1px solid {colors.hairline-soft}`。
 
-**`card-stat`** — Stat-row cell for "100M+ users".
-- Background transparent, text `{colors.ink}`, typography `{typography.stat-display}`, padding `{spacing.lg}`.
+**`card-stat`** — “100M+ 用户” 的统计行单元格。
+- 背景透明，文字 `{colors.ink}`，字体 `{typography.stat-display}`，内边距 `{spacing.lg}`。
 
-**`pricing-card`** ——标准定价等级卡.
-- Background `{colors.canvas}`, rounded `{rounded.xl}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.
+**`pricing-card`** — 标准定价层级卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xl}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline}`。
 
-**`pricing-card-featured`** ——特色定价等级(商业——薰衣草背景+蓝色边框).
-- Background `{colors.surface-pricing-featured}`, rounded `{rounded.xl}`, padding `{spacing.xxl}`, border `2px solid {colors.brand-blue}`.
+**`pricing-card-featured`** — 精选定价层级（企业版 — 紫罗兰背景 + 蓝色边框）。
+- 背景 `{colors.surface-pricing-featured}`，圆角 `{rounded.xl}`，内边距 `{spacing.xxl}`，边框 `2px solid {colors.brand-blue}`。
 
-**`pricing-card-enterprise`** ——暗黑坎瓦斯企业级卡.
-- Background `{colors.primary}`, text `{colors.on-primary}`, rounded `{rounded.xl}`, padding `{spacing.xxl}`.
+**`pricing-card-enterprise`** — 深色画布企业版卡片。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，圆角 `{rounded.xl}`，内边距 `{spacing.xxl}`。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准文本字段.
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, height 44px.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.hairline-strong}`，圆角 `{rounded.md}`，内边距 `{spacing.sm} {spacing.md}`，高度 44px。
 
-**`text-input-focused`** ——启动状态.
-- 边框切换到 `2px solid {colors.brand-blue}`.
+**`text-input-focused`** — 已激活状态。
+- 边框切换为 `2px solid {colors.brand-blue}`。
 
-**`search-pill`** - 搜索栏。
-- Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, height 40px, border `1px solid {colors.hairline}`.
+**`search-pill`** — 搜索栏。
+- 背景 `{colors.surface}`，文字 `{colors.steel}`，字体 `{typography.body-sm}`，圆角 `{rounded.md}`，高度 40px，边框 `1px solid {colors.hairline}`。
 
-**`filter-dropdown`** ——胶囊形形滤波器下垂("公司使用"/"工业"/"使用案例").
-- Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm-medium}`, rounded `{rounded.full}`, padding `{spacing.xs} {spacing.md}`, border `1px solid {colors.hairline-strong}`.
+**`filter-dropdown`** — 胶囊形筛选下拉菜单（“公司用途” / “行业” / “使用场景”）。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm-medium}`，圆角 `{rounded.full}`，内边距 `{spacing.xs} {spacing.md}`，边框 `1px solid {colors.hairline-strong}`。
 
-### 标签
+### 选项卡
 
-**`pill-tab`** + **`pill-tab-active`** ——胶囊形式的制表导航.
-- Inactive: background `{colors.canvas}`, text `{colors.steel}`, border `1px solid {colors.hairline}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.full}`.
-- 活动:背景 `{colors.primary}`文本中,请输入 `{colors.on-primary}`.
+**`pill-tab`** + **`pill-tab-active`** — 胶囊式标签导航。
+- 未激活状态：背景 `{colors.canvas}`，文字 `{colors.steel}`，边框 `1px solid {colors.hairline}`，内边距 `{spacing.xs} {spacing.md}`，圆角 `{rounded.full}`。
+- 激活状态：背景 `{colors.primary}`，文字 `{colors.on-primary}`。
 
-**`toggle-monthly-yearly`** 双州避孕药切换(每月/每年定价)。
-- Background `{colors.surface}`, rounded `{rounded.full}`, padding `4px`.
+**`toggle-monthly-yearly`** — 二状态胶囊开关（定价页的月付 / 年付）。
+- 背景 `{colors.surface}`，圆角 `{rounded.full}`，内边距 `4px`。
 
-### 徽章状态( S)
+### 标签与状态
 
-**`badge-promo`** ——黄宣传旗徽.
-- Background `{colors.brand-yellow}`, text `{colors.primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-promo`** — 黄色促销横幅徽章。
+- 背景 `{colors.brand-yellow}`，文字 `{colors.primary}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-tag-yellow`** ——软黄色特性标记芯片(AI Workflows页面上的"黄色"标记).
-- Background `{colors.surface-yellow}`, text `{colors.yellow-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-tag-yellow`** — 浅黄色功能标签芯片（AI工作流页面的“黄色”标签）。
+- 背景 `{colors.surface-yellow}`，文字 `{colors.yellow-dark}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-tag-purple`** ——拉芬德特性标记芯片("AI代理"标记).
-- Background `{colors.surface-pricing-featured}`, text `{colors.brand-blue}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-tag-purple`** — 紫罗兰色功能标签芯片（“AI代理”标签）。
+- 背景 `{colors.surface-pricing-featured}`，文字 `{colors.brand-blue}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-tag-coral`** ——珊瑚特征标记芯片变种.
-- Background `{colors.coral-light}`, text `{colors.coral-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-tag-coral`** — 珊瑚色功能标签芯片变体。
+- 背景 `{colors.coral-light}`，文字 `{colors.coral-dark}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-success`** ——绿色成功指标.
-- Background `{colors.success-accent}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-success`** — 绿色成功提示。
+- 背景 `{colors.success-accent}`，文字 `{colors.on-primary}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-discount`** ——黄长方形减价药("救"). 15%").
-- Background `{colors.brand-yellow}`, text `{colors.primary}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 6px`.
+**`badge-discount`** — 黄色矩形折扣胶囊（“节省 15%”）。
+- 背景 `{colors.brand-yellow}`，文字 `{colors.primary}`，字体 `{typography.caption-bold}`，圆角 `{rounded.sm}`，内边距 `2px 6px`。
 
-**`promo-banner`** — Sticky 黑色的促销带 ABOVE顶端导航。
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.body-sm-medium}`, padding `{spacing.sm} {spacing.md}`. Carries inline yellow "GET YOUR SPOT" pill.
+**`promo-banner`** — 粘性黑色促销条，位于顶部导航条上方。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.body-sm-medium}`，内边距 `{spacing.sm} {spacing.md}`。包含行内黄色“获取你的名额”胶囊按钮。
 
 ### 表格
 
-**`comparison-table`** ——定价特征比较表.
-- Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, border `1px solid {colors.hairline}`.
+**`comparison-table`** — 价格功能对比表格。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，圆角 `{rounded.md}`，边框 `1px solid {colors.hairline}`。
 
-**`comparison-row`** ——个人特色栏目.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.lg}`, bottom border `1px solid {colors.hairline-soft}`.
+**`comparison-row`** — 单个功能行。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.md} {spacing.lg}`，底部边框 `1px solid {colors.hairline-soft}`。
 
-### Documentation Components
+### 文档组件
 
-**`whiteboard-mockup`** 实际 Miro- 机身UI作为特写插图
-- Background `{colors.canvas}`, rounded `{rounded.xl}`, border `1px solid {colors.hairline-soft}`, shadow `rgba(5, 0, 56, 0.08) 0px 12px 32px -4px`.
+**`whiteboard-mockup`** — 实际 Miro 白板界面渲染为功能示意图。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xl}`，边框 `1px solid {colors.hairline-soft}`，阴影 `rgba(5, 0, 56, 0.08) 0px 12px 32px -4px`。
 
-**`template-card`** ——模板缩略图卡.
-- Background `{colors.canvas}`, rounded `{rounded.xl}`, padding `{spacing.md}`, border `1px solid {colors.hairline}`.
+**`template-card`** — 模板缩略图卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xl}`，内边距 `{spacing.md}`，边框 `1px solid {colors.hairline}`。
 
-**`industry-tile`** ——工业-纵向瓦片.
-- Background `{colors.canvas}`, rounded `{rounded.xl}`, padding `{spacing.xl}`, border `1px solid {colors.hairline-soft}`.
+**`industry-tile`** — 行业垂直方向标签。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xl}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline-soft}`。
 
-**`faq-accordion-item`** - 财务问题面板项目。
-- Background `{colors.canvas}`, rounded `{rounded.md}`, padding `{spacing.xl}`, bottom border `1px solid {colors.hairline}`.
+**`faq-accordion-item`** — 常见问题面板项。
+- 背景 `{colors.canvas}`，圆角 `{rounded.md}`，内边距 `{spacing.xl}`，底部边框 `1px solid {colors.hairline}`。
 
-**`logo-wall-item`** ——客户标识文字标记单元格.
-- Background transparent, text `{colors.steel}`, typography `{typography.body-md-medium}`, padding `{spacing.lg}`.
+**`logo-wall-item`** — 客户Logo文字标识单元格。
+- 背景透明，文字 `{colors.steel}`，字体 `{typography.body-md-medium}`，内边距 `{spacing.lg}`
 
-**`capterra-badge`** ——在页脚上评议/评分徽章.
-- Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.caption}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, border `1px solid {colors.hairline}`.
+**`capterra-badge`** — 页脚中的评价/评分徽章。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.caption}`，圆角 `{rounded.md}`，内边距 `{spacing.sm} {spacing.md}`，边框 `1px solid {colors.hairline}`。
 
-**`app-store-badge`** ——App商店/谷歌游戏下载胶囊形.
-- Background `{colors.canvas}`, text `{colors.primary}`, typography `{typography.caption-bold}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`.
+**`app-store-badge`** — App Store / Google Play 下载胶囊按钮。
+- 背景 `{colors.canvas}`，文字 `{colors.primary}`，字体 `{typography.caption-bold}`，圆角 `{rounded.md}`，内边距 `{spacing.sm} {spacing.md}`。
 
 ### 导航
 
-**顶端导航( 市场营销)** — Sticky 白色条形,黄色 Miro 单词标记+水平链接+右侧 CTA.
-- Background `{colors.canvas}`, height ~64px.
-- 左侧:黄色方形 Miro 单词标记+水平链接列表(Production, Solutions,Resources).
-- Right: "Login / Pricing / Contact sales" links + black-pill "Get started free".
+**顶部导航（营销）** — 固定白色栏，带有黄色 Miro 标识 + 水平链接 + 右侧 CTA。
+- 背景 `{colors.canvas}`，高度 ~64px。
+- 左侧：黄色正方形 Miro 标识 + 水平链接列表（产品、解决方案、资源）。
+- 右侧：“登录 / 价格 / 联系销售”链接 + 黑色胶囊“免费开始”。
 
 ### 标志性组件
 
-**`hero-band-marketing`** - 营销首屏乐队。
-- Background `{colors.canvas}`, padding `{spacing.hero}`.
-- Layout: centered headline in `{typography.hero-display}`, centered subtitle, centered button row, then whiteboard mockup illustration below.
+**`hero-band-marketing`** — 营销首屏主视觉带。
+- 背景 `{colors.canvas}`，内边距 `{spacing.hero}`。
+- 布局：居中标题在 `{typography.hero-display}`，居中副标题，居中按钮行，下方为白板示意图。
 
-**`cta-banner-dark`** —— 功能页底部的暗CTA旗.
-- Background `{colors.primary}`, text `{colors.on-primary}`, rounded `{rounded.feature}`, padding `{spacing.section}`. Centered headline + subtitle + `button-on-dark` "Get started free".
+**`cta-banner-dark`** — 特性页面底部的深色 CTA 广告栏。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，圆角 `{rounded.feature}`，内边距 `{spacing.section}`。居中标题 + 副标题 + `button-on-dark` “免费开始”。
 
-**`footer-region`** ——大规模多栏暗足.
-- Background `{colors.footer-bg}`, padding `{spacing.section} {spacing.xxl}`.
-- 6-栏链接网格(生产/解决方案/工具/资源/公司/计划与定价)。
-- 节标题 `{typography.body-md-medium}` `{colors.on-dark}`.
+**`footer-region`** — 巨大的多列深色页脚。
+- 背景 `{colors.footer-bg}`，内边距 `{spacing.section} {spacing.xxl}`。
+- 6 列链接网格（产品 / 解决方案 / 工具 / 资源 / 公司 / 计划与价格）。
+- 小节标题使用 `{typography.body-md-medium}` `{colors.on-dark}`。
 
-**`footer-link`** ——页脚中的个人链接.
-- Background transparent, text `{colors.on-dark-muted}`, typography `{typography.body-sm}`, padding `{spacing.xxs} 0`.
+**`footer-link`** — 页脚中的单个链接。
+- 背景透明，文字 `{colors.on-dark-muted}`，字体 `{typography.body-sm}`，内边距 `{spacing.xxs} 0`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到协作白板时，保持“亮黄协作白板风”的视觉层次。用于严肃报告前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.brand-yellow}` 用于品牌标识、顶部促销横幅以及“黄色标签”芯片
+- 在所有界面中使用 `{colors.primary}`（黑色）作为主要的 CTA（行动按钮）
+- 将柔和色系的特征卡片（黄色、玫瑰色、珊瑚色、青绿色）与白色特征卡片在同一视口内搭配使用
+- 将 `{rounded.full}` 应用于每一个按钮、每一个胶囊标签选项卡、每一个状态徽章
+- 将 `{rounded.xxxl}`（28px）应用于柔和色系的特征卡片
+- 使用真实的 Miro 平台板面 mockup 作为特征插图
+- 在所有 UI 表面中保持 Roobert PRO 字体
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.brand-yellow}` 用于文字标记、顶端宣传旗和“黄色标签”芯片
-- 使用 `{colors.primary}` (黑色)作为所有表面的主要CTA
-- 同一景点的白面卡(黄色、玫瑰、珊瑚、泰尔)
-- 应用 `{rounded.full}` 每一个按钮,每个胶囊形,每个状态徽章
-- Apply `{rounded.xxxl}` (28px) to pastel feature cards
-- 使用真实 Miro- 板模型作为特征插图
-- 维护 Roobert PRO 跨越每个UI表面
-
-### 应避免的做法
-- Don't use `{colors.brand-yellow}` on standard CTAs or large background surfaces
-- 黄牌和品牌面条之外不要增加强调色颜色
-- Don't soften corners on buttons; the pill is a brand signature
-- Don't reduce hero leading below 1.05
-- 平面文件卡上不要用重阴影; 保留白板模型的高度
-- Don't use stock photography — show the live product board UI
+### 不做
+- 不在标准 CTA 或大面积背景上使用 `{colors.brand-yellow}`
+- 不引入除黄色和品牌柔和色之外的其他强调色
+- 不对按钮圆角进行软化；胶囊形是品牌标志性设计
+- 不将首屏行距减少至低于 1.05
+- 不在平铺文档卡片上使用重阴影；仅在白板 mockup 上保留层级效果
+- 不使用库存照片——展示真实的产板 UI
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile (small) | < 480px | Single column. Hero scales to 36px. Pill nav collapses to hamburger. Pricing tiers stack 1-up. |
-| Mobile (large) | 480 – 767px | Feature tiles 2-up. Hero scales to 48px. |
-| Tablet | 768 – 1023px | 2-column feature grids. Pill-tab nav returns. |
-| Desktop | 1024 – 1279px | 4-tier pricing card row. Customer story grid 2-up. Hero at 64px. |
-| Wide Desktop | ≥ 1280px | Full hero presentation, 80px hero display. |
+| 移动端（小屏） | < 480px | 单列布局。首屏内容缩放至 36px。胶囊导航折叠为汉堡菜单。价格层级堆叠 1-up。 |
+| 移动端（大屏） | 480 – 767px | 特色卡片 2-up。首屏内容缩放至 48px。 |
+| 平板 | 768 – 1023px | 2列特性网格。胶囊式标签导航返回。|
+| 台式机 | 1024 – 1279px | 4级定价卡片行。客户故事网格 2列以上。首屏主视觉位于 64px。|
+| 宽屏台式机 | ≥ 1280px | 全屏主视觉展示，80px 主视觉显示。|
 
-### 触控区域
-- 胶囊形按钮渲染到 40–44px 有效高度——WCAG AAA层
-- Circular 图标按钮 : 36×36px 桌面 – 数据 44×44px 移动
-- 格式输入提供时间 44px 高度( E)
-- 过滤器滴入渲染到 ~36px 高的, 颠倒到 44px 移动
+### 触摸目标
+- 胶囊形按钮的高度为 40–44px，达到 WCAG AAA 的最低标准
+- 圆形图标按钮：36×36px 桌面端 → 44×44px 移动端
+- 表单输入框的高度为 44px
+- 过滤下拉菜单的高度为 ~36px，在移动端提升至 44px
 
-### 窄屏布局调整
-- **宣传旗** 保持全宽; 切换到 < 480px
-- **顶端导航** 下级 1024px 倒塌到汉堡
-- **首屏乐队**: 2-柱子首屏崩溃 堆积在 < 1024px
-- **定价比较**: 4-柱状层次 – 2-柱状石板 - 柱状石板 - 柱状石板 1-栏移动;比较表变成水平滚动
-- **Customer story grid**: 2-up → 1-up at < 768px
-- **首屏打字技术**: 80px → 60px 平板电脑 48px 移动大号 ∗_ 36px 移动小号
-- **Footer**: 6-column desktop → 3-column tablet → 2-column mobile → accordion at small mobile
+### 压缩策略
+- **促销横幅** 保持全宽；在 < 480px 时截断
+- **顶部导航** 在低于 1024px 时收起为汉堡菜单
+- **首屏带状区域**：2列首屏在 < 1024px 时坍缩为堆叠布局
+- **定价对比**：4列层级 → 2列平板 → 1列移动端；对比表格变为横向滚动
+- **客户故事网格**：2列 → 1列在 < 768px 时切换
+- **首屏字体**：80px → 60px 平板 → 48px 移动大屏 → 36px 移动小屏
+- **页脚**：6列桌面 → 3列平板 → 2列移动端 → 小屏移动端切换为折叠面板
 
-### 图片适配
-- 白板模型保持宽度比; 懒惰地装入折叠以下
-- Customer story photography uses 16:9 ratio with full-bleed scaling
-- logo 墙以一致方式显示字标记 100px 高度( E)
+### 图片行为
+- 白板草图保持长宽比；折叠部分懒加载
+- 客户故事摄影采用 16:9 比例，并实现满屏扩展
+- 标志墙以一致的 100px 高度呈现文字标志
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注一个部分
-2. 直接引用组件名称和符号
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后
-4. 添加新的变体作为单独的 `components:` 条目
-5. 默认为 `{typography.body-md}` 身体和身体的 `{typography.subtitle}` 重点
-6. 保留 `{colors.brand-yellow}` 仅限于文字标记、宣传旗和黄塔芯片
-7. 胶囊形形状的按钮( $`{rounded.full}`总是
-8. 显示产品时,使用真实的 Miro- 带有粘贴符号的彩色图案的板块模型
+1. 一次只聚焦一个组件
+2. 直接引用组件名称和令牌
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md`
+4. 新增变体作为独立的 `components:` 条目
+5. 正文默认使用 `{typography.body-md}`，强调内容使用 `{typography.subtitle}`
+6. 将 `{colors.brand-yellow}` 限制在标志文字、促销横幅和黄色标签芯片中
+7. 按钮始终为胶囊形（`{rounded.full}`）
+8. 展示产品时，使用真实的 Miro-板 mockup，并带有便签标签的颜色色调
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- Specific dark-mode token values not surfaced
-- Animation/transition timings not extracted; recommend 150–200ms ease
-- 格式验证成功状态未明确记录到默认值之后
-- Sticky 白板产品内部的彩色线条比营销表面的含量要丰富
+- 深色模式的特定令牌值未展示
+- 动画/过渡时长未提取；建议使用 150–200ms ease
+- 表单验证成功状态除默认外未明确捕获
+- 实际白板产品内部的便签颜色色调比营销展示中捕捉到的更丰富
 
 ## 设计词元原值
 

@@ -1,47 +1,43 @@
 # Replicate · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　暖白底给模型输出预留空间，橙色标明运行状态。输入与结果使用可比的尺寸标签。
 
+Replicate 是一个开发者工具平台，其灵魂源自艺术杂志。
+公共营销界面置于暖奶油底色（`{colors.canvas}` —
+`#f9f7f3`）之上，而非典型AI基础设施页面默认的白色或近黑色背景，这一单一决策影响了整体设计：
+摄影呈现为编辑风格，代码区块呈现为印刷式引文，且
+摄影呈现为专题风格，代码文本呈现为印刷式引文，且
+品牌橙色（`{colors.primary}` — `#ea2804`）更像一个印章而非通知。
+比一条通知更甚。
 
+字体是承载视觉重点的装饰。**rb-freigeist-neue** — 一种
+粗体，略微紧凑的 grotesque — 在首屏主视觉中字号不超过 128px 时使用
+条带状，具有紧密的 `lineHeight: 1.0` 和负字距，使
+多行标题整合为几何块。配套字体族，
+**basier-square**，负责正文、按钮标签及元数据在的
+14–18px 范围。**JetBrains Mono** 清晰承载每一行代码、每一条命令，
+示例。三个家庭，三份工作，无重叠。
 
-**中文初译与保留英文 · 待复核**
+页面节奏在默认奶油底色、醒目全屏橙色
+首屏主视觉带，以及一个 `{colors.surface-dark}` (`#202020`) 区域，用于承载
+code stories — “如何运作”的流程演示。曲线是刻意设计的且
+软：每一个交互表面（按钮、输入框、标签、头像）使用
+`{rounded.full}`，而内容卡片和代码区域提升至 `{rounded.md}`
+或 `{rounded.lg}`。Replicate 上没有尖角；系统呈现出友好而精准的质感。
+如友好的精准度。
 
-Replicate 是一个开发工具平台, 里面有艺术zine的灵魂。 Name
-公共营销表面坐落在暖奶油布上(`{colors.canvas}` —
-`#f9f7f3`而不是典型AI的白色或近黑色默认
-并且,单一的决定会把其他一切都体现:
-摄影读作编辑,代号井读作印刷的拉引号,
-the brand orange (`{colors.primary}` — `#ea2804`) feels like a stamp rather
-而不是通知。
-
-排版是负载式装饰. **rb-freigeist-neue** — a
-粗重、略微凝固的杂乱无章的物体——在尺寸上出现,最多 128px 首屏的战斗
-带子,紧紧的 `lineHeight: 1.0` 和负 letter-spacing 能够
-multi-line headlines pack into geometric blocks. The companion family,
-**basier-square**,在“元数据”中,注意身体、按钮标签和元数据。
-14–18px 范围。 **JetBrains Mono** 携带每个代码,命令,和
-例:三户,三职,无重叠.
-
-Page rhythm cycles between a default cream canvas, a bold full-bleed orange
-首屏乐队,还有 `{colors.surface-dark}` (`#202020`) 区域,主机为:
-密码故事——"如何运作"的走过。曲线是故意的,而且
-软度:每个交互式表面(按钮、输入、标记、变形符)使用
-`{rounded.full}`,而内容卡和代码井则升级到 `{rounded.md}`
-或 `{rounded.lg}`上面没有尖角 Replicate;系统读取
-以友好的精确度为标准。
-
-**关键特征 :**
-- 暖奶油页面底色( Name`{colors.canvas}` — `#f9f7f3`)取代典型的白色背景,配对为 `{colors.surface-bone}` 用来换套卡的
-- Hot orange (`{colors.primary}` — `#ea2804`) is reserved for the primary CTA, the hero band, and inline link colour. Never decorative.
-- 显示标题运行大范围... `{typography.display-xxl}` 时 间 128px 首屏乐队和 `{typography.display-xl}` 时 间 72px 打开区域的人——紧凑 `lineHeight: 1.0` 和负 letter-spacing.
-- Three-family typography stack: `rb-freigeist-neue` for display, `basier-square` for UI/body, `jetbrains-mono` for code.
-- Every interactive element is fully rounded (`{rounded.full}` 9999px) — buttons, inputs, badges, avatars — while content cards step to `{rounded.md}` 10px.
-- Dark code wells (`{colors.surface-dark}` background) sit inside the cream canvas as full-bleed reading surfaces, mimicking print pull-quotes.
-- 节奏:奶油 橙色首屏 奶油 暗暗的密码-故事乐队 奶油 黑色脚步手.
+**关键特性：**
+- 一个温暖的米色底板（`{colors.canvas}` — `#f9f7f3`）取代了常见的白色背景，搭配 `{colors.surface-bone}` 用于内嵌卡片。
+- 热橙色（`{colors.primary}` — `#ea2804`）专用于主操作按钮、首屏主视觉区域以及内联链接颜色。绝不能用于装饰。
+- 展示标题字号很大，首屏横幅为 `{typography.display-xxl}` 搭配 128px，分区开头为 `{typography.display-xl}` 搭配 72px，并采用紧凑的 `lineHeight: 1.0` 和负字距。
+- 三字体层级系统：`rb-freigeist-neue` 用于展示，`basier-square` 用于界面/正文，`jetbrains-mono` 用于代码。
+- 每个交互元素均采用完整圆角（`{rounded.full}` 9999px）——按钮、输入框、徽章、头像等；而内容卡片则采用 `{rounded.md}` 10px 的圆角。
+- 深色代码区域（`{colors.surface-dark}` 背景）嵌入奶油色背景中，作为全屏阅读区域，模拟印刷品的引语效果。
+- 段落节奏：米白 → 橙色首屏主视觉 → 米白 → 深色代码故事带 → 米白 → 黑色页脚。
 
 ## 配色
 
@@ -76,39 +72,37 @@ Page rhythm cycles between a default cream canvas, a bold full-bleed orange
 | `ring-focus` | `rgba(59,130,246,0.5)` | `专用色，参照下文` |
 | `github-dark` | `#24292e` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **复制橙色** (`{colors.primary}` — `#ea2804`)：品牌强调色。专用于主操作按钮、首屏主视觉背景以及行内链接颜色。视为印章——每个视口最多一个橙色元素。
+- **橙色按下态** (`{colors.primary-deep}` — `#c01f00`)：`{colors.primary}` 的激活/按下状态——用于 `{component.button-primary-pressed}`。
+- **首屏发光** (`{colors.hero-glow}` — `#ff6a3d`)：出现在首屏文案后方径向大气网格中的更浅橙色。
+- **首屏粉** (`{colors.hero-pink}` — `#f4a8a0`)：一种暖粉色调，用于软化首屏主视觉底部边缘，在过渡到米白之前。
+- **在主色上** (`{colors.on-primary}` — `#ffffff`)：在 `{colors.primary}` 表面之上显示的标签颜色。
 
-### 品牌色与强调色
-- **Replicate 橙色** (`{colors.primary}` — `#ea2804`:品牌强调色,保留了主CTA,首屏乐队背景,以及内含链接色彩. 将邮票当作——每个景点最多一个橙色元素.
-- **橙色按键** (`{colors.primary-deep}` — `#c01f00`: 活动/压力状态 `{colors.primary}` —— 已经使用 `{component.button-primary-pressed}`.
-- **首屏的光辉** (`{colors.hero-glow}` — `#ff6a3d`:首屏副本后面的射线大气网中出现的较轻的橙色.
-- **粉红首屏** (`{colors.hero-pink}` — `#f4a8a0`: 一种温暖的粉红色洗涤,在首屏乐队向奶油过渡之前,可以软化其底部边缘.
-- **On-Primary** (`{colors.on-primary}` — `#ffffff`: 标签颜色, 上方 `{colors.primary}` 表面, 显示
+### 界面底色
+- **画布** (`{colors.canvas}` — `#f9f7f3`)：默认页面背景。暖米白，永不为纯白色。
+- **表面骨** (`{colors.surface-bone}` — `#f3f0e8`)：比米白深半步的暖米白，用于嵌套卡片组和功能带。
+- **表面卡片** (`{colors.surface-card}` — `#ffffff`)：单个模型卡片、搜索输入框和定价层级使用纯白色——白色仅在此处出现。
+- **表面深色** (`{colors.surface-dark}` — `#202020`)：用于代码区域、特色定价层级以及“如何使用”流程带。
+- **深底色** (`{colors.surface-deep}` — `#000000`): 首页底部画布以及 `{component.code-block}` 内部的嵌入式代码标签条。
+- **细线** (`{colors.hairline}` — `rgba(32,32,32,0.12)`): 在奶油底色上使用低对比度的 1px 分隔线。
+- **强细线** (`{colors.hairline-strong}` — `#202020`): 按钮轮廓、聚焦输入框和结构分隔线。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#f9f7f3`:默认的页背景. 温暖的奶油,永远不纯白色.
-- **表面骨头** (`{colors.surface-bone}` — `#f3f0e8`:半步深奶油,用于套卡组和特征带.
-- **表面卡片** (`{colors.surface-card}` — `#ffffff`:纯白用于单个的型号卡,搜索输入,和定价等级——唯一出现白色的地方.
-- **表面暗色( T)** (`{colors.surface-dark}` — `#202020`:代码井,特色定价等级,以及"如何工作"的走行乐队.
-- **地表深处** (`{colors.surface-deep}` — `#000000`:页脚页面底色和套装 code-tab 内侧脱光 `{component.code-block}`.
-- **细边线** (`{colors.hairline}` — `rgba(32,32,32,0.12)`: 低相位调 1px 奶油表面的分化器。
-- **发条坚固** (`{colors.hairline-strong}` — `#202020`:按钮大纲,焦点输入,以及结构分隔符.
-
-### 文字颜色
-- **Ink** (`{colors.ink}` — `#202020`): primary text colour. Notably warmer than `#000000`, matching the cream canvas.
-- **体质** (`{colors.body}` — `#3a3a3a`:长式体型复制品,墨水会觉得太重 18px+线长.
-- **木炭矿** (`{colors.charcoal}` — `#575757`: 标题,元数据,二级导航.
-- **静音** (`{colors.mute}` — `#646464`: 支持文本和不活跃标签.
-- **灰尘** (`{colors.ash}` — `#8d8d8d`:第三版文本,占位符副本.
-- **石头** (`{colors.stone}` — `#bbbbbb`: 已禁用前景,中性图标大纲.
-- **On-Dark** (`{colors.on-dark}` — `#fcfcfc`): primary text on `{colors.surface-dark}` and `{colors.surface-deep}`.
-- **On-Dark 静音** (`{colors.on-dark-mute}` — `rgba(252,252,252,0.72)`: 暗区中的二次文字;保留非白的感受,而不纯白的流行.
+### 文字
+- **墨色** (`{colors.ink}` — `#202020`): 主要文本颜色。明显比 `#000000` 更暖，与奶油背景相匹配。
+- **正文** (`{colors.body}` — `#3a3a3a`): 长段落正文内容，因为在 18px+ 行长度下墨色会显得过重。
+- **炭色** (`{colors.charcoal}` — `#575757`): 标题、元数据、次要导航。
+- **灰度** (`{colors.mute}` — `#646464`): 辅助文本和非激活标签。
+- **灰白** (`{colors.ash}` — `#8d8d8d`): 三级文本、占位文本。
+- **石色** (`{colors.stone}` — `#bbbbbb`): 禁用状态的前景色、中性图标轮廓。
+- **深色背景上文字** (`{colors.on-dark}` — `#fcfcfc`): 在 `{colors.surface-dark}` 和 `{colors.surface-deep}` 上的主文本。
+- **深色背景上灰度文字** (`{colors.on-dark-mute}` — `rgba(252,252,252,0.72)`): 深色区域中的次级文本；保持偏米白的视觉感受，避免纯白色突兀。
 
 ### 语义色
-- **成功** (`{colors.badge-success}` — `#2b9a66`:在模片上内置成功徽章和"运行"状态胶囊形.
-- **链接** (`{colors.link}` — `#ea2804`:内置链接颜色——与主橙色相同,有意将链接拉入品牌强调色.
-- **焦点环** (`{colors.ring-focus}` — `rgba(59,130,246,0.5)`: 交互式元素上的默认焦点环.
-- **GitHub 暗色( 暗色)** (`{colors.github-dark}` — `#24292e`: 计数器 GitHub- 品牌按钮表面( 切换品牌与目的匹配) GitHub自己的纪念物
+- **成功色** (`{colors.badge-success}` — `#2b9a66`): 内联成功徽章和模型卡片上的“运行中”状态胶囊。
+- **链接色** (`{colors.link}` — `#ea2804`): 内联链接颜色 —— 与主橙色相同，有意将链接融入品牌强调色。
+- **聚焦环** (`{colors.ring-focus}` — `rgba(59,130,246,0.5)`): 交互元素上的默认聚焦环。
+- **GitHub 深色** (`{colors.github-dark}` — `#24292e`): GitHub 品牌按钮的界面底色（有意不使用品牌色以匹配 GitHub 自身的配色规范）。
 
 ## 字体排版
 
@@ -134,49 +128,47 @@ Page rhythm cycles between a default cream canvas, a bold full-bleed orange
 | `code-md` | `jetbrains-mono` | `14px` | `400` | `1.43` | `0` |
 | `code-sm` | `jetbrains-mono` | `11px` | `400` | `1.5` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-Replicate 故意三家一家人堆积起来:
+Replicate 提供了一种刻意的三家族字体堆叠：
 
-- **rb-freigeist-neue** ——所有显示大小的专有重型杂耍(30px+),通过紧身的体裁来传递编辑-杂志人格. `lineHeight: 1.0` 和负 letter-spacing.
-- **basier-square** ——专有的人文主义者. sans-serif 用于身体、按钮标签、标题和元数据。
-- **jetbrains-mono** ——开源. monospace 每一个代码井和内含命令中使用。
+- **rb-freigeist-neue** — 专有重型哥特体，用于所有展示尺寸 (30px+)。在紧凑的 `lineHeight: 1.0` 和负字间距下保持杂志编辑风格。
+- **basier-square** — 专有人文无衬线体，用于正文、按钮标签、副标题和元数据。
+- **jetbrains-mono** — 开源等宽字体，用于所有代码区域和内联命令。
 
-When proprietary families cannot be licensed, **Bricolage Grotesque** or **Migra** are credible substitutes for rb-freigeist-neue, and **Geist** or **Inter** can stand in for basier-square. JetBrains Mono is open-source and should always be used directly.
+当无法获得专有字体族时，**Bricolage Grotesque** 或 **Migra** 可作为 rb-freigeist-neue 的可信替代，**Geist** 或 **Inter** 可替代 basier-square。JetBrains Mono 是开源字体，应始终直接使用。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xxl}` | 128px | 700 | 1.0 | -3px | The single hero "Run AI" / "Imagine what you can build" headline. One per page. |
-| `{typography.display-xl}` | 72px | 700 | 1.0 | -1.8px | Section openers ("How it works", "Scale on Replicate"). |
-| `{typography.display-lg}` | 48px | 700 | 1.0 | -1px | Sub-section titles, pricing tier names. |
-| `{typography.display-md}` | 30px | 600 | 1.2 | -0.5px | Feature card titles. |
-| `{typography.heading-lg}` | 38.4px | 600 | 0.83 | -0.5px | Tightly-stacked basier-square headlines, used in pricing and enterprise hero. |
-| `{typography.heading-md}` | 24px | 600 | 1.33 | -0.35px | Card titles, model detail headers. |
-| `{typography.heading-sm}` | 20px | 600 | 1.4 | -0.3px | List section headers. |
-| `{typography.subtitle}` | 18px | 600 | 1.56 | 0 | Lead paragraphs in display sections. |
-| `{typography.body-lg}` | 18px | 400 | 1.56 | 0 | Marketing prose. |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Default body. |
-| `{typography.body-sm}` | 14px | 400 | 1.43 | 0 | Captions, metadata. |
-| `{typography.button-md}` | 16px | 600 | 1.0 | 0 | Default button label. |
-| `{typography.button-sm}` | 14px | 600 | 1.0 | 0 | Compact button label, sub-nav pills. |
-| `{typography.caption}` | 12px | 400 | 1.33 | 0 | Footer disclosure, copyright. |
-| `{typography.caption-tight}` | 14px | 600 | 1.43 | -0.35px | Emphatic small caption used in pricing tier rows. |
-| `{typography.code-md}` | 14px | 400 | 1.43 | 0 | Code blocks and inline code. |
-| `{typography.code-sm}` | 11px | 400 | 1.5 | 0 | Code-tab labels and small inline tokens. |
+| `{typography.display-xxl}` | 128px | 700 | 1.0 | -3px | 首屏主视觉“Run AI” / “想象你能构建什么”的标题。每页一个。 |
+| `{typography.display-xl}` | 72px | 700 | 1.0 | -1.8px | 小节开头语（“如何工作”、“在 Replicate 上扩展”）。 |
+| `{typography.display-lg}` | 48px | 700 | 1.0 | -1px | 子小节标题、定价层级名称。 |
+| `{typography.display-md}` | 30px | 600 | 1.2 | -0.5px | 功能卡片标题。 |
+| `{typography.heading-lg}` | 38.4px | 600 | 0.83 | -0.5px | 紧密堆叠的基底方形标题，用于定价页和企业首屏主视觉。|
+| `{typography.heading-md}` | 24px | 600 | 1.33 | -0.35px | 卡片标题，型号详情栏标题。|
+| `{typography.heading-sm}` | 20px | 600 | 1.4 | -0.3px | 列表区域标题。|
+| `{typography.subtitle}` | 18px | 600 | 1.56 | 0 | 展示区域的引导段落。|
+| `{typography.body-lg}` | 18px | 400 | 1.56 | 0 | 营销文案。|
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 默认正文。|
+| `{typography.body-sm}` | 14px | 400 | 1.43 | 0 | 图注、元数据。|
+| `{typography.button-md}` | 16px | 600 | 1.0 | 0 | 默认按钮标签。|
+| `{typography.button-sm}` | 14px | 600 | 1.0 | 0 | 紧凑按钮标签，次导航胶囊按钮。|
+| `{typography.caption}` | 12px | 400 | 1.33 | 0 | 页脚披露信息，版权信息。|
+| `{typography.caption-tight}` | 14px | 600 | 1.43 | -0.35px | 用于定价层级行中的强调小图注。|
+| `{typography.code-md}` | 14px | 400 | 1.43 | 0 | 代码块和内联代码。|
+| `{typography.code-sm}` | 11px | 400 | 1.5 | 0 | 代码标签和小型内联标记。|
 
-### 原则
-- 显示大小控件 `lineHeight: 1.0` (或 减 减 ) 0.83 打开 `{typography.heading-lg}`)所以多行堆栈读作单排字块.
-- 负数 letter-spacing 规模较大的比额表——更大类型更紧凑(-3px 时 间 128px 下至( 下至) -0.3px 时 间 20px。身体类型保持 0.
-- Body weight sits at 400 across `{typography.body-lg}` and `{typography.body-md}` — never bumped to 500 for emphasis. Emphasis comes from family change (basier-square → rb-freigeist-neue) rather than weight.
-- 代码从未设置在 basier-square,即使规模较小—— JetBrains Mono 携带每个字面命令,每个模型弹壳,每个API呼叫.
+### 排版原则
+- 屏幕显示尺寸保持 `lineHeight: 1.0`（或 0.83 在 `{typography.heading-lg}` 上），使多行堆叠呈现为单一的排版单元。
+- 负字距随尺寸变化而缩放——更大字号的字距更紧（-3px 在 128px 缩小至 -0.3px 在 20px）。正文字型保持 0。
+- 正文字重在 `{typography.body-lg}` 和 `{typography.body-md}` 上保持 400 —— 从不提升至 500 以强调。强调来自字体族的变更（basier-square → rb-freigeist-neue），而非字重。
+- 代码从不使用 basier-square，即使在小尺寸下 —— JetBrains Mono 包含每一个字面命令、每一个模型 slug、每一个 API 调用。
 
-### 替代字体
+### 关于字体替代方案
 
-When the proprietary families are unavailable, clamp display `lineHeight` to 1.0 explicitly and apply a -3% letter-spacing on display-xxl / display-xl to match the original tightness. Substitutes typically render with looser tracking by default.
+当专有字体族不可用时，显式将显示 `lineHeight` 限制为 1.0，并在 display-xxl / display-xl 上应用 -3% 字距以匹配原始紧凑程度。默认情况下，替代字体通常会呈现更松散的字距。
 
 ## 布局与间距
 
@@ -195,47 +187,41 @@ When the proprietary families are unavailable, clamp display `lineHeight` to 1.0
 | `section` | `96px` |
 | `band` | `160px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4px,在工作规模上, 4 / 8 / 16.
-- **脚本**: `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.xxxl}` 48px · `{spacing.section}` 96px · `{spacing.band}` 160px.
-- Section padding: `{spacing.section}` (96px) vertical between full-width bands; `{spacing.band}` (160px) when a band needs extra editorial breathing room (the hero, the closing "Imagine what you can build" stripe).
-- Card internal padding: `{spacing.lg}` (16px) on `{component.model-card}`, `{spacing.xxl}` (32px) on `{component.pricing-tier}`.
+- **基础单位**：4px，工作比例为 4 / 8 / 16 的倍数。
+- **变量**：`{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.xxxl}` 48px · `{spacing.section}` 96px · `{spacing.band}` 160px。
+- 段落内边距：`{spacing.section}`（96px）在全宽区块之间垂直方向；`{spacing.band}`（160px）当区块需要额外的编辑空间时（如首屏、结尾“想象你能构建什么”的条带）。
+- 卡片内部边距：`{spacing.lg}`（16px）在 `{component.model-card}` 上，`{spacing.xxl}`（32px）在 `{component.pricing-tier}` 上。
 
 ### 网格与容器
-- **最大内容宽度** ≈ 1280px 身体部分, 1440px 首屏乐队的血流满面
-- **Model grid** on collections: 4 columns at desktop, 3 at tablet large, 2 at tablet, 1 at mobile.
-- **定价**: 3- 以桌面为中心的水平网格,垂直地向下叠加 1024px; 中间的翻转到 `{component.pricing-tier-featured}` (暗反)作为建议选项。
-- **代码-故事部分**: a 2- 上拆分 - 叙事副本左,代码右,倒叠到堆叠 < 1024px.
+- **最大内容宽度** ≈ 1280px 在正文部分，1440px 在贯穿全屏的首屏区块中。
+- **商品网格**在分类页：桌面端为 4 列，大平板端为 3 列，平板端为 2 列，移动端为 1 列。
+- **定价**：3 级别网格以桌面视口为中心，低于 1024px 时垂直堆叠；中心层级切换为 `{component.pricing-tier-featured}`（深色反转）作为推荐选项。
+- **代码故事部分**：2 比例分割——左侧为叙事文案，右侧为代码区域——在小于 1024px 时折叠为堆叠布局。
 
-### 留白规则
-- Whitespace on cream is generous and editorial — sections breathe at 96px and key bands open at 160px so the typography can scale up without feeling cramped.
-- Inside cards, the system tightens to 16–32px so model thumbnails, statuses, and metadata sit in a compact list-of-cards rhythm.
-- 细边线 `{colors.hairline}` 隔层罩取代奶油表面的阴影;在暗表面, `{colors.divider-dark}` 承担着同等的角色。
+### 空白空间设计哲学
+- 奶白色背景的留白充足且具有编辑性——各区块在 96px 处舒展，关键区域在 160px 处打开，使文字层级可扩展而不显拥挤。
+- 卡片内部结构收紧至 16–32px，使模型缩略图、状态和元数据以紧凑的卡片列表节奏排列。
+- 奶白色表面使用细线 `{colors.hairline}` 分隔条替代阴影；在深色表面则由 `{colors.divider-dark}` 承担同等作用。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — flat | No shadow, no border | Default cream canvas, full-bleed bands. |
-| 1 — outline | 1px solid `{colors.hairline}` or `{colors.hairline-strong}` | Model cards, pricing tiers, collection tiles. |
-| 2 — bone inset | Surface colour shift to `{colors.surface-bone}` inside a `{colors.canvas}` band | Feature group containers, "How it works" walkthrough. |
-| 3 — dark inversion | Card swaps to `{colors.surface-dark}` against cream | Code wells, featured pricing tier, "Scale on Replicate" hero card. |
-| 4 — soft drop | `0 8px 24px rgba(32,32,32,0.08)` | Hover-anchored model thumbnails (visual only — not interaction-state-documented). |
+| 0 — 平面 | 无阴影，无边框 | 默认奶油色画布，全填充带状区域。 |
+| 1 — 轮廓 | 1px 实线 `{colors.hairline}` 或 `{colors.hairline-strong}` | 模型卡片、价格层级、集合标签。 |
+| 2 — 骨性内嵌 | 表面颜色在 `{colors.canvas}` 带内变为 `{colors.surface-bone}` | 特性组容器、“如何使用”引导流程。 |
+| 3 — 深色反转 | 卡片切换为 `{colors.surface-dark}` 对比米色 | 代码区域、推荐定价层级、"在复制中扩展" 首屏主视觉卡片。|
+| 4 — 轻柔下坠 | `0 8px 24px rgba(32,32,32,0.08)` | 悬停锚定的模型缩略图（仅视觉呈现 — 未记录交互状态）。|
 
-Drop shadows exist in the extracted tokens but are restrained — used sparingly to lift photography thumbnails one step off the cream canvas. The dominant elevation language is colour-blocking.
+提取的令牌中存在阴影效果，但使用受限——仅用于将摄影缩略图从奶油底色中略微抬升一步。主导的层级语言是色彩分块。
 
 ### 装饰性深度
-- **首屏大气网** —— 支持家首屏的橙色对平克梯度是一个层状的射线网: `{colors.primary}` 核心资源 + `{colors.hero-glow}` 中间站 —— `{colors.hero-pink}` 外洗,只准备给首屏乐队
-- **代码-故事暗带** ——"如何工作"一节使用. `{colors.surface-dark}` 满身血迹,单条细边线 `{colors.divider-dark}` 将叙述性副本和代码分开。
-- **Contributor mosaic** — the home page features a horizontally-scrolling band of circular avatars (`{component.contributor-avatar}`) over a textured cream canvas; this is the only place avatars appear at the brand level.
+- **首屏氛围网格**——首页首屏背景的橙到粉渐变采用分层径向网格：`{colors.primary}` 核心 → `{colors.hero-glow}` 中间过渡 → `{colors.hero-pink}` 外层晕染。仅用于首页首屏区域。
+- **代码故事深色带**——“如何使用”部分采用 `{colors.surface-dark}` 全屏填充，以单条细线 `{colors.divider-dark}` 分隔叙事文案与代码区域。
+- **贡献者拼图** — 首页展示一条横向滚动的圆形头像带（`{component.contributor-avatar}`），背景为纹理奶油色；这是头像在品牌层级唯一出现的位置。
 
 ## 形状与圆角
 
@@ -250,24 +236,22 @@ Drop shadows exist in the extracted tokens but are restrained — used sparingly
 | `lg` | `16px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Hero bands, full-bleed sections, footer. |
-| `{rounded.xs}` | 4px | Code tabs, inline tags inside code wells. |
-| `{rounded.sm}` | 6px | Mid-radius callouts, small inset chips. |
-| `{rounded.md}` | 10px | Model cards, collection tiles, code wells. |
-| `{rounded.lg}` | 16px | Pricing tiers, larger feature cards. |
-| `{rounded.full}` | 9999px | Buttons, inputs, badges, avatars, pills. |
+| `{rounded.none}` | 0px | 首屏带、全屏区域、页脚。|
+| `{rounded.xs}` | 4px | 代码标签、代码区域内的内联标签。|
+| `{rounded.sm}` | 6px | 中等圆角提示、小型内嵌标签。|
+| `{rounded.md}` | 10px | 模型卡片、收藏卡片、代码区域。|
+| `{rounded.lg}` | 16px | 价格层级、较大的功能卡片。|
+| `{rounded.full}` | 9999px | 按钮、输入框、徽章、头像、胶囊形元素。|
 
-### 图片形状
-- 模型缩略图:平方 (S)1:1与 `{rounded.md}` 角落,满血的图像到卡片边缘。
-- 首屏实例产出 : 4:3 或 16:9 配合 `{rounded.md}` 转角
-- 贡献者: circular (`{rounded.full}`), 40px 回家的时候 32px 中,在卡元数据中。
-- 首屏乐队使用一个有条理的黑-ink插图("工作台的铁匠")作为其摄影站——保存在橙色乐队内部而不是涂在奶油上.
+### 摄影几何
+- 模型缩略图：方形（1:1），`{rounded.md}` 角，图片完全填充卡片边缘。
+- 首屏示例输出：4:3 或 16:9，`{rounded.md}` 角。
+- 贡献者头像：圆形（`{rounded.full}`），首页为 40px，卡片元数据中为 32px。
+- 首屏带使用一种风格化的黑色墨水插画（“工作台上的工匠”）作为摄影替代品——保留在橙色带内，而非叠加在奶油色背景上。
 
 ## 组件与状态
 
@@ -296,188 +280,170 @@ Drop shadows exist in the extracted tokens but are restrained — used sparingly
 | `contributor-avatar` | `背景色 {colors.surface-card} · 文字色 {colors.ink} · 圆角 {rounded.full} · size 40px` |
 | `footer` | `背景色 {colors.surface-deep} · 文字色 {colors.on-dark} · 排版 {typography.body-sm} · 圆角 {rounded.none} · 内边距 64px 32px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** ——橙色CTA
-- Background `{colors.primary}`, label `{colors.on-primary}`, type `{typography.button-md}`, padding `12px 24px`, `rounded: {rounded.full}`, height 44px.
-- The single most important action on a page (e.g. "Sign in with GitHub", "Try a model").
-- 国家住在这里 `button-primary-pressed` (背景情况) `{colors.primary-deep}`).
+**`button-primary`** — 橙色主操作按钮
+- 背景 `{colors.primary}`，标签 `{colors.on-primary}`，类型 `{typography.button-md}`，内边距 `12px 24px`，`rounded: {rounded.full}`，高度 44px。
+- 页面上最重要的单个操作（例如：“使用 GitHub 登录”、“试用模型”）。
+- 按下状态存在于 `button-primary-pressed`（背景 `{colors.primary-deep}`）。
 
-**`button-dark`** - 深层CTA
-- Background `{colors.surface-dark}`, label `{colors.on-dark}`, type `{typography.button-md}`, `rounded: {rounded.full}`.
-- Equal-weight secondary action paired with `{component.button-primary}`, or the primary action on cream when orange would be too loud.
+**`button-dark`** — 深色主操作按钮
+- 背景 `{colors.surface-dark}`，标签 `{colors.on-dark}`，类型 `{typography.button-md}`，`rounded: {rounded.full}`。
+- 等字重的次级操作按钮与 `{component.button-primary}` 配对，或在奶油色背景上使用主操作按钮，以免橙色过于刺眼
 
-**`button-outline`** - 概述的《反恐协定》
-- Background `{colors.surface-card}`, label `{colors.ink}`, 1px solid `{colors.hairline-strong}`, type `{typography.button-md}`, `rounded: {rounded.full}`.
-- 三级动作;与主/暗并列出现,用于"View docs","读更多".
+**`button-outline`** — 轮廓线按钮
+- 背景 `{colors.surface-card}`，标签 `{colors.ink}`，1px 实心 `{colors.hairline-strong}`，字体 `{typography.button-md}`，`rounded: {rounded.full}`
+- 次级操作按钮；与主操作按钮或深色按钮并列显示，用于“查看文档”、“阅读更多”
 
-**`button-ghost`** —— 内置按钮
-- Background `{colors.canvas}`, label `{colors.ink}`, no border, type `{typography.button-md}`, `rounded: {rounded.full}`, padding `8px 16px`.
-- 分牌内置动作,并随体型副本内置.
+**`button-ghost`** — 内联按钮
+- 背景 `{colors.canvas}`，标签 `{colors.ink}`，无边框，类型 `{typography.button-md}`，`rounded: {rounded.full}`，内边距 `8px 16px`。
+- 卡片内的子操作与正文内容对齐。
 
-**`button-icon`** — icon button
-- Background `{colors.surface-card}`, label `{colors.ink}`, 1px solid `{colors.hairline}`, `rounded: {rounded.full}`, 36×36px circular.
-- 木马箭头,复制到剪贴板 GitHub 链接图标。
+**`button-icon`** — 图标按钮
+- 背景 `{colors.surface-card}`，标签 `{colors.ink}`，1px 实线 `{colors.hairline}`，`rounded: {rounded.full}`，36×36px 圆形。
+- 卡片箭头、复制到剪贴板、GitHub 链接图标。
 
 ### 卡片与容器
 
-**`model-card`** ——型号上市卡.
-- Background `{colors.surface-card}`, text `{colors.ink}`, type `{typography.body-md}`, `rounded: {rounded.md}`, padding `{spacing.lg}` (16px).
-- 上方为平方缩略图, 模式所有者+名称在其中 `{typography.body-sm}`,单行描述 `{colors.charcoal}`状态胶囊形 `{component.badge-status}` 左下为上.
+**`model-card`** — 模型列表卡片
+- 背景 `{colors.surface-card}`，文字 `{colors.ink}`，类型 `{typography.body-md}`，`rounded: {rounded.md}`，内边距 `{spacing.lg}`（16px）。
+- 顶部为方形缩略图，模型所有者 + 名称位于下方，文字颜色为 `{typography.body-sm}`，单行描述使用 `{colors.charcoal}`，状态胶囊在左下角 `{component.badge-status}`。
 
-**`collection-tile`** —— 样板收藏.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.heading-md}`, `rounded: {rounded.md}`, padding `{spacing.xl}` (24px).
-- 奶油加热砖 里面的 `{colors.surface-bone}` 带,用于浏览模型类别。
+**`collection-tile`** — 模型集合板块
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.heading-md}`，`rounded: {rounded.md}`，内边距 `{spacing.xl}`（24px）。
+- 一个 `{colors.surface-bone}` 带内嵌的奶油色板块，用于浏览模型分类。
 
-**`pricing-tier`** ——定价等级卡.
-- Background `{colors.surface-card}`, text `{colors.ink}`, type `{typography.body-md}`, `rounded: {rounded.lg}`, padding `{spacing.xxl}` (32px).
-- 3- 上网格; 等级名称 单位 `{typography.display-lg}` ("自由","Pro","企业"),价格在 `{typography.display-md}`.
+**`pricing-tier`** — 价格层级卡片
+- 背景 `{colors.surface-card}`，文字 `{colors.ink}`，类型 `{typography.body-md}`，`rounded: {rounded.lg}`，内边距 `{spacing.xxl}`（32px）。
+- 3 级别网格；层级名称使用 `{typography.display-lg}`（"免费"、"专业"、"企业"），价格使用 `{typography.display-md}`。
 
-**`pricing-tier-featured`** 特色定价等级
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, type `{typography.body-md}`, `rounded: {rounded.lg}`, padding `{spacing.xxl}`.
-- 中层翻转为暗反转,以标记"推荐".
+**`pricing-tier-featured`** — 精选价格层级
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`，类型 `{typography.body-md}`，`rounded: {rounded.lg}`，内边距 `{spacing.xxl}`。
+- 中间层级翻转为深色反色以标记“推荐”。
 
-**`code-block`** - 代码很好
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, type `{typography.code-md}`, `rounded: {rounded.md}`, padding `{spacing.xl}` (24px).
-- 使用标签条在顶端 `{component.code-tab}` 用于语言间切换(Python, Node.js, cURL, HTTP).
+**`code-block`** — 代码良好
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`，类型 `{typography.code-md}`，`rounded: {rounded.md}`，内边距 `{spacing.xl}`（24px）。
+- 顶部使用 `{component.code-tab}` 实现语言切换（Python、Node.js、cURL、HTTP）。
 
-**`code-tab`** ——代码标签芯片
-- Background `{colors.surface-deep}`, text `{colors.on-dark-mute}`, type `{typography.code-sm}`, `rounded: {rounded.xs}`, padding `6px 12px`.
-- 活动制表符转换文本颜色为 `{colors.on-dark}` 并添加一个 2px 下划线 `{colors.primary}`.
+**`code-tab`** — 代码标签芯片
+- 背景 `{colors.surface-deep}`，文字 `{colors.on-dark-mute}`，类型 `{typography.code-sm}`，`rounded: {rounded.xs}`，内边距 `6px 12px`。
+- 激活标签切换文字颜色为 `{colors.on-dark}`，并添加 2px 底部下划线，颜色为 `{colors.primary}`。
 
-**`hero-band`** ——满血首屏.
-- Background `{colors.hero-warm}` with the atmospheric mesh detailed in Elevation, text `{colors.on-dark}`, type `{typography.display-xxl}` for the title.
-- 只在主页上使用;第二页开放,加奶油+ `{typography.display-xl}`.
+**`hero-band`** — 全屏主视觉
+- 背景 `{colors.hero-warm}`，包含 Elevation 中描述的氛围网格，文字 `{colors.on-dark}`，标题使用类型 `{typography.display-xxl}`。
+- 仅用于首页；次页以奶油色 + `{typography.display-xl}` 为背景。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——默认输入
-- Background `{colors.surface-card}`, text `{colors.ink}`, type `{typography.body-md}`, 1px solid `{colors.hairline}`, `rounded: {rounded.full}`, padding `12px 20px`, height 44px.
-- 胶囊形形状搜索和电子邮件字段。焦点状态添加了 a `{colors.ring-focus}` 3px 戒指,你给我打电话
+**`text-input`** — 默认输入框
+- 背景 `{colors.surface-card}`，文字 `{colors.ink}`，类型 `{typography.body-md}`，1px 实心 `{colors.hairline}`，`rounded: {rounded.full}`，内边距 `12px 20px`，高度 44px。
+- 胶囊形搜索和邮箱输入框。聚焦状态添加 `{colors.ring-focus}` 3px 环。
 
 ### 导航
 
-**`nav-bar`** ——顶端导航(桌面).
-- Background `{colors.canvas}`, type `{typography.button-sm}`, height 60px, single hairline `{colors.hairline}` bottom border.
-- 左:字标记标志. 中:顶级导航("Exploctre","Pricing","Docs","Blog"). 右: GitHub 图标+“签名”链接+ `{component.button-primary}`.
+**`nav-bar`** — 顶部导航（桌面端）
+- 背景 `{colors.canvas}`，类型 `{typography.button-sm}`，高度 60px，单条细线 `{colors.hairline}` 底部边框。
+- 左侧：单词标志 Logo。中间：一级导航（“探索”、“定价”、“文档”、“博客”）。右侧：GitHub 图标 + “登录”链接 + `{component.button-primary}`。
 
-**`nav-bar`** (移动)
-- 同样的高度 60px,将中心导航崩溃成汉堡图标。Logo 留在左侧,登录的 CTA 留在右侧。
+**`nav-bar`**（移动端）
+- 高度相同 60px，中间导航折叠为汉堡图标。Logo 保持在左侧，登录 CTA 保持在右侧。
 
-**`sub-nav-pill`** — sub-nav 芯片
-- 胶囊形设置在内容上方的横向行(如"All","Featured","Image generation","Audio"), `{component.sub-nav-pill}` 造型风格.
+**`sub-nav-pill`** — 二级导航标签
+- 水平排列于内容上方的胶囊标签组（例如：“全部”、“精选”、“图像生成”、“音频”），采用 `{component.sub-nav-pill}` 风格。
 
 ### 标志性组件
 
-**`badge-status`** ——模范状态徽章.
-- Background `{colors.badge-success}`, label `{colors.on-dark}`, type `{typography.caption}`, `rounded: {rounded.full}`, padding `4px 10px`.
-- 被安插在模片左下角,以表示"运行"或"部署".
+**`badge-status`** — 模型状态徽章
+- 背景 `{colors.badge-success}`，标签 `{colors.on-dark}`，类型 `{typography.caption}`，`rounded: {rounded.full}`，内边距 `4px 10px`。
+- 固定在模型卡片左下角，表示“运行中”或“已部署”。
 
-**`badge-tag`** 中性标记
-- Background `{colors.canvas}`, label `{colors.ink}`, 1px solid `{colors.hairline}`, type `{typography.caption}`, `rounded: {rounded.full}`, padding `4px 10px`.
-- 能力标记("文本对图像","视频","音频")在模版卡上.
+**`badge-tag`** — 中性标签
+- 背景 `{colors.canvas}`，标签 `{colors.ink}`，1px 实线 `{colors.hairline}`，类型 `{typography.caption}`，`rounded: {rounded.full}`，内边距 `4px 10px`。
+- 模型卡片上的能力标签（“文本到图像”、“视频”、“音频”）。
 
-**`contributor-avatar`** ——社区贡献者.
-- Background `{colors.surface-card}` placeholder behind 1:1 photography, `rounded: {rounded.full}`, 40×40px (32px in metadata contexts).
-- 用于主页贡献的马赛克.
+**`contributor-avatar`** — 社区贡献者
+- 背景 `{colors.surface-card}` 占位符位于 1:1 摄影，`rounded: {rounded.full}`，40×40px（在元数据场景中为 32px）。
+- 用于首页贡献者拼图布局。
 
-**`footer`** ——全球页脚
-- Background `{colors.surface-deep}`, text `{colors.on-dark}`, type `{typography.body-sm}`, `rounded: {rounded.none}`, padding `64px 32px`.
-- Multi-column quick-links grid above a copyright row separated by `{colors.divider-dark}`.
+**`footer`** — 全局页脚
+- 背景 `{colors.surface-deep}`，文字 `{colors.on-dark}`，类型 `{typography.body-sm}`，`rounded: {rounded.none}`，内边距 `64px 32px`。
+- 多列快捷链接网格位于版权行上方，列间间距为 `{colors.divider-dark}`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到模型试用时，保持“暖白橙标模型目录”的视觉层次。用于奢华展厅前，先复核信息密度与主操作的可见性。
 
+### 做
+- 使用 `{colors.canvas}`（米色）作为默认页面背景色。白色（`{colors.surface-card}`）仅出现在单个卡片、输入框及首屏插图背景上。
+- 仅保留 `{colors.primary}` 用于主操作按钮、首页首屏带、内联链接 —— 仅此三项用途，无其他。
+- 所有交互元素统一使用 `{rounded.full}` —— 按钮、输入框、徽章、头像、胶囊标签。
+- 首屏主视觉卡片向上提升至 `{rounded.md}` (10px) 或 `{rounded.lg}` (16px) — 从未使用尖角。
+- 开放首屏主视觉带，使用 `{typography.display-xxl}` (128px) 和 `{typography.display-xl}` (72px) 在 `lineHeight: 1.0` 处，采用负字距。
+- 所有展示文本使用 `rb-freigeist-neue`，UI/正文使用 `basier-square`，代码使用 `jetbrains-mono`。保持各通道严格。
+- 代码使用 `{component.code-block}` 字体，搭配 `{colors.surface-dark}` 背景 — 代码是印刷体，而非内联灰框。
+- 将摄影与 `{rounded.md}` 圆角结合，卡片内实现全 bleed 剪裁。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 使用 `{colors.canvas}` (尖叫)作为默认的页面背景. White () (S)`{colors.surface-card}`)只出现在个人卡片,输入,以及首屏插图背景.
-- 准备金 `{colors.primary}` 给主力CTA,家庭首屏乐队, 和内线链接—— 三个角色,没有别的。
-- 设定每个交互式元素为 `{rounded.full}` ——扣子,输入物,徽章,假象,丸.
-- Step content cards up to `{rounded.md}` (10px) or `{rounded.lg}` (16px) — never sharp corners.
-- Open hero bands with `{typography.display-xxl}` (128px) and `{typography.display-xl}` (72px) at `lineHeight: 1.0` with negative letter-spacing.
-- 使用 `rb-freigeist-neue` 用于所有显示, `basier-square` 给UI/身体, `jetbrains-mono` 保持车道的严格
-- Render code in `{component.code-block}` with a `{colors.surface-dark}` background — code is print, not an inline grey box.
-- 与平面摄影 `{rounded.md}` 角和满血的作物 内卡。
-
-### 应避免的做法
-- 页面级别上不要用纯白色来代替奶油,品牌温度来自 `{colors.canvas}`.
-- Don't introduce a secondary brand colour. Orange is the only accent; semantic green and focus blue are functional, not decorative.
-- Don't loosen display `lineHeight` past 1.0. Tight stacking is structural.
-- Don't bump body weight to 500 for emphasis — change family (`basier-square` → `rb-freigeist-neue`) instead.
-- 不许申请 `{rounded.full}` 。 弹簧形的卡片会打破节奏。
-- Don't put code in a light grey box. Code wells are always `{colors.surface-dark}` or `{colors.surface-deep}`.
-- Don't use orange on body text or large surfaces — it loses its stamp quality immediately.
-- Don't add drop shadows on cream surfaces. Elevation is colour-blocking; shadows are reserved for floating thumbnails.
+### 不做
+- 不在页面层级将米色替换为纯白色。品牌温度源自 `{colors.canvas}`。
+- 不引入次级品牌色。橙色是唯一强调色；语义绿色和聚焦蓝色为功能色，非装饰色。
+- 不将展示字体 `lineHeight` 放松至 1.0 以上。紧凑堆叠具有结构性。
+- 不将正文字重提升至 500 以强调 — 应更换字体族（`basier-square` → `rb-freigeist-neue`）。
+- 不将 `{rounded.full}` 应用于内容卡片。胶囊形卡片破坏节奏。
+- 不将代码置于浅灰色框中。代码区域始终为 `{colors.surface-dark}` 或 `{colors.surface-deep}`。
+- 不在正文或大面积区域使用橙色 — 会立即丧失其质感。
+- 不在米色背景上添加阴影。层级通过色彩遮挡实现；阴影仅用于浮动缩略图。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Desktop XL | ≥ 1440px | Full max-width 1280 body, hero band runs full-bleed, 4-up model grid. |
-| Desktop | 1280–1439px | Container shrinks; padding `{spacing.xl}` (24px) sides. |
-| Tablet Large | 1024–1279px | Model grid 3-up, code-story splits remain 2-up. |
-| Tablet | 768–1023px | Model grid 2-up, code-story stacks (narrative on top, code below), pricing stacks vertically. |
-| Mobile Large | 426–767px | Model grid 1-up at 480px+, nav collapses to hamburger, hero `{typography.display-xxl}` clamps to 64px. |
-| Mobile | ≤ 425px | All grids 1-up, hero clamps to 48px, section padding `{spacing.section}` collapses to 64px. |
+| 桌面 XL | ≥ 1440px | 全宽 1280 正文，首屏主视觉满屏展示，4 列模型网格。|
+| 桌面 | 1280–1439px | 容器缩小；左右两侧内边距 `{spacing.xl}` (24px)。|
+| 平板大屏 | 1024–1279px | 模型网格 3 列，代码故事分栏仍保持 2 列。|
+| 平板 | 768–1023px | 模型网格 2 列，代码故事堆叠（叙事在上，代码在下），价格信息垂直堆叠。|
+| 大手机 | 426–767px | 模型网格 1 列（480px 及以上），导航折叠为汉堡菜单，首屏 `{typography.display-xxl}` 固定至 64px。|
+| 手机 | ≤ 425px | 所有网格 1 列，首屏固定至 48px，节区内边距 `{spacing.section}` 折叠至 64px。|
 
-### 触控区域
-- 最少所有按钮 44px 移动高; 默认值 `{component.button-primary}` 谓 44px 高高的——舒适地清除了WCAG AA.
-- `{component.button-icon}` (36px) 被撞到(或) 44px 移动通过增加的垫。
-- `{component.sub-nav-pill}` 留在原点 36px 并成长到 40px 移动时通过垂直加载调整。
+### 触摸目标
+- 所有按钮在移动端默认至少 44px 高；默认 `{component.button-primary}` 为 44px 高 —— 舒适满足 WCAG AAA 标准
+- `{component.button-icon}` (36px) 在移动端通过增加内边距被提升至 44px。
+- `{component.sub-nav-pill}` 在桌面端保持在 36px，在移动端通过垂直内边距调整增长至 40px。
 
-### 窄屏布局调整
-- 顶级导航崩溃到汉堡 < 1024px; 字号和 `{component.button-primary}` 保持锚定。
-- 首屏们 `{typography.display-xxl}` 夹子 : 128px → 96px → 64px → 48px 穿过断点梯子
-- 定价 3- 垂直的上网格堆栈 < 1024px 与突出的层次 剩下的中心设置。
-- Code-story splits switch from side-by-side to stacked at < 1024px, code well always second.
-- Sub-nav 胶囊形从包装行转换为水平滚动扶轮, 位置为 < 768px.
+### 压缩策略
+- 一级导航在小于 1024px 时折叠为汉堡菜单；品牌标识和 `{component.button-primary}` 保持固定位置。
+- 首屏主视觉 `{typography.display-xxl}` 限制：128px → 96px → 64px → 48px 在断点阶梯中依次变化。
+- 价格 3-up 网格在小于 1024px 时垂直堆叠，主打层级保持居中堆叠。
+- 代码故事切换从并列变为堆叠在 < 1024px>，代码区域始终位于第二位。
+- 二级导航胶囊按钮在 < 768px 时从包裹行转换为水平滚动轨道。
 
-### 图片适配
-- Model thumbnails serve at 1.5× and 2× DPR; below 768px the system swaps to a 600×600 export instead of 1200×1200.
-- 首屏大气网是作为CSS梯度——没有资产成本,没有断点变化——而成的.
-- Code-block 内容软地包裹在 < 1024px (没有水平滚动);长线断开后加续行标记.
+### 图片行为
+- 模型缩略图在 1.5× 和 2× 的 DPR 下显示；当小于 768px 时，系统会切换为 600×600 导出，而非 1200×1200。
+- 首屏大气网格以 CSS 渐变渲染 —— 无资产成本，无断点变化。
+- 代码块内容在 < 1024px 时柔和换行（无水平滚动）；长行以延续标记断开。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次关注一个组件。大多数互动要素共享 `{rounded.full}` 编辑 `{colors.canvas}` / `{colors.surface-card}` 双——只表示角色特定符号( 双) 。`{colors.primary}`, `{component.code-block}`)变体之间的移位.
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.lg}`)——不要用句子解释.
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后; 孤箱警告会抓住未使用的条目。
-4. 添加新的变体作为单独的条目( Q) :`-pressed`, `-disabled`, `-featured`)——不要用散文埋没.
-5. 默认体型为 `{typography.body-md}`; 联系范围 `{typography.subtitle}` 只在首屏字幕上发的
-6. 保留 `{colors.primary}` 稀有——如果每个视图中出现一个以上的橙色元素,则询问是否应该降到 `{colors.surface-dark}` 换成是的
+1. 一次只聚焦一个组件。大多数交互元素共享 `{rounded.full}` 和 `{colors.canvas}` / `{colors.surface-card}` 这对值 —— 仅角色特定的令牌（`{colors.primary}`, `{component.code-block}`）在变体间变化。
+2. 直接引用组件名称和令牌（`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.lg}`）—— 不进行同义替换。
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md`；孤立令牌警告将捕获未使用的条目。
+4. 新增变体作为独立条目添加（`-pressed`, `-disabled`, `-featured`）—— 不要将其埋入正文。
+5. 默认正文类型为 `{typography.body-md}`；仅在首屏副标题处使用 `{typography.subtitle}`。
+6. 保持 `{colors.primary}` 稀有 —— 若每个视口出现超过一个橙色元素，需确认是否应改为 `{colors.surface-dark}`。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- Active/pressed visual states are documented for `button-primary-pressed` only; other components rely on the focus-ring (`{colors.ring-focus}`) for interactive feedback, which is not extracted as a per-component variant.
-- 模型游乐场 / try-this-model 交互式表面(登录功能) 超出范围;只有公共营销页面底色被记录.
-- 达什板 / 计费 / API 密钥管理表面不提取——那些活在认证后.
-- 家庭首屏插图("工作台的工匠")被视为装饰艺术,而不是系统组件;复制需要标语插图而不是标语.
+- 仅对 `button-primary-pressed` 记录激活/按下视觉状态；其他组件依赖聚焦环（`{colors.ring-focus}`）提供交互反馈，该反馈不作为独立组件变体提取。
+- 模型游乐场 / 尝试该模型的交互界面（需登录功能）超出范围；仅对公开营销画布进行文档记录。
+- 仪表盘 / 账单 / API 密钥管理界面未被提取——这些功能位于身份验证之后。
+- 首屏主视觉（“工作台上的 tinkering 人物”）被视为装饰性插画，而非系统组件；复现它需要定制插画，而非使用图标。
 
 ## 设计词元原值
 

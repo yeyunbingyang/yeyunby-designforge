@@ -1,29 +1,25 @@
 # Composio · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　用电蓝线条连接暗色节点。连接状态、权限和执行结果分别占用一行。
 
+Composio 的营销网站看起来像一个严肃的开发者基础设施品牌——在氛围上更接近 Vercel 或 Stripe Docs，而非典型的 AI 工具初创公司。页面底色为近黑色 `{colors.canvas}` (#0f0f0f)，白色文字与单一的深电蓝色 **深电蓝色** (`{colors.primary}` — #0007cd) 共同构成，承载主页 hero 区域的所有主要 CTA、品牌标识以及氛围光效。
 
+字体采用 **abcDiatype** 作为单一无衬线字体族，覆盖标题、正文、导航和图注。标题字重为 500 —— 自信但不夸张。代码块和终端模拟图切换为 JetBrains Mono。
 
-**中文初译与保留英文 · 待复核**
+页面节奏是单一体的：从上到下采用深色画布，通过卡片表面的细微层级变化实现层次感。品牌最鲜明的视觉特征是一个 **四栏终端风格模拟图** —— 一个 2×2 的网格，包含深色代码/输出面板，其背后有一束中央的蓝色光晕。
 
-Composio's marketing site reads like a serious developer-infrastructure brand — closer to Vercel or Stripe Docs in atmosphere than to a typical AI-tools startup. The base canvas is a near-black `{colors.canvas}` (#0f0f0f) holding white type and a single voltage of **deep electric blue** (`{colors.primary}` — #0007cd) carrying every primary CTA, brand wordmark, and atmospheric spotlight glow that backs the homepage hero.
-
-类型运行 **abcDiatype** 显示为单色的家族, 横跨显示、 身体、 导航和标题。 显示为重置 500 自信但并非爆炸性 代码块和终端模型切换到 JetBrains Mono.
-
-The page rhythm is monolithic: dark canvas top to bottom with subtle elevation steps via card surfaces. The brand's strongest visual signature is a **four-pane terminal-style mockup** — a 2×2 grid of dark code/output panels with a central blue spotlight glow behind them.
-
-**关键特征 :**
-- Single accent: `{colors.primary}` (#0007cd) for primary CTAs, wordmark, spotlight glows.
-- 单身桑氏家族: abcDiatype 携带除代码以外的所有设备( Q)JetBrains Mono).
-- Dark monolithic canvas: `{colors.canvas}` runs top to bottom; depth from `{colors.surface-card}` and `{colors.surface-card-elevated}` brightness steps.
-- 终端模拟首屏 : 2×2 代码/输出的网格是品牌签名。
-- 紧凑胶囊形几何: CTAs at `{rounded.md}` (8px),不全胶囊形——开发者-工具方言.
-- Spotlight-glow atmospheric backdrop: a radial blue glow centered behind hero content.
-- 96px 节奏。
+**关键特性：**
+- 单一强调色：`{colors.primary}` (#0007cd)，用于主要 CTA、品牌标识和光晕效果。
+- 单一无衬线字体族：abcDiatype 负责所有非代码内容（代码部分使用 JetBrains Mono）。
+- 深色单一体画布：`{colors.canvas}` 从上到下贯穿；深度通过 `{colors.surface-card}` 和 `{colors.surface-card-elevated}` 的亮度层级变化实现。
+- 首屏主视觉：2×2 的代码/输出面板网格是品牌标志。
+- 紧凑胶囊形状：CTA按钮位于 `{rounded.md}` (8px)，而非完整胶囊 —— 开发工具语境。
+- 聚焦光晕氛围背景：在主视觉内容后方中心呈现径向蓝色光晕。
+- 96px 段落节奏。
 
 ## 配色
 
@@ -54,38 +50,36 @@ The page rhythm is monolithic: dark canvas top to bottom with subtle elevation s
 | `semantic-error` | `#ff4d4d` | `语义状态` |
 | `semantic-success` | `#33d17a` | `语义状态` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **Composio Blue** (`{colors.primary}` — #0007cd)：主操作按钮、品牌文字、聚焦光晕中心。
+- **Composio Blue Active** (`{colors.primary-active}` — #0005a3)：点击状态。
+- **Spotlight Glow Tone** (`{colors.primary-glow}` — #1a26ff)：用于径向氛围光晕内部的更亮蓝色。
+- **Accent Cyan** (`{colors.accent-cyan}` — #00d4ff)：在数据流可视化中少量使用。
+- **Accent Violet** (`{colors.accent-violet}` — #7b3aed)：仅在特定产品图示内部使用。
 
-### 品牌色与强调色
-- **Composio 蓝色** (`{colors.primary}` — #0007cd:主CTAs,词标,聚光灯发光中心.
-- **Composio 蓝色活动** (`{colors.primary-active}` — #0005a3:新闻州.
-- **点光光光光光调色调** (`{colors.primary-glow}` — #1a26ff:光圈大气光圈内部使用的更亮蓝色.
-- **青色青色调** (`{colors.accent-cyan}` — #00d4ff:在数据流可视化上进行分解.
-- **紫色仙乐** (`{colors.accent-violet}` — #7b3aed: 仅存在于特定产品插图内.
+### 界面底色
+- **Canvas** (`{colors.canvas}` — #0f0f0f)：页面底色 —— 接近黑色。
+- **Canvas Deep** (`{colors.canvas-deep}` — #000000)：纯黑色，用于终端模拟网格和代码块。
+- **Surface Card** (`{colors.surface-card}` — #181818)：默认内容卡片。
+- **Surface Card Elevated** (`{colors.surface-card-elevated}` — #222222)：终端面板、次级按钮。
+- **Surface Strong** (`{colors.surface-strong}` — #2a2a2a)：下拉菜单。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #0f0f0f:页楼——近黑.
-- **深层的页面底色** (`{colors.canvas-deep}` — #000000: 纯黑色,用于终端模拟网格和代码块.
-- **表面卡片** (`{colors.surface-card}` — #181818: 默认内容卡.
-- **地表卡升空** (`{colors.surface-card-elevated}` — #222222:终端面板,二级按钮.
-- **表面坚固** (`{colors.surface-strong}` — #2a2a2a: 下拉菜单.
+### 轻线
+- **Hairline** (`{colors.hairline}` — #222222)：默认 1px 分隔线。
+- **Hairline Soft** (`{colors.hairline-soft}` — #1a1a1a)：更浅的分隔线。
+- **Hairline Strong** (`{colors.hairline-strong}` — #333333): 更粗的面板边框。
 
-### Hairlines
-- **细边线** (`{colors.hairline}` — #222222: 默认 1px 分数。
-- **柔软的细边线** (`{colors.hairline-soft}` — #1a1a1a:轻分者.
-- **发条坚固** (`{colors.hairline-strong}` — #333333: 更强的面板大纲.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #ffffff: 显示头条.
-- **体质** (`{colors.body}` — #a8a8a8: 默认的运行文本——软灰色.
-- **Body Strong** (`{colors.body-strong}` — #ffffff): Same as ink.
-- **静音** (`{colors.muted}` — #888888: 字幕,面包屑.
-- **静音软体** (`{colors.muted-soft}` — #666666: 已禁用文本。
-- **小学** (`{colors.on-primary}` — #ffffff:蓝色CTAs上的白文本.
+### 文字
+- **Ink** (`{colors.ink}` — #ffffff): 用于显示标题。
+- **Body** (`{colors.body}` — #a8a8a8): 默认正文文本——浅灰色。
+- **Body Strong** (`{colors.body-strong}` — #ffffff): 与 Ink 相同。
+- **Muted** (`{colors.muted}` — #888888): 副标题、面包屑导航。
+- **Muted Soft** (`{colors.muted-soft}` — #666666): 禁用状态的文本。
+- **On Primary** (`{colors.on-primary}` — #ffffff): 蓝色主操作按钮上的白色文字。
 
 ### 语义色
-- **成功** (`{colors.semantic-success}` — #33d17a:"在线","主动"指标.
-- **错误** (`{colors.semantic-error}` — #ff4d4d:验证错误.
+- **Success** (`{colors.semantic-success}` — #33d17a): “在线”、“活跃”状态指示。
+- **Error** (`{colors.semantic-error}` — #ff4d4d): 表单验证错误。
 
 ## 字体排版
 
@@ -108,37 +102,35 @@ The page rhythm is monolithic: dark canvas top to bottom with subtle elevation s
 | `button` | `'abcDiatype', ui-sans-serif, system-ui, sans-serif` | `14px` | `500` | `1.0` | `0` |
 | `nav-link` | `'abcDiatype', ui-sans-serif, system-ui, sans-serif` | `14px` | `500` | `1.4` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-系统运行 **abcDiatype** 各个文本角色的代码块切换到 **JetBrains Mono**。后退时 : `ui-sans-serif, system-ui, sans-serif`.
+系统在所有文本角色中使用 **abcDiatype** (Lineto)。代码块切换为 **JetBrains Mono**。备用字体：`ui-sans-serif, system-ui, sans-serif`。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-mega}` | 72px | 500 | 1.05 | -2.16px | Homepage hero h1 |
-| `{typography.display-xl}` | 56px | 500 | 1.05 | -1.68px | Subsidiary heroes |
-| `{typography.display-lg}` | 44px | 500 | 1.1 | -1.32px | Section heads |
-| `{typography.display-md}` | 32px | 500 | 1.15 | -0.96px | Sub-section heads |
-| `{typography.display-sm}` | 24px | 500 | 1.25 | -0.5px | Card group titles |
-| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | Component titles |
-| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | Toolkit card titles |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Default body |
-| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | Footer body |
-| `{typography.caption}` | 13px | 400 | 1.4 | 0 | Photo captions |
-| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 0.88px | Section labels, badge pills |
-| `{typography.code}` | 13px | 400 | 1.5 | 0 | Code blocks — JetBrains Mono |
-| `{typography.button}` | 14px | 500 | 1.0 | 0 | CTA pill labels |
-| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu |
+| `{typography.display-mega}` | 72px | 500 | 1.05 | -2.16px | 首屏主视觉 h1 |
+| `{typography.display-xl}` | 56px | 500 | 1.05 | -1.68px | 附属主视觉 |
+| `{typography.display-lg}` | 44px | 500 | 1.1 | -1.32px | 小节标题 |
+| `{typography.display-md}` | 32px | 500 | 1.15 | -0.96px | 子小节标题 |
+| `{typography.display-sm}` | 24px | 500 | 1.25 | -0.5px | 卡片组标题 |
+| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | 组件标题 |
+| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | 工具栏卡片标题 |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 默认正文 |
+| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | 底部正文 |
+| `{typography.caption}` | 13px | 400 | 1.4 | 0 | 图片说明 |
+| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 0.88px | 区段标签、徽章胶囊 |
+| `{typography.code}` | 13px | 400 | 1.5 | 0 | 代码块 — JetBrains Mono |
+| `{typography.button}` | 14px | 500 | 1.0 | 0 | CTA 胶囊标签 |
+| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | 顶部导航菜单 |
 
-### 原则
-- **显示字重停留在 500.** 自信但又不显露粗放.
-- **abcDiatype 每一个角色。** 无法显示/ 身体家庭分裂 。
-- **JetBrains Mono 每一个代码表面。**
+### 排版原则
+- **显示字重保持为 500。** 自信但不为显示粗体。
+- **abcDiatype 在所有角色中一致。** 无显示/正文字体族分离。
+- **所有代码界面使用 JetBrains Mono。**
 
-### 替代字体
-abcDiatype is a Lineto licensed typeface. Open-source substitute: **Inter** at weight 500 with letter-spacing -1.5%.
+### 关于字体替代方案
+abcDiatype 是 Lineto 授权的字体。开源替代方案：**Inter** 字重 500，字间距 -1.5%。
 
 ## 布局与间距
 
@@ -156,44 +148,38 @@ abcDiatype is a Lineto licensed typeface. Open-source substitute: **Inter** at w
 | `xxl` | `48px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px.
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.
-- **科 科 padding:** `{spacing.section}` (96px),主要乐队.
+- **基线单位：** 4px。
+- **代币：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px。
+- **区段内边距：** `{spacing.section}`（96px）用于主要区域。
 
 ### 网格与容器
-- 最大内容 width: ~1200px.
-- 编辑机构: 12- 列网格 - 列网格 - Colind grade.
-- 终端模型 grid: 2×2 equal-size panes.
-- 工具包 grid: 4-up at desktop, 2-up tablet, 1-up mobile.
-- Footer: 5-column at desktop.
+- 最大内容宽度：约 1200px。
+- 编辑正文：12 列网格。
+- 终端模拟网格：2×2 等尺寸面板。
+- 工具栏网格：桌面端 4 列以上，平板端 2 列以上，移动端 1 列以上。
+- 页脚：桌面端为 5 列。
 
-### 留白规则
-暗色页面底色创造了自己的深度——白空间可以保持紧凑而不感到拥挤. 96px 带间; 24px 在一个乐队内的牌之间。
+### 空白空间设计哲学
+深色画布自带层次感——留白可以紧凑而不显拥挤。96px 之间带间距；24px 之间卡片间距。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
+系统采用 **亮度阶梯层级**：界面表面通过亮度递增而非投射阴影来实现层级变化。结合微妙的径向蓝色光晕，营造出聚焦的深色模式氛围。
 
-
-**中文初译与保留英文 · 待复核**
-
-系统使用 **亮度阶梯高地**:表面在亮度中上升,而不是投放阴影。结合细微的光圈蓝色光线,这形成了一个聚焦的暗模式大气。
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat (canvas) | `{colors.canvas}` (#0f0f0f) | Body bands, footer |
-| Recessed | `{colors.canvas-deep}` (#000000) | Terminal mockup grid background, code blocks |
-| Card | `{colors.surface-card}` (#181818) | Default content cards |
-| Card elevated | `{colors.surface-card-elevated}` (#222222) | Terminal panes, secondary buttons |
-| Atmospheric glow | Radial gradient using `{colors.primary-glow}` | Hero spotlight backdrop |
+| 平面（画布） | `{colors.canvas}` (#0f0f0f) | 正文带、页脚 |
+| 嵌入式 | `{colors.canvas-deep}` (#000000) | 终端模拟网格背景、代码块 |
+| 卡片 | `{colors.surface-card}` (#181818) | 默认内容卡片 |
+| 升级卡片 | `{colors.surface-card-elevated}` (#222222) | 终端面板、次级按钮 |
+| 大气光晕 | 使用 `{colors.primary-glow}` 的径向渐变 | 首屏聚光背景 |
 
 ### 装饰性深度
-- **闪光闪耀的背景** ——以首屏内容为核心的射线蓝色梯度.
-- **Terminal-pane 亮度梯级** — 2×2 模拟用途 canvas-deep 外侧+ surface-card-elevated 面板,你应该看看
+- **聚光背景光晕** —— 以蓝色径向渐变居中置于首屏内容后方。
+- **终端面板亮度阶梯** —— 2×2 模拟使用画布深色外层 + 卡片层级表面面板。
 
 ## 形状与圆角
 
@@ -210,22 +196,20 @@ abcDiatype is a Lineto licensed typeface. Open-source substitute: **Inter** at w
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Reserved |
-| `{rounded.xs}` | 4px | Inline tags |
-| `{rounded.sm}` | 6px | Compact rows |
-| `{rounded.md}` | 8px | CTA buttons, form inputs |
-| `{rounded.lg}` | 12px | Toolkit cards, code blocks, terminal panes |
-| `{rounded.xl}` | 16px | Feature cards, terminal mockup grids |
-| `{rounded.pill}` | 9999px | Section-label badges |
-| `{rounded.full}` | 9999px | Avatar plates (rare) |
+| `{rounded.none}` | 0px | 保留 |
+| `{rounded.xs}` | 4px | 行内标签 |
+| `{rounded.sm}` | 6px | 紧凑行 |
+| `{rounded.md}` | 8px | CTA 按钮、表单输入 |
+| `{rounded.lg}` | 12px | 工具集卡片、代码块、终端面板 |
+| `{rounded.xl}` | 16px | 功能卡片、终端模拟网格 |
+| `{rounded.pill}` | 9999px | 区段标签徽章 |
+| `{rounded.full}` | 9999px | 头像板（罕见） |
 
-紧凑开发者- 电子辐射仪 - 8px 反恐协定, 12-16px 牌,信号是"开发工具"而不是"消费者品牌".
+紧凑的开发者友好圆角 — 8px 主操作按钮，12 到 16px 卡片。传递“开发者工具”而非“消费者品牌”的信号。
 
 ## 组件与状态
 
@@ -255,145 +239,127 @@ abcDiatype is a Lineto licensed typeface. Open-source substitute: **Inter** at w
 | `footer-dark` | `背景色 {colors.canvas} · 文字色 {colors.body} · 排版 {typography.body-sm} · 内边距 64px 48px` |
 | `footer-link` | `背景色 transparent · 文字色 {colors.body} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
-
-**`top-nav-dark`** — Default top nav. Background `{colors.canvas}`, text `{colors.body-strong}`, height 64px. Layout: Composio wordmark left, primary horizontal menu (Product / Toolkits / Docs / Pricing / Customers / Blog), GitHub stars + Sign In + "Get started" right.
+**`top-nav-dark`** — 默认顶部导航栏。背景 `{colors.canvas}`，文字 `{colors.body-strong}`，高度 64px。布局：左侧为 Composio 字体标志，右侧为水平主菜单（产品 / 工具集 / 文档 / 价格 / 客户 / 博客），右侧包含 GitHub 星标 + 登录 + “立即开始”。
 
 ### 按钮
 
-**`button-primary`** — The signature Composio Blue CTA. Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}` (14px / 500), padding 10px × 18px, height 40px, rounded `{rounded.md}` (8px).
+**`button-primary`** — Composio 蓝色主操作按钮的标志性设计。背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button}`（14px / 500），内边距 10px × 18px，高度 40px，圆角 `{rounded.md}`（8px）。
 
-**`button-primary-active`** ——新闻状况。背景 `{colors.primary-active}`.
+**`button-primary-active`** — 点击状态。背景 `{colors.primary-active}`。
 
-**`button-secondary-dark`** — Surface-elevated secondary. Background `{colors.surface-card-elevated}`, text `{colors.body-strong}`.
+**`button-secondary-dark`** — 表面层级提升的次要元素。背景 `{colors.surface-card-elevated}`，文字 `{colors.body-strong}`。
 
-**`button-outline`** — Transparent 配合 1px hairline-strong 边框。
+**`button-outline`** — 透明背景，带有 1px 的细线强边框。
 
-**`button-tertiary-text`** ——内含文本链接.
+**`button-tertiary-text`** — 行内文本链接。
 
-### 首屏与大气
+### 首屏与氛围设计
 
-**`hero-band`** — Homepage hero. Background `{colors.canvas}`, full-width display headline in `{typography.display-mega}` (72px / 500), subhead, two CTAs, and a spotlight-glow backdrop emanating from behind the centered terminal-mockup grid.
+**`hero-band`** — 首页首屏。背景 `{colors.canvas}`，全宽展示标题使用 `{typography.display-mega}`（72px / 500），副标题，两个主操作按钮，以及从居中终端模拟网格后方发出的聚光背光效果。
 
-**`terminal-mockup-grid`** — The brand's strongest visual signature. 2×2 grid of dark code/output panels inside a `{rounded.xl}` (16px) container. Background `{colors.canvas-deep}`, padding 32px, gap 16px.
+**`terminal-mockup-grid`** — 品牌最强烈的视觉标识。2×2 的深色代码/输出面板网格，置于 `{rounded.xl}`（16px）容器内。背景 `{colors.canvas-deep}`，内边距 32px，间距 16px。
 
-**`terminal-pane`** ——模拟网格内的个人代码/输出面板。 `{colors.surface-card}`文本中,请输入 `{colors.body}` 输入 `{typography.code}`,四舍五入 `{rounded.lg}` (12px), 贴 20px.
+**`terminal-pane`** — mockup grid 内部的单个代码/输出面板。背景 `{colors.surface-card}`，文字 `{colors.body}`，字体 `{typography.code}`，圆角 `{rounded.lg}`（12px），内边距 20px。
 
-**`spotlight-glow-card`** ——大特色卡,其上方为中央显示头条,后面为光圈蓝色光芒. `{colors.surface-card}`文本中,请输入 `{colors.body-strong}` 输入 `{typography.display-md}`,四舍五入 `{rounded.xl}`, 编译 48px.
+**`spotlight-glow-card`** — 大型功能卡片，中间对齐显示标题，并带有径向蓝色光晕。背景 `{colors.surface-card}`，文字 `{colors.body-strong}`，字体 `{typography.display-md}`，圆角 `{rounded.xl}`，内边距 48px。
 
-### 纸牌
+### 卡片
 
-**`feature-card`** — 3- 上方福利网格。 `{colors.surface-card}`文本中,请输入 `{colors.body}`类型 `{typography.title-md}`,四舍五入 `{rounded.xl}`, 编译 28px.
+**`feature-card`** — 3列优势网格。背景 `{colors.surface-card}`，文字 `{colors.body}`，类型 `{typography.title-md}`，圆角 `{rounded.xl}`，内边距 28px。
 
-**`toolkit-card`** — 4-up toolkit grid (Slack, GitHub, Stripe, Notion, Linear, etc.). Background `{colors.surface-card}`, text `{colors.body-strong}`, type `{typography.title-sm}`, rounded `{rounded.lg}`, padding 20px. 40px square `{component.toolkit-icon}` top, toolkit name, one-line description.
+**`toolkit-card`** — 4列工具网格（Slack、GitHub、Stripe、Notion、Linear 等）。背景 `{colors.surface-card}`，文字 `{colors.body-strong}`，类型 `{typography.title-sm}`，圆角 `{rounded.lg}`，内边距 20px。40px 正方形 `{component.toolkit-icon}` 顶部，工具名称，单行描述。
 
-**`toolkit-icon`** — Square icon plate. Background `{colors.surface-card-elevated}`, rounded `{rounded.md}`, 40px size.
+**`toolkit-icon`** — 正方形图标面板。背景 `{colors.surface-card-elevated}`，圆角 `{rounded.md}`，40px 尺寸。
 
-**`testimonial-card`** ——引文卡。背景 `{colors.surface-card}`文本中,请输入 `{colors.body}`,四舍五入 `{rounded.lg}`, 编译 24px.
+**`testimonial-card`** — 引用卡片。背景 `{colors.surface-card}`，文字 `{colors.body}`，圆角 `{rounded.lg}`，内边距 24px。
 
 ### 代码
 
-**`code-block`** ——内置代码/边界块。背景 `{colors.canvas-deep}`文本中,请输入 `{colors.body}` 输入 `{typography.code}`,四舍五入 `{rounded.lg}`, 编译 20px.
+**`code-block`** — 行内代码/终端块。背景 `{colors.canvas-deep}`，文字 `{colors.body}`，字体 `{typography.code}`，圆角 `{rounded.lg}`，内边距 20px。
 
-### Forms
+### 表单
 
-**`text-input`** — Background `{colors.surface-card}`, text `{colors.body-strong}`, rounded `{rounded.md}` (8px), padding 12px × 16px, height 44px.
+**`text-input`** — 背景 `{colors.surface-card}`，文字 `{colors.body-strong}`，圆角 `{rounded.md}`（8px），内边距 12px × 16px，高度 44px。
 
-**`search-input`** 相同表面和半径,较小的垫板, 40px 身高,高点
+**`search-input`** — 紧凑搜索框。与界面底色和圆角一致，内边距更小，高度 40px。
 
-### 标记徽章( B)
+### 标签与徽章
 
-**`badge-pill`** — Small uppercase pill. Background `{colors.surface-card-elevated}`, text `{colors.body-strong}`, type `{typography.caption-uppercase}`, rounded `{rounded.pill}`, padding 4px × 10px.
+**`badge-pill`** — 小型大写胶囊按钮。背景 `{colors.surface-card-elevated}`，文字 `{colors.body-strong}`，类型 `{typography.caption-uppercase}`，圆角 `{rounded.pill}`，内边距 4px × 10px。
 
-### 中导/页脚
+### CTA / 页脚
 
-**`cta-band-spotlight`** — Pre-footer band. Background `{colors.canvas}` with centered radial spotlight glow. Display headline + single primary CTA pill. 96px padding.
+**`cta-band-spotlight`** — 首屏底部带状区域。背景 `{colors.canvas}`，中心放射状光晕效果。展示标题 + 单个主操作按钮胶囊形。96px 内边距。
 
-**`footer-dark`** — Closing footer. Background `{colors.canvas}`, text `{colors.body}`. 5-column link list. 64×48px padding.
+**`footer-dark`** — 尾部结束区域。背景 `{colors.canvas}`，文字 `{colors.body}`。5 列链接列表。64×48px 内边距。
 
-**`footer-link`** — Background transparent, text `{colors.body}`, type `{typography.body-sm}`.
+**`footer-link`** — 背景透明，文字 `{colors.body}`，字体 `{typography.body-sm}`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到接口集成时，保持“暗面电蓝开发者界面”的视觉层次。用于长篇新闻前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}` 用于主操作按钮、品牌标识和光晕效果。
+- 所有操作按钮使用 `{rounded.md}`（8px）—— 不使用完整胶囊形。
+- 使用亮度阶梯来表现层级；避免使用阴影。
+- 每个首屏视觉元素均需搭配一个居中的蓝色放射状光晕效果。
+- 代码、CLI 命令使用 JetBrains Mono 字体通过 `{typography.code}` 渲染。
+- 使用 2×2 终端模拟网格作为首页首屏锚点。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 用于初级CTA, 字签,和聚光灯光。
-- Use `{rounded.md}` (8px) for every CTA — not full pills.
-- 使用亮度阶梯进行高程;避免投影.
-- 给每个首屏配上 中央的光圈蓝光光
-- 渲染码、 CMI 命令 JetBrains Mono 途经 `{typography.code}`.
-- 使用 2×2 终端-模拟网格作为主页首屏主播.
-
-### 应避免的做法
-- Don't introduce a secondary brand color. Cyan and violet are illustrative-only.
-- Don't use full pills on CTAs.
-- Don't drop display weight to 400.
-- Don't add drop shadow tiers.
-- Don't use canvas-deep (#000000) outside terminal/code surfaces.
-- Don't extract a CTA color from a third-party widget (cookie consent, OneTrust). The brand's CTA color is what appears on actual page CTAs.
+### 不做
+- 不引入次级品牌色。青色和紫色仅作示意用途。
+- 不在操作按钮上使用完整胶囊形。
+- 不将字重降低至 400。
+- 不添加阴影层级。
+- 不在终端/代码区域外使用 canvas-deep（#000000）。
+- 不从第三方组件（如 Cookie 同意、OneTrust）提取操作按钮颜色。品牌操作按钮颜色应与实际页面上的操作按钮一致。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 640px | Hero h1 72→36px; terminal mockup grid collapses to single pane; toolkit grid 1-up; nav hamburger. |
-| Tablet | 640–1024px | Hero h1 56px; terminal mockup grid stays 2×2; toolkit grid 2-up. |
-| Desktop | 1024–1280px | Full hero h1 72px; full 2×2 terminal mockup; toolkit grid 4-up. |
-| Wide | > 1280px | Content caps at 1200px. |
+| 移动端 | < 640px | 首屏 h1 72→36px；终端模拟网格收缩为单面板；工具网格 1 列以上；导航汉堡菜单。 |
+| 平板 | 640–1024px | 首屏主视觉 h1 56px；终端 mockup 网格保持 2×2；工具包网格 2 及以上。|
+| 台式机 | 1024–1280px | 全屏首屏主视觉 h1 72px；完整 2×2 终端 mockup；工具包网格 4 及以上。|
+| 宽屏 | > 1280px | 内容高度限制在 1200px。|
 
-### 触控区域
-- 初级CTA 时间 40px 高度——在WCAG AA,为AAA加注.
-- 搜索输入 : 40px.
+### 触摸目标
+- 主操作按钮高度为 40px ——符合 WCAG AA 标准，并为 AAA 标准预留了间距。
+- 搜索输入框高度为 40px。
 
-### 窄屏布局调整
-- 顶端导航切换到下面的汉堡包 768px.
-- 终端模型 2×2 网格崩溃为移动上的单个窗格。
-- 工具包 grid: 4-up → 2-up → 1-up.
-- 首屏的光芒 停留在每一个断点上
+### 压缩策略
+- 视口宽度低于 768px 时，顶部导航收起为汉堡菜单。
+- 终端mockup 2×2 网格在移动端收缩为单个面板。
+- 工具箱网格：4及以上 → 2及以上 → 1及以上。
+- 首屏主视觉光晕在每个断点均保持。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注单个组件.
-2. 默认 CTAs 至 `{rounded.md}` (8px。卡片使用( ) `{rounded.lg}` 或 `{rounded.xl}`.
-3. 变式作为单独的条目在内部存在 `components:`.
-4. 使用 `{token.refs}` 到处都是,从不内含六分法。
-5. 霍弗州从未有文献记载.
-6. abcDiatype 500 用于展示, 400/600 给身体。 JetBrains Mono 每一个代码表面。
-7. Composio 蓝色仍然稀少。
+1. 每次只调整一个组件。
+2. 主操作按钮默认使用 `{rounded.md}` (8px)。卡片采用 `{rounded.lg}` 或 `{rounded.xl}`。
+3. 变体作为独立条目存在于`components:`中。
+4. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+5. 不记录悬停状态。
+6. abcDiatype 500 用于显示，400/600 用于正文。JetBrains Mono 应用于所有代码界面。
+7. Composio Blue 保持稀缺。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- abcDiatype is licensed; Inter is the substitute.
-- 动画时间超出范围.
-- 产品表面(toolkit仪表板,代理游乐场)位于登录墙后.
-- 形式验证状态超出焦点,在捕获的表面看不到。
+- abcDiatype 已授权；Inter 为替代字体。
+- 动画时长超出范围。
+- 产品内界面（工具面板、代理沙盒）需登录后访问。
+- 超出聚焦范围的表单验证状态在捕获界面中不可见。
 
 ## 设计词元原值
 

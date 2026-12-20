@@ -30,7 +30,9 @@ SCENES = {
         if line.strip()
     )
 }
-TEMPLATE = (TEMPLATES / "v3-system.html").read_text("utf8")
+TEMPLATE = (TEMPLATES / "v3-system.html").read_text("utf8").replace(
+    "@@COMPONENTS@@", (TEMPLATES / "v3-component.js").read_text("utf8")
+)
 SOURCES = json.loads(
     (ROOT / "docs/sources/research/getdesign-home/index.json").read_text("utf8")
 )
@@ -467,6 +469,13 @@ def build(slug, folder, browser, batch):
 
 def check_originals():
     for name, expected in ORIGINALS.items():
+        slug, relative = name.split("/", 1)
+        if slug in {"airbnb", "linear.app", "dell-1996"} and relative in FILES:
+            # 基准原稿独立归档，英文主稿与封面仍须同时核对在用副本。
+            if sha(BASE.parent / "pilot-v3" / name) != expected:
+                raise ValueError("基准原稿已变化 " + name)
+            if relative in {"DESIGN.zh.md", "index.html", "metadata.yaml"}:
+                continue
         if sha(LIB / name) != expected or (
             name.split("/")[0] in SCENES and sha(BASE / name) != expected
         ):

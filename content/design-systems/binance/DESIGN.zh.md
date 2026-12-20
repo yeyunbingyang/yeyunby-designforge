@@ -1,30 +1,26 @@
 # Binance · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　在深灰行情表上用金色突出主要操作。涨跌配色同时配上正负号，便于快速扫读。
 
+Binance 的视觉风格如同一个金融交易平台，既想要显得权威又充满活力。整体基调是**深近黑色背景**（`{colors.canvas-dark}` — #0b0e11），搭配白色文字和一个普遍存在的强调色：**Binance 黄色**（`{colors.primary}` — #FCD535）。这个黄色承担了品牌几乎所有核心表达——它承载了每一个主操作按钮（CTA）、每一个价值主张标题（“资金安全”）、每一个“注册”胶囊按钮、每一个特色层级标识，以及品牌标志本身。没有第二套品牌主色。系统相信黄色的张力足以完成品牌表达，它也确实做到了。
 
+字体系统采用 Binance 自研的 **BinanceNova**（用于显示标题和正文）与 **BinancePlex**（用于数字/金融显示）的组合。BinanceNova 用于显示标题、栏目标题和正文内容。BinancePlex 出现在价格行情 ticker、大数值统计（交易量、用户数量、奖金池）等需要“表格化、可靠感”的场景中。两者字重均保持适度——标题使用 600-700 字重（比常规营销更粗，因为交易平台需要数字一眼可读），正文则维持 400 字重。
 
-**中文初译与保留英文 · 待复核**
+产品是**多主题**的：营销界面（首页、智能资金、期货 arena）默认为深色，而交易界面（购买加密货币、存款、取款）则切换为浅色主题。相同的黄色 CTA 和灰蓝色边线（`{colors.hairline-on-light}` — #eaecef）贯穿于两种主题中——仅画布、背景色和文字色调发生切换。交易**绿色**（`{colors.trading-up}` — #0ecb81）和**红色**（`{colors.trading-down}` — #f6465d）在表格、图表和价格ticker中用于指示价格方向，两种模式下均适用。
 
-Binance reads like a financial trading platform that wants to feel both authoritative and energetic. The base atmosphere is **deep near-black canvas** (`{colors.canvas-dark}` — #0b0e11) holding white type and a single, ubiquitous accent: **Binance Yellow** (`{colors.primary}` — #FCD535). That yellow does almost all of the brand's heavy lifting — it carries every primary CTA, every value-claim headline ("FUNDS ARE SAFU"), every "Sign Up" pill, every featured tier indicator, and the wordmark itself. There is no secondary brand color. The system trusts the yellow voltage to do the brand work, and it carries it.
-
-类型运行 Binance习惯 **BinanceNova** (播放+正文)和 **BinancePlex** (数字/财务显示)堆栈. BinanceNova 上面有头条、标题和副本。 BinancePlex 显示在价格计数器、大统计数字(交易量、用户数、奖池)上, 任何数字想要感觉“表型和可靠”的地方。 两种数字都运行在微小的字重上 。 显示大小使用字重 。 600-700 (比典型的营销更激烈,因为交易平台需要数字来浏览) 400.
-
-The product is **multi-theme**: marketing surfaces (homepage, smart-money, futures arena) default to dark, while transactional surfaces (buy crypto, deposit, withdraw) flip to a light theme. The same yellow CTAs and gray-blue hairlines (`{colors.hairline-on-light}` — #eaecef) thread through both — only canvas, surface, and text tones flip. Trading **green** (`{colors.trading-up}` — #0ecb81) and **red** (`{colors.trading-down}` — #f6465d) signal price direction in tables, charts, and price tickers across both modes.
-
-**关键特征 :**
-- 单声调 color: `{colors.primary}` (#FCD535) 做所有品牌的电压——主要CTA,首屏头条,品牌标记,徽章. 几乎不为强调而暗色,无处不在交易对话.
-- Custom type stack: `BinanceNova` (display + body) and `BinancePlex` (numbers, prices, financial data). Big stat numbers always render in BinancePlex for tabular consistency.
-- Multi-theme: marketing pages default dark (`{colors.canvas-dark}`); transactional pages flip light (`{colors.canvas-light}`). Yellow CTAs and trading green/red are shared across both.
-- 暗体上的轻脚脚:主页使用 `{colors.surface-soft-light}` (#fafafa),对于脚步者,即使上面的身体是黑暗的——一种故意的反演,视线关闭了页面.
-- 交易语义:绿色上下/红色下(`{colors.trading-up}` / `{colors.trading-down}`)价格变化,作为文字颜色而不是徽章背景应用.
-- Card surfaces: `{colors.surface-card-dark}` (#1e2329) for elevated cards on dark; `{colors.canvas-light}` for cards on light. No gradient surfaces, no atmospheric backdrops — flat color blocks throughout.
-- Border radius is small to medium: `{rounded.md}` (6px) for primary buttons, `{rounded.lg}` (8px) for inputs and content cards, `{rounded.xl}` (12px) for elevated card containers, `{rounded.pill}` for prominent feature CTAs.
-- 间距跟随 a 4- 多重比例;主要编辑乐队坐落在 `{spacing.section}` (80px)——由于产品页需要密度更大的布局,因此比典型的仅营销网站略紧.
+**关键特性：**
+- 单一强调色：`{colors.primary}`（#FCD535）承载全部品牌视觉强度——主CTA、首屏标题、品牌标志、徽章。在深色主题中稀少使用以突出重点，在交易对话框中广泛使用。
+- 自定义字体层级：`BinanceNova`（显示字体 + 正文）和 `BinancePlex`（数字、价格、金融数据）。大数值始终使用 BinancePlex 以保证表格一致性。
+- 多主题：营销页面默认为深色（`{colors.canvas-dark}`）；交易页面切换为浅色（`{colors.canvas-light}`）。黄色CTA和交易绿色/红色在两种主题中共享。
+- 深色主体上的浅色页脚：首页即使主体为深色，页脚仍使用 `{colors.surface-soft-light}`（#fafafa）——这是一种刻意的反向设计，用于在视觉上闭合页面。
+- 交易语义：价格上涨为绿色，下跌为红色（`{colors.trading-up}` / `{colors.trading-down}`），以文字颜色呈现，而非徽章背景色。
+- 卡片底色：深色背景上的提升卡片使用 `{colors.surface-card-dark}` (#1e2329)；浅色背景上的卡片使用 `{colors.canvas-light}`。无渐变底色，无氛围背景——整体均为平面色块。
+- 圆角大小为小到中等：主要按钮使用 `{rounded.md}` (6px)，输入框和内容卡片使用 `{rounded.lg}` (8px)，提升卡片容器使用 `{rounded.xl}` (12px)，显著功能的CTA使用 `{rounded.pill}`。
+- 间距遵循 4 倍数的尺度；主要编辑区域间距为 `{spacing.section}` (80px)——比典型营销网站稍紧凑，因为产品页面需要更密集的布局。
 
 ## 配色
 
@@ -57,48 +53,46 @@ The product is **multi-theme**: marketing surfaces (homepage, smart-money, futur
 | `info` | `#3b82f6` | `专用色，参照下文` |
 | `info-ring` | `#3b82f6` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **Binance Yellow**（`{colors.primary}` — #FCD535）：唯一品牌色。用于主操作按钮背景、品牌标识、品牌主张标题（“FUNDS ARE SAFU”）、信任徽章（“No.1 Trading Volume”）、`{component.stat-callout-card}` 中的大数据数值，以及内联链接。
+- **Binance Yellow Active**（`{colors.primary-active}` — #f0b90b）：点击/悬停变深版本。饱和度略高，为更浓郁的黄色。
+- **Binance Yellow Disabled**（`{colors.primary-disabled}` — #3a3a1f）：一种去饱和的深黄色，用于深色背景上的禁用CTA。
+- **强调青色** (`{colors.accent-turquoise}` — #2dbdb6): 用于 Smart Money 的“立即查看”主操作按钮在深色背景上的极小次要强调色，使用极为克制。将其视为单产品强调色，而非系统色。
 
-### 品牌色与强调色
-- **Binance 黄色** (`{colors.primary}` — #FCD535:单色品牌 用于主CTA背景,词标,品牌诉求头条("FUNDS ARE SAFU"),信任徽章("No.1 交易量),大号统计数字 `{component.stat-callout-card}`,并内置链接。
-- **Binance 黄色活动** (`{colors.primary-active}` — #f0b90b:按压/悬浮-达克变种,略多饱和黄色.
-- **Binance 黄色已禁用** (`{colors.primary-disabled}` — #3a3a1f: 一种在暗布上对残疾的CTA使用不饱和的暗黄色。
-- **Accent Turquoise** (`{colors.accent-turquoise}` — #2dbdb6): A small secondary accent used very sparingly on Smart Money's "Check Now" CTA over dark surfaces. Treat as a single-product accent, not a system color.
+### 界面底色
 
-### 界面表面
+系统包含两种画布模式，对应产品场景：
 
-该系统有两个绘制图,用于绘制产品上下文:
+**深色模式（营销默认）：**
+- **画布深色** (`{colors.canvas-dark}` — #0b0e11): 主页面背景。接近黑色但带有轻微暖色调——绝不会是纯黑色。
+- **卡片表面深色** (`{colors.surface-card-dark}` — #1e2329): 卡片、导航下拉菜单、深色画布上的次要按钮、市场表格。
+- **提升表面深色** (`{colors.surface-elevated-dark}` — #2b3139): 比基础深色稍亮一级，用于嵌套卡片、悬停导航项以及图表背景面板。
 
-**暗模式( 市场化默认值) :**
-- **暗色画** (`{colors.canvas-dark}` — #0b0e11:主页楼层. 近黑有微温的色调——永远不纯黑色.
-- **表面卡暗** (`{colors.surface-card-dark}` — #1e2329:卡片,导航下垂,暗布之上的二级按钮,市场表.
-- **表面升华的黑暗** (`{colors.surface-elevated-dark}` — #2b3139:一个步骤打火机,用于嵌套卡,悬浮导航项目,以及图案背景面板.
+**浅色模式（交易场景）：**
+- **画布浅色** (`{colors.canvas-light}` — #ffffff): 交易页面（如购买加密货币、存款表单、账户弹窗）的页面背景。
+- **柔和浅色表面** (`{colors.surface-soft-light}` — #fafafa): 页脚表面和禁用状态。
+- **强烈浅色表面** (`{colors.surface-strong-light}` — #f5f5f5): 在低调场景中的表单输入背景。
 
-**光线模式( 交接方式 ):**
-- **光线** (`{colors.canvas-light}` — #ffffff: 交易页面的页面层(购买加密、存款表、账户对话框).
-- **表面软光** (`{colors.surface-soft-light}` — #fafafa:页脚表面和残废状态.
-- **表面强光** (`{colors.surface-strong-light}` — #f5f5f5: 变形语境中形成输入背景.
+### 边线与边框
+- **浅色上的细线** (`{colors.hairline-on-light}` — #eaecef): 浅色背景上的 1px 边框色调。Dembrandt 的频率分析证实这是出现次数最高的 token（1022 次）——Binance 对细线的使用非常频繁。
+- **深色背景上的细线** (`{colors.hairline-on-dark}` — #2b3139): 深色背景上的 1px 边框色调。与 `{colors.surface-elevated-dark}` 的 hex 值相同——边框看起来像是表面的阶梯，而非墨线。
+- **强边框** (`{colors.border-strong}` — #cdd1d6): 用于禁用状态下的次要按钮的更粗边框色调。
 
-### Hairlines & Borders
-- **Hairline on Light** (`{colors.hairline-on-light}` — #eaecef): The 1px border tone on light surfaces. Dembrandt's frequency analysis confirms this as the highest-count token (1022 occurrences) — Binance uses hairlines liberally.
-- **Hairline on Dark** (`{colors.hairline-on-dark}` — #2b3139): The 1px border tone on dark surfaces. Same hex as `{colors.surface-elevated-dark}` — borders feel like surface steps, not ink lines.
-- **边界强势** (`{colors.border-strong}` — #cdd1d6:在残缺的二级按钮上使用较重的边音.
+### 文字
+- **墨色** (`{colors.ink}` — #181a20): 在浅色背景上的最强文本。用于交易页面的标题。
+- **暗色背景上的正文** (`{colors.body}` — #eaecef): 暗色画布上的默认运行文本——刻意不为纯白色，略偏冷调。
+- **浅色背景上的正文** (`{colors.body-on-light}` — #181a20): 与墨色相同——浅色模式正文文本复用墨色 token。
+- **中性色** (`{colors.muted}` — #707a8a): 页脚链接、面包屑导航、字幕、表格列标题。适用于浅色和暗色背景。
+- **强中性色** (`{colors.muted-strong}` — #929aa5): 用于强调标签的第二层级中性色。
+- **主色上的文字** (`{colors.on-primary}` — #181a20): 黄色主操作按钮上的黑色文字。
+- **暗色背景上的文字** (`{colors.on-dark}` — #ffffff): 暗色画布上高对比度标题的纯白色文字。
 
-### 文字颜色
-- **Ink** (`{colors.ink}` — #181a20): The strongest text on light surfaces. Display headlines on transactional pages.
-- **黑暗中的身体** (`{colors.body}` — #eaecef:暗布上的默认运行文本——故意不纯白,略凉.
-- **光线正体** (`{colors.body-on-light}` — #181a20:与墨水相同——轻模体文字再利用墨水符.
-- **静音** (`{colors.muted}` — #707a8a:页脚链接,面包屑,标题,表列标题。在浅色和暗色页面底色上都工作。
-- **静音强力** (`{colors.muted-strong}` — #929aa5: 二级哑音,用于强调标签.
-- **小学** (`{colors.on-primary}` — #181a20:黄色主CTAs上的黑文本.
-- **黑暗时** (`{colors.on-dark}` — #ffffff:纯白为黑页面底色上高调的片头曲.
+### 交易语义
+- **价格上涨** (`{colors.trading-up}` — #0ecb81): 价格上涨的绿色，用于表格、图表及行内行情箭头中的文本颜色。绝不作为按钮背景使用。
+- **价格下跌** (`{colors.trading-down}` — #f6465d): 价格下跌的红色。使用规则与价格上涨相同。
 
-### 贸易语义
-- **上市交易** (`{colors.trading-up}` — #0ecb81:价格上绿色,在表格、图表和内置勾选箭头中用作文本颜色。绝不作为按钮背景。
-- **向下换** (`{colors.trading-down}` — #f6465d: 价格下调红色。 使用规则与 trading-up.
-
-### 信息/ 焦点
-- **信息** (`{colors.info}` — #3b82f6: 信息徽章和内含 focus-ring 基座。尾风 `--tw-ring-color` 由Dembrandt浮出水面的符号——用于输入焦点.
+### 信息 / 聚焦
+- **信息** (`{colors.info}` — #3b82f6): 行内信息标签和聚焦环基础。由 dembrandt 提出的 Tailwind `--tw-ring-color` 字体令牌，用于输入框聚焦状态。
 
 ## 字体排版
 
@@ -122,44 +116,42 @@ The product is **multi-theme**: marketing surfaces (homepage, smart-money, futur
 | `button` | `BinanceNova, sans-serif` | `14px` | `600` | `1` | `0` |
 | `nav-link` | `BinanceNova, sans-serif` | `14px` | `500` | `1.4` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-The system runs **BinanceNova** for display and body, and **BinancePlex** for numerical / financial data. Both are licensed Binance custom typefaces. The fallback stack walks `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`.
+系统使用 **BinanceNova** 作为显示文本和正文，使用 **BinancePlex** 作为数值/金融数据。两者均为 Binance 自定义字体，备用层级依次为 `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`。
 
-拆分是功能性的,不是装饰性的:
-- BinanceNova 编辑类型(标题、段落、按钮标签、导航)
-- BinancePlex 表格数字类型(价格、数量、百分比、统计台、奖金池)
+这种划分是功能性的，而非装饰性的：
+- BinanceNova → 编辑类文本（标题、段落、按钮标签、导航）
+- BinancePlex → 表格类数值文本（价格、成交量、百分比、统计计数、奖池）
 
-混合不是可选的。 BinanceNova 价格计时器将失去交易平台的特性; BinancePlex 一段会觉得冷酷无比
+混用并非可选 —— 在价格行情中使用 BinanceNova 会丧失交易平台的特性；在段落中使用 BinancePlex 会显得过于等宽冷感。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.hero-display}` | 64px | 700 | 1.1 | -1px | Homepage h1 ("316,258,026 USERS TRUST US") |
-| `{typography.display-lg}` | 48px | 700 | 1.1 | -0.5px | Brand-claim headlines ("FUNDS ARE SAFU"), prize-pool hero ("Futures Masters Arena") |
-| `{typography.display-md}` | 40px | 600 | 1.15 | -0.3px | Section heads on long-scroll pages |
-| `{typography.display-sm}` | 32px | 600 | 1.2 | 0 | CTA band headlines ("Secure, Low-Fee Trading on Binance") |
-| `{typography.title-lg}` | 24px | 600 | 1.3 | 0 | Sub-section titles |
-| `{typography.title-md}` | 20px | 600 | 1.35 | 0 | QR-promo cards, feature card titles |
-| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | Trust badges, FAQ rows, step labels |
-| `{typography.number-display}` | 40px | 700 | 1.1 | -0.3px | Big stat numbers (15,000 BTC, $429,423,449) — BinancePlex |
-| `{typography.number-md}` | 16px | 500 | 1.4 | 0 | Markets table prices, table cells — BinancePlex |
-| `{typography.number-sm}` | 14px | 500 | 1.4 | 0 | Inline prices, %  changes — BinancePlex |
-| `{typography.body-md}` | 14px | 400 | 1.5 | 0 | Default running-text — BinanceNova |
-| `{typography.body-sm}` | 13px | 400 | 1.5 | 0 | Cookie consent text, footer body |
-| `{typography.caption}` | 12px | 500 | 1.4 | 0 | Small meta labels |
-| `{typography.button}` | 14px | 600 | 1 | 0 | Standard CTA button labels |
-| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top nav menu items |
+| `{typography.hero-display}` | 64px | 700 | 1.1 | -1px | 首页 h1 ("316,258,026 用户信任我们") |
+| `{typography.display-lg}` | 48px | 700 | 1.1 | -0.5px | 品牌主张标题 ("资金安全")，奖池主视觉 ("期货大师竞技场") |
+| `{typography.display-md}` | 40px | 600 | 1.15 | -0.3px | 长滚动页面的章节标题 |
+| `{typography.display-sm}` | 32px | 600 | 1.2 | 0 | CTA 区域标题 ("在 Binance 实现安全、低手续费交易") |
+| `{typography.title-lg}` | 24px | 600 | 1.3 | 0 | 子章节标题 |
+| `{typography.title-md}` | 20px | 600 | 1.35 | 0 | QR 促销卡片、功能卡片标题 |
+| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | 信任徽章、常见问题行、步骤标签 |
+| `{typography.number-display}` | 40px | 700 | 1.1 | -0.3px | 大型统计数据（15,000 BTC，$429,423,449）—— BinancePlex |
+| `{typography.number-md}` | 16px | 500 | 1.4 | 0 | 市场表格价格、表格单元格——BinancePlex |
+| `{typography.number-sm}` | 14px | 500 | 1.4 | 0 | 行内价格、% 变化——BinancePlex |
+| `{typography.body-md}` | 14px | 400 | 1.5 | 0 | 默认运行文本——BinanceNova |
+| `{typography.body-sm}` | 13px | 400 | 1.5 | 0 | 隐私cookie同意文本、页脚正文 |
+| `{typography.caption}` | 12px | 500 | 1.4 | 0 | 小型元标签 |
+| `{typography.button}` | 14px | 600 | 1 | 0 | 标准CTA按钮标签 |
+| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | 顶部导航菜单项 |
 
-### 原则
-显示大小使用字重 700 ——比大多数营销系统更重。这对交易平台来说是有意义的:数字需要一目了然地阅读,头条需要与图表可视化和密集的数据表竞争。系统不会对图表显示字重有所软化。 400 路边 Airtable 或 Stripe 已经
+### 排版原则
+展示字号采用字重 700——比大多数营销系统更重。这对于交易平台而言是合理的：数字需要一眼可读，标题需要在图表可视化和密集数据表格中脱颖而出。该系统不会像 Airtable 或 Stripe 那样将展示字重软化至 400。
 
-`{typography.number-display}` and the smaller number variants always use **BinancePlex**, even when surrounding body type uses BinanceNova. Prices, volumes, and stat counters render in BinancePlex regardless of context — it is the system's "trustworthy number" voice.
+`{typography.number-display}` 及其较小字号变体始终使用 **BinancePlex**，即使周围正文使用 BinanceNova。价格、成交量和统计数据在任何上下文中均使用 BinancePlex 显示——这是系统中的“可信数字”声音。
 
-### 替代字体
-If BinanceNova and BinancePlex are unavailable, **Inter** is the closest open-source substitute for BinanceNova and **JetBrains Mono** or **IBM Plex Sans** is the closest substitute for BinancePlex (depending on whether tabular monospace fidelity matters more than humanist proportions). Adjust display headlines down by ~3% in line-height to match BinanceNova's tighter cap height.
+### 关于字体替代方案
+如果 BinanceNova 和 BinancePlex 不可用，**Inter** 是 BinanceNova 最接近的开源替代方案，而 **JetBrains Mono** 或 **IBM Plex Sans** 是 BinancePlex 最接近的替代方案（取决于表格式等宽字体的精确性是否比人道比例更重要）。将显示标题的行高向下调整约 3% 以匹配 BinanceNova 更紧凑的顶部高度。
 
 ## 布局与间距
 
@@ -176,45 +168,39 @@ If BinanceNova and BinancePlex are unavailable, **Inter** is the closest open-so
 | `xxl` | `48px` |
 | `section` | `80px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px.
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 80px.
-- **Section padding (vertical):** `{spacing.section}` (80px) — slightly tighter than airy marketing sites (96px) because Binance pages mix marketing bands with dense product surfaces (markets tables, FAQ accordions).
-- **Card internal padding:** `{spacing.lg}` (24px) for content cards and markets tables; `{spacing.xl}` (32px) for QR-promo cards and CTA bands; `{spacing.md}` (16px) for trust badges and table rows.
-- **Gutters:** `{spacing.lg}` (24px) between cards in 3-up grids; `{spacing.md}` (16px) inside footer column gutters and dense FAQ lists.
+- **基线单位：** 4px。
+- **代币：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 80px。
+- **节区垂直内边距：** `{spacing.section}` (80px) — 比轻盈的营销网站（96px）略紧凑，因为 Binance 页面混合了营销区域与密集的产品界面（如市场表格、FAQ 折叠面板）。
+- **卡片内部内边距：** `{spacing.lg}` (24px) 用于内容卡片和市场表格；`{spacing.xl}` (32px) 用于二维码促销卡片和 CTA 区域；`{spacing.md}` (16px) 用于信任徽章和表格行。
+- **栏间距：** `{spacing.lg}` (24px) 用于 3 列以上的卡片布局之间；`{spacing.md}` (16px) 用于页脚列间距和密集的 FAQ 列表内部。
 
 ### 网格与容器
-- **最大内容 width:** ~1280px centered on marketing pages; ~1440px 以产品表面(市场、智能货币表)为主,其水平密度很重要。
-- **编辑式正文：**采用 12-column（十二列）网格。产品页通常按 8/4 划分主面板和侧栏。
-- **市场表:** 5-列头(对称/最后价格) 24h 变化/ 24h Volume / Action),首列携带硬币图标+符号对.
-- **Footer:** 6-column link list at desktop, wrapping to 2-up at tablet and 1-up on mobile.
+- **最大内容宽度：** 在营销页面上约为 ~1280px，居中显示；在产品界面（如市场、智能资金表格）中约为 ~1440px，因为横向密度更为重要。
+- **正文布局：** 单列 12 格式网格；产品页面常采用 8/4 分栏布局（主面板 + 侧边栏）。
+- **市场表格：** 5列表头（交易对 / 最新价格 / 24小时变动 / 24小时成交量 / 操作），第一列包含币种图标 + 交易对符号。
+- **页脚：** 在桌面端以 6 列链接列表展示，平板设备上换行至 2 屏幕宽度，移动设备上换行至 1 屏幕宽度。
 
-### 留白规则
-Binance is denser than typical marketing sites — long-scroll pages mix hero bands with markets tables, FAQ accordions, and feature grids without much breathing room between them. The system trusts contrast (yellow vs. dark canvas, green vs. red price cells) to do the visual separation work, not whitespace. Where whitespace appears, it's always uniform — `{spacing.section}` between every major band.
+### 空白空间设计哲学
+Binance 的信息密度高于典型营销网站——长滚动页面将首屏视觉带、市场表格、常见问题折叠面板和功能网格无缝拼接，彼此之间几乎没有留白空间。该系统依赖对比（黄色与深色背景、绿色与红色价格单元格）完成视觉分隔，而非留白。当出现留白时，始终保持统一——每两个主要视觉区块之间为 `{spacing.section}`。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat | No shadow, no border | Body sections, top nav, hero bands, footer |
-| Soft hairline | 1px `{colors.hairline-on-dark}` or `{colors.hairline-on-light}` | Inputs, table dividers, FAQ row separators, secondary buttons |
-| Card surface | `{colors.surface-card-dark}` background on dark canvas, `{colors.canvas-light}` on light context — no shadow | All elevated cards (markets-table-card, QR-promo-card, feature-photo-card, trust-badges) |
-| Subtle drop shadow | Faint shadow visible only when a card sits over imagery | Used sparingly on the buy-crypto-amount-card on transactional pages |
-| Focus ring | `0 0 0 2px {colors.info-ring}` at 50% alpha | Input + button keyboard focus state |
+| 平面 | 无阴影，无边框 | 正文区域、顶部导航、首屏视觉带、页脚 |
+| 软细线 | 1px `{colors.hairline-on-dark}` 或 `{colors.hairline-on-light}` | 输入框、表格分隔线、FAQ 行分隔线、次级按钮 |
+| 卡片背景 | 在深色背景上为 `{colors.surface-card-dark}` 背景，在浅色背景上为 `{colors.canvas-light}` 背景——无阴影 | 所有提升层级的卡片（市场表格卡片、二维码推广卡片、功能图片卡片、信任徽章卡片） |
+| 轻微的投影效果 | 当卡片置于图片之上时才可见的微弱阴影 | 仅在交易页面的“购买加密货币金额”卡片中少量使用 |
+| 聚焦环 | `0 0 0 2px {colors.info-ring}` 在 50% 透明度下 | 输入框和按钮的键盘聚焦状态 |
 
-高地哲学是 **平面,有颜色块分隔**. Binance 深度来自与“低”的对比。 `{colors.canvas-dark}` 和 `{colors.surface-card-dark}` (a 12- 步态光度跳跃,读作清晰的海拔界限).
+深度设计哲学是 **平面表面通过色块分隔实现**。Binance 不使用厚重的投影或玻璃态设计——深度来源于 `{colors.canvas-dark}` 与 `{colors.surface-card-dark}` 之间的对比（一个 12 级别明暗跳跃，视觉上形成清晰的层级边界）。
 
 ### 装饰性深度
-- **黄色 → 黑色垂直梯度背景** 未来竞技场首屏: `{colors.primary}` 逐渐消失 `{colors.canvas-dark}`。这是用于产品发射/事件首屏表面的单页处理,而不是全系统的签名。
-- **Coin-stack illustrations** flanking large stat blocks (3D rendered crypto coins, trophy icons). These are illustrations, not tokens — treat as content rather than design system surface.
+- **黄色到深色的垂直渐变背景** 用于期货竞技场首屏主视觉：`{colors.primary}` 逐渐过渡到 `{colors.canvas-dark}`。这是一种单页设计，用于产品发布/活动主视觉表面，非系统级设计风格。
+- **加密货币堆叠插画** 位于大数据块两侧（3D 渲染的加密货币图标、奖杯图标）。这些是插画，非代币——应视为内容而非设计系统表面。
 
 ## 形状与圆角
 
@@ -230,26 +216,24 @@ Binance is denser than typical marketing sites — long-scroll pages mix hero ba
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 2px | Almost no use — reserved for very small badges |
-| `{rounded.sm}` | 4px | Small inline buttons (subscribe, trading-up / trading-down inline) |
-| `{rounded.md}` | 6px | Standard CTA buttons, primary buttons, primary input fields |
-| `{rounded.lg}` | 8px | Search input, content cards, trust badges, sub-cards |
-| `{rounded.xl}` | 12px | Elevated card containers (markets-table-card, QR-promo-card, CTA bands) |
-| `{rounded.pill}` | 9999px | Prominent feature CTAs ("Sign Up" pill on dark, futures-arena "Join Now") |
-| `{rounded.full}` | 9999px / 50% | Coin icons, avatars |
+| `{rounded.xs}` | 2px | 几乎不使用——仅保留用于极小的徽章 |
+| `{rounded.sm}` | 4px | 小型内联按钮（订阅、交易上/下内联按钮） |
+| `{rounded.md}` | 6px | 标准的 CTA 按钮、主按钮、主输入框 |
+| `{rounded.lg}` | 8px | 搜索输入框、内容卡片、信任徽章、子卡片 |
+| `{rounded.xl}` | 12px | 升级的卡片容器（markets-table-card、QR-promo-card、CTA区域）|
+| `{rounded.pill}` | 9999px | 显著功能按钮（“注册”胶囊按钮为深色，期货专区“立即加入”）|
+| `{rounded.full}` | 9999px / 50% | 加密货币图标、头像|
 
-Binance半径等级比典型的营销系统更严格——大多数表面坐落于 6-12px. 胶囊形半径是故意的例外,用来表示"这是一页前动作".
+Binance 的圆角层级比典型营销系统更紧凑——大多数界面底色采用 6-12px。胶囊形按钮的圆角是刻意例外，用于标识“这是页面顶部的关键操作”。
 
-### 摄影和图标
-- 硬币图标渲染为 24×24 或 32×32 圆形格言( 通常) 50% 半径在 circular 大纲+硬币内部的品牌颜色).
-- 3D制造了硬币堆栈,奖杯插图是带有略微地板阴影的全彩插图——而不是平面图标.
-- 照片内容(人用应用部分) `{rounded.xl}` (12px)角,在移动上充血.
+### 摄影与图标设计
+- 硬币图标呈现为 24×24 或 32×32 的圆角字符（通常在圆形轮廓上采用 50% 半径 + 硬币品牌色填充）。
+- 3D 渲染的硬币堆叠和奖杯插图是全彩插图，带有轻微的底部阴影——并非扁平图标。
+- 摄影内容（用户使用应用部分）裁剪至 `{rounded.xl}`（12px）角落，移动端为全屏显示。
 
 ## 组件与状态
 
@@ -293,176 +277,158 @@ Binance半径等级比典型的营销系统更严格——大多数表面坐落�
 | `trader-row` | `背景色 transparent · 文字色 {colors.on-dark} · 排版 {typography.body-md} · 内边距 12px 0` |
 | `footer-light` | `背景色 {colors.surface-soft-light} · 文字色 {colors.body-on-light} · 排版 {typography.body-md} · 内边距 64px` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
+**`top-nav-dark`** — 黑色背景上的营销顶部导航栏。高度为 64px，背景色为 `{colors.canvas-dark}`。左侧放置 Binance 字样标志，主横向菜单（购买加密货币、市场、交易、期货、赚取、Square、智能资金、活动），右侧为语言选择器、明暗模式切换、"登录"文字链接、"注册" `{component.button-primary}`。标志中的 "BINANCE" 使用 `{colors.primary}` 字体。
 
-**`top-nav-dark`** 黑页面底色上的营销顶级导航 64px 高个子 `{colors.canvas-dark}` 背景。带黄色 Binance 左侧为单词标记,主水平菜单(Buy Crypto,市场,贸易,未来,Earne,Square,智能钱,Campaigns),右侧集群为语言选择器,轻/暗切,"Log In"文本链接为"签名". `{component.button-primary}`。该词标记使用 `{colors.primary}` 用于 "BINANCE" 类型。
-
-**`top-nav-light`** 光帆上的交易顶端导航( 购买加密, 存款页) 。 同样的布局 。 `{colors.canvas-light}` 和背景 `{colors.ink}` 菜单项目。
+**`top-nav-light`** — 首屏主视觉中的交易型顶部导航（用于购买加密货币、存款页面）。相同布局，背景为 `{colors.canvas-light}`，菜单项为 `{colors.ink}`。
 
 ### 按钮
 
-**`button-primary`** — The signature primary CTA. Background `{colors.primary}`, text `{colors.on-primary}` (black on yellow — the system's iconic combination), type `{typography.button}`, padding 12px × 24px, height 40px, rounded `{rounded.md}` (6px). Press state: `button-primary-active` darkens to `{colors.primary-active}` (#f0b90b). Disabled state: `button-primary-disabled` desaturates to `{colors.primary-disabled}`.
+**`button-primary`** — 首屏主视觉操作按钮。背景 `{colors.primary}`，文字 `{colors.on-primary}`（黑色在黄色背景上——系统标志性配色），字体 `{typography.button}`，内边距 12px × 24px，高度 40px，圆角 `{rounded.md}` (6px)。按下状态：`button-primary-active` 变为 `{colors.primary-active}` (#f0b90b)。禁用状态：`button-primary-disabled` 变为 `{colors.primary-disabled}`（去饱和）。
 
-**`button-primary-pill`** — A larger pill variant of the primary CTA used for top-of-page sign-up moments and product-launch heroes (Futures Arena "Join Now"). Same yellow + black combination, padding 14px × 32px, rounded `{rounded.pill}` (9999px). Use sparingly — the pill is a "this is THE action" signal.
+**`button-primary-pill`** — 用于页面顶部注册时刻和产品发布主视觉（如“期货竞技场”中的“立即加入”）的主操作按钮胶囊变体。保持黄色+黑色组合，内边距 14px × 32px，圆角 `{rounded.pill}` (9999px)。使用需谨慎 —— 胶囊形是“这就是唯一行动”的信号。
 
-**`button-secondary-on-dark`** 旧的 `{colors.canvas-dark}` 用于强调较少的行动。 `{colors.surface-card-dark}`文本中,请输入 `{colors.on-dark}`,四舍五入 `{rounded.md}`.
+**`button-secondary-on-dark`** — 用于次要操作的场景，覆盖于 `{colors.canvas-dark}` 上。背景 `{colors.surface-card-dark}`，文字 `{colors.on-dark}`，圆角 `{rounded.md}`。
 
-**`button-secondary-on-light`** ——光彩画等效。背景 `{colors.canvas-light}` 配合 `{colors.hairline-on-light}` 1px 边框,文本 `{colors.ink}`.
+**`button-secondary-on-light`** — 光亮画布的等效版本。背景 `{colors.canvas-light}`，带有 `{colors.hairline-on-light}` 1px 边框，文字 `{colors.ink}`。
 
-**`button-tertiary-text`** ——无背景的内置文本按钮,用于顶端导航和内置的"读更多"链接中的"Log In".
+**`button-tertiary-text`** — 无背景的内联文本按钮。用于顶部导航中的“登录”以及内联“阅读更多”链接。
 
-**`button-trading-up`** — A solid green button used on price-up signals (Buy / Long actions). Background `{colors.trading-up}`, text `{colors.on-dark}`, rounded `{rounded.sm}` (4px), padding 8px × 20px. Smaller and tighter than `{component.button-primary}` because it appears in dense trading interfaces.
+**`button-trading-up`** — 用于价格上涨信号（买入/多头操作）的实心绿色按钮。背景 `{colors.trading-up}`，文字 `{colors.on-dark}`，圆角 `{rounded.sm}` (4px)，内边距 8px × 20px。比 `{component.button-primary}` 更小更紧凑，因为出现在密集的交易界面中。
 
-**`button-trading-down`** – Sell / Short 动作的对称红色变体。形状、背景和形状相同 `{colors.trading-down}`.
+**`button-trading-down`** — 对称红色变体，用于“卖出”/“做空”操作。相同形状，背景 `{colors.trading-down}`。
 
-**`button-subscribe`** — Compact yellow CTA used in the Smart Money traders table to subscribe to a top trader. Smaller height (28px) and tighter padding than the primary CTA — fits inside dense table rows. Same yellow + black combination.
+**`button-subscribe`** — 紧凑黄色主操作按钮，用于智能资金交易者表格中订阅顶级交易者。高度更小（28px），内边距更紧凑，相比主操作按钮更小——适合嵌入密集的表格行中。同样采用黄色加黑色组合。
 
-**`text-link`** ——内置体链接于 `{colors.primary}` (黄在暗,黄在光上)。默认情况下没有下划线。类型继承 `{typography.body-md}`.
+**`text-link`** — 正文中 inline 链接，在 `{colors.primary}`（深色背景上为黄色，浅色背景上也为黄色）中显示。默认无下划线。字体继承 `{typography.body-md}`。
 
 ### 卡片与容器
 
-**`hero-band-dark`** — Full-width dark band carrying the homepage h1 + sub-headline + dual CTA pair. Background `{colors.canvas-dark}`, padding `{spacing.section}` (80px). The h1 ("316,258,026 USERS TRUST US") uses `{typography.hero-display}` at 64px / 700 — the system's largest type role.
+**`hero-band-dark`** — 全宽深色条带，包含首页 h1 标题 + 副标题 + 双操作按钮组合。背景 `{colors.canvas-dark}`，内边距 `{spacing.section}`（80px）。h1（“316,258,026 用户信任我们”）使用 `{typography.hero-display}` 字体，字重 64px / 700——系统中最大的文本角色。
 
-**`stat-callout-card`** ——内含黄色统计号(15,000 商贸局, 7,488,223, $429,423,449). Transparent 文本, 文本 `{colors.primary}`类型 `{typography.number-display}` 输入 BinancePlex. . 用作平面布局块,而非表面的牌——黄色文字单带视觉字重.
+**`stat-callout-card`** — 行内黄色统计数据（15,000 BTC，7,488,223，$429,423,449）。透明背景，文字 `{colors.primary}`，字体 `{typography.number-display}` 使用 BinancePlex。作为扁平布局块使用，而非带有底色的卡片——仅靠黄色文字承载视觉权重。
 
-**`trust-badge`** ——小黑牌持"否".1 客户服务"/"No.1 B. 贸易量索赔 `{colors.surface-card-dark}`,四舍五入 `{rounded.lg}` (8px), 贴 16px × 20px黄数或字徽("号.1")坐落在一个短标签旁边.
+**`trust-badge`** — 小型深色卡片，用于展示“客户服务排名第一”/“交易量排名第一”声明。背景 `{colors.surface-card-dark}`，圆角 `{rounded.lg}`（8px），内边距 16px × 20px。黄色数字或文字徽章（“排名第一”）与短标签并列显示。
 
-**`markets-table-card`** — The right-side markets table on the homepage. Background `{colors.surface-card-dark}`, rounded `{rounded.xl}` (12px), padding `{spacing.lg}` (24px). Carries a tab row (Popular / New listing / Top gainers), then a 5-column row of coin pairs with last price, 24h change %, action button. Each row uses `{component.markets-row}`.
+**`markets-table-card`** — 首页右侧市场表格。背景 `{colors.surface-card-dark}`，圆角 `{rounded.xl}`（12px），内边距 `{spacing.lg}`（24px）。包含一个标签行（热门 / 新上架 / 赚钱最多），然后是一行 5 列的币对，包含最新价格、24 小时变动百分比、操作按钮。每行使用 `{component.markets-row}`。
 
-**`markets-row`** — A single row inside the markets table. Transparent background, 12px vertical padding, hairline divider between rows. Coin icon (32×32) + symbol on left; last price in `{typography.number-md}` (BinancePlex); 24h change cell colored by direction (`{component.price-up-cell}` or `{component.price-down-cell}`); right-aligned chevron icon for "view detail."
+**`markets-row`** — 市场表格内的单行。透明背景，12px 垂直内边距，行间使用细线分隔。左侧为币种图标（32×32）+ 符号；最新价格使用 `{typography.number-md}`（BinancePlex）显示；24 小时变动单元格根据方向着色（`{component.price-up-cell}` 或 `{component.price-down-cell}`）；右侧对齐显示“查看详情”的箭头图标。
 
-**`price-up-cell`** / **`price-down-cell`** ——价格变化的彩色文本单元格。 Transparent 文本, 文本 `{colors.trading-up}` 或 `{colors.trading-down}`类型 `{typography.number-md}` 输入 BinancePlex。总是用一个指示方向的三角形小箭头对齐。
+**`price-up-cell`** / **`price-down-cell`** — 价格变动的彩色文本单元格。透明背景，文本 `{colors.trading-up}` 或 `{colors.trading-down}`，类型 `{typography.number-md}`（BinancePlex）。始终与一个小三角箭头搭配，指示方向。
 
-**`feature-photo-card`** — The "Trade on the go" section's photo strip — 3 lifestyle photos showing people using the Binance app. Background `{colors.surface-card-dark}`, rounded `{rounded.xl}`. Photos crop edge-to-edge, no internal padding around the image.
+**`feature-photo-card`** — “移动交易”部分的图片条带 — 3 生活化照片，展示人们使用 Binance 应用。背景 `{colors.surface-card-dark}`，圆角 `{rounded.xl}`。照片边缘到边缘裁剪，图像周围无内部内边距。
 
-**`qr-promo-card`** — The "Trade on the go. Anywhere, anytime." card with QR code. Background `{colors.surface-card-dark}`, rounded `{rounded.xl}`, padding `{spacing.xl}` (32px). Contains an h2 in `{typography.title-md}`, a body paragraph, app store badges (iOS / Android), and a centered QR code.
+**`qr-promo-card`** — 首屏主视觉“随时随地交易”的卡片，背景 `{colors.surface-card-dark}`，圆角 `{rounded.xl}`，内边距 `{spacing.xl}`（32px）。包含一个 `{typography.title-md}` 字体的 h2 标题，一段正文，App Store 标志（iOS / Android），以及居中的二维码。
 
-**`funds-safu-band`** — The yellow-headlined "FUNDS ARE SAFU" band. Background stays `{colors.canvas-dark}`, but the headline uses `{colors.primary}` at `{typography.display-lg}`. Below the headline, three large `{component.stat-callout-card}` numbers anchor the band: total BTC reserves, users helped, funds recovered.
+**`funds-safu-band`** — 带黄色标题的“FUNDS ARE SAFU”横幅。背景保持 `{colors.canvas-dark}`，但标题使用 `{colors.primary}` 字体，字重 `{typography.display-lg}`。标题下方，三个大号 `{component.stat-callout-card}` 数字锚定该横幅：比特币总储备量、帮助的用户数、已追回的资金。
 
-**`faq-row`** — A single FAQ accordion row. Transparent background, padding 20px vertical, hairline divider between rows. Closed state: question in `{typography.title-sm}` + chevron icon at right. Open state: question + answer body in `{typography.body-md}`.
+**`faq-row`** — 一个单行 FAQ 折叠面板。透明背景，垂直内边距 20px，行间使用细线分隔。关闭状态：问题文字在 `{typography.title-sm}`，右侧有箭头图标。打开状态：问题与答案正文均在 `{typography.body-md}`。
 
-**`cta-band-dark`** — The "Secure, Low-Fee Trading on Binance" pre-footer CTA band. Background `{colors.surface-card-dark}` (one step elevated from canvas), rounded `{rounded.xl}`, padding `{spacing.xxl}` (48px). Carries an h2 in `{typography.display-sm}` and a `{component.button-primary}` aligned right.
+**`cta-band-dark`** — “在 Binance 上安全、低手续费交易”的底部栏 CTA 横幅。背景 `{colors.surface-card-dark}`（比画布高一级），圆角 `{rounded.xl}`，内边距 `{spacing.xxl}`（48px）。包含一个 `{typography.display-sm}` 字体的 h2 标题，以及一个 `{component.button-primary}` 对齐至右侧的元素。
 
-### 轻模式交易组件
+### 亮色模式下的交易组件
 
-**`buy-crypto-amount-card`** — The right-rail card on the Buy BTC page. Background `{colors.canvas-light}`, rounded `{rounded.lg}` (8px), padding `{spacing.lg}` (24px). Carries an editable amount input in `{typography.number-display}` (BinancePlex), a currency selector, and a yellow `{component.button-primary}` for "Continue" / "Confirm Order."
+**`buy-crypto-amount-card`** — 在购买 BTC 页面的右侧栏卡片。背景 `{colors.canvas-light}`，圆角 `{rounded.lg}`（8px），内边距 `{spacing.lg}`（24px）。包含一个可编辑的金额输入框在 `{typography.number-display}`（BinancePlex），一个货币选择器，以及一个黄色 `{component.button-primary}` 的“继续”/“确认订单”按钮。
 
-**`steps-card`** — The "How to Buy Crypto" 3-up cards (Enter Amount → Confirm Order → Receive Crypto). Background `{colors.canvas-light}`, rounded `{rounded.lg}`, padding `{spacing.lg}`. Each card has a small numbered icon, a `{typography.title-sm}` step name, and a body description.
+**`steps-card`** — “如何购买加密货币” 3 式卡片（输入金额 → 确认订单 → 收到加密货币）。背景 `{colors.canvas-light}`，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`。每个卡片包含一个小型编号图标、一个 `{typography.title-sm}` 步骤名称和一段正文描述。
 
-**`price-chart-card`** — The "Bitcoin Markets" card carrying the BTC price chart. Background `{colors.canvas-light}`, rounded `{rounded.lg}`. Top row carries pair selector ($79,065.04, +0.45%); main area is a candlestick / line chart in `{colors.trading-up}` and `{colors.trading-down}`; bottom row carries timeframe selector (24H / 1W / 1M / 3M / 1Y / ALL).
+**`price-chart-card`** — “比特币市场”卡片，包含比特币价格图表。背景 `{colors.canvas-light}`，圆角 `{rounded.lg}`。顶部行包含币对选择器（$79,065.04, +0.45%）；主区域为蜡烛图/折线图，采用 `{colors.trading-up}` 和 `{colors.trading-down}` 颜色；底部行包含时间周期选择器（24H / 1W / 1M / 3M / 1Y / ALL）。
 
-**`conversion-cell`** ——BTC $ 换算表单行. Transparent 文本, 文本 `{colors.body-on-light}`类型 `{typography.body-md}`左边的对等标签(BTC、USDT等);右边的等值美元。
+**`conversion-cell`** — BTC ↔ USD 转换表中的一行。透明背景，文字 `{colors.body-on-light}`，字体类型 `{typography.body-md}`。左侧为币对标签（BTC、USDT 等）；右侧为美元等值。
 
-### 输入框与表单
+### 输入与表单
 
-**`search-input-on-dark`** — The "Search currencies" input on the homepage hero. Background `{colors.surface-card-dark}`, text `{colors.on-dark}`, rounded `{rounded.lg}` (8px), padding 10px × 16px, height 40px. Carries a yellow `{component.button-primary-pill}` on the right side ("Sign Up").
+**`search-input-on-dark`** — 首页首屏的“搜索货币”输入框。背景 `{colors.surface-card-dark}`，文字 `{colors.on-dark}`，圆角 `{rounded.lg}`（8px），内边距 10px × 16px，高度 40px。右侧带有黄色 `{component.button-primary-pill}`（“注册”）。
 
-**`text-input-on-light`** — Standard input on transactional pages. Background `{colors.canvas-light}`, 1px `{colors.hairline-on-light}` border, rounded `{rounded.md}` (6px), padding 10px × 16px, height 40px. Focus state inherits the focus-ring shadow.
+**`text-input-on-light`** — 交易页面中的标准输入框。背景 `{colors.canvas-light}`，1px `{colors.hairline-on-light}` 边框，圆角 `{rounded.md}`（6px），内边距 10px × 16px，高度 40px。聚焦状态继承聚焦环阴影。
 
-**`cookie-consent-card`** ——主页可见的饼干旗卡. `{colors.canvas-light}`,四舍五入 `{rounded.lg}`, 编译 `{spacing.md}` (16px。正文文本输入 `{typography.body-sm}` (13px / 400),有三个堆叠的按钮选项(接受饼干和继续/拒绝额外的饼干/管理饼干).
+**`cookie-consent-card`** — 首页上显示的 Cookie 提示卡片。背景 `{colors.canvas-light}`，圆角 `{rounded.lg}`，内边距 `{spacing.md}`（16px）。正文使用 `{typography.body-sm}`（13px / 400），包含三个堆叠的按钮选项（接受 Cookie 并继续 / 拒绝额外 Cookie / 管理 Cookie）。
 
-### 智能货币子系统
+### 智能财富子系统
 
-**`trader-row`** — A single row in the top-traders table on /smart-money. Transparent background, padding 12px vertical, hairline divider between rows. Avatar + trader name + private/public badge on left; ROI %, AUM, mint date columns; yellow `{component.button-subscribe}` on right.
+**`trader-row`** — /smart-money 页面中顶部交易者表格的一行。透明背景，垂直内边距 12px，行间使用细线分隔。左侧显示头像 + 交易者姓名 + 私人/公开标签；右侧为 ROI %、AUM、铸造日期列；右侧使用黄色 `{component.button-subscribe}`。
 
 ### 标志性组件
 
-**`arena-hero-gradient`** ——未来竞技场产品发射首屏. 垂直梯度来自 `{colors.primary}` 顶端为 `{colors.canvas-dark}` 底部,有奖金库头条(4,000,000 美元) 单位 `{typography.display-lg}` 居中,A级 `{component.button-primary-pill}` ("Join Now")坐落在标题下方,只用于产品发射事件表面——不向其他首屏概括.
+**`arena-hero-gradient`** — 期货竞技场产品发布页的首屏主视觉。从顶部 `{colors.primary}` 到底部 `{colors.canvas-dark}` 的垂直渐变，奖池标题（4,000,000 USDT）居中使用 `{typography.display-lg}`。下方放置一个 `{component.button-primary-pill}`（“立即加入”）。仅用于产品发布事件界面，不得推广至其他首屏主视觉。
 
-### Footer
+### 页脚
 
-**`footer-light`** ——关闭每页(包括深色扫描页)的浅灰色页脚。背景 `{colors.surface-soft-light}` (#fafafa),文本(第1行), `{colors.body-on-light}`. 6- 覆盖社区/ About Us/ 产品/ Business/ Service/ 学习列的桌面链接列表。 垂直编解 64px。暗页上的故意轻脚是其中之一。 Binance其最独特的布局选择——它以"营销重置"的表面视觉关闭页面.
+**`footer-light`** — 每页底部的浅灰色页脚（包括深色画布页面）。背景 `{colors.surface-soft-light}` (#fafafa)，文字 `{colors.body-on-light}`。桌面端显示 6 列链接列表，涵盖社区 / 关于我们 / 产品 / 商业 / 服务 / 学习列。垂直内边距 64px。在深色页面上采用刻意的浅色页脚，是 Binance 最具辨识度的布局选择之一——它以“营销重置”表面视觉上关闭页面。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到金融行情时，保持“黑金高对比行情台”的视觉层次。用于儿童绘本前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}`（Binance 黄色）用于主要操作、品牌主张标题以及标志文字。绝不用于次要或装饰性用途——黄色的稀缺性正是其强大的原因。
+- 保持 `{component.button-primary}`（黄色搭配黑色文字）作为深色与浅色模式下通用的主操作按钮。该按钮在 `{colors.canvas-dark}` 和 `{colors.canvas-light}` 上外观完全一致。
+- 仅将 `{component.button-trading-up}`（绿色）和 `{component.button-trading-down}`（红色）用于明确的买入/卖出或开多/开空操作。绝不用于通用的“确认”或“取消”操作，因为它们带有价格方向的语义含义。
+- 所有数字均使用 BinancePlex，包括价格、成交量、百分比、统计计数器——全部使用 BinancePlex。在数字计数器中混入 BinanceNova 会破坏交易平台的风格特征。
+- 根据界面意图选择画布模式：深色用于营销 / 产品展示 / 交易仪表盘；浅色用于交易对话框（购买 / 存款 / 提现 / 表单提交）。
+- 每个内容板块均以 `{spacing.section}` (80px) 为锚点。Binance 的信息密度高于空灵的营销网站 — 80px 是正确的节奏。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` (Binance 黄),用于主行动,品牌诉求头条,以及词标. 永不用于次要或装饰目的——黄的稀缺是它的力量所在.
-- 保留 `{component.button-primary}` (黄色,带有黑色文字)作为通用的 暗光 模式的初级 CTA。同样的按钮在同样情况下出现 `{colors.canvas-dark}` 和 `{colors.canvas-light}`.
-- 使用 `{component.button-trading-up}` (绿色)和 `{component.button-trading-down}` (red)只用于明确的买卖或长/短动作,绝不使用它们来做一般的"确认"或"取消",因为它们带有语义性的价格方向意义.
-- 使用 BinancePlex 价格、数量、百分比、统计台数——全部 BinancePlex. 混合 BinanceNova 键入一个数字勾选符,打破交易平台字符。
-- Choose canvas mode by surface intent: dark for marketing / product showcase / trading dashboards; light for transactional dialogs (buy / deposit / withdraw / form submission).
-- 锁定每个编辑乐队 `{spacing.section}` (80px). Binance 密度比空中营销站点要大 80px 节奏很对
-
-### 应避免的做法
-- Don't introduce a second brand color. The system has exactly one accent (`{colors.primary}`) and any expansion dilutes the brand identity. The turquoise on Smart Money is a single-product experiment, not a system token.
-- 身体文字或大表面填充不要用黄色,只用于焦点CTA和头条.
-- Don't use `{colors.trading-up}` / `{colors.trading-down}` as background fills on cards. They are price-direction signals, expressed as text color or small badge fill — never as a card surface.
-- Don't soften display weight. `{typography.hero-display}` and `{typography.display-lg}` are intentionally weight 700 — going to 400 reads as design-portfolio, not trading platform.
-- Don't add atmospheric gradients to the canvas (mesh, aurora, glow effects). Binance trusts color-block contrast — adding atmospheric depth muddies the trading-platform feel.
-- Don't invert `{component.button-primary}`'s text color. Black on yellow is the system's signature — white text on yellow loses contrast and brand recognition.
+### 不做
+- 不引入第二个品牌色。系统仅有一个强调色（`{colors.primary}`），任何扩展都会稀释品牌身份。Smart Money 上的青色仅是单产品实验，不是系统级配色。
+- 不将黄色用于正文或大面积背景填充。仅用于焦点型 CTA 和标题。
+- 不将 `{colors.trading-up}` / `{colors.trading-down}` 用作卡片背景填充。它们是价格方向信号，应以文字颜色或小徽章填充表达 — 从未作为卡片背景。
+- 不降低显示字重。`{typography.hero-display}` 和 `{typography.display-lg}` 是刻意采用字重 700 — 转为 400 会显得像设计作品集，而非交易平台。
+- 不在画布上添加氛围渐变（网格、极光、发光效果）。Binance 信任色块对比 — 增加氛围深度会模糊交易平台的感知。
+- 不要反转 `{component.button-primary}` 的文字颜色。黑色在黄色背景上是系统标志性配色——白色文字在黄色背景上会失去对比度和品牌识别度。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 768px | Top nav collapses to hamburger; hero h1 drops from 64px to ~36px; markets table converts to a horizontally-scrollable card list; demo grids drop to 1-up; footer 6 columns wrap to 2 |
-| Tablet | 768–1024px | Top nav stays horizontal but tightens, secondary menu items hide behind a "More" dropdown; markets table 2-up; pricing/feature grids 2-up |
-| Desktop | 1024–1440px | Full top-nav with all primary menu items; 5-column markets table; trading dashboards in 8/4 split (chart + side rail) |
-| Wide | > 1440px | Same as desktop with more outer breathing room; max content width caps at 1280-1440px depending on surface |
+| 移动端 | < 768px | 顶部导航折叠为汉堡菜单；首屏 h1 从 64px 缩小至 ~36px；市场表格转为横向滚动的卡片列表；演示网格降至 1 列以上；页脚 6 列自动换行至 2 列 |
+| 平板 | 768–1024px | 顶部导航保持横向但更紧凑，次要菜单项隐藏在“更多”下拉菜单后；市场表格 2 列以上；定价/功能网格 2 列以上 |
+| 台式机 | 1024–1440px | 完整顶部导航，包含所有主要菜单项；市场表格为 5 列；交易仪表盘采用 8 / 4 分屏布局（图表 + 侧边栏） |
+| 宽屏 | > 1440px | 与台式机相同，但留有更多外边距；内容最大宽度限制在 1280–1440px 之间，具体取决于界面底色 |
 
-### 触控区域
-- 初级协定至少提供 40 × 40px (`{component.button-primary}` 高度+加载) – 满足WCAG AA的 44 × 44 与周围的间隔。
-- 订阅/ 内置动作按钮为 28 × 28 ——密度大于理想,但符合行业交易平台规范.
-- 市场表格中的硬币图标是 32 × 32px,整个行可切换 44px+ 有效目标。
+### 触摸目标
+- 主操作按钮（CTA）最小尺寸为 40 × 40px（`{component.button-primary}` 高度 + 内边距）——满足 WCAG AAA 标准的 44 × 44 要求，并包含周围间距。
+- 订阅/内联操作按钮尺寸为 28 × 28 —— 密度高于理想值，但符合行业交易平台的常规设计。
+- 市场表格中的币种图标尺寸为 32 × 32px，整行可点击，有效目标面积达 44px 以上。
 
-### 窄屏布局调整
-- 顶级导航崩溃到汉堡 < 768px;菜单作为全屏工作表打开,并用同样黄色的强调色CTA固定在工作表底部.
-- 市场表在移动上每对硬币回流到横向可滚动的单张卡片.
-- 首屏统计数字(")316)) 缩小比例而不是包装——. Binance最大的要求必须永远读成一个街区。
-- 交易仪表板在手机上改为单独展示图表，侧栏功能放入「交易」标签页。
-- 轻脚在每一个断点上都保持满血状态——不会倒塌为单独的暗变体.
+### 压缩策略
+- 顶部导航在 < 768px 时折叠为汉堡菜单；菜单以全屏弹出层形式展开，底部保持与 Binance 一致的黄色强调型 CTA。
+- 市场表格在移动端重新布局为单个卡片横向滚动，每个币对一个卡片。
+- 首屏数据数字（"316M 用户"）按比例缩小而非换行 —— Binance 最核心的主张必须始终呈现为一个完整区块。
+- 交易仪表盘在移动端从图表 + 侧边栏切换为仅图表，并单独设置“交易”标签页。
+- 浅色页脚在所有断点均保持全屏显示 —— 不会坍缩为独立的深色变体。
 
-### 图片适配
-- 铜像图标留在原地 fixed 24/32px 大小,不论断点。
-- "Trade on the go"部分中的生命风格照片反应灵敏——在桌面上更宽,在移动上更高(垂直).
-- 3D硬币-铸币局的插图是固定的-标注-ratio资产,其规模统一,不作裁剪.
+### 图片行为
+- 币种图标在所有断点保持固定 24/32px 尺寸。
+- “随时随地交易”部分的生活照内容响应式裁剪 —— 桌面端更宽，移动端更竖直（纵向）。
+- 3D 币种堆叠插画为固定宽高比的资产，均匀缩放不裁剪。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次聚焦一个组件。直接引用其 YAML 密钥( Q)`{component.button-primary}`, `{component.markets-row}`).
-2. When adding a new component, decide first whether it lives in dark mode (marketing / product) or light mode (transactional). The same component appears in both with surface tone flipped.
-3. 现有组成部分的备选案文(第2款)`-active`, `-disabled`)作为单独的条目在 `components:` 永远不能成为巢穴状态的物体
-4. 使用 `{token.refs}` 各地的传言都提到一种颜色,半径,打字角色,或者一个间隔值.
-5. 绝不允许文档徘徊。系统只记录默认和主动/已显示状态 。
-6. Numbers always use BinancePlex; copy always uses BinanceNova. Mixing them is a system violation.
-7. 贸易绿色/红色是语义性的价格符号——从不重新用于"成功"或"过错"的通用状态.
+1. 一次只聚焦一个组件。直接引用其 YAML 键名（`{component.button-primary}`, `{component.markets-row}`）。
+2. 添加新组件时，首先判断其属于暗色模式（营销 / 产品）还是浅色模式（交易类）。同一组件在两种模式下均存在，仅底色翻转。
+3. 一个现有组件的变体（`-active`、`-disabled`）在 `components:` 中作为独立条目存在——永远不会作为嵌套状态对象。
+4. 在所有文本内容提及颜色、圆角、排版角色或间距值时，一律使用 `{token.refs}`。
+5. 从不记录悬停状态。系统仅记录默认状态和激活/按下状态。
+6. 数字始终使用 BinancePlex；文案始终使用 BinanceNova。混用属于系统违规。
+7. 股价绿色/红色是语义化价格标识 —— 严禁将其用于“成功”或“错误”等通用状态。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- 被捕获的底片频率分析器 `#eaecef` (轻细边线,计数) 1022)作为最高频率的标志。品牌定义 `{colors.primary}` (#FCD535))的出现频率要低得多,因为它很少作为强调色使用——它的系统角色必须从截图中确认.
-- BinanceNova 和 BinancePlex 字重轴值没有正式化为可变的font符——只有截图中观察到的静态字重被记录下来.
-- 动画和过渡时间(图重划,价格变动闪存)不在范围.
-- 表格验证状态超出 `{component.text-input-on-light}` 默认不提取——错误/成功输入变体需要一个注册或订单确认流来确认.
-- 交易仪表板表面(Spot / Futures / Margin)没有在分析过的URL集中;其订单簿,烛台图表配置,以及位置管理卡在此没有记录.
-- 光/暗主题切换行为(交易页面是否因用户偏好而被迫黑暗)是产品行为,而不是从营销表面提取.
+- dembrandt 频率分析仪捕获到 `#eaecef`（浅发线，计数 1022）为最高频标记。品牌定义的 `{colors.primary}`（#FCD535）出现频率远低，因其极少作为强调色使用——其系统角色必须从截图中确认。
+- BinanceNova 和 BinancePlex 的字重轴值未正式作为可变字体标记定义——仅截图中观察到的静态字重被记录。
+- 动画与过渡时长（图表重绘、价格变动闪烁）不在范围内。
+- 超出 `{component.text-input-on-light}` 默认值的表单验证状态未被提取——错误/成功输入变体需通过注册或下单确认流程才能确认。
+- 交易仪表盘中的（现货/期货/杠杆）页面未包含在分析的URL集合中；其订单簿、K线图配置以及持仓管理卡片在此未被记录。
+- 光暗主题切换行为（交易页面是否可由用户偏好强制设置为深色）属于产品行为，而非来自营销界面。
 
 ## 设计词元原值
 

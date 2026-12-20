@@ -1,0 +1,52 @@
+[
+  [
+    "交互样板",
+    "miro ibm spotify",
+    "先验证投票、节点与播放器三种不同任务。"
+  ],
+  [
+    "协作与知识",
+    "airtable cal clay discord figma intercom jobright mintlify notion slack superhuman",
+    "区分表格、协作画布、对话、收件箱与文档。"
+  ],
+  [
+    "支付与金融",
+    "binance coinbase kraken mastercard mercury nerdwallet revolut stripe wise",
+    "分别围绕交易深度、授权、对账和换汇呈现。"
+  ],
+  [
+    "出行与工业",
+    "bmw bmw-m bugatti ferrari lamborghini renault spacex tesla uber",
+    "让品牌构图由车身、赛道、轨迹和视角决定。"
+  ],
+  [
+    "硬件与影像",
+    "apple dji hp meta nike nintendo-2001 nvidia oura playstation vodafone",
+    "展示产品材质、镜头、佩戴方式和设备状态。"
+  ],
+  [
+    "创作与媒体",
+    "aljazeera elevenlabs framer minimax pinterest runwayml sanity theverge webflow wired",
+    "区分编辑版式、时间轨道、画布及专题阅读。"
+  ],
+  [
+    "数据与开发",
+    "clickhouse cursor expo hashicorp mongodb opencode.ai oracle raycast sap sentry supabase vercel warp",
+    "让字段、补丁、调用栈和命令等成为可读的画面主体。"
+  ],
+  [
+    "智能工具",
+    "claude cohere composio lovable mistral.ai ollama posthog replicate resend together.ai voltagent x.ai zapier",
+    "用具体输入、执行过程与输出结果替代通用图标。"
+  ],
+  [
+    "消费与目录",
+    "1win mydealz shopify starbucks",
+    "分别组织记分、优惠、商品选择和点单体验。"
+  ],
+  [
+    "基准副本",
+    "airbnb linear.app dell-1996",
+    "保留原稿，只在副本复核差异。没有明确问题的部分维持原状。"
+  ]
+]

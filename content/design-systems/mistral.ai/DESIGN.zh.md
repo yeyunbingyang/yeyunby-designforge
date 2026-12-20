@@ -1,26 +1,22 @@
 # Mistral AI · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　暖米色背景上用日落色阶组成像素图形，文字和代码使用清晰的水平基线。
 
+Mistral AI 有着独特而近乎电影化的视觉特征——首页以“前沿人工智能。掌握于你手中”优雅的近无衬线显示字体呈现于一幅沐浴在芥末橙色夕阳光下的山景照片之上。在首屏之下，每一页均以相同的可识别元素收尾：一条横向的“日落条带”渐变带从红色→橙色→黄色→奶油色，环绕页面底部，位于页脚之上。这条条带是品牌识别的核心——无论在首页、产品/工作室页面、解决方案/编程页面、新闻文章、联系表单还是服务层级页面，均无例外地出现。
 
+系统在首屏主视觉中采用 PP Editorial Old（一种接近无衬线的优雅显示字重），其余部分（正文、标题、UI）则使用 Inter。奶油黄色的界面底色（{colors.cream}，{colors.surface-cream-soft}）用于固定表单面板和功能卡片；饱和橙色（{colors.primary}）用于主操作按钮；首页上的深山日落摄影与 Le Studio 内部的深色代码预览营造出画面纵深感。卡片为矩形，带有 `{rounded.lg}`（12px）圆角——明显比 Miro 或 Mintlify 处处使用胶囊按钮的设计更克制。按钮也采用 `{rounded.md}`（8px）样式，而非胶囊形——Mistral 的几何结构更为沉稳，更具编辑性。
 
-**中文初译与保留英文 · 待复核**
-
-Mistral AI carries itself with a singular, almost cinematographic visual signature — the homepage opens with "Frontier AI. In your hands." rendered in elegant near-serif display type over a photographic mountain landscape bathed in mustard-orange sunset light. Below the hero, every page closes with the same recognizable element: a horizontal "sunset stripe" gradient band running red→orange→yellow→cream that wraps the foot of the page just above the footer. This stripe is THE brand recognizer — it appears on the homepage, products/studio, solutions/coding, news articles, contact form, and services tier page without exception.
-
-The system pairs PP Editorial Old (a near-serif elegant display face) for hero displays with Inter for everything else (body, headings, UI). Cream-yellow surfaces ({colors.cream}, {colors.surface-cream-soft}) anchor form panels and feature cards; saturated orange ({colors.primary}) carries primary CTAs; the deep mountain photography on the homepage and the dark code mockups inside Le Studio create photographic depth. Cards are rectangular with `{rounded.lg}` (12px) corners — distinctly less playful than Miro's or Mintlify's pill-buttons-everywhere approach. Buttons are also `{rounded.md}` (8px), not pills — Mistral's geometry is more sober and editorial than its peers.
-
-**关键特征 :**
-- 大气山日落首屏摄影(橙红黄梯度天空).
-- 水平“ 日落 ” stripe" 乐队({colors.primary} → {colors.sunshine-700} → {colors.yellow-saturated} → {colors.cream}),在每一页底部
-- 黄油黄油表面( Name{colors.cream}, {colors.cream-soft}用于形式面板和特征卡
-- PP Editorial Old (或类似近血)用于首屏展示; Inter 给其他一切
-- `{rounded.md}` (8px) buttons and `{rounded.lg}` (12px) cards — less playful, more editorial geometry
-- 饱和橙色初级CTA({colors.primary}) 携带每一份行动呼吁
+**关键特性：**
+- 氛围感的山景日落主视觉摄影（橙红黄渐变天空）
+- 每页底部的横向“日落条带”带（{colors.primary} → {colors.sunshine-700} → {colors.yellow-saturated} → {colors.cream}）
+- 奶油黄色界面底色（{colors.cream}，{colors.cream-soft}）用于表单面板和功能卡片
+- PP Editorial Old（或类似接近无衬线的字体）用于主视觉展示；Inter 用于其余部分
+- `{rounded.md}`（8px）按钮与 `{rounded.lg}`（12px）卡片——更克制，更具编辑性几何结构
+- 饱和橙色主操作按钮（{colors.primary}）承载所有操作号召
 
 ## 配色
 
@@ -65,50 +61,48 @@ The system pairs PP Editorial Old (a near-serif elegant display face) for hero d
 | `footer-cream` | `#fff8e0` | `专用色，参照下文` |
 | `link` | `#fa520f` | `链接` |
 
-**中文初译与保留英文 · 待复核**
+> 来源页面：mistral.ai/（首页），/products/studio（Le Studio 产品页），/solutions/coding（编码解决方案页），/news/vibe-remote-agents-mistral-medium-3-5（新闻页），/contact（联系表单页），/services（服务层级页）。所有六页的token覆盖完全一致。
 
-> Source pages: mistral.ai/ (homepage), /products/studio (Le Studio product), /solutions/coding (coding solution), /news/vibe-remote-agents-mistral-medium-3-5 (news), /contact (contact form), /services (services tiers). Token coverage was identical across all six pages.
+### 品牌与强调色
+- **Mistral橙色** ({colors.primary})：主操作按钮颜色，品牌橙色
+- **深橙色** ({colors.primary-deep})：按下状态和强调变体
+- **阳光 300** ({colors.sunshine-300})：氛围感的浅橙黄色
+- **阳光 500** ({colors.sunshine-500})：中光谱日落橙色
+- **阳光 700** ({colors.sunshine-700})：饱和的中日落渐变停点
+- **阳光 800** ({colors.sunshine-800})：深日落渐变停点
+- **阳光 900** ({colors.sunshine-900})：最深的日落橙色
+- **饱和黄色** ({colors.yellow-saturated})：纯品牌黄色，用于日落条渐变
+- **块 5/6/7** ({colors.block-5}, {colors.block-6}, {colors.block-7})：日落渐变中的光谱停点（浅黄 → 中黄 → 深橙）
 
-### 品牌色与强调色
-- **雾橙** ({colors.primary}: 初级CTA颜色,品牌橙色
-- **橙深** ({colors.primary-deep}: 压态和加亮变体
-- **阳光 300** ({colors.sunshine-300}:大气淡橙黄色
-- **阳光 500** ({colors.sunshine-500}:中谱日落橙色
-- **阳光 700** ({colors.sunshine-700}:饱和的中日落梯度停止
-- **阳光 800** ({colors.sunshine-800}:深日落梯度停止
-- **阳光 900** ({colors.sunshine-900}:最深的日落橙色
-- **黄饱和** ({colors.yellow-saturated}: 日落时使用的纯黄色品牌 stripe 渐变
-- **块 5/6/7** ({colors.block-5}, {colors.block-6}, {colors.block-7}:光谱沿日落梯度停止(光-黄 → 中黄 → 深奥线).
+### 奶油色 / 中性暖色
+- **奶油色** ({colors.cream})：用于表单面板、功能卡片、页脚的暖黄色奶油底色
+- **奶油浅色** ({colors.cream-soft})：更浅的奶油变体
+- **奶油深色** ({colors.cream-deeper})：更饱和的奶油色，用于徽章/标签芯片
+- **米色深色** ({colors.beige-deep})：奶油底色 1px 边框颜色
 
-### 奶油/ 中性温暖
-- **奶油** ({colors.cream}: 用于形式面板、特征卡、页脚的温暖黄油表面
-- **奶油软** ({colors.cream-soft}: 较轻奶油变型
-- **奶油深层** ({colors.cream-deeper}: 徽章/塔格芯片的饱和度更高
-- **碧海深处** ({colors.beige-deep}: 凝胶表面 1px 边框颜色
+### 界面底色
+- **Canvas White** ({colors.canvas}): 首页背景和卡片底色
+- **Surface** ({colors.surface}): 轻微更安静的背景
+- **Surface Cream** ({colors.surface-cream}): 带奶油黄色调的底色
+- **Surface Code** ({colors.surface-code}): 深色代码块/IDE模拟底色
+- **Hairline** ({colors.hairline}): 1px 边框
+- **Hairline Soft** ({colors.hairline-soft}): 更安静的分隔线
+- **细线强** ({colors.hairline-strong}): 输入框中更强的 1px 边框
 
-### 界面表面
-- **白色页面底色** ({colors.canvas}: 页面背景和卡片表面
-- **界面表面** ({colors.surface}: 更安静的背景
-- **表面凝胶** ({colors.surface-cream}: 黄油黄色表面
-- **表面代码** ({colors.surface-code}暗色( 暗色 ) : code-block / IDE 模拟表面
-- **细边线** ({colors.hairline}): 1px 边框
-- **柔软的细边线** ({colors.hairline-soft}: 静者
-- **发条坚固** ({colors.hairline-strong}: 强壮 1px 输入边框
-
-### 文字颜色
-- **墨水( 墨水 )** ({colors.ink}:主要头条和正文
-- **墨迹** ({colors.ink-tint}: 首屏覆盖文字的稍柔的黑色
-- **木炭矿** ({colors.charcoal}:机构重点
-- **标 题** ({colors.slate}: 副文本
-- **Steel** ({colors.steel}): Tertiary text, captions
-- **石头** ({colors.stone}: 哑标签
-- **静音** ({colors.muted}: 残疾、占位符
-- **黑暗时** ({colors.on-dark}: 暗面的白文本
-- **黑暗的静音** ({colors.on-dark-muted}: 减少不透明度的白色
-- **On Cream** ({colors.on-cream}): Ink text on cream surfaces
+### 文字
+- **墨色** ({colors.ink}): 主标题和正文文本
+- **Ink Tint** ({colors.ink-tint}): 用于首屏叠加文本的稍柔和黑色
+- **Charcoal** ({colors.charcoal}): 正文强调色
+- **Slate** ({colors.slate}): 次级文本
+- **Steel** ({colors.steel}): 三级文本、标题说明
+- **Stone** ({colors.stone}): 淡化标签
+- **Muted** ({colors.muted}): 禁用状态、占位符文本
+- **深色背景上** ({colors.on-dark}): 白色文字在深色背景上
+- **On Dark Muted** ({colors.on-dark-muted}): 透明度降低的白色
+- **On Cream** ({colors.on-cream}): 在奶油底色上显示的墨色文本
 
 ### 语义色
-- **链接** ({colors.link}: 内置链接颜色( 匹配主橙色)
+- **Link** ({colors.link}): 内联链接颜色（与主色橙色一致）
 
 ## 字体排版
 
@@ -136,45 +130,43 @@ The system pairs PP Editorial Old (a near-serif elegant display face) for hero d
 | `stat-display` | `PP Editorial Old` | `56px` | `400` | `1.1` | `-1px` |
 | `code-md` | `JetBrains Mono` | `14px` | `400` | `1.5` | `未指定` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**PP Editorial Old** (Display):Mistral的签名近塞里夫优雅的显示类型,用于首屏显示,大量,编辑部分的开页. Carries a 略显古典,智能的性格,与当代产品定位形成对比. Fallbacks:'Times New Roman', Georgia, serif.
+**PP Editorial Old** (显示): Mistral 的标志性近无衬线优雅显示字体，用于首屏展示、大数字、编辑部栏目开头。具有略微古典、智慧的气质，与当代产品定位形成对比。备用字体：'Times New Roman', Georgia, serif。
 
-**Inter** (UI Propose): 用于身体,导航,按钮,标签,标题的可变类型面。 退后: ui-sans-serif, system-ui, -apple-system, sans-serif.
+**Inter**（UI正文）：用于正文、导航、按钮、标签、标题的变体字体。备用字体：ui-sans-serif，system-ui，-apple-system，sans-serif。
 
-**JetBrains Mono** (代码): Monospace 用于代码块和 IDE 模型。退后: 'SF Mono', Menlo, Consolas, monospace.
+**JetBrains Mono**（代码）：用于代码块和IDE示意图的等宽字体。备用字体：'SF Mono'，Menlo，Consolas，monospace。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Family | Use |
+| 令牌 | 尺寸 | 字重 | 行高 | 字距 | 字体族 | 使用场景 |
 |---|---|---|---|---|---|---|
-| `{typography.hero-display}` | 84px | 400 | 1.05 | -1.5px | PP Editorial Old | Hero ("Frontier AI. In your hands.") |
-| `{typography.display-lg}` | 64px | 400 | 1.10 | -1px | PP Editorial Old | Section openers |
-| `{typography.heading-1}` | 52px | 400 | 1.15 | -0.5px | PP Editorial Old | Page headlines ("Get in touch with the team.") |
-| `{typography.stat-display}` | 56px | 400 | 1.10 | -1px | PP Editorial Old | Stat callouts ("75%") |
-| `{typography.heading-2}` | 36px | 500 | 1.20 | -0.5px | Inter | Subsection headlines |
-| `{typography.heading-3}` | 28px | 500 | 1.25 | 0 | Inter | Card titles |
-| `{typography.heading-4}` | 22px | 500 | 1.30 | 0 | Inter | Feature tile titles |
-| `{typography.heading-5}` | 18px | 500 | 1.40 | 0 | Inter | Smaller card titles |
-| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | Inter | Hero subtitle, lead body |
-| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Inter | Primary body text |
-| `{typography.body-md-medium}` | 16px | 500 | 1.55 | 0 | Inter | Body emphasis |
-| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Inter | Secondary body |
-| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Inter | Active sidebar, button labels |
-| `{typography.caption}` | 13px | 400 | 1.40 | 0 | Inter | Helper text |
-| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | Inter | Badge labels |
-| `{typography.micro}` | 12px | 500 | 1.40 | 0 | Inter | Footer microcopy |
-| `{typography.micro-uppercase}` | 11px | 600 | 1.40 | 1px | Inter | Section eyebrows |
-| `{typography.button-md}` | 14px | 500 | 1.30 | 0 | Inter | Button labels |
-| `{typography.code-md}` | 14px | 400 | 1.50 | 0 | JetBrains Mono | Code blocks |
+| `{typography.hero-display}` | 84px | 400 | 1.05 | -1.5px | PP Editorial Old | 首屏主视觉（“前沿AI。尽在掌握。”） |
+| `{typography.display-lg}` | 64px | 400 | 1.10 | -1px | PP Editorial Old | 小节开头 |
+| `{typography.heading-1}` | 52px | 400 | 1.15 | -0.5px | PP Editorial Old | 页面标题（“与团队联系。”） |
+| `{typography.stat-display}` | 56px | 400 | 1.10 | -1px | PP Editorial Old | 数据提示（“75%”） |
+| `{typography.heading-2}` | 36px | 500 | 1.20 | -0.5px | Inter | 子章节标题 |
+| `{typography.heading-3}` | 28px | 500 | 1.25 | 0 | Inter | 卡片标题 |
+| `{typography.heading-4}` | 22px | 500 | 1.30 | 0 | Inter | 功能卡片标题 |
+| `{typography.heading-5}` | 18px | 500 | 1.40 | 0 | Inter | 较小的卡片标题 |
+| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | Inter | 首屏副标题、引言正文 |
+| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Inter | 主要正文文本 |
+| `{typography.body-md-medium}` | 16px | 500 | 1.55 | 0 | Inter | 正文强调文本 |
+| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Inter | 次要正文 |
+| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Inter | 主侧边栏、按钮标签 |
+| `{typography.caption}` | 13px | 400 | 1.40 | 0 | Inter | 辅助文本 |
+| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | Inter | 标签标签 |
+| `{typography.micro}` | 12px | 500 | 1.40 | 0 | Inter | 页脚细小文字 |
+| `{typography.micro-uppercase}` | 11px | 600 | 1.40 | 1px | Inter | 小标题文字 |
+| `{typography.button-md}` | 14px | 500 | 1.30 | 0 | Inter | 按钮标签 |
+| `{typography.code-md}` | 14px | 400 | 1.50 | 0 | JetBrains Mono | 代码块 |
 
-### 原则
-- **编辑/桑斯配对** — PP Editorial Old (近岸,古典)主播首屏展示; Inter 反之亦然,是品牌的声音
-- **体型优雅,能带劲** (1.55 打开 body-md),用于长式页面的编辑可读性
-- **紧紧的首屏领头** (1.05 打开 84px 显示)创建杂志级的打印显示
-- **负数 letter-spacing** 大小的进度—— 显示大小使用 -1.5px 改为: -0.5px; 较小的头放松到 0
-- **Stat-display token** (56px Editorial) for marketing stat callouts ("75% / 80% / 100%")
+### 排版原则
+- **编辑类/无衬线字体搭配** — PP Editorial Old（近衬线、古典风格）锚定首屏视觉展示；Inter（几何无衬线）承担其余内容。对比即是品牌声音。
+- **宽松正文间距**（1.55 在 body-md 上）以提升长篇内容的编辑可读性
+- **紧密的首屏字间距** (1.05 在 84px 显示器上) 形成杂志级的排版效果
+- **负字距** 随尺寸变化而递进 — 显示尺寸使用 -1.5px 到 -0.5px；较小的字头松弛至 0
+- **数据展示令牌**（56px 新闻编辑）用于营销数据突出显示（“75% / 80% / 100%”）
 
 ## 布局与间距
 
@@ -195,46 +187,40 @@ The system pairs PP Editorial Old (a near-serif elegant display face) for hero d
 | `section-lg` | `96px` |
 | `hero` | `120px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4px (8px 小学加薪)
-- **脚本**: `{spacing.xxs}` (4px) · `{spacing.xs}` (8px) · `{spacing.sm}` (12px) · `{spacing.md}` (16px) · `{spacing.lg}` (20px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.xxxl}` (40px) · `{spacing.section-sm}` (48px) · `{spacing.section}` (64px) · `{spacing.section-lg}` (96px) · `{spacing.hero}` (120px)
-- **节奏**: 销售页面使用 `{spacing.section-lg}` (96px);内容页面收紧到 `{spacing.section}` (64px)
-- **Card internal padding**: `{spacing.xl}` (24px) for compact cards; `{spacing.xxl}` (32px) for feature panels and form panels
+- **基础单位**：4px（8px 主要增量）
+- **设计令牌**：`{spacing.xxs}`（4px）· `{spacing.xs}`（8px）· `{spacing.sm}`（12px）· `{spacing.md}`（16px）· `{spacing.lg}`（20px）· `{spacing.xl}`（24px）· `{spacing.xxl}`（32px）· `{spacing.xxxl}`（40px）· `{spacing.section-sm}`（48px）· `{spacing.section}`（64px）· `{spacing.section-lg}`（96px）· `{spacing.hero}`（120px）
+- **板块节奏**：营销页面使用 `{spacing.section-lg}`（96px）；内容页面收紧至 `{spacing.section}`（64px）
+- **卡片内部内边距**：紧凑卡片使用 `{spacing.xl}`（24px）；功能面板和表单面板使用 `{spacing.xxl}`（32px）
 
 ### 网格与容器
-- 营销页面使用情况 1280px max-width 配合 32px 沟槽
-- 首屏乐队使用 2- 桌面上的柱子分割( 左文本, 日落摄影右)
-- Le Studio产品页的使用 3- 首屏下面的上层特征网格
-- 联系页使用 1- 以奶油窗面板为中心(柱形布局)~520px max-width)
-- 服务页面使用 4- 带有奶油特性面板分隔条的层次卡布局
+- 营销页面使用 1280px 最大宽度，搭配 32px 栏间距
+- 首屏带使用桌面端 2 列分割（文字在左，日落摄影在右）
+- 产品页在首屏主视觉下方使用 3 列特征网格
+- 联系页采用 1 列布局，搭配居中的奶油色表单面板（宽度约 ~520px）
+- 服务页使用 4 级别卡片布局，搭配奶油色功能面板分隔条
 
-### 留白规则
-Marketing surfaces give content generous breathing room — `{spacing.hero}` (120px) hero padding lets the mountain-sunset photography fill the frame. Form pages tighten dramatically: contact form panel uses `{spacing.xxl}` (32px) internal padding, fields stack on `{spacing.md}` (16px) gap.
+### 空白空间设计哲学
+市场界面给予内容充足的空间——`{spacing.hero}`（120px）首屏内边距让山日落摄影充满画面。表单页面则显著收窄：联系表单面板使用 `{spacing.xxl}`（32px）内部边距，字段间距为 `{spacing.md}`（16px）
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
+系统整体以扁平化为主，通过摄影元素赋予战略性氛围深度
 
-
-**中文初译与保留英文 · 待复核**
-
-该系统主要运行平坦,从摄影中具有战略大气深度.
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 (flat) | No shadow; `{colors.hairline-soft}` border | Default cards, table rows, form inputs |
-| 1 (subtle) | `rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` | Hover-elevated tiles |
-| 2 (card) | `rgba(0, 0, 0, 0.04) 0px 4px 12px 0px` | Standard feature cards |
-| 3 (mockup) | `rgba(0, 0, 0, 0.08) 0px 12px 24px -4px` | IDE mockup, code editor frames |
-| 4 (modal) | `rgba(0, 0, 0, 0.12) 0px 16px 48px -8px` | Modals, dropdowns |
+| 0（扁平） | 无阴影；`{colors.hairline-soft}` 边框 | 默认卡片、表格行、表单输入项 |
+| 1（微妙） | `rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` | 悬停抬升的卡片 |
+| 2（卡片） | `rgba(0, 0, 0, 0.04) 0px 4px 12px 0px` | 标准特征卡片 |
+| 3（预览图） | `rgba(0, 0, 0, 0.08) 0px 12px 24px -4px` | IDE 预览图，代码编辑器边框 |
+| 4（弹窗） | `rgba(0, 0, 0, 0.12) 0px 16px 48px -8px` | 弹窗，下拉菜单 |
 
 ### 装饰性深度
-- The atmospheric depth on Mistral's hero comes from the photographic mountain-sunset imagery — natural light gradient does the work
-- 日落的太阳 stripe" 关闭带通过多站梯度(红色 ~ 橙色 ~ 黄色 ~ 奶油)带深
-- IDE / 代码模型使用带有微妙的投影的暗黑扫描背景
+- Mistral 首屏的氛围深度源自摄影风格的山景日落画面——自然光渐变完成效果
+- “日落条纹”结尾带通过多级渐变（红 → 橙 → 黄 → 奶油色）营造深度
+- IDE / 代码原型使用深色画布背景，并带有细微的阴影
 
 ## 形状与圆角
 
@@ -250,27 +236,25 @@ Marketing surfaces give content generous breathing room — `{spacing.hero}` (12
 | `xxl` | `20px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Small chips, micro-controls |
-| `{rounded.sm}` | 6px | Discount badges, compact UI |
-| `{rounded.md}` | 8px | Buttons, inputs, search-pill, code blocks |
-| `{rounded.lg}` | 12px | Cards, modals, panels (the dominant card radius) |
-| `{rounded.xl}` | 16px | Larger feature panels |
-| `{rounded.xxl}` | 20px | Featured emphasis cards |
-| `{rounded.full}` | 9999px | Status badges, pill tabs (used sparingly — most buttons are NOT pills) |
+| `{rounded.xs}` | 4px | 小型标签、微控件 |
+| `{rounded.sm}` | 6px | 折扣标签，简洁界面 |
+| `{rounded.md}` | 8px | 按钮、输入框、搜索胶囊、代码块 |
+| `{rounded.lg}` | 12px | 卡片、弹窗、面板（主导的卡片圆角） |
+| `{rounded.xl}` | 16px | 更大的功能面板 |
+| `{rounded.xxl}` | 20px | 精选强调卡片 |
+| `{rounded.full}` | 9999px | 状态标签，胶囊标签页（使用极少——大多数按钮并非胶囊形） |
 
-The radius scale is sober and editorial — Mistral does NOT use pill buttons. `{rounded.md}` (8px) for buttons, `{rounded.lg}` (12px) for cards, `{rounded.full}` reserved for badges and the rare pill tab.
+圆角尺度沉稳且具编辑性——Mistral 不使用胶囊按钮。`{rounded.md}` (8px) 用于按钮，`{rounded.lg}` (12px) 用于卡片，`{rounded.full}` 专用于标签和罕见的胶囊标签页。
 
-### 图片形状
-- Hero photography is full-bleed atmospheric mountain-sunset imagery with no internal framing
-- IDE/code mockups render with `{rounded.lg}` (12px) corners on dark canvas
-- 客户标识墙以一致方式显示内含的字签 60–80px 高度( E)
-- 产品图像(Le Studio Modelup,代理 UI Modelups)坐落于 `{rounded.lg}` 带有微妙边框的面板
+### 摄影几何
+- 首屏摄影采用全屏大气的山景日落画面，无内部构图
+- IDE/代码示意图在深色画布上呈现 `{rounded.lg}` (12px) 圆角
+- 客户Logo墙以一致的 60–80px 高度并列展示文字标志
+- 产品图片（Le Studio 示意图、代理UI示意图）置于 `{rounded.lg}` 面板中，带有细微边框
 
 ## 组件与状态
 
@@ -321,246 +305,228 @@ The radius scale is sober and editorial — Mistral does NOT use pill buttons. `
 | `footer-link` | `背景色 transparent · 文字色 {colors.primary} · 排版 {typography.body-sm} · 内边距 {spacing.xxs} 0` |
 | `app-store-badge` | `背景色 {colors.ink} · 文字色 {colors.on-dark} · 排版 {typography.caption-bold} · 圆角 {rounded.md} · 内边距 {spacing.sm} {spacing.md}` |
 
-**中文初译与保留英文 · 待复核**
-
-> Per the no-hover policy, hover states are NOT documented. Default and pressed/active states only.
+> 根据无悬停政策，悬停状态未作文档。仅保留默认和按下/激活状态。
 
 ### 按钮
 
-**`button-primary`** ——饱和-橙色初级CTA,是主导动作.
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `10px 20px`, rounded `{rounded.md}`.
-- Pressed state `button-primary-pressed` deepens to `{colors.primary-deep}`.
-- 已禁用状态 `button-primary-disabled` 使用情况 `{colors.hairline}` 和背景 `{colors.muted}` 文本中选择的文本。
+**`button-primary`** — 饱和橙色主操作按钮，为主要行动。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `10px 20px`，圆角 `{rounded.md}`。
+- 按下状态背景 `button-primary-pressed` 深化为 `{colors.primary-deep}`。
+- 禁用状态 `button-primary-disabled` 使用 `{colors.hairline}` 背景和 `{colors.muted}` 文字。
 
-**`button-cream`** ——暖奶油黄黄二次动作,常见于奶油表面的节点.
-- Background `{colors.cream}`, text `{colors.ink}`, border `1px solid {colors.beige-deep}`, typography `{typography.button-md}`, padding `10px 20px`, rounded `{rounded.md}`.
+**`button-cream`** — 温暖奶油黄次级操作，常见于奶油色背景区域。
+- 背景 `{colors.cream}`，文字 `{colors.ink}`，边框 `1px solid {colors.beige-deep}`，字体 `{typography.button-md}`，内边距 `10px 20px`，圆角 `{rounded.md}`。
 
-**`button-dark`** ——奶油表面的暗黑/黑色初级CTA.
-- Background `{colors.ink}`, text `{colors.on-dark}`, typography `{typography.button-md}`, padding `10px 20px`, rounded `{rounded.md}`.
+**`button-dark`** — 奶油色背景上深色/黑色主操作按钮。
+- 背景 `{colors.ink}`，文字 `{colors.on-dark}`，字体 `{typography.button-md}`，内边距 `10px 20px`，圆角 `{rounded.md}`。
 
-**`button-secondary`** ——概括次要行动.
-- Background transparent, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, typography `{typography.button-md}`, padding `10px 20px`, rounded `{rounded.md}`.
+**`button-secondary`** — 空心次级操作。
+- 背景透明，文字 `{colors.ink}`，边框 `1px solid {colors.hairline-strong}`，字体 `{typography.button-md}`，内边距 `10px 20px`，圆角 `{rounded.md}`。
 
-**`button-on-cream`** - 白色按钮在奶油丁丁背景。
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.beige-deep}`, typography `{typography.button-md}`, padding `10px 20px`, rounded `{rounded.md}`.
+**`button-on-cream`** — 白色按钮置于奶油色调背景上。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.beige-deep}`，字体 `{typography.button-md}`，内边距 `10px 20px`，圆角 `{rounded.md}`。
 
-**`button-link`** ——内含橙色文字链接.
-- Background transparent, text `{colors.primary}`, typography `{typography.body-sm-medium}`, padding `0`. Underline on activation.
+**`button-link`** — 行内橙色文字链接。
+- 背景透明，文字 `{colors.primary}`，字体 `{typography.body-sm-medium}`，内边距 `0`。激活时带下划线。
 
 ### 卡片与容器
 
-**`card-base`** ——标准内容卡.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline-soft}`.
+**`card-base`** — 标准内容卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline-soft}`。
 
-**`card-feature`** ——白色特征卡,加大贴纸.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid `{colors.hairline-soft}`.
+**`card-feature`** — 白色特性卡片，内边距更大。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid `{colors.hairline-soft}`
 
-**`card-cream`** ——暖奶油黄话特色卡(服务等级,perk点播).
-- Background `{colors.cream}`, text `{colors.ink}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.beige-deep}`.
+**`card-cream`** — 温暖的奶油黄色特性卡片（服务层级、权益提示）。
+- 背景 `{colors.cream}`，文字 `{colors.ink}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.beige-deep}`。
 
-**`card-cream-soft`** ——轻乳油变种.
-- Background `{colors.surface-cream-soft}`, text `{colors.ink}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`.
+**`card-cream-soft`** — 更浅的奶油色变体。
+- 背景 `{colors.surface-cream-soft}`，文字 `{colors.ink}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`。
 
-**`card-feature-product`** ——产品展示卡,带有微妙的提升.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline-soft}`, shadow `rgba(0, 0, 0, 0.04) 0px 4px 12px`.
+**`card-feature-product`** — 产品展示卡片，带有微妙的层级效果。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline-soft}`，阴影 `rgba(0, 0, 0, 0.04) 0px 4px 12px`。
 
-**`card-photographic`** ——背景暗的摄影产品卡.
-- Background `{colors.surface-code}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `0` (image fills the card).
+**`card-photographic`** — 摄影风格产品卡片，深色背景。
+- 背景 `{colors.surface-code}`，文字 `{colors.on-dark}`，圆角 `{rounded.lg}`，内边距 `0`（图片填充卡片）。
 
-**`pricing-card`** ——标准定价等级卡.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline-soft}`.
+**`pricing-card`** — 标准定价层级卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline-soft}`。
 
-**`pricing-card-featured`** ——特色定价等级(尖叫背景+橙色边框).
-- Background `{colors.cream}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `2px solid {colors.primary}`.
+**`pricing-card-featured`** — 突出的定价层级（奶油色背景 + 橙色边框）。
+- 背景 `{colors.cream}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `2px solid {colors.primary}`。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准文本字段.
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, height 44px.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.hairline-strong}`，圆角 `{rounded.md}`，内边距 `{spacing.sm} {spacing.md}`，高度 44px。
 
-**`text-input-focused`** ——启动状态.
-- 边框切换到 `2px solid {colors.primary}`.
+**`text-input-focused`** — 已激活状态。
+- 边框切换为 `2px solid {colors.primary}`。
 
-**`text-area`** ——联系表的多行文本区域.
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, rounded `{rounded.md}`, padding `{spacing.md}`.
+**`text-area`** — 联系表单的多行文本区域。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.hairline-strong}`，圆角 `{rounded.md}`，内边距 `{spacing.md}`。
 
-**`contact-form-panel`** ——接触页上的凝胶定式容器.
-- Background `{colors.cream}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.beige-deep}`. Hosts text-inputs, text-area, submit `button-dark`.
+**`contact-form-panel`** — 联系页面上的奶油色调表单容器。
+- 背景 `{colors.cream}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.beige-deep}`。包含文本输入框、文本区域、提交按钮 `button-dark`。
 
-### 标签
+### 选项卡
 
-**`pill-tab`** + **`pill-tab-active`** ——胶囊形式标签导航(在产品页上使用时较为节制).
-- Inactive: background `{colors.canvas}`, text `{colors.steel}`, border `1px solid {colors.hairline}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.full}`.
-- 活动:背景 `{colors.ink}`文本中,请输入 `{colors.on-dark}`.
+**`pill-tab`** + **`pill-tab-active`** — 胶囊式标签导航（仅在产品页面中少量使用）。
+- 未激活状态：背景 `{colors.canvas}`，文字 `{colors.steel}`，边框 `1px solid {colors.hairline}`，内边距 `{spacing.xs} {spacing.md}`，圆角 `{rounded.full}`。
+- 激活状态：背景 `{colors.ink}`，文字 `{colors.on-dark}`。
 
-**`segmented-tab`** + **`segmented-tab-active`** ——底线式标签导航.
-- Inactive: text `{colors.steel}`, transparent background, padding `{spacing.sm} {spacing.md}`, no bottom border.
-- 活动: 文本 `{colors.primary}`, 2px 下边框中 `{colors.primary}`.
+**`segmented-tab`** + **`segmented-tab-active`** — 下划线式标签导航。
+- 非激活状态：文字 `{colors.steel}`，透明背景，内边距 `{spacing.sm} {spacing.md}`，无底部边框。
+- 激活状态：文本 `{colors.primary}`，2px 底部边框在 `{colors.primary}` 中
 
-### 徽章状态( S)
+### 标签与状态
 
-**`badge-orange`** ——饱和橙色徽章.
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-orange`** — 饱和橙色徽章。
+- 背景 `{colors.primary}`，文本 `{colors.on-primary}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`
 
-**`badge-cream`** ——奶油丁丁酸标签芯片.
-- Background `{colors.cream-deeper}`, text `{colors.ink}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-cream`** — 奶油色标签芯片。
+- 背景 `{colors.cream-deeper}`，文本 `{colors.ink}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`
 
-**`badge-dark`** ——暗黑/黑身份徽章.
-- Background `{colors.ink}`, text `{colors.on-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-dark`** — 深色/黑色状态徽章。
+- 背景 `{colors.ink}`，文字 `{colors.on-dark}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`promo-banner`** — Sticky 黑色的促销带 ABOVE顶端导航。
-- Background `{colors.ink}`, text `{colors.on-dark}`, typography `{typography.body-sm-medium}`, padding `{spacing.sm} {spacing.md}`. Carries one-line copy + inline CTA.
+**`promo-banner`** — 粘性黑色促销条，位于顶部导航条上方。
+- 背景 `{colors.ink}`，文字 `{colors.on-dark}`，字体 `{typography.body-sm-medium}`，内边距 `{spacing.sm} {spacing.md}`。包含一行文案 + 内嵌 CTA。
 
 ### 代码
 
-**`code-block`** ——语法突出的IDE风格代码块(Le Studio页面模拟,代理演示).
-- Background `{colors.surface-code}`, text `{colors.on-dark}`, typography `{typography.code-md}`, rounded `{rounded.md}`, padding `{spacing.md}`.
+**`code-block`** — 语法高亮的 IDE 风格代码块（Le Studio 页面原型，代理演示）。
+- 背景 `{colors.surface-code}`，文字 `{colors.on-dark}`，字体 `{typography.code-md}`，圆角 `{rounded.md}`，内边距 `{spacing.md}`。
 
-**`code-block-header`** ——代码块上方的页眉条.
-- Background `{colors.surface-code}`, text `{colors.on-dark-muted}`, typography `{typography.caption}`, padding `{spacing.xs} {spacing.md}`, bottom border `1px solid rgba(255,255,255,0.08)`.
+**`code-block-header`** — 代码块上方的标题栏。
+- 背景 `{colors.surface-code}`，文字 `{colors.on-dark-muted}`，字体 `{typography.caption}`，内边距 `{spacing.xs} {spacing.md}`，底部边框 `1px solid rgba(255,255,255,0.08)`。
 
-### Documentation Components
+### 文档组件
 
-**`feature-icon-tile`** ——奶油黄话特色图标呼号.
-- Background `{colors.cream}`, rounded `{rounded.md}`, padding `{spacing.md}`, border `1px solid {colors.beige-deep}`.
+**`feature-icon-tile`** — 奶油黄色功能图标提示。
+- 背景 `{colors.cream}`，圆角 `{rounded.md}`，内边距 `{spacing.md}`，边框 `1px solid {colors.beige-deep}`。
 
-**`industry-tile`** ——溶液页格中的工业-垂直瓦片.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline-soft}`.
+**`industry-tile`** — 解决方案页面网格中的行业垂直标签。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline-soft}`。
 
-**`stat-cell`** —— 静电槽(")75% 更多/ 更多 80% 更妙的是,我们是...
-- Background transparent, text `{colors.ink}`, typography `{typography.stat-display}`, padding `{spacing.lg}`.
+**`stat-cell`** — 数据行单元格（“75% 更多 / 80% 更好”）。
+- 背景透明，文字 `{colors.ink}`，字体 `{typography.stat-display}`，内边距 `{spacing.lg}`。
 
-**`customer-testimonial-card`** ——客户报价卡(在Le Studio和Solutions页面中使用).
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline-soft}`. Quote in `{typography.body-md}`, attribution in `{typography.body-sm}` `{colors.steel}`.
+**`customer-testimonial-card`** — 客户引言卡片（用于 Le Studio 和解决方案页面内部）。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline-soft}`。引文在 `{typography.body-md}`，署名在 `{typography.body-sm}` `{colors.steel}`。
 
-**`logo-wall-item`** ——客户标识文字标记单元格.
-- Background transparent, text `{colors.steel}`, typography `{typography.body-md-medium}`, padding `{spacing.lg}`.
+**`logo-wall-item`** — 客户Logo文字标识单元格。
+- 背景透明，文字 `{colors.steel}`，字体 `{typography.body-md-medium}`，内边距 `{spacing.lg}`
 
-**`faq-accordion-item`** - 足协小组
-- Background `{colors.canvas}`, rounded `{rounded.md}`, padding `{spacing.xl}`, bottom border `1px solid {colors.hairline}`.
+**`faq-accordion-item`** — 常见问题面板。
+- 背景 `{colors.canvas}`，圆角 `{rounded.md}`，内边距 `{spacing.xl}`，底部边框 `1px solid {colors.hairline}`。
 
-**`app-store-badge`** ——App Store / Google Play下载徽章.
-- Background `{colors.ink}`, text `{colors.on-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`.
+**`app-store-badge`** — App Store / Google Play 下载徽章。
+- 背景 `{colors.ink}`，文字 `{colors.on-dark}`，字体 `{typography.caption-bold}`，圆角 `{rounded.md}`，内边距 `{spacing.sm} {spacing.md}`。
 
 ### 导航
 
-**顶端导航( 市场营销)** — Sticky 白条.
-- Background `{colors.canvas}`, height ~64px, bottom border `1px solid {colors.hairline-soft}`.
-- 左:Mistral M-mark标志+"MISTRAL AI_"字标记+水平链接列表(Products, Solutions, Research, Blog, Clients, Company).
-- 右:"联系销售"链接+黑溢"Try Studio"CTA.
+**顶部导航（营销）** — 固定白色栏。
+- 背景 `{colors.canvas}`，高度 ~64px，底部边框 `1px solid {colors.hairline-soft}`。
+- 左侧：Mistral M 标志 + “MISTRAL AI_” 文字标志 + 水平链接列表（产品、解决方案、研究、博客、客户、公司）。
+- 右侧：链接“联系销售” + 黑色胶囊形“试用 Studio”主操作按钮。
 
 ### 标志性组件
 
-**`hero-band-sunset`** ——大气日落首屏乐队.
-- Background gradient `linear-gradient(135deg, {colors.sunshine-700} 0%, {colors.sunshine-900} 60%, {colors.primary} 100%)` overlaid on photographic mountain landscape.
-- Layout: hero headline left in `{typography.hero-display}` ({colors.ink}), subtitle in `{typography.subtitle}` ({colors.ink-tint}), button row (`button-dark` + `button-secondary`), atmospheric mountain photography right.
+**`hero-band-sunset`** — 氛围感日落主视觉带。
+- 背景渐变 `linear-gradient(135deg, {colors.sunshine-700} 0%, {colors.sunshine-900} 60%, {colors.primary} 100%)` 覆盖在摄影风格的山脉风景上。
+- 布局：左侧主标题 `{typography.hero-display}`（{colors.ink}），副标题 `{typography.subtitle}`（{colors.ink-tint}），按钮行（`button-dark` + `button-secondary`），右侧氛围感山脉摄影作品。
 
-**`sunset-stripe-band`** ——每页脚下水平关闭带.
-- Multi-stop gradient: `{colors.primary}` → `{colors.sunshine-700}` → `{colors.sunshine-500}` → `{colors.yellow-saturated}` → `{colors.cream}`.
-- Padding `{spacing.lg} 0`. Spans full width, sits above the footer. THIS IS THE BRAND'S MOST RECOGNIZABLE SIGNATURE ELEMENT.
+**`sunset-stripe-band`** — 每页底部的水平收尾带。
+- 多段渐变：`{colors.primary}` → `{colors.sunshine-700}` → `{colors.sunshine-500}` → `{colors.yellow-saturated}` → `{colors.cream}`。
+- 内边距 `{spacing.lg} 0`。横跨全宽，位于页脚之上。这是品牌最易识别的标志性元素。
 
-**`cta-banner-cream`** - 奶油表面的Page-bottom CTA乐队.
-- Background `{colors.cream}`, text `{colors.ink}`, rounded `{rounded.lg}`, padding `{spacing.section}`. "The next chapter of AI is yours." headline in `{typography.heading-1}` (PP Editorial Old), button row below.
+**`cta-banner-cream`** — 页脚底部的主操作带，背景为米色。
+- 背景 `{colors.cream}`，文字 `{colors.ink}`，圆角 `{rounded.lg}`，内边距 `{spacing.section}`。“AI的下一章属于你”主标题 `{typography.heading-1}`（PP Editorial Old），下方为按钮行。
 
-**`footer-region`** ——奶油丁酸多柱脚.
-- Background `{colors.footer-cream}`, padding `{spacing.section} {spacing.xxl}`.
-- 5-柱式链接网格(为什么Mistral / Explore / Build / Legal + 品牌标记栏).
-- 底部:语言采摘者+社会图标.
+**`footer-region`** — 带米色色调的多列页脚。
+- 背景 `{colors.footer-cream}`，内边距 `{spacing.section} {spacing.xxl}`。
+- 5列链接网格（为何选择Mistral / 探索 / 构建 / 法律 + 品牌标志列）
+- 底部：语言选择器 + 社交图标
 
-**`footer-link`** ——个人页脚链接.
-- Background transparent, text `{colors.primary}`, typography `{typography.body-sm}`, padding `{spacing.xxs} 0`.
+**`footer-link`** — 个体页脚链接
+- 背景透明，文字 `{colors.primary}`，字体 `{typography.body-sm}`，内边距 `{spacing.xxs} 0`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到模型发布时，保持“暖米落日渐变风”的视觉层次。用于紧凑工单前，先复核信息密度与主操作的可见性。
 
+### 做
+- 仅将 `{colors.primary}`（饱和橙色）用于主操作按钮和激活状态
+- 在每页底部使用**夕阳条纹带**——这是品牌的最显著标志
+- 配对 PP 编辑部旧体（显示字体）与 Inter（UI 字体）——绝不以通用替代字体替换任一
+- 一致地将 `{rounded.md}`（8px）应用于按钮，`{rounded.lg}`（12px）应用于卡片
+- 使用奶油黄色界面底色（{colors.cream}）用于表单面板、功能卡片和页脚
+- 将首屏主视觉锚定在摄影化的山景日落画面（或其视觉等效——大气渐变天空）
+- 使用数据展示令牌（PP 编辑部 56px）用于数据提示，以保持编辑风格
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 仅针对初级CTA和活跃状态的(饱和橙色)
-- 使用 **日落时 stripe 带** 每一页的脚下,这是品牌最能识别的签名
-- 平对 PP Editorial Old (播放)与 Inter (UI)——从不以通用替代品取代
-- Apply `{rounded.md}` (8px) to buttons and `{rounded.lg}` (12px) to cards consistently
-- 使用黄油表面( Name{colors.cream}用于窗体面板、特征卡和页脚
-- Anchor heroes with photographic mountain-sunset imagery (or its visual equivalent — atmospheric gradient sky)
-- 使用 stat-display 符号( PP 编辑器) 56px)用于stat调用以保持编辑性能.
-
-### 应避免的做法
-- Don't use pill-shaped buttons (`{rounded.full}`) — Mistral's geometry is sober and editorial, not playful
-- 越橘子/黄黄/奶油夕阳调色板,不要增加强调色颜色
-- Don't reduce hero leading below 1.05 — the editorial display needs that magazine-grade tightness
-- Don't replace PP Editorial Old hero displays with Inter — the editorial / sans contrast IS the brand
-- Don't apply heavy shadows on flat documentation cards; reserve elevation for IDE mockups
-- Don't drop the sunset stripe band from any page bottom — it's the brand's continuity element
+### 不做
+- 不使用胶囊形按钮（`{rounded.full}`）——Mistral 的几何形态沉稳且具编辑性，而非玩味
+- 不引入橙色/黄色/奶油色日落色系之外的额外强调色
+- 不将首屏行高降低至 1.05 以下——编辑类显示需要这种杂志级的紧凑感
+- 不要将 PP Editorial 旧版首屏主视觉替换成 Inter — 编辑类/无衬线风格的对比是品牌特征
+- 不要在扁平化文档卡片上添加厚重阴影；阴影效果应保留于 IDE 模拟图中
+- 不要从任何页面底部移除夕阳条带 — 它是品牌连续性元素
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile (small) | < 480px | Single column. Hero scales to 40px (PP Editorial). Pill nav collapses to hamburger. Pricing tiers stack 1-up. |
-| Mobile (large) | 480 – 767px | Feature tiles 2-up. Hero scales to 52px. |
-| Tablet | 768 – 1023px | 2-column feature grids. Pill-tab nav returns. Hero 64px. |
-| Desktop | 1024 – 1279px | Multi-column layouts. Hero 76px. Stat row at full width. |
-| Wide Desktop | ≥ 1280px | Full 84px hero presentation. |
+| 移动端（小屏） | < 480px | 单列布局。首屏主视觉缩放至 40px（PP Editorial）。胶囊导航折叠为汉堡菜单。价格层级堆叠 1-列。|
+| 移动端（大屏） | 480 – 767px | 功能卡片 2-列排列。首屏主视觉缩放至 52px。|
+| 平板 | 768 – 1023px | 2 列功能网格布局。胶囊标签导航恢复。首屏主视觉 64px。|
+| 台式机 | 1024 – 1279px | 多列布局。首屏主视觉 76px。统计行占据全宽。|
+| 宽屏台式机 | ≥ 1280px | 完整呈现 84px 首屏主视觉。|
 
-### 触控区域
-- 按钮渲染到 40–44px 有效高度——位于WCAG AAA层, `10px 20px` 粘贴
-- 格式输入提供时间 44px 高度( E)
-- 胶囊形标签渲染到 ~32px 高的, 颠倒到 44px 移动
+### 触摸目标
+- 按钮渲染高度为 40–44px（有效高度）—— 符合 WCAG AAA 标准，配 `10px 20px` 垂直间距
+- 表单输入框的高度为 44px
+- 胶囊标签渲染高度约为 ~32px —— 在移动端提升至 44px
 
-### 窄屏布局调整
-- **宣传旗** 保持全宽; 切换到 < 480px
-- **顶端导航** 下级 1024px 倒塌到汉堡
-- **首屏乐队**: 2- 柱形首屏(文本 + 摄影) 崩溃堆叠到 < 1024px
-- **定价等级**: 4- 列上桌面 ~ 2-柱状石板 - 柱状石板 - 柱状石板 1- 列移动
-- **静态行**: 3- 堆积在 < 768px
-- **首屏打字技术**: 84px → 64px → 52px → 40px
-- **Footer**: 5-column desktop → 3-column tablet → 1-column accordion mobile
-- **日落 stripe 带** 在所有断点上保持全宽
+### 压缩策略
+- **促销横幅** 保持全宽；在 < 480px 时截断
+- **顶部导航** 在低于 1024px 时收起为汉堡菜单
+- **首屏主视觉带**：2 列首屏主视觉（文本 + 摄影）在 < 1024px 时折叠为堆叠布局
+- **价格层级**：4 列桌面 → 2 列平板 → 1 列移动端
+- **统计行**：3 列 → 在 < 768px 时堆叠
+- **首屏主视觉字体**：84px → 64px → 52px → 40px
+- **页脚**：5列桌面端 → 3列平板端 → 1列移动端折叠
+- **日落条纹带** 在所有断点上保持全宽
 
-### 图片适配
-- Mountain-sunset photography uses 16:9 ratio with full-bleed scaling
-- IDE 模拟图像保持跨断点的宽度比
-- 客户端标志墙以一致的方式显示文字标记 60–80px 高度( E)
+### 图片行为
+- 山景日落摄影使用 16:9 比例，并保持全屏缩放
+- IDE 模拟图保持在各断点上的宽高比一致
+- 客户logo墙以一致的 60–80px 高度展示文字标志
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注一个部分
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{component-name}-pressed`)
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后
-4. 添加新的变体作为单独的 `components:` 条目
-5. 默认为 `{typography.body-md}` 身体和身体的 `{typography.subtitle}` 显示显示 `{typography.hero-display}` (PP Editorial Old).
-6. 保留 `{colors.primary}` 限于初级CTA、活动状态和日落 stripe 带
-7. 使用卡片 `{rounded.lg}` (12px,按钮 `{rounded.md}` (8px)胶囊形(.`{rounded.full}`)只保留徽章.
-8. 总是包含 sunset-stripe-band 组件,在每页模拟的脚下。
+1. 一次只聚焦一个组件
+2. 直接引用组件名称和令牌 (`{colors.primary}`, `{component-name}-pressed`)
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md`
+4. 新增变体作为独立的 `components:` 条目
+5. 正文默认使用 `{typography.body-md}`，强调文本使用 `{typography.subtitle}`。首屏主视觉使用 `{typography.hero-display}`（PP Editorial Old）
+6. 将 `{colors.primary}` 限制在主操作按钮、激活状态以及日落条纹带中
+7. 卡片使用 `{rounded.lg}`（12px），按钮使用 `{rounded.md}`（8px）。胶囊形按钮（`{rounded.full}`）仅用于徽章
+8. 每页mockup的底部始终包含日落条纹带组件
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- Specific dark-mode token values not surfaced; the brand has not shipped a published dark-mode palette
-- Animation/transition timings not extracted; recommend 150–200ms ease for hover/focus state transitions
-- 格式验证成功状态未明确记录到默认值之后
-- 日落 stripe 带梯度停止是近似值——实际值可能因页面而略有不同,但视觉节奏一致
+- 特定深色模式令牌值未公开；品牌尚未发布正式的深色模式配色方案
+- 动画/过渡时长未提取；建议 150–200ms ease 用于悬停/聚焦状态的过渡
+- 表单验证成功状态除默认外未明确捕获
+- 日落条纹带渐变停点为近似值——实际值在各页面间可能略有差异，但视觉节奏保持一致
 
 ## 设计词元原值
 

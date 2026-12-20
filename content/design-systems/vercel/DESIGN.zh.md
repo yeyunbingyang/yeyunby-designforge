@@ -1,28 +1,24 @@
 # Vercel · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　黑白工程网格强调版本与构建阶段。细线分隔任务，状态文字与圆点配合。
 
+Vercel 是一个开发者平台品牌——该页面是部署仪表盘的营销界面，面向已熟悉语法的工程师撰写。它凭借网络上最简洁清晰的视觉系统确立了这一定位：近白色 `{colors.canvas-soft}` 正文背景，接近黑色 `{colors.ink}` 字体颜色，采用 200 级灰度，为每一条分隔线、边框和禁用状态赋予明确的层级差异。品牌仅在营销层面引入色彩，即使用多段渐变网格（`{colors.gradient-develop-start}` → `{colors.gradient-preview-end}` → `{colors.gradient-ship-start}` → 青色 / 紫色 / 金色）悬浮于氛围背景中，从未将其缩小为单一色块。该渐变即为全部装饰系统。
 
+字体是第二个关键表达。品牌自研的几何无衬线字体（Geist）承担所有叙事性内容的显示、正文、按钮——在显示时采用 600 字重，在按钮中采用 500 字重，在正文部分采用 400 字重。配套的等宽字体（Geist Mono）用于技术标签：终端模拟界面、代码块，有时用于文件名标题。标题采用句子大小写，且具有强烈的负字距（`-2.4px` 在 48 px 首屏中），品牌从未正向设置字距，仅在等宽标签中使用大写。
 
-**保留英文原文 · 待复核**
+面板采用四步梯度：`{colors.canvas}`（卡片使用纯白色），`{colors.canvas-soft}` 98%（页面正文区域），`{colors.canvas-soft-2}` 95%（偶尔的内嵌区域），`{colors.primary}`（深墨色近黑色，用于需要深色模式处理的区域作为反色带）。阴影极为细微——每个提升层级的卡片均采用由 `0px 1px 1px #00000005` + `0px 2px 2px #0000000a` + 内嵌边框叠加构成的堆叠阴影。卡片从不使用厚重的外阴影漂浮，而是通过细线边框与柔和光晕固定在页面上。
 
-Vercel is a developer-platform brand — the page is a deployment dashboard's marketing surface, written for engineers who already know the syntax. It earns that posture with one of the cleanest stark systems on the web: near-white `{colors.canvas-soft}` body background, ink-near-black `{colors.ink}` text, a 200-step gray scale that gives every divider, border, and disabled state its own deliberate step. The only place the brand introduces colour at marketing scale is the multi-stop mesh gradient (`{colors.gradient-develop-start}` → `{colors.gradient-preview-end}` → `{colors.gradient-ship-start}` → cyan / magenta / amber) that floats in atmospheric backdrops, never miniaturised to a swatch. That gradient is the entire decoration system.
-
-Type is the second decisive voice. The brand's own custom geometric sans (Geist) carries display, body, button — everything narrative — at weight 600 for display, 500 for buttons, 400 for body. A matching monospaced face (Geist Mono) carries technical labels: terminal mockups, code blocks, sometimes filename captions. Headlines are sentence-case with aggressive negative letter-spacing (`-2.4px` at 48 px hero) — the brand never letter-spaces positively, never goes uppercase outside of mono labels.
-
-Surfaces use a four-step ladder: `{colors.canvas}` (pure white for cards), `{colors.canvas-soft}` 98% (the page body), `{colors.canvas-soft-2}` 95% (occasional inset region), `{colors.primary}` (the deep ink-near-black used as the polarity-flipped band when a section needs the dark mode treatment). Shadows are exceptionally subtle — every elevated card carries a stacked shadow built from `0px 1px 1px #00000005` + `0px 2px 2px #0000000a` + an inset border. Cards never float on heavy drop-shadow; they sit on the page held by hairline + soft glow.
-
-**Key Characteristics:**
-- A single black-ink primary CTA `{colors.primary}` carries every conversion target, paired with white-on-white `button-secondary` for the secondary action. The brand uses 100 px pill shape for marketing CTAs and a tight 6 px square shape for in-app nav buttons.
-- A multi-stop mesh gradient (cyan-blue-magenta-amber) is the only decorative chrome — used at hero scale and inside feature-band atmospheric backdrops. It is the brand.
-- Every section eyebrow and small label uses the monospace face `{typography.caption-mono}` or `{typography.code}`; everything else is in the geometric sans.
-- Subtle stacked-shadow elevation — three offsets layered with 4-12 % black opacity — never a single heavy drop-shadow.
-- A complete 100–1000 gray + blue + red + amber + green + teal + purple + pink colour scale exists as a system token set, but the marketing surface uses only the `100`, `1000`, and `700`-level tones; the rest stay in the design-system tokens for in-product surfaces.
-- An "Active CPU" pricing rhythm: `pricing-card` lays out 3-up on the pricing page with `pricing-card-featured` (Pro tier) polarity-flipped to `{colors.primary}` against white-card siblings.
+**关键特性：**
+- 一个纯黑色墨迹的主操作按钮 `{colors.primary}` 负责所有转化目标，辅以白色在白色背景上的次级操作 `button-secondary`。品牌在营销CTA中使用 100 px 的胶囊形按钮，而在应用内导航按钮中采用紧凑的 6 px 正方形。
+- 一种多段渐变网格（青蓝-品红-琥珀）是唯一的装饰性金属质感，用于首屏主视觉和功能带氛围背景中。这是品牌的核心视觉语言。
+- 每个部分的标题和小标签均使用等宽字体 `{typography.caption-mono}` 或 `{typography.code}`；其余内容均采用几何无衬线字体。
+- 轻微叠加阴影层级 — 三个偏移层，叠加 4-12 % 黑色不透明度 — 从不使用单一厚重的投影阴影。
+- 一个完整的 100–1000 灰色 + 蓝色 + 红色 + 橙色 + 绿色 + 青色 + 紫色 + 粉色 色彩尺度作为系统令牌集存在，但营销界面仅使用 `100`、`1000` 和 `700` 级别色调；其余颜色保留在产品界面的系统令牌中。
+- “活跃 CPU”定价节奏：`pricing-card` 在定价页上以 3 起步，`pricing-card-featured`（Pro 级别）极性反转为 `{colors.primary}`，与白色卡片兄弟元素形成对比。
 
 ## 配色
 
@@ -67,45 +63,43 @@ Surfaces use a four-step ladder: `{colors.canvas}` (pure white for cards), `{col
 | `selection-bg` | `#171717` | `专用色，参照下文` |
 | `selection-fg` | `#f2f2f2` | `专用色，参照下文` |
 
-**保留英文原文 · 待复核**
+### 品牌与强调色
+- **墨色** (`{colors.primary}` — `#171717`)：唯一的主操作按钮颜色。接近纯黑的墨色，承载所有注册胶囊按钮、所有页脚 CTA、深色带极性反转。在浅色背景上作为文本颜色使用。（源自 `--ds-gray-1000`。）
+- **青色** (`{colors.cyan}` — `#50e3c2`)：品牌渐变中使用的标志性 mint 青色，应用于 Geist 系统 Spotlight 令牌内部。在首屏渐变停点中可见。
+- **高亮粉** (`{colors.highlight-pink}` — `#ff0080`)：品牌的高亮品红，作为预览渐变对中的高饱和度停点使用。
+- **紫色** (`{colors.violet}` — `#7928ca`)：深紫色，作为预览渐变的起始色，以及开发者控制台高亮中的使用色。
+- **链接蓝** (`{colors.link}` — `#0070f3`)：品牌的主链接色，以及遗留的 `--geist-success` 语义色。
 
-### Brand & Accent
-- **Ink** (`{colors.primary}` — `#171717`): The single primary CTA color. Black-near-pure ink that carries every Sign Up pill, every footer CTA, the dark-band polarity-flip. Used as text color throughout the page on light surfaces. (Resolved from `--ds-gray-1000`.)
-- **Cyan** (`{colors.cyan}` — `#50e3c2`): A signature mint-cyan used in the brand gradient and inside Geist-system spotlight tokens. Visible inside the hero gradient stops.
-- **Highlight Pink** (`{colors.highlight-pink}` — `#ff0080`): The brand's highlight magenta, used as the high-saturation stop in the preview-gradient pair.
-- **Violet** (`{colors.violet}` — `#7928ca`): The deep purple used as the start of the preview-gradient and inside developer-console highlights.
-- **Link Blue** (`{colors.link}` — `#0070f3`): The brand's primary link color and the legacy `--geist-success` semantic.
+### 界面底色
+- **画布** (`{colors.canvas}` — `#ffffff`): 纯白色卡片 / 对话框 / 弹窗的底面。
+- **画布柔和** (`{colors.canvas-soft}` — `#fafafa`): 页面默认背景 — 98 % 白色。几乎每个区域都基于这个色调呈现。
+- **画布柔和 2** (`{colors.canvas-soft-2}` — `#f5f5f5`): 用于“代码编辑器内部背景”、“模板卡片悬停状态”和“下拉菜单”的稍深嵌套底面。
+- **细线** (`{colors.hairline}` — `#ebebeb`): 1 px 分隔线 — 表格行、卡片边框、输入框边框。
+- **细线加强** (`{colors.hairline-strong}` — `#a1a1a1`): 500 级灰度，用于浅色带上的稍强分隔线，以及弱化文本颜色。
 
-### Surface
-- **Canvas** (`{colors.canvas}` — `#ffffff`): The pure-white card / dialog / modal surface.
-- **Canvas Soft** (`{colors.canvas-soft}` — `#fafafa`): The default page background — 98 % white. Almost every section sits on this tone.
-- **Canvas Soft 2** (`{colors.canvas-soft-2}` — `#f5f5f5`): A slightly deeper inset surface for "code editor inner background", template-card hover states, and dropdown menus.
-- **Hairline** (`{colors.hairline}` — `#ebebeb`): 1 px dividers — table rows, card borders, input borders.
-- **Hairline Strong** (`{colors.hairline-strong}` — `#a1a1a1`): The 500-level gray, used as the slightly-stronger divider on light bands and as the deemphasised text color.
+### 文字
+- **墨色** (`{colors.ink}` — `#171717`): 所有轻色背景上的标题和正文段落。
+- **正文** (`{colors.body}` — `#4d4d4d`): 次级文本 — 副标题、正文小字、导航链接非激活状态文本、页脚列正文。
+- **弱色** (`{colors.mute}` — `#888888`): 最低优先级文本 — 占位文本、细小说明、低调标签。
+- **主色上的文字** (`{colors.on-primary}` — `#ffffff`): 所有在 `{colors.primary}` 背景上的文字。
 
-### Text
-- **Ink** (`{colors.ink}` — `#171717`): Every heading and body paragraph on light surfaces.
-- **Body** (`{colors.body}` — `#4d4d4d`): Secondary text — sub-headings, body captions, nav-link inactive text, footer column body.
-- **Mute** (`{colors.mute}` — `#888888`): Lowest-priority text — placeholder text, fine print, low-key labels.
-- **On Primary** (`{colors.on-primary}` — `#ffffff`): All text on `{colors.primary}` surfaces.
+### 语义色
+- **成功 / 链接** (`{colors.success}` — `#0070f3`): 品牌原有的成功指示色同时作为主要链接颜色。对于内联正文链接，悬停时显示可见下划线。
+- **链接深色** (`{colors.link-deep}` — `#0761d1`): 内联链接的按下/已访问状态颜色。
+- **Link Bg Soft** (`{colors.link-bg-soft}` — `#d3e5ff`): 用于“最新动态”胶囊式横幅和信息徽章的柔和粉蓝填充。
+- **Error** (`{colors.error}` — `#ee0000`): 用于破坏性操作和表单错误的验证红色。
+- **Error Soft** (`{colors.error-soft}` — `#f7d4d6`): 用于破坏性状态背景的柔和粉红填充。
+- **Error Deep** (`{colors.error-deep}` — `#c50000`): 按下/深色破坏性状态。
+- **Warning** (`{colors.warning}` — `#f5a623`): 警告/待处理状态指示。
+- **Warning Soft** (`{colors.warning-soft}` — `#ffefcf`) / **Warning Deep** (`{colors.warning-deep}` — `#ab570a`): 背景与按下状态变体。
 
-### Semantic
-- **Success / Link** (`{colors.success}` — `#0070f3`): The brand's legacy success indicator doubles as the primary link color. Visible underline-on-hover for inline body links.
-- **Link Deep** (`{colors.link-deep}` — `#0761d1`): The pressed / visited tone for inline links.
-- **Link Bg Soft** (`{colors.link-bg-soft}` — `#d3e5ff`): Soft pastel blue fill for "what's new" pill banners and informational badges.
-- **Error** (`{colors.error}` — `#ee0000`): Validation red for destructive actions and form errors.
-- **Error Soft** (`{colors.error-soft}` — `#f7d4d6`): Soft pastel red for destructive-state backgrounds.
-- **Error Deep** (`{colors.error-deep}` — `#c50000`): Pressed / deep destructive state.
-- **Warning** (`{colors.warning}` — `#f5a623`): Caution / pending status indicator.
-- **Warning Soft** (`{colors.warning-soft}` — `#ffefcf`) / **Warning Deep** (`{colors.warning-deep}` — `#ab570a`): Background + pressed variants.
+### 品牌渐变
+品牌标志性装饰是一个三组渐变叠加：
+- **Develop** (`{colors.gradient-develop-start}` `#007cf0` → `{colors.gradient-develop-end}` `#00dfd8`) — 用于标记“部署”/“开发”节奏的蓝到青色组合。
+- **Preview** (`{colors.gradient-preview-start}` `#7928ca` → `{colors.gradient-preview-end}` `#ff0080`) — 用于“预览”表面的紫到粉组合。
+- **Ship** (`{colors.gradient-ship-start}` `#ff4d4d` → `{colors.gradient-ship-end}` `#f9cb28`) — 用于“发布”表面的珊瑚到琥珀色组合。
 
-### Brand Gradient
-The brand's signature decoration is a three-pair gradient stack:
-- **Develop** (`{colors.gradient-develop-start}` `#007cf0` → `{colors.gradient-develop-end}` `#00dfd8`) — the blue-to-teal pair used to mark the "deploy" / "develop" rhythm.
-- **Preview** (`{colors.gradient-preview-start}` `#7928ca` → `{colors.gradient-preview-end}` `#ff0080`) — the violet-to-pink pair used for "preview" surfaces.
-- **Ship** (`{colors.gradient-ship-start}` `#ff4d4d` → `{colors.gradient-ship-end}` `#f9cb28`) — the coral-to-amber pair used for "ship" surfaces.
-
-The three pairs collapse into a single multi-color mesh gradient when used as the hero atmospheric backdrop. Treat the gradient as one unified object — do not crop down to a single colour, do not reorder the stops, and do not miniaturise. Used at hero scale only.
+当作为首屏氛围背景使用时，三组渐变会合并为一个单色多色网格渐变。将渐变视为一个整体对象——不得裁剪为单一颜色，不得重新排列色阶，不得缩小尺寸。仅用于首屏尺度。
 
 ## 字体排版
 
@@ -128,45 +122,43 @@ The three pairs collapse into a single multi-color mesh gradient when used as th
 | `button-md` | `Geist, Inter, system-ui, -apple-system, sans-serif` | `14px` | `500` | `20px` | `未指定` |
 | `button-lg` | `Geist, Inter, system-ui, -apple-system, sans-serif` | `16px` | `500` | `24px` | `未指定` |
 
-**保留英文原文 · 待复核**
+### 字体族
+系统采用两种定制字体：
 
-### Font Family
-Two custom faces carry the entire system:
+1. **一种定制的几何无衬线字体**（提取为 `Geist`）用于所有显示、正文、按钮、链接和标签。字重 400 / 500 / 600 为工作集；该字体从不出现在 700 或更重的字重中。显示尺寸采用强烈的负字距（`-2.4 px` 在 48 px 首屏，`-1.28 px` 在 32 px 段落）；正文保持中性或略负字距。
+2. **一种定制的等宽字体**（提取为 `Geist Mono`）用于终端模拟、代码块和小型等宽标签——任何需要表达“技术性”的场景。仅在 400 字重下，12 至 13 px 范围内使用。字距中性。
 
-1. **A custom geometric sans** (extracted as `Geist`) for every display, body, button, link, and label. Weights 400 / 500 / 600 are the working set; the face never appears in 700 or heavier. Display sizes are tracked aggressively negative (`-2.4 px` at 48 px hero, `-1.28 px` at 32 px section); body stays at neutral or slightly-negative tracking.
-2. **A custom monospaced face** (extracted as `Geist Mono`) for terminal mockups, code blocks, and small mono-caption labels — anything that wants to signal "technical." Weight 400 only at 12 – 13 px. Tracking neutral.
+一种紧凑型显示无衬线字体（`Space Grotesk`）作为第三种字体用于偶尔的编辑场景，但不会在任何捕获的界面中作为主要字体呈现。
 
-A condensed display sans (`Space Grotesk`) is loaded as a third face for occasional editorial moments but does not render as the primary face anywhere in the captured surfaces.
+### 层级
 
-### Hierarchy
-
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 48px | 600 | 48px | -2.4px | Hero headline ("Build and deploy on the AI Cloud."). |
-| `{typography.display-lg}` | 32px | 600 | 40px | -1.28px | Section headlines ("Your frontend, delivered.", "A compute model for all workloads."). |
-| `{typography.display-md}` | 24px | 600 | 32px | -0.96px | Card-cluster headlines, pricing-tier names. |
-| `{typography.display-sm}` | 20px | 600 | 28px | -0.6px | Inline display micro-headings. |
-| `{typography.body-lg}` | 18px | 400 | 28px | 0 | Lead paragraphs under section headlines. |
-| `{typography.body-md}` | 16px | 400 | 24px | 0 | Default body paragraph. |
-| `{typography.body-md-strong}` | 16px | 500 | 24px | 0 | Bolded inline body. |
-| `{typography.body-sm}` | 14px | 400 | 20px | -0.28px | Secondary body, nav-link text, button-md labels. |
-| `{typography.body-sm-strong}` | 14px | 500 | 20px | -0.28px | Nav CTA labels, table-row emphasis. |
-| `{typography.caption}` | 12px | 400 | 16px | 0 | Footer secondary lines, badge labels. |
-| `{typography.caption-mono}` | 12px | 400 | 16px | 0 | Section eyebrows and label captions that want a technical voice. |
-| `{typography.code}` | 13px | 400 | 20px | 0 | Inline code, terminal mockups, command snippets. |
-| `{typography.button-md}` | 14px | 500 | 20px | 0 | Small / nav-scale button labels. |
-| `{typography.button-lg}` | 16px | 500 | 24px | 0 | Marketing-scale pill button labels. |
+| `{typography.display-xl}` | 48px | 600 | 48px | -2.4px | 首屏标题（“在 AI 云上构建并部署。”）。|
+| `{typography.display-lg}` | 32px | 600 | 40px | -1.28px | 段落标题（“你的前端已交付。”，“适用于所有工作负载的计算模型。”）。|
+| `{typography.display-md}` | 24px | 600 | 32px | -0.96px | 卡片组标题、定价层级名称。|
+| `{typography.display-sm}` | 20px | 600 | 28px | -0.6px | 行内显示的小标题。|
+| `{typography.body-lg}` | 18px | 400 | 28px | 0 | 段落标题下方的引导段落。|
+| `{typography.body-md}` | 16px | 400 | 24px | 0 | 正文段落。|
+| `{typography.body-md-strong}` | 16px | 500 | 24px | 0 | 加粗的行内正文。|
+| `{typography.body-sm}` | 14px | 400 | 20px | -0.28px | 次级正文、导航链接文字、按钮-md 标签。|
+| `{typography.body-sm-strong}` | 14px | 500 | 20px | -0.28px | 导航 CTA 标签、表格行强调。|
+| `{typography.caption}` | 12px | 400 | 16px | 0 | 页脚次级线条、徽章标签。|
+| `{typography.caption-mono}` | 12px | 400 | 16px | 0 | 段落标题和标签说明需要技术语气的。|
+| `{typography.code}` | 13px | 400 | 20px | 0 | 行内代码、终端模拟图、命令片段。|
+| `{typography.button-md}` | 14px | 500 | 20px | 0 | 小尺寸 / 导航层级按钮标签。|
+| `{typography.button-lg}` | 16px | 500 | 24px | 0 | 市场层级胶囊按钮标签。|
 
-### Principles
-- **Negative tracking is part of the voice.** Display sizes use aggressive `-2.4` to `-0.6` px tracking. Reverting to default tracking breaks the brand.
-- **Sentence-case headlines, period-terminated.** Headlines like "Build and deploy on the AI Cloud." end with a deliberate period — that punctuation is part of the brand's voice.
-- **Mono for the technical layer only.** Section eyebrows, code blocks, terminal mockups. Body paragraphs never set in mono.
-- **Weight 600 is the display ceiling.** The geometric sans never appears at 700 / 800. The brand reads as a calmer system because of this.
+### 排版原则
+- **负字距是品牌语调的一部分。** 屏幕尺寸使用激进的 `-2.4` 到 `-0.6` px 字距。恢复默认字距会破坏品牌一致性。
+- **标题采用句首大写，句末加句号。** 例如“Build and deploy on the AI Cloud.”特意保留了末尾的句号，这也是品牌语气的一部分。
+- **等宽字体仅用于技术层级。** 标题栏、代码块、终端模拟图。正文段落绝不使用等宽字体。
+- **字重 600 是显示上限。** 几何无衬线字体从未达到 700 / 800。由于这一点，品牌呈现出更沉稳的系统感。
 
-### Note on Font Substitutes
-The two primary faces are proprietary (custom-cut for the brand). Open-source substitutes:
-- **Geometric sans** — *Inter* (400 / 500 / 600) is the closest stylistic match; `font-feature-settings: "ss01", "ss02"` enables the geometric alternates. *Satoshi* is a passable second choice.
-- **Monospace** — *JetBrains Mono* (400) at 12 – 13 px matches the technical voice. *IBM Plex Mono* is the second-best option.
+### 关于字体替代方案
+两个主要字体为专有字体（专为品牌定制切割）。开源替代方案：
+- **无衬线几何字体** — *Inter* (400 / 500 / 600) 在风格上最接近；`font-feature-settings: "ss01", "ss02"` 可启用几何变体。*Satoshi* 是可接受的次选。
+- **等宽字体** — *JetBrains Mono* (400) 在 12 – 13 px 时匹配技术语调。*IBM Plex Mono* 是次佳选择。
 
 ## 布局与间距
 
@@ -187,78 +179,72 @@ The two primary faces are proprietary (custom-cut for the brand). Open-source su
 | `6xl` | `128px` |
 | `section` | `192px` |
 
-**保留英文原文 · 待复核**
+### 间距系统
+- **基础单位**：4 px。品牌的 `--geist-space` 令牌恰好为 4 px，所有捕获的值均为 4 的倍数。
+- **令牌**：`{spacing.xxs}` 4 px · `{spacing.xs}` 8 px · `{spacing.sm}` 12 px · `{spacing.md}` 16 px · `{spacing.lg}` 24 px · `{spacing.xl}` 32 px · `{spacing.2xl}` 40 px · `{spacing.3xl}` 48 px · `{spacing.4xl}` 64 px · `{spacing.5xl}` 96 px · `{spacing.6xl}` 128 px · `{spacing.section}` 192 px。
+- **节段内边距**：营销模块使用 `{spacing.4xl}` 到 `{spacing.5xl}` 的上/下边距。首屏模块扩展至 `{spacing.section}`，以给网格渐变留出空间。
+- **卡片内部边距**：营销卡片位于 `{spacing.lg}` 到 `{spacing.xl}`；模板网格卡片保持更紧凑的 `{spacing.md}`，因为其处于更密集的网格中。
+- **行内间距**：按钮行、导航行和标签行在兄弟元素之间使用 `{spacing.sm}` 到 `{spacing.md}`。品牌的 `--geist-gap` 恰好为 24 px。
 
-### Spacing System
-- **Base unit**: 4 px. The brand's `--geist-space` token is exactly 4 px and every captured value is a multiple of 4.
-- **Tokens**: `{spacing.xxs}` 4 px · `{spacing.xs}` 8 px · `{spacing.sm}` 12 px · `{spacing.md}` 16 px · `{spacing.lg}` 24 px · `{spacing.xl}` 32 px · `{spacing.2xl}` 40 px · `{spacing.3xl}` 48 px · `{spacing.4xl}` 64 px · `{spacing.5xl}` 96 px · `{spacing.6xl}` 128 px · `{spacing.section}` 192 px.
-- **Section padding**: marketing bands use `{spacing.4xl}` to `{spacing.5xl}` top/bottom. Hero bands stretch to `{spacing.section}` to give the mesh gradient room to breathe.
-- **Card interior padding**: marketing cards sit at `{spacing.lg}` to `{spacing.xl}`; template-grid cards stay tighter at `{spacing.md}` because they sit in a denser grid.
-- **Inline gap**: button rows, nav rows, and chip rows use `{spacing.sm}` to `{spacing.md}` between siblings. The brand's `--geist-gap` is exactly 24 px.
+### 网格与容器
+- **最大宽度**：约 1400 px（`--ds-page-width`）；旧版 `--geist-page-width` 为 1200 px，仍出现在部分营销场景中。内容在桌面端水平间距为 `{spacing.lg}` 24 px，移动端为 `{spacing.md}` 16 px。
+- **列模式**：
+  - 三项功能介绍：桌面端 3 列，移动端 1 列，例如“网页应用、可组合商务、多租户平台”。
+  - 胶囊标签栏：居中排成 5 列，共 `tab-ghost` 个胶囊标签。
+  - 模板网格：桌面端 5 列，移动端调整为 1 列。
+  - 定价方案：桌面端 3 列，中间方案采用反色。
+  - 标识栏：单行排列，约可容纳 5 个标识。
 
-### Grid & Container
-- **Max width**: ~1400 px (`--ds-page-width`); the legacy `--geist-page-width` is 1200 px and still appears on some marketing surfaces. Content centres with horizontal gutters of `{spacing.lg}` 24 px on desktop, `{spacing.md}` 16 px on mobile.
-- **Column patterns**:
-  - Three-feature row: 3-up at desktop, 1-up at mobile (rows like "Web Apps / Composable Commerce / Multi-tenant Platforms").
-  - Tab pill row: 5-up centred row of `tab-ghost` pills.
-  - Template-grid cluster: 5-up at desktop, scaling to 1-up at mobile.
-  - Pricing tier grid: 3-up at desktop with the middle tier polarity-flipped.
-  - Logo strip: ~5 logos wide, single row.
+### 空白空间设计哲学
+网格渐变承担了大部分装饰作用；空白区域分隔各色带。节段间距充足——色带之间间距为 `{spacing.4xl}` 到 `{spacing.5xl}`，让渐变有呼吸空间。在卡片内，标题/段落堆叠紧凑（间距 `{spacing.xs}` 8 px），随后在 CTA 集群前留出更宽的间距。页面整体呈现精心设计的结构——大间距与紧凑内部并存，从不颠倒。
 
-### Whitespace Philosophy
-The mesh gradient does most of the heavy decorative lifting; whitespace separates the bands. Section spacing is generous — `{spacing.4xl}` to `{spacing.5xl}` between bands lets the gradient breathe. Inside a card, the headline/paragraph stack is tight (`{spacing.xs}` 8 px gap), then a wider gap before the CTA cluster. The page reads as engineered — large gaps + tight interior, never the other way around.
+### 响应式策略
 
-### Responsive Strategy
+#### 断点
 
-#### Breakpoints
-
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 600px | Hero stacks; nav collapses to hamburger; 3-up feature grids drop to 1-up; tab pill row enables horizontal scroll. |
-| Tablet | 600–959px | 3-up grids drop to 2-up; nav still horizontal. |
-| Desktop | 960–1199px | Full 3-up grids; pricing 3-up. |
-| Wide | 1200–1399px | Container caps at 1400 px content width. |
-| Ultra-wide | ≥ 1400px | Content stays centred at 1400 px; bands stretch edge-to-edge in colour but content holds the max-width. |
+| 移动端 | < 600px | 首屏主视觉堆叠；导航折叠为汉堡菜单；3及以上屏幕特征网格下移至 1列；标签胶囊行支持横向滚动。|
+| 平板 | 600–959px | 3列网格下移至 2列；导航仍保持横向布局。|
+| 台式机 | 960–1199px | 全部 3列网格布局；定价内容 3列显示。|
+| 宽屏 | 1200–1399px | 容器内容宽度限制在 1400 px。|
+| 超宽屏 | ≥ 1400px | 内容保持在 1400 px 中心对齐；色彩条从边缘到边缘延伸，但内容仍保持最大宽度。|
 
-#### Touch Targets
-The `button-primary` pill renders at ~32 px tall in nav and ~48 px tall in marketing contexts. Marketing CTAs comfortably meet WCAG AAA at all breakpoints; nav buttons inflate touch area through `{spacing.xs}` padding on mobile to meet the 44 × 44 px floor.
+#### 触摸目标
+`button-primary` 胶囊形按钮在导航场景下高度为 ~32 px，在营销场景下高度为 ~48 px。营销 CTA 在所有断点均满足 WCAG AAA 标准；导航按钮在移动端通过 `{spacing.xs}` 内边距扩大触控区域，以达到 44 × 44 px 的最小触控面积要求。
 
-#### Collapsing Strategy
-- **Nav**: full link row + Ask AI / Log In / Sign Up pills at desktop. Collapses to logo + hamburger at mobile with the menu opening as a full-overlay.
-- **Hero**: mesh gradient stays centred; headline + body stack vertically at all breakpoints (the brand doesn't use a split-hero pattern).
-- **Three-feature row**: 3-up → 2-up → 1-up at the breakpoints above; cards keep their `{rounded.md}` 8 px shape across all viewports.
-- **Pricing card grid**: 3-up at desktop, vertical stack at mobile with `pricing-card-featured` always sitting in the middle.
-- **Template grid**: 5-up → 3-up → 2-up → 1-up. Each `template-card` keeps its 16:9 aspect on the image.
+#### 压缩策略
+- **导航**：桌面端显示完整的链接行，包含“询问 AI / 登录 / 注册”胶囊按钮。移动端折叠为 logo + 汉堡菜单，菜单以全屏覆盖形式展开。
+- **首屏主视觉**：网格渐变保持居中；标题与正文在所有断点处垂直堆叠（该品牌不使用分屏主视觉模式）。
+- **三功能行**：3列 → 2列 → 1列在上述断点处切换；卡片在所有视口下保持其 `{rounded.md}` 8 px 的形状。
+- **定价卡片网格**：桌面端 3 列以上，移动端垂直堆叠，`pricing-card-featured` 始终居中。
+- **模板网格**：5 列 → 3 列 → 2 列 → 1 列。每个 `template-card` 保持其 16:9 的宽高比。
 
-#### Image Behavior
-- **Mesh gradient**: rendered as inline SVG or canvas-painted gradient; scales fluidly with the hero container; never crops, never tiles.
-- **Customer logos**: rendered as monochrome SVGs in the logo strip; consistent 24 px height.
-- **Code editor mockup**: dark `{colors.primary}` rectangle with mono text rendered inside; treated as an image at the layout level.
-- **Template thumbnails**: 16:9 landscape inside `{rounded.md}` card chrome; lazy-loaded; consistent grayscale palette in the placeholder state.
+#### 图片行为
+- **网格渐变**：以内联 SVG 或画布绘制的渐变呈现；随首屏容器流畅缩放；永不裁剪，永不平铺。
+- **客户Logo**：在Logo条中以单色SVG形式呈现；高度一致为 24 px。
+- **代码编辑器示意图**：深色 `{colors.primary}` 矩形，内部渲染等宽文本；在布局层级中视为图像。
+- **模板缩略图**：16:9 横向图在 `{rounded.md}` 卡片边框内；懒加载；占位状态保持一致的灰度色系。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**保留英文原文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Level 0 — Flat | No shadow, no border. | Full-bleed hero bands and the polarity-flipped dark sections. |
-| Level 1 — Inset Hairline | `0 0 0 1px #00000014` inset 1 px border. | Default card chrome — the brand's universal "you can see this card" cue. |
-| Level 2 — Subtle Drop | `0px 1px 1px #00000005, 0px 2px 2px #0000000a` plus inset hairline. | Slightly elevated cards (template-grid, marketing-card). |
-| Level 3 — Soft Stack | `0px 2px 2px #0000000a, 0px 8px 8px -8px #0000000a` plus inset hairline. | The "medium" elevation — feature-grid cards. |
-| Level 4 — Float Stack | `0px 2px 2px #0000000a, 0px 8px 16px -4px #0000000a` plus inset hairline. | "Large" elevation — pricing cards, callout panels. |
-| Level 5 — Modal | `0px 1px 1px #00000005, 0px 8px 16px -4px #0000000a, 0px 24px 32px -8px #0000000f` plus inset hairline. | Modal / dialog surfaces and dropdown menus. |
+| 级别 0 — 平面 | 无阴影，无边框。 | 首屏带满屏显示，且深色区域反向呈现。 |
+| 级别 1 — 内嵌细线 | `0 0 0 1px #00000014` 内嵌 1 px 边框。 | 默认卡片边框 — 品牌的通用“你可以看到这张卡片”的提示。 |
+| 级别 2 — 轻微下压 | `0px 1px 1px #00000005, 0px 2px 2px #0000000a` 加上内嵌细线。 | 略微抬升的卡片（模板网格、营销卡片）。 |
+| 级别 3 — 轻柔堆叠 | `0px 2px 2px #0000000a, 0px 8px 8px -8px #0000000a` 加上内嵌细线。 | “中等”层级的抬升效果 — 特性网格卡片。 |
+| 等级 4 — 浮动堆叠 | `0px 2px 2px #0000000a, 0px 8px 16px -4px #0000000a` 加内嵌细线。| "大型" 层级 — 价格卡片、提示面板。|
+| 等级 5 — 模态框 | `0px 1px 1px #00000005, 0px 8px 16px -4px #0000000a, 0px 24px 32px -8px #0000000f` 加内嵌细线。| 模态框/对话框表面及下拉菜单。|
 
-The brand uses STACKED shadows — multiple small offsets layered to fake natural light — never a single 8-px-blur generic drop. Inset hairline rings are always added so the card edge stays crisp.
+该品牌使用 STACKED 阴影——多个小偏移层叠，以模拟自然光照——从未使用单一 8-px-模糊的通用下投阴影。始终添加内嵌的细线环，以确保卡片边缘清晰。
 
-### Decorative Depth
-- **Mesh gradient as atmospheric depth**: the hero's multi-stop gradient is the brand's only "atmospheric" effect — applied as a flat 2-D backdrop rather than a 3-D illustration.
-- **Polarity-flipped dark band as section-depth**: switching the surface from `{colors.canvas-soft}` to `{colors.primary}` (the deep ink) is the brand's chief depth cue between bands.
-- **Inset-shadow + drop-shadow combo**: the cards' combination of an inset 1 px ring and a multi-stop drop produces a "card sits on the page" effect without ever feeling material-heavy.
+### 装饰性深度
+- **网格渐变作为氛围深度**：首屏多停渐变是该品牌唯一的“氛围”效果——以平面 2-D 背景呈现，而非 3-D 图形。
+- **极性反转的深色带作为节段深度**：将表面从 `{colors.canvas-soft}` 更改为 `{colors.primary}`（深墨色）是品牌在带之间最主要的深度提示。
+- **内阴影 + 投影组合**：卡片结合内嵌 1 px 边框与多段式投影，产生“卡片置于页面上”的视觉效果，却不会显得材质厚重。
 
 ## 形状与圆角
 
@@ -276,28 +262,26 @@ The brand uses STACKED shadows — multiple small offsets layered to fake natura
 | `pill` | `100px` |
 | `full` | `9999px` |
 
-**保留英文原文 · 待复核**
+### 圆角尺寸层级
 
-### Border Radius Scale
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Full-bleed hero / footer bands. |
-| `{rounded.xs}` | 4px | Tightest inline pill — the `nav-cta-signup` 6-px-radius button (mapped to `xs/sm`). |
-| `{rounded.sm}` | 6px | The brand's `--geist-radius` token — base UI radius for in-app buttons, form inputs, dropdown menus. |
-| `{rounded.md}` | 8px | The brand's `--geist-marketing-radius` token — feature cards, template cards. |
-| `{rounded.lg}` | 12px | Slightly larger card chrome (pricing-card variants). |
-| `{rounded.xl}` | 16px | Largest card chrome — when a card hosts a hero image cap. |
-| `{rounded.pill-sm}` | 64px | Tab-ghost pills inside the "AI Apps / Web Apps / Ecommerce / Marketing / Platforms" row. |
-| `{rounded.pill}` | 100px | The marketing CTA pill — `button-primary`, `button-secondary`, "Start Deploying" pill. |
-| `{rounded.full}` | 9999px | Icon-button circular containers, nav-link ghost pills. |
+| `{rounded.none}` | 0px | 全屏覆盖的首屏/页脚带。|
+| `{rounded.xs}` | 4px | 最紧凑的内嵌按钮 — `nav-cta-signup` 6-px-圆角按钮（映射至 `xs/sm`）。|
+| `{rounded.sm}` | 6px | 品牌的 `--geist-radius` 令牌 — 应用内按钮、表单输入、下拉菜单的基础 UI 圆角。|
+| `{rounded.md}` | 8px | 品牌的 `--geist-marketing-radius` 颜色令牌 — 用于功能卡片、模板卡片。|
+| `{rounded.lg}` | 12px | 稍大的卡片边框（适用于定价卡片变体）。|
+| `{rounded.xl}` | 16px | 最大的卡片边框 — 当卡片包含首屏大图时。|
+| `{rounded.pill-sm}` | 64px | “AI Apps / Web Apps / Ecommerce / Marketing / Platforms” 行内的选项卡幽灵胶囊。|
+| `{rounded.pill}` | 100px | 营销 CTA 胶囊 — `button-primary`、`button-secondary`、"开始部署" 胶囊。|
+| `{rounded.full}` | 9999px | 图标按钮的圆形容器，导航链接的幽灵胶囊。|
 
-### Photography Geometry
-- **Mesh gradient**: full-bleed 2-D atmospheric backdrop, never cropped to a frame; treated as the page's wallpaper.
-- **Customer logos**: monochrome SVG, consistent 24 px height in a flex row.
-- **Code editor mockup**: 16:10 dark rectangle, `{rounded.md}` corners.
-- **Template thumbnails**: 16:9 landscape inside `{rounded.md}` chrome.
-- **Showcase imagery**: 2:1 or 16:9 inside `{rounded.lg}` to `{rounded.xl}` chrome with a stacked shadow.
+### 摄影几何
+- **网格渐变**：全铺 2-D 大气背景，永不裁剪至边框；被视为页面的壁纸。
+- **客户Logo**：单色SVG，flex行中保持一致 24 px 高度。
+- **代码编辑器示意图**：16:10 深色矩形，`{rounded.md}` 角。
+- **模板缩略图**：16:9 横向内容置于 `{rounded.md}` 边框内。
+- **主视觉图片**：2:1 或 16:9 放置在 `{rounded.lg}` 内，以 `{rounded.xl}` 铬色呈现，并带有堆叠阴影。
 
 ## 组件与状态
 
@@ -346,169 +330,163 @@ The brand uses STACKED shadows — multiple small offsets layered to fake natura
 | `ex-empty-state-card` | `description Empty-state illustration frame. Generous padding on canvas-soft. · 背景色 {colors.canvas-soft} · 圆角 {rounded.lg} · 内边距 {spacing.3xl} · 图注排版 {typography.body-md}` |
 | `ex-toast` | `description Toast notification surface — flat-cornered card-marketing chrome with Level 4 shadow. · 背景色 {colors.canvas} · 圆角 {rounded.md} · 内边距 {spacing.sm} {spacing.md} · 排版 {typography.body-sm}` |
 
-**保留英文原文 · 待复核**
+### 按钮
 
-### Buttons
+**`button-primary`** — 标准的 100-px 半径黑色胶囊，营销尺寸。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，标签设置在 `{typography.button-lg}`，内边距 `0px {spacing.sm}` 12 px，形状 `{rounded.pill}` 100 px。在搭配营销 flex 布局时，高度约为 48 px。
 
-**`button-primary`** — the canonical 100-px-radius black pill, marketing scale.
-- Background `{colors.primary}`, text `{colors.on-primary}`, label set in `{typography.button-lg}`, padding `0px {spacing.sm}` 12 px, shape `{rounded.pill}` 100 px. Renders ~48 px tall when paired with the marketing flex layout.
+**`button-secondary`** — 白色胶囊与黑色主色搭配，用于营销带内。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，与 `button-primary` 相同的字体 + 内边距，形状 `{rounded.pill}`。
 
-**`button-secondary`** — the white pill paired with the black primary inside marketing bands.
-- Background `{colors.canvas}`, text `{colors.ink}`, same typography + padding as `button-primary`, shape `{rounded.pill}`.
+**`button-primary-sm`** — 用于导航和定价卡片 CTA 中的较小规模主色胶囊。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，标签使用 `{typography.button-md}`（14 px / 500），形状 `{rounded.pill}`。
 
-**`button-primary-sm`** — the smaller-scale primary pill used inside nav and pricing-card CTAs.
-- Background `{colors.primary}`, text `{colors.on-primary}`, label set in `{typography.button-md}` (14 px / 500), shape `{rounded.pill}`.
+**`button-secondary-sm`** — 较小规模的白色胶囊，搭配 `button-primary-sm`。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，与 `button-primary-sm` 相同的字体 + 形状。
 
-**`button-secondary-sm`** — the smaller-scale white pill paired with `button-primary-sm`.
-- Background `{colors.canvas}`, text `{colors.ink}`, same typography + shape as `button-primary-sm`.
+**`tab-ghost`** — 中心对齐的标签胶囊（“AI Apps / Web Apps / Ecommerce / Marketing / Platforms”）。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，标签使用 `{typography.body-sm}`，内边距 `0px {spacing.md}`，形状 `{rounded.pill-sm}` 64 px。
 
-**`tab-ghost`** — the centred-row tab pill ("AI Apps / Web Apps / Ecommerce / Marketing / Platforms").
-- Background `{colors.canvas}`, text `{colors.ink}`, label set in `{typography.body-sm}`, padding `0px {spacing.md}`, shape `{rounded.pill-sm}` 64 px.
+**`icon-button-circular`** — 圆形图标容器（通常包含 "?" 或箭头）。
+- 背景 `{colors.canvas}`，深色图标，1 px 实线细边框，形状 `{rounded.full}`。
 
-**`icon-button-circular`** — the circular icon container (often a "?" or arrow inside).
-- Background `{colors.canvas}`, dark icon, 1 px solid hairline border, shape `{rounded.full}`.
+**导航 CTA：**
 
-**Nav CTAs:**
+**`nav-cta-signup`** — 导航行中的小黑色“注册”按钮。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，标签 `{typography.body-sm-strong}`，内边距 `0px {spacing.xs}`，高度 28 px，形状 `{rounded.sm}` 6 px（品牌方的 `--geist-radius`）。
 
-**`nav-cta-signup`** — the small black "Sign Up" button in the nav row.
-- Background `{colors.primary}`, text `{colors.on-primary}`, label `{typography.body-sm-strong}`, padding `0px {spacing.xs}`, height 28 px, shape `{rounded.sm}` 6 px (the brand's `--geist-radius`).
+**`nav-cta-login`** — 导航中的白色“登录”按钮。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，与 `nav-cta-signup` 相同的字体 / 高度 / 形状。
 
-**`nav-cta-login`** — the white "Log In" button in the nav.
-- Background `{colors.canvas}`, text `{colors.ink}`, same typography / height / shape as `nav-cta-signup`.
+**`nav-cta-ask-ai`** — 带轻微边框的小“询问 AI”按钮。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.hairline}` 边框（提取为 `0px solid rgb(235, 235, 235)`），字体、高度、形状一致。
 
-**`nav-cta-ask-ai`** — the small "Ask AI" button with a faint border.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.hairline}` border (extracted as `0px solid rgb(235, 235, 235)`), same typography / height / shape.
+### 卡片与容器
 
-### Cards & Containers
+**`card-marketing`** — 标准营销功能卡片（3 列以上部分卡片）。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.lg}` 24 px，形状为 `{rounded.md}` 8 px（即 `--geist-marketing-radius`）。带有 Level 3 软堆叠阴影。
 
-**`card-marketing`** — the canonical marketing feature card (3-up section cards).
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.lg}` 24 px, shape `{rounded.md}` 8 px (the `--geist-marketing-radius`). Carries Level 3 soft-stack shadow.
+**`card-marketing-large`** — 用于“计算模型”/“AI 网关”提示的较大营销卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.xl}`，形状为 `{rounded.lg}` 12 px。带有 Level 4 浮动堆叠阴影。
 
-**`card-marketing-large`** — the larger marketing card used for "compute model" / "AI Gateway" callouts.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.xl}`, shape `{rounded.lg}` 12 px. Carries Level 4 float-stack shadow.
+**`card-soft`** — 用于集群组内部的柔和色调卡片（比 canvas-soft 更浅）。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，内边距 `{spacing.lg}`，形状 `{rounded.md}`。
 
-**`card-soft`** — the soft-tinted card used inside cluster groups (lighter than canvas-soft).
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.lg}`, shape `{rounded.md}`.
+**`template-card`** — “部署您的第一个应用”网格中的部署模板卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.md}` 16 px，形状 `{rounded.md}` 8 px。顶部包含一个 16:9 的缩略图。
 
-**`template-card`** — the deploy-template card in the "Deploy your first app" grid.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md}` 16 px, shape `{rounded.md}` 8 px. Hosts a 16:9 thumbnail at the top.
+**`code-editor-mockup`** — 营销区块内用于显示暗色代码预览的表面。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，正文使用 `{typography.code}`（13 px / Geist Mono），内边距 `{spacing.lg}` 24 px，形状 `{rounded.md}` 8 px。
 
-**`code-editor-mockup`** — the dark code-preview surface inside marketing bands.
-- Background `{colors.primary}`, text `{colors.on-primary}`, body in `{typography.code}` (13 px / Geist Mono), padding `{spacing.lg}` 24 px, shape `{rounded.md}` 8 px.
+**`pricing-card`** — 默认定价层级卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.xl}` 32 px，形状 `{rounded.lg}` 12 px。内部：层级名称使用 `{typography.display-md}`，价格使用 `{typography.display-xl}`，功能列表使用 `{typography.body-md}` 行，底部为 CTA。
 
-**`pricing-card`** — the default pricing-tier card.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.xl}` 32 px, shape `{rounded.lg}` 12 px. Inside: tier name in `{typography.display-md}`, price in `{typography.display-xl}`, feature list in `{typography.body-md}` rows, CTA at the bottom.
+**`pricing-card-featured`** — 极性反转的“Pro”层级卡片。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，形状和内边距与 `pricing-card` 相同。CTA 反转为 `button-secondary-sm`（白色胶囊按钮在黑色卡片上）。
 
-**`pricing-card-featured`** — the polarity-flipped "Pro" tier card.
-- Background `{colors.primary}`, text `{colors.on-primary}`, same shape + padding as `pricing-card`. CTA inverts to `button-secondary-sm` (white pill on black card).
+### 输入与表单
 
-### Inputs & Forms
+**`form-input`** — 标准的文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.hairline}` 边框，正文使用 `{typography.body-sm}`（14 px），内边距 `0px {spacing.sm}`，高度 40 px（品牌方的 `--geist-form-height`），形状 `{rounded.sm}` 6 px。
 
-**`form-input`** — the canonical text input.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.hairline}` border, body in `{typography.body-sm}` (14 px), padding `0px {spacing.sm}`, height 40 px (the brand's `--geist-form-height`), shape `{rounded.sm}` 6 px.
+**`form-input-sm`** — 小高度变体（32 px 高），适用于紧凑表单。
+- 与 `form-input` 相同，但高度为 32 px（即 `--geist-form-small-height`）。
 
-**`form-input-sm`** — small-height variant (32 px tall) for tight forms.
-- Same as `form-input` but height 32 px (the `--geist-form-small-height`).
+**`form-input-lg`** — 大高度变体（48 px 高），适用于首屏CTA。
+- 与 `form-input` 相同，但高度为 48 px（即 `--geist-form-large-height`）；正文使用 `{typography.body-md}` 16 px。
 
-**`form-input-lg`** — large-height variant (48 px tall) for hero CTAs.
-- Same as `form-input` but height 48 px (the `--geist-form-large-height`); body in `{typography.body-md}` 16 px.
+### 导航
 
-### Navigation
+**`nav-bar`** — 固定在顶部的导航栏。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，高度 64 px（品牌方的 `--header-height`），内边距 `{spacing.sm} {spacing.lg}`。布局：Logo 左对齐，链接行居中，“Ask AI / Log In / Sign Up”集群右对齐。
 
-**`nav-bar`** — the sticky top nav.
-- Background `{colors.canvas}`, text `{colors.ink}`, height 64 px (the brand's `--header-height`), padding `{spacing.sm} {spacing.lg}`. Layout: logo left, link row centre, "Ask AI / Log In / Sign Up" cluster right.
+**`nav-link`** — 位于 `nav-bar` 内部的居中链接行。
+- 文字 `{colors.body}`，使用 `{typography.body-sm}` 字体，内边距 `{spacing.xs} {spacing.sm}`，形状 `{rounded.full}`（幽灵胶囊——仅在悬停或激活时可见，但圆角已文档化）。
 
-**`nav-link`** — the centred link row inside `nav-bar`.
-- Text `{colors.body}`, set in `{typography.body-sm}`, padding `{spacing.xs} {spacing.sm}`, shape `{rounded.full}` (ghost pill — visible only on hover or active, but the radius is documented).
+**`footer`** — 底部 4 列导航。
+- 背景 `{colors.canvas}`，文字 `{colors.body}`，内边距 `{spacing.4xl} {spacing.lg}`。标题列标签使用 `{typography.caption-mono}`（大写等宽字体效果）；链接行使用 `{typography.body-sm}`。
 
-**`footer`** — the bottom 4-column nav.
-- Background `{colors.canvas}`, text `{colors.body}`, padding `{spacing.4xl} {spacing.lg}`. Eyebrow column labels in `{typography.caption-mono}` (uppercase mono effect); link rows in `{typography.body-sm}`.
+### 标志性组件
 
-### Signature Components
+**`hero-band`** — 白色首屏搭配网状渐变背景。
+- 背景 `{colors.canvas}`（或在某些界面中为 `{colors.canvas-soft}`），文字 `{colors.ink}`，内边距 `{spacing.4xl} {spacing.lg}`。内部：头标上方有一个小等宽徽章，头标使用 `{typography.display-xl}`（句子大小写，句末带句号），正文引导语使用 `{typography.body-lg}`，然后是一行 CTA，包含 `button-primary` 和 `button-secondary`。网格渐变背景位于其后，缩放以占据带状区域的约上半部分。
 
-**`hero-band`** — the white hero with the mesh gradient backdrop.
-- Background `{colors.canvas}` (or `{colors.canvas-soft}` on some surfaces), text `{colors.ink}`, padding `{spacing.4xl} {spacing.lg}`. Inside: a small mono badge above the headline, the headline in `{typography.display-xl}` (sentence-case, period-terminated), a body lead in `{typography.body-lg}`, then a CTA row with `button-primary` + `button-secondary`. The mesh gradient sits behind, scaled to occupy roughly the top half of the band.
+**`feature-mesh-band`** — 次级部分，包含一个网格渐变氛围背景，其上叠加功能文案。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.5xl} {spacing.lg}`。部分标题使用 `{typography.display-lg}`；辅助正文使用 `{typography.body-md}`。
 
-**`feature-mesh-band`** — the secondary section that hosts a mesh-gradient atmospheric backdrop with feature copy on top.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.5xl} {spacing.lg}`. Section headline in `{typography.display-lg}`; supporting body in `{typography.body-md}`.
+**`showcase-band-light`** — 一个柔和的画布区域（“几秒钟即可部署您的首个应用”）。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，内边距 `{spacing.5xl} {spacing.lg}`。
 
-**`showcase-band-light`** — a soft-canvas section ("Deploy your first app in seconds").
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.5xl} {spacing.lg}`.
+**`showcase-band-dark`** — 极性反转的深色带（“适用于所有工作负载的计算模型”）。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，内边距 `{spacing.5xl} {spacing.lg}`。部分标题使用 `{typography.display-lg}`（黑色背景上白色文字）。通常包含一个与带状区域齐平的 `code-editor-mockup`。
 
-**`showcase-band-dark`** — the polarity-flipped dark band ("A compute model for all workloads").
-- Background `{colors.primary}`, text `{colors.on-primary}`, padding `{spacing.5xl} {spacing.lg}`. Section headline in `{typography.display-lg}` (white on black). Often contains a `code-editor-mockup` flush with the band.
+**`logo-strip`** — 页面顶部附近的一个客户Logo包裹行。
+- 背景 `{colors.canvas}`，文字 `{colors.body}`，内边距 `{spacing.lg} {spacing.xl}`。Logo 以一致高度渲染为单色 SVG 图标。
 
-**`logo-strip`** — the customer-logo wrapping row near the top of the page.
-- Background `{colors.canvas}`, text `{colors.body}`, padding `{spacing.lg} {spacing.xl}`. Logos rendered as monochrome SVGs at consistent height.
+**`badge-secondary`** — 一个小型内联元数据胶囊（“新”、“Beta”、“上线”）。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.body}`，正文使用 `{typography.caption}`，内边距 `0px {spacing.xs}`，形状 `{rounded.full}`。
 
-**`badge-secondary`** — the small inline metadata pill ("New", "Beta", "Live").
-- Background `{colors.canvas-soft}`, text `{colors.body}`, body in `{typography.caption}`, padding `0px {spacing.xs}`, shape `{rounded.full}`.
+**`banner-marketing`** — 首屏顶部的“推出 X”宣传胶囊按钮。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.body}`，正文使用 `{typography.body-sm}`，内边距 `{spacing.xs} {spacing.sm}`，形状 `{rounded.full}`。
 
-**`banner-marketing`** — the "Introducing X" announcement pill at the top of pages.
-- Background `{colors.canvas-soft}`, text `{colors.body}`, body in `{typography.body-sm}`, padding `{spacing.xs} {spacing.sm}`, shape `{rounded.full}`.
+**`link-inline`** — 正文中的内链链接。
+- 文字 `{colors.link}`（`#0070f3`），正文使用 `{typography.body-md}`，加下划线。
 
-**`link-inline`** — body-copy inline links.
-- Text `{colors.link}` (`#0070f3`), body in `{typography.body-md}`, underlined.
+### 示例（示意性）
 
-### Examples (illustrative)
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游消费者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。`TO_FILL` 标记表示缺失的组件 —— 在 LLM 判断阶段解决。
 
-> Auto-derived kit-mirror demonstration surfaces (`scripts/derive-examples-block.mjs`). Each `ex-*` entry references brand-native primitives so downstream consumers (`/preview-design`, `/generate-kit`) re-skin the same 10 surfaces consistently. `TO_FILL` markers indicate missing primitives — resolve in the LLM judgment pass.
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier`** — Default Pricing tier card. Re-uses feature-card chrome with brand canvas-soft surface.
-- Properties: `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`** — Featured/highlighted tier — polarity-flipped surface (dark fill + light text in light mode, light fill + dark text in dark mode).
-- Properties: `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-product-selector`** — What's Included summary card — re-purposed for SaaS / B2B verticals (NOT a literal product gallery).
-- Properties: `backgroundColor`, `rounded`, `padding`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-cart-drawer`** — Subscription summary — re-purposed for SaaS / B2B (line items per add-on, not literal cart).
-- Properties: `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-app-shell-row`** — Sidebar nav row inside the App Shell example. Active state uses brand primary as the indicator.
-- Properties: `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-data-table-cell`** — Default data-table th + td chrome. Header uses mono-caps eyebrow typography; body uses body-sm.
-- Properties: `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-auth-form-card`** — Sign-in / sign-up card. Re-uses feature-card chrome with text-input primitives inside.
-- Properties: `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`** — Modal dialog surface — same chrome as feature-card with elevated shadow.
-- Properties: `backgroundColor`, `rounded`, `padding`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-empty-state-card`** — Empty-state illustration frame.
-- Properties: `backgroundColor`, `rounded`, `padding`, `captionTypography`
-
-**`ex-toast`** — Toast notification surface — feature-card shape + medium shadow.
-- Properties: `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到部署服务时，保持“黑白细线工程网格”的视觉层次。用于手作市集前，先复核信息密度与主操作的可见性。
 
+### 做
+- 将 `{colors.primary}`（`#171717`）保留用于页面中的主操作按钮。黑墨水是转化目标。
+- 所有营销级 CTA 使用 `{rounded.pill}` 100 px，导航级按钮使用 `{rounded.sm}` 6 px。两种胶囊尺寸刻意共存。
+- 所有标题使用 `{typography.display-*}` 字重 600，句子大小写，常以句号结尾。强烈的负字距是品牌语调的一部分。
+- 仅在首屏主视觉尺度使用品牌网格渐变作为氛围装饰——绝不将其缩小为图标，绝不简化为单一颜色。
+- 使用叠加的阴影层（多个小偏移量，内嵌细线）而非单一厚重阴影。品牌的层级感比 Material 更平静。
+- 页面背景在 `{colors.canvas-soft}` → `{colors.canvas}` → `{colors.primary}` 之间循环，极性翻转的带状区域；深色带是深度提示。
+- 所有代码块和技术标题使用 `{typography.code}` / `{typography.caption-mono}`。等宽字体是平台的语调。
 
-
-**保留英文原文 · 待复核**
-
-### Do
-- Reserve `{colors.primary}` (`#171717`) for primary CTAs across the page. Black ink IS the conversion target.
-- Use `{rounded.pill}` 100 px for every marketing-scale CTA and `{rounded.sm}` 6 px for nav-scale buttons. The two pill scales coexist deliberately.
-- Set every headline in `{typography.display-*}` weight 600, sentence-case, often period-terminated. Aggressive negative tracking is part of the voice.
-- Use the brand mesh gradient as atmospheric decoration at hero scale only — never miniaturise it to an icon, never reduce to a single colour.
-- Layer stacked shadows (multiple small offsets with inset hairline) rather than single heavy drops. The brand's elevation is calmer than Material.
-- Cycle page surfaces in `{colors.canvas-soft}` → `{colors.canvas}` → `{colors.primary}` polarity-flipped bands; the dark band IS the depth cue.
-- Set every code block and technical eyebrow in `{typography.code}` / `{typography.caption-mono}`. Mono is the voice of the platform.
-
-### Don't
-- Don't introduce a sixth accent colour. The brand operates with ink + gray + the four-pair gradient palette; new accents flatten the voice.
-- Don't render headlines in all-caps. Sentence-case + negative tracking is non-negotiable.
-- Don't drop a single heavy drop-shadow on cards. The brand's elevation is built from stacked small offsets + inset hairline rings.
-- Don't render the brand gradient at icon scale or in a single-colour reduced form. The gradient lives at hero scale only.
-- Don't promote the geometric sans to weight 700. The brand's display ceiling is 600.
-- Don't pair the marketing 100-px pill CTA shape with the 6-px nav radius on the same screen — pick a scale and stay there.
-- Don't set body paragraphs in the mono face. The mono is for code + technical labels only.
+### 不做
+- 不引入第六种强调色。品牌仅使用墨色 + 灰色 + 四组渐变色板；新增强调色会削弱品牌语调。
+- 不将标题渲染为全大写。句子大小写 + 负字距是不可协商的。
+- 不在卡片上添加单一厚重的阴影。品牌的层级效果由叠加的微小偏移 + 内嵌细线环构成。
+- 不在图标尺寸或单色简化形式中渲染品牌渐变。渐变仅存在于首屏主视觉尺寸中。
+- 不将几何无衬线字体提升至 700 字重。品牌的显示上限为 600。
+- 不将营销 100-px 胶囊形 CTA 形状与 6-px 导航圆角在同一页面配对——选择一个尺寸并保持一致。
+- 不将正文段落设置在等宽字体中。等宽字体仅用于代码和技术标签。
 
 ## 设计词元原值
 

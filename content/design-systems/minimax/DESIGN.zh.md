@@ -1,27 +1,23 @@
 # MiniMax · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　在白底上按模态设置高彩渐变，每张模型卡只保留一个试用入口。
 
+MiniMax 自身定位为一个具有复杂双重身份的中国人工智能基础设施品牌。营销页面和平台页面以 stark white canvas 为底，搭配深黑色的字体强调——品牌语气自信、技术化，几乎带有编辑风格。但每个模型发布都会拥有专属的鲜艳渐变身份卡片：M2.7 采用火山珊瑚红，Music 2.6 采用洋红粉，Hailuo 采用深蓝色，Speech 2.8 采用饱和的橙紫色。这些鲜艳的卡片共同呈现出如同专辑封面整齐排列在首页上的视觉效果——每一张都彰显其产品个性。
 
+DM Sans 将所有界面底色从超大 80px 首屏主视觉一直延伸到 12px 微标签。该字体的几何风格兼具轻微的人文气息，既适用于内容密集的文档界面（其中 14px 正文字重采用 1.5 行高以呈现长篇文本），也适用于高冲击力的营销展示（其中 -2px 字间距收紧以突出 80px 标题）。按钮普遍采用胶囊形（`rounded-full`），并采用双层级系统：黑色胶囊形为主操作按钮（主导 CTA），轮廓胶囊形为次级按钮。卡片分为两类：充满活力的渐变色产品展示卡片（32px 角落圆润处理）和安静的白色文档卡片（16px 角落圆润处理）。
 
-**中文初译与保留英文 · 待复核**
-
-MiniMax 市场营销在严酷的白色页面底色中浮现和平台页面主播,并具有深黑的印刷强调——品牌声音自信,技术性,几乎编辑性。但每个模型发布都获得自己的充满活力的梯度身份证:M2.7 火山珊瑚红,音乐 2.6 红金色的,深蓝色的,海罗瓜,演讲 2.8 将这些充满活力的瓷砖放在了主页上, 每一个都宣布了自己的产品个性。
-
-DM Sans anchors every surface from oversized 80px hero displays down to 12px micro labels. The geometric, slightly humanist character of the face suits both the dense documentation surfaces (where 14px body type carries 1.5 line-height for long-form prose) and the high-impact marketing displays (where -2px letter-spacing tightens 80px headlines). Buttons are universally pill-shaped (`rounded-full`) with a sharp two-tier system: black-pill primary (the dominant CTA) and outline-pill secondary. Cards split into two distinct families: vibrant gradient product showcases (32px corner softening) and quiet white documentation cards (16px corner softening).
-
-**关键特征 :**
-- 斯塔克单色调色板——黑色({colors.primary})和白色( 双色){colors.canvas})——被饱和的品牌-颜色梯度卡片打破打开.
-- Distinct product-color encoding: each model line has its own vibrant brand color (coral M2.7, magenta Music 2.6, blue Hailuo, orange Speech 2.8)
-- DM Sans 在整个系统; Inter 倒计时
-- 胶囊形形状的按钮( ${rounded.full})和处处的避孕药形标签;矩形只存在于数据表和密集的文档中
-- Hero typography uses tight 1.10 line-height with -2px letter-spacing for impact
-- 文档表面使用 a 3-栏形布局:左侧栏形导航,中心传言体,右侧内容表
-- 黑色宣传旗( Name{colors.primary})在导航之上,为有时间限制的品牌时刻
+**关键特性：**
+- 极简单色配色方案 — 黑色（{colors.primary}）与白色（{colors.canvas}）之间通过饱和的品牌色渐变卡片打破单调
+- 明确的产品色编码：每条产品线拥有专属的鲜明品牌色（珊瑚 M2.7、洋红 Music 2.6、蓝色 Hailuo、橙色 Speech 2.8）
+- 全系统采用 DM Sans；Inter 作为备用字体
+- 胶囊形按钮（{rounded.full}）和胶囊形标签在全系统中广泛使用；仅在数据表格和密集文档中使用矩形形式
+- 首屏字体采用紧凑的 1.10 行高与 -2px 字间距以增强视觉冲击力
+- 文档界面采用 3 列布局：左侧侧边栏导航，中心正文内容，右侧目录表
+- 黑色促销横幅 ({colors.primary}) 出现在导航栏上方，用于限时品牌时刻
 
 ## 配色
 
@@ -58,40 +54,38 @@ DM Sans anchors every surface from oversized 80px hero displays down to 12px mic
 | `on-dark` | `#ffffff` | `对应背景上的前景色` |
 | `footer-bg` | `#0a0a0a` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+> 源页面：minimax.io/（首页），/models/text/m27（产品展示页），platform.minimax.io/docs/guides/models-intro（文档页），/subscribe/token-plan（定价页）。四页的代币覆盖范围完全一致
 
-> Source pages: minimax.io/ (homepage), /models/text/m27 (product showcase), platform.minimax.io/docs/guides/models-intro (documentation), /subscribe/token-plan (pricing). Token coverage was identical across all four pages.
+### 品牌与强调色
+- **品牌珊瑚色** ({colors.brand-coral})：标志性高冲击力强调色。用于 M2.7 产品卡片、“代币计划”首屏横幅、促销 CTA 条带以及“NEW”标识。承载品牌最具吸引力的能量
+- **品牌洋红色** ({colors.brand-magenta})：次要产品卡片身份（音乐 2.6）；用于音乐/音频产品编码
+- **品牌蓝色** ({colors.brand-blue})： hailuo 视频产品身份；系统中的主蓝色强调色
+- **品牌深蓝色** ({colors.brand-blue-deep})：表单控件激活状态、链接强调
+- **品牌蓝色 700** ({colors.brand-blue-700})：文档标签和引用文本颜色
+- **品牌青色** ({colors.brand-cyan})：产品渐变和装饰性背景的氛围蓝色
+- **品牌蓝色 200** ({colors.brand-blue-200})：代码标识、信息标签背景色
+- **品牌紫** ({colors.brand-purple}): 语音 2.8 与次要的紫色调产品标识；用于粉红色卡片的渐变配色。
 
-### 品牌色与强调色
-- **Brand Coral** ({colors.brand-coral}): Signature high-impact accent. Used on M2.7 product card, "Token Plan" hero band, promo CTA strips, and "NEW" badges. Carries the brand's most attention-grabbing energy.
-- **白红** ({colors.brand-magenta}中学 product-card 身份( 音乐) 2.6;用于音乐/音频产品编码.
-- **蓝蓝** ({colors.brand-blue}:海路子视频产品身份;全系统主要蓝调.
-- **蓝深** ({colors.brand-blue-deep}:形式控制激活,链接强调.
-- **蓝蓝 700** ({colors.brand-blue-700}:文档标记和参考文本颜色.
-- **白青兰** ({colors.brand-cyan}:大气蓝色,用于产品梯度和装饰性洗涤.
-- **蓝蓝 200** ({colors.brand-blue-200}:代码徽章,信息塔格背景.
-- **紫色品牌( B)** ({colors.brand-purple}: 发言 2.8 和小紫色产品身份; 紫色卡的梯度配方。
+### 界面底色
+- **画布白** ({colors.canvas}): 主页背景及卡片底色。
+- **表面** ({colors.surface}): 次要区域背景、搜索胶囊的静止状态、侧边栏导航的激活状态。
+- **表面柔和** ({colors.surface-soft}): 更安静的区域分隔。
+- **细线** ({colors.hairline}): 1px 输入框边框及主分割线。
+- **细线柔和** ({colors.hairline-soft}): 更安静的表格行分割线及次要区域分隔。
 
-### 界面表面
-- **白色页面底色** ({colors.canvas}:主页背景和卡片表面.
-- **界面表面** ({colors.surface}: 细小的一节背景, search-pill 休息,侧边导航活动状态。
-- **表面软** ({colors.surface-soft}:静脉分部.
-- **细边线** ({colors.hairline}): 1px 输入边框和主分隔符。
-- **柔软的细边线** ({colors.hairline-soft}:静坐桌排位分机和次节断档.
-
-### 文字颜色
-- **墨水( 墨水 )** ({colors.ink}:主头条和CTA文本——品牌近黑主播.
-- **墨水坚固** ({colors.ink-strong}:纯黑色用于宣传旗和首屏显示,以达到最大对比.
-- **木炭矿** ({colors.charcoal}: 光表面的体文字.
-- **标 题** ({colors.slate}: 副文本,元数据.
-- **Steel** ({colors.steel}): Tertiary text, table headers, sidebar inactive items.
-- **石头** ({colors.stone}: 已调用字幕和标签不活动标签。
-- **静音** ({colors.muted}:页脚链接文本和去强调的标签.
+### 文字
+- **墨色** ({colors.ink}): 主标题及CTA文本——品牌近黑色的锚点。
+- **墨色强** ({colors.ink-strong}): 纯黑色用于促销横幅和首屏展示，以实现最大对比度。
+- **灰黑色** ({colors.charcoal}): 浅色背景上的正文文本。
+- **灰石色** ({colors.slate}): 次要文本、元数据。
+- **钢色** ({colors.steel}): 三级文本、表格表头、侧边栏非激活项。
+- **石色** ({colors.stone}): 淡化标题及标签页非激活标签。
+- **弱化色** ({colors.muted}): 页脚链接文本及弱化标签。
 
 ### 语义色
-- **成功的背景** ({colors.success-bg}): Pale-green 洗洗,以成功徽章和确认。
-- **成功文本** ({colors.success-text}): Deep-green 墨水表示成功徽章标签.
-- 错误音调来自 a `#d45656` 输入边框错误状态中使用的红色(不提取为顶级系统符).
+- **成功背景** ({colors.success-bg}): 浅绿色调用于成功徽章和确认提示。
+- **成功文本** ({colors.success-text}): 深绿色墨色用于成功徽章标签。
+- 错误色调源自输入边框错误状态中使用的 `#d45656` 红色（未作为顶层系统令牌提取）。
 
 ## 字体排版
 
@@ -115,38 +109,36 @@ DM Sans anchors every surface from oversized 80px hero displays down to 12px mic
 | `micro` | `DM Sans` | `12px` | `400` | `1.5` | `未指定` |
 | `button-md` | `DM Sans` | `14px` | `600` | `1.4` | `未指定` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**DM Sans** (primary): Geometric variable sans-serif. Used across every surface, every role. Fallbacks: Inter, Helvetica Neue, Helvetica, Arial.
+**DM Sans**（主要字体）：几何变体无衬线字体。应用于所有界面底色和所有角色。备用字体：Inter、Helvetica Neue、Helvetica、Arial。
 
-DM Sans was chosen for its dual fluency: it scales cleanly from 80px hero displays (where -2px letter-spacing creates magazine-grade tightness) down to 12px micro labels (where the slightly humanist counters maintain legibility). The face has no italic variant in the brand's deployment — emphasis comes from weight (500/600/700) instead.
+DM Sans 因其双重流畅性被选用：它能从 80px 首屏主视觉（其中 -2px 字距产生杂志级紧凑感）平滑过渡到 12px 微标签（其中略微的人文笔画保持可读性）。该字体在品牌应用中不包含斜体变体——强调通过字重（500/600/700）实现。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.hero-display}` | 80px | 600 | 1.10 | -2px | Homepage hero ("MiniMax Music 2.6") |
-| `{typography.display-lg}` | 56px | 600 | 1.10 | -1.5px | Section openers, major page heroes |
-| `{typography.heading-lg}` | 40px | 600 | 1.20 | -1px | Sub-page headlines ("Token Plan", "Models Overview") |
-| `{typography.heading-md}` | 32px | 600 | 1.25 | -0.5px | Subsection headers ("Full-Stack Model Matrix") |
-| `{typography.heading-sm}` | 24px | 600 | 1.30 | 0 | Card titles, feature headers |
-| `{typography.card-title}` | 20px | 600 | 1.40 | 0 | Product-card titles, feature-tile headers |
-| `{typography.subtitle}` | 18px | 500 | 1.50 | 0 | Section subtitles, lead body |
-| `{typography.body-md}` | 16px | 400 | 1.50 | 0 | Primary body text |
-| `{typography.body-md-bold}` | 16px | 700 | 1.50 | 0 | Body emphasis |
-| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Secondary body, table cells, navigation |
-| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Active sidebar nav, button labels |
-| `{typography.caption}` | 13px | 400 | 1.70 | 0 | Documentation captions, fine print |
-| `{typography.caption-bold}` | 13px | 600 | 1.50 | 0 | Badge labels, table-header text |
-| `{typography.micro}` | 12px | 400 | 1.50 | 0 | Footer microcopy, chip labels |
-| `{typography.button-md}` | 14px | 600 | 1.40 | 0 | Pill button labels |
+| `{typography.hero-display}` | 80px | 600 | 1.10 | -2px | 首页主视觉（“MiniMax Music 2.6”） |
+| `{typography.display-lg}` | 56px | 600 | 1.10 | -1.5px | 页面部分标题、主要页面主视觉 |
+| `{typography.heading-lg}` | 40px | 600 | 1.20 | -1px | 子页面标题（“Token Plan”、“Models Overview”） |
+| `{typography.heading-md}` | 32px | 600 | 1.25 | -0.5px | 子部分标题（“Full-Stack Model Matrix”） |
+| `{typography.heading-sm}` | 24px | 600 | 1.30 | 0 | 卡片标题、功能区标题 |
+| `{typography.card-title}` | 20px | 600 | 1.40 | 0 | 产品卡片标题、功能模块标题 |
+| `{typography.subtitle}` | 18px | 500 | 1.50 | 0 | 部分副标题、引言正文 |
+| `{typography.body-md}` | 16px | 400 | 1.50 | 0 | 主要正文文本 |
+| `{typography.body-md-bold}` | 16px | 700 | 1.50 | 0 | 正文强调 |
+| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | 次要正文，表格单元格，导航 |
+| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | 活跃侧边栏导航，按钮标签 |
+| `{typography.caption}` | 13px | 400 | 1.70 | 0 | 文档图注，细小文字 |
+| `{typography.caption-bold}` | 13px | 600 | 1.50 | 0 | 标签标签，表格表头文字 |
+| `{typography.micro}` | 12px | 400 | 1.50 | 0 | 页脚微文本，芯片标签 |
+| `{typography.button-md}` | 14px | 600 | 1.40 | 0 | 胶囊按钮标签 |
 
-### 原则
-- **紧紧的首屏领头** (1.10)和侵略性负 letter-spacing 创建一个杂志质量的打印显示, 独有于 MiniMax.
-- **Generous body leading** (1.50) keeps long-form documentation comfortable; captions push to 1.70 for scientific-paper-grade clarity.
-- **字重学科:** 400 (身体),(身体),(身体), 500 (中度强调), 600 (头/扣), 700 (强烈的内在强调)重力没有被使用。
-- **单字型** 战略——永远不要混合 DM Sans 与另一个 sans-serif。代码样本(当显示时)使用系统 monospace 倒置,但没有第二个类型面进入品牌页面底色。
+### 排版原则
+- **紧凑首屏行高** (1.10) 和在显示尺寸上采用激进的负字距，形成独属于 MiniMax 的杂志级排版效果。
+- **充裕正文行高** (1.50) 使长篇文档阅读舒适；图注文字向 1.70 推移，达到科学论文级清晰度。
+- **字重纪律**：400（正文），500（中等强调），600（标题/按钮），700（强行内强调）。不使用更重的字重。
+- **单一字体策略** —— 从不将 DM Sans 与其他无衬线字体混合。代码示例（当显示时）使用系统等宽字体作为后备，但品牌视觉中不引入第二种字体。
 
 ## 布局与间距
 
@@ -167,46 +159,40 @@ DM Sans was chosen for its dual fluency: it scales cleanly from 80px hero displa
 | `section-lg` | `80px` |
 | `hero` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4px (8px 初级增量)。
-- **脚本**: `{spacing.xxs}` (4px) · `{spacing.xs}` (8px) · `{spacing.sm}` (12px) · `{spacing.md}` (16px) · `{spacing.lg}` (20px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.xxxl}` (40px) · `{spacing.section-sm}` (48px) · `{spacing.section}` (64px) · `{spacing.section-lg}` (80px) · `{spacing.hero}` (96px).
-- **节奏**: 销售页面分开 `{spacing.hero}` (96px)以上,则 `{spacing.section-lg}` (80px)下面;文件收紧到 `{spacing.section}` (64px);表格行压缩到 `{spacing.md}` (16px).
-- **Card internal padding**: Vibrant product cards use `{spacing.xxl}` (32px); documentation cards use `{spacing.lg}–{spacing.xl}` (20–24px); promo strips expand to `{spacing.section}` (64px).
+- **基础单位**：4px（8px 主要增量）。
+- **令牌**：`{spacing.xxs}` (4px) · `{spacing.xs}` (8px) · `{spacing.sm}` (12px) · `{spacing.md}` (16px) · `{spacing.lg}` (20px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.xxxl}` (40px) · `{spacing.section-sm}` (48px) · `{spacing.section}` (64px) · `{spacing.section-lg}` (80px) · `{spacing.hero}` (96px)。
+- **Section rhythm**: 产品营销页面在首屏上方以 `{spacing.hero}` (96px) 分隔，下方以 `{spacing.section-lg}` (80px) 分隔；文档页面紧凑至 `{spacing.section}` (64px)；表格行压缩至 `{spacing.md}` (16px)。
+- **卡片内部间距**：活力产品卡片使用 `{spacing.xxl}` (32px)；文档卡片使用 `{spacing.lg}–{spacing.xl}` (20–24px)；促销条扩展至 `{spacing.section}` (64px)。
 
 ### 网格与容器
-- 营销页面使用a 1280px max-width 配合 32px 沟渠.
-- Homepage product matrix renders as a 4-column row of 32px-rounded gradient cards, each ~280–320px wide.
-- AI 产品矩阵下方使用a 4- 列网带 16px- 圆形白牌。
-- 文档表面使用 a 3-列布局:左侧栏导航(~220px),中心传教体(英语:~720px max-width),右TOC(英语:~180px。侧边栏持续在桌面上;下面的抽屉会倒塌 1024px.
-- Token 计划/ 定价页面使用量 2- 上方的栏标签 3- 列级卡网
+- 产品营销页面使用最大宽度 1280px，栏间距为 32px。
+- 首页产品矩阵以 4 列的行形式呈现，每张卡片为 32px 圆角渐变卡片，宽度约为 ~280–320px。
+- 位于下方的 AI 产品矩阵采用 4 列网格，卡片为 16px 圆角白色卡片。
+- 文档界面采用 3 列布局：左侧侧边栏导航 (~220px)，中心正文内容 (~720px 最大宽度)，右侧目录 (~180px)。侧边栏在桌面端持续显示；在 1024px 以下折叠为抽屉。
+- 价格计划页 / 价格页面使用 2 列标签，上方为 3 列层级卡片网格。
 
-### 留白规则
-Marketing pages give product photography and color cards generous breathing room — `{spacing.hero}` (96px) above-the-fold creates visual oxygen for the 80px hero display. Inside documentation, whitespace tightens dramatically: section gaps drop to `{spacing.xxl}` (32px), table rows pack down to `{spacing.md}` (16px), and the sidebar nav uses `{spacing.xs}` (8px) vertical rhythm.
+### 空白空间设计哲学
+营销页面为产品摄影和色卡留出充足的视觉空间 — `{spacing.hero}` (96px) 首屏上方区域为 80px 首屏主视觉提供了视觉呼吸空间。在内部文档中，空白区域显著收紧：节段间距缩小至 `{spacing.xxl}` (32px)，表格行压缩至 `{spacing.md}` (16px)，侧边栏导航采用 `{spacing.xs}` (8px) 的垂直节奏。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
+该系统主要采用平面设计。层级效果仅用于固定面板、下拉菜单以及罕见的浮层 CTA。
 
-
-**中文初译与保留英文 · 待复核**
-
-该系统主要运行平坦,为高架预留了 sticky 面板,滴水, 和罕见的浮式CTA。
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 (flat) | No shadow; `{colors.hairline}` border | Default cards, table rows, form inputs |
-| 1 (subtle) | `rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` | Card-recommendation, hover-elevated tiles |
-| 2 (card) | `rgba(0, 0, 0, 0.08) 0px 4px 6px 0px` | Standard feature cards, dropdowns |
-| 3 (atmospheric) | `rgba(0, 0, 0, 0.08) 0px 0px 22px 0px` | Diffuse glow on featured product cards |
-| 4 (modal) | `rgba(36, 36, 36, 0.08) 0px 12px 16px -4px` | Modals, confirmation dialogs, sticky panels |
+| 0（平面） | 无阴影；`{colors.hairline}` 边框 | 默认卡片、表格行、表单输入项 |
+| 1（轻微） | `rgba(0, 0, 0, 0.04) 0px 1px 2px 0px` | 卡片推荐、悬停提升的卡片项 |
+| 2（卡片） | `rgba(0, 0, 0, 0.08) 0px 4px 6px 0px` | 标准功能卡片、下拉菜单 |
+| 3（氛围感） | `rgba(0, 0, 0, 0.08) 0px 0px 22px 0px` | 重点产品卡片上呈现漫射光晕 |
+| 4（模态） | `rgba(36, 36, 36, 0.08) 0px 12px 16px -4px` | 模态框、确认弹窗、固定面板 |
 
 ### 装饰性深度
-- 充满活力的梯度产品卡通过内部的射线梯度和硅胶图像——不需要阴影,其颜色能起作用,从而可以携带自己的大气深度。
-- 白纹阴影( Name`rgba(44, 30, 116, 0.16) 0px 0px 15px`)出现在紫色主题卡下,用于微妙的环境升力.
-- 点/纹理偶尔会在产品卡内作为图片内容装饰出现;这些不是作为系统符号的形式.
+- 具有活力渐变的产品卡片通过内部径向渐变和轮廓图像自带氛围深度 — 无需阴影；色彩本身完成工作。
+- 品牌色调阴影 (`rgba(44, 30, 116, 0.16) 0px 0px 15px`) 出现在紫色主题卡片下方，提供微妙的环境提升。
+- 卡片内部偶尔出现点状或颗粒纹理作为摄影内容装饰；这些未被正式定义为系统图标。
 
 ## 形状与圆角
 
@@ -224,26 +210,24 @@ Marketing pages give product photography and color cards generous breathing room
 | `hero` | `32px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Code chips, micro-controls |
-| `{rounded.sm}` | 6px | Compact controls, table cells |
-| `{rounded.md}` | 8px | Inputs, secondary buttons, search pill |
-| `{rounded.lg}` | 12px | Documentation cards, recommendation tiles |
-| `{rounded.xl}` | 16px | Standard feature cards, AI product tiles |
-| `{rounded.xxl}` | 20px | Larger feature panels |
-| `{rounded.xxxl}` | 24px | AI product tile feature variants |
-| `{rounded.hero}` | 32px | Vibrant gradient product cards, promo CTA strip |
-| `{rounded.full}` | 9999px | All buttons, all pill tabs, badges |
+| `{rounded.xs}` | 4px | 代码芯片，微控件 |
+| `{rounded.sm}` | 6px | 紧凑控件，表格单元格 |
+| `{rounded.md}` | 8px | 输入框，次级按钮，搜索胶囊 |
+| `{rounded.lg}` | 12px | 文档卡片，推荐卡片 |
+| `{rounded.xl}` | 16px | 标准功能卡片，AI产品卡片 |
+| `{rounded.xxl}` | 20px | 大型功能面板 |
+| `{rounded.xxxl}` | 24px | AI产品卡片的功能变体 |
+| `{rounded.hero}` | 32px | 鲜艳渐变产品卡片，促销CTA条 |
+| `{rounded.full}` | 9999px | 所有按钮，所有胶囊标签，徽章 |
 
-### 图片形状
-- 使用振动产品卡 32px 角软化——与 16px 双倍半径是视觉上的标志,“这是一个突出的产品时刻”。
-- 产品图象卡片内部的图像作为图片内容(shilhouettes,暗影室照明)处理,没有圆形内部帧.
-- 幻觉圆圈(稀有,在证物中)是 `{rounded.full}` - 完美的圆圈。
+### 摄影几何
+- 鲜艳产品卡片使用 32px 圆角软化 — 与静谧白色卡片上使用的 16px 不同。双倍圆角是“这是重点产品时刻”的视觉标识。
+- 卡片内的产品图片被视为摄影内容（剪影，暗室肖像灯光）且不使用内嵌圆角边框。
+- 头像圆圈（罕见，仅出现在评测中）为 `{rounded.full}` — 完美圆形。
 
 ## 组件与状态
 
@@ -296,257 +280,239 @@ Marketing pages give product photography and color cards generous breathing room
 | `models-comparison-table` | `背景色 {colors.canvas} · 文字色 {colors.ink} · 排版 {typography.body-sm} · 圆角 {rounded.md} · 边框 1px solid {colors.hairline}` |
 | `testimonial-stat-row` | `背景色 {colors.canvas} · 文字色 {colors.ink} · 排版 {typography.heading-lg} · 内边距 {spacing.xl}` |
 
-**中文初译与保留英文 · 待复核**
-
-> Per the no-hover policy, hover states are NOT documented. Default and pressed/active states only.
+> 根据无悬停政策，悬停状态未作文档。仅保留默认和按下/激活状态。
 
 ### 按钮
 
-**`button-primary`** ——黑丸主CTA,是贯穿所有表面的主导动作.
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `11px 24px`, rounded `{rounded.full}`.
-- Pressed state `button-primary-pressed` lifts to `{colors.charcoal}`.
-- 已禁用状态 `button-primary-disabled` 使用情况 `{colors.hairline}` 和背景 `{colors.muted}` 文本中选择的文本。
+**`button-primary`** — 黑色胶囊主操作按钮，贯穿所有界面的主导操作。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `11px 24px`，圆角 `{rounded.full}`。
+- 按下状态 `button-primary-pressed` 会抬升至 `{colors.charcoal}`。
+- 禁用状态 `button-primary-disabled` 使用 `{colors.hairline}` 背景和 `{colors.muted}` 文字。
 
-**`button-secondary`** —— 纲要胶囊形二级动作,与双CTA首屏模式中的主配对.
-- Background transparent, text `{colors.ink}`, border `1px solid {colors.ink}`, typography `{typography.button-md}`, padding `11px 24px`, rounded `{rounded.full}`.
+**`button-secondary`** — 出框胶囊型次级操作，与主操作搭配用于双CTA首屏视觉模式。
+- 背景透明，文字 `{colors.ink}`，边框 `1px solid {colors.ink}`，字体 `{typography.button-md}`，内边距 `11px 24px`，圆角 `{rounded.full}`。
 
-**`button-tertiary`** ——白填静剂丸,用于三级导航和信息化CTA.
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline}`, typography `{typography.button-md}`, padding `11px 24px`, rounded `{rounded.full}`.
+**`button-tertiary`** — 白色填充的低调胶囊，用于三级导航和信息类CTA。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.hairline}`，字体 `{typography.button-md}`，内边距 `11px 24px`，圆角 `{rounded.full}`。
 
-**`button-link`** ——内置文本链接,其样式为微妙的按钮.
-- Background transparent, text `{colors.ink}`, typography `{typography.body-sm-medium}`, padding `8px 0`. Underline appears on activation.
+**`button-link`** — 行内文本链接样式为微妙按钮。
+- 背景透明，文字 `{colors.ink}`，字体 `{typography.body-sm-medium}`，内边距 `8px 0`。激活时出现下划线。
 
-**`button-icon-circular`** — 36×36px circular 实用按钮( carousel 箭头、 共享、 复制) 。
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline}`, rounded `{rounded.full}`.
+**`button-icon-circular`** — 36×36px 圆形工具按钮（轮播箭头、分享、复制）。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.hairline}`，圆角 `{rounded.full}`。
 
-### 振动产品卡
+### 鲜明产品卡片
 
-**`product-card-coral`** — M2.7 - 托肯计划签名卡。
-- Background `{colors.brand-coral}`, text `{colors.on-dark}`, rounded `{rounded.hero}` (32px), padding `{spacing.xxl}`.
-- 主办 M2.7 以大块表示的字标记 `{typography.display-lg}` 白色标记线。
+**`product-card-coral`** — M2.7 / Token Plan 签名卡片。
+- 背景 `{colors.brand-coral}`，文字 `{colors.on-dark}`，圆角 `{rounded.hero}`（32px），内边距 `{spacing.xxl}`。
+- 包含 M2.7 标识，以巨大 `{typography.display-lg}` 显示，白色标语。
 
-**`product-card-magenta`** ——音乐 2.6 产品展示。
-- Background `{colors.brand-magenta}`, text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.xxl}`.
+**`product-card-magenta`** — 音乐 2.6 产品展示。
+- 背景 `{colors.brand-magenta}`，文字 `{colors.on-dark}`，圆角 `{rounded.hero}`，内边距 `{spacing.xxl}`。
 
-**`product-card-blue`** ——海路影视产品展示.
-- Background `{colors.brand-blue}`, text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.xxl}`.
+**`product-card-blue`** — Hailuo Video 产品展示。
+- 背景 `{colors.brand-blue}`，文字 `{colors.on-dark}`，圆角 `{rounded.hero}`，内边距 `{spacing.xxl}`。
 
-**`product-card-purple`** - 发言 2.8 /变种产品展示.
-- Background `{colors.brand-purple}`, text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.xxl}`.
+**`product-card-purple`** — 语音 2.8 / 变体产品展示。
+- 背景 `{colors.brand-purple}`，文字 `{colors.on-dark}`，圆角 `{rounded.hero}`，内边距 `{spacing.xxl}`。
 
-**`product-card-photo`** ——暗肖像产品卡(主页S).2 放置,视频-情绪产品).
-- Background `{colors.primary}` (black with overlaid product photo), text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.xxl}`.
+**`product-card-photo`** — 深色人像产品卡片（首页 S2 区域布局，视频情绪类产品）。
+- 背景 `{colors.primary}`（黑色叠加产品照片），文字 `{colors.on-dark}`，圆角 `{rounded.hero}`，内边距 `{spacing.xxl}`。
 
 ### 卡片与容器
 
-**`card-base`** 标准文件/地物卡。
-- Background `{colors.canvas}`, rounded `{rounded.xl}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.
+**`card-base`** — 标准文档/功能卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xl}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline}`。
 
-**`card-feature`** ——浅灰色上更安静的特色面板.
-- Background `{colors.surface}`, rounded `{rounded.xl}`, padding `{spacing.xxl}`.
+**`card-feature`** — 浅灰色背景上的静音功能面板。
+- 背景 `{colors.surface}`，圆角 `{rounded.xl}`，内边距 `{spacing.xxl}`。
 
-**`card-recommendation`** ——文档页脚中的"推荐阅读"瓦片.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.lg}`, border `1px solid {colors.hairline}`.
+**`card-recommendation`** — 文档页脚“推荐阅读”卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`，边框 `1px solid {colors.hairline}`。
 
-**`promo-cta-card`** — Bright orange "Refunds of 10%..." promo strip with embedded CTA pill.
-- Background `{colors.brand-coral}`, text `{colors.on-dark}`, rounded `{rounded.hero}`, padding `{spacing.section}`. Embedded button uses `button-tertiary` (white pill on coral) for the "Join Now" action.
+**`promo-cta-card`** — 明亮橙色“10%...退款”促销条，内嵌 CTA 胶囊按钮。
+- 背景 `{colors.brand-coral}`，文字 `{colors.on-dark}`，圆角 `{rounded.hero}`，内边距 `{spacing.section}`。嵌入按钮使用 `button-tertiary`（白色胶囊形搭配珊瑚色）实现“立即加入”操作。
 
-**`ai-product-tile`** ——AI产品矩阵网格中的白卡(代理,海路影视, MiniMax 音频。
-- Background `{colors.canvas}`, rounded `{rounded.xxxl}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`. Carries an icon/illustration top, title `{typography.card-title}`, description `{typography.body-sm}`.
+**`ai-product-tile`** — AI 产品矩阵网格中的白色卡片（Agent、Hailuo Video、MiniMax Audio）。
+- 背景 `{colors.canvas}`，圆角 `{rounded.xxxl}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline}`。包含顶部图标/插图，标题 `{typography.card-title}`，描述 `{typography.body-sm}`。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准文本字段.
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, height 40px.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.hairline}`，圆角 `{rounded.md}`，内边距 `{spacing.sm} {spacing.md}`，高度 40px。
 
-**`text-input-focused`** ——启动状态.
-- 边框切换到 `2px solid {colors.brand-blue-deep}`.
+**`text-input-focused`** — 已激活状态。
+- 边框切换为 `2px solid {colors.brand-blue-deep}`。
 
-**`text-input-error`** ——验证错误状态.
-- 边框切换到 `1px solid #d45656`; 匹配红色时下方错误标签 `{typography.body-sm}`.
+**`text-input-error`** — 验证错误状态。
+- 边框切换为 `1px solid #d45656`；错误标签位于下方，使用匹配的红色 `{typography.body-sm}`。
 
-**`search-pill`** ——文档上栏搜索字段.
-- Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, height 36px, border `1px solid {colors.hairline}`.
+**`search-pill`** — 文档顶部栏搜索框。
+- 背景 `{colors.surface}`，文字 `{colors.steel}`，字体 `{typography.body-sm}`，圆角 `{rounded.md}`，高度 36px，边框 `1px solid {colors.hairline}`。
 
-### 标签
+### 选项卡
 
-**`segmented-tab`** + **`segmented-tab-active`** — Underline-style tab navigation (Benchmark / Self-Evaluation / Multi-Agent Collaboration on the M2.7 page).
-- Inactive: text `{colors.steel}`, transparent background, padding `{spacing.md} {spacing.lg}`. Active: text shifts to `{colors.ink}`, 2px bottom border in `{colors.ink}`.
+**`segmented-tab`** + **`segmented-tab-active`** — 下划线样式标签导航（M2.7 页面的基准 / 自评 / 多智能体协作）。
+- 非激活状态：文本 `{colors.steel}`，透明背景，内边距 `{spacing.md} {spacing.lg}`。激活状态：文本变为 `{colors.ink}`，底部边框变为 2px，边框颜色为 `{colors.ink}`。
 
-**`pill-tab`** + **`pill-tab-active`** ——定价-页面标签导航(Token Plan / Audio订阅/视频包).
-- Inactive: background `{colors.canvas}`, text `{colors.steel}`, border `1px solid {colors.hairline}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.full}`.
-- 活动:背景 `{colors.primary}`文本中,请输入 `{colors.on-primary}`,没有边框(或匹配黑边框).
+**`pill-tab`** + **`pill-tab-active`** — 价格页标签导航（Token 计划 / 音频订阅 / 视频套餐）。
+- 未激活状态：背景 `{colors.canvas}`，文字 `{colors.steel}`，边框 `1px solid {colors.hairline}`，内边距 `{spacing.xs} {spacing.md}`，圆角 `{rounded.full}`。
+- 激活状态：背景 `{colors.primary}`，文字 `{colors.on-primary}`，无边框（或匹配的黑色边框）。
 
-### 徽章状态( S)
+### 标签与状态
 
-**`badge-success`** — Pale-green 证实徽章("Available","Active").
-- Background `{colors.success-bg}`, text `{colors.success-text}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-success`** — 浅绿色确认徽章（“可用”、“激活”）。
+- 背景 `{colors.success-bg}`，文字 `{colors.success-text}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-new`** ——珊瑚"NEW"/"活"药,用于新鲜释放.
-- Background `{colors.brand-coral}`, text `{colors.on-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-new`** — 珊瑚色“NEW”/“Live”胶囊按钮，用于新发布内容。
+- 背景 `{colors.brand-coral}`，文字 `{colors.on-dark}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-beta`** — Pale-blue "BETA"/信息药.
-- Background `{colors.brand-blue-200}`, text `{colors.brand-blue-deep}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-beta`** — 浅蓝色的“BETA”/信息型胶囊按钮。
+- 背景 `{colors.brand-blue-200}`，文字 `{colors.brand-blue-deep}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-code`** ——内置代码式芯片("Code","API").
-- Background `{colors.brand-blue-200}`, text `{colors.brand-blue-deep}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 6px`.
+**`badge-code`** — 行内代码风格的标签（"Code"，"API"）。
+- 背景 `{colors.brand-blue-200}`，文字 `{colors.brand-blue-deep}`，字体 `{typography.caption-bold}`，圆角 `{rounded.sm}`，内边距 `2px 6px`。
 
-**`promo-banner`** — Sticky black promotional strip ABOVE the top nav ("Invite & Earn — Rewards for Both!").
-- Background `{colors.primary}`, text `{colors.on-primary}`, typography `{typography.body-sm-medium}`, padding `{spacing.sm} {spacing.lg}`. Carries one-line copy with optional inline link.
+**`promo-banner`** — 粘性黑色促销条位于顶部导航条上方（"邀请并赚取 — 双方皆有奖励"）。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.body-sm-medium}`，内边距 `{spacing.sm} {spacing.lg}`。包含一行文案，可选内嵌链接。
 
 ### 数据表格
 
-**`data-table`** ——文献模型比较表.
-- Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, border `1px solid {colors.hairline}`.
+**`data-table`** — 文档模型对比表格。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，圆角 `{rounded.md}`，边框 `1px solid {colors.hairline}`。
 
-**`data-table-header`** ——数据表顶部头行.
-- Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.caption-bold}`, padding `{spacing.sm} {spacing.md}`.
+**`data-table-header`** — 数据表格的顶部表头行。
+- 背景 `{colors.surface}`，文字 `{colors.steel}`，字体 `{typography.caption-bold}`，内边距 `{spacing.sm} {spacing.md}`。
 
-**`data-table-row`** - 身体排队。
-- Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, padding `{spacing.md}`, bottom border `1px solid {colors.hairline-soft}`.
+**`data-table-row`** — 表体行。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，内边距 `{spacing.md}`，底部边框 `1px solid {colors.hairline-soft}`。
 
 ### 导航
 
-**顶端导航( 市场营销)** — Sticky 白色条形,带有标志,链接列表,以及右侧的CTA.
-- Background `{colors.canvas}`, height ~64px, bottom border `1px solid {colors.hairline-soft}`.
-- 左边 : MiniMax 单词标记+水平链接列表(Models,Product,API,Company).
-- 右:黑溢"Contact Us"+简写-溢出"Login".
+**顶部导航（营销）** — 粘性白色条，包含Logo、链接列表和右侧CTA。
+- 背景 `{colors.canvas}`，高度 ~64px，底部边框 `1px solid {colors.hairline-soft}`。
+- 左侧：MiniMax 字样标志 + 水平链接列表（Models, Product, API, Company）。
+- 右侧：黑色胶囊形“Contact Us” + 空心胶囊形“Login”。
 
-**顶端导航(文档/格式)** ——中线压缩导航. search-pill 和右侧账户/升级的CTA。
-- Background `{colors.canvas}`, height ~56px, with search-pill at center and "Documentation / Account / Subscribe" links + black-pill "Sign Up" right.
+**顶部导航（文档/平台）** — 压缩式导航，中心为搜索胶囊，右侧为账户/升级操作按钮。
+- 背景 `{colors.canvas}`，高度约 56px，中心放置搜索胶囊，包含“Documentation / Account / Subscribe”链接，右侧为黑色胶囊形“Sign Up”。
 
-**`sidebar-nav-item`** + **`sidebar-nav-item-active`** ——文献左侧栏链接条目.
-- Inactive: background transparent, text `{colors.charcoal}`, typography `{typography.body-sm}`, rounded `{rounded.sm}`, padding `{spacing.xs} {spacing.md}`.
-- 活动:背景 `{colors.surface}`文本中,请输入 `{colors.ink}`,打印 `{typography.body-sm-medium}`.
+**`sidebar-nav-item`** + **`sidebar-nav-item-active`** — 文档左侧栏链接条目。
+- 未激活状态：背景透明，文字 `{colors.charcoal}`，字体 `{typography.body-sm}`，圆角 `{rounded.sm}`，内边距 `{spacing.xs} {spacing.md}`。
+- 激活状态：背景 `{colors.surface}`，文本 `{colors.ink}`，字体样式 `{typography.body-sm-medium}`。
 
-**`doc-toc-item`** ——右排目录链接.
-- Background transparent, text `{colors.steel}`, typography `{typography.body-sm}`, padding `{spacing.xs} 0`. Active item color shifts to `{colors.ink}`.
+**`doc-toc-item`** — 右侧栏目录链接。
+- 背景透明，文字 `{colors.steel}`，字体 `{typography.body-sm}`，内边距 `{spacing.xs} 0`。激活项颜色变为 `{colors.ink}`。
 
 ### 标志性组件
 
-**`hero-band-marketing`** — Centered hero with massive 80px display + dual-CTA pair.
-- Layout: centered headline in `{typography.hero-display}` ({colors.ink}), centered subtitle in `{typography.subtitle}` ({colors.steel}), centered button row (`button-primary` + `button-secondary`).
+**`hero-band-marketing`** — 中心主视觉，包含巨大 80px 显示 + 双操作按钮组合。
+- 布局：`{typography.hero-display}`（{colors.ink}）中居中的标题，`{typography.subtitle}`（{colors.steel}）中居中的副标题，`button-primary` 与 `button-secondary` 中居中的按钮行。
 
-**`product-matrix-grid`** — 4- 充满活力的梯度产品卡的列横向卷轴(主页"Full-Stack Model Matrix").
-- Each tile uses one of the `product-card-*` variants (coral, magenta, blue, purple, photo).
-- 名片标题在 `{typography.display-lg}` (M2.7 单词标记)或 `{typography.heading-lg}` (音乐) 2.6).
-- 词条下方: 薄标签线 `{typography.body-sm}` 80% 白色不透明。
-- 右上角可选徽章 : `badge-new`.
-- Card heights are uniform (~360–400px); the row scrolls horizontally on mobile.
+**`product-matrix-grid`** — 4 列横向滚动的鲜艳渐变产品卡片（首页“全栈模型矩阵”）。
+- 每个卡片使用 `product-card-*` 的一种变体（珊瑚色、洋红色、蓝色、紫色、照片风格）。
+- 卡片标题使用 `{typography.display-lg}`（M2.7 字样）或 `{typography.heading-lg}`（Music 2.6）。
+- 词标下方：细线标语，`{typography.body-sm}` 80% 白色透明度。
+- 可选徽章置于右上角：`badge-new`。
+- 卡片高度统一（~360–400px）；在移动端行内水平滚动。
 
-**`ai-product-matrix`** — 4- 生机勃勃的矩阵下方白色产品瓦片的柱状网格(Agent / Haluo Video / Audio / Video).
-- Each tile is `ai-product-tile` chrome.
-- 顶部 : 100px- 全部插图区(往往为线条艺术图标或 3D标记。
-- 标题如下: `{typography.card-title}`,说明 `{typography.body-sm}` `{colors.steel}`.
+**`ai-product-matrix`** — 炫彩矩阵下方，白色产品卡片组成的 4 列网格（Agent / Hailuo Video / Audio / Video）。
+- 每个卡片为 `ai-product-tile` 铬色。
+- 顶部：100px 高的插画区域（通常为线稿图标或 3D 标记）。
+- 下方：标题用 `{typography.card-title}`，描述用 `{typography.body-sm}` `{colors.steel}`。
 
-**`docs-prose-block`** ——文件主要内容领域.
-- Max-width ~720px,以中心为中心。 `{typography.body-md}` `{colors.charcoal}` line-height 1.6.
-- 内置代码在 `{typography.body-md}` monospace 倒置为 `{colors.surface}` 和背景 `{rounded.xs}` 转角
+**`docs-prose-block`** — 文档主内容区域。
+- 最大宽度约 ~720px，居中显示。正文使用 `{typography.body-md}` `{colors.charcoal}` 行高 1.6。
+- 行内代码采用 `{typography.body-md}` 等宽字体后备，背景为 `{colors.surface}`，圆角为 `{rounded.xs}`。
 
-**`models-comparison-table`** ——文档表比较模型大小和特征.
-- 用途 `data-table` 界面框架。每行都带有一个模型名称(链接, in `{colors.ink}` body-sm-medium),一个描述栏(`{colors.charcoal}`),并设有特征弹出列表栏。
+**`models-comparison-table`** — 文档表格，对比模型尺寸与功能。
+- 使用 `data-table` 铬色。每行包含一个模型名称（链接化，使用 `{colors.ink}` body-sm-medium），一个描述列（`{colors.charcoal}`），以及功能列表列。
 
-**`testimonial-stat-row`** — Stats strip ("214,000+ Enterprise Clients & Developers", "0+ Countries Served").
-- 水平行数 4 统计单元格,每个单元格中有大量数字 `{typography.heading-lg}` `{colors.ink}` 和下面的标签 `{typography.body-sm}` `{colors.steel}`.
+**`testimonial-stat-row`** — 统计条带（“214,000+ 企业客户与开发者”，“0+ 服务国家”）。
+- 水平排列的 4 统计单元格，每个单元格包含一个大数字（`{typography.heading-lg}` `{colors.ink}`）和下方标签（`{typography.body-sm}` `{colors.steel}`）。
 
-**`footer-region`** —— 深黑坎岩多柱脚.
-- Background `{colors.footer-bg}`, padding `{spacing.section} {spacing.xxl}`.
-- 顶行 : MiniMax 词标("与每个人的智慧"标签线)和社会图标(X,Twitter, GitHub) , 编.
-- 体 : 4-栏目链接网格(研究/产品/API/公司/新闻).
-- 区头在 `{typography.body-sm-medium}` `{colors.on-dark}`.
+**`footer-region`** — 密集的黑色画布多列底部栏。
+- 背景 `{colors.footer-bg}`，内边距 `{spacing.section} {spacing.xxl}`。
+- 顶部行：MiniMax 标识（“intelligence with everyone”标语）及社交图标（X、Twitter、GitHub 等）。
+- 正文：4 列链接网格（研究 / 产品 / API / 公司 / 新闻）。
+- 每个节标题使用 `{typography.body-sm-medium}` `{colors.on-dark}`。
 
-**`footer-link`** ——页脚栏内个别链接条目.
-- Background transparent, text `{colors.muted}`, typography `{typography.body-sm}`, padding `{spacing.xxs} 0`. Active/visited states do not change color — only opacity shifts on activation.
+**`footer-link`** — 脚部列中的单个链接条目。
+- 背景透明，文字 `{colors.muted}`，字体 `{typography.body-sm}`，内边距 `{spacing.xxs} 0`。激活/访问状态不改变颜色——仅在激活时透明度变化。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到模型目录时，保持“白底高彩渐变卡片”的视觉层次。用于审计清单前，先复核信息密度与主操作的可见性。
 
+### 做
+- 使用 `{colors.primary}`（黑色）作为主要 CTA——它是品牌最显著的交互元素。
+- 仅在产品身份场景中使用产品品牌色（`{colors.brand-coral}`、`{colors.brand-magenta}`、`{colors.brand-blue}`、`{colors.brand-purple}`）——绝不用于普通按钮或文本。
+- 在同一视口内，将 `{rounded.hero}`（32px）渐变卡片与 `{rounded.xl}`（16px）白色卡片配对——圆角对比是视觉特征。
+- 将 `{rounded.full}` 应用于所有按钮、所有胶囊标签页、所有徽章。
+- 在首屏展示中使用 `{typography.hero-display}`（80px）搭配 -2px 字间距——绝不妥协行高或字间距。
+- 将每个模型/产品线视为独立的颜色身份。M2.7 为珊瑚色，音乐为洋红色， hailuo 为蓝色。这些是品牌分配，而非自由选择。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 使用 `{colors.primary}` (black)作为主导CTA——它是该品牌最可识别的互动元素.
-- 储备产品品牌颜色(`{colors.brand-coral}`, `{colors.brand-magenta}`, `{colors.brand-blue}`, `{colors.brand-purple}`仅供产品识别时刻使用——绝不供一般按钮或文本使用。
-- Pair `{rounded.hero}` (32px) gradient cards with `{rounded.xl}` (16px) white cards in the same viewport — the radius contrast is the visual signature.
-- 应用 `{rounded.full}` 每一个按钮,每一个胶囊形,每一个徽章。
-- Use `{typography.hero-display}` (80px) with -2px letter-spacing for hero displays — never compromise the leading or letter-spacing.
-- Treat each model/product line as a distinct color identity. M2.7 is coral, Music is magenta, Hailuo is blue. These are brand assignments, not free choices.
-
-### 应避免的做法
-- Don't use brand-coral or brand-magenta on body text or large surfaces — they lose meaning when overused.
-- Don't soften corners on buttons (anything less than `{rounded.full}`); the pill is a brand signature.
-- Don't introduce a second display typeface; DM Sans handles every role.
-- Don't reduce hero leading below 1.10 — the brand needs that breathing room on the 80px display.
-- Don't apply heavy shadows on white cards; flat-with-borders is the documentation default.
-- Don't put gradient backgrounds on standard buttons; gradients are reserved for product-card identity moments.
+### 不做
+- 不要在正文或大面积背景上使用品牌珊瑚色或品牌洋红色 —— 过度使用会失去其意义。
+- 不要对按钮圆角进行软化（任何小于 `{rounded.full}` 的情况）；胶囊形是品牌标志。
+- 不要引入第二种显示字体；DM Sans 负责所有角色。
+- 不要将首屏行距减少到低于 1.10 —— 品牌在 80px 显示中需要这样的留白空间。
+- 不要在白色卡片上使用重影；带边框的平铺是文档默认样式。
+- 不要在标准按钮上使用渐变背景；渐变仅保留用于产品卡片的标识时刻。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile (small) | < 480px | Single column. Hero drops to 40px. Pill nav collapses to hamburger. Product matrix horizontal-scroll. Footer 1-column accordion. |
-| Mobile (large) | 480 – 767px | Same as small but AI product matrix renders 2-up. |
-| Tablet | 768 – 1023px | 2-column AI product matrix. Pill-tab nav returns. Documentation sidebar collapses to drawer. |
-| Desktop | 1024 – 1279px | Full 4-column product matrix; 3-column docs grid (sidebar / body / TOC). |
-| Wide Desktop | ≥ 1280px | Wider hero gutters, larger product photography, fixed 220px sidebar. |
+| 移动端（小屏） | < 480px | 单列布局。首屏内容下移至 40px。胶囊导航收起为汉堡菜单。产品矩阵横向滚动。页脚 1 列折叠面板。|
+| 移动端（大屏） | 480 – 767px | 与小屏相同，但 AI 产品矩阵渲染 2 列以上。|
+| 平板 | 768 – 1023px | 2 列 AI 产品矩阵。胶囊标签导航恢复。文档侧边栏收起为抽屉。|
+| 台式机 | 1024 – 1279px | 完整的 4 列产品矩阵；3 列文档网格（侧边栏 / 正文 / 目录）。|
+| 宽屏台式机 | ≥ 1280px | 更宽的首屏栏间距，更大的产品图片，固定 220px 侧边栏。|
 
-### 触控区域
-- 胶囊形按钮渲染到 38–40px 有效高度—— 颠峰至 44px 移动通过垫装操作。
-- Circular 图标按钮 : 36×36px 桌面 – 数据 44×44px 手机上,我刚从电话里找到的
-- 格式输入提供时间 40px 高度; 凸起到 44px 手机上,我刚从电话里找到的
-- 侧边栏导航项渲染于 ~32px 高的, 颠倒到 44px 移动抽屉里
+### 触摸目标
+- 胶囊形按钮在 38–40px 有效高度下渲染 — 通过内边距覆盖在移动端提升至 44px。
+- 圆形图标按钮：36×36px 桌面端 → 44×44px 移动端。
+- 表单输入项在 40px 高度下渲染；移动端提升至 44px。
+- 侧边栏导航项在 ~32px 高度下渲染 — 移动端抽屉中提升至 44px。
 
-### 窄屏布局调整
-- **宣传旗** 保持全宽; 崩溃为单行 。 < 480px 与短调。
-- **顶端导航** 下级 1024px 崩溃到汉堡; 水平链接移动到抽屉中。
-- **Documentation grid**: 3-column desktop → sidebar-drawer at < 1024px → single-column with collapsible sidebar at < 768px.
-- **产品矩阵**: 4-列式桌面 ~ 水平滚动 at < 1024px (木马式的带扣点).
-- **AI 产品矩阵**: 4-栏目 – 2- 柱子在平板上 – 。 1- 移动栏杆。
-- **首屏打字技术**: `{typography.hero-display}` (80px) → 56px 时 间 < 1024px → 40px 时 间 < 768px → 32px 时 间 < 480px.
-- **点条**: 4-栏目 – 2×2 时 间 < 768px → 1- 栏目在 < 480px.
+### 压缩策略
+- **促销横幅** 保持全宽；在 < 480px 时收缩为单行并截断。
+- **顶部导航** 在 1024px 以下时收缩为汉堡菜单；水平链接移入抽屉。
+- **文档网格**：3 列桌面端 → 在 < 1024px 时转为侧边栏抽屉 → 在 < 768px 时转为单列搭配可折叠侧边栏。
+- **产品矩阵**：4 列桌面端 → 在 < 1024px 时转为横向滚动（轮播式，带定位点）。
+- **AI 产品矩阵**：4 列 → 在平板端转为 2 列 → 在移动端转为 1 列。
+- **首屏文字**：`{typography.hero-display}` (80px) → 在 < 1024px 时为 56px → 在 < 768px 时为 40px → 在 < 480px 时为 32px。
+- **数据条**：4 列 → 在 < 768px 时为 2×2 → 在 < 480px 时为 1 列。
 
-### 图片适配
-- 产品卡图像使用带有内部梯度叠加的图片内容;懒惰的负载在折叠下方.
-- AI产品瓦片插图基于SVG;在所有断点上保持简洁.
-- Avatar imagery in testimonials uses 1:1 aspect ratio with `{rounded.full}` masking.
+### 图片行为
+- 产品卡片图片采用摄影内容并叠加内部渐变层；折叠部分懒加载。
+- AI 产品卡片插图基于 SVG 实现；在所有断点下均保持清晰。
+- 评测中的头像图片采用 1:1 的宽高比，并使用 `{rounded.full}` 进行遮罩。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次关注一个组件,系统内部一致性很高.
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{component-name}-pressed`, `{rounded.full}`)——不要用句子解释.
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后,以获取断裂的反差和对比问题。
-4. Add new variants as separate `components:` entries (`-pressed`, `-disabled`, `-active`).
-5. 默认为 `{typography.body-md}` 身体和身体的 `{typography.subtitle}` 标题下移 `hero-display → display-lg → heading-lg → heading-md → heading-sm`.
-6. 保持品牌颜色(口服、红酒、蓝色、紫色) product-card 身份。如果一个品牌颜色出现在标准按钮或通用表面,请询问它是否赢得了该表面。
-7. 胶囊形形状的按钮( $`{rounded.full}`总是; 平方按钮在此语言中表示“ 第三方部件 ” 。
+1. 一次只聚焦一个组件。系统具有高度的内部一致性。
+2. 直接引用组件名称和令牌 (`{colors.primary}`, `{component-name}-pressed`, `{rounded.full}`) — 不得 paraphrase。
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md` 以检测断开的引用和对比度问题。
+4. 新变体作为独立的 `components:` 条目添加 (`-pressed`, `-disabled`, `-active`)。
+5. 正文默认使用 `{typography.body-md}`，强调内容使用 `{typography.subtitle}`。标题层级递减 `hero-display → display-lg → heading-lg → heading-md → heading-sm`。
+6. 保持品牌色（珊瑚色、洋红色、蓝色、紫色）仅用于产品卡片的标识。若品牌色出现在标准按钮或通用界面中，需确认该颜色是否应拥有此界面。
+7. 按钮采用胶囊形（`{rounded.full}`）始终；方形按钮在此语言中表示“第三方组件”。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- 特定的暗模符值(canvas,表面,墨水,细边线)在这些页面上不浮出水面;品牌尚未运出已公布的暗模盘.
-- Animation/transition timings are not extracted; recommend 150–200ms ease for hover/focus state transitions.
-- 形式验证成功状态没有被明确记录到默认之外——按照标准绿色边界+成功徽章模式执行.
-- 代码语法在文件内突出调色板没有正式化;文档样本以系统默认显示 monospace 和最小的颜色。
+- 深色模式的特定 token 值（画布、界面底色、文字色、细线）未在这些页面中展示；品牌尚未发布正式的深色模式配色方案。
+- 动画/过渡时长未被提取；建议使用 150–200ms 的缓动效果用于悬停和聚焦状态的过渡。
+- 表单验证成功状态仅在默认值范围内被体现——应实施标准的绿色边框加成功徽标模式。
+- 文档中的代码语法高亮配色未标准化；文档示例使用系统默认等宽字体并仅进行基础着色。
 
 ## 设计词元原值
 

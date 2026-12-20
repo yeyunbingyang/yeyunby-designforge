@@ -1,30 +1,26 @@
 # Runway · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　让电影画幅占据主视野，黑白工具贴近边缘，时间码使用稳定的数字宽度。
 
+Runway 的界面是一个电影镜头被转化为网站——一种深色、编辑风格、电影级制作的设计，其中全屏摄影与视频本身就是主要的 UI 元素。这并非典型的科技产品页面；而是一份 AI 驱动创意的视觉宣言。每个部分都像电影中的一个镜头：戏剧性的光影、壮阔的风景，以及被高质量影像捕捉到的亲密人类瞬间，这些画面主导了视口。
 
+整套设计只使用 abcNormal。这款简洁的几何无衬线字体覆盖从 48px 展示标题到 11px 全大写标签的所有场景。统一的字体让图像成为视觉主角。标题行高紧凑（1.0），使用负字距（-0.9px 至 -1.2px），文字紧密排列，像电影片名。
 
-**保留英文原文 · 待复核**
+Runway的独特之处在于其对视觉内容作为设计核心的完全承诺。它不使用图标或图表来展示功能，而是直接呈现真实的AI生成和AI增强的图像——汽车穿越电影般的风景、艺术肖像、建筑渲染图。界面本身几乎消失：极简的边框、无阴影、微妙的冷灰色文字，以及以深色为主调的配色方案，将焦点完全集中在摄影上。
 
-Runway's interface is a cinematic reel brought to life as a website — a dark, editorial, film-production-grade design where full-bleed photography and video ARE the primary UI elements. This is not a typical tech product page; it's a visual manifesto for AI-powered creativity. Every section feels like a frame from a film: dramatic lighting, sweeping landscapes, and intimate human moments captured in high-quality imagery that dominates the viewport.
-
-The design language is built on a single typeface — abcNormal — a clean, geometric sans-serif that handles everything from 48px display headlines to 11px uppercase labels. This single-font commitment creates an extreme typographic uniformity that lets the visual content speak louder than the text. Headlines use tight line-heights (1.0) with negative letter-spacing (-0.9px to -1.2px), creating compressed text blocks that feel like film titles rather than marketing copy.
-
-What makes Runway distinctive is its complete commitment to visual content as design. Rather than illustrating features with icons or diagrams, Runway shows actual AI-generated and AI-enhanced imagery — cars driving through cinematic landscapes, artistic portraits, architectural renders. The interface itself retreats into near-invisibility: minimal borders, zero shadows, subtle cool-gray text, and a dark palette that puts maximum focus on the photography.
-
-**Key Characteristics:**
-- Cinematic full-bleed photography and video as primary UI elements
-- Single typeface system: abcNormal for everything from display to micro labels
-- Dark-dominant palette with cool-toned neutrals (#767d88, #7d848e)
-- Zero shadows, minimal borders — the interface is intentionally invisible
-- Tight display typography (line-height 1.0) with negative tracking (-0.9px to -1.2px)
-- Uppercase labels with positive letter-spacing for navigational structure
-- Weight 450 (unusual intermediate) for small uppercase text — precision craft
-- Editorial magazine layout with mixed-size image grids
+**关键特性：**
+- 电影级全屏摄影与视频作为主要UI元素
+- 单一字体系统：abcNormal，适用于从显示标题到微标签的一切场景
+- 以深色为主调的配色方案，搭配冷色调中性色（#767d88，#7d848e）
+- 无阴影，极简边框——界面刻意保持不可见
+- 紧凑的显示字体（行高 1.0），负字距（-0.9px 到 -1.2px）
+- 大写标签，正向字间距，用于导航结构
+- 字重 450（不寻常的中间值）用于小写大写文本——精准工艺
+- 杂志编辑布局，混合尺寸的图片网格
 
 ## 配色
 
@@ -51,33 +47,31 @@ What makes Runway distinctive is its complete commitment to visual content as de
 | `palette-17` | `#0c0c0c` | `原文色板` |
 | `palette-18` | `#999999` | `原文色板` |
 
-**保留英文原文 · 待复核**
+### 主要颜色
+- **Runway Black** (`#000000`)：页面主背景和最高强调文本
+- **Deep Black** (`#030303`)：几乎不可察觉的变体，用于分层深色表面
+- **Dark Surface** (`#1a1a1a`)：卡片背景和提升的深色容器
+- **Pure White** (`#ffffff`)：深色表面上的主文本及浅色区域背景
 
-### Primary
-- **Runway Black** (`#000000`): The primary page background and maximum-emphasis text.
-- **Deep Black** (`#030303`): A near-imperceptible variant for layered dark surfaces.
-- **Dark Surface** (`#1a1a1a`): Card backgrounds and elevated dark containers.
-- **Pure White** (`#ffffff`): Primary text on dark surfaces and light-section backgrounds.
+### 界面底色与背景
+- **Near White** (`#fefefe`)：最浅的表面——几乎与纯白无法区分
+- **Cool Cloud** (`#e9ecf2`)：浅色区域背景，带有冷蓝灰色调
+- **Border Dark** (`#27272a`)：深色模式下的单一边框颜色——几乎不可见的边界
 
-### Surface & Background
-- **Near White** (`#fefefe`): The lightest surface — barely distinguishable from pure white.
-- **Cool Cloud** (`#e9ecf2`): Light section backgrounds with a cool blue-gray tint.
-- **Border Dark** (`#27272a`): The single dark-mode border color — barely visible containment.
+### 中性色与文本
+- **Charcoal** (`#404040`)：浅色表面上的主正文文本和次级文本
+- **Near Charcoal** (`#3f3f3f`)：稍浅的变体，用于深色区域的次级文本
+- **Cool Slate** (`#767d88`): 二级正文文字——一种明显偏蓝灰的冷中性色。
+- **Mid Slate** (`#7d848e`): 三级文字，元数据描述。
+- **Muted Gray** (`#a7a7a7`): 弱化内容，时间戳。
+- **Cool Silver** (`#c9ccd1`): 浅色边框和分隔线。
+- **Light Silver** (`#d0d4d4`): 最浅的边框/分隔线变体。
+- **Tailwind Gray** (`#6b7280`): 标准 Tailwind 中性色，用于补充性文字。
+- **Dark Link** (`#0c0c0c`): 最深的链接文字——几乎为黑色。
+- **Footer Gray** (`#999999`): 页脚链接和极度弱化的内容。
 
-### Neutrals & Text
-- **Charcoal** (`#404040`): Primary body text on light surfaces and secondary text.
-- **Near Charcoal** (`#3f3f3f`): Slightly lighter variant for dark-section secondary text.
-- **Cool Slate** (`#767d88`): Secondary body text — a distinctly blue-gray cool neutral.
-- **Mid Slate** (`#7d848e`): Tertiary text, metadata descriptions.
-- **Muted Gray** (`#a7a7a7`): De-emphasized content, timestamps.
-- **Cool Silver** (`#c9ccd1`): Light borders and dividers.
-- **Light Silver** (`#d0d4d4`): The lightest border/divider variant.
-- **Tailwind Gray** (`#6b7280`): Standard Tailwind neutral for supplementary text.
-- **Dark Link** (`#0c0c0c`): Darkest link text — nearly black.
-- **Footer Gray** (`#999999`): Footer links and deeply muted content.
-
-### Gradient System
-- **None in the interface.** Visual richness comes entirely from photographic content — AI-generated and enhanced imagery provides all the color and gradient the design needs. The interface itself is intentionally colorless.
+### 渐变系统
+- **界面中无颜色。** 视觉丰富度完全来自摄影内容——AI 生成并增强的图像提供了设计所需的所有色彩和渐变。界面本身刻意保持无色。
 
 ## 字体排版
 
@@ -87,33 +81,31 @@ What makes Runway distinctive is its complete commitment to visual content as de
 |---|---|---|---|---|---|
 | `heading` | `abcNormal` | `48px` | `400` | `1.0` | `-1.2px` |
 
-**保留英文原文 · 待复核**
+### 字体族
+- **通用**：`abcNormal`，降级方案：`abcNormal Fallback`
 
-### Font Family
-- **Universal**: `abcNormal`, with fallback: `abcNormal Fallback`
+*注意：abcNormal 是一款自定义的几何无衬线字体。对外部实现，Inter 或 DM Sans 可作为近似替代。*
 
-*Note: abcNormal is a custom geometric sans-serif. For external implementations, Inter or DM Sans serve as close substitutes.*
+### 层级
 
-### Hierarchy
-
-| Role | Font | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字体 | 大小 | 字重 | 行高 | 字间距 | 说明 |
 |------|------|------|--------|-------------|----------------|-------|
-| Display / Hero | abcNormal | 48px (3rem) | 400 | 1.00 (tight) | -1.2px | Maximum size, film-title presence |
-| Section Heading | abcNormal | 40px (2.5rem) | 400 | 1.00–1.10 | -1px to 0px | Feature section titles |
-| Sub-heading | abcNormal | 36px (2.25rem) | 400 | 1.00 (tight) | -0.9px | Secondary section markers |
-| Card Title | abcNormal | 24px (1.5rem) | 400 | 1.00 (tight) | normal | Article and card headings |
-| Feature Title | abcNormal | 20px (1.25rem) | 400 | 1.00 (tight) | normal | Small headings |
-| Body / Button | abcNormal | 16px (1rem) | 400–600 | 1.30–1.50 | -0.16px to normal | Standard body, nav links |
-| Caption / Label | abcNormal | 14px (0.88rem) | 500–600 | 1.25–1.43 | 0.35px (uppercase) | Metadata, section labels |
-| Small | abcNormal | 13px (0.81rem) | 400 | 1.30 (tight) | -0.16px to -0.26px | Compact descriptions |
-| Micro / Tag | abcNormal | 11px (0.69rem) | 450 | 1.30 (tight) | normal | Uppercase tags, tiny labels |
+| 展示 / 首屏主视觉 | abcNormal | 48px (3rem) | 400 | 1.00 (紧凑) | -1.2px | 最大尺寸，电影标题存在性 |
+| 小节标题 | abcNormal | 40px (2.5rem) | 400 | 1.00–1.10 | -1px 到 0px | 特色小节标题 |
+| 副标题 | abcNormal | 36px (2.25rem) | 400 | 1.00 (紧凑) | -0.9px | 次级部分标记 |
+| 卡片标题 | abcNormal | 24px (1.5rem) | 400 | 1.00 (紧凑) | 正常 | 文章和卡片标题 |
+| 功能标题 | abcNormal | 20px (1.25rem) | 400 | 1.00 (紧凑) | 正常 | 小标题 |
+| 正文 / 按钮 | abcNormal | 16px (1rem) | 400–600 | 1.30–1.50 | -0.16px 到 正常 | 标准正文、导航链接 |
+| 标注 / 标签 | abcNormal | 14px (0.88rem) | 500–600 | 1.25–1.43 | 0.35px (大写) | 元数据、部分标签 |
+| 小字号 | abcNormal | 13px (0.81rem) | 400 | 1.30 (紧凑) | -0.16px 到 -0.26px | 紧凑描述 |
+| 微小 / 标签 | abcNormal | 11px (0.69rem) | 450 | 1.30 (紧凑) | 正常 | 大写标签、极小标签 |
 
-### Principles
-- **One typeface, complete expression**: abcNormal handles every text role. The design achieves variety through size, weight, case, and letter-spacing rather than font-family switching.
-- **Tight everywhere**: Nearly every size uses line-height 1.0–1.30 — even body text is relatively compressed. This creates a dense, editorial feel.
-- **Weight 450 — the precision detail**: Some small uppercase labels use weight 450, an uncommon intermediate between regular (400) and medium (500). This micro-craft signals typographic sophistication.
-- **Negative tracking as default**: Even body text uses -0.16px to -0.26px letter-spacing, keeping everything slightly tighter than default.
-- **Uppercase as structure**: Labels at 14px and 11px use `text-transform: uppercase` with positive letter-spacing (0.35px) to create navigational signposts that contrast with the tight lowercase text.
+### 排版原则
+- **一种字体，完整表达**：abcNormal 覆盖所有文本角色。设计通过字号、字重、大小写和字间距的变化实现多样性，而非切换字体族。
+- **处处紧凑**：几乎所有字号均使用行高 1.0–1.30 —— 即使正文文本也相对压缩。这营造出密集、编辑性的视觉感受。
+- **字重 450 — 精细细节**：部分小写大写字母使用字重 450，这是介于常规（400）与中等（500）之间一个不常见的中间值。这种微调细节体现了排版的精巧性。
+- **默认负字距**：即使正文文本也采用 -0.16px 到 -0.26px 的字间距，使整体略紧于默认值。
+- **大写作为结构**：14px 和 11px 位置的标签使用 `text-transform: uppercase` 并带有正字距（0.35px），形成导航标识，与紧凑的小写文本形成对比。
 
 ## 组件与状态
 
@@ -123,57 +115,55 @@ What makes Runway distinctive is its complete commitment to visual content as de
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-4}` |
 
-**保留英文原文 · 待复核**
+### 按钮
+- 文字：字重 600，14px abcNormal
+- 背景：可能透明或深色，边框极简
+- 圆角：较小（4px），用于类似按钮的链接
+- 按钮设计极为克制——未检测到厚重填充或边框
+- 交互元素融入编辑内容流中
 
-### Buttons
-- Text: weight 600 at 14px abcNormal
-- Background: likely transparent or dark, with minimal border
-- Radius: small (4px) for button-like links
-- The button design is extremely restrained — no heavy fills or borders detected
-- Interactive elements blend into the editorial flow
+### 卡片与容器
+- 背景：透明或深色底面（`#1a1a1a`）
+- 边框：`1px solid #27272a`（深色模式）——几乎不可见的边界
+- 圆角：功能元素为较小（4–8px）；警示类容器为 16px
+- 阴影：零——所有元素均无阴影
+- 卡片以摄影图像为主——图像即为卡片本身
 
-### Cards & Containers
-- Background: transparent or Dark Surface (`#1a1a1a`)
-- Border: `1px solid #27272a` (dark mode) — barely visible containment
-- Radius: small (4–8px) for functional elements; 16px for alert-style containers
-- Shadow: zero — no shadows on any element
-- Cards are primarily photographic — the image IS the card
+### 导航
+- 水平导航极简——透明覆盖首屏内容
+- 标志：Runway 字体标志，白色/黑色
+- 链接：abcNormal 在 16px，字重 400–600
+- 悬停时：文字变为白色或更高透明度
+- 非常微妙——设计目的是不与视觉内容竞争
 
-### Navigation
-- Minimal horizontal nav — transparent over hero content
-- Logo: Runway wordmark in white/black
-- Links: abcNormal at 16px, weight 400–600
-- Hover: text shifts to white or higher opacity
-- Extremely subtle — designed to not compete with visual content
+### 图片处理规范
+- 全屏沉浸式电影摄影与视频占据主导
+- AI 生成内容以大尺寸作为主要视觉元素展示
+- 不同尺寸的图片网格构成杂志式编排布局
+- 在首屏图片上叠加深色遮罩以提升文字可读性
+- 产品截图带有轻微圆角 (8px)
 
-### Image Treatment
-- Full-bleed cinematic photography and video dominate
-- AI-generated content shown at large scale as primary visual elements
-- Mixed-size image grids creating editorial magazine layouts
-- Dark overlays on hero images for text readability
-- Product screenshots with subtle rounded corners (8px)
+### 独特组件
 
-### Distinctive Components
+**电影感首屏**
+- 全视口图片或视频搭配文字叠加
+- 标题使用 48px abcNormal，深色背景上为白色
+- 图片始终为电影级品质——电影级构图
 
-**Cinematic Hero**
-- Full-viewport image or video with text overlay
-- Headline in 48px abcNormal, white on dark imagery
-- The image is always cinematic quality — film-grade composition
+**研究文章卡片**
+- 以摄影作品为缩略图并标注文章标题
+- 混合尺寸网格布局（大尺寸主打 + 小尺寸辅助）
+- 简洁的文字叠加或图片下方的图注样式
 
-**Research Article Cards**
-- Photographic thumbnails with article titles
-- Mixed-size grid layout (large feature + smaller supporting)
-- Clean text overlay or below-image caption style
+**信任条**
+- 公司Logo（涵盖各行业的领先组织）
+- 简洁的单色处理
+- 水平布局，间距充足
 
-**Trust Bar**
-- Company logos (leading organizations across industries)
-- Clean, monochrome treatment
-- Horizontal layout with generous spacing
-
-**Mission Statement**
-- "We are building AI to simulate the world through imagination, art and aesthetics"
-- On a dark background with white text
-- The emotional close — artistic and philosophical
+**使命宣言**
+- “我们正在构建AI，通过想象、艺术与美学来模拟世界”
+- 背景为深色，文字为白色
+- 情感收尾——具有艺术性与哲学性
 
 ## 布局与间距
 
@@ -191,146 +181,128 @@ What makes Runway distinctive is its complete commitment to visual content as de
 | `space-48` | `48px` |
 | `space-64` | `64px` |
 
-**保留英文原文 · 待复核**
+### 间距系统
+- 基础单位：8px
+- 字体大小：4px，6px，8px，12px，16px，20px，24px，28px，32px，48px，64px，78px
+- 模块纵向间距：充裕（48–78px）
+- 组件间距：16–24px
 
-### Spacing System
-- Base unit: 8px
-- Scale: 4px, 6px, 8px, 12px, 16px, 20px, 24px, 28px, 32px, 48px, 64px, 78px
-- Section vertical spacing: generous (48–78px)
-- Component gaps: 16–24px
+### 网格与容器
+- 最大容器宽度：最多 1600px（影院级宽度）
+- 首屏主视觉：全视口，边缘到边缘
+- 内容区块：居中，带有充足的边距
+- 图片网格：不对称，杂志风格混合尺寸
+- 底部栏：全宽深色区块
 
-### Grid & Container
-- Max container width: up to 1600px (cinema-wide)
-- Hero: full-viewport, edge-to-edge
-- Content sections: centered with generous margins
-- Image grids: asymmetric, magazine-style mixed sizes
-- Footer: full-width dark section
+### 空白空间设计哲学
+- **影院级呼吸感**：各区块之间的大垂直间距营造出滚动体验，仿佛在观看场景切换。
+- **图片替代空白空间**：其他网站使用空白区域，Runway则用摄影图片填充。视觉内容本身就是呼吸空间。
+- **编辑网格的不对称性**：图像网格采用刻意变化的尺寸——大尺寸主图搭配小尺寸辅助图，形成视觉节奏。
 
-### Whitespace Philosophy
-- **Cinema-grade breathing**: Large vertical gaps between sections create a scrolling experience that feels like watching scenes change.
-- **Images replace whitespace**: Where other sites use empty space, Runway fills it with photography. The visual content IS the breathing room.
-- **Editorial grid asymmetry**: The image grid uses intentionally varied sizes — large hero images paired with smaller supporting images, creating visual rhythm.
-
-### Border Radius Scale
-- Sharp (4px): Buttons, small interactive elements
-- Subtle (6px): Links, small containers
-- Comfortable (8px): Standard containers, image cards
-- Generous (16px): Alert-style containers, featured elements
+### 圆角尺寸层级
+- 明锐 (4px)：按钮、小型交互元素
+- 轻盈 (6px)：链接、小型容器
+- 舒适 (8px)：标准容器、图片卡片
+- 宽裕 (16px)：提示类容器、重点元素
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**保留英文原文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |-------|-----------|-----|
-| Flat (Level 0) | No shadow, no border | Everything — the dominant state |
-| Bordered (Level 1) | `1px solid #27272a` | Alert containers only |
-| Dark Section (Level 2) | Dark bg (#000000 / #1a1a1a) with light text | Hero, features, footer |
-| Light Section (Level 3) | White/Cool Cloud bg with dark text | Content sections, research |
+| 平面（级别 0） | 无阴影，无边框 | 所有内容——主导状态 |
+| 带边框（级别 1） | `1px solid #27272a` | 仅提示类容器 |
+| 深色区块（级别 2） | 深色背景 (#000000 / #1a1a1a)，浅色文字 | 主视觉、重点内容、页脚 |
+| 浅色区块（级别 3） | 白色/冷云背景，深色文字 | 内容区块、研究部分 |
 
-**Shadow Philosophy**: Runway uses **zero shadows**. This is a film-production design decision — in cinema, depth comes from lighting, focus, and composition, not drop shadows. The interface mirrors this philosophy: depth is communicated through dark/light section alternation, photographic depth-of-field, and overlay transparency — never through CSS box-shadow.
+**影子哲学**：Runway 采用 **零阴影**。这是电影制作的设计决策——在电影中，深度来自光影、对焦和构图，而非投影阴影。界面遵循这一理念：深度通过明暗区域交替、摄影景深和图层透明度来传达，绝不会通过 CSS 盒阴影实现。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到影像作品时，保持“黑白电影编辑风”的视觉层次。用于复杂表单前，先复核信息密度与主操作的可见性。
 
+### 做
+- 以全屏电影摄影作为主要视觉元素
+- 所有文本使用 abcNormal — 保持单一字体的承诺
+- 保持显示行高为 1.0，并使用负字间距以实现电影标题的密度
+- 使用冷灰中性色系（#767d88，#7d848e）作为次要文本颜色
+- 保持零阴影——深度来自摄影和区域背景
+- 导航标签使用大写并搭配字间距（14px，0.35px 间距）
+- 应用较小的圆角（4–8px）——设计并非胶囊形
+- 让视觉内容（图片、视频）主导——界面应完全隐形
+- 微标签使用字重 450 — 精度至关重要
 
-
-**保留英文原文 · 待复核**
-
-### Do
-- Use full-bleed cinematic photography as the primary visual element
-- Use abcNormal for all text — maintain the single-typeface commitment
-- Keep display line-heights at 1.0 with negative letter-spacing for film-title density
-- Use the cool-gray neutral palette (#767d88, #7d848e) for secondary text
-- Maintain zero shadows — depth comes from photography and section backgrounds
-- Use uppercase with letter-spacing for navigational labels (14px, 0.35px spacing)
-- Apply small border-radius (4–8px) — the design is NOT pill-shaped
-- Let visual content (photos, videos) dominate — the UI should be invisible
-- Use weight 450 for micro labels — the precision matters
-
-### Don't
-- Don't add decorative colors to the interface — the only color comes from photography
-- Don't use heavy borders or shadows — the interface must be nearly invisible
-- Don't use pill-shaped radius — Runway's geometry is subtly rounded, not circular
-- Don't use bold (700+) weight — 400–600 is the full range, with 450 as a precision tool
-- Don't compete with the visual content — text overlays should be minimal and restrained
-- Don't use gradient backgrounds in the interface — gradients exist only in photography
-- Don't use more than one typeface — abcNormal handles everything
-- Don't use body line-height above 1.50 — the tight, editorial feel is core
-- Don't reduce image quality — cinematic photography IS the design
+### 不做
+- 不在界面中添加装饰性颜色——唯一来自摄影的颜色
+- 不使用厚重的边框或阴影 — 接口必须几乎不可见
+- 不使用胶囊形圆角 — Runway 的几何形状是微妙圆润，而非圆形
+- 不使用粗体（700+）字重 — 400–600 是完整范围，450 作为精确工具
+- 不与视觉内容竞争 — 文字叠加应保持极简和克制
+- 不使用界面中的渐变背景 — 渐变仅存在于摄影中
+- 不使用超过一种字体 — abcNormal 负责一切
+- 不使用正文行高超过 1.50 — 紧凑、编辑性的风格是核心
+- 不降低图像质量 — 电影级摄影就是设计本身
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**保留英文原文 · 待复核**
-
-### Breakpoints
-| Name | Width | Key Changes |
+### 断点
+| 名称 | 宽度 | 关键变更 |
 |------|-------|-------------|
-| Mobile | <640px | Single column, stacked images, reduced hero text |
-| Tablet | 640–768px | 2-column image grids begin |
-| Small Desktop | 768–1024px | Standard layout |
-| Desktop | 1024–1280px | Full layout, expanded hero |
-| Large Desktop | 1280–1600px | Maximum cinema-width container |
+| 移动端 | <640px | 单列布局，堆叠图片，减少首屏文字 |
+| 平板 | 640–768px | 2 列图片网格开始 |
+| 小型桌面 | 768–1024px | 标准布局 |
+| 桌面 | 1024–1280px | 完整布局，扩展首屏内容 |
+| 大型桌面 | 1280–1600px | 最大电影宽度容器 |
 
-### Touch Targets
-- Navigation links at comfortable 16px
-- Article cards serve as large touch targets
-- Buttons at 14px weight 600 with adequate padding
+### 触摸目标
+- 导航链接在舒适度的 16px 处
+- 文章卡片作为大尺寸触控目标
+- 按钮使用 14px 字重 600，并具有足够的内边距
 
-### Collapsing Strategy
-- **Navigation**: Collapses to hamburger on mobile
-- **Hero**: Full-bleed maintained, text scales down
-- **Image grids**: Multi-column → 2-column → single column
-- **Research articles**: Feature-size cards → stacked full-width
-- **Trust logos**: Horizontal scroll or reduced grid
+### 压缩策略
+- **导航**：在移动端折叠为汉堡菜单
+- **首屏主视觉**：保持全屏展示，文字缩放
+- **图片网格**：多列 → 2 列 → 单列
+- **研究文章**：大卡片尺寸 → 堆叠全宽
+- **信任标志**：横向滚动或减少网格列数
 
-### Image Behavior
-- Cinematic images scale proportionally
-- Full-bleed hero maintained across all sizes
-- Image grids reflow to fewer columns
-- Video content maintains aspect ratio
+### 图片行为
+- 电影级图片保持比例缩放
+- 首屏主视觉在所有尺寸下保持全屏
+- 图片网格重新排列为更少列数
+- 视频内容保持宽高比
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
+### 快速颜色参考
+- 背景深色：\"Runway Black (#000000)\"
+- 背景浅色：\"Pure White (#ffffff)\"
+- 主文本深色：\"Charcoal (#404040)\"
+- 次级文本：\"Cool Slate (#767d88)\"
+- 淡化文本：\"Muted Gray (#a7a7a7)\"
+- 浅色边框：\"Cool Silver (#c9ccd1)\"
+- 深色边框：\"Border Dark (#27272a)\"
+- 卡片底色： "深色底色 (#1a1a1a)"
 
+### 示例组件提示
+- "设计一个电影感首屏：全屏深色背景，叠加电影级图像。标题使用 48px abcNormal 字重 400，行高 1.0，字间距 -1.2px，白色显示。下方正文使用 Cool Slate (#767d88) 字体，字重 16px。"
+- "设计一篇研究文章网格：一个大卡片（50% 宽度），包含电影级图像和 24px 标题，旁边并列两个较小卡片堆叠。所有图像圆角为 8px。标题在深色背景中为白色，或在浅色背景中使用 Charcoal (#404040)。"
+- "设计一个板块标签：14px abcNormal 字重 500，大写，字间距 0.35px，使用 Cool Slate (#767d88)。无边框，无背景。"
+- "设计一个信任条：公司Logo采用单色，水平布局，间距充足。背景为深色，Logo采用白色或灰色处理。"
+- "设计一个使命声明板块：Runway Black 背景，白色文字，字重 36px abcNormal，行高 1.0，字间距 -0.9px。居中显示，垂直间距充足。"
 
-**保留英文原文 · 待复核**
-
-### Quick Color Reference
-- Background Dark: "Runway Black (#000000)"
-- Background Light: "Pure White (#ffffff)"
-- Primary Text Dark: "Charcoal (#404040)"
-- Secondary Text: "Cool Slate (#767d88)"
-- Muted Text: "Muted Gray (#a7a7a7)"
-- Light Border: "Cool Silver (#c9ccd1)"
-- Dark Border: "Border Dark (#27272a)"
-- Card Surface: "Dark Surface (#1a1a1a)"
-
-### Example Component Prompts
-- "Create a cinematic hero section: full-bleed dark background with a cinematic image overlay. Headline at 48px abcNormal weight 400, line-height 1.0, letter-spacing -1.2px in white. Minimal text below in Cool Slate (#767d88) at 16px."
-- "Design a research article grid: one large card (50% width) with a cinematic image and 24px title, next to two smaller cards stacked. All images with 8px border-radius. Titles in white (dark bg) or Charcoal (#404040, light bg)."
-- "Build a section label: 14px abcNormal weight 500, uppercase, letter-spacing 0.35px in Cool Slate (#767d88). No border, no background."
-- "Create a trust bar: company logos in monochrome, horizontal layout with generous spacing. On dark background with white/gray logo treatments."
-- "Design a mission statement section: Runway Black background, white text at 36px abcNormal, line-height 1.0, letter-spacing -0.9px. Centered, with generous vertical padding."
-
-### Iteration Guide
-1. Visual content first — always include cinematic photography
-2. Use abcNormal for everything — specify size and weight, never change the font
-3. Keep the interface invisible — no heavy borders, no shadows, no bright colors
-4. Use the cool slate grays (#767d88, #7d848e) for secondary text — not warm grays
-5. Uppercase labels need letter-spacing (0.35px) — never tight uppercase
-6. Dark sections should be truly dark (#000000 or #1a1a1a) — no medium grays as surfaces
+### 迭代指南
+1. 视觉内容优先 — 始终包含电影级摄影
+2. 全部使用 abcNormal — 明确尺寸和字重，绝不更改字体
+3. 保持界面不可见——没有厚重的边框，没有阴影，没有明亮的颜色
+4. 使用冷静的灰 slate 颜色（#767d88、#7d848e）作为次要文本——不是暖灰色
+5. 大写字母标签需要字距（0.35px）——永远不要使用紧密的大写
+6. 深色区域应真正为深色（#000000 或 #1a1a1a）——界面底色不能使用中灰
 
 ## 设计词元原值
 

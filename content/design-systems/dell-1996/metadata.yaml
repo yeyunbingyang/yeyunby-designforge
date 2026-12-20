@@ -61,10 +61,10 @@ relations:
   instances: []
 sync:
   status: review
-  htmlHash: f1ba6f70c52c017a466d44de686d00b2dc2845546d33ab38f3a3e0e467d23539
+  htmlHash: 30ec4d8bc486daa156f23f3ae2155146673a043ce6c4921f4d4b21d75de222d1
   specificationHash: 3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca
-  translationHash: f0c01b505606d3d49c23ffa6361abea54f5f9cc880fba906025b5df631c3dbf5
-  coverSourceHash: f1ba6f70c52c017a466d44de686d00b2dc2845546d33ab38f3a3e0e467d23539
+  translationHash: d8b7b3bdc5d0eebccc46823cc02925ca7b3b7de9909084fcfe7d7a6a8016ffb9
+  coverSourceHash: 30ec4d8bc486daa156f23f3ae2155146673a043ce6c4921f4d4b21d75de222d1
 cover:
   source: index.html
   hash: 4f875ce68b186444bbefa71631991c9812ffd92b852ef775b88bef2acf97429c
@@ -96,7 +96,7 @@ workflow:
     inputs:
       content/design-systems/dell-1996/specification/DESIGN.md: 3eb7839aa3de340cad5cff643e929aa08d2f7683a7613b07c001725067a583ca
       content/design-systems/dell-1996/localized/preview.html: 79ccfc678de59d6a5a1a627ebf503d5ee2896e757321af72069c78b250c62a57
-      content/design-systems/dell-1996/localized/DESIGN.zh.md: f0c01b505606d3d49c23ffa6361abea54f5f9cc880fba906025b5df631c3dbf5
+      content/design-systems/dell-1996/localized/DESIGN.zh.md: d8b7b3bdc5d0eebccc46823cc02925ca7b3b7de9909084fcfe7d7a6a8016ffb9
       content/design-systems/dell-1996/style.yaml: 7aa6fdfe2e016da2603847b565a4b82c0b7602ff8c436e8275875fac683c4934
     steps:
       sources: pending

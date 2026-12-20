@@ -1,29 +1,25 @@
 # Oura · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　暖纸色配合衬线标题，指环轮廓与圆形进度相互呼应。解释性文字保持克制。
 
+Oura 的网页呈现如同一本印刷的野外日记学会了呼吸。默认界面底色为温暖的纸本米色（`{colors.canvas}` — #f7f1e8），而非白色，所有元素都以此为基底，留出充足的留白：大标题采用轻盈高对比度的衬线字体，你实际阅读的内容则使用沉稳的粗黑无衬线字体，搭配全幅生活方式摄影，承担了大部分情感表达。与普通健康科技网站追求渐变和玻璃态设计不同，Oura 选择克制——采用平面填充、极细的线条规则，以及各部分之间漫长的垂直留白。
 
+系统运行三个 surface“世界”。**奶油世界**（`{colors.canvas}`）是营销与编辑内容的主基地。**墨色世界**（`{colors.ink-band}` / `{colors.ink-band-soft}`）是一个接近黑色的舞台，专用于页脚和“新闻动态”区域，其中奶油色卡片如同剪报般漂浮在暗色背景上。**银色世界**（`{colors.surface-grey}` → `{colors.silver}`）是一种冷调的金属灰色渐变，仅用于产品展示页面，其中环形元素如同珠宝般被拍摄呈现。
 
-**中文初译与保留英文 · 待复核**
+色彩纪律是核心特征。整个配色以大地色系为主——芥末色与金色（`{colors.gold}`，`{colors.ochre}`）、黏土色与浓缩咖啡（`{colors.clay}`，`{colors.espresso}`）、橄榄色与鼠尾草色（`{colors.forest}`，`{colors.sage}`），这些仅作为强调色带、插画和数据可视化呈现，绝不会用于按钮。按钮则有一个明确的例外：**行动蓝**（`{colors.primary}` — #2a72de），仅用于关键转化时刻（“探索”、“查看全部产品”）。温暖的品牌中性色 `{colors.stone}`（#4a4741）承担着低调的角色——品牌标识、编辑型胶囊按钮、表单字段、轮廓线和链接，从而让蓝色无需与其他颜色竞争。
 
-Oura's web presence reads like a printed field journal that learned to breathe. The default surface is a warm paper cream (`{colors.canvas}` — #f7f1e8) rather than white, and everything sits on it with generous air: a light, high-contrast serif for the big statements, a calm grotesque sans for everything you actually read, and full-bleed lifestyle photography that carries most of the emotional weight. Where a typical wellness-tech site would reach for gradients and glassmorphism, Oura reaches for restraint — flat fills, hairline rules, and long vertical silences between sections.
-
-系统运行着三个表面的"世界". **奶油世界( 奶油世界 )** (`{colors.canvas}`)是营销和编辑内容的母基地. **墨水世界( 墨水世界 )** (`{colors.ink-band}` / `{colors.ink-band-soft}`)是专为脚手和"新闻里"乐队保留的近黑舞台,其中奶油卡像剪辑一样漂浮在暗桌子上. **银色世界** (`{colors.surface-grey}` → `{colors.silver}`)是一种冷却的机器灰色梯度,只用于产品展示的页面,其中环像珠宝一样被拍照.
-
-颜色纪律是签名动作。 整个调色板是土质的 —— 芥子和金色( Name`{colors.gold}`, `{colors.ochre}`), clay 和咖啡( 咖啡) (`{colors.clay}`, `{colors.espresso}`橄榄和贤淑(A.`{colors.forest}`, `{colors.sage}`) ——这些都以强调色带,插图,分数/数据可视化的形式出现,从不作为按钮. 按钮带有一个单一的,故意的例外: **动作蓝色** (`{colors.primary}` — #2a72de),仅用于决定性的转换瞬间("Explocation","Shop All Products"). 温暖的品牌中性. `{colors.stone}` (#4a4741) 比较安静的工作——文字标记,编辑胶囊形,形成字段,轮廓,和链接——所以蓝色从不用竞争.
-
-**关键特征 :**
-- Warm-paper canvas (`{colors.canvas}`) as the default surface, not white — cream is the brand's resting state.
-- A two-typeface voice: `{typography.display}` (Editorial New, a light high-contrast serif) for headlines, `{typography.body}` (AkkuratLL, a neutral grotesque) for reading.
-- One decisive **action blue** (`{colors.primary}`) reserved strictly for primary CTAs; every other button is warm-neutral `{colors.stone}` or cream.
-- 土豆强调色家族——芥末, clay,橄榄——用于带,插图和数据视频,故意不扣.
-- Fully-rounded pill buttons (`{rounded.full}`) against softly-rounded cards (`{rounded.lg}`) and large-radius product images (`{rounded.xl}`).
-- 三个表面世界以可预测的节奏循环:奶油社论 → 黑色新闻/脚手乐队 → 银制品舞台.
-- Photography-first hierarchy: full-bleed imagery leads, UI recedes to hairlines and quiet labels.
+**关键特性：**
+- 温暖纸张画布（`{colors.canvas}`）作为默认界面底色，而非白色——奶油色是品牌的静止状态。
+- 两种字体的语气：`{typography.display}`（Editorial New，一种轻量高对比度衬线字体）用于标题，`{typography.body}`（AkkuratLL，一种中性粗体无衬线字体）用于正文阅读
+- 一种明确的**行动蓝色**（`{colors.primary}`），严格仅用于主操作按钮；所有其他按钮采用暖中性色 `{colors.stone}` 或米色
+- 一组大地色系强调色——芥末黄、红土色、橄榄绿——用于分组、插画和数据可视化，刻意不用于按钮
+- 完全圆角的胶囊形按钮（`{rounded.full}`）与柔和圆角的卡片（`{rounded.lg}`）以及大圆角的产品图片（`{rounded.xl}`）形成对比
+- 三个表面世界以可预测的节奏循环：奶油色编辑区 → 黑色新闻/页脚区域 → 银色产品展示区。
+- 以摄影为优先的层级结构：全幅图像先行，UI元素退居至极细的边框与静默标签。
 
 ## 配色
 
@@ -60,36 +56,34 @@ Oura's web presence reads like a printed field journal that learned to breathe. 
 | `hairline` | `#e1dcd3` | `细边线` |
 | `error` | `#e33a22` | `错误` |
 
-**中文初译与保留英文 · 待复核**
+> 分析的源页面：首页、Oura手环 5 产品页、活动与运动页面，以及临床与科学专家页面。以下配色方案将这四个页面统一为一个系统。
 
-> 分析的资料来源:主页、 Oura 环 5 存储页面、活动与移动页面、临床与科学专家页面。下面的调色板将全部四个调和成一个系统。
+### 品牌与强调色
+- **行动蓝** (`{colors.primary}` — #2a72de)：唯一的转化色。填充主操作按钮（“探索”、“查看全部产品”）的胶囊形按钮，使用 `{colors.on-primary}` 字体。仅用于此场景，不用于链接，也不用于强调色。
+- **石色** (`{colors.stone}` — #4a4741): 温暖的棕褐色品牌中性色。承载品牌标志、次要/编辑型胶囊按钮、表单字段填充、圆形图标轮廓以及默认链接颜色。这种颜色让 Oura 体现出“Oura”的感觉。
+- **黏土色** (`{colors.clay}` — #6b443d): 暖调的红褐色，用于强调带和内容卡片（例如活动页面的“你的 Oura 活动得分”带）。
+- **浓缩咖啡色** (`{colors.espresso}` — #39221e): 最深的棕色，用于深色强调填充和在金色背景上的丰富文字。
+- **金色** (`{colors.gold}` — #af751b) / **赭石色** (`{colors.ochre}` — #bc924c) / **浅金色** (`{colors.gold-soft}` — #ddaa61) / **淡金色** (`{colors.gold-pale}` — #ddbe78) / **深金色** (`{colors.gold-deep}` — #684d07): 橄榄色渐变系列。用于温暖插画、活动环仪表卡片以及得分数据可视化。
+- **森林色** (`{colors.forest}` — #224228) / **橄榄色** (`{colors.olive}` — #5c6f5d) / **鼠尾草绿** (`{colors.sage}` — #849671) / **哑光鼠尾草绿** (`{colors.sage-mute}` — #7b886d) / **浅鼠尾草绿** (`{colors.sage-pale}` — #ced4b8): 橄榄色渐变系列，用于平静的强调带、插画以及次要数据可视化。
 
-### 品牌色与强调色
-- **蓝色行动** (`{colors.primary}` — #2a72de: 单色转换颜色。将初级CTA丸(“爆炸”、“所有产品”)填充为 `{colors.on-primary}` 文本。没有其它地方使用,不是用于链接,也不是用于强调色。
-- **Stone** (`{colors.stone}` — #4a4741): the warm taupe-brown brand neutral. Carries the wordmark, secondary/editorial pill buttons, form-field fills, circular-icon outlines, and default link color. This is the color that makes Oura feel "Oura."
-- **Clay** (`{colors.clay}` — #6b443d:一种暖红褐色的,用于配音带和内容卡片(例如活动页的"你的"). Oura 活动得分"乐队.
-- **埃斯佩索 爱斯佩索 Espresso** (`{colors.espresso}` — #39221e:最暗的棕色,用于深强调色填充和金色表面丰富的文字.
-- **Gold** (`{colors.gold}` — #af751b) / **Ochre** (`{colors.ochre}` — #bc924c) / **Gold Soft** (`{colors.gold-soft}` — #ddaa61) / **Gold Pale** (`{colors.gold-pale}` — #ddbe78) / **Gold Deep** (`{colors.gold-deep}` — #684d07): the mustard ramp. Powers warm illustration, the activity-ring dashboard card, and score data-visualisation.
-- **Forest** (`{colors.forest}` — #224228) / **Olive** (`{colors.olive}` — #5c6f5d) / **Sage** (`{colors.sage}` — #849671) / **Sage Mute** (`{colors.sage-mute}` — #7b886d) / **Sage Pale** (`{colors.sage-pale}` — #ced4b8): the olive ramp, used for calm accent bands, illustration, and secondary data-visualisation.
+### 界面底色
+- **画布色** (`{colors.canvas}` — #f7f1e8): 所有编辑类和营销界面的标志性温暖纸张背景色。
+- **界面底色** (`{colors.surface}` — #ffffff): 纯白色，用于提升层级的卡片、奶油色背景上的输入框，以及人物卡片上的圆形“+”叠加按钮。
+- **浅灰** (`{colors.surface-grey}` — #ececec): 产品页渐变的浅色端，以及轻量级功能区域的填充色。
+- **银色** (`{colors.silver}` — #cccac7): 用于产品展示页的冷灰色，以及选中标签边框。
+- **墨线带** (`{colors.ink-band}` — #000000): 底部栏/新闻带的真正黑色背景。
+- **墨线带柔和** (`{colors.ink-band-soft}` — #19191c): 用于底部区域背景的近黑色，比纯黑略浅一些。
+- **边框线** (`{colors.hairline}` — #e1dcd3)：在奶油色背景上呈现的暖色调 1px 分割线（低透明度墨色晕染在画布上）。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #f7f1e8:所有编辑和营销表面的签名热纸背景.
-- **界面表面** (`{colors.surface}` — #ffffff:纯白的,为高的牌, circular "+"在人牌上上覆盖按钮.
-- **表面灰质** (`{colors.surface-grey}` — #ececec:产品页梯度和光功率的光端填充.
-- **银** (`{colors.silver}` — #cccac7:产品显示页上使用的凉爽灰色,并作为选定的tab边框.
-- **墨水带** (`{colors.ink-band}` — #000000:脚步/新闻乐队的真黑舞台.
-- **墨水带柔软** (`{colors.ink-band-soft}` — #19191c:指足部表面所用的近黑,比纯黑色更暖的毛发.
-- **细边线** (`{colors.hairline}` — #e1dcd3: 温暖 1px 奶油上的分水器(一种低不透明度的墨水混合在页面底色上)。
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #1c1b1a:主要标题和奶油上的身体文字.
-- **Stone** (`{colors.stone}` — #4a4741): secondary text and editorial emphasis on cream.
-- **灰尘** (`{colors.ash}` — #838280: 哑灰色表示 meta 文本、标题下的标题和工具标题。
-- **静音** (`{colors.mute}` — #a8a5a0: 温暖灰色,用于最安静的字幕和暗带上的副文本.
-- **黑暗时** (`{colors.on-dark}` — #ffffff: 墨水银界上的文字和图标.
+### 文字
+- **墨色** (`{colors.ink}` — #1c1b1a): 奶油色背景上的主要标题和正文文本。
+- **石色** (`{colors.stone}` — #4a4741): 奶油色背景上的次要文本和编辑性强调内容。
+- **灰调** (`{colors.ash}` — #838280): 用于元信息文本、名字下的标题以及功能说明的低调灰色。
+- **中性灰** (`{colors.mute}` — #a8a5a0): 用于最安静的说明文字，以及深色区域上的次要文本。
+- **深色背景文字** (`{colors.on-dark}` — #ffffff): 在墨色和银色背景上显示的文本和图标。
 
 ### 语义色
-- **错误** (`{colors.error}` — #e33a22: 形式字段的验证和焦点- 错误状态( 焦点电子邮件字段边框) 。
+- **错误状态** (`{colors.error}` — #e33a22): 表单字段的验证和聚焦错误状态（例如聚焦邮箱字段的边框）。
 
 ## 字体排版
 
@@ -112,40 +106,38 @@ Oura's web presence reads like a printed field journal that learned to breathe. 
 | `caption` | `AkkuratLL` | `13px` | `400` | `1.4` | `0` |
 | `eyebrow` | `AkkuratLL` | `12px` | `700` | `1.2` | `1px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-Two families carry the entire system, and the tension between them is the point.
+两大家族承载整个系统，它们之间的张力就是关键。
 
-- **Editorial New** (`{typography.display}`, `{typography.heading-1}`, `{typography.heading-2}`, `{typography.lead}`: 轻度,高低调过渡 serif 用于显示标题、标题和偶尔出现的轻质铅段。 100 和 300 ——所以大尺寸读作优雅,而非重.活动页用斜体字("move")显示. *以手定式编辑方式繁荣。
-- **AkkuratLL** (`{typography.heading-3}` 结束 `{typography.caption}`:一种中立的瑞士杂耍,它能做所有真正的阅读工作——子标题,身体,UI标签,按钮,标题. 300 / 400 / 600 / 700.
+- **Editorial New** (`{typography.display}`, `{typography.heading-1}`, `{typography.heading-2}`, `{typography.lead}`): 一种轻盈、高对比度的过渡衬线字体，用于显示标题、栏目标题以及偶尔的轻衬线引言段落。字重为 100 和 300，因此在大尺寸下显得优雅而非沉重。活动页面中以斜体形式展示（"move *count*"）以呈现手写编辑的风格。
+- **AkkuratLL** (`{typography.heading-3}` 到 `{typography.caption}`): 一种中性瑞士哥特体，承担所有实际的阅读工作——副标题、正文、UI标签、按钮、图注。字重为 300 / 400 / 600 / 700。
 
-### 字号层级
+### 层级
 
-| Token | Family | Size | Weight | Line Height | Use |
+| Token | 家族 | 尺寸 | 字重 | 行高 | 用途 |
 |---|---|---|---|---|---|
-| `{typography.display}` | Editorial New | 110px | 300 | 1.05 | Homepage hero headline ("Subtle. Power.") |
-| `{typography.display-2}` | Editorial New | 80px | 300 | 1.1 | Secondary-page display headlines |
-| `{typography.heading-1}` | Editorial New | 68px | 300 | 1.1 | Large page titles |
-| `{typography.heading-2}` | Editorial New | 40px | 300 | 1.15 | Section headlines |
-| `{typography.heading-3}` | AkkuratLL | 40px | 400 | 1.25 | Sans section headings / large stats |
-| `{typography.title}` | AkkuratLL | 32px | 400 | 1.25 | Card titles, sub-section titles |
-| `{typography.lead}` | Editorial New | 24px | 100 | 1.25 | Light-serif intro / lead paragraphs |
-| `{typography.body-lg}` | AkkuratLL | 20px | 400 | 1.5 | Emphasised body copy |
-| `{typography.body}` | AkkuratLL | 18px | 400 | 1.5 | Default body text |
-| `{typography.body-sm}` | AkkuratLL | 16px | 400 | 1.5 | Dense body, links, form text |
-| `{typography.button}` | AkkuratLL | 16px | 600 | 1 | Button labels |
-| `{typography.ui}` | AkkuratLL | 14px | 400 | 1.4 | Nav links, tabs, utility UI |
-| `{typography.caption}` | AkkuratLL | 13px | 400 | 1.4 | Captions, footnotes |
-| `{typography.eyebrow}` | AkkuratLL | 12px | 700 | 1.2 | Small-caps overlines ("IN THE NEWS", "FEATURED ARTICLE") |
+| `{typography.display}` | Editorial New | 110px | 300 | 1.05 | 首屏主视觉标题（"Subtle. Power."） |
+| `{typography.display-2}` | Editorial New | 80px | 300 | 1.1 | 次页显示标题 |
+| `{typography.heading-1}` | Editorial New | 68px | 300 | 1.1 | 大页面标题 |
+| `{typography.heading-2}` | Editorial New | 40px | 300 | 1.15 | 栏目标题 |
+| `{typography.heading-3}` | AkkuratLL | 40px | 400 | 1.25 | 非栏目标题 / 大型数据 |
+| `{typography.title}` | AkkuratLL | 32px | 400 | 1.25 | 卡片标题、小节标题 |
+| `{typography.lead}` | Editorial New | 24px | 100 | 1.25 | 轻衬线引言 / 引言段落 |
+| `{typography.body-lg}` | AkkuratLL | 20px | 400 | 1.5 | 加粗正文内容 |
+| `{typography.body}` | AkkuratLL | 18px | 400 | 1.5 | 默认正文文字 |
+| `{typography.body-sm}` | AkkuratLL | 16px | 400 | 1.5 | 密集型正文、链接、表单文字 |
+| `{typography.button}` | AkkuratLL | 16px | 600 | 1 | 按钮标签 |
+| `{typography.ui}` | AkkuratLL | 14px | 400 | 1.4 | 导航链接、标签页、辅助 UI |
+| `{typography.caption}` | AkkuratLL | 13px | 400 | 1.4 | 标题、脚注 |
+| `{typography.eyebrow}` | AkkuratLL | 12px | 700 | 1.2 | 小写大写过线（“新闻动态”、“精选文章”） |
 
-### 原则
-- Serif 感受, 求事实。 `{typography.display}` 并且其兄弟姐妹只出现在大尺寸的,高中风对比可辨别和表现; `{typography.body}`.
-- 细微显示字重。 serif 头条靠着字重 100–300,所以规模——而不是大胆——就形成了等级.
-- 静态超线。 区域背景设置为 `{typography.eyebrow}` (上行,轻追)而非重踢者.
+### 排版原则
+- 用于营造氛围的衬线字体，用于呈现事实的无衬线字体。`{typography.display}` 及其同类仅在大字号下出现，此时高描边对比度可读且具表现力；在阅读尺寸下全部使用 `{typography.body}`。
+- 薄体展示字重。大型衬线标题依赖于字重 100–300，因此层级关系由尺寸而非粗细决定。
+- 沉静的过线。部分章节语境通过 `{typography.eyebrow}`（大写、轻字距）设定，而非使用过于强烈的强调。
 
-### 替代字体
-Both faces are proprietary. For open-source builds, substitute **Editorial New** with **Fraunces** or **Newsreader** (both high-contrast serifs — set optical size high and weight low to match the thin display feel), and **AkkuratLL** with **Inter** or **Hanken Grotesk** (neutral grotesques with similar x-height). When substituting, nudge display line-height up slightly (Fraunces runs a touch taller than Editorial New) and keep body tracking at 0.
+### 关于字体替代方案
+两个字体均为自有版权。在开源版本中，将 **Editorial New** 替换为 **Fraunces** 或 **Newsreader**（均为高对比度衬线字体——设置光学尺寸较高、字重较低，以匹配细体显示效果），并将 **AkkuratLL** 替换为 **Inter** 或 **Hanken Grotesk**（中性无衬线字体，具有相似的x高度）。替换时，略微提高显示行高（Fraunces 比 Editorial New 略高），正文字距保持在 0。
 
 ## 布局与间距
 
@@ -160,64 +152,58 @@ Both faces are proprietary. For open-source builds, substitute **Editorial New**
 | `lg` | `24px` |
 | `xl` | `32px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px.
-- **脚本**: `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px.
-- 纸牌内部坐着 `{spacing.lg}`; 紧凑的效用组合(窗体编版、芯片编版) , 位于 `{spacing.sm}`–`{spacing.md}`节奏故意很大——空白奶油分离内容块的纵向长空,让摄影和头条呼吸.
+- **基础单位**：8px。
+- **字体单元**：`{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px。
+- 卡片内部间距为 `{spacing.lg}`；紧凑的实用组件组（表单内边距、芯片内边距）为 `{spacing.sm}`–`{spacing.md}`。各板块之间的节奏刻意保持较大——长条空白奶油色间距分隔内容区块，让图片和标题得以呼吸。
 
 ### 网格与容器
-- Content is center-constrained within a wide max-width, with full-bleed photography breaking out to the viewport edges.
-- 运行的卡网 3- 上(人牌、福利三等奖)和 4- 上(新闻/专家木马),倒塌走向 1- 上窄屏幕上。
-- 产品页面替代以边际对边媒体为中心单栏展示.
+- 内容在宽幅最大宽度内居中对齐，全屏图片延伸至视口边缘。
+- 卡片网格为 3 列（人物卡片、优势三联）和 4 列（新闻/专家轮播），在窄屏上向 1 列收缩。
+- 产品页面交替呈现居中单列展示与边缘到边缘的媒体内容。
 
-### 留白规则
-Empty cream is a design element, not leftover space. Large silences between sections group related content and pace the scroll like chapters. UI chrome stays minimal so the eye rests on imagery and headlines.
+### 空白空间设计哲学
+空白奶油是一种设计元素，而非剩余空间。各部分之间的大空白将相关内容分组，并像章节一样引导滚动。UI 边框保持极简，使视线聚焦在图像和标题上。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Desktop | ≥ 1280px | Full multi-column grids, horizontal nav, large display type |
-| Laptop | 1024–1279px | Slightly tightened gutters, same structure |
-| Tablet | 768–1023px | 4-up grids → 2-up, nav begins to condense |
-| Mobile | ≤ 767px | Single-column stacks, hamburger nav, display type scales down (110px → ~48px), pill CTAs go full-width-ish |
+| 台式机 | ≥ 1280px | 全多列网格布局，水平导航，大字号文本 |
+| 笔记本 | 1024–1279px | 栏间距略微收紧，结构相同 |
+| 平板 | 768–1023px | 4列网格 → 2列，导航开始压缩 |
+| 手机 | ≤ 767px | 单列堆叠，汉堡菜单导航，字号缩小 (110px → ~48px)，胶囊型CTA扩展至全宽 |
 
-(提取的介质-清水数据跨度中观察到的断点梯度) 1280 → 1024 → 896 → 768 → 600 → 480 → 320px.)
+(在提取的媒体查询数据中观察到断点阶梯为 1280 → 1024 → 896 → 768 → 600 → 480 → 320px。)
 
-#### 触控区域
-胶囊形按钮( Name`button-primary`, `button-secondary`和 (中文(简体) ). circular 图标按钮(`button-icon-circular`) 大小,可自在地敲击;至少保持交互控制 44×44px 手提箭头和"+" person-card 按钮是 circular 和手指大小的。
+#### 触摸目标
+胶囊按钮 (`button-primary`, `button-secondary`) 和圆形图标按钮 (`button-icon-circular`) 的尺寸便于触控操作；触控场景下交互控件保持最小 44×44px。轮播箭头和“+”人卡片按钮均为圆形且手指大小。
 
-#### 窄屏布局调整
-- 水平导航在平板断点下方坍塌为汉堡;推车和文字标记持续.
-- Multi-column card grids collapse 4-up → 2-up → 1-up.
-- 银制品展示使其中心单柱媒体保持大小各异,并简单缩放图像.
-- 脚注链接列从 a 重流 4- 排成一排成一排
+#### 压缩策略
+- 水平导航在平板断点以下折叠为汉堡菜单；购物车和品牌标识保持不变。
+- 多列卡片网格从 4列 → 2列 → 1列折叠。
+- 银色产品展示在所有尺寸下保持居中单列媒体，仅调整图像尺寸。
+- 底部链接列从 4 列行重新排列为堆叠组。
 
-#### 图片适配
-Photography is full-bleed and art-directed, often edge-to-edge on mobile. Product imagery uses large-radius rounded frames (`{rounded.xl}`); editorial imagery is frequently un-rounded full-bleed. Images lazy-load as sections enter the viewport.
+#### 图片行为
+摄影为全屏覆盖且具有艺术指导，常在移动端实现边缘到边缘。产品图片使用大圆角边框 (`{rounded.xl}`)；编辑类图片通常为无圆角全屏覆盖。图片在内容进入视口时懒加载。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — Flat | No shadow; separation by color-world shift or `{colors.hairline}` rule | Default on cream; most sections |
-| 1 — Resting card | Very soft, low-opacity drop shadow | News cards on the black band, the Technical Specifications card |
-| 2 — Floating | Slightly deeper, more diffuse soft shadow | Product-showcase media cards, elevated content cards |
-| 3 — Overlay | Strong diffuse shadow + scrim | Modals / dialogs (rare) |
+| 0 — 平面 | 无阴影；通过色彩世界转换或 `{colors.hairline}` 规则实现分离 | 默认为米色；大多数页面部分 |
+| 1 — 静止卡片 | 非常柔和、低透明度的投影阴影 | 黑色带上的新闻卡片、技术规格卡片 |
+| 2 — 浮动 | 稍深、更扩散的柔和阴影 | 产品展示媒体卡片、提升内容卡片 |
+| 3 — 覆盖层 | 强烈扩散阴影 + 半透明遮罩 | 弹窗 / 对话框（罕见） |
 
-深度被低估了,在奶油上,通过表面世界的变换(cream → 黑 → 银)和细边线分割器而不是沉重的高空分割器分离的片段,如果出现阴影,它们就很柔软,温暖,而且不透明——从不硬或高低的分层.
+深度表现克制。在米色背景下，各部分通过表面世界转换（米色 → 黑色 → 银色）及细线分隔实现区分，而非使用强烈层级。出现阴影时均为柔和、温暖且低透明度——绝不会出现硬边或高对比度。
 
 ### 装饰性深度
-Depth mostly comes from **photography** (full-bleed lifestyle imagery, machined product renders on the silver stage) and from **warm accent bands** (`{colors.clay}`, `{colors.gold}` families) that recede or advance a section. Subtle radial glows appear behind product imagery on the store page to lift the ring off its grey backdrop.
+深度主要来自**摄影**（全屏生活方式图像、银色舞台上的加工产品渲染）以及**温暖的强调色带**（`{colors.clay}`、`{colors.gold}`系列），这些色带会推远或拉近某个区域。在商品页面的产品图像后方，会呈现细微的径向光晕，使环形图案脱离灰色背景。
 
 ## 形状与圆角
 
@@ -233,22 +219,20 @@ Depth mostly comes from **photography** (full-bleed lifestyle imagery, machined 
 | `xl` | `40px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Full-bleed imagery, bands, nav |
-| `{rounded.xs}` | 4px | Small utility chips, tight controls |
-| `{rounded.sm}` | 8px | Small cards, badges, list items |
-| `{rounded.md}` | 12px | Form fields (email input) |
-| `{rounded.lg}` | 24px | Content cards, person cards, news cards |
-| `{rounded.xl}` | 40px | Large product-image cards on the store page |
-| `{rounded.full}` | 9999px | Pill buttons, tabs, circular icon buttons, stat badges |
+| `{rounded.none}` | 0px | 全屏图像、色带、导航栏 |
+| `{rounded.xs}` | 4px | 小型功能芯片、紧凑控件 |
+| `{rounded.sm}` | 8px | 小型卡片、徽章、列表项 |
+| `{rounded.md}` | 12px | 表单字段（邮箱输入） |
+| `{rounded.lg}` | 24px | 内容卡片、人物卡片、新闻卡片 |
+| `{rounded.xl}` | 40px | 商品页面上的大尺寸产品图像卡片 |
+| `{rounded.full}` | 9999px | 胶囊按钮、标签页、圆形图标按钮、状态徽章 |
 
-### 图片形状
-Product and lifestyle imagery is generous and soft-cornered: product cards use `{rounded.xl}`, editorial and person imagery uses `{rounded.lg}` or runs full-bleed with no radius. Person cards are near-portrait rectangles with a small circular "+" affordance in the corner. Stat readouts ("99%", "95%", "90%") sit in perfect circles (`{rounded.full}`).
+### 摄影几何
+产品与生活方式图像采用宽裕且圆角柔和的设计：产品卡片使用`{rounded.xl}`，编辑类与人物图像使用`{rounded.lg}`，或全屏展示且无圆角。人物卡片为近人像矩形，角落设有小型圆形“+”操作提示。状态数值（"99%"、"95%"、"90%"）呈完美圆形（`{rounded.full}`）显示。
 
 ## 组件与状态
 
@@ -287,140 +271,134 @@ Product and lifestyle imagery is generous and soft-cornered: product cards use `
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.surface} · 圆角 {rounded.lg} · 内边距 {spacing.xl} · 图注排版 {typography.body}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.surface} · 圆角 {rounded.lg} · 内边距 {spacing.sm} {spacing.md} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
-
-> 仅记录默认状态和(在真正提取的情况下)活动状态/前置状态。 `components:` 输入前置事项。
+> 仅记录默认状态和（真正提取的）激活/按下状态。变体以独立的`components:`条目存在于前文部分。
 
 ### 导航
 
-**`nav-bar`** ——奶油上方导航.
-- Background `{colors.canvas}`, links in `{colors.stone}` at `{typography.ui}`, no radius. Slots: OURA wordmark (left, `{colors.stone}`), center dropdown links (Shop, Your Health, Why Oura, For Organizations), cart icon (right). Sits flush on the cream canvas with no divider until scrolled.
+**`nav-bar`** — 顶部导航，背景为米色
+- 背景 `{colors.canvas}`，链接使用 `{colors.stone}` 字体，字重 `{typography.ui}`，无圆角。插槽：OURA 标识（左侧，`{colors.stone}`），中间下拉菜单链接（商店、你的健康、为何选择 Oura、面向组织），购物车图标（右侧）。紧贴米色画布，无分隔线，直到滚动才出现分隔。
 
-**`announcement-bar`** - 顶级宣传条
-- Full-width cream strip above the nav, centered `{typography.eyebrow}` text in `{colors.ink}` (e.g. free-trial offer copy). No radius, no background shift — it reads as the top edge of the paper.
+**`announcement-bar`** — 顶部促销条
+- 全宽米色条位于导航上方，居中显示 `{typography.eyebrow}` 字体，颜色为 `{colors.ink}`（例如：免费试用优惠文案）。无圆角，无背景渐变——视觉上呈现为纸张的顶部边缘。
 
-### 首屏们
+### 首屏主视觉
 
-**`hero`** ——开页发言
-- Cream background, `{typography.display}` serif headline in `{colors.ink}` (homepage: "Subtle. Power."), a small serif eyebrow label above, and a single `button-primary` blue pill CTA. Often paired with full-bleed product/lifestyle photography directly beneath the headline.
+**`hero`** — 页面开场语句
+- 米色背景，`{typography.display}` 无衬线标题，字体 `{colors.ink}`（首页：“低调。强大。”），上方有一个小型无衬线副标题，下方是一个单个 `button-primary` 蓝色胶囊按钮 CTA。常与占据全屏的产品/生活方式摄影图片叠加在标题下方。
 
 ### 按钮
 
-**`button-primary`** ——初级转换型CTA.
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}`, fully rounded (`{rounded.full}`). The only blue in the interface. Used for "Explore" and "Shop All Products".
+**`button-primary`** — 主要转化 CTA
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字重 `{typography.button}`，完全圆角（`{rounded.full}`）。界面中唯一的蓝色。用于“探索”和“查看全部产品”。
 
-**`button-secondary`** 编辑/次要行动
-- Background `{colors.stone}`, text `{colors.on-stone}`, `{typography.button}`, `{rounded.full}`. The warm-neutral pill for content actions ("Why Oura", "How It Works").
+**`button-secondary`** — 编辑内容/次要操作
+- 背景 `{colors.stone}`，文字 `{colors.on-stone}`，字重 `{typography.button}`，圆角 `{rounded.full}`。温暖中性色的胶囊按钮，用于内容类操作（“为何选择 Oura”、“使用方式”）。
 
-**`button-on-dark`** ——暗面乳油丸
-- Background `{colors.canvas}`, text `{colors.stone}`, `{typography.button}`, `{rounded.full}`. Used for "Read More" and card actions floating on the black news band. (Extracted button variant: cream fill, stone text, full radius.)
+**`button-on-dark`** — 深色背景上的米色胶囊
+- 背景 `{colors.canvas}`，文字 `{colors.stone}`，`{typography.button}`，`{rounded.full}`。用于“阅读更多”及悬浮在黑色新闻带上的卡片操作。 （提取按钮变体：奶油填充，石色文字，全圆角。）
 
-**`button-outline`** 黑/光片的纲要胶囊形
-- Transparent 结束 `{colors.ink-band}`, 1px `{colors.on-dark}` 边框,白文本, `{rounded.full}`低度行动,而不是暗影
+**`button-outline`** — 暗色/照片背景上的轮廓胶囊按钮
+- 透明覆盖 `{colors.ink-band}`，1px `{colors.on-dark}` 边框，白色文字，`{rounded.full}`。用于在暗色图像上低强调的操作。
 
-**`button-outline-stone`** - 奶油上的避孕药
-- 奶油背景, 1px `{colors.stone}` 边框, `{colors.stone}` 文本, 单词 `{rounded.full}`. 低强调行动在纸面布。
+**`button-outline-stone`** — 奶油背景上的轮廓胶囊按钮
+- 奶油背景，1px `{colors.stone}` 边框，`{colors.stone}` 文字，`{rounded.full}`。在纸面画布上的低强调操作。
 
-**`button-icon-circular`** — Circular 图标控件
-- Circular (`{rounded.full}`) control for carousel arrows and the person-card "+" affordance. Two flavours: a white surface circle (`{colors.surface}`) with a hairline edge for the "+" overlays, and a stone-outlined circle for the carousel arrows.
+**`button-icon-circular`** — 圆形图标控件
+- 圆形（`{rounded.full}`）控件，用于轮播箭头和人物卡片“+”操作。两种风格：一个白色背景圆形（`{colors.surface}`），带有细边线用于“+”叠加，以及一个石色边框的圆形用于轮播箭头。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** 通讯/电子邮件栏
-- Background `{colors.stone}`, text `{colors.on-stone}`, `{typography.body-sm}`, radius `{rounded.md}` (12px), padding roughly 8px vertical / 20px left with a trailing submit affordance on the right. The dark taupe fill makes the field feel like part of the footer rather than a bright form box.
+**`text-input`** — 新闻简报/邮箱输入框
+- 背景 `{colors.stone}`，文字 `{colors.on-stone}`，`{typography.body-sm}`，圆角 `{rounded.md}`（12px），垂直方向约 8px，左侧 20px 的内边距，右侧带有提交操作提示。深棕填充使输入框看起来像是属于页脚的一部分，而非一个明亮的表单框。
 
-**`text-input-focused`** ——焦点/错误字段
-- 将田地抬到浅水面上(`{colors.surface}`与 `{colors.ink}` 文本和 a `{colors.error}` 用于验证- 错误状态的边框。 半径保留 `{rounded.md}`.
+**`text-input-focused`** — 聚焦/错误输入框
+- 聚焦时输入框提升至浅色背景（`{colors.surface}`），文字 `{colors.ink}`，错误验证状态边框 `{colors.error}`。圆角保持为 `{rounded.md}`。
 
 ### 卡片与容器
 
-**`feature-card`** 内容/福利卡
-- White surface (`{colors.surface}`), `{colors.hairline}` border, `{colors.ink}` text, `{typography.body}`, radius `{rounded.lg}`, padding `{spacing.lg}`. The default soft-cornered content container on cream.
+**`feature-card`** — 内容/优势卡片
+- 白色底面 (`{colors.surface}`)，`{colors.hairline}` 边框，`{colors.ink}` 文字，`{typography.body}`，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`。奶油色背景上的默认柔和圆角内容容器。
 
-**`feature-card-elevated`** ——浮点内容卡
-- Cream surface (`{colors.canvas}`) with a soft Level-1/2 shadow, `{rounded.lg}`, padding `{spacing.lg}`. Used where a card floats over imagery or the black band (news clippings, spec card).
+**`feature-card-elevated`** — 浮动内容卡片
+- 奶油色底面 (`{colors.canvas}`)，带有柔和的 Level-1/2 阴影，`{rounded.lg}`，内边距 `{spacing.lg}`。用于卡片浮于图像或黑色条带之上（如新闻剪辑、规格卡片）。
 
-**`product-card`** 产品展示盒媒体卡
-- 凉爽的灰色表面( O)`{colors.surface-grey}`),大半径 `{rounded.xl}` (40px),在银台上持有一个机器产品渲染,在环后往往带有微妙的光圈光芒.
+**`product-card`** — 产品展示媒体卡片
+- 冷灰色底面 (`{colors.surface-grey}`)，大圆角 `{rounded.xl}` (40px)，包含一个银色台面上的机加工产品渲染图，通常在环形后方带有微妙的径向光晕。
 
-**`person-card`** 专家/领导证
-- Cream background, portrait photo with radius `{rounded.lg}`, a white circular `button-icon-circular` "+" in the corner, name in `{typography.body}`/`{typography.title}` and role in `{colors.ash}` `{typography.caption}`. Appears in horizontal carousels.
+**`person-card`** — 专家/领导力卡片
+- 奶油色背景，头像带圆角 `{rounded.lg}`，角落处一个白色圆形 `button-icon-circular` "+"，姓名用 `{typography.body}`/`{typography.title}`，职位用 `{colors.ash}` `{typography.caption}`。出现在横向轮播中。
 
-**`news-card`** - 暗带新闻剪辑
-- 奶油卡( 微量)`{colors.canvas}`浮在( 浮点) `{colors.ink-band}`, `{colors.ink}` 文本, 单词 `{typography.body}`, `{rounded.lg}`, 编译 `{spacing.lg}`。带出一个出版物引文加一个 circular 箭头链接。
+**`news-card`** — 黑色条带上的新闻剪辑
+- 奶油色卡片 (`{colors.canvas}`) 浮于 `{colors.ink-band}` 上，`{colors.ink}` 文字，`{typography.body}`，`{rounded.lg}`，内边距 `{spacing.lg}`。包含一条出版物引述及一个圆形箭头链接。
 
 ### 标志性组件
 
-**`stat-badge`** — Circular 读取数据
-- 完美的圆圈( E)`{rounded.full}`奶油上加大块 `{typography.title}`/`{typography.heading-3}` 数字在 `{colors.stone}` 和下面的小标题(例如) "99% / 95% / 90%" 产品页上的准确数字 " 。
+**`stat-badge`** — 圆形数据读数
+- 完美圆形 (`{rounded.full}`) 在奶油色背景上，大 `{typography.title}`/`{typography.heading-3}` 数字用 `{colors.stone}`，下方配有小说明（例如产品页面上的 "99% / 95% / 90%" 准确率数据）。
 
-**`pill-tab`** ——产品选择器标签
-- Fully-rounded (`{rounded.full}`) tab in a horizontal selector row; selected state gets a `{colors.silver}` (2px) border, label in `{typography.ui}`, `{colors.stone}` text on cream. Used for the "Everyday health sensing" category switcher.
+**`pill-tab`** — 产品选择标签页
+- 全圆角 (`{rounded.full}`) 的水平选择器行中的标签；选中状态获得 `{colors.silver}`（2px）边框，标签文字为 `{typography.ui}`，`{colors.stone}` 文字在奶油色背景上。用于“日常健康监测”分类切换器。
 
-**`eyebrow-label`** - 科室超线
-- Uppercase `{typography.eyebrow}` label in `{colors.ink}` on cream, no background, marking section context ("ACTIVITY & MOVEMENT", "FROM THE PULSE BLOG", "FEATURED ARTICLE" as a small pill on imagery).
+**`eyebrow-label`** — 模块顶部标题
+- 大写 `{typography.eyebrow}` 标签，使用 `{colors.ink}` 字体在米色背景上显示，无背景，标明模块上下文（“活动与移动”、“脉搏博客”、“精选文章”以小胶囊形式出现在图像旁）。
 
-**`footer`** ——站点页脚
-- Near-black surface (`{colors.ink-band-soft}`), `{colors.on-dark}` text and `{colors.mute}` secondary text, `{typography.body-sm}`. Contains the OURA wordmark, a newsletter `text-input`, payment-method icons, a 4-column link grid, and a language pill.
+**`footer`** — 网站页脚
+- 几乎为黑色的界面底色 (`{colors.ink-band-soft}`)，`{colors.on-dark}` 文字和 `{colors.mute}` 次要文字，`{typography.body-sm}`。包含 OURA 字标、一个新闻订阅 `text-input`、支付方式图标、一个 4 列的链接网格，以及语言胶囊。
 
-### 组合示例
+### 示例（示意性）
 
-> 自动生成的工具包-模拟演示表面(`scripts/derive-examples-block.mjs`。每个 `ex-*` 条目参考: 下游消费者的品牌原始产品(`/preview-design`, `/generate-kit`) 重新皮肤相同 10 表面一致。
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游使用者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`** ——彩色/大小采摘者染色体——时尚/DTC变种选择器.
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 颜色/尺寸选择器外壳 — 时尚/直接面向消费者（DTC）变体选择器。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`** ——购物车抽屉 DTC/时尚品牌 实际车型为界面框架.
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 购物车抽屉 — DTC/时尚品牌实际购物车外壳。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到健康生活时，保持“暖纸衬线健康杂志”的视觉层次。用于高频交易前，先复核信息密度与主操作的可见性。
 
+### 做
+- 严格保留 `{colors.primary}` 用于主转化操作按钮——每个页面仅出现一个蓝色时刻，最多一次。
+- 所有界面底色默认使用 `{colors.canvas}`（暖纸色），而非白色。白色 (`{colors.surface}`) 仅用于提升层级的卡片和输入框，不用于背景。
+- 使用 `{colors.stone}` 作为字标、次要胶囊、轮廓线、表单填充和链接的字体——它是通用中性色。
+- 大尺寸下，搭配 `{typography.display}`（细衬线体）与 `{typography.body}`（无衬线体）用于阅读；通过字号差异建立层级关系。
+- 胶囊保持完全圆角 (`{rounded.full}`)，卡片采用柔和圆角 (`{rounded.lg}`)；仅在大产品图片中使用 `{rounded.xl}`。
+- 让大地色渐变（金色、粘土色、橄榄色）出现在条带、插图和数据可视化中——以色块分段的形式随滚动节奏呈现。
+- 为各部分留出充足的垂直空间；将空白奶油色视为结构元素。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 严格用于主转换的CTA——每个视图一个蓝色瞬间,最大.
-- 默认每个表面为 `{colors.canvas}` (温纸),不是白的。白色(`{colors.surface}`)是用于高卡和输入,而不是背景.
-- 使用 `{colors.stone}` 用于词签,辅药,轮廓,表状填充,以及链接——它是工作马队中性.
-- Pair `{typography.display}` (thin serif) at large sizes with `{typography.body}` (grotesque) for reading; let scale create hierarchy.
-- 保持胶囊形全圆形(`{rounded.full}`)和软圆形的牌(`{rounded.lg}`; 使用情况 `{rounded.xl}` 仅用于大型产品图像。
-- Let the earth-tone ramps (gold, clay, olive) live in bands, illustration, and data-viz — as color-blocked sections that pace the scroll.
-- 给部分宽大的垂直呼吸室;将空奶油作为结构处理.
-
-### 应避免的做法
-- Don't use `{colors.primary}` for links, accents, icons, or decorative fills — it must stay unique to the primary CTA.
-- Don't put the mustard/olive accent colors on buttons — they are surfaces and illustration, never actions.
-- Don't set body copy in `{typography.display}`; the thin serif is display-only and gets illegible at small sizes.
-- Don't default backgrounds to white — it breaks the warm-paper identity.
-- Don't add heavy or hard-edged shadows; elevation here is soft, warm, and low-opacity.
-- Don't crowd sections — compressing the vertical rhythm collapses the calm, editorial pacing that defines the brand.
+### 不做
+- 不要将 `{colors.primary}` 用于链接、强调色、图标或装饰填充——它必须仅用于主操作按钮。
+- 不要把芥末/橄榄强调色用于按钮——它们属于界面底色和插画，绝不是操作动作。
+- 不要把正文内容设置为 `{typography.display}`；这种细衬线字体仅用于展示，小字号时会变得难以阅读。
+- 不要默认将背景设为白色——这会破坏温暖纸张的视觉身份。
+- 不要添加厚重或棱角分明的阴影；此处的层级效果是柔和、温暖且透明度较低的。
+- 不要让板块过于拥挤——压缩垂直节奏会破坏品牌所定义的宁静、编辑式节奏。
 
 ## 设计词元原值
 

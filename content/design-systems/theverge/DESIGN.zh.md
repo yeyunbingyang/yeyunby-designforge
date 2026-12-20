@@ -1,29 +1,25 @@
 # The Verge · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　荧光薄荷和紫色打断常规新闻网格。重字标题与紧凑的编辑信息形成强烈对照。
 
+The Verge 的 2024 重设计看起来像是有人把《康德纳》杂志接到了芯片音乐声板上。画布几乎是黑色的（`#131313`），标题采用一种极其厚重的显示字体（Manuka），高度达到 107px，整页布满了酸绿色 `#3cffd0` 和紫外线 `#5200ff`，这些颜色更像警示带，而非品牌色。故事卡片并非安静的灰色区块——它们是饱和的、全屏填充的颜色块（黄色、粉色、橙色、蓝色、紫色），看起来像是将电子派对的海报拼接成时间线。整体氛围是“开发者控制台遇上派对之夜遇上科技八卦媒体”：严肃到足以报道国会听证会，喧闹到足以评测合成器。
 
+这套系统之所以独树一帜，是因为其 **StoryStream** 时间线：一个垂直流式布局，其中每条动态都呈现为一个圆角矩形——通常为 20–40px 圆角——从边缘到边缘充满颜色，由一条细边框环绕，并在左侧轨道上标注一个单字母大写时间戳。故事不会漂浮在网格上；它们像 Git 日志中的提交一样，堆叠在一条虚线垂直分隔线上。其上方，一个巨大的 **"The Verge" 字样** 以 Manuka 字体在首屏占据主导地位，首屏级尺寸，让读者在任何标题加载之前便能明确知晓，这属于编辑内容区域，而非模板。
 
-**中文初译与保留英文 · 待复核**
+首页没有“浅色模式”——深色画布是产品本身，仅当单个故事卡片采用mint或黄色填充时，配色才会发生反转。整体深度几乎完全扁平化：**极细的 1px 边框**（`#ffffff`、`#3cffd0` 或 `#5200ff`）承担了 Material 风格站点中阴影应有的功能。每个容器要么是 `#131313` 并带有 1px 边框，要么是完全饱和的强调色块，要么是灰蓝色 `#2d2d2d` 的次要背景。
 
-The Verge's 2024 重新设计感觉像一个人 wired 康德纳斯特杂志到晶体调制音板。页面底色几乎是黑色的(`#131313`头条是用一个残酷的 沉重的展示面孔(马努卡) 来打造的,直到 107px,整个页面被酸薄荷胡椒 `#3cffd0` 和紫外线 `#5200ff` 表现得不像品牌颜色 更像危险带 故事牌不是静态的灰色牌——它们是饱和的,满血的颜色块(黄,粉,橙,蓝,紫),感觉像贴上彩色的狂欢传单排列成一个时间表. 心情是"开发者控制台与俱乐部之夜相遇技术小报":严肃到足以覆盖国会听证会,声音足够大,足以审查合成器.
-
-What makes this system unmistakable is the **StoryStream** timeline: a vertical feed where every post is a rounded rectangle — often 20–40px radius — filled edge-to-edge with color, framed by a thin border, and marked by a mono-uppercase timestamp on its left rail. Stories don't float on a grid; they stack on a dashed vertical rule like commits in a git log. Above that, a massive **"The Verge" wordmark** dominates the masthead in Manuka at hero scale, letting the reader know before any headline loads that this is editorial territory, not a template.
-
-There is no "light mode" on the homepage — the dark canvas is the product, and the only time the palette inverts is when a single story tile takes a mint or yellow fill. The depth is almost entirely flat: **hairline 1px borders** (`#ffffff`, `#3cffd0`, or `#5200ff`) do the work that shadows would do on a Material-flavored site. Every container is either `#131313` with a 1px outline, a fully saturated accent block, or a slate-gray `#2d2d2d` secondary surface.
-
-**关键特征 :**
-- 近黑编辑布(`#131313`)作为默认表面——主页上没有光模式
-- 酸性薄荷 `#3cffd0` + 紫外线 `#5200ff` 永远不要安静的背景洗涤
-- 大规模 Manuka 显示头条标题至 107px ——主流科技媒体中唯一最响亮的类动作.
-- 圆形胶囊形卡: 20/24/30/40px 光线角,永远不要平方
-- 黑色页面上充满饱和的彩块故事瓦片(薄荷、紫色、黄色、粉红色、橙色、电动蓝色)
-- 时光网上"故事史诗"的资料(简体中文) 单大写时间戳而非传统杂志网格
-- 平缓深度 —— 1px 白薄荷、紫色的边框 做影子在别处的工作
+**关键特性：**
+- 近黑色的编辑画布（`#131313`）作为默认背景——首页无浅色模式
+- 酸绿 `#3cffd0` + 紫外线 `#5200ff` 作为警示带强调色，背景绝不沉静
+- 大幅呈现马努卡字体标题，最大尺寸达 107px —— 主流科技媒体中最具声量的字体设计动作
+- 全部采用胶囊形卡片设计：20/24/30/40px 角度圆角，绝不使用方形
+- 全饱和度色块故事卡片（酸绿、紫色、黄色、粉红、橙色、电蓝色）置于深色页面上
+- 时间线“StoryStream”内容流，采用单字母大写时间戳，而非传统杂志网格布局
+- 平面层次感 — 1px 边框以白色、酸绿、紫色完成原本应由阴影承担的视觉作用
 
 ## 配色
 
@@ -46,38 +42,36 @@ There is no "light mode" on the homepage — the dark canvas is the product, and
 | `palette-13` | `#e9e9e9` | `原文色板` |
 | `palette-14` | `#8c8c8c` | `原文色板` |
 
-**中文初译与保留英文 · 待复核**
+### 主要（品牌警示色）
+- **果冻酸绿** (`#3cffd0`)：The Verge 的标志性酸绿强调色。用于 CTA 按钮填充、链接下划线、激活标签边框以及高注意力故事卡片背景。将其视为霓虹安全涂料的视觉对应物——仅用于屏幕中最关键的元素上，且使用克制
+- **Verge 紫外线** (`#5200ff`)：品牌互补警示色。用于次要色块卡片、促销区域以及偶尔的轮廓按钮。通常以 0.9 透明度呈现，以软化其阴极般的强烈感
 
-### 小学(Brand 危险)
-- **薄荷糖( 果糖)** (`#3cffd0`): The Verge标记酸薄膜强调色。 用作 CTA 按钮填充、 链接下划线、 活动标签边框、 以及高关注度的故事- 砖背景 。 把它当作霓虹安全涂料的视觉等效物 。 缓缓地应用于屏幕上最重要的元素 。
-- **紫外线** (`#5200ff`: 互补品牌危险。用于二次颜色块牌、促销跨度和偶尔的概述按钮。 0.9 α以软化阴极强度.
+### 次要色与强调色
+- **Console Mint Border** (`#309875`): 一种比卡片轮廓和按钮边框使用的 jelly mint 更深的变体，避免纯绿色过饱和。
+- **Deep Link Blue** (`#3860be`): 链接悬停颜色——网站中蓝色首次出现的瞬间。它替代了所有链接样式中原本的 mint/white/black 在悬停状态下的颜色。
+- **Focus Cyan** (`#1eaedb`): 专用于按钮聚焦环。仅在键盘聚焦状态下显示。
+- **Purple Rule** (`#3d00bf`): 一种更深的紫外线变体，用于 StoryStream `<li>` 项目中的垂直边框。
 
-### 中学和中学
-- **控制台密尔特边框** (`#309875`:卡片轮廓和按钮边框上使用的果冻薄荷的更暗变体,纯薄荷会过饱和.
-- **深链接蓝色** (`#3860be`: 链接 *悬浮* 颜色——一瞬间蓝色出现在站点上,它取代了在每一个链接样式上徘徊的薄荷/白/黑.
-- **聚焦青春** (`#1eaedb`: 预留按钮焦点环。从未在键盘焦点状态之外显示 。
-- **紫色规则** (`#3d00bf`: 一种较深的紫外线变体,用作StoryStream上的垂直边框 `<li>` 项目。
+### 界面底色与背景
+- **Canvas Black** (`#131313`): 整个首页默认的深色背景。几乎但并非完全纯黑——带有恰到好处的暖调，让人感觉像印刷新闻纸的负片，而非 OLED 的虚空。
+- **Surface Slate** (`#2d2d2d`): 卡片的次要背景色，用于故事卡片不需要饱和色块时。
+- **Image Frame** (`#313131`): 包裹内联图片的 1px 边框。
+- **Hazard White** (`#ffffff`): 用于故事卡片填充、按钮边框和主文本。当白色以大面积块出现时，是编辑决策的结果——对这个卡片进行“聚焦突出”。
+- **绝对黑色** (`#000000`): 仅用于 mint/黄色/白色瓷砖上的文字——这是它唯一出现的地方。
 
-### 表面背景( B)
-- **黑漆漆的画像** (`#131313`:整个主页的默认暗面,几乎是但并不完全纯黑的——只有足够温暖的感受,可以像印刷的新闻印刷负数而不是OLED空穴.
-- **表面板块** (`#2d2d2d`:二级牌背景,当故事牌不需要是饱和的彩色块时使用.
-- **Image Frame** (`#313131`): The 1px border that wraps inline imagery.
-- **危险白色** (`#ffffff`: 用作故事片填充,按钮边框,以及主文本,当白色作为大块出现时,是一个编辑决定——在那个砖块上"点亮".
-- **Absolute 黑色** (`#000000`:保留在薄荷/黄/白瓷砖上的文字——唯一出现的地方.
+### 中性色与文本
+- **主要文字** (`#ffffff`): 画布上的标题和展示文字。
+- **次要文字** (`#949494`): 作者名、时间戳、图片署名。锚定元数据层的中灰色。
+- **弱化文字** (`#e9e9e9`): 深灰 slate 按钮上的按钮文字。略带偏白色以减少屏幕反光。
+- **反色文字** (`#131313`): 仅用于强调色瓷砖（mint/黄色/白色）上，以保持对比度可读。
 
-### 中立文本( T)
-- **初级文本** (`#ffffff`:头条和显示在页面底色上的文字.
-- **次要文本** (`#949494`: 旁线, 时间戳, 照片记分。 中线锁定元数据层的中线 。
-- **静音文本** (`#e9e9e9`: 暗板按钮上的按钮文本,略为脱白以减少屏幕的光泽.
-- **倒转文本** (`#131313`:仅用于强调色瓦片(薄荷,黄,白),以保持对比可辨.
-
-### 语义和调值
-- **焦点环** (`#1eaedb`:只关注键盘.
-- **重叠黑色** (`rgba(0, 0, 0, 0.33)`: 浅色 1px 环作为堆叠牌上静静的阴影替代物.
-- **暗灰色** (`#8c8c8c`:主动/按下按钮背景——"压下"状态.
+### 语义与强调色
+- **聚焦环** (`#1eaedb`): 仅用于键盘聚焦状态。
+- **叠加黑色** (`rgba(0, 0, 0, 0.33)`): 在堆叠卡片上作为静谧阴影替代方案的细微 1px 环。
+- **浅灰** (`#8c8c8c`): 激活/按下按钮的背景色——即“按下”状态。
 
 ### 渐变系统
-The Verge uses **zero decorative gradients**. The only gradient-like treatment is the transition from a saturated accent story tile (mint/purple/yellow) back to the `#131313` canvas between rows. Color is applied in solid blocks, not as washes. This is a deliberate choice — the site's hazard-tape visual identity would dissolve if anything faded.
+The Verge 使用 **零装饰性渐变**。唯一的渐变类处理是行间从饱和的强调色故事瓷砖（mint/紫色/黄色）过渡回 `#131313` 画布。颜色以实块形式应用，而非晕染。这是有意的选择——如果任何部分变淡，网站的警示带视觉风格将消失。
 
 ## 字体排版
 
@@ -87,51 +81,49 @@ The Verge uses **zero decorative gradients**. The only gradient-like treatment i
 |---|---|---|---|---|---|
 | `heading` | `Manuka` | `107px` | `900` | `0.8` | `1.07px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **Manuka** (Klim Type Foundry) — fallback: Impact, Helvetica. The signature display face for The Verge wordmark and feature headlines. A heavy-weight (900) industrial sans-serif with a condensed, almost-athletic stance. Runs at 60–107px on the homepage, never smaller.
-- **聚三联体** (潘格拉姆·潘格拉姆 / 尼古拉斯·弗罗贝尔)——倒计时: Helvetica, Arial。UI和二级头条工作马。覆盖加权数 300 / 500 / 700 整个系统从踢球手的字幕到甲板
-- **单体保利桑斯** ——倒置:Courier New,Courier. 单间兄弟,专用于ALL-CAPS标签:踢球手,时间戳,分类标签,按钮标签,这种单间上架的使用是继Manuka之后第二可识别的Verge细节.
-- **FK 罗马标准** (弗洛里安·卡斯腾)——倒计时: Georgia. A serif 用于特定的身体/封装处理(文章节选,某些检讨拉动)。在 PolySans 堆栈中添加“打印-磁场”反点。
-- **Roboto** ——倒计时: `-apple-system`, `system-ui`。用于部件和遗留模块的用户界面字体。
+- **Manuka**（Klim Type Foundry）——备用字体：Impact, Helvetica。The Verge标志和栏目标题的标志性显示字体。一款重型（900）工业风无衬线字体，具有紧凑、近乎运动感的站位。在首页使用 60–107px，绝不更小。
+- **PolySans**（PanGram Pangram / Nikolas Wrobel）——备用字体：Helvetica, Arial。UI及次要标题的核心字体。覆盖系统中的 300 / 500 / 700 字重——从引子标题到正文段落均适用。
+- **PolySans Mono** ——备用字体：Courier New, Courier。无间距的兄弟字体，专用于所有大写标签：引子、时间戳、分类标签、按钮标签。这种全大写使用是仅次于 Manuka 的第二个最具辨识度的 Verge 特征。
+- **FK Roman Standard**（Florian Karsten）——备用字体：Georgia。一种衬线字体，仅在特定正文或标题处理中使用（如文章摘录、部分评测内容）。为 PolySans 字体堆叠提供“印刷杂志”的对比效果。
+- **Roboto** ——备用字体：`-apple-system`, `system-ui`。用于小部件和旧模块的通用 UI 字体。
 
-### 字号层级
+### 层级
 
-| Role | Font | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字体 | 大小 | 字重 | 行高 | 字间距 | 说明 |
 |---|---|---|---|---|---|---|
-| Hero Wordmark / Display | Manuka | 107px / 6.69rem | 900 | 0.80 | 1.07px | The top-of-page "The Verge" logo and feature headlines |
-| Secondary Display | Manuka | 90px / 5.63rem | 900 | 0.80 | — | Section-level feature headlines |
-| Tertiary Display | Manuka | 60px / 3.75rem | 900 | 0.80 | — | Inline feature callouts |
-| Large Headline | PolySans | 34px / 2.13rem | 700 | 1.00 | — | Section and module headlines |
-| Heading Wide | PolySans | 32px / 2.00rem | 400 | 1.10 | 0.32px | Sub-heroes, promotional units |
-| Heading Medium | PolySans | 24px / 1.50rem | 700 | 1.00 | — | Story tile headlines in the main feed |
-| Heading Small | PolySans | 20px / 1.25rem | 700 | 1.00 | — | Compact tile headlines |
-| Light Capitalized Label | PolySans | 19px / 1.19rem | 300 | 1.20 | 1.9px | Thin-weight capitalized eyebrows — a distinctive Verge move |
-| All-Caps Label XL | PolySans | 18px / 1.13rem | 400 | 1.10 | 1.8px | UPPERCASE section kickers |
-| Bold Body | PolySans | 16px / 1.00rem | 700 | 1.00 | — | Emphasis within decks |
-| Body Relaxed | PolySans | 16px / 1.00rem | 500 | 1.60 | — | Long-form reading body |
-| Inline Label | PolySans | 15px / 0.94rem | 400 | 1.20 | 0.15px | UI labels and secondary headlines |
-| Body Compact | PolySans | 13px / 0.81rem | 400 | 1.60 | — | Secondary captions and decks |
-| Eyebrow All-Caps | PolySans | 12px / 0.75rem | 400 | 1.30 | 1.8px | UPPERCASE kicker above tile headlines |
-| Tag Label | PolySans | 12px / 0.75rem | 400 | 1.20 | 0.72px | UPPERCASE category tag |
-| Caption Micro | PolySans | 11px / 0.69rem | 400 | 1.20 | 1.1px | UPPERCASE bylines |
-| Meta Nano | PolySans | 10px / 0.63rem | 500 | 1.40 | 1.5px | UPPERCASE timestamp microtext |
-| Mono Button Label | PolySans Mono | 12px / 0.75rem | 600 | 2.00 | 1.5px | UPPERCASE button text, very open leading |
-| Mono Timestamp | PolySans Mono | 11px / 0.69rem | 500/600 | 1.20 | 1.1–1.8px | UPPERCASE StoryStream timestamps |
-| Serif Body | FK Roman Standard | 16px / 1.00rem | 400 | 1.30 | -0.16px | Review decks, print-voice excerpts |
-| Serif Caption | FK Roman Standard | 20px / 1.25rem | 400 | 1.20 | — | Magazine-style pull quotes |
+| 首屏主视觉字标 | Manuka | 107px / 6.69rem | 900 | 0.80 | 1.07px | 首页“The Verge”标志及特色标题 |
+| 次级显示 | Manuka | 90px / 5.63rem | 900 | 0.80 | — | 章节级功能标题 |
+| 三级显示 | Manuka | 60px / 3.75rem | 900 | 0.80 | — | 行内特色提示 |
+| 大标题 | PolySans | 34px / 2.13rem | 700 | 1.00 | — | 小节与模块标题 |
+| 宽幅标题 | PolySans | 32px / 2.00rem | 400 | 1.10 | 0.32px | 子主视觉、推广单元 |
+| 中等标题 | PolySans | 24px / 1.50rem | 700 | 1.00 | — | 主流内容流中的故事卡片标题 |
+| 小标题 | PolySans | 20px / 1.25rem | 700 | 1.00 | — | 精简卡片标题 |
+| 粗体大写标签 | PolySans | 19px / 1.19rem | 300 | 1.20 | 1.9px | 轻量粗体大写眉线 — Verge 的独特设计 |
+| 全大写标签 XL | PolySans | 18px / 1.13rem | 400 | 1.10 | 1.8px | 全大写小节引言 |
+| 粗体正文 | PolySans | 16px / 1.00rem | 700 | 1.00 | — | 卡片内容中的强调文本 |
+| 放松正文 | PolySans | 16px / 1.00rem | 500 | 1.60 | — | 长篇阅读正文 |
+| 行内标签 | PolySans | 15px / 0.94rem | 400 | 1.20 | 0.15px | UI 标签及次级标题 |
+| 正文 紧凑 | PolySans | 13px / 0.81rem | 400 | 1.60 | — | 次级标题和段落 |
+| 顶栏全大写 | PolySans | 12px / 0.75rem | 400 | 1.30 | 1.8px | 位于卡片标题上方的全大写引导语 |
+| 标签标签 | PolySans | 12px / 0.75rem | 400 | 1.20 | 0.72px | 全大写分类标签 |
+| 段落微小字 | PolySans | 11px / 0.69rem | 400 | 1.20 | 1.1px | 全大写作者署名 |
+| 元数据纳米字 | PolySans | 10px / 0.63rem | 500 | 1.40 | 1.5px | 全大写时间戳微文本 |
+| 等宽按钮标签 | PolySans Mono | 12px / 0.75rem | 600 | 2.00 | 1.5px | 全大写按钮文字，字间距非常开阔 |
+| 等宽时间戳 | PolySans Mono | 11px / 0.69rem | 500/600 | 1.20 | 1.1–1.8px | 全大写 StoryStream 时间戳 |
+| 无衬线正文 | FK Roman Standard | 16px / 1.00rem | 400 | 1.30 | -0.16px | 评论段落、印刷风格摘录 |
+| 无衬线段落 | FK Roman Standard | 20px / 1.25rem | 400 | 1.20 | — | 杂志风格的引言语句 |
 
-### 原则
-- **Manuka is always the hero, never the UI.** If you see Manuka below 60px you're looking at a bug. It exists to *shout the brand*, not to label a button.
-- **PolySans is the workhorse, PolySans Mono is its uniformed sibling.** Mono is used exclusively for UPPERCASE labels, timestamps, tags, and certain buttons. Lowercase mono doesn't exist in this system.
-- **Thin-weight (300) capitalized headlines** are a signature Verge move. The 19–20px weight-300 with 1.9px tracking creates a "fashion magazine whisper" that contrasts with the 107px Manuka shout above it. This whisper-vs-shout contrast is the typographic fingerprint.
-- **Letter-spacing has two registers**: positive (0.72–1.9px) for ALL-CAPS mono and sans labels, negative (`-0.16px`) for the rare serif appearances, barely-positive (0.32px, 1.07px) for massive display. Plain 0 letter-spacing is rare.
-- **FK罗马标准是编辑上的例外**保留它用于长式的印刷音效瞬间——评论、评论、头部散文。
-- **Line heights are tight** (0.80–1.30) for every display and label, relaxed (1.60–2.00) only for reading body and mono button labels. The leading jump is intentional — it gives the page a "telegraph ticker" rhythm.
+### 排版原则
+- **Manuka 始终是首屏主角，从不作为 UI 元素。** 如果你在 60px 之下看到 Manuka，说明你遇到了一个错误。它的存在是为了 *彰显品牌*，而不是用来标注按钮。
+- **PolySans 是主力字体，PolySans Mono 是它的无衬线兄弟。** Mono 仅用于大写标签、时间戳、标签和某些按钮。小写 Mono 在本系统中不存在。
+- **细体（300）大写标题** 是 Verge 的标志性设计。19 到 20px 字重、300 字距搭配 1.9px 字距，营造出“时尚杂志的低语”效果，与上方的 107px Manuka 巨大声势形成对比。这种低语与呐喊的对比是其典型的排版指纹。
+- **字间距有两类**：正向（0.72–1.9px）用于全大写无衬线字体和无衬线标签，负向（`-0.16px`）用于罕见的衬线字体出现，微正向（0.32px、1.07px）用于超大显示。普通 0 字间距极为罕见。
+- **FK Roman Standard 是编辑内容的特例，而非常规。** 仅用于长篇印刷风格的场景——评论、批评文章摘录、报头文章。UI 中绝对不可使用。
+- **行高紧凑**（0.80–1.30）适用于所有显示和标签，仅在正文阅读和无衬线按钮标签中采用宽松行高（1.60–2.00）。行高变化是刻意设计的——它赋予页面“电报 ticker”般的节奏感。
 
-### 替代字体
-The 0.80 line-height on Manuka display (107px, 90px, 60px) assumes the **proprietary Manuka face from Klim Type Foundry**, which has aggressively tight vertical metrics designed for athletic stance at large sizes. If you substitute with wide-metric open-source condensed displays like **Anton**, **Oswald**, **Bebas Neue**, or **Archivo Black**, loosen display line-heights by approximately **+0.10 to +0.15** to prevent ascender/descender collisions (e.g., 0.80 → 0.95). PolySans substitutes (Space Grotesk, DM Sans, Hanken Grotesk) work at the token values without adjustment — their metrics are close enough. PolySans Mono substitutes (Space Mono, JetBrains Mono) and FK Roman substitutes (Newsreader, Literata) also work without adjustment.
+### 关于字体替代方案
+在 Manuka 显示字体（107px、90px、60px）上采用的 0.80 行高假设使用了 **Klim 字体厂专有的 Manuka 字体**，该字体具有极为紧凑的垂直度量，专为大尺寸下的运动姿态设计。如果替换为行高较宽的开源紧凑字体，如 **Anton**、**Oswald**、**Bebas Neue** 或 **Archivo Black**，需将显示行高放宽约 **+0.10 至 +0.15**，以避免大写字母/小写字母的冲突（例如 0.80 → 0.95）。PolySans 替代字体（Space Grotesk、DM Sans、Hanken Grotesk）在默认值下无需调整即可使用——其度量值足够接近。PolySans Mono 替代字体（Space Mono、JetBrains Mono）以及 FK Roman 替代字体（Newsreader、Literata）也无需调整即可使用。
 
 ## 组件与状态
 
@@ -141,107 +133,105 @@ The 0.80 line-height on Manuka display (107px, 90px, 60px) assumes the **proprie
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-24} · 背景色 #3cffd0 · 文字色 #000000 · 内边距 10px 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**小学——薄荷薄荷药**
-- Background: `#3cffd0` (Jelly Mint)
-- 文本 : `#000000` (Absolute 黑色, 聚三联体 16px / 700 或 聚三苯单体 12px / 600 更新
-- 边框:无( 纯填充)
-- 边框半径 : `24px` ——全圆形胶囊形.
-- 铺垫: `10px 24px`
-- 大纲 : `none` 休养
-- 侧面:背景变化至 `rgba(255, 255, 255, 0.2)` (透明白色),文本保持黑色,添加一个 1px `#c2c2c2` 环形阴影
-- 活动:背景 `rgba(140, 140, 140, 0.87)`,不透明 `0.5`,环影 `#8c8c8c`
-- Focus: background `#1eaedb`, white text, 1px solid `#0500ff` border, translucent white focus ring
-- 过渡 : ~180ms 方便的背景和阴影
+**主要 — 琥珀青胶囊形按钮**
+- 背景：`#3cffd0`（琥珀青）
+- 文字：`#000000`（绝对黑色），PolySans 16px / 700 或 PolySans Mono 12px / 600 大写
+- 边框：无（纯填充）
+- 圆角：`24px` — 完全圆润的胶囊形
+- 内边距：`10px 24px`
+- 边框描边：`none`（默认状态）
+- 悬停状态：背景变为 `rgba(255, 255, 255, 0.2)`（半透明白色），文字保持黑色，增加一个 1px `#c2c2c2` 的环形阴影
+- 激活状态：背景 `rgba(140, 140, 140, 0.87)`，透明度 `0.5`，环形阴影 `#8c8c8c`
+- 聚焦：背景 `#1eaedb`，白色文字，1px 实线 `#0500ff` 边框，半透明白色聚焦环
+- 过渡：背景和阴影上 ~180ms 缓动
 
-**二级——暗色石膏药**
-- Background: `#2d2d2d` (Surface Slate)
-- 文本 : `#e9e9e9` (已校正文本), PolySans 语句 16px / 400
-- 边框:无
-- 边框半径 : `24px`
-- 铺垫: `10px 24px`
-- 大纲 : `rgb(233, 233, 233) none 0px`
-- Hover: same translucent white invert as primary — `rgba(255, 255, 255, 0.2)` bg, black text, 1px `#c2c2c2` ring
-- 重点:与初级相同青色焦点治疗
+**次级 — 深灰胶囊形**
+- 背景：`#2d2d2d`（界面灰调）
+- 文字：`#e9e9e9`（弱化文字），PolySans 16px / 400
+- 边框：无
+- 圆角：`24px`
+- 内边距：`10px 24px`
+- 边框：`rgb(233, 233, 233) none 0px`
+- 悬停：与主操作相同，半透明白色反色 — 背景 `rgba(255, 255, 255, 0.2)`，黑色文字，1px `#c2c2c2` 环
+- 聚焦：与主操作相同，青色聚焦处理
 
-**三级—— 粗制薄荷**
-- Background: transparent
-- 文本 : `#3cffd0`, PolySans Mono 单词 12px / 600 上层楼, 1.5px 跟踪
-- 边框 : `1px solid #3cffd0`
-- 边框半径 : `40px` 二级轮廓样式的更大胶囊形
-- 铺垫:~`10px 20px`
-- 旋转:倒置以装填薄荷,黑色文本
-- 过渡 : 150ms 简单
+**三级 — 轻盈边框绿色**
+- 背景：透明
+- 文字：`#3cffd0`，PolySans Mono 12px / 600 大写，1.5px 字距
+- 边框：`1px solid #3cffd0`
+- 圆角：`40px` — 为次级边框样式设计更大的胶囊形
+- 内边距：~`10px 20px`
+- 悬停：转为绿色填充，黑色文字
+- 过渡：150ms 缓动
 
-**紫外线(促进)**
-- Background: transparent
-- 文本 : `#5200ff` 或 `#ffffff`
-- 边框 : `1px solid #5200ff`
-- 边框半径 : `30px`
-- 用于“订阅”或“加入流派”风格的宣传招牌
+**空心紫外线（促销用）**
+- 背景：透明
+- 文字：`#5200ff` 或 `#ffffff`
+- 边框：`1px solid #5200ff`
+- 圆角：`30px`
+- 用于“订阅”或“加入直播”风格的促销提示
 
-**Pill Tag (Non-interactive)**
-- Background: saturated accent (`#3cffd0`, `#5200ff`, yellow, etc.)
-- 文字: 黑色或白色, 取决于背景亮度
-- 边框半径 : `20px` (比按钮更紧的半径——这是 *文本丸*)
-- 字体: PolySans Mono 单词 11px / 600 上层楼, 1.8px 跟踪
-- 铺垫:~`4px 10px`
+**胶囊标签（非交互式）**
+- 背景：饱和强调色（`#3cffd0`、`#5200ff`、黄色等）
+- 文字：根据背景亮度为黑色或白色
+- 圆角：`20px`（比按钮更紧的圆角——这是*文本胶囊*）
+- 字体：PolySans Mono 11px / 600 大写，1.8px 字距
+- 内边距：~`4px 10px`
 
 ### 卡片与容器
 
-**故事结构图**
-- Background: either `#131313` + 1px white border, OR a saturated accent fill (mint, purple, yellow, pink, orange, white)
-- 边框半径 : `20px` (标准)或 `24px` (地貌) (中文(简体) ).
-- 边框 : `1px solid #ffffff` (在黑暗中)或(在黑暗中) `0px 0px 1px solid #3cffd0` (薄荷)或无(饱和填充)
-- 铺垫: ~24–32px 内部
-- 重置:没有升降机,没有比例尺——头条文字颜色从白色过渡到白色 `#3860be` (深链接蓝色)
-- 过渡 : 150ms 仅以颜色为方便
+**StoryStream 卡片**
+- 背景：要么是 `#131313` 加 1px 白色边框，要么是饱和强调色填充（青色、紫色、黄色、粉色、橙色、白色）
+- 圆角：`20px`（标准）或 `24px`（特色）
+- 边框：`1px solid #ffffff`（在深色背景上）或 `0px 0px 1px solid #3cffd0`（在青色背景上）或无（在饱和填充时）
+- 内边距：~24–32px
+- 悬停：无抬升，无缩放 — 标题文字颜色从白色过渡到 `#3860be`（深链接蓝色）
+- 过渡：仅颜色变化，采用 150ms 缓动
 
-**特性卡( Top Story)**
-- Background: `#131313` with 1px hairline border, OR full-bleed color accent
-- 边框半径 : `24px`
-- 铺垫: 32px+
-- 内部图像: 剪切以匹配外部半径( N)`3px` 或 `4px` 巢穴内半径).
-- Hover: text color shift only; the image remains static
+**功能卡片（头条故事）**
+- 背景：`#131313`，搭配 1px 线条边框，或全屏填充的强调色
+- 圆角：`24px`
+- 内边距：32px+
+- 图片内部：裁剪以匹配外部圆角（嵌套时为 `3px` 或 `4px` 内圆角）
+- 悬停：仅文字颜色变化；图片保持静态
 
-**故事串列( 时线)**
-- 垂直破折或固态规则(1px `#3d00bf` 或 `#ffffff`)沿着每个物品的左边缘运行,标记时间线脊柱
-- 时间戳坐在摩诺的左侧栏上 11px / 500 / 更新的密码 / 1.1px 跟踪
-- Each entry is a pill-cornered rectangle separated from its neighbors by 12–16px vertical gap
+**故事流轨道（时间线）**
+- 每个项目的左侧边缘有一条垂直的虚线或实线（1px `#3d00bf` 或 `#ffffff`），标记时间线主轴
+- 时间戳位于左侧轨道，使用 PolySans Mono 11px / 500 / 大写 / 1.1px 字距
+- 每个条目为胶囊形矩形，相邻条目之间间距为 12–16px 垂直间隙
 
-### 输入框与表单
-- **Default**: `#131313` background, 1px solid `#ffffff` or `#949494` border, `2px` border radius (tight, newspaper-form feel), PolySans 15px text in `#ffffff`, placeholder in `#949494`.
-- **Focus**: border transitions to `#3cffd0` (jelly mint) with optional `1px solid #5200ff` inner ring on deep focus. No glow.
-- **错误**: 边界转弯 `#5200ff` (紫色——这里用作错误/警戒强调色,而不是通常的红色).
-- **过渡**: ~150ms 轻松 border-color.
+### 输入与表单
+- **默认**：`#131313` 背景，1px 实线 `#ffffff` 或 `#949494` 边框，`2px` 边角半径（紧凑，类似报纸风格），PolySans 15px 字体，`#ffffff` 颜色，占位符为 `#949494`
+- **聚焦**：边框过渡到 `#3cffd0`（果冻青绿），可选添加 `1px solid #5200ff` 内环（深度聚焦时），无光晕
+- **错误**：边框变为 `#5200ff`（紫外线——此处作为错误/提示强调色，非常规红色）
+- **过渡**：边框颜色变化采用 ~150ms 缓动
 
 ### 导航
 
-- **Top nav**: thin `#131313` bar with the Verge wordmark (Manuka) left-aligned, a search icon and a few UPPERCASE mono category links (12–14px, PolySans Mono, 1.5–1.8px tracking), and a single mint-pill CTA (usually "Subscribe") pinned right.
-- **单词标记**: 卷首大片——主页处理 "The Verge" 标志作为首屏元素,而不是 32px 转角标志.
-- **Hover**: every link transitions from `#ffffff` to `#3860be` (deep link blue). No underline — it's a color-only response.
-- **活动区域**: 以 a 标记 1px 薄荷下划线( 设置) box-shadow `0px -1px 0px 0px inset #3cffd0`)
-- **Mobile**: the wordmark shrinks, category nav collapses into a hamburger drawer. Inside the drawer, links are mono-uppercase and stack with 16–20px gaps.
+- **顶部导航栏**：细条 `#131313`，左侧对齐 Verge 字样（Manuka），包含一个搜索图标和若干大写等宽类目链接（12–14px，PolySans Mono，1.5–1.8px 字距），右侧固定一个 mint-胶囊形 CTA（通常为“订阅”）。
+- **字标**：首次滚动时放大——首页将“The Verge”标志视为首屏主视觉元素，而非 32px 角落标志。
+- **悬停状态**：每个链接从 `#ffffff` 转变为 `#3860be`（深链接蓝色）。无下划线——仅通过颜色变化响应。
+- **当前区域**：通过 1px mint 下划线标记（内嵌阴影 `0px -1px 0px 0px inset #3cffd0`）。
+- **移动端**：字标缩小，类目导航折叠为汉堡菜单。菜单内链接为大写全大写，间距为 16–20px。
 
-### 图像处理
+### 图片处理规范
 
-- **光谱比率**: 16:9 主宰首屏和特写形象, 4:3 以给养中的人, 1:1 用于缩略图和作者的缩略图。
-- **Corners**: always rounded to match the parent card — `3px`, `4px`, or inherit `20px` / `24px` from the tile.
-- **框架**: 1px `#313131` 或 `#ffffff` 发条围绕摄影,给出"自足的极光"感觉.
-- **满血**:仅位于颜色块瓦片内,图像运行到强调色填充的插边.
-- **悬停**:静态——没有缩放,没有尺度,没有不透明移,下面的头条是唯一的交互式响应.
-- **懒惰装入**: `loading="lazy"` 头顶的顶部,只爱好于头顶的首屏。
+- **宽高比**：首屏和特色图采用 16:9，中段内容图采用 4:3，缩略图和作者头像采用 1:1。
+- **圆角**：始终与父级卡片保持一致的圆角——`3px`、`4px`，或继承自卡片的 `20px` / `24px`。
+- **边框**：摄影图周围使用 1px `#313131` 或 `#ffffff` 的极细边框，营造“被框住的 Polaroid”效果。
+- **全屏填充**：仅在颜色块卡片内，图片延伸至强调色填充的内边距边缘。
+- **悬停**: 静态 — 无缩放，无尺寸变化，无透明度变化。下方标题是唯一的交互反馈。
+- **懒加载**: 所有位于首屏之外的内容均在 `loading="lazy"` 处懒加载；首屏头部首屏区域则立即加载。
 
-### 故事史诗 时间线项目( 分析)
+### 故事流时间线项目（独特）
 
-- 纵向栏目色条线(1px `#3d00bf` 或 `#ffffff` 打开 `#131313`)
-- 单倍制图章在 PolySans Mono 左边 11px / 更新
-- 摇篮式车牌(20px 半径),带有踢球手,头条,和可选甲板
-- Stacked vertically with 12–16px gap, the rail continuing between them
-- 经常与满腔强调色瓦片交织,"打破"时间节奏,以强调
+- 垂直轨道线 (1px `#3d00bf` 或 `#ffffff` 在 `#131313` 上)
+- 左侧的单字体时间戳，使用 PolySans Mono 11px / 大写全大写
+- 胶囊形卡片 (20px 圆角)，包含引言、标题，以及可选的正文内容
+- 垂直堆叠，项目间间距为 12–16px，轨道线贯穿其间
+- 常与全屏强调色瓷砖交错，以“打破”时间线节奏来突出强调
 
 ## 布局与间距
 
@@ -260,169 +250,151 @@ The 0.80 line-height on Manuka display (107px, 90px, 60px) assumes the **proprie
 | `space-48` | `48px` |
 | `space-64` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px.
-- **缩放**: 1, 2, 4, 5, 6, 8, 9, 10, 12, 14, 15, 16, 20, 24, 25px.
-- **分区编栏**: 32–64px 垂直于主要种子区域。 StoryStream 项本身更紧凑 。 12–16px 差距。
-- **贴纸**: 20–32px 内置。 特性卡扩展为 40–48px.
-- **内置间隔**: 踢球手们坐着 ~6–10px 头条之上;头条坐 ~10–14px 甲板上方; 时间戳坐 ~6–8px 甲板下方的车
-- **微型**: 数据 2/4/5/6/9/10px 数值在按钮、胶囊形和紧贴标签的集群内使用,而不是在编辑网格内使用。
+- **基础单位**：8px。
+- **缩放**: 1, 2, 4, 5, 6, 8, 9, 10, 12, 14, 15, 16, 20, 24, 25px。
+- **节区内边距**: 主要内容区之间垂直间距为 32–64px。故事流项目本身更紧凑 —— 间距为 12–16px。
+- **卡片内边距**: 内部间距为 20–32px。特色卡片扩展至 40–48px。
+- **行内间距**: 引言位于标题上方约 6–10px；标题位于正文上方约 10–14px；时间戳位于正文下方约 6–8px。
+- **微缩放**: 2/4/5/6/9/10px 的值用于按钮、胶囊组件及紧凑标签组内部，不用于编辑内容网格。
 
 ### 网格与容器
-- **最大宽度**: ~1280–1300px (当值检测到断点时, 1200/1280/1300).
-- **Column patterns**: a 12-column underlying grid that resolves into 3-column hero + 1-column StoryStream rail + feature panels. The homepage feels freeform because color-block tiles frequently span 2–3 columns on a whim.
-- **集装箱贴板**: 24px 移动/ 48px 桌面位于外缘。
-- **盖特斯**: 16–24px 列之间,紧凑(8–12px) 故事史诗条目中.
+- **最大宽度**：~1280–1300px（dembrandt 检测到断点位于 1200/1280/1300）
+- **列模式**：一个 12 列的基础网格，分解为 3 列的首屏主视觉 + 1 列的 StoryStream 侧栏 + 功能面板。首页感觉自由随意，因为颜色块瓷砖经常随意跨越 2–3 列。
+- **容器内边距**：24px 移动端 / 48px 台式机在外部边缘。
+- **栏间距**：列之间为 16–24px，StoryStream 项目内部更紧凑（8–12px）。
 
-### 留白规则
-The Verge 将白空间视为一个俱乐部DJ将沉默——作为响亮时刻之间的戏剧性重置。页面底色是如此的暗,强调色如此饱和,甚至连 32px 空的缩放 `#131313` 介于两块牌之间的调色板净化器。页面不是像 Apple 或 Stripe就是这样,这是 **节奏**白色空间带有节奏,而不是优雅。
+### 空白空间设计哲学
+The Verge 将空白空间视为俱乐部DJ对待静默——作为喧闹时刻之间的戏剧性重置。画布非常深沉，强调色又非常饱和，以至于即使 32px 的空隙 `#131313` 在两个瓷砖之间，也起到了净化色板的作用。页面不像 Apple 或 Stripe 那样轻盈；它是**有节奏的**，以醒目危险色块打断接近黑色的长段。空白空间承载节奏，而非优雅。
 
-### 圆角层级
-- **2px** ——输入,小徽章(脚像打字机标签).
-- **3px** ——内置图像(足够软化页面底色)
-- **4px** ——嵌入式卡片图像和小按钮变体
-- **20px** ——标准胶囊形和彩块瓦片
-- **24px** ——特色瓦片半径和主扣胶囊形
-- **30px** ——大型宣传按钮.
-- **40px** 概述的CTA胶囊形(系统中最响的胶囊形)
-- **50%** ——阿凡达圆形,图标按钮,以及某些圆形徽章.
+### 圆角尺寸层级
+- **2px** — 输入框、小徽章（感觉像打字机标签）
+- **3px** — 行内图片（仅够软化与画布的对比）
+- **4px** — 嵌套卡片图片和小型按钮变体
+- **20px** — 标准胶囊形卡片和颜色块瓷砖
+- **24px** — 功能瓷砖的圆角和主操作按钮胶囊形
+- **30px** — 大型促销按钮
+- **40px** — 空心型 CTA 胶囊按钮（系统中最显眼的胶囊按钮）
+- **50%** — 头像圆圈、图标按钮以及部分圆形徽章
 
-Eight discrete radius values — a **lot** for a single site. This is deliberate: the rhythm between 2px typewriter tags, 20px pill cards, and 40px outlined buttons creates a "nested scale" feel where every component announces its hierarchy through its corners.
+八个独立的圆角值——单个站点中数量**非常多**。这是有意为之：2px打字机标签、20px胶囊形卡片、40px轮廓按钮之间的节奏感形成了“嵌套层级”的视觉效果，每个组件通过其圆角明确传达自身的层级关系。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 | No border, no shadow | Default `#131313` canvas text |
-| 1 | `rgba(0,0,0,0) 0px 0px 0px 0px inset` (placeholder) | Reset state for interactive elements |
-| 2 | `1px solid #ffffff` or `#313131` hairline | Image frames and quiet card outlines |
-| 3 | `1px solid #3cffd0` hairline | Active button outlines, focused story tiles |
-| 4 | `1px solid #5200ff` hairline | Promotional/alternate state outlines |
-| 5 | `rgba(0, 0, 0, 0.33) 0px 0px 0px 1px` | The single "atmospheric" ring — applied to layered cards |
-| 6 | `0px -1px 0px 0px inset` (mint/black/white) | Active tab underline — a signature Verge move |
-| 7 | Saturated accent fill (`#3cffd0`, `#5200ff`, white, yellow, pink) | Story-tile elevation via color, not shadow |
+| 0 | 无边框，无阴影 | 默认 `#131313` 背景文字 |
+| 1 | `rgba(0,0,0,0) 0px 0px 0px 0px inset`（占位符） | 交互元素的重置状态 |
+| 2 | `1px solid #ffffff` 或 `#313131` 超细线 | 图片边框和静谧卡片的轮廓 |
+| 3 | `1px solid #3cffd0` 超细线 | 激活按钮的轮廓、聚焦故事卡片 |
+| 4 | `1px solid #5200ff` 超细线 | 促销/替代状态的轮廓 |
+| 5 | `rgba(0, 0, 0, 0.33) 0px 0px 0px 1px` | 唯一的“氛围”环——应用于叠加卡片 |
+| 6 | `0px -1px 0px 0px inset`（青色/黑色/白色） | 激活标签的底边——Verge 的标志性设计手法 |
+| 7 | 饱和强调色填充（`#3cffd0`、`#5200ff`、白色、黄色、粉色） | 通过色彩而非阴影实现故事卡片的层级感 |
 
-The Verge's depth philosophy is **color-as-elevation**. When something needs to stand out, it doesn't get a shadow — it gets a mint fill or a 1px hazard-color border. There are 14 shadow entries in the extracted tokens, but all of them are either inset underlines (0px -1px inset) or near-transparent 1px rings — none of them are traditional elevation shadows. The `#131313` canvas stays perfectly flat throughout, and hierarchy is carried by color saturation.
+The Verge 的深度哲学是 **颜色作为层级**。当某个元素需要突出时，它不会获得阴影，而是获得 mint 填充或一个 1px 危险色边框。提取的 token 中有 14 个阴影条目，但它们全部是内嵌的下划线（0px -1px inset）或接近透明的 1px 环形——没有一个是传统意义上的层级阴影。`#131313` 画布始终保持完全平坦，层级关系由颜色饱和度承载。
 
 ### 装饰性深度
-- **1px 设置下划线** 活动标签/导航链接(根据上下文不同,是薄荷、黑或白)
-- **浅 `rgba(0, 0, 0, 0.33)` 1px 环** 堆叠的牌上——唯一略微类似阴影的效果
-- **No gradients, no glows, no atmospheric blurs** anywhere. The hazard-tape aesthetic would break if anything faded softly.
+- **1px 内嵌下划线** 用于激活的标签/导航链接（根据上下文为 mint、黑色或白色）
+- **轻微的 `rgba(0, 0, 0, 0.33)` 1px 环** 用于堆叠卡片——这是唯一一个略微类似阴影的效果
+- **无渐变、无光晕、无大气模糊** 任何地方。一旦有任何元素软化过渡，危险带美学就会被破坏
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到科技媒体时，保持“荧光撞色杂志版”的视觉层次。用于法律资料前，先复核信息密度与主操作的可见性。
 
+### 做
+- **必须** 将 `#131313` 作为每个视图的画布。不存在光模式
+- **必须** 使用 Jelly Mint（`#3cffd0`）和 Verge Ultraviolet（`#5200ff`）作为危险强调色——用于按钮、边框、激活状态以及饱和色块区域
+- **必须** 仅在 60px+ 处使用 Manuka 用于首屏标题。任何更小的尺寸都视为错误
+- **必须** 对所有元素进行圆角处理：20px 用于卡片，24px 用于特性卡片，30–40px 用于胶囊按钮
+- **必须** 使用 PolySans Mono 作为大写标签、时间戳、引语和按钮文字。此处不存在小写等宽字体。
+- **必须** 对所有全大写标签应用 1.5–1.9px 的字距——这是 Verge 的标志性设计。
+- **必须** 使用饱和色块（青色、紫色、黄色、粉色、橙色、白色）来突出故事内容——绝不用阴影效果。
+- **必须** 将 `#3860be`（深链接蓝色）作为所有链接悬停状态的颜色，无论基础颜色如何。
+- **必须** 在内容页视图中使用 StoryStream 时间线轨道（1px 虚线/实线 `#3d00bf` 或白色）。
+- **必须** 使用 300（细字重）的 PolySans，字距为 19–20px，字距值为 1.9px，用于“fashion-whisper”大写眉线——与 107px Manuka 喊声的对比构成了整体语气。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- **建议做法** 使用情况 `#131313` 。没有光线模式。
-- **建议做法** 使用 Jelly Mint (请检查url=值 (帮助)`#3cffd0`)和韦尔吉紫罗兰(Verge Ultraviolet)("紫罗兰").`#5200ff`)作为危险强调色——按钮,边框,活动状态,以及饱和的色块瓦片.
-- **Do** use Manuka exclusively at 60px+ for hero headlines. Treat anything smaller as a bug.
-- **建议做法** 环绕一切: 20px 给卡片, 24px 用于特征卡, 30–40px 胶囊形扣子。
-- **Do** use PolySans Mono for UPPERCASE labels, timestamps, kickers, and button text. Lowercase mono doesn't exist here.
-- **建议做法** 应用 1.5–1.9px letter-spacing 给每个全卡通标签,这是Verge的签名。
-- **建议做法** 使用饱和的色块瓦片(薄荷,紫色,黄色,粉色,橙色,白色)提升一个故事——永远不放出阴影.
-- **建议做法** 使用情况 `#3860be` (深链接蓝色)作为每个链接上的悬浮颜色,无论底色如何.
-- **建议做法** 应用 StoryStream 时间线条( Q)1px 破损/固态 `#3d00bf` 或白色),在种子视图上。
-- **建议做法** 使用稀重(300(多配偶协会) 19–20px 配合 1.9px 追踪“时尚-低音”资本化眉毛的——与“时尚-低音”的对比 107px 玛努卡的呼喊是整个声音。
-
-### 应避免的做法
-- **应避免的做法** 使用浅色背景。暗色页面底色是产品。
-- **应避免的做法** 添加( E) `box-shadow` 。使用时 1px 边框或饱和强调色代替。
-- **应避免的做法** 。每个交互和内容容器均四舍五入。
-- **应避免的做法** 使用马努卡进行UI,按钮,或身体复制,严格显示.
-- **Don't** use lowercase mono. PolySans Mono is always UPPERCASE.
-- **Don't** let mint and ultraviolet appear as background washes — they're hazard accents, not canvas tints.
-- **应避免的做法** 任意使用渐变。系统仅是坚实的颜色块。
-- **Don't** introduce new accent colors outside the declared mint / purple / yellow / pink / orange tile palette.
-- **应避免的做法** Manuka配对 FK罗马标准在同一标题组中——Manuka是唯一的显示呼喊, serif 拖拉机是留给身体的
-- **应避免的做法** 使用情况 `#3cffd0` 文本在 a 上显示 `#131313` 下层背景 16px ——对比度小的震动.
+### 不做
+- **不要** 使用浅色背景。深色画布才是产品本身。
+- **不要** 为层级效果添加 `box-shadow`。改用 1px 边框或饱和强调色填充。
+- **不要** 使用方形圆角。所有交互元素和内容容器均需圆角处理。
+- **不要** 使用 Manuka 作为 UI、按钮或正文内容。它仅用于展示。
+- **不要** 使用小写等宽字体。PolySans Mono 始终为大写。
+- **不要**让 mint 和 ultraviolet 出现在背景色中 — 它们是警示色，不是画布底色。
+- **不要**在任何地方使用渐变。系统仅支持纯色块。
+- **不要**在已声明的 mint / 紫色 / 黄色 / 粉色 / 橙色 瓷砖色系之外引入新的强调色。
+- **不要**将 Manuka 与 FK Roman Standard 同时用于标题组 — Manuka 是唯一的显示主标题，衬线字体仅用于正文部分。
+- **不要**在背景为 `#131313`、文字为 `#3cffd0` 的情况下字号小于 16px — 小尺寸下对比度会失衡。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Small Mobile | <400px | Single column, Manuka hero scales down to ~48–54px, StoryStream rail collapses to inline timestamps |
-| Mobile | 400–549px | Single column, color-block tiles stack full-width, nav is a hamburger drawer |
-| Large Mobile | 550–767px | Still single column but padding opens up, tile radii stay at 20px |
-| Tablet | 768–1023px | 2-column StoryStream with feature card spanning, wordmark shrinks ~50% |
-| Small Desktop | 1024–1179px | Full 3–4 column editorial grid, mint pill CTA restored to nav |
-| Desktop | 1180–1299px | Max padding, Manuka wordmark at full hero scale |
-| Large Desktop | ≥1300px | Container caps at ~1280–1300px, whitespace expands at the margins, no further scaling |
+| 小型移动设备 | <400px | 单列布局，Manuka 主视觉缩小至 ~48–54px，StoryStream 导航栏坍缩为内联时间戳 |
+| 移动设备 | 400–549px | 单列布局，色块瓷砖横向堆叠，导航为汉堡菜单 |
+| 大型移动设备 | 550–767px | 仍为单列布局，但内边距扩展，瓷砖圆角保持在 20px |
+| 平板设备 | 768–1023px | 2 列 StoryStream，特色卡片横跨，标志缩放 ~50% |
+| 小型桌面设备 | 1024–1179px | 全部 3–4 列的编辑内容网格，mint 胶囊按钮恢复至导航栏 |
+| 桌面设备 | 1180–1299px | 最大内边距，Manuka 标志以完整主视觉尺寸显示 |
+| 大桌面 | ≥1300px | 容器高度限制在 ~1280–1300px，边距区域扩展，不再进一步缩放 |
 
-检测到底盘扫 26 中间断点( 中点)1300 → 1280 → 1200 → 1181 → 1180 → 1179 → 1024 → 1023 → 901 → 900 → 897 → 896 → 890 → 769 → 768 → 620 → 605 → 600 → 550 → 549 → 530 → 426 → 425 → 400 → 320). The Verge 调整其几乎每个主要设备边界的网格——一种异常积极的响应策略。
+dembrandt 扫描检测到 26 个中间断点 (1300 → 1280 → 1200 → 1181 → 1180 → 1179 → 1024 → 1023 → 901 → 900 → 897 → 896 → 890 → 769 → 768 → 620 → 605 → 600 → 550 → 549 → 530 → 426 → 425 → 400 → 320)。Verge 在几乎所有主要设备边界处都会调整其网格系统——这是一种异常激进的响应式策略。
 
-### 触控区域
-- Primary pill buttons are ~44px minimum height (10px vertical padding + 16px text + 2px border) — meets WCAG AA.
-- Mono uppercase nav links are smaller (~28–32px tall) — for derivative work, pad to 44px on mobile.
-- 圆形图标按钮是 40–44px 圆圈, 触摸友好。
+### 触摸目标
+- 主胶囊按钮最小高度为 ~44px（10px 垂直内边距 + 16px 文字 + 2px 边框）——符合 WCAG AA 标准。
+- 等宽大写导航链接更小（~28–32px 高）——用于衍生设计时，移动端需外扩至 44px。
+- 圆形图标按钮为 40–44px 的圆形，触控友好。
 
-### 窄屏布局调整
-- **Nav**: wordmark scales from hero (Manuka 60–107px) to ~24–32px on mobile. Category links collapse to a hamburger drawer below 900px.
-- **网格**: 4- 科尔 - 3- 科尔 - 2- 科尔 - 1- 校对: 周深的特色卡 2 桌面上的列向移动的全宽单列重排。
-- **间距**: 节贴紧从 64px → 32px → 20px砖块内部垫板收紧 32px → 20px.
-- **Type**: Manuka hero scales from 107px to ~48–54px on mobile. PolySans headlines scale from 34px → 24px. Mono labels stay pinned at 11–12px (they don't shrink further or they become unreadable).
-- **颜色牌**: 强调色故事块在移动上永远不会失去饱和度——它们只是重回全宽.
+### 压缩策略
+- **导航**：品牌标识从首屏（Manuka 60–107px）缩放至移动端的 ~24–32px。分类链接在 900px 以下折叠为汉堡菜单。
+- **网格**：4 列 → 3 列 → 2 列 → 1 列。桌面端跨越 2 列的特性卡片在移动端重新排列为全宽单列。
+- **间距**：节区内边距从 64px → 32px → 20px 逐渐收紧。卡片内部边距从 32px → 20px 逐渐收紧。
+- **字体**: Manuka 首屏主视觉在移动端从 107px 缩放至 ~48–54px。PolySans 标题从 34px → 24px 缩放。单字体标签始终固定在 11–12px（不会进一步缩小，否则会变得不可读）。
+- **颜色方块**: 强调故事区块在移动端不会失去饱和度——仅会重新布局为全宽。
 
-### 图片适配
-- 电源光栅 `srcset`,保留了侧面比。
-- No art-direction swaps — same crop scales across all viewports.
-- `loading="lazy"` 以一切事物为依归, `eager` 头盔首屏。
-- Images inside color-block tiles inherit the tile's inner radius (4px or 20px nested).
+### 图片行为
+- 响应式位图通过 `srcset` 实现，保持纵横比。
+- 无艺术方向切换——所有视口下的裁剪比例保持一致。
+- 所有折叠内容使用 `loading="lazy"`，主标题首屏区域使用 `eager`。
+- 颜色方块内的图片继承该方块的内圆角（4px 或 20px 嵌套）。
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-### 快速颜色引用
-- **小学**:"杰利薄荷(英语:`#3cffd0`)"
-- **Background (Canvas)**: "Canvas Black (`#131313`)"
-- **百分(二级危害)**:"紫外线(英语:Verge Ultraviolet)("紫外线").`#5200ff`)"
-- **标题文本**:"胡撒地白("汉书·卷四·列传第二十五")`#ffffff`)"
-- **文字**:"胡撒地白("汉书·卷四·列传第二十五")`#ffffff`)"(主)或"混音文字(`#e9e9e9`)"
-- **次级文本/元数据**: "第二文本(第1行) "`#949494`)"
-- **纸牌边框**:"胡撒地白("汉书·卷四·列传第二十五")`#ffffff`)"黑暗上的细边线,"Console Mint Bronger(英语:Console Mint Bordinal (film))"("黑魔").`#309875`)"在薄荷变种上
-- **连接**:"深连线蓝(`#3860be`)"
+### 快速颜色参考
+- **主操作按钮**: “果冻薄荷 (`#3cffd0`)”
+- **背景（画布）**: “画布黑色 (`#131313`)”
+- **强调色（次要危险色）**: “边缘紫外线 (`#5200ff`)”
+- **标题文字**: “危险白色 (`#ffffff`)”
+- **正文文字**: “危险白色 (`#ffffff`)”（主色）或 “淡化文字 (`#e9e9e9`)”
+- **次要文字 / 元数据**: “次要文字 (`#949494`)”
+- **卡片边框**: 在深色背景下为“危险白色 (`#ffffff`)”细线，在薄荷变体中为“控制台薄荷边框 (`#309875`)”
+- **链接悬停**: “深链接蓝色 (`#3860be`)”
 
 ### 示例组件提示
-1. *"Create a StoryStream timeline item on a `#131313` canvas: a 20px-radius rectangle with a 1px solid `#ffffff` border, a PolySans Mono 11px / 600 / UPPERCASE / 1.1px tracking timestamp on the left rail, a 12px PolySans UPPERCASE kicker in mint (`#3cffd0`), and a 24px / 700 PolySans headline in white below. No shadow, no lift — hover only shifts the headline color to `#3860be`."*
-2. *"设计一个主订阅按钮,并配有Jelly Mint(`#3cffd0`)填充,黑文本,以PolySans Mono语写 12px / 600 / 更新的密码 / 1.5px 跟踪, 24px 边界半径, 10px × 24px 状态转换为 `rgba(255, 255, 255, 0.2)` 带有背景 1px `#c2c2c2` 环影 180ms 轻松"。*
-3. *"Build a feature hero with a 107px Manuka 900 headline in white with 1.07px letter-spacing and 0.80 line-height, a thin-weight 300 PolySans 20px capitalized kicker above with 1.9px tracking, on a `#131313` canvas with 64px vertical padding."*
-4. *"Create a color-block accent tile filled with Verge Ultraviolet (`#5200ff`) at 0.9 alpha, 24px border radius, white text, a PolySans Mono 11px UPPERCASE category label with 1.5px tracking at the top, and a 32px PolySans 400 capitalized headline with 0.32px tracking below."*
-5. *"Design a dark slate secondary button with a `#2d2d2d` background, `#e9e9e9` PolySans 16px text, 24px radius pill shape, 10px × 24px padding. Hover matches the primary button — translucent white `rgba(255, 255, 255, 0.2)` bg with black text."*
+1. *"创建一个 StoryStream 时间线项目，在 `#131313` 画布上：一个 20px 半径的矩形，带有 1px 实心 `#ffffff` 边框，左侧轨道上显示 PolySans Mono 11px / 600 / 大写 / 1.1px 字距的时间戳，左侧上方一个 12px PolySans 大写提示，颜色为青绿色（`#3cffd0`），下方一个 24px / 700 PolySans 标题，文字为白色。无阴影，无抬升效果——仅在悬停时将标题颜色变为 `#3860be`。"*
+2. *"设计一个主订阅按钮，填充为 Jelly Mint（`#3cffd0`），黑色文字使用 PolySans Mono 12px / 600 / 大写 / 1.5px 字距，24px 圆角，10px × 24px 内边距。悬停状态变为 `rgba(255, 255, 255, 0.2)` 背景色，并带有 1px `#c2c2c2` 环形阴影，180ms 过渡效果。"*
+3. 构建一个首屏特征模块，采用白色背景，标题为 107px Manuka 900，字间距为 1.07px，行高为 0.80，上方添加一个细权重的 300 PolySans 20px 大写副标题，字间距为 1.9px，整体置于 `#131313` 背景画布上，垂直内边距为 64px。
+4. *“制作强调色卡片，用 Verge Ultraviolet（`#5200ff`）填充，透明通道值为 0.9，圆角 24px，文字为白色。顶部分类标签采用 PolySans Mono 11px，全大写，字距 1.5px。下方标题采用 32px PolySans 400，首字母大写，字距 0.32px。”*
+5. 设计一个深灰背景的次要按钮，背景为 `#2d2d2d`，使用 `#e9e9e9` PolySans 字体，文本大小为 16px，采用 24px 半径的胶囊形状，内边距为 10px × 24px。悬停状态与主按钮一致——背景为半透明白色 `rgba(255, 255, 255, 0.2)`，文字为黑色。
 
 ### 迭代指南
-When refining existing screens generated with this design system:
-1. **Audit the canvas.** If you see a light background anywhere on the homepage, flatten it to `#131313`. There is no light mode.
-2. **Audit corners.** Every rectangle should land on 2/3/4/20/24/30/40px or 50%. Square corners break the voice.
-3. **Audit shadows.** Strip every `box-shadow` that isn't a 1px inset underline or a 1px hazard-color border. The Verge uses color for elevation, not shadow.
-4. **Audit type roles.** Manuka only ≥60px. PolySans Mono only UPPERCASE. PolySans 300 at 19–20px should have 1.9px tracking. FK Roman only for body/magazine moments, never UI.
-5. **审计强调色使用.** 薄荷和紫外线应作为危险强调色——按钮出现, 1px 边框、 活动下划线、 饱和的瓷砖填充。如果这些砖块是作为背景洗涤或梯度淡化而出现的, 则正确到固态块。
-6. **Audit labels.** Every kicker, timestamp, category tag, and button label should be ALL CAPS with 1.1–1.9px letter-spacing. Missing tracking = missing voice.
-7. **Audit link hover.** Every link, regardless of its base color, should hover to `#3860be` deep link blue with no underline. Any other hover color is drift.
+在使用本设计系统生成的现有屏幕进行优化时：
+1. **检查画布。** 如果你在首页的任何位置看到浅色背景，请将其调整为 `#131313`。没有浅色模式。
+2. **检查角落。** 每个矩形的角落应落在 2/3/4/20/24/30/40px 或 50%。方形角落会破坏整体风格。
+3. **检查阴影。** 移除所有不是 1px 内嵌下划线或 1px 危险色边框的 `box-shadow`。《Verge》使用颜色表达层级，而非阴影。
+4. **检查字体角色。** Manuka 仅支持 ≥60px。PolySans Mono 仅用于全大写。PolySans 300 在 19–20px 时应具有 1.9px 字距。FK Roman 仅用于正文或杂志场景，绝不用于 UI。
+5. **检查强调色使用。** Mint 和 ultraviolet 应作为危险强调色出现——按钮、1px 边框、激活下划线、饱和度高的瓷砖填充。若以背景渐变或淡色过渡形式出现，需改为实块色块。
+6. **审核标签。** 每个触发器、时间戳、分类标签和按钮标签都应使用 1.1–1.9px 的字距，全大写。缺失字距等于缺失声音。
+7. **审核链接悬停效果。** 无论基础颜色如何，每个链接悬停时都应变为 `#3860be` 深色链接蓝，且无下划线。任何其他悬停颜色均为偏差。
 
 ## 设计词元原值
 

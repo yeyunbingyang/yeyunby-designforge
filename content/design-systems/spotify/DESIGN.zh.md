@@ -1,30 +1,26 @@
 # Spotify · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　炭黑多层背景托起彩色专辑封面，绿色圆形播放键和进度线形成稳定的操作锚点。
 
+Spotify 的网页界面是一个深色、沉浸式的音乐播放器，将听众包裹在近乎黑色的茧中 (`#121212`, `#181818`, `#1f1f1f`)，其中专辑封面和内容成为色彩的主要来源。设计哲学是“内容优先的深色”——界面退入阴影，使音乐、播客和歌单得以发光。每个表面均为炭灰色调，营造出剧场般的环境，其中唯一的真正色彩来自标志性的 Spotify 绿色 (`#1ed760`) 以及专辑封面本身。
 
+字体使用 SpotifyMixUI 和 SpotifyMixUITitle —— 来自 CircularSp 字体族（Circular 由 Lineto 设计，专为 Spotify 定制）的专有字体，具备广泛的备用字体栈，包含阿拉伯语、希伯来语、西里尔语、希腊语、达兰加里语和中文简体/繁体等字体，体现 Spotify 的全球覆盖范围。字体系统简洁实用：700（粗体）用于强调和导航，600（半粗体）用于次要强调，400（常规）用于正文。按钮采用大写并带有正向字间距 (1.4px–2px)，呈现出系统化、标签般的质感。
 
-**中文初译与保留英文 · 待复核**
+什么让 Spotify 独具特色的是其胶囊与圆形的几何结构。主操作按钮采用 500px–9999px 半径（完整胶囊形），圆形播放按钮采用 50% 半径，搜索输入框为 500px 胶囊形。结合提升元素上的厚重阴影（`rgba(0,0,0,0.5) 0px 8px 24px`）以及独特的内嵌边框阴影组合（`rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset`），最终呈现出一种如同高端音频设备般的界面——触感明显、圆润、专为触控设计。
 
-Spotify's web interface is a dark, immersive music player that wraps listeners in a near-black cocoon (`#121212`, `#181818`, `#1f1f1f`) where album art and content become the primary source of color. The design philosophy is "content-first darkness" — the UI recedes into shadow so that music, podcasts, and playlists can glow. Every surface is a shade of charcoal, creating a theater-like environment where the only true color comes from the iconic Spotify Green (`#1ed760`) and the album artwork itself.
-
-The typography uses SpotifyMixUI and SpotifyMixUITitle — proprietary fonts from the CircularSp family (Circular by Lineto, customized for Spotify) with an extensive fallback stack that includes Arabic, Hebrew, Cyrillic, Greek, Devanagari, and CJK fonts, reflecting Spotify's global reach. The type system is compact and functional: 700 (bold) for emphasis and navigation, 600 (semibold) for secondary emphasis, and 400 (regular) for body. Buttons use uppercase with positive letter-spacing (1.4px–2px) for a systematic, label-like quality.
-
-区别是什么 Spotify 表示其避孕药和圆形几何。 500px–9999px 半径(全药), circular 播放按钮 50% 半径,搜索输入为 500px 与重阴影结合(`rgba(0,0,0,0.5) 0px 8px 24px`),用于提升元素和独特的内置边框-阴影组合(`rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset`),结果是一种感觉像一个溢价音频设备的界面——触觉,圆形,并被构建用于触摸.
-
-**关键特征 :**
-- 近黑浸暗主题( Q)`#121212`–`#1f1f1f`)——UI在内容后消失.
-- Spotify 绿色( G)`#1ed760`)作为单调品牌强调色——从不装饰,总是功能性
-- 具有全局脚本支持的SpotifyMixUI/CircularSp字体家族
-- Pill buttons (500px–9999px) and circular controls (50%) — rounded, touch-optimized
-- 宽度的大写按钮标签 letter-spacing (1.4px–2px)
-- 高元素的重阴影( 重阴影)`rgba(0,0,0,0.5) 0px 8px 24px`)
-- Semantic colors: negative red (`#f3727f`), warning orange (`#ffa42b`), announcement blue (`#539df5`)
-- 专辑艺术作为主要色彩来源——UI设计为色调
+**关键特性：**
+- 近黑色沉浸式深色主题（`#121212`–`#1f1f1f`）——UI 完全隐于内容之后
+- Spotify Green（`#1ed760`）作为唯一品牌强调色——从不用于装饰，始终功能性使用
+- SpotifyMixUI/CircularSp 字体族，支持全球脚本
+- 胶囊按钮（500px–9999px）和圆形控件（50%）——圆润、触控优化
+- 大写按钮标签，字间距宽（1.4px–2px）
+- 提升元素上的厚重阴影（`rgba(0,0,0,0.5) 0px 8px 24px`）
+- 语义化色彩：负向红色（`#f3727f`）、警告橙色（`#ffa42b`）、通知蓝色（`#539df5`）
+- 海报艺术作为主色来源——界面设计上为无彩色
 
 ## 配色
 
@@ -50,38 +46,36 @@ The typography uses SpotifyMixUI and SpotifyMixUITitle — proprietary fonts fro
 | `palette-16` | `#eeeeee` | `原文色板` |
 | `palette-17` | `#1db954` | `原文色板` |
 
-**中文初译与保留英文 · 待复核**
+### 主品牌
+- **Spotify Green**（`#1ed760`）：品牌主强调色——播放按钮、激活状态、CTA
+- **Near Black**（`#121212`）：最深的背景底色
+- **Dark Surface**（`#181818`）：卡片、容器、提升表面
+- **深灰** (`#1f1f1f`): 按钮背景，交互表面
 
-### 初等品牌
-- **Spotify Green** (`#1ed760`): Primary brand accent — play buttons, active states, CTAs
-- **Near Black** (`#121212`): Deepest background surface
-- **暗色表面** (`#181818`:卡片、容器、提升表面
-- **中暗线** (`#1f1f1f`:按钮背景,交互式表面
-
-### 文字颜色
-- **白色** (`#ffffff`): `--text-base`,主文本
-- **Silver** (`#b3b3b3`): Secondary text, muted labels, inactive nav
-- **近白线** (`#cbcbcb`: 略亮的副文本
-- **光线** (`#fdfdfd`: 最大强调值近纯白色
+### 文字
+- **白色** (`#ffffff`): `--text-base`，主要文字
+- **银色** (`#b3b3b3`): 次要文字，弱化标签，非激活导航
+- **接近白色** (`#cbcbcb`): 稍亮的次要文字
+- **浅色** (`#fdfdfd`): 接近纯白，用于最大强调
 
 ### 语义色
-- **负红色** (`#f3727f`): `--text-negative`,错误状态
-- **橙色警告( 警告)** (`#ffa42b`): `--text-warning`状态
-- **蓝色** (`#539df5`): `--text-announcement`信息状态
+- **负红** (`#f3727f`): `--text-negative`，错误状态
+- **警告橙色** (`#ffa42b`): `--text-warning`，警告状态
+- **公告蓝色** (`#539df5`): `--text-announcement`，信息状态
 
-### 表面边框( B)
-- **暗卡片** (`#252525`: 高卡表面
-- **中卡** (`#272727`: 备用卡表面
-- **边框灰色** (`#4d4d4d`: 暗边框按钮
-- **光线边框** (`#7c7c7c`: 外观按钮边框, 变音链接
-- **分隔符** (`#b3b3b3`: 分隔线
-- **光面层** (`#eeeeee`: 轻模式按钮( 稀有)
-- **Spotify 绿色边框** (`#1db954`: 绿色强调色边框变体
+### 表面与边框
+- **深卡片色** (`#252525`): 升层卡片表面
+- **中等卡片色** (`#272727`): 替代卡片表面
+- **边框灰色** (`#4d4d4d`): 深色背景上的按钮边框
+- **浅边框** (`#7c7c7c`): 空心按钮边框，弱化链接
+- **分隔线** (`#b3b3b3`): 分隔线
+- **浅表面色** (`#eeeeee`): 浅模式按钮（罕见）
+- **Spotify绿色边框** (`#1db954`): 绿色强调边框变体
 
 ### 阴影
-- **重装** (`rgba(0,0,0,0.5) 0px 8px 24px`:对话框、菜单、提升面板
-- **中号** (`rgba(0,0,0,0.3) 0px 8px 8px`:卡片,滴滴数
-- **设置边框** (`rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset`: 输入边框-阴影组合
+- **粗体** (`rgba(0,0,0,0.5) 0px 8px 24px`): 对话框、菜单、提升层级的面板
+- **中等** (`rgba(0,0,0,0.3) 0px 8px 8px`): 卡片、下拉菜单
+- **内嵌边框** (`rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset`): 输入框的边框与阴影组合
 
 ## 字体排版
 
@@ -91,36 +85,34 @@ The typography uses SpotifyMixUI and SpotifyMixUITitle — proprietary fonts fro
 |---|---|---|---|---|---|
 | `heading` | `SpotifyMixUITitle` | `24px` | `700` | `normal` | `normal` |
 
-**中文初译与保留英文 · 待复核**
+### 字体族
+- **标题**: `SpotifyMixUITitle`，降级方案: `CircularSp-Arab, CircularSp-Hebr, CircularSp-Cyrl, CircularSp-Grek, CircularSp-Deva, Helvetica Neue, helvetica, arial, Hiragino Sans, Hiragino Kaku Gothic ProN, Meiryo, MS Gothic`
+- **UI / 正文**: `SpotifyMixUI`，相同降级方案
 
-### 字体家庭
-- **标题**: `SpotifyMixUITitle`,倒计时: `CircularSp-Arab, CircularSp-Hebr, CircularSp-Cyrl, CircularSp-Grek, CircularSp-Deva, Helvetica Neue, helvetica, arial, Hiragino Sans, Hiragino Kaku Gothic ProN, Meiryo, MS Gothic`
-- **用户界面/ 机体**: `SpotifyMixUI`,同样的倒叠
+### 层级
 
-### 字号层级
-
-| Role | Font | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字体 | 大小 | 字重 | 行高 | 字间距 | 说明 |
 |------|------|------|--------|-------------|----------------|-------|
-| Section Title | SpotifyMixUITitle | 24px (1.50rem) | 700 | normal | normal | Bold title weight |
-| Feature Heading | SpotifyMixUI | 18px (1.13rem) | 600 | 1.30 (tight) | normal | Semibold section heads |
-| Body Bold | SpotifyMixUI | 16px (1.00rem) | 700 | normal | normal | Emphasized text |
-| Body | SpotifyMixUI | 16px (1.00rem) | 400 | normal | normal | Standard body |
-| Button Uppercase | SpotifyMixUI | 14px (0.88rem) | 600–700 | 1.00 (tight) | 1.4px–2px | `text-transform: uppercase` |
-| Button | SpotifyMixUI | 14px (0.88rem) | 700 | normal | 0.14px | Standard button |
-| Nav Link Bold | SpotifyMixUI | 14px (0.88rem) | 700 | normal | normal | Navigation |
-| Nav Link | SpotifyMixUI | 14px (0.88rem) | 400 | normal | normal | Inactive nav |
-| Caption Bold | SpotifyMixUI | 14px (0.88rem) | 700 | 1.50–1.54 | normal | Bold metadata |
-| Caption | SpotifyMixUI | 14px (0.88rem) | 400 | normal | normal | Metadata |
-| Small Bold | SpotifyMixUI | 12px (0.75rem) | 700 | 1.50 | normal | Tags, counts |
-| Small | SpotifyMixUI | 12px (0.75rem) | 400 | normal | normal | Fine print |
-| Badge | SpotifyMixUI | 10.5px (0.66rem) | 600 | 1.33 | normal | `text-transform: capitalize` |
-| Micro | SpotifyMixUI | 10px (0.63rem) | 400 | normal | normal | Smallest text |
+| 标段标题 | SpotifyMixUITitle | 24px (1.50rem) | 700 | 正常 | 正常 | 加粗标题字重 |
+| 功能标题 | SpotifyMixUI | 18px (1.13rem) | 600 | 1.30 (紧凑) | 正常 | 加粗的段落标题 |
+| 正文加粗 | SpotifyMixUI | 16px (1.00rem) | 700 | 正常 | 正常 | 强调文本 |
+| 正文 | SpotifyMixUI | 16px (1.00rem) | 400 | 正常 | 正常 | 标准正文 |
+| 按钮大写 | SpotifyMixUI | 14px (0.88rem) | 600–700 | 1.00 (紧凑) | 1.4px–2px | `text-transform: uppercase` |
+| 按钮 | SpotifyMixUI | 14px (0.88rem) | 700 | 正常 | 0.14px | 标准按钮 |
+| 导航链接加粗 | SpotifyMixUI | 14px (0.88rem) | 700 | 正常 | 正常 | 导航 |
+| 导航链接 | SpotifyMixUI | 14px (0.88rem) | 400 | 正常 | 正常 | 未激活的导航 |
+| 标注加粗 | SpotifyMixUI | 14px (0.88rem) | 700 | 1.50–1.54 | 正常 | 加粗的元数据 |
+| 标注 | SpotifyMixUI | 14px (0.88rem) | 400 | 正常 | 正常 | 元数据 |
+| 小字号加粗 | SpotifyMixUI | 12px (0.75rem) | 700 | 1.50 | 正常 | 标签、计数 |
+| 小号 | SpotifyMixUI | 12px (0.75rem) | 400 | 正常 | 正常 | 细则说明 |
+| 标签 | SpotifyMixUI | 10.5px (0.66rem) | 600 | 1.33 | 正常 | `text-transform: capitalize` |
+| 微型 | SpotifyMixUI | 10px (0.63rem) | 400 | 正常 | 正常 | 最小字号 |
 
-### 原则
-- **Bold/regular binary**: Most text is either 700 (bold) or 400 (regular), with 600 used sparingly. This creates a clear visual hierarchy through weight contrast rather than size variation.
-- **系统大写按钮**:按钮标签使用大写 + 宽 letter-spacing (1.4px–2px),创建了与内容文本相区别的系统性"标签"语音.
-- **缩合大小**: 范围是 10px–24px ——比大多数系统范围狭窄. Spotify'类型是紧凑和功能的,设计用于扫描播放列表,而不是阅读文章.
-- **Global script support**: The extensive fallback stack (Arabic, Hebrew, Cyrillic, Greek, Devanagari, CJK) reflects Spotify's 180+ market reach.
+### 排版原则
+- **粗体/常规二元制**：大部分文本为 700（粗体）或 400（常规），600 仅少量使用。通过字重对比而非字号变化建立清晰的视觉层级。
+- **按钮使用大写+宽字距**：按钮标签采用大写 + 宽字距（1.4px–2px），形成与内容文本区分开的系统化“标签”语感。
+- **紧凑尺寸**：范围为 10px–24px —— 比大多数系统更窄。Spotify 的字体设计紧凑且实用，旨在快速浏览歌单，而非阅读文章。
+- **全球脚本支持**：广泛的备用字体栈（阿拉伯语、希伯来语、西里尔语、希腊语、天城文、CJK）反映了 Spotify 的 180+ 市场覆盖范围。
 
 ## 组件与状态
 
@@ -130,63 +122,61 @@ The typography uses SpotifyMixUI and SpotifyMixUITitle — proprietary fonts fro
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-9999} · 背景色 #1f1f1f · 文字色 #ffffff · 内边距 8px 16px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**暗胶囊形**
-- Background: `#1f1f1f`
-- 文本 : `#ffffff` 或 `#b3b3b3`
-- 铺垫: 8px 16px
-- 半径 : 9999px (满药)
-- 使用:导航胶囊形、辅助动作
+**深色胶囊按钮**
+- 背景：`#1f1f1f`
+- 文字：`#ffffff` 或 `#b3b3b3`
+- 内边距：8px 16px
+- 圆角：9999px（完整胶囊形）
+- 用途：导航胶囊按钮、次要操作
 
-**暗大胶囊形**
-- Background: `#181818`
-- 文本 : `#ffffff`
-- 铺垫: 0px 43px
-- 半径 : 500px
-- Use: Primary app navigation buttons
+**深色大胶囊按钮**
+- 背景：`#181818`
+- 文字: `#ffffff`
+- 内边距：0px 43px
+- 圆角：500px
+- 用途：主要应用导航按钮
 
-**轻胶囊形**
-- Background: `#eeeeee`
-- 文本 : `#181818`
-- 半径 : 500px
-- 使用:轻度模式CTAs(cookie同意,营销)
+**轻色胶囊按钮**
+- 背景：`#eeeeee`
+- 文字：`#181818`
+- 圆角：500px
+- 用途：浅色模式下的CTA（Cookie同意弹窗、营销场景）
 
-**提纲胶囊形**
-- Background: transparent
-- 文本 : `#ffffff`
-- 边框 : `1px solid #7c7c7c`
-- 铺垫: 4px 16px 4px 36px (图标的不对称)
-- 半径 : 9999px
-- 使用: 随从按钮, 二次动作
+**空心胶囊按钮**
+- 背景：透明
+- 文字: `#ffffff`
+- 边框：`1px solid #7c7c7c`
+- 内边距：4px 16px 4px 36px（图标时采用非对称边距）
+- 圆角：9999px
+- 用途：关注按钮、次要操作
 
-**Circular 播放( L)**
-- Background: `#1f1f1f`
-- 文本 : `#ffffff`
-- 铺垫: 12px
-- 半径 : 50% (圆)
-- 使用: 播放/暂停控制
+**圆形播放按钮**
+- 背景：`#1f1f1f`
+- 文字: `#ffffff`
+- 内边距：12px
+- 圆角：50%（圆形）
+- 用途：播放/暂停控制
 
 ### 卡片与容器
-- Background: `#181818` or `#1f1f1f`
-- 半径 : 6px–8px
-- No visible borders on most cards
-- 侧面:轻微背景光亮
-- 阴影 : `rgba(0,0,0,0.3) 0px 8px 8px` 升起时
+- 背景：`#181818` 或 `#1f1f1f`
+- 圆角：6px–8px
+- 大多数卡片上无可见边框
+- 悬停：背景轻微变亮
+- 阴影：`rgba(0,0,0,0.3) 0px 8px 8px` 在层级提升时出现
 
-### 投入
-- Search input: `#1f1f1f` background, `#ffffff` text
-- 半径 : 500px (溢出声)
-- 铺垫: 12px 96px 12px 48px (虹觉)
-- 焦点:边界变为 `#000000`,大纲 `1px solid`
+### 输入项
+- 搜索输入框：`#1f1f1f` 背景，`#ffffff` 文字
+- 圆角：500px（胶囊形）
+- 内边距：12px 96px 12px 48px（支持图标感知）
+- 聚焦：边框变为 `#000000`，轮廓线 `1px solid`
 
 ### 导航
-- 带有 SpotifyMixUI 的暗边栏 14px 字重 700 活动, 400 用于非活动
-- `#b3b3b3` 闲置项目变色, `#ffffff` 活动
-- Circular 图标按钮(50% 半径)
-- Spotify 标识为绿色左上角
+- 深色侧边栏，SpotifyMixUI 14px 字重 700 用于激活状态，400 用于非激活状态
+- `#b3b3b3` 非激活项颜色，`#ffffff` 激活项颜色
+- 圆形图标按钮（50% 圆角）
+- Spotify 标志位于左上角，绿色
 
 ## 布局与间距
 
@@ -200,134 +190,116 @@ The typography uses SpotifyMixUI and SpotifyMixUITitle — proprietary fonts fro
 | `space-16` | `16px` |
 | `space-20` | `20px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- 基部单位: 8px
-- 缩放 : 1px, 2px, 3px, 4px, 5px, 6px, 8px, 10px, 12px, 14px, 15px, 16px, 20px
+- 基础单位：8px
+- 缩放：1px，2px，3px，4px，5px，6px，8px，10px，12px，14px，15px，16px，20px
 
 ### 网格与容器
-- Sidebar (fixed) + main content area
-- 网格化的专辑/播放列表卡
-- 底部的全宽现播放栏
-- 响应内容区域填补剩余空间
+- 侧边栏（固定）+ 主内容区域
+- 基于网格的专辑/歌单卡片
+- 底部全宽当前播放栏
+- 响应式内容区域填充剩余空间
 
-### 留白规则
-- **暗压缩**: Spotify 包的内容密集——播放列表网格,音轨列表,导航都紧密地间隔。 暗色背景在元素之间提供了视觉休息,不需要大间隔。
-- **呼吸室内的内容密度**:这是一个应用,而不是营销网站,每个像素都服务于收听体验.
+### 空白空间设计哲学
+- **深色压缩**：Spotify 将内容紧凑排列——歌单网格、曲目列表和导航均紧密排布。深色背景在元素之间提供视觉休息，无需大量间距。
+- **内容密度优于留白**：这是一款应用，而非营销网站。每个像素都服务于听觉体验
 
-### 圆角层级
-- 最小( 微米)2px:徽章,明确标记
-- 浅色( 微弱)4px: 输入,小元素
-- Standard (6px): Album art containers, cards
-- 舒适( 舒适( 舒适) )8px: 区域、对话框
-- 中 (单位:千美元)10px–20px: 面板、叠加元素
-- Large (100px): Large pill buttons
-- Pill (500px): Primary buttons, search input
-- 完全胶囊形( E)9999px:导航胶囊形,搜索
-- 圆( 圆)50%: 播放按钮、 变形符、 图标
+### 圆角尺寸层级
+- 最简 (2px)：徽章、显式标签
+- 轻盈 (4px)：输入框、小型元素
+- 标准 (6px)：专辑封面容器、卡片
+- 舒适 (8px)：板块、弹窗
+- 中等 (10px–20px)：面板、覆盖层元素
+- 大型 (100px)：大胶囊按钮
+- 胶囊形 (500px)：主操作按钮、搜索输入
+- 全胶囊形 (9999px)：导航胶囊按钮、搜索
+- 圆形 (50%)：播放按钮、头像、图标
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |-------|-----------|-----|
-| Base (Level 0) | `#121212` background | Deepest layer, page background |
-| Surface (Level 1) | `#181818` or `#1f1f1f` | Cards, sidebar, containers |
-| Elevated (Level 2) | `rgba(0,0,0,0.3) 0px 8px 8px` | Dropdown menus, hover cards |
-| Dialog (Level 3) | `rgba(0,0,0,0.5) 0px 8px 24px` | Modals, overlays, menus |
-| Inset (Border) | `rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset` | Input borders |
+| 基础 (层级 0) | `#121212` 背景 | 最深层级，页面背景 |
+| 表面 (层级 1) | `#181818` 或 `#1f1f1f` | 卡片、侧边栏、容器 |
+| 提升 (层级 2) | `rgba(0,0,0,0.3) 0px 8px 8px` | 下拉菜单、悬停卡片 |
+| 对话框 (层级 3) | `rgba(0,0,0,0.5) 0px 8px 24px` | 弹窗、覆盖层、菜单 |
+| 内嵌 (边框) | `rgb(18,18,18) 0px 1px 0px, rgb(124,124,124) 0px 0px 0px 1px inset` | 输入框边框 |
 
-**影子哲学**: Spotify 将显著的重阴影用于暗主题应用程序。 0.5 透明阴影在 24px 模糊为对话框和菜单创造了戏剧性的“在黑暗中飘扬”效果,而 0.3 透明度在 8px 模糊度提供了更微妙的卡片升降。输入值上独特的内置边框-阴影组合产生了一种沉淀的、触觉性的质量。
+**阴影理念**：Spotify 在深色主题应用中使用了显著厚重的阴影。0.5 透明度阴影在 24px 模糊度下，为弹窗和菜单营造出强烈的“黑暗中漂浮”效果；0.3 透明度在 8px 模糊度下则提供更柔和的卡片抬升感。输入框上独特的内嵌边框阴影组合，带来了凹陷的触感质感。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到音乐播放时，保持“炭黑绿键封面墙”的视觉层次。用于长文档案前，先复核信息密度与主操作的可见性。
 
+### 做
+- 使用近黑色背景 (`#121212`–`#1f1f1f`) — 通过明暗变化营造深度
+- 仅在播放控制、激活状态和主操作按钮上使用 Spotify 绿色 (`#1ed760`)
+- 所有按钮使用胶囊形状 (500px–9999px) — 播放控制使用圆形 (50%)
+- 按钮标签使用大写字母加宽字距 (1.4px–2px)
+- 保持字体紧凑 (10px–24px 范围) — 这是应用，不是杂志
+- 在深色背景上使用重阴影 (`0.3–0.5 opacity`) 以增强提升元素的立体感
+- 让专辑封面提供色彩 — UI 本身是无色的
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 使用近黑背景( I)`#121212`–`#1f1f1f`——通过遮荫变异的深度.
-- 应用 Spotify 绿色( G)`#1ed760`)只用于游戏控制、活动状态和主要CTA
-- Use pill shape (500px–9999px) for all buttons — circular (50%) for play controls
-- 应用大写 + 宽 letter-spacing (1.4px–2px按钮标签
-- 保持打字紧凑( Q)10px–24px 范围)——这是应用程序,不是杂志.
-- 使用重阴影( U)`0.3–0.5 opacity`),用于在暗色背景上提升元素.
-- Let album art provide color — the UI itself is achromatic
-
-### 应避免的做法
-- Don't use Spotify Green decoratively or on backgrounds — it's functional only
-- 初等表面不要用光背景——暗沉是核心
-- Don't skip the pill/circle geometry on buttons — square buttons break the identity
-- Don't use thin/subtle shadows — on dark backgrounds, shadows need to be heavy to be visible
-- Don't add additional brand colors — green + achromatic grays is the complete palette
-- Don't use relaxed line-heights — Spotify's typography is compact and dense
-- Don't expose raw gray borders — use shadow-based or inset borders instead
+### 不做
+- 不将 Spotify 绿色用于装饰或背景 — 它仅具有功能性
+- 不使用浅色背景作为主界面底色 — 深色沉浸是核心体验
+- 不省略按钮上的胶囊/圆形几何形状 — 方形按钮会破坏品牌一致性
+- 不使用细或轻微的阴影 — 在深色背景下，阴影必须厚重才能可见
+- 不添加额外的品牌色 — 绿色加上无彩色灰度是完整的配色方案
+- 不使用宽松的行高 — Spotify 的字体设计紧凑且密集
+- 不暴露原始灰色边框 — 使用基于阴影或内嵌边框代替
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |------|-------|-------------|
-| Mobile Small | <425px | Compact mobile layout |
-| Mobile | 425–576px | Standard mobile |
-| Tablet | 576–768px | 2-column grid |
-| Tablet Large | 768–896px | Expanded layout |
-| Desktop Small | 896–1024px | Sidebar visible |
-| Desktop | 1024–1280px | Full desktop layout |
-| Large Desktop | >1280px | Expanded grid |
+| 移动端小尺寸 | <425px | 紧凑的移动端布局 |
+| 移动端 | 425–576px | 标准移动端 |
+| 平板 | 576–768px | 2列网格 |
+| 大平板 | 768–896px | 扩展布局 |
+| 小桌面 | 896–1024px | 侧边栏可见 |
+| 桌面 | 1024–1280px | 全桌面布局 |
+| 大桌面 | >1280px | 扩展网格 |
 
-### 窄屏布局调整
-- Sidebar: full → collapsed → hidden
-- 专辑 grid: 5 columns → 3 → 2 → 1
-- 现时播放栏:保持大小
-- 搜索:维持避孕药输入,宽度调整
-- 导航: 移动式边栏 ~ 底栏
+### 压缩策略
+- 侧边栏：全开 → 收起 → 隐藏
+- 相册网格：5列 → 3 → 2 → 1
+- 正在播放栏：所有尺寸下保持不变
+- 搜索：胶囊输入保持，宽度自适应
+- 导航：移动端从侧边栏切换至底部栏
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-### 快速颜色引用
-- Background: Near Black (`#121212`)
-- 表面:暗卡( 暗卡)`#181818`)
-- 文字: 白话( 白话)`#ffffff`)
-- 副文本:银(`#b3b3b3`)
-- 坐标 : Spotify 绿色( G)`#1ed760`)
-- 边框 : `#4d4d4d`
-- 错误: 负红色 (E)`#f3727f`)
+### 快速颜色参考
+- 背景：近黑色（`#121212`）
+- 界面底色：深色卡片（`#181818`）
+- 文字：白色 (`#ffffff`)
+- 次要文本：银色（`#b3b3b3`）
+- 强调色：Spotify绿色（`#1ed760`）
+- 边框：`#4d4d4d`
+- 错误状态：负红色（`#f3727f`）
 
 ### 示例组件提示
-- "Create a dark card: #181818 background, 8px radius. Title at 16px SpotifyMixUI weight 700, white text. Subtitle at 14px weight 400, #b3b3b3. Shadow rgba(0,0,0,0.3) 0px 8px 8px on hover."
-- "Design a pill button: #1f1f1f background, white text, 9999px radius, 8px 16px padding. 14px SpotifyMixUI weight 700, uppercase, letter-spacing 1.4px."
-- "Build a circular play button: Spotify Green (#1ed760) background, #000000 icon, 50% radius, 12px padding."
-- "Create search input: #1f1f1f background, white text, 500px radius, 12px 48px padding. Inset border: rgb(124,124,124) 0px 0px 0px 1px inset."
-- "Design navigation sidebar: #121212 background. Active items: 14px weight 700, white. Inactive: 14px weight 400, #b3b3b3."
+- "创建一个深色卡片：#181818 背景，8px 圆角。标题使用 16px SpotifyMixUI 字重 700，白色文字。副标题使用 14px 字重 400，#b3b3b3。悬停时阴影 rgba(0,0,0,0.3) 0px 8px 8px。"
+- "设计一个胶囊按钮：#1f1f1f 背景，白色文字，9999px 圆角，8px 16px 内边距。使用 14px SpotifyMixUI 字重 700，大写，字间距 1.4px。"
+- "构建一个圆形播放按钮：Spotify绿色（#1ed760）背景，#000000 图标，50% 圆角，12px 内边距。"
+- "创建搜索输入框：#1f1f1f 背景，白色文字，500px 圆角，12px 48px 内边距。内边框：rgb(124,124,124) 0px 0px 0px 1px 内嵌。"
+- "设计导航侧边栏：#121212 背景。激活项：14px 字重 700，白色。非激活项：14px 字重 400，#b3b3b3。"
 
 ### 迭代指南
-1. 开始 #121212 ——一切生活于近黑黑暗中.
-2. Spotify 绿色只用于功能突出显示( 游戏、 活动、 CDA)
-3. 胶囊形一切 - 500px 以大块头而言, 9999px 以小为主, 50% 资源 circular
-4. Uppercase + wide tracking on buttons — the systematic label voice
-5. 重阴影( 重阴影 )0.3–0.5 光影在黑暗中是看不见的 光影在黑暗中是看不见的
-6. 专辑艺术提供所有颜色——UI保持色调
+1. 从 #121212 开始 — 一切存在于近黑色的黑暗中
+2. Spotify绿色仅用于功能亮点（播放、活跃、行动号召）
+3. 胶囊化一切 — 500px适用于大尺寸，9999px适用于小尺寸，50%适用于圆形
+4. 大写加宽松字距于按钮上 —— 系统标签的语音风格
+5. 深度使用深色阴影（0.3–0.5不透明度）——在深色背景上，浅色阴影是不可见的
+6. 封面图提供了所有色彩——界面保持无色
 
 ## 设计词元原值
 

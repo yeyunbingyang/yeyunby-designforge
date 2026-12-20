@@ -1,29 +1,25 @@
 # NerdWallet · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　云杉绿区分标题与关键数值。用水平对照条呈现预算比例，避免只凭颜色判断。
 
+NerdWallet 是一个比较引擎披着编辑风格的外衣，设计体现了两者的结合。文章页面以宽幅 `{colors.primary}` 渐变带开启，包含白色标题、署名行以及一组信任徽标——这是品牌唯一发声的地方。该带以下部分降至 `{colors.canvas}` 和 `{colors.canvas-soft}`，其中密集的评分表格和产品卡片承担实际内容工作。这种过渡是刻意设计的：一个饱和的绿色矩形，接着是一份非常长且非常安静的文档。
 
+色彩调性几乎为单色调。`{colors.primary}` 是一种深松绿，填满每一个按钮、每一个激活的标签和每一个评分星，其下方是一整套青色阶梯——`{colors.mint-50}`、`{colors.mint-100}`、`{colors.mint-200}`——用于填充区域面板、图标卡片和照片框。这些青色拥有巨大的表面积，远超任何强调色，正是这种设计让金融表格页面不会显得像普通表格。唯一超出绿色家族的色彩是 `{colors.link}` 用于内联链接，以及用于强调的青色系。
 
-**中文初译与保留英文 · 待复核**
+形状语言是惊喜。对于如此图文密集的消费类产品，边角几乎为方形：主按钮位于 `{rounded.xs}` —— 两个像素 —— 卡片的圆角也极少超过 `{rounded.lg}`。整体几乎无层级感；系统中唯一的阴影是一层非常宽且极淡的双层叠加。间距通过 `{colors.hairline}` 的线和青色填充来实现。整体视觉显得可靠且实用，而非柔软。
 
-NerdWallet 是一个比较引擎, 上面有编辑外套, 设计反映了两个半边。 `{colors.primary}` 梯度乐队带白头条,旁线行和一套信任徽章——这是品牌唯一提高声音的地方。该乐队下面的一切都掉到 `{colors.canvas}` 和 `{colors.canvas-soft}`,其中密集率表和产品卡可以做实际工作。过渡是突然的:一个饱和的绿色矩形,然后是一个非常长的非常安静的文档。
-
-调色板几乎是单色的Hue. `{colors.primary}` 是一个深层的绿色,它充满了每个按钮,每个活性标签和每个评分星, 并且它下面坐着一整层的薄荷—— `{colors.mint-50}`, `{colors.mint-100}`, `{colors.mint-200}` —— 洗刷部分面板、图标瓦和相框。这些薄荷纸的表面面积巨大,远大于任何强调色,这使得一页财务表格无法作为电子表格阅读。绿家族之外的唯一颜色是: `{colors.link}` 用来连接内线 和一个石灰家族用来强调。
-
-形状语言是惊喜。对于一个非常清晰的消费产品,角是近方形的:主按钮坐落在 `{rounded.xs}` ——两个像素——和牌很少超过 `{rounded.lg}`。基本上没有高地;系统中的单一阴影是一个非常宽、非常微弱的双层堆栈。分离用 `{colors.hairline}` 结果是值得信赖的、实用的,而不是软的。
-
-**关键特征 :**
-- One deep green, `{colors.primary}`, fills every action and every active state across all page types.
-- A three-step mint ladder (`{colors.mint-50}` → `{colors.mint-100}` → `{colors.mint-200}`) carries the largest surfaces in the system.
-- 按钮几乎是正方形 `{rounded.xs}`;形状语言即使插图有播放性,也保持紧凑.
-- 几乎无影无踪... `{colors.hairline}` 规则和薄荷洗涤代替了高空。
-- 编辑网页按以下内容排列: fixed 节奏:绿色梯度带 → 白色身体 → 薄荷呼喊 → 白色比较表.
-- 石灰家族( 即:`{colors.lime-hero}`, `{colors.lime-panel}`, `{colors.lime-accent}`)提供绿色不能使用的强调,因为绿色用于控制。
-- 头像纯洁地坐着 `{colors.ink}` 黑色,不是软化的近黑色。
+**关键特性：**
+- 一种深绿色 `{colors.primary}` 填充所有页面类型中的所有操作和所有激活状态。
+- 一个三阶青色阶梯（`{colors.mint-50}` → `{colors.mint-100}` → `{colors.mint-200}`）承载系统中最大的表面积。
+- 按钮几乎为正方形，`{rounded.xs}`；即使在插画风格活泼的场景中，形状语言依然保持严谨。
+- 几乎无阴影 — `{colors.hairline}` 规则与薄 mint 色调取代了层级效果。
+- 新闻页遵循固定节奏：绿色渐变带 → 白色正文 → mint 强调内容 → 白色对比表格。
+- 柠檬色系（`{colors.lime-hero}`、`{colors.lime-panel}`、`{colors.lime-accent}`）提供了绿色无法实现的强调效果，因为绿色已被用于控件。
+- 标题使用纯 `{colors.ink}` 黑色，而非柔和的近黑色。
 
 ## 配色
 
@@ -55,43 +51,41 @@ NerdWallet 是一个比较引擎, 上面有编辑外套, 设计反映了两个�
 | `info` | `#4b99e6` | `专用色，参照下文` |
 | `error` | `#de2828` | `错误` |
 
-**中文初译与保留英文 · 待复核**
+来源页面：首页、高收益储蓄对比页、最佳信用卡页面。
 
-来源:主页 高产储蓄比较页 最佳信用卡页.
+### 品牌与强调色
 
-### 品牌色与强调色
+- **松树**（`{colors.primary}` — #008254）：品牌色。它填充 `{button-primary}`、`{icon-circle-active}`、评分星标以及正文中的每一个绿色链接，并作为新闻首屏渐变的基础色。按像素体积计算，它是系统中使用最频繁的非中性色。
+- **深松色** (`{colors.primary-deep}` — #006642): `{stat-block-dark}` 的填充色，位于青色专家提示框内的深色统计数据面板。
+- **森林绿** (`{colors.forest}` — #00482f): 最深的绿色，用于首屏渐变最暗处以及密集的编辑内容铬色区域。
+- **标志黄绿** (`{colors.logo-lime}` — #8dc63f): 字标中领饰部分的黄绿色，以小尺寸出现在每页，且仅此一处。
+- **首屏青柠** (`{colors.lime-hero}` — #9ae600): 品牌名称在首屏主视觉标题中的鲜明青柠色 — 每页仅出现一次，一个词。
+- **面板青柠** (`{colors.lime-panel}` — #e8fdac): `{expert-tip-panel}` 的填充色，以及 `{editorial-badge}` 文字在绿色条带上的颜色。
+- **强调青柠** (`{colors.lime-accent}` — #ddfa88): 用于比较页面高亮标记的更明亮青柠色。
+- **条形青柠** (`{colors.lime-ribbon}` — #a8ea4c): `{marquee-ribbon}` 渐变的青柠端 — 青柠系列唯一覆盖大面积的区域。
 
-- **Spruce** (`{colors.primary}` — #008254): the brand. It fills `{button-primary}`, `{icon-circle-active}`, rating stars and every in-body green link, and it is the base of the editorial hero gradient. By pixel volume it is the single most-used non-neutral in the system.
-- **深层螺旋** (`{colors.primary-deep}` — #006642: 填充( ) `{stat-block-dark}`坐在薄荷专家点名的暗黑统计面板
-- **森林** (`{colors.forest}` — #00482f:最深的绿色,用来表示首屏梯度最暗处 和密集的编辑染色体。
-- **卢戈·莱姆** (`{colors.logo-lime}` — #8dc63f:词标中主标内的石灰,在每一页中都以小尺度出现,其他任何地方也没有.
-- **首屏莱姆** (`{colors.lime-hero}` — #9ae600:将品牌名称设置在主页首屏头条里面的生动的石灰——一个字,每页一次.
-- **面板 莱姆** (`{colors.lime-panel}` — #e8fdac: 填充( ) `{expert-tip-panel}` 颜色 `{editorial-badge}` 绿色带的文本。
-- **红灯** (`{colors.lime-accent}` — #ddfa88:用于比较页上突出标记的亮度的石灰.
-- **丝带状林姆** (`{colors.lime-ribbon}` — #a8ea4c: 灰末端的叶片 `{marquee-ribbon}` 梯度——石灰家族唯一覆盖大面积表面的地方.
+### 界面底色
 
-### 界面表面
+- **画布** (`{colors.canvas}` — #ffffff): 页面、导航栏以及每个卡片的背景。
+- **浅画布** (`{colors.canvas-soft}` — #f7f7f7): 长比较页面背后的页面色调，以及 `{button-secondary}` 的填充色。在储蓄页面中，其覆盖面积超过其他任何界面底色。
+- **薄荷 50** (`{colors.mint-50}` — #effcf8): 最浅的色调，用于 `{section-panel-mint}` 和 `{icon-circle-inactive}`。
+- **薄荷 100** (`{colors.mint-100}` — #e3faf2): 一级加深，用于 `{media-frame-mint}` 和 `{award-ribbon-pill}`。
+- **薄荷 200** (`{colors.mint-200}` — #b7ecda): 最饱和的薄荷色，专用于小范围强调填充。
+- **细线** (`{colors.hairline}` — #ebebec): 表格行之间及卡片内部的分隔线。
+- **粗细线** (`{colors.hairline-strong}` — #d8d9da): `{product-card}` 和 `{button-outline}` 上可见的边框。
 
-- **页面底色** (`{colors.canvas}` — #ffffff:页,导航栏和每张卡.
-- **软画像** (`{colors.canvas-soft}` — #f7f7f7: 长对比页后面的页线和填充 `{button-secondary}`。它比储蓄页上任何其他表面都包含更多的区域。
-- **薄荷 50** (`{colors.mint-50}` — #effcf8:最漂亮的洗涤,用于 `{section-panel-mint}` 和 `{icon-circle-inactive}`.
-- **薄荷 100** (`{colors.mint-100}` — #e3faf2: 一步,用于 `{media-frame-mint}` 和 `{award-ribbon-pill}`.
-- **薄荷 200** (`{colors.mint-200}` — #b7ecda:最饱和的薄荷,保留给小强调的填充.
-- **细边线** (`{colors.hairline}` — #ebebec:桌排与内卡之间规则.
-- **强发条** (`{colors.hairline-strong}` — #d8d9da: 可见的边框 `{product-card}` 和 `{button-outline}`.
+### 文字
 
-### 文字颜色
-
-- **墨水( 墨水 )** (`{colors.ink}` — #000000:每个标题和产品名称,纯黑色,不软化.
-- **体质** (`{colors.body}` — #3d4045: 运行复制和 `{spec-cell}` 标签。
-- **静音** (`{colors.muted}` — #64666a: 标题、披露行和 `{eyebrow-label}`.
-- **异样** (`{colors.faint}` — #b1b3b5:最安静的一级,用于去强调元数据.
+- **墨色** (`{colors.ink}` — #000000): 所有标题和产品名称。纯黑色，不进行柔化。
+- **正文** (`{colors.body}` — #3d4045): 正文内容和 `{spec-cell}` 标签。
+- **灰度** (`{colors.muted}` — #64666a): 标题、披露线条和 `{eyebrow-label}`。
+- **浅色** (`{colors.faint}` — #b1b3b5): 最安静的层级，用于弱化的重要元数据。
 
 ### 语义色
 
-- **链接** (`{colors.link}` — #005fb9: 内置表格和卡片内的链接,始终下划线.
-- **信息** (`{colors.info}` — #4b99e6:一种用于支持信息标记的较轻的蓝色.
-- **错误** (`{colors.error}` — #de2828:系统验证和破坏性红色,保留用于形式错误和去除动作.
+- **链接** (`{colors.link}` — #005fb9): 表格和卡片内的内联链接，始终加下划线。
+- **信息** (`{colors.info}` — #4b99e6): 一种较浅的蓝色，用于辅助性信息标记。
+- **错误** (`{colors.error}` — #de2828): 系统的验证与破坏性红色，专用于表单错误和删除操作。
 
 ## 字体排版
 
@@ -115,41 +109,39 @@ NerdWallet 是一个比较引擎, 上面有编辑外套, 设计反映了两个�
 | `eyebrow` | `Gotham` | `12px` | `700` | `1.2` | `0` |
 | `micro` | `Gotham` | `11px` | `500` | `1.4` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-**Gotham** 和 **GothamDisplay** 携带整个系统 Gotham 处理身体复制、UI标签、标题和最大的主页头条; GothamDisplay 更紧凑的显示剪辑,在编辑标题中大多取自 14 和 40px。对称是不寻常的,因为显示切片是用在 *较小* 大小比文本切的最大,所以两者重叠通过比例尺的中间,而不是在大小边界上干净地分割.
+**Gotham** 和 **GothamDisplay** 负责整个系统。Gotham 用于正文、UI标签、标题和最大的首页主标题；GothamDisplay —— 更紧凑的显示字体 —— 用于大多数编辑性标题，范围在 14 到 40px 之间。这种搭配是不寻常的，因为显示字体的使用尺寸小于文本字体的最大尺寸，因此两者在尺寸尺度的中间部分重叠，而非在某个尺寸边界处清晰分离。
 
-The weight range is wide and genuinely used: 300 for body copy, 500 and 600 for interface text, 700 for headings and labels, and 900 available at the top. Body copy at weight 300 against 700 headings is what gives the long editorial pages their airy feel despite very tight corner radii. A serif, **Chronicle Display**, appears on the long-form editorial pages as a secondary face.
+字重范围广泛且实际使用：300 用于正文，500 和 600 用于界面文本，700 用于标题和标签，900 位于顶部可用。正文采用 300 字重对比 700 字重的标题，即使圆角非常紧凑，也赋予长篇评论页面轻盈的视觉感受。在长篇评论页面中，采用衬线字体 **Chronicle Display** 作为次要字体。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 52px | 700 | 1.15 | 0 | Homepage hero headline |
-| `{typography.display-lg}` | 40px | 700 | 1.2 | 0 | Editorial page headline |
-| `{typography.heading-1}` | 36px | 700 | 1.2 | 0 | Section headline |
-| `{typography.heading-2}` | 28px | 700 | 1.25 | 0 | Sub-section headline |
-| `{typography.stat-value}` | 24px | 700 | 1.2 | 0 | Statistic figure |
-| `{typography.heading-3}` | 20px | 700 | 1.3 | 0 | Card title |
-| `{typography.heading-4}` | 20px | 500 | 1.3 | 0 | Light sub-heading |
-| `{typography.body-lg}` | 18px | 300 | 1.5 | 0 | Lead paragraph |
-| `{typography.body-md}` | 16px | 300 | 1.5 | 0 | Body copy |
-| `{typography.body-sm}` | 14px | 300 | 1.5 | 0 | Table copy, captions |
-| `{typography.ui-label}` | 14px | 700 | 1.2 | 0 | Button and nav labels |
-| `{typography.ui-sm}` | 13px | 500 | 1.3 | 0 | Dense interface text |
-| `{typography.caption}` | 12px | 500 | 1.4 | 0 | Field labels, disclosures |
-| `{typography.eyebrow}` | 12px | 700 | 1.2 | 0 | Uppercase section labels |
-| `{typography.micro}` | 11px | 500 | 1.4 | 0 | Trust badges, fine print |
+| `{typography.display-xl}` | 52px | 700 | 1.15 | 0 | 首页主视觉标题 |
+| `{typography.display-lg}` | 40px | 700 | 1.2 | 0 | 评论页面标题 |
+| `{typography.heading-1}` | 36px | 700 | 1.2 | 0 | 栏目标题 |
+| `{typography.heading-2}` | 28px | 700 | 1.25 | 0 | 子栏目标题 |
+| `{typography.stat-value}` | 24px | 700 | 1.2 | 0 | 数据统计数值 |
+| `{typography.heading-3}` | 20px | 700 | 1.3 | 0 | 卡片标题 |
+| `{typography.heading-4}` | 20px | 500 | 1.3 | 0 | 浅色副标题 |
+| `{typography.body-lg}` | 18px | 300 | 1.5 | 0 | 导语段落 |
+| `{typography.body-md}` | 16px | 300 | 1.5 | 0 | 正文 |
+| `{typography.body-sm}` | 14px | 300 | 1.5 | 0 | 表格内容、表头说明 |
+| `{typography.ui-label}` | 14px | 700 | 1.2 | 0 | 按钮和导航标签 |
+| `{typography.ui-sm}` | 13px | 500 | 1.3 | 0 | 密集界面文本 |
+| `{typography.caption}` | 12px | 500 | 1.4 | 0 | 表单标签、披露信息 |
+| `{typography.eyebrow}` | 12px | 700 | 1.2 | 0 | 大写栏目标签 |
+| `{typography.micro}` | 11px | 500 | 1.4 | 0 | 信任徽章，细小字体说明 |
 
-### 原则
+### 排版原则
 
-Hierarchy is carried by weight contrast more than by size. The gap between weight-300 body and weight-700 headings is wide enough that adjacent sizes (20px heading against 18px lead) still read as distinct levels. Uppercase is reserved for two roles — `{typography.eyebrow}` section labels and button text — and never used for headings.
+字重对比是区分层级的主要手段。正文字重 300 与标题字重 700 差距明显，即使标题 20px 和导语 18px 字号相近，仍能看出层次。仅 `{typography.eyebrow}` 分区标签和按钮文字使用全大写，标题不用。
 
-### 替代字体
+### 关于字体替代方案
 
-Gotham 和 GothamDisplay 被许可的面孔。 **蒙特塞拉特** 是最接近可广泛获取的几何学替代 Gotham,虽然运行的稍宽,需要小的负跟踪显示大小; **近新星** 或 **约斯特** 中,如果有的话,则接近比例。 300 体型复制字重——降至 400 折叠重数与等级关系对比。替换编辑器 serif 配合 **播放集显示** 或 **来源 Serif 4**.
+Gotham 和 GothamDisplay 为授权字面。**Montserrat** 是 Gotham 最接近的广泛可用几何替代字体，尽管其宽度略大，在显示尺寸下需采用轻微负字距；**Proxima Nova** 或 **Jost** 在比例上更接近，若可用。正文文本保持 300 字重——降至 400 会削弱层级所依赖的字重对比。将编辑性衬线字体替换为 **Playfair Display** 或 **Source Serif 4**。
 
 ## 布局与间距
 
@@ -166,69 +158,63 @@ Gotham 和 GothamDisplay 被许可的面孔。 **蒙特塞拉特** 是最接近�
 | `xxl` | `32px` |
 | `section` | `40px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
 
-- **基地单位**: 8px.
-- **脚本**: `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.section}` 40px.
-- `{spacing.md}` 即普遍控制垫-两者 `{button-primary}` 和 `{button-secondary}` 使用平面 16px 以四面八方的角表示,
-- `{button-outline}` 打破模式为 `8px 16px`让它比旁边的扣子短得多
+- **基础单位**：8px。
+- **令牌**：`{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.section}` 40px。
+- `{spacing.md}` 是通用控件内边距——`{button-primary}` 和 `{button-secondary}` 在所有方向上均采用平边 16px，这赋予按钮方形、粗壮的比例。
+- `{button-outline}` 打破了这一模式，以 `8px 16px` 形式使其明显短于旁边填充的按钮。
 
 ### 网格与容器
 
-Content centres in a container of roughly 1200px inside the 1280px viewport. The homepage runs a 5-up category tile grid that steps down to 4-up and 2-up. Editorial pages use a single wide column for the hero band and then a full-width comparison table with five semantic columns — institution, rating, headline rate, bonus, and action. Product cards on the credit-cards page are full-width blocks stacked vertically, each subdivided into a spec grid of three to four cells.
+内容在大致为 1200px 的容器内，位于 1280px 视口之中。首页采用 5 列的分类卡片网格，逐步减少为 4 列和 2 列。专题页面在首屏使用单列宽区域，随后是一个全宽的对比表格，包含五个语义列——机构、评分、头条评分、奖励和操作。信用卡页面的产品卡片为全宽块，垂直堆叠排列，每个卡片内部细分为三到四格的规格网格。
 
-### 留白规则
+### 空白空间设计哲学
 
-白空间内部组件紧凑,彼此之间宽敞。桌排相邻,只有一条连接它们之间的细边线,但一个比较块和下一个比较块之间的空隙很大。薄荷板充当呼吸室,仍然带有内容,而不是留下空地,系统会掉在苍白的地上。 `{colors.mint-50}` 并让密度下降。
+组件内部的空白空间紧凑，组件之间则较为宽松。表格行彼此紧密排列，仅以极细的间距分隔，但一个对比区块与下一个区块之间的间距则较大。mint 区域作为呼吸空间，仍承载内容——系统并未留空，而是插入浅色 `{colors.mint-50}` 条带，让内容密度自然降低。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Small mobile | < 425px | Single column; comparison tables become stacked cards; nav reduces to logo plus menu |
-| Mobile | 425–599px | Single column; spec grids collapse to one-per-row |
-| Large mobile | 600–767px | Two-up category tiles; table columns begin to drop |
-| Tablet | 768–1023px | Category rail scrolls horizontally; product cards keep their action column |
-| Laptop | 1024–1279px | Full table layout with tightened gutters |
-| Desktop | ≥ 1280px | Full layout at container width |
+| 小型移动设备 | < 425px | 单列；对比表格变为堆叠卡片；导航简化为Logo加菜单 |
+| 移动设备 | 425–599px | 单列；规格网格合并为每行一格 |
+| 大型移动设备 | 600–767px | 两列分类卡片；表格列开始减少 |
+| 平板 | 768–1023px | 分类栏水平滚动；产品卡片保持其操作列 |
+| 笔记本 | 1024–1279px | 全表格布局，栏间距收紧 |
+| 台式机 | ≥ 1280px | 在容器宽度下实现全布局 |
 
-#### 触控区域
+#### 触摸目标
 
-`{button-primary}` 和 `{button-secondary}` 清除 44×44 舒适的在他们的公寓 `{spacing.md}` 贴纸 `{button-outline}` 时 间 `8px 16px` 位置接近最小值,需要其触摸宽度的扩展。 `{icon-circle-active}` 和 `{icon-circle-inactive}` 接近时 44px 导航条类别
+`{button-primary}` 和 `{button-secondary}` 在其扁平 `{spacing.md}` 内边距下能舒适地显示 44×44。`{button-outline}` 在 `8px 16px` 处接近最小值，需在触控宽度下扩展其点击区域。`{icon-circle-active}` 和 `{icon-circle-inactive}` 在分类栏中靠近 44px 显示。
 
-#### 窄屏布局调整
+#### 压缩策略
 
-导航时尽可能地保持文字标记,搜索和两个账户控制,首先放弃分类链接. 比较页上的横向分类铁轨成为卷轴条而不是包扎. 比较表是主要的响应事件:在平板断点下方每行回流成堆叠卡,其中机构标志,评级和评分成为垂直字段,动作按钮全线通. `{expert-tip-panel}` 保持薄荷的充份,但滴水不漏 `{stat-block-dark}` 复制品下面,而不是旁边
+导航栏保留品牌标志、搜索框以及两个账户控件，尽可能延长其显示长度，优先移除分类链接。在对比页上的水平分类栏变为滚动条而非换行。对比表格是主要的响应式事件：在平板断点以下，每行重新排版为堆叠卡片，其中机构标志、评分和利率变为垂直字段，操作按钮变为全宽。`{expert-tip-panel}` 保持其青绿色填充，但将 `{stat-block-dark}` 移至文本下方而非并列显示。
 
-#### 图片适配
+#### 图片行为
 
-机构标志作为固定高的灰度的标志提供,绝不收割。 `{media-frame-mint}` 时 间 `{rounded.xxxl}`. 产品艺术——信用卡面孔——在 fixed 内部小方面 `{product-card}` 绝不是满足的。 circular 时 间 `{rounded.full}` 在一个小的重叠堆栈中。
+机构标志以固定高度的灰度友好标志形式提供，且永不裁剪。编辑插图位于 `{media-frame-mint}` 中的 `{rounded.xxxl}` 处。产品艺术——信用卡正面——以固定的小长宽比在 `{product-card}` 内呈现，且永不全屏铺满。作者头像为圆形，尺寸为 `{rounded.full}`，以小重叠堆叠形式呈现。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 | Flat on `{colors.canvas}` | Body copy, table rows, headings |
-| 1 | 1px `{colors.hairline}` rule | Row dividers, spec-cell separators |
-| 2 | 1px `{colors.hairline-strong}` border | `{product-card}`, `{button-outline}`, `{accordion-row}` |
-| 3 | `rgba(100,102,106,0.05) 0 4px 16px` plus `rgba(100,102,104,0.05) 0 16px 40px` | `{button-primary}` and the few floating surfaces |
-| 4 | `oklab(0 0 0 / 0.04) 0 20px 25px -5px` plus `0 8px 10px -6px` | Overlay surfaces |
+| 0 | 在 `{colors.canvas}` 上为平面 | 正文、表格行、标题 |
+| 1 | 1px `{colors.hairline}` 线条 | 行分隔线、规格单元格分隔线 |
+| 2 | 1px `{colors.hairline-strong}` 边框 | `{product-card}`、`{button-outline}`、`{accordion-row}` |
+| 3 | `rgba(100,102,106,0.05) 0 4px 16px` 加上 `rgba(100,102,104,0.05) 0 16px 40px` | `{button-primary}` 以及少数浮动表面 |
+| 4 | `oklab(0 0 0 / 0.04) 0 20px 25px -5px` 加上 `0 8px 10px -6px` | 叠加表面 |
 
-The system is deliberately flat. Both shadow definitions sit at 4–5% opacity and spread very wide, so they register as a faint settling rather than a lift. On a page of financial data this reads as precision: nothing floats, everything is ruled.
+该系统刻意保持平面化。所有阴影定义均位于 4–5% 透明度，且扩散范围非常宽广，因此呈现为一种微弱的沉淀感，而非抬升感。在金融数据页面上，这种效果表现为精准：没有浮动元素，一切皆被规则所界定。
 
 ### 装饰性深度
 
-深度来自颜色阻隔和插图,而不是来自阴影. 绿色首屏乐队是唯一饱和的平面;在它下面的薄荷梯子在各节间产生浅阶. 说明是平面的-活性——硬币堆栈,猪笼草库,房屋——直接坐落在白色或薄荷上,没有投影. 真正的维度元素是箭头的动静 `{stat-block-dark}`,它读作一个图线 打破它的容器。
+深度来自色彩块和插画，而非阴影。绿色首屏带是唯一饱和的平面；其下方的薄荷色阶梯在各部分之间形成浅层台阶。插画为扁平矢量——硬币堆叠、存钱罐、房屋——直接置于白色或薄荷色背景上，无投影阴影。唯一真正具有立体感的元素是 `{stat-block-dark}` 内部的箭头图案，其视觉效果如同一条折线从容器中延伸而出。
 
 ## 形状与圆角
 
@@ -248,29 +234,27 @@ The system is deliberately flat. Both shadow definitions sit at 4–5% opacity a
 | `tooltip` | `20px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | `{text-input}`, `{award-ribbon-pill}`, table edges |
-| `{rounded.xxs}` | 1px | Inline marks |
-| `{rounded.xs}` | 2px | `{button-primary}`, `{button-secondary}`, search field |
-| `{rounded.sm}` | 4px | Small containers and inline blocks |
-| `{rounded.md}` | 6px | App-store badges |
+| `{rounded.none}` | 0px | `{text-input}`, `{award-ribbon-pill}`, 表格边框 |
+| `{rounded.xxs}` | 1px | 行内标记 |
+| `{rounded.xs}` | 2px | `{button-primary}`, `{button-secondary}`, 搜索框 |
+| `{rounded.sm}` | 4px | 小容器和行内块 |
+| `{rounded.md}` | 6px | 应用商店徽章 |
 | `{rounded.lg}` | 8px | `{product-card}`, `{button-outline}`, `{accordion-row}`, `{expert-tip-panel}`, `{stat-block-dark}` |
-| `{rounded.xl}` | 10px | Labels and small spans |
+| `{rounded.xl}` | 10px | 标签和小文本段落 |
 | `{rounded.xxl}` | 12px | `{category-tile}` |
 | `{rounded.xxxl}` | 16px | `{section-panel-mint}`, `{media-frame-mint}` |
-| `{rounded.tooltip}` | 20px | Tooltip surfaces |
-| `{rounded.full}` | 9999px | Avatars, `{icon-circle-active}`, `{icon-circle-inactive}` |
+| `{rounded.tooltip}` | 20px | 提示框背景 |
+| `{rounded.full}` | 9999px | 头像，`{icon-circle-active}`，`{icon-circle-inactive}` |
 
-比例很大,但使用量的字重在小端。 `{rounded.xs}`,卡片在 `{rounded.lg}`,并且只有装饰表面——薄荷面板和照相框——可以到达 `{rounded.xxxl}`. 几个部件使用不对称的弧度,它们只用顶角或主要角对接相邻的块。
+尺寸范围广泛，但使用频率集中在小型元素。控件位于 `{rounded.xs}`，卡片位于 `{rounded.lg}`，仅有装饰性表面——薄荷色面板和照片框——达到 `{rounded.xxxl}`。多个组件采用非对称圆角，仅在与相邻区块相接处对顶部或前角进行圆角处理。
 
-### 图片形状
+### 摄影几何
 
-Editorial photography sits inside `{media-frame-mint}` at `{rounded.xxxl}`, typically at a portrait or square crop. Author avatars are `{rounded.full}` at roughly 32px, overlapped in threes. Institution logos are placed on white at their native aspect with generous padding so competing brand marks never touch. Illustration is used at roughly 64px square inside `{category-tile}`.
+编辑配图置于 `{media-frame-mint}` 内，采用 `{rounded.xxxl}`，通常裁成竖幅或正方形。作者头像用 `{rounded.full}`，尺寸约 32px，三个一组交叠。机构标识在白底上保持原比例，周围留出充足空间，避免彼此相接。插图放在 `{category-tile}` 内，通常为边长约 64px 的正方形。
 
 ## 组件与状态
 
@@ -319,191 +303,185 @@ Editorial photography sits inside `{media-frame-mint}` at `{rounded.xxxl}`, typi
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.canvas-soft} · 圆角 {rounded.lg} · 内边距 {spacing.xxl} · 图注排版 {typography.body-md}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.canvas} · 圆角 {rounded.lg} · 内边距 {spacing.sm} {spacing.lg} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
-
-> 默认文件,如果提取,则只显示活动状态。
+> 下面的每项规范仅记录默认状态和，若被提取，则仅记录激活状态。
 
 ### 按钮
 
-**`button-primary`** ——绿色行动("Sign Up","APPLY Now","Learn More").
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.ui-label}`, rounded `{rounded.xs}`, padding `{spacing.md}`, Elevation Level 3.
-- Uppercase label. The flat 16px padding on all four sides is what gives it its blocky proportion, and the 2px radius keeps it reading as a rectangle rather than a pill.
+**`button-primary`** — 绿色操作按钮（“注册”、“立即申请”、“了解更多”）
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.ui-label}`，圆角 `{rounded.xs}`，内边距 `{spacing.md}`，层级 3。
+- 大写标签。四边均匀的 16px 内边距赋予其方正的比例，而 2px 的圆角使其看起来仍为矩形而非胶囊形。
 
-**`button-secondary`** ——安静的伴郎("SIGN IN").
-- Background `{colors.canvas-soft}`, text `{colors.primary}`, type `{typography.ui-label}`, rounded `{rounded.xs}`, padding `{spacing.md}`.
-- 与 `{button-primary}` 与填充和文本角色互换,所以对称读作一个控件,有两个重量.
+**`button-secondary`** — 沉静的配角（“登录”）
+- 背景 `{colors.canvas-soft}`，文字 `{colors.primary}`，字体 `{typography.ui-label}`，圆角 `{rounded.xs}`，内边距 `{spacing.md}`。
+- 几何结构与 `{button-primary}` 相同，但填充和文字角色互换，因此二者共同构成一个控件，具有两种权重。
 
-**`button-outline`** ——紧凑型公用事业控制.
-- 文字颜色 `{colors.primary}`类型 `{typography.ui-label}`,四舍五入 `{rounded.lg}`, 编译 `8px 16px`, 1px `{colors.hairline-strong}` 边界,没有填满。
-- 唯一一个既离方圆半径又离平板的按钮——明显比填充的对更短,更柔软.
+**`button-outline`** — 紧凑型实用控件
+- 文字 `{colors.primary}`，字体 `{typography.ui-label}`，圆角 `{rounded.lg}`，内边距 `8px 16px`，1px `{colors.hairline-strong}` 边框，无填充。
+- 唯一一个偏离方形圆角和扁平内边距的按钮 — 明显比填充型按钮更短、更柔和。
 
 ### 卡片与容器
 
 **`product-card`**
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, rounded `{rounded.lg}`, 1px `{colors.hairline-strong}` border, Elevation Level 2.
-- 比较页的工作马:产品名称、明星评级、a `{button-primary}` 右侧的动作列,然后是 `{spec-cell}` 块和堆积 `{accordion-row}` 披露。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-md}`，圆角 `{rounded.lg}`，1px `{colors.hairline-strong}` 边框，层级 2。
+- 比较页面的核心组件：产品名称、星级评分，右侧一个 `{button-primary}` 操作列，然后是包含 `{spec-cell}` 块的规格网格和 `{accordion-row}` 项披露堆叠。
 
 **`category-tile`**
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-sm}`, rounded `{rounded.xxl}`.
-- 平面图,粗体标题,两行 `{colors.muted}` 描述,右上角有小对角箭头。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，圆角 `{rounded.xxl}`。
+- 顶部为平铺插画，粗体标题，两行 `{colors.muted}` 描述，右上角固定一个小型斜向箭头。
 
 **`section-panel-mint`**
-- Background `{colors.mint-50}`, text `{colors.ink}`, rounded `{rounded.xxxl}`.
-- 保持主页分类网格的苍白洗涤,提供无边框或阴影的分离.
+- 背景 `{colors.mint-50}`，文字 `{colors.ink}`，圆角 `{rounded.xxxl}`。
+- 用于首页分类网格的浅色背景，提供分隔效果但不使用边框或阴影。
 
 **`media-frame-mint`**
-- Background `{colors.mint-100}`, rounded `{rounded.xxxl}`. Holds editorial photography with the mint visible as a border-like margin around the image.
+- 背景 `{colors.mint-100}`，圆角 `{rounded.xxxl}`。承载编辑摄影，青绿色作为类似边框的图像边缘。
 
 **`expert-tip-panel`**
-- Background `{colors.lime-panel}`, text `{colors.ink}`, type `{typography.body-md}`, rounded `{rounded.lg}`.
-- 签名编辑部分:宽阔的苍白的带子,由粗箭头前缀的标签打开,带咨询副本和主机 `{stat-block-dark}` 和 `{stat-chip-light}` 里面的,我看见了,我看见了
+- 背景 `{colors.lime-panel}`，文字 `{colors.ink}`，字体 `{typography.body-md}`，圆角 `{rounded.lg}`。
+- 一个标志性的编辑组件：一个宽阔的浅青色带，由一个粗体箭头前缀标签开启，承载提示性文案，并容纳 `{stat-block-dark}` 和 `{stat-chip-light}`。
 
 **`stat-block-dark`**
-- Background `{colors.primary-deep}`, text `{colors.on-primary}`, type `{typography.stat-value}`, rounded `{rounded.lg}`.
-- 坐在里面,我看见了 `{expert-tip-panel}`,将乘数和率与小 `{typography.caption}` 标签下方, 以图示箭头为主。
+- 背景 `{colors.primary-deep}`，文字 `{colors.on-primary}`，字体 `{typography.stat-value}`，圆角 `{rounded.lg}`。
+- 置于 `{expert-tip-panel}` 内，叠加倍数与比率，并在每个下方添加小尺寸 `{typography.caption}` 标签，上方为轮廓箭头图案。
 
 **`stat-chip-light`**
-- Background `{colors.canvas}`, label `{colors.muted}` at `{typography.caption}`, rounded `{rounded.lg}`.
-- 白色的对应物,旁边有比较数字 `{stat-block-dark}`.
+- 背景 `{colors.canvas}`，标签 `{colors.muted}` 位于 `{typography.caption}`，圆角为 `{rounded.lg}`。
+- 与 `{stat-block-dark}` 相对的白色元素，用于承载对比数值。
 
 **`accordion-row`**
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.ui-label}`, rounded `{rounded.lg}`.
-- 领先的格言、标签和后继的切夫龙 被一个 `{colors.hairline}` 规则。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.ui-label}`，圆角为 `{rounded.lg}`。
+- 一个引导字符，一个标签和一个尾部箭头，与邻近元素之间由一条 `{colors.hairline}` 线隔开。
 
-### 输入框与表单
+### 输入与表单
 
 **`text-input`**
-- 文字颜色 `{colors.ink}`类型 `{typography.body-md}`,四舍五入 `{rounded.none}`.
-- 平面角。系统没有输入填充,也没有自己的边界,它们坐落在一个供应界面框架的边框容器内,这就是输入本身几乎没有结构的原因。
+- 文字 `{colors.ink}`，字体 `{typography.body-md}`，圆角 `{rounded.none}`。
+- 方角设计。系统未为输入框本身提供填充或边框——它们嵌入一个带有边框容器中，该容器提供边框样式，因此输入框本身几乎不带任何样式。
 
 ### 导航
 
-**`nav-bar`** (德士克托普语).
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.ui-label}`.
-- 左侧的字签,八个类链接中心,然后搜索, `{button-secondary}` 和 `{button-primary}` 白话在每一页,不管下面的乐队
+**`nav-bar`**（桌面端）
+- 背景`{colors.canvas}`，文字`{colors.ink}`，字体`{typography.ui-label}`。
+- 左侧为标志文字，中间为八个分类链接，然后是搜索框、`{button-secondary}` 和 `{button-primary}` 在右侧。无论页面下方的背景如何，所有页面均使用白色。
 
-**`nav-bar`** (移动)
-- 保留单词标记,搜索和两个账户控制;分类链接移动到菜单后面.
+**`nav-bar`**（移动端）
+- 保留字标、搜索功能及两个账户控制；分类链接移至菜单之后。
 
 **`icon-circle-active`** / **`icon-circle-inactive`**
-- Active fills `{colors.primary}` with an `{colors.on-primary}` glyph; inactive fills `{colors.mint-50}` with a `{colors.primary}` glyph. Both `{rounded.full}`.
-- 将横向类别导航条在比较页上方组成,每个线下加标签,并加划线标记活动项目。
+- 活跃状态时，`{colors.primary}` 以 `{colors.on-primary}` 字形填充；非活跃状态时，`{colors.mint-50}` 以 `{colors.primary}` 字形填充。两者均 `{rounded.full}`。
+- 在对比页面上方形成水平分类轨道，每个类别配有下方标签，并通过底线标记当前激活的项目。
 
 **`breadcrumb`**
-- 文字颜色 `{colors.on-primary}` 时 间 `{typography.caption}`,设定在绿色首屏乐队 与切夫龙分离器。
+- 文字 `{colors.on-primary}` 在 `{typography.caption}`，置于绿色首屏主视觉带中，使用箭头分隔符。
 
 **`footer`**
-- Background `{colors.canvas-soft}`, text `{colors.body}`, type `{typography.body-sm}`.
+- 背景 `{colors.canvas-soft}`，文字 `{colors.body}`，字体 `{typography.body-sm}`。
 
 ### 标志性组件
 
 **`hero-band`**
-- Background `{colors.primary}` running as a horizontal gradient toward a lighter green, text `{colors.on-primary}`, type `{typography.body-md}`.
-- 打开每页编辑。 Carries `{breadcrumb}`,则 `{typography.display-lg}` 标题, 副行 circular 虚构者, `{editorial-badge}` 信任标记和一条引段。满载、圆角,也是页面上唯一饱和的平面。
+- 背景 `{colors.primary}` 以水平渐变方式向更浅的绿色过渡，文字 `{colors.on-primary}`，字体 `{typography.body-md}`。
+- 打开每一页编辑内容。包含 `{breadcrumb}`，标题 `{typography.display-lg}`，带有圆形头像的署名行，`{editorial-badge}` 信任标识和导语段落。全屏覆盖，方形圆角，是页面中唯一饱和的色块。
 
 **`editorial-badge`**
-- Text `{colors.lime-panel}` at `{typography.micro}`, uppercase, with a leading verification glyph. Sits on the green band and is the reason a lime tier exists — green-on-green would vanish.
+- 文字 `{colors.lime-panel}` 为 `{typography.micro}`，大写，带有行距验证图标。位于绿色条带之上，是存在青色层级的原因——绿色对绿色会消失。
 
 **`award-ribbon-pill`**
-- Background `{colors.mint-100}`, text `{colors.primary}`, type `{typography.eyebrow}`, rounded `{rounded.none}`.
-- 一块由折叠的绿旗标志引入的平面薄荷旗,钉在胜利者左上角 `{product-card}`.
+- 背景 `{colors.mint-100}`，文字 `{colors.primary}`，字体 `{typography.eyebrow}`，圆角 `{rounded.none}`。
+- 一个方形末端的薄荷色横幅，由折叠的绿色旗帜标识引入，固定在获胜 `{product-card}` 的左上角。
 
 **`comparison-row`**
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-sm}`.
-- Five columns — institution, rating, rate, bonus, action — separated from adjacent rows by a `{colors.hairline}` rule with no vertical dividers.
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`。
+- 五列 — 机构、评级、利率、奖金、操作 — 相邻行之间以 `{colors.hairline}` 分隔线分隔，无垂直分隔线。
 
 **`spec-cell`**
-- Background `{colors.canvas}`, label `{colors.body}` at `{typography.caption}`, value `{colors.ink}`.
-- 内部的标签上值块 `{product-card}`,在它的前边缘上通过 `{colors.hairline}`.
+- 背景 `{colors.canvas}`，标签 `{colors.body}` 位于 `{typography.caption}`，数值 `{colors.ink}`。
+- 标签在上、数值在下的模块嵌入 `{product-card}` 中，前缘以 `{colors.hairline}` 为分隔线。
 
 **`link-inline`** / **`link-green`**
-- `{link-inline}` 使用情况 `{colors.link}` 附有辅助参考的下划线; `{link-green}` 使用情况 `{colors.primary}` 两者共存于同一张牌上,并具有不同的意图。
+- `{link-inline}` 使用 `{colors.link}` 加下划线作为支持性引用；`{link-green}` 使用 `{colors.primary}` 加更粗的下划线用于正文内的导航。两者在同一卡片中并存，承载不同的意图。
 
 **`eyebrow-label`**
-- 文字颜色 `{colors.muted}` 时 间 `{typography.eyebrow}`,大写,开源合伙人和资源科。
+- 文字 `{colors.muted}` 在 `{typography.eyebrow}` 处，大写，用于开启合作伙伴和资源部分。
 
 **`logo-wordmark`**
-- 文字颜色 `{colors.primary}` 时 间 `{typography.heading-4}`,前面有一个标记 携带 `{colors.logo-lime}`.
+- 文字 `{colors.primary}` 在 `{typography.heading-4}` 处，前面带有携带 `{colors.logo-lime}` 的标记。
 
 **`rate-card`**
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-sm}`, rounded `{rounded.xxl}`.
-- 薄荷价格面板内可点击的比较瓦:产品名称, a `{colors.primary}` circular 箭头右侧,然后两条速率行对齐 a `{colors.muted}` 标签为大 `{colors.primary}` 数字和趋势的格言。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，圆角 `{rounded.xxl}`。
+- 在利率面板内嵌入一个可点击的对比卡片：产品名称，右侧固定一个 `{colors.primary}` 圆形箭头，然后是两行利率数据，每行配一个 `{colors.muted}` 标签和一个大尺寸的 `{colors.primary}` 数字，以及趋势图标。
 
 **`badge-compare`**
-- Background `{colors.lime-panel}`, text `{colors.primary}`, type `{typography.eyebrow}`, rounded `{rounded.xl}`.
-- 一颗白石丸钉在头部左上角 `{rate-card}`,标出建议比较。
+- 背景 `{colors.lime-panel}`，文字 `{colors.primary}`，字体 `{typography.eyebrow}`，圆角 `{rounded.xl}`。
+- 一个浅青色胶囊形标记固定在主视觉 `{rate-card}` 左上角，标示推荐对比。
 
 **`carousel-control`**
-- Background `{colors.mint-50}`, glyph `{colors.primary}`, rounded `{rounded.full}`.
-- 将一个点形条绕过前/下个圆形,其有效点形条形填充 `{colors.primary}`.
+- 背景 `{colors.mint-50}`，图标 `{colors.primary}`，圆角 `{rounded.full}`。
+- 一对上一/下一圆圈位于点状分页条两侧，当前点填充 `{colors.primary}`。
 
 **`marquee-ribbon`**
-- Background `{colors.lime-ribbon}` running as a gradient into `{colors.primary}`, text `{colors.primary}`, type `{typography.ui-label}`.
-- A full-bleed diagonal band of repeated uppercase slogans separated by small sparkle glyphs, tilted a few degrees off horizontal and bleeding past both viewport edges. It is the loudest element in the system and the only place the lime family fills a large surface.
+- 背景 `{colors.lime-ribbon}` 从上至下渐变至 `{colors.primary}`，文字 `{colors.primary}`，字体 `{typography.ui-label}`。
+- 一条贯穿全屏的斜向带，由重复的全大写标语组成，之间以小星芒图标分隔，倾斜几度偏离水平方向，并延伸至视口两侧之外。它是系统中最响亮的元素，也是唯一一处青色系列填充大面积表面的地方。
 
-### 组合示例
+### 示例（示意性）
 
-> Kit-miror 演示表面。这些不是从 NerdWallet 它们是标准SaaSUI模式 重新皮肤 NerdWallet'原始人,因此,这个文档的每个消费者都会对品牌而不是模板默认形成相同的十面.
+> 镜像演示界面。这些内容并非来自 NerdWallet，而是将标准 SaaS UI 模式以 NerdWallet 的原生组件重新设计，因此本文件的每个使用者都将基于品牌风格统一塑造相同的十个界面，而非基于模板默认值。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`**：面向 SaaS / B2B 场景的套餐权益摘要卡。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`**：SaaS / B2B 订阅摘要，每个附加项单独列出。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到理财比较时，保持“云杉绿金融对照版”的视觉层次。用于音乐播放器前，先复核信息密度与主操作的可见性。
 
+### 做
 
+- 仅在操作与激活状态上使用 `{colors.primary}`，例如按钮、评分星标、激活标签、页面内的链接。
+- 当某部分需要分隔时，采用阶梯式结构（`{colors.mint-50}` → `{colors.mint-200}`）；这是系统对层级的替代方案。
+- 控件使用 `{rounded.xs}`，卡片使用 `{rounded.lg}`；将 `{rounded.xxxl}` 保留用于装饰面板和图片框。
+- 表格行之间仅用一条 `{colors.hairline}` 边线，不添加垂直分隔线。
+- 使用青色系列进行强调，该强调需在绿色背景上保持可见，而 `{colors.primary}` 在此背景下会消失。
+- 标题使用 `{colors.ink}` 纯黑色，正文使用 300 字重——字重差异即构成层级。
+- 每个对比数值上方均需添加一个 `{typography.caption}` 标签，且使用 `{colors.body}` 字体，绝不内联显示。
+- 编辑页打开时使用 `{hero-band}`，随即立即切换至浅色画布；不要将绿色延续到下方内容。
 
-**中文初译与保留英文 · 待复核**
+### 不做
 
-### 建议做法
-
-- 花费 `{colors.primary}` 仅关于动作和活动状态的——按钮,评分星,活动标签,内在链接.
-- Reach for the mint ladder (`{colors.mint-50}` → `{colors.mint-200}`) when a section needs separation; it is the system's substitute for elevation.
-- 保持控制状态 `{rounded.xs}` 和牌数 `{rounded.lg}`; 保存( E) `{rounded.xxxl}` 用于装饰面板和相框。
-- 单行分隔表格 `{colors.hairline}` 规则和没有垂直分隔。
-- 利用石灰家族来强调 必须在绿地上生存 `{colors.primary}` 就会消失
-- 设置标题 `{colors.ink}` 纯黑色和字重复制 300 ——字重差距是等级.
-- 给出每个比较图a `{typography.caption}` 上面贴着标签 `{colors.body}`永远不要内在。
-- Open editorial pages with `{hero-band}` and then drop immediately to a light canvas; do not carry the green further down.
-
-### 应避免的做法
-
-- Don't round the filled buttons. `{rounded.xs}` is a deliberate choice against the softness of the illustration style.
-- Don't add drop shadows to cards — use the `{colors.hairline-strong}` border instead. The system's only shadows sit at 4–5% opacity.
-- Don't use `{colors.link}` blue and `{colors.primary}` green interchangeably; blue is a supporting reference, green is navigation the reader is meant to follow.
-- Don't extend `{hero-band}` green into body sections or use it as a card fill.
-- Don't introduce a warm accent. The palette runs green through mint with blue as the only outside hue.
-- Don't set body copy above weight 300 or headings below 700 — collapsing the gap flattens the hierarchy.
-- Don't place `{colors.lime-panel}` on white as a text colour; the lime tier only works as a fill on white or as type on green.
-- Don't give `{text-input}` a radius or a border of its own; the containing chrome supplies both.
+- 不对填充按钮进行圆角处理。`{rounded.xs}` 是有意与插画风格的柔和性形成对比的设计选择。
+- 不要在卡片上添加阴影效果 — 请使用 `{colors.hairline-strong}` 边框代替。系统中唯一的阴影位于 4–5% 不透明度范围内。
+- 不要随意交替使用 `{colors.link}` 蓝色和 `{colors.primary}` 绿色；蓝色是辅助参考色，绿色是读者应跟随的导航色。
+- 不要将 `{hero-band}` 绿色延伸至正文区域，或用其作为卡片填充色。
+- 不要引入暖色调强调色。配色方案以绿色到薄荷绿为主，仅蓝色为外部色系。
+- 不要将正文文字设置为 300 字重以上，或将标题设置为 700 以下 — 压缩间距会削弱层级结构。
+- 不要把 `{colors.lime-panel}` 用作白色背景上的文字颜色；lime 系列仅适用于白色背景上的填充或绿色背景上的文字。
+- 不要为 `{text-input}` 添加圆角或独立边框；容器的边框组件已提供这些样式。
 
 ## 设计词元原值
 

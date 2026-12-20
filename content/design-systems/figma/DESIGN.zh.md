@@ -1,29 +1,25 @@
 # Figma · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　黑色边框和粉彩几何块交替出现。选框、间距与深色文字共同解释对象之间的关系。
 
+Figma 的营销画布在系统层面是一个编辑器清理后的黑白框架。Chrome（顶部导航、主体类型、底部栏、主操作按钮）为单色。标题采用 `{typography.display-xl}` 字体，`figmaSans` 字重，负字距强烈，正文文本在相同变体家族的 320 到 340 字重之间浮动，小号等宽字体 `{typography.eyebrow}` 和 `{typography.caption}`（figmaMono，全大写，正字距）作为章节标记。每个操作按钮都是胶囊形 `{rounded.pill}`，整个网站的主要操作均为相同的黑色 `{components.button-primary}` 配同色白色 `{components.button-secondary}`。
 
+设计的独特之处在于单色首尾**之间**的内容。页面反复穿插大幅**色块分区**，以青柠、淡紫、奶油、薄荷、粉红、珊瑚等柔和色调搭配深藏蓝。色块横跨内容区，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`。每块都承载一段故事，占据接近一屏的高度，像贴在干净墙面上的巨幅便签。FigJam 最常用浅彩色，首页轮换整个色系，定价页则用青柠色常见问题区收尾。各页沿用同一套视觉语言，节奏各有侧重。
 
-**中文初译与保留英文 · 待复核**
+这是一个建立在对比基础上的系统：单色金属感让色块显得有目的性而非装饰性，而色块则让单色金属感看起来像编辑用纸而非企业级 SaaS 产品。密度充足，显示尺寸下的行高紧凑，界面从不依赖阴影或渐变来完成色块和自信的排版已经实现的功能。
 
-Figma's marketing canvas is, at the system level, an editor-clean black-and-white frame. The chrome — top nav, body type, footer, primary CTA — is monochrome. Headlines are oversized `{typography.display-xl}` set in `figmaSans` with aggressive negative tracking, body copy hovers around weight 320–340 of the same variable family, and small mono `{typography.eyebrow}` and `{typography.caption}` labels (figmaMono, all-caps, positive tracking) act as section markers. Every CTA is a pill — `{rounded.pill}` — and the primary action across the entire site is the same black `{components.button-primary}` paired with the same white `{components.button-secondary}`.
-
-What makes the design unique is what happens **between** those monochrome bookends: the page repeatedly drops into oversized pastel **color-block sections** — lime, lavender, cream, mint, pink, coral, and a deep navy — that span the full content width with `{rounded.lg}` corners and `{spacing.xxl}` interior padding. These blocks are where the storytelling lives. They aren't accents tucked into a card; they take over a whole viewport's worth of vertical space, like a designer arranging giant sticky notes on a clean wall. FigJam is the most pastel-saturated, the home page rotates through the full set, and the pricing page ends with a lime FAQ panel — same vocabulary, different rhythm per route.
-
-This is a system built on contrast: the monochrome chrome makes the color blocks feel intentional rather than decorative, and the color blocks make the monochrome chrome feel like editorial paper rather than enterprise SaaS. Density is generous, line-heights are tight on display sizes, and the interface never reaches for shadows or gradients to do the work that color blocks and confident typography already do.
-
-**关键特征 :**
-- 单色系统核心 : `{colors.primary}` (黑色)和(黑色) `{colors.canvas}` (白色) 携带每条CTA,每条身体线,每条脚链.
-- 超大小的贴面 **颜色块块** (`{colors.block-lime}`, `{colors.block-lilac}`, `{colors.block-cream}`, `{colors.block-mint}`, `{colors.block-pink}`, `{colors.block-coral}`, `{colors.block-navy}`)定义每个长形页面的叙事节奏.
-- 胶囊形是唯一的按钮形状—— `{rounded.pill}` 用于文本 CTA, `{rounded.full}` 图标按钮。没有方形按钮。
-- `figmaSans` 异常细重增量时使用的可变型号(320, 330, 340, 450, 480, 540)——类型系统读作一个单声调,灵活而非多重的家族.
-- 紧负 letter-spacing 显示大小( R)-1.72px 时 间 86px, -0.96px 时 间 64px) 创建自信的社论cadence.
-- `figmaMono` 用于分类标签、眉毛和标题——总是大写、正跟踪——以旗下分类,而不与显示类型竞争。
-- Color-block page rhythm (home): white hero → marquee strip → white feature → lime systems block → navy ship-products block → coral developer block → white template grid → white footer.
+**关键特性：**
+- 单色系统核心：`{colors.primary}`（黑色）和`{colors.canvas}`（白色）承载每一个CTA、每一行正文、每一个页脚链接。
+- oversized pastel **色块区域**（`{colors.block-lime}`、`{colors.block-lilac}`、`{colors.block-cream}`、`{colors.block-mint}`、`{colors.block-pink}`、`{colors.block-coral}`、`{colors.block-navy}`）定义了每一页长篇内容的叙事节奏。
+- 按钮仅采用胶囊形 — `{rounded.pill}` 用于文字型CTA，`{rounded.full}` 用于图标按钮。全系统无方形按钮。
+- 使用`figmaSans`可变字体，在异常精细的字重层级（320，330，340，450，480，540）中呈现 — 字体系统呈现为统一语调，具有弹性变化，而非多字重家族。
+- 在展示尺寸上采用紧密的负字间距（-1.72px 在 86px，-0.96px 在 64px）形成自信的编辑节奏。
+- `figmaMono` 专用于分类标签、标题栏和图注 — 始终为大写，正向字距 — 用于标识分类结构，而不与展示字体竞争。
+- 色块页面节奏（首页）：白色首屏 → 滚动条区块 → 白色功能区块 → 绿色系统区块 → 深蓝船产品区块 → 橙色开发者区块 → 白色模板网格 → 白色页脚。
 
 ## 配色
 
@@ -52,37 +48,35 @@ This is a system built on contrast: the monochrome chrome makes the color blocks
 | `semantic-success` | `#1ea64a` | `语义状态` |
 | `overlay-scrim` | `#000000` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+> 来源页面：figma.com（首页），/design/，/figjam/brainstorming-tool/，/pricing/，/contact/。
 
-> Source pages: figma.com (home), /design/, /figjam/brainstorming-tool/, /pricing/, /contact/.
+### 品牌与强调色
+- **黑色** ({colors.primary}): 系统主色。每一个主操作按钮、每一个标题、每一行正文、横幅条、深色区域的反色背景。
+- **白色** ({colors.on-primary}): 在黑色背景上显示的反色文字；同时也是次级胶囊按钮的前景色 (`{components.button-secondary}`)。
+- **品红促销色** ({colors.accent-magenta}): 一种饱和的促销型粉红色，专用于促销类内联按钮——例如在薰衣草色“保留席位”发布说明横幅中出现。使用需极为克制；它不是某个区域的主色。
 
-### 品牌色与强调色
-- **黑色** ({colors.primary}:系统主线,每条主线CTA,每条头条,每条身体线,马奎条,暗段的反面页面底色.
-- **白色** ({colors.on-primary}:黑色表面反文本;还有作为次级胶囊形按钮前缘的页面底色颜色(`{components.button-secondary}`).
-- **红衣倡议** ({colors.accent-magenta}: 单饱和的CTA粉红色预留用于宣传内线按钮——例如出现在丁香"拯救你的位点"的"释放笔记"横幅上,很少使用;它不是一节颜色.
+### 界面底色
+- **底图色** ({colors.canvas}): 页面默认背景色，以及每个白色卡片的主体背景。
+- **反底图色** ({colors.inverse-canvas}): 页脚、横幅条，以及部分“商品上新”风格故事区域。
+- **浅白底色** ({colors.surface-soft}): 用于图标按钮、模板卡片和功能图示卡片的浅米色背景，当它们置于白色背景上时。
+- **细线** ({colors.hairline}): 表单输入框、价格卡片和表格分隔线的边框 (1px)。
+- **细线浅色** ({colors.hairline-soft}): 更细微的分隔线——比较表格的行分隔线和页脚列线。
+- **块状黄绿** ({colors.block-lime}): **系统 / 常见问题 / 联系表单** 的标志性颜色区块。贯穿首页、定价页、联系页等场景。
+- **块薰衣草** ({colors.block-lilac}): 首屏主视觉区块在 `/design/` 上；同时也是行内版发布说明推广横幅。
+- **块奶油** ({colors.block-cream}): 温和温暖的背景色 — FigJam 首屏条、模板网格区。
+- **块薄荷** ({colors.block-mint}): FigJam 轻柔色系区域。
+- **块粉红** ({colors.block-pink}): FigJam 轻柔色系区域。
+- **块珊瑚** ({colors.block-coral}): 首页“发布产品”珊瑚故事区块。
+- **块海军蓝** ({colors.block-navy}): 深靛色故事区块 — 唯一出现在页脚之下的深色背景区域。
 
-### 界面表面
-- **页面底色** ({colors.canvas}:默认页面背景和每张白卡的正文.
-- **反向画廊** ({colors.inverse-canvas}:页脚,马奎条,以及"船产品"风格的故事部分的子集.
-- **表面软** ({colors.surface-soft}: 用于图标按钮,模板卡片,以及坐在白页面底色上时的特征插图牌的off-white 砖块背景.
-- **细边线** ({colors.hairline}): 1px 框中,在窗体输入、定价卡和表格分割符上设置边框。
-- **Hairline Soft** ({colors.hairline-soft}): Even subtler dividers — comparison-table row separators and footer column rules.
-- **屏蔽莱姆** ({colors.block-lime}: 签名 **系统/FAQ/联系形式** 颜色块 家用回转 定价 联系
-- **块状立体** ({colors.block-lilac}首屏挡住 `/design/`; 也内置的 Release Notes promotion 横幅.
-- **块状凝胶** ({colors.block-cream}:柔软温暖的背景——FigJam首屏条,模板-网格部分.
-- **块状薄荷** ({colors.block-mint}: 图片Jam 贴面部分.
-- **块粉红色** ({colors.block-pink}: 图片Jam 贴面部分.
-- **块珊瑚** ({colors.block-coral}:"船产品"珊瑚故事封面 家.
-- **海军** ({colors.block-navy}:深Indigo故事块——只在脚上方出现暗色表面.
-
-### 文字颜色
-- **Ink** ({colors.ink}): All headline, body, and caption type on light surfaces. There is no softer mid-gray text role on marketing — body copy is always black at weight 320–340, and weight (not opacity) carries the hierarchy.
-- **反向墨水** ({colors.inverse-ink}: 打开 inverse-canvas 表面(脚步、马奎条、海军颜色块)。
-- **反向软** ({colors.on-inverse-soft}: 白色, 使用时间为 ~16% 透明度 circular 图标按钮表面对暗段(按键捕获底色;在渲染时应用透明)。
+### 文字
+- **墨色** ({colors.ink}): 所有标题、正文和副标题文字在浅色背景上。营销场景中无更柔和的中灰文字角色 — 正文始终为黑色，字重 320 至 340，字重（而非透明度）决定层级。
+- **反墨色** ({colors.inverse-ink}): 在反色背景上（页脚、滚动条条、海军蓝色区块）的文字。
+- **在反色浅色** ({colors.on-inverse-soft}): 白色在约 16% 透明度下用于与深色区域对比的圆形图标按钮表面（配色取自基础色；透明度在渲染时应用）。
 
 ### 语义色
-- **成功绿色** ({colors.semantic-success}): Comparison-table 价格上的检查标记。 用作格言填充, 而不是表面 。
-- **重叠 Scrim** ({colors.overlay-scrim}: 黑色, 使用于 ~60% 模式/视频覆盖表面后面的不透明(按键捕获底物;在渲染时应用不透明).
+- **成功绿色** ({colors.semantic-success}): 价格对比表中的勾选标记。作为图形填充使用，而非背景色。
+- **遮罩层**（{colors.overlay-scrim}）：弹窗和视频浮层后方使用黑色，不透明度约 60%。词元只记录底色，不透明度在渲染时设置。
 
 ## 字体排版
 
@@ -103,42 +97,40 @@ This is a system built on contrast: the monochrome chrome makes the color blocks
 | `eyebrow` | `figmaMono` | `18px` | `400` | `1.3` | `0.54px` |
 | `caption` | `figmaMono` | `12px` | `400` | `1.0` | `0.60px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-- **figmaSans** — Figma专有变量类型面; 倒叠 `figmaSans Fallback, SF Pro Display, system-ui, helvetica`. 变式权重轴在异常细小的增量下进行(320, 330, 340, 450, 480, 540, 700)——设计系统读作单一语音调制而非步重家族.
-- **figmaMono** ——专有 monospace; 倒计时 `figmaMono Fallback, SF Mono, menlo`。只用于眉毛标签和标题,总是大写为正 letter-spacing.
+- **figmaSans** — Figma的专有可变字体；备用堆栈`figmaSans Fallback, SF Pro Display, system-ui, helvetica`。可变字重轴以异常精细的步长（320, 330, 340, 450, 480, 540, 700）使用——设计系统呈现为单一声音的渐变变化，而非阶梯式字重家族
+- **figmaMono** — 专有等宽字体；备用`figmaMono Fallback, SF Mono, menlo`。仅用于眉标标签和字幕，始终为大写并带有正向字间距
 
-打开类型 `kern` 每一个角色都启用。
+OpenType `kern` 在所有角色中启用
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 86px | 340 | 1.00 | -1.72px | Hero headlines (home, FigJam) |
-| `{typography.display-lg}` | 64px | 340 | 1.10 | -0.96px | Section opener headlines |
-| `{typography.headline}` | 26px | 540 | 1.35 | -0.26px | Story-block titles inside color blocks |
-| `{typography.subhead}` | 26px | 340 | 1.35 | -0.26px | Long-form intro paragraphs that sit at near-headline scale |
-| `{typography.card-title}` | 24px | 700 | 1.45 | 0 | Pricing-tier titles, feature card titles |
-| `{typography.body-lg}` | 20px | 330 | 1.40 | -0.14px | Lead body copy on hero, contact form labels |
-| `{typography.body}` | 18px | 320 | 1.45 | -0.26px | Default body |
-| `{typography.body-sm}` | 16px | 330 | 1.45 | -0.14px | Card body, footer link list |
-| `{typography.link}` | 20px | 480 | 1.40 | -0.10px | Inline link emphasis |
-| `{typography.button}` | 20px | 480 | 1.40 | -0.10px | All pill buttons, primary and secondary |
-| `{typography.eyebrow}` | 18px | 400 | 1.30 | 0.54px | figmaMono uppercase section eyebrows |
-| `{typography.caption}` | 12px | 400 | 1.00 | 0.60px | figmaMono uppercase captions, footer column heads |
+| `{typography.display-xl}` | 86px | 340 | 1.00 | -1.72px | 首屏标题（首页、FigJam）|
+| `{typography.display-lg}` | 64px | 340 | 1.10 | -0.96px | 小节开头标题 |
+| `{typography.headline}` | 26px | 540 | 1.35 | -0.26px | 颜色区块内的故事块标题 |
+| `{typography.subhead}` | 26px | 340 | 1.35 | -0.26px | 长段落引言，尺寸接近标题层级 |
+| `{typography.card-title}` | 24px | 700 | 1.45 | 0 | 价格层级标题、功能卡片标题 |
+| `{typography.body-lg}` | 20px | 330 | 1.40 | -0.14px | 首屏和联系表单中的引导正文内容、表单标签 |
+| `{typography.body}` | 18px | 320 | 1.45 | -0.26px | 默认正文 |
+| `{typography.body-sm}` | 16px | 330 | 1.45 | -0.14px | 卡片正文、页脚链接列表 |
+| `{typography.link}` | 20px | 480 | 1.40 | -0.10px | 直接链接强调 |
+| `{typography.button}` | 20px | 480 | 1.40 | -0.10px | 所有胶囊按钮，主按钮和次按钮 |
+| `{typography.eyebrow}` | 18px | 400 | 1.30 | 0.54px | figmaMono 大写部分标题眉线 |
+| `{typography.caption}` | 12px | 400 | 1.00 | 0.60px | figmaMono 大写副标题、页脚列标题 |
 
-### 原则
+### 排版原则
 
-- **字重,不是体积,在体型复制上带有等级.** A 20px 加权时的段落 330 坐在旁边 20px 链接在字重 480 眼睛读着强调,没有改变规模。
-- **负数 letter-spacing 大小的天平。** Display-xl 牵引 -1.72px; 仅取子标题 -0.26px。身体复制保持接近零。结果是编辑感显示类型,而不牺牲体型的可读性。
-- **Mono is taxonomy, not body.** figmaMono is reserved for eyebrows and captions — never used to set a paragraph.
-- **紧行高架展示,宽度高体.** 显示运行的大小 1.00–1.10; 运行 1.40–1.45。对比表明,头条是图形,体型是供阅读的。
+- **字重，而非字号，决定正文的层级。** 一段 20px 字重为 330 的正文，与一个 20px 字重为 480 的链接并列——眼睛无需改变字号即可识别重点。
+- **负字距随字号变化。** display-xl 拉伸 -1.72px；subhead 仅拉伸 -0.26px。正文保持接近零。结果是具有编辑感的显示字体，同时不牺牲正文阅读的可读性。
+- **等宽字体是分类，而非正文。** figmaMono 仅用于眉线和副标题——绝不能用于设置段落。
+- **显示类采用紧凑行高，正文类采用宽松行高。** 显示字号范围为 1.00–1.10；正文行高范围为 1.40–1.45。这种对比强化了标题是视觉图形、正文是供阅读的定位。
 
-### 替代字体
+### 关于字体替代方案
 
-If implementing without access to figmaSans / figmaMono, suitable open-source substitutes are **Inter** (or **Geist**) for the sans, and **JetBrains Mono** (or **Geist Mono**) for the mono. Inter at variable weights closely matches the fine-grained weight axis figmaSans uses; expect to manually adjust line-heights down by ~0.02 to compensate for Inter's slightly taller x-height.
+若无法获取 figmaSans / figmaMono，可使用 **Inter**（或 **Geist**）作为无衬线字体，以及 **JetBrains Mono**（或 **Geist Mono**）作为等宽字体。Inter 在可变字重下与 figmaSans 使用的精细字重轴高度匹配；需手动将行高降低约 0.02，以补偿 Inter 稍高的 x 高度。
 
 ## 布局与间距
 
@@ -156,50 +148,44 @@ If implementing without access to figmaSans / figmaMono, suitable open-source su
 | `xxl` | `48px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
 
-- **基地单位**: 8px.
-- **托肯斯(前题)**: `{spacing.hair}` 1px · `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.
-- 内部科 padding: `{spacing.xxl}` (48px)在色块区.
-- 纸牌内部 padding: `{spacing.lg}` (24px),在定价卡和模板牌上.
-- 格式输入 padding: `{spacing.sm}` 12px 垂直 ・ 14px 水平。
-- 按钮 padding: `{spacing.xs}` 8px 垂直 ・ `{spacing.lg}` 24px 水平的胶囊形按钮(不对称) `8px 18px 10px` 提取于 `button-secondary` 将这种类型的胶囊形光学地压在胶囊形里。
-- 通用节奏常数 : `{spacing.section}` (96px——主要内容部分之间纵向差距贯穿全家,定价,以及FigJam页面.
+- **基础单位**：8px。
+- **Tokens（前言部分）**：`{spacing.hair}` 1px · `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px。
+- 段落内部间距：`{spacing.xxl}`（48px）在颜色块区域。
+- 卡片内部间距：`{spacing.lg}`（24px）在定价卡片和模板卡片中。
+- 表单输入框间距：`{spacing.sm}` 12px 垂直 · 14px 水平。
+- 按钮间距：`{spacing.xs}` 8px 垂直 · `{spacing.lg}` 24px 水平（胶囊形按钮），其中不对称的 `8px 18px 10px` 在 `button-secondary` 处提取，使按钮类型在视觉上向内偏移。
+- 全局节奏常量：`{spacing.section}`（96px）——主页、定价页和 FigJam 页面中主要内容区块之间的垂直间距保持一致。
 
 ### 网格与容器
 
-- 最大内容宽度左右 1280px (一个明显的断点),有侧沟,其规模来自 `{spacing.xxl}` 桌面上下至 `{spacing.lg}` 手机上,我刚从电话里找到的
-- 桌面定价比较和FigJam模板画廊上的三列和四列网格.
-- 颜色块块断柱网格——它们横跨内容宽度,四舍五入内满血 `{rounded.lg}` 角,然后在内部放置一个标题+体的单一编辑栏.
+- 最大内容宽度约为 1280px（其中一个明确的断点），两侧栏间距在桌面端从 `{spacing.xxl}` 缩放至移动端的 `{spacing.lg}`。
+- 桌面端价格对比页和FigJam模板画廊采用三列和四列网格布局
+- 色块区域打破列网格——内容宽度全铺，内部在圆角`{rounded.lg}`处完全延伸，然后放置一个独立的编辑内容列，包含标题与正文
 
-### 留白规则
+### 空白空间设计哲学
 
-White space is used to make the color blocks feel deliberate. Between every colored panel and the next, the page returns to white canvas with `{spacing.section}` of breathing room. Inside a color block, the type itself is given generous side margins (often more than 1/4 of the block's width on each side) so the panel reads as a poster, not a wall of copy.
+留白被用来让色块显得有意识。每两个色块之间，页面回归白色背景，并留出 `{spacing.section}` 的呼吸空间。在色块内部，文字本身拥有充足的侧边边距（通常每侧超过 1/4 的色块宽度），使色块看起来像海报，而非一整面文字墙。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 (flat) | No shadow, no border | Default for color-block sections, inverse-canvas footer, hero |
-| 1 (hairline) | 1px `{colors.hairline}` border on `{colors.canvas}` | Pricing cards, form inputs, comparison table cells |
-| 2 (soft elevation) | Subtle drop shadow approx 0 4px 16px rgba(0,0,0,0.06) | Floating template tiles, dropdown menus |
-| 3 (modal) | Stronger shadow + `{colors.overlay-scrim}` behind | Video / image lightbox overlays |
+| 0（平实） | 无阴影，无边框 | 用于色块区域、反色背景页脚、首屏主视觉的默认样式 |
+| 1（细线） | 1px `{colors.hairline}` 边框在 `{colors.canvas}` 上 | 价格卡片、表单输入框、对比表格单元格 |
+| 2（柔和层次） | 轻微投影阴影，约 0 4px 16px rgba(0,0,0,0.06) | 浮动模板卡片、下拉菜单 |
+| 3（模态） | 更强的阴影 + `{colors.overlay-scrim}` 在后方 | 视频/图片弹窗覆盖层 |
 
-Figma营销系统通过设计是影子灯光——颜色块代替了传统的高地. Figma 使用饱和背景面板。这使得罕见的实际阴影(例如浮式模板卡盘盘旋在奶油部分)感到像值得注意的例外。
+Figma 的营销系统是影-光设计——颜色块取代了传统层级。大多数 SaaS 网站使用带有阴影的白色卡片来吸引注意力，而 Figma 使用饱和的背景面板。这种设计让真实的阴影（例如，一个悬浮在奶油色区域上的模板卡片）显得格外突出，成为值得留意的例外。
 
 ### 装饰性深度
 
-- **颜色块** 表示主深度设备。从白帆到石灰/薰衣草/奶油的改变是节间断。
-- **Sticky-note style component thumbnails** in FigJam — slightly off-axis pastel rectangles arranged like notes on a board — read as collage, not card-stack.
-- **嵌入式产品 UI 模拟** (Figma 设计面板,FigJam页面底色片段)作为颜色块上的平面组成出现;其内部阴影微妙,留在模拟中.
+- **颜色块区域** 是主要的深度表现手段。从白色画布变为青色 / 紫罗兰色 / 奶油色的转变，即为区域分隔。
+- **类似便签风格的组件缩略图** 在 FigJam 中——略微偏轴的柔和矩形，排列如板上的便签——被解读为拼贴，而非卡片堆叠。
+- **嵌入式产品 UI 原型**（Figma 设计面板、FigJam 画布片段）以平面组合形式呈现于颜色块上；其内部阴影细微，并保留在原型内部。
 
 ## 形状与圆角
 
@@ -215,26 +201,24 @@ Figma营销系统通过设计是影子灯光——颜色块代替了传统的高
 | `pill` | `50px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 2px | Anchor / link decoration corners |
-| `{rounded.sm}` | 6px | Small chips, sub-nav tabs |
-| `{rounded.md}` | 8px | Form inputs, list items, image frames |
-| `{rounded.lg}` | 24px | Pricing cards, color-block sections, large image containers |
-| `{rounded.xl}` | 32px | Hero feature panels, oversized callouts |
-| `{rounded.pill}` | 50px | All text CTAs (primary, secondary, tab toggles) |
-| `{rounded.full}` | 9999px | Circular icon buttons, comparison-table checkmark glyphs |
+| `{rounded.xs}` | 2px | 锚点/链接装饰角 |
+| `{rounded.sm}` | 6px | 小型标签，子导航标签页 |
+| `{rounded.md}` | 8px | 表单输入框，列表项，图像框 |
+| `{rounded.lg}` | 24px | 价格卡片，颜色块区域，大图容器 |
+| `{rounded.xl}` | 32px | 首屏功能面板，超大提示框 |
+| `{rounded.pill}` | 50px | 所有文本型 CTA（主要、次要、标签切换） |
+| `{rounded.full}` | 9999px | 圆形图标按钮，对比表格的勾选图形 |
 
-### 摄影和图像几何
+### 摄影与插图的几何规则
 
-- 图像帧使用 `{rounded.md}` (8px)——慷慨到足以感觉友好,保守到足以读作编辑.
-- 家网格上的模板缩略图 `{rounded.md}` 瓷砖 `{spacing.md}` 内部粘贴在嵌入式预览周围 。
-- 图片 Jam 粘贴符号组件缩略图 `{rounded.sm}` 模仿真实的角落 sticky 纸。
-- 市场表面没有出现阿凡达圈子—— Figma营销避免了人格化.
+- 图片框使用 `{rounded.md}` (8px) — 足够宽敞以显得亲切，又足够保守以呈现编辑风格。
+- 首页网格中的模板缩略图置于 `{rounded.md}` 格式方块中，嵌入预览周围保留 `{spacing.md}` 内部间距。
+- FigJam 浅色便签组件缩略图保留一个微小的 `{rounded.sm}` 圆角，以模仿真实的便利贴纸张。
+- 市场宣传界面中不出现头像圆圈 — Figma 的市场宣传避免人物拟人化。
 
 ## 组件与状态
 
@@ -266,190 +250,172 @@ Figma营销系统通过设计是影子灯光——颜色块代替了传统的高
 | `comparison-checkmark` | `背景色 {colors.canvas} · 文字色 {colors.semantic-success} · 排版 {typography.body-sm} · 圆角 {rounded.full} · size 16px` |
 | `footer` | `背景色 {colors.canvas} · 文字色 {colors.ink} · 排版 {typography.caption} · 圆角 {rounded.xs} · 内边距 64px 32px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** ——黑色"免费开始"胶囊形出现于顶部导航,每个首屏,每个关闭的CTA.
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}`, padding 10px 20px, rounded `{rounded.pill}`.
-- 国家住在这里 `button-primary-pressed` (相同的表面;现场依靠微尺度而不是暗化的填充).
+**`button-primary`** — 顶部导航、每个首屏主视觉以及每个结束 CTA 中出现的黑色“免费开始使用”胶囊按钮。
+- 背景 `{colors.primary}`，文字颜色 `{colors.on-primary}`，排版 `{typography.button}`，内边距 10px 20px，圆角 `{rounded.pill}`。
+- 按下状态存在于 `button-primary-pressed`（同一界面底色；实际网站依赖微尺度变化而非深色填充）。
 
-**`button-secondary`** ——黑文本白丸,用于三级导航动作("接触销售"),并作为初级药的视觉对应物.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.button}`, padding 8px 18px 10px (asymmetric vertical to optically center the type), rounded `{rounded.pill}`. No border.
+**`button-secondary`** — 白色胶囊按钮，黑色文字。用于三级导航操作（“联系销售”）以及作为主操作按钮的视觉对应项。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.button}`，内边距 8px 18px 10px（垂直不对称以实现文字视觉居中），圆角 `{rounded.pill}`。无边框。
 
-**`button-tertiary-text`** —— 纯文本链接在顶部导航和脚部内作为按键命中目标样式.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.link}`, rounded `{rounded.full}` (hit target only), padding `{spacing.xs}` `{spacing.sm}`.
+**`button-tertiary-text`** — 纯文本链接，样式为顶部导航和页脚中的按钮点击区域。
+- 背景`{colors.canvas}`，文字`{colors.ink}`，字体`{typography.link}`，圆角`{rounded.full}`（仅命中目标），内边距`{spacing.xs}` `{spacing.sm}`
 
-**`button-icon-circular`** — 40px circular 图标按钮,用于旋转木马控制、社会链接和光面的内线动作。
-- Background `{colors.surface-soft}`, text `{colors.ink}`, rounded `{rounded.full}`, size 40px.
+**`button-icon-circular`** — 用于轮播控件、社交链接以及轻色背景上内联操作的圆形图标按钮，文字 40px。
+- 背景 `{colors.surface-soft}`，文字 `{colors.ink}`，圆角 `{rounded.full}`，尺寸 40px。
 
-**`button-icon-circular-inverse`** - 相同的形状, 使用在 inverse-canvas / 暗色块.
-- Background `{colors.on-inverse-soft}` (translucent white), text `{colors.inverse-ink}`, rounded `{rounded.full}`, size 40px.
+**`button-icon-circular-inverse`** — 相同形状，用于反色画布/深色区块上。
+- 背景 `{colors.on-inverse-soft}`（半透明白色），文字 `{colors.inverse-ink}`，圆角 `{rounded.full}`，尺寸 40px。
 
-**`button-magenta-promo`** ——饱和粉色胶囊形只使用在促销表面如丁香"拯救你的斑点""释放说明"横幅中. Release for points where reserved for explocation professional species. Figma产品团队希望CTA能用已经彩色的面板弹出.
-- Background `{colors.accent-magenta}`, text `{colors.on-primary}`, type `{typography.button}`, rounded `{rounded.pill}`, padding 10px 18px.
+**`button-magenta-promo`** — 仅用于促销场景（如薰衣草色“保留席位”发布说明横幅）的饱和粉胶囊按钮。专为Figma产品团队希望CTA在已有着色面板上突出时使用。
+- 背景 `{colors.accent-magenta}`，文字颜色 `{colors.on-primary}`，排版 `{typography.button}`，圆角 `{rounded.pill}`，内边距 10px 18px。
 
-### 定价标签
+### 价格标签切换卡
 
-**`pricing-tab-default`** + **`pricing-tab-selected`** ——开机/专业/组织/企业之间的避孕环切换器 `/pricing/`.
-- Default: `{colors.canvas}` background, `{colors.ink}` text, rounded `{rounded.pill}`.
-- Selected: `{colors.primary}` background, `{colors.on-primary}` text — exactly the same surface as `button-primary`, which makes the selected tab feel like an active CTA, not a passive state.
+**`pricing-tab-default`** + **`pricing-tab-selected`** — 用于在 `/pricing/` 上切换“入门版/专业版/组织版/企业版”的胶囊切换按钮。
+- 默认：背景 `{colors.canvas}`，文字 `{colors.ink}`，圆角 `{rounded.pill}`。
+- 选中状态：背景 `{colors.primary}`，文字 `{colors.on-primary}` —— 与 `button-primary` 完全相同，使选中标签看起来像一个主动的CTA，而非被动状态。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** + **`text-input-focused`** - 表格字段在 `/contact/` 并定价座席计数梯。
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body}`, rounded `{rounded.md}`, padding 12px 14px.
-- 焦态保留了相同的表面——焦态通过环来传递,而不是通过填充变化来传递.
+**`text-input`** + **`text-input-focused`** — `/contact/` 上的表单字段及定价座位数步进器。
+- 背景 `{colors.canvas}`，文字颜色 `{colors.ink}`，排版 `{typography.body}`，圆角 `{rounded.md}`，内边距 12px 14px。
+- 聚焦状态保持相同底色——通过环形反馈传达聚焦状态，而非文字填充变化
 
 ### 卡片与容器
 
-**`pricing-card`** - 每一级 `/pricing/`.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body}`, rounded `{rounded.lg}`, padding `{spacing.lg}`. Stroked with `{colors.hairline}` rather than shadowed.
+**`pricing-card`** — 每个层级在 `/pricing/` 中。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body}`，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`。采用 `{colors.hairline}` 描边，而非阴影。
 
-**`pricing-card-feature-row`** ——比较表内单行.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-sm}`. Row separator is `{colors.hairline-soft}`.
+**`pricing-card-feature-row`** — 比较表格中的一行。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`。行分隔线为 `{colors.hairline-soft}`。
 
-**`template-card`** ——家庭"探索人们正在制造的东西"网格和FigJam模板画廊中的缩略图砖.
-- Background `{colors.surface-soft}`, text `{colors.ink}`, type `{typography.body-sm}`, rounded `{rounded.md}`, padding `{spacing.md}`.
+**`template-card`** — 首页“人们正在创作什么”网格及 FigJam 模板画廊中的缩略图卡片。
+- 背景 `{colors.surface-soft}`，文字颜色 `{colors.ink}`，排版 `{typography.body-sm}`，圆角 `{rounded.md}`，内边距 `{spacing.md}`。
 
-**`feature-illustration-tile`** 更大的成分瓦,它持有产品UI模拟或粘贴图示。
-- Background `{colors.surface-soft}`, text `{colors.ink}`, type `{typography.eyebrow}`, rounded `{rounded.md}`, padding `{spacing.lg}`.
+**`feature-illustration-tile`** — 更大的组成卡片，用于展示产品 UI 原型或柔和插画。
+- 背景 `{colors.surface-soft}`，文字颜色 `{colors.ink}`，排版 `{typography.eyebrow}`，圆角 `{rounded.md}`，内边距 `{spacing.lg}`。
 
-### 颜色- 块块( 签名)
+### 颜色块区域（标志性设计）
 
-定义的表面 Figma营销,每个都是全内容的宽面板 `{rounded.lg}` 转角和 `{spacing.xxl}` 内部垫装。 备选:
+Figma 市场营销的核心界面。每个区域均为全宽度内容面板，圆角 `{rounded.lg}`，内部内边距 `{spacing.xxl}`。变体：
 
-**`color-block-section`** ——"系统"故事(家)的石灰地,定价FAQ,以及接触表.
-- Background `{colors.block-lime}`, text `{colors.ink}`, type `{typography.subhead}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`.
+**`color-block-section`** — 绿色底色用于“系统”类故事（首页）、定价 FAQ 以及联系表单。
+- 背景 `{colors.block-lime}`，文字颜色 `{colors.ink}`，排版 `{typography.subhead}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`。
 
-**`color-block-section-lilac`** - 薰衣草地用于: `/design/` 首屏和FigJam突出章节。
-- Background `{colors.block-lilac}`, otherwise identical structure.
+**`color-block-section-lilac`** — 紫罗兰底色用于 `/design/` 首屏主视觉和 FigJam 突出展示区域。
+- 背景 `{colors.block-lilac}`，其余结构完全相同。
 
-**`color-block-section-navy`** ——为家用"飞船产品"故事块深挖的Indigo地面,唯一反向的彩块表面在脚上方.
-- Background `{colors.block-navy}`, text `{colors.inverse-ink}`, otherwise identical structure.
+**`color-block-section-navy`** — 深靛色背景用于首页“Ship products”故事区块。是唯一位于页脚之上的逆色块界面底色。
+- 背景 `{colors.block-navy}`，文字 `{colors.inverse-ink}`，其余结构完全相同。
 
-(奶油、薄荷、粉红色和珊瑚块的变种 都跟随着它们各自的形状) `{colors.block-*}` (表层。 )
+（奶油色、薄荷色、粉红色和珊瑚色区块变体遵循相同形状，其对应的 `{colors.block-*}` 背景底色一致。）
 
-### 宣传旗舰
+### 促销横幅
 
-**`promo-banner-lilac`** ——"发布说明"/"拯救你的位置"内含的横幅,浮在接触表上方.
-- Background `{colors.block-lilac}`, text `{colors.ink}`, type `{typography.body-sm}`, rounded `{rounded.md}`, padding `{spacing.md}` `{spacing.lg}`. Carries a `button-magenta-promo` on the right edge.
+**`promo-banner-lilac`** — 发布说明 / “预留席位”内嵌横幅，悬浮在联系表单上方。
+- 背景 `{colors.block-lilac}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，圆角 `{rounded.md}`，内边距 `{spacing.md}` `{spacing.lg}`。右侧带有 `button-magenta-promo`。
 
 ### 导航
 
-**`top-nav`** — Sticky 白色条带标志,主导航链接,登录链接,以及右安居 `button-secondary` ("接触销售")+ `button-primary` ("免费开始")对对.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-sm}`, height 56px.
-- 移动:将主连接坍塌成汉堡包,打开一个完整的canvas覆盖;两片胶囊形CTA仍然在酒吧中可见.
+**`top-nav`** — 固定的白色条带，包含品牌Logo、主要导航链接、登录链接，以及右对齐的 `button-secondary`（“联系销售”）和 `button-primary`（“免费开始”）配对按钮。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，高度 56px。
+- 移动端：主要导航链接折叠为汉堡菜单，打开全屏覆盖层；两个胶囊型CTA按钮始终可见于条带中。
 
-**`marquee-strip`** ——在通过客户标识以白色滚动的导航下直接显示细黑丝带.
-- Background `{colors.inverse-canvas}`, text `{colors.inverse-ink}`, type `{typography.body-sm}`, height 36px.
+**`marquee-strip`** — 位于导航下方的细黑条带，内容为滚动显示的白色客户Logo。
+- 背景 `{colors.inverse-canvas}`，文字 `{colors.inverse-ink}`，字体 `{typography.body-sm}`，高度 36px。
 
-### Comparison Glyphs
+### 对比图标
 
-**`comparison-checkmark`** ——定价比较矩阵中采用的绿色检查.
-- Background `{colors.canvas}`, glyph color `{colors.semantic-success}`, rounded `{rounded.full}`, size 16px.
+**`comparison-checkmark`** — 用于定价对比矩阵中的绿色勾选图标。
+- 背景 `{colors.canvas}`，图标颜色 `{colors.semantic-success}`，圆角 `{rounded.full}`，尺寸 16px。
 
-### Footer
+### 页脚
 
-**`footer`** ——用字签在白帆上加宽网格的深色链接 "Figma" 置于左上方的显示字重。
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.caption}` for column headings and small links, padding `{spacing.section}` top/bottom · `{spacing.xl}` sides.
+**`footer`** — 白色画布上密集的链接网格，左上角放置“Figma”标志，采用显示字重。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.caption}` 用于列标题和小链接，上下内边距 `{spacing.section}`，左右边距 `{spacing.xl}`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到创意协作时，保持“黑框浅彩拼贴风”的视觉层次。用于财务对账前，先复核信息密度与主操作的可见性。
 
+### 做
 
+- 保留 `{colors.primary}` 用于真正的主操作按钮和选定状态（例如 `pricing-tab-selected`）。不要将其用作装饰性强调色。
+- 新增叙事区时，从 `{colors.block-*}` 色系中只选**一种**色块铺满内容宽度，圆角用 `{rounded.lg}`，内边距用 `{spacing.xxl}`。
+- 保持 `figmaSans` 字体的可变字重——从 320、330、340、480、540、700 中选择，以表达层级结构。避免使用该集合之外的中间字重。
+- 仅将 `figmaMono` 用于标题栏和副标题，始终使用大写，且遵循文档中规定的正向字符间距。
+- 将每个 CTA 设计为胶囊形（`{rounded.pill}`），每个图标按钮设计为圆形（`{rounded.full}`）。
+- 允许页面在每两个颜色块之间**返回白色画布**，使每个颜色块显得有意识、有目的。
+- 当一个区块需要主操作和销售/次要操作时，始终搭配 `button-primary` 和 `button-secondary` —— 黑白配色是品牌标志。
 
-**中文初译与保留英文 · 待复核**
+### 不做
 
-### 建议做法
-
-- Reserve `{colors.primary}` for genuine primary CTAs and selected states (e.g., `pricing-tab-selected`). Don't use it as a decorative accent.
-- 介绍故事部分时,请选择 **单曲** 颜色块从 `{colors.block-*}` 并让其覆盖全内容宽度 `{rounded.lg}` 转角和 `{spacing.xxl}` 内部铺设.
-- Keep type in `figmaSans` at variable weights — pick from 320, 330, 340, 480, 540, 700 to express hierarchy. Avoid intermediate weights outside this set.
-- 使用 `figmaMono` 仅用于眉毛和标题,总是大写,有记录的正数 letter-spacing.
-- 将每颗CTA作为胶囊形(`{rounded.pill}`)和每个图标按钮作为圆(`{rounded.full}`).
-- Allow the page to **return to white canvas** between every two color blocks so each block reads as deliberate.
-- Pair `button-primary` and `button-secondary` whenever a section needs both a primary action and a sales / secondary action — the black-and-white pair is the brand signature.
-
-### 应避免的做法
-
-- Don't introduce mid-gray text. Body hierarchy comes from `figmaSans` weight, not from opacity.
-- Don't add drop shadows to color-block sections — the color is the depth device.
-- 记录外不要引入新的强调色颜色 `{colors.block-*}` 调色板和 `{colors.accent-magenta}`添加,例如饱和品牌橙会打破系统.
-- 在一个单一的视点内可见的颜色块不要合并到一个以上的区域—— Figma时间的间隔总是让白帆把它们分开
-- Don't square off CTAs. Square buttons read as a different brand.
-- Don't put `figmaMono` in body copy — it's a taxonomy tool, not a reading typeface.
-- Don't replace the `pricing-tab-selected` black fill with a colored tab; the brand pattern is "selected = primary surface".
+- 不引入中灰色文字。正文层级来自 `figmaSans` 字重，而非透明度。
+- 不要在颜色块区域添加阴影效果——颜色本身即是深度表达。
+- 不要在文档未定义的 `{colors.block-*}` 色彩调色板和 `{colors.accent-magenta}` 之外引入新的强调色。例如添加饱和度高的品牌橙色会破坏系统一致性。
+- 不要在单个视口内同时显示多个颜色块——Figma 的节奏设计始终通过白色画布将它们分隔开。
+- 不要将主操作按钮设计为方形。方形按钮会传递出不同的品牌调性。
+- 不要把 `figmaMono` 用于正文内容——它是分类工具，而非阅读类字体。
+- 不要将 `pricing-tab-selected` 的黑色填充替换为彩色标签；品牌模式是“选中 = 主界面底色”。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| 4k | 1920px | Max content width holds at 1280px; gutters expand |
-| Desktop-XL | 1440px | Default desktop layout |
-| Desktop | 1400px | Comparison table column widths normalize |
-| Desktop-S | 1280px | Pricing 4-up tier grid maintained |
-| Tablet | 960px | Pricing collapses 4-up → 2-up; nav becomes hamburger |
-| Mobile-L | 768px | Color-block sections become full-bleed (no rounded corners on edges) |
-| Mobile | 560px | Display-xl reduces from 86px to ~48px; pill CTAs go full-width |
-| Mobile-XS | 559px | Two-column footer collapses to single column |
+| 4k | 1920px | 最大内容宽度保持在 1280px；栏间距扩展 |
+| 桌面-XL | 1440px | 默认桌面布局 |
+| 桌面端 | 1400px | 对比表格的列宽标准化 |
+| 桌面-小屏 | 1280px | 价格 4 级及以上层级的网格结构保持不变 |
+| 平板端 | 960px | 价格从 4 级合并至 2 级；导航变为汉堡菜单 |
+| 移动端-小屏 | 768px | 颜色块区域变为全屏覆盖（边缘不再有圆角） |
+| 移动端 | 560px | display-xl 尺寸从 86px 缩减至约 48px；胶囊型主操作按钮变为全宽 |
+| 移动端-极小屏 | 559px | 两栏底部菜单合并为单栏 |
 
-### 触控区域
+### 触摸目标
 
-- 胶囊形按钮( Name`button-primary`, `button-secondary`保持最低限度 44px 跨所有视点的自带高度——通过组合实现 `{typography.button}` 20px line-height 与文件的垂直粘贴。
-- Circular 图标按钮(`button-icon-circular`)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是)是(或是(或是)是(或是)是)是(或是)是(或是)是(或是(或是)是(或是)是(或是( 40px 并成长为 44px 触摸视点
-- 格式输入最小水龙头目标 `/contact/` 谓 48px 高点
+- 胶囊形按钮 (`button-primary`, `button-secondary`) 在所有视口尺寸下保持最小 44px 的点击高度 — 通过结合 `{typography.button}` 20px 行高与文档中规定的垂直内边距实现。
+- 圆形图标按钮 (`button-icon-circular`) 在桌面端为 40px，在触控视口端扩展为 44px。
+- 表单输入项的最小点击目标高度在 `/contact/` 为 48px。
 
-### 窄屏布局调整
+### 压缩策略
 
-- **导航**: 桌面水平导航, 右侧两片胶囊形会倒塌到下面的汉堡包上方 960px. 两种胶囊形(`Contact sales`, `Get started for free`上方栏保持可见 560px 并堆放在下面的覆盖处。
-- **Pricing tier grid**: 4-up → 2-up at 960px → 1-up below 768px. The pill toggle stays horizontal and scrolls horizontally if needed below 560px.
-- **颜色块**: 以上(单位:千美元) 768px 区域保存 `{spacing.xxl}` 以圆形圆圆圆的圆圆的圆圆为显示, 768px 角被移除 街区流血到 观光港边缘 以达到海报效果。
-- **比较表**: 下图 960px 矩阵会倒塌成每层手风琴 以避免水平卷轴。
+- **导航栏**：桌面端的水平导航栏，包含两个右对齐的胶囊按钮，会折叠为一个汉堡菜单叠加在 960px 之下。两个胶囊按钮 (`Contact sales`, `Get started for free`) 保留在 560px 之上的栏中，并在下方叠加区域堆叠。
+- **定价层级网格**：4 级及以上 → 2 级及以上在 960px 处 → 1 级及以上位于 768px 之下。胶囊切换按钮保持水平方向，若需要则在 560px 之下水平滚动。
+- **色块区域**：在 768px 之上，区域保留其周围的 `{spacing.xxl}` 画布边距，以确保圆角视觉效果；在 768px 之下，圆角被移除，色块延伸至视口边缘，形成海报效果。
+- **对比表格**：在 960px 之下，矩阵会折叠为每个层级的折叠面板，以避免水平滚动。
 
-### 图片适配
+### 图片行为
 
-- Product UI mocks inside color blocks scale proportionally and never crop. Below 768px they shrink rather than reflow.
-- 家网格中的模板缩略图使用懒惰加载和动画在滚动上.
-- 粘着音符风格的FigJam缩略图保持了它们轻微的离轴旋转跨断点——旋转是一个品牌信号,而不是只用于桌面的繁荣.
+- 颜色区块内的产品 UI 原型按比例缩放且永不裁剪。在 768px 之下，它们缩小而非重新布局。
+- 首页网格中的模板缩略图采用懒加载，并在滚动时动态出现。
+- 类便签风格的 FigJam 缩略图在不同断点下始终保持轻微的偏轴旋转——这种旋转是品牌信号，而非仅限于桌面端的装饰效果。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. Focus on ONE component at a time and reference it by its `components:` token name (e.g., `{components.button-primary}`, `{components.color-block-section}`).
-2. When introducing a new section, decide **first** which `{colors.block-*}` token it sits on; the surface choice is the most consequential decision.
-3. 默认体型为 `{typography.body}`; 联系范围 `{typography.subhead}` 或 `{typography.headline}` 只在颜色块内。
-4. 运行 `npx @google/design.md lint DESIGN.md` 编辑后 - `broken-ref`, `contrast-ratio`,以及 `orphaned-tokens` 自动发出警告。
-5. 添加新的变体作为单独的组件条目( Q)`-pressed`, `-selected`)——不要用散文埋没.
-6. Keep `{colors.primary}` scarce. If two `button-primary` instances appear in the same viewport, the section is doing too much — neutralize one to `button-secondary`.
-7. 处理 `{colors.accent-magenta}` 当作一发子弹 color: one promo CTA per page, never two.
+1. 一次只聚焦一个组件，并以其 `components:` token 名称引用（例如：`{components.button-primary}`，`{components.color-block-section}`）。
+2. 新增分区时，**首先**决定采用哪个 `{colors.block-*}` 词元。底色的选择对最终效果影响最大。
+3. 默认正文类型为`{typography.body}`；仅在颜色区块内使用`{typography.subhead}`或`{typography.headline}`。
+4. 编辑后运行 `npx @google/design.md lint DESIGN.md` — `broken-ref`、`contrast-ratio` 和 `orphaned-tokens` 警告会自动标记问题。
+5. 新增变体作为独立组件条目 (`-pressed`, `-selected`) — 不要埋在正文内容中。
+6. 保持 `{colors.primary}` 的稀缺性。若同一视口内出现两个 `button-primary` 实例，说明该部分功能过多 — 将其中一个中立化为 `button-secondary`。
+7. 将 `{colors.accent-magenta}` 视为单一色值：每页仅一个促销 CTA，绝不能有两个。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- 准确的贴面六进制值 `{colors.block-*}` 是从截图像素中衍生出来的; 生产源可能使用没有通过 CSS 变量曝光的命名符号。 将记录的六进制值视为忠实近似值, 而不是精确的品牌规格 。
-- 暗模式没有被记录,因为营销网站没有运送暗主题——最接近的模拟是海军的色块(英语:`color-block-section-navy`和 和 数据 inverse-canvas 脚足.
-- Form-field 错误和校验样式无法在 `/contact/` 输入有细边线边框, 并四舍五入 `{rounded.md}` 角; 错误处理没有文件记录 。
-- 动画 marquee-strip 并且显示颜色块的动画没有记录(按不互动政策)。
+- `{colors.block-*}` 的精确柔和色值源自截图像素；生产环境可能使用未通过 CSS 变量暴露的命名令牌。将文档中的十六进制值视为忠实近似，而非精确的品牌规范。
+- 深色模式未被文档化，因为营销站点不提供深色主题 — 最接近的类比是海军蓝色块 (`color-block-section-navy`) 以及反色背景的页脚。
+- 表单字段的错误与验证样式在 `/contact/` 上不可见，因为静态截图中未渲染任何错误状态。输入框具有细线边框和圆角 `{rounded.md}`；错误处理未被文档化。
+- 动画滚动条和色块揭示动画未被文档化（根据无交互政策）
 
 ## 设计词元原值
 

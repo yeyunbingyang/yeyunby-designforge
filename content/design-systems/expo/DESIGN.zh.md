@@ -1,30 +1,26 @@
 # Expo · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　天蓝光晕从白色工具区向外扩散，用简洁的构建列表标出各端进度。
 
+Expo 的营销网站看起来像一个沉稳自信的 React-Native 开发者平台。基底画布是 **纯白色** (`{colors.canvas}` — #ffffff)，首屏区域后方有一层柔和的 **天蓝色渐变氛围层**。近黑色墨色 `{colors.ink}` (#171717) 负责正文和界面显示。单一品牌主色调是 **纯黑色** (`{colors.primary}` — #000000)，用于主要的 CTA 按钮——简洁且具有编辑风格。一个小型蓝色文本链接强调色 (`{colors.text-link}` — #0d74ce) 用于正文内的链接，绝不作为 CTA 使用。
 
+字体采用 **Inter** 作为唯一的无衬线字体族，字重适中（显示文本 600，正文 400）。JetBrains Mono 负责所有代码界面。无自定义字体——品牌信任 Inter 的编辑中立性。
 
-**中文初译与保留英文 · 待复核**
+品牌最鲜明的视觉特征是 **设备模拟首屏主图**——一个居中的 MacBook 与 iPhone 组合，展示真实的 Expo 开发界面（Expo Studio、EAS Build 控制台、Expo Go 模拟器），背景为天蓝色渐变氛围层。该组合图成为页面的视觉主体，而非插画。
 
-Expo's marketing site reads like a quietly-confident React-Native developer platform. The base canvas is **pure white** (`{colors.canvas}` — #ffffff) with a soft **sky-blue gradient atmospheric wash** behind the hero band. Near-black ink `{colors.ink}` (#171717) carries body and display alike. The single brand voltage is **pure black** (`{colors.primary}` — #000000) for primary CTAs — minimal and editorial-feeling. A small blue text-link accent (`{colors.text-link}` — #0d74ce) is reserved for inline body links, never as a CTA.
-
-Type runs **Inter** as the single sans family at modest weights (display 600, body 400). JetBrains Mono carries every code surface. No custom typeface — the brand trusts Inter's editorial neutrality.
-
-品牌最强的视觉标志是 **设备模拟首屏** ——一个中心MacBook + iPhone 复合材料显示真实性 Expo 平面( 微米)Expo 工作室,EAS 构建仪表板, Expo Go simulator)——在天蓝色梯度大气洗涤上,复合材料是页的界面框架而不是插图.
-
-**关键特征 :**
-- 纯白页面底色,只有首屏才有天空蓝色梯度大气背景.
-- 单次初级CTA:纯黑胶囊形 `{rounded.md}` (8px)——紧凑开发者-工具方言.
-- Text-link 蓝色( B)`{colors.text-link}`)只用于内置链接——从未在CTA上.
-- Inter as the single sans family — no custom display typeface.
-- JetBrains Mono 每一个代码表面。
-- 设备模拟首屏与真实 Expo 产品表面是品牌界面框架.
-- 细边线+软滴深度;首屏外无大气品牌装饰.
-- 96px 节奏。
+**关键特性：**
+- 仅在首屏区域使用纯白色画布，背景为天蓝色渐变氛围层。
+- 单一主要 CTA：纯黑色胶囊按钮位于 `{rounded.md}` (8px) —— 精简的开发者工具风格。
+- 文本链接蓝色 (`{colors.text-link}`) 仅用于内联链接 — 从不用于 CTA。
+- 使用 Inter 作为唯一的无衬线字体族 — 不使用自定义显示字体。
+- 所有代码界面均使用 JetBrains Mono。
+- 首屏主视觉采用设备模拟图，包含真实的 Expo 产品界面，即品牌风格。
+- 使用极细线 + 软落深效果；品牌视觉装饰仅限于首屏，其他区域不得添加大气装饰。
+- 96px 段落节奏。
 
 ## 配色
 
@@ -61,46 +57,44 @@ Type runs **Inter** as the single sans family at modest weights (display 600, bo
 | `semantic-error` | `#eb8e90` | `语义状态` |
 | `semantic-success` | `#16a34a` | `语义状态` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **黑色** (`{colors.primary}` — #000000): 主操作按钮填充色。使用频率极低。
+- **黑色激活态** (`{colors.primary-active}` — #1a1a1a): 按钮被点击时的状态。
+- **文本链接蓝色** (`{colors.text-link}` — #0d74ce): 长篇内容中的内联正文链接。使用范围严格限定 — 从不用于 CTA。
+- **法律链接蓝色** (`{colors.text-link-secondary}` — #476cff): 法律条款页底部的内联链接。
+- **亮青色** (`{colors.accent-link-bright}` — #47c2ff): 在文档组件的链接中极稀疏使用。
 
-### 品牌色与强调色
-- **Black** (`{colors.primary}` — #000000): Primary CTA fill. Used scarcely.
-- **黑色活动** (`{colors.primary-active}` — #1a1a1a:新闻州.
-- **文字链接蓝色** (`{colors.text-link}` — #0d74ce: 内置体链接在长式复制中. 范围狭小——从不出现在CTAs上.
-- **法律链接蓝** (`{colors.text-link-secondary}` — #476cff: 法律副本页脚内置链接.
-- **亮色青色( 浅色青色)** (`{colors.accent-link-bright}` — #47c2ff: 曾经非常少用文件部件链接 。
+### 界面底色
+- **画布** (`{colors.canvas}` — #ffffff): 纯白色页面背景。
+- **画布柔和** (`{colors.canvas-soft}` — #fafafa): 轻微交替的条带效果。
+- **Surface Card** (`{colors.surface-card}` — #ffffff): 纯白色卡片。
+- **表面强色** (`{colors.surface-strong}` — #f0f0f3): 标签、生态卡片、次级按钮。
+- **表面深色** (`{colors.surface-dark}` — #171717): 深色特性卡片、代码块、IDE 模拟图、特色定价。
+- **表面深色提升态** (`{colors.surface-dark-elevated}` — #1a1a1a): 深色卡片内部略浅一层。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #ffffff:纯白页楼.
-- **软画帘** (`{colors.canvas-soft}` — #fafafa: 转弯的带。
-- **表面卡片** (`{colors.surface-card}` — #ffffff:纯白牌.
-- **表面坚固** (`{colors.surface-strong}` — #f0f0f3:徽章,生态系统瓦片,二级按钮.
-- **表面暗色( T)** (`{colors.surface-dark}` — #171717:暗色特征卡,代码块,IDE模型,特色定价.
-- **表面暗线** (`{colors.surface-dark-elevated}` — #1a1a1a:暗牌内部一个步骤轻点.
+### 大气背景
+- **Sky Light** (`{colors.gradient-sky-light}` — #cfe7ff) + **Sky Mid** (`{colors.gradient-sky-mid}` — #a8c8e8): 首页 hero 背景仅使用柔和的天蓝色渐变，非品牌操作色。
 
-### 大气后投弃
-- **Sky Light** (`{colors.gradient-sky-light}` — #cfe7ff) + **Sky Mid** (`{colors.gradient-sky-mid}` — #a8c8e8): The soft sky-blue gradient wash behind the homepage hero only. Not a brand action color.
+### 轻线
+- **Hairline** (`{colors.hairline}` — #f0f0f3): 默认 1px 分割线。
+- **Hairline Soft** (`{colors.hairline-soft}` — #f5f5f7): 更浅的分割线。
+- **Hairline Strong** (`{colors.hairline-strong}` — #dcdee0): 更明显的面板边框。
 
-### Hairlines
-- **细边线** (`{colors.hairline}` — #f0f0f3: 默认 1px 分数。
-- **柔软的细边线** (`{colors.hairline-soft}` — #f5f5f7:轻分者.
-- **发条坚固** (`{colors.hairline-strong}` — #dcdee0: 更强的面板大纲.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #171717:显示,身体强调.
-- **体质** (`{colors.body}` — #60646c: 默认的运行文本——略凉灰色.
-- **Body Strong** (`{colors.body-strong}` — #171717): Same as ink.
-- **静音** (`{colors.muted}` — #999999: 字幕组.
-- **静音软体** (`{colors.muted-soft}` — #cccccc: 已禁用文本。
-- **小学** (`{colors.on-primary}` — #ffffff:黑色CTA上的白文本.
-- **黑暗时** (`{colors.on-dark}` — #ffffff:黑牌上白文本.
-- **暗软** (`{colors.on-dark-soft}` — #b0b4ba: 哑巴在黑暗中关闭白色。
+### 文字
+- **Ink** (`{colors.ink}` — #171717): 用于显示文本和正文强调。
+- **Body** (`{colors.body}` — #60646c): 默认运行文本——略带冷调的灰色。
+- **Body Strong** (`{colors.body-strong}` — #171717): 与 ink 相同。
+- **Muted** (`{colors.muted}` — #999999): 副标题。
+- **Muted Soft** (`{colors.muted-soft}` — #cccccc): 禁用状态文本。
+- **On Primary** (`{colors.on-primary}` — #ffffff): 黑色 CTA 上的白色文本。
+- **On Dark** (`{colors.on-dark}` — #ffffff): 深色卡片上的白色文本。
+- **On Dark Soft** (`{colors.on-dark-soft}` — #b0b4ba): 深色背景上的柔和米白。
 
 ### 语义色
-- **警告** (`{colors.accent-warning}` — #ab6400: 文档提示内有警告文本 。
-- **预览** (`{colors.accent-preview}` — #8145b5:"预览"标签颜色.
-- **Success** (`{colors.semantic-success}` — #16a34a): Confirmation.
-- **错误** (`{colors.semantic-error}` — #eb8e90:验证错误.
+- **Warning** (`{colors.accent-warning}` — #ab6400): 文档提示中的警告文本。
+- **Preview** (`{colors.accent-preview}` — #8145b5): “Preview” 标签的颜色。
+- **Success** (`{colors.semantic-success}` — #16a34a): 确认状态。
+- **Error** (`{colors.semantic-error}` — #eb8e90): 表单验证错误。
 
 ## 字体排版
 
@@ -123,37 +117,35 @@ Type runs **Inter** as the single sans family at modest weights (display 600, bo
 | `button` | `'Inter', sans-serif` | `14px` | `500` | `1.0` | `0` |
 | `nav-link` | `'Inter', sans-serif` | `14px` | `500` | `1.4` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**Inter** 是一个单桑家族 跨越每个文本角色。 **JetBrains Mono** 携带每个代码表面。 退后 : `-apple-system, system-ui, sans-serif`.
+**Inter** 是所有文本角色的单一无衬线字体。**JetBrains Mono** 负责所有代码表面。备用字体：`-apple-system, system-ui, sans-serif`。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-mega}` | 64px | 600 | 1.05 | -1.92px | Homepage hero h1 |
-| `{typography.display-xl}` | 48px | 600 | 1.1 | -1.44px | Subsidiary heroes |
-| `{typography.display-lg}` | 36px | 600 | 1.15 | -1.08px | Section heads |
-| `{typography.display-md}` | 28px | 600 | 1.2 | -0.84px | Sub-section heads |
-| `{typography.display-sm}` | 22px | 600 | 1.25 | -0.5px | Card group titles |
-| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | Component titles |
-| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | List labels |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Default body |
-| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | Footer body |
-| `{typography.caption}` | 13px | 400 | 1.4 | 0 | Photo captions |
-| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 0.88px | Section labels, badges |
-| `{typography.code}` | 13px | 400 | 1.5 | 0 | Code blocks — JetBrains Mono |
-| `{typography.button}` | 14px | 500 | 1.0 | 0 | CTA labels |
-| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu |
+| `{typography.display-mega}` | 64px | 600 | 1.05 | -1.92px | 首屏主视觉 h1 |
+| `{typography.display-xl}` | 48px | 600 | 1.1 | -1.44px | 附属主视觉 |
+| `{typography.display-lg}` | 36px | 600 | 1.15 | -1.08px | 小节标题 |
+| `{typography.display-md}` | 28px | 600 | 1.2 | -0.84px | 子小节标题 |
+| `{typography.display-sm}` | 22px | 600 | 1.25 | -0.5px | 卡片组标题 |
+| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | 组件标题 |
+| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | 标签列表 |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 默认正文 |
+| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | 底部正文 |
+| `{typography.caption}` | 13px | 400 | 1.4 | 0 | 图片说明 |
+| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 0.88px | 小节标签、徽章 |
+| `{typography.code}` | 13px | 400 | 1.5 | 0 | 代码块 — JetBrains Mono |
+| `{typography.button}` | 14px | 500 | 1.0 | 0 | 操作按钮标签 |
+| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | 顶部导航菜单 |
 
-### 原则
-- **显示字重停留在 600** -自信但不会爆炸 Inter 时 间 600 读取较 700.
-- **负数 letter-spacing 显示** — -0.5px 改为: -1.92px 追踪。
-- **JetBrains Mono 每一个代码表面。**
+### 排版原则
+- **显示字重保持为 600** — 自信但不夸张。Inter 字体 600 比 700 更清晰。
+- **显示文字采用负字距** — -0.5px 到 -1.92px 字距。
+- **所有代码界面使用 JetBrains Mono。**
 
-### 替代字体
-Inter 和 JetBrains Mono 两种方法都可以免费使用——系统直接使用。
+### 关于字体替代方案
+Inter 和 JetBrains Mono 均可免费使用 — 系统直接采用。
 
 ## 布局与间距
 
@@ -171,43 +163,37 @@ Inter 和 JetBrains Mono 两种方法都可以免费使用——系统直接使�
 | `xxl` | `48px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px.
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.
-- **科 科 padding:** 96px.
+- **基线单位：** 4px。
+- **代币：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px。
+- **段落间距：** 96px。
 
 ### 网格与容器
-- 最大内容 width: ~1200px.
-- 编辑机构: 12- 列网格 - 列网格 - Colind grade.
-- Feature card grids: 2-up at desktop for hero splits, 3-up for benefit grids.
-- 生态系统瓦 grid: 8-up at desktop.
-- Footer: 5-column at desktop.
+- 最大内容宽度：约 1200px。
+- 编辑正文：12 列网格。
+- 特性卡片网格：桌面端首屏分屏为 2 列以上，优势网格为 3 列以上。
+- 生态组件网格：桌面端 8 及以上。
+- 页脚：桌面端为 5 列。
 
-### 留白规则
-慷慨的编辑节奏。 白帆不会与首屏的梯度天洗相竞争; 密集工作流程部分内的卡片坐得近( )16-24px —— —— —— —— 。
+### 空白空间设计哲学
+有充足的编辑节奏。白色画布不会与主视觉的渐变天空背景产生竞争；密集工作流区域内的卡片间距较近（16 到 24px 间距）。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat (canvas) | `{colors.canvas}` (#ffffff) | Body bands, footer |
-| Card | `{colors.surface-card}` (#ffffff) | Content cards |
-| Hairline border | 1px `{colors.hairline}` | Card outlines |
-| Soft drop | `0 4px 12px rgba(0, 0, 0, 0.04)` | Hovered cards (single shadow tier) |
-| Atmospheric gradient | Sky-blue radial wash | Hero backdrop only |
-| Dark inversion | `{colors.surface-dark}` (#171717) | Dark feature cards, code blocks, featured pricing |
+| 平面（画布） | `{colors.canvas}` (#ffffff) | 正文带、页脚 |
+| 卡片 | `{colors.surface-card}` (#ffffff) | 内容卡片 |
+| 极细线边框 | 1px `{colors.hairline}` | 卡片轮廓 |
+| 软阴影 | `0 4px 12px rgba(0, 0, 0, 0.04)` | 悬停卡片（单层阴影） |
+| 环境渐变 | 天蓝色径向渐变 | 主视觉背景仅用 |
+| 深色反转 | `{colors.surface-dark}` (#171717) | 深色特性卡片、代码块、特色定价 |
 
 ### 装饰性深度
-- **Sky-blue gradient backdrop** in the hero only — atmospheric depth without claiming to be a brand color.
-- **Device mockup composite** as page chrome — MacBook + iPhone showing real Expo dev surfaces.
+- **天空蓝渐变背景** 仅在首屏出现 —— 提供氛围深度，但不宣称是品牌色。
+- **设备 Mockup 合成图** 作为页面边框 — MacBook + iPhone 展示真实的 Expo 开发界面。
 
 ## 形状与圆角
 
@@ -225,23 +211,21 @@ Inter 和 JetBrains Mono 两种方法都可以免费使用——系统直接使�
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Reserved |
-| `{rounded.xs}` | 4px | Inline tags |
-| `{rounded.sm}` | 6px | Compact rows |
-| `{rounded.md}` | 8px | CTA buttons, form inputs, ecosystem tiles |
-| `{rounded.lg}` | 12px | Feature cards, code blocks, pricing tiers |
-| `{rounded.xl}` | 16px | Device mockup cards |
-| `{rounded.xxl}` | 24px | Larger atmospheric cards (rare) |
-| `{rounded.pill}` | 9999px | Badges only |
-| `{rounded.full}` | 9999px | Avatar plates (rare) |
+| `{rounded.none}` | 0px | 保留 |
+| `{rounded.xs}` | 4px | 行内标签 |
+| `{rounded.sm}` | 6px | 紧凑行 |
+| `{rounded.md}` | 8px | CTA按钮、表单输入、生态模块卡片 |
+| `{rounded.lg}` | 12px | 功能卡片、代码块、定价层级 |
+| `{rounded.xl}` | 16px | 设备模拟图卡片 |
+| `{rounded.xxl}` | 24px | 大型氛围感卡片（罕见） |
+| `{rounded.pill}` | 9999px | 仅展示徽章 |
+| `{rounded.full}` | 9999px | 头像板（罕见） |
 
-紧凑开发者- 电子辐射仪 - 8px 反恐协定, 12px 牌,胶囊形几何是专为徽章保留的,从来不是CTA.
+紧凑的开发者友好圆角 —— 8px CTA、12px 卡片。胶囊形状仅用于徽章，绝不用于 CTA。
 
 ## 组件与状态
 
@@ -272,149 +256,131 @@ Inter 和 JetBrains Mono 两种方法都可以免费使用——系统直接使�
 | `footer-light` | `背景色 {colors.canvas} · 文字色 {colors.body} · 排版 {typography.body-sm} · 内边距 64px 48px` |
 | `footer-link` | `背景色 transparent · 文字色 {colors.body} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
-
-**`top-nav`** — Background `{colors.canvas}`, text `{colors.ink}`, height 64px. Layout: Expo wordmark left, primary horizontal menu (Tools / Workflows / EAS / Pricing / Docs / Showcase), Sign In + Get started CTA right.
+**`top-nav`** — 背景 `{colors.canvas}`，文字 `{colors.ink}`，高度 64px。布局：Expo 标识居左，主横向菜单（工具 / 工作流 / EAS / 定价 / 文档 / 展示），登录 + 开始使用 CTA 居右。
 
 ### 按钮
 
-**`button-primary`** 纯黑胶囊形。 `{colors.primary}`文本中,请输入 `{colors.on-primary}`类型 `{typography.button}` (14px / 500), 贴 10px × 18px高度( 高度) 40px,四舍五入 `{rounded.md}` (8px).
+**`button-primary`** — 纯黑色胶囊。背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体类型 `{typography.button}`（14px / 500），内边距 10px × 18px，高度 40px，圆角 `{rounded.md}`（8px）。
 
-**`button-primary-active`** ——新闻状况。背景 `{colors.primary-active}`.
+**`button-primary-active`** — 点击状态。背景 `{colors.primary-active}`。
 
-**`button-secondary`** ——白牌随笔. 1px hairline-strong 边框。背景 `{colors.surface-card}`文本中,请输入 `{colors.ink}`, 1px `{colors.hairline-strong}` 边框。
+**`button-secondary`** — 白色卡片带 1px 强韧的边框。背景 `{colors.surface-card}`，文字 `{colors.ink}`，1px `{colors.hairline-strong}` 边框。
 
-**`button-tertiary-text`** — Inline blue text link. Background transparent, text `{colors.text-link}`.
+**`button-tertiary-text`** — 行内蓝色文字链接。背景透明，文字 `{colors.text-link}`。
 
-### 首屏设备杂交( D)
+### 首屏与设备模拟图
 
-**`hero-band`** — Background `{colors.canvas}` with a soft sky-blue gradient wash behind the centered headline. Display headline in `{typography.display-mega}` (64px / 600 / -1.92px), subhead in `{typography.body-md}`, single primary CTA, then below — the device mockup composite.
+**`hero-band`** — 背景 `{colors.canvas}`，在居中的标题后方使用柔和的天蓝色渐变填充。标题使用 `{typography.display-mega}`（64px / 600 / -1.92px），副标题使用 `{typography.body-md}`，单个主操作按钮，然后下方 —— 设备 Mockup 组合图。
 
-**`device-mockup-card`** — A layered MacBook + iPhone composite showing real Expo dev surfaces. Background `{colors.surface-card}`, rounded `{rounded.xl}`. The MacBook holds the EAS dashboard or Expo Studio screenshot; the iPhone overlay shows the running app in Expo Go. This is the page chrome.
+**`device-mockup-card`** — 一个分层的 MacBook + iPhone 组合图，展示真实的 Expo 开发界面。背景 `{colors.surface-card}`，圆角 `{rounded.xl}`。MacBook 上显示 EAS 控制台或 Expo Studio 截图；iPhone 叠加层显示 Expo Go 中运行的应用。这是页面边框。
 
-### 纸牌
+### 卡片
 
-**`feature-card`** — Background `{colors.surface-card}`, text `{colors.ink}`, type `{typography.title-md}`, rounded `{rounded.lg}`, padding 24px, 1px `{colors.hairline-strong}` border.
+**`feature-card`** — 背景 `{colors.surface-card}`，文字 `{colors.ink}`，字体 `{typography.title-md}`，圆角 `{rounded.lg}`，内边距 24px，1px `{colors.hairline-strong}` 边框。
 
-**`feature-card-dark`** — Dark variant. Background `{colors.surface-dark}`, text `{colors.on-dark}`. Same shape, dark inversion.
+**`feature-card-dark`** — 深色变体。背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`。相同形状，深色反色。
 
-**`workflow-step-card`** — Step in the "Get your app on every device" workflow row. Background `{colors.surface-card}`, text `{colors.body}`, rounded `{rounded.lg}`, padding 20px. Layout: 32px square `{component.workflow-step-icon}` + step number + label + body.
+**`workflow-step-card`** — “在所有设备上部署你的应用”工作流中的步骤。背景 `{colors.surface-card}`，文字 `{colors.body}`，圆角 `{rounded.lg}`，内边距 20px。布局：32px 正方形 `{component.workflow-step-icon}` + 步骤编号 + 标签 + 正文。
 
-**`workflow-step-icon`** — Square plate. Background `{colors.surface-strong}`, rounded `{rounded.md}`, 32px size.
+**`workflow-step-icon`** — 正方形面板。背景 `{colors.surface-strong}`，圆角 `{rounded.md}`，32px 尺寸。
 
-**`testimonial-card`** ——引文卡。背景 `{colors.surface-card}`文本中,请输入 `{colors.body}`,四舍五入 `{rounded.lg}`, 编译 24px.
+**`testimonial-card`** — 引用卡片。背景 `{colors.surface-card}`，文字 `{colors.body}`，圆角 `{rounded.lg}`，内边距 24px。
 
-### 代码和 IDE
+### 代码与 IDE
 
-**`code-block`** ——内置代码块。背景 `{colors.surface-dark}`文本中,请输入 `{colors.on-dark}` 输入 `{typography.code}` (JetBrains Mono 13px),四舍五入 `{rounded.lg}`, 编译 20px。在黑暗中读取白文本。
+**`code-block`** — 内联代码块。背景 `{colors.surface-dark}`，文字 `{colors.on-dark}` 使用 `{typography.code}`（JetBrains Mono 13px），圆角 `{rounded.lg}`，内边距 20px。深色背景上白色文字。
 
-**`ide-mockup-card`** ——Stylized IDE 模拟。背景 `{colors.surface-dark}`,四舍五入 `{rounded.lg}`。多面板编辑器+终端预览。
+**`ide-mockup-card`** — 风格化的 IDE 模拟图。背景 `{colors.surface-dark}`，圆角 `{rounded.lg}`。多面板编辑器 + 终端预览。
 
-### 定价
+### 价格
 
-**`pricing-tier-card`** 标准定价等级。 `{colors.surface-card}`,四舍五入 `{rounded.lg}`, 编译 32px, 1px `{colors.hairline-strong}` 边框。
+**`pricing-tier-card`** — 标准定价层级。背景 `{colors.surface-card}`，圆角 `{rounded.lg}`，内边距 32px，1px `{colors.hairline-strong}` 边框。
 
-**`pricing-tier-featured`** — Featured tier. Background `{colors.surface-dark}`, text `{colors.on-dark}`. Same shape, dark inversion.
+**`pricing-tier-featured`** — 推荐层级。背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`。相同形状，深色反转。
 
 ### 生态系统
 
-**`ecosystem-tile`** — Square logo plate for ecosystem partner logos (TypeScript, React, Sentry, etc.). Background `{colors.surface-card}`, rounded `{rounded.md}`, 64px size, 1px `{colors.hairline}` border.
+**`ecosystem-tile`** — 用于生态系统合作伙伴标志的方形logo板（TypeScript、React、Sentry等）。背景 `{colors.surface-card}`，圆角 `{rounded.md}`，64px 尺寸，1px `{colors.hairline}` 边框。
 
-### 窗体标记( T)
+### 表单与标签
 
-**`text-input`** — Background `{colors.surface-card}`, text `{colors.ink}`, rounded `{rounded.md}` (8px), padding 12px × 16px, height 44px, 1px `{colors.hairline-strong}` border. Focus thickens border to 2px ink.
+**`text-input`** — 背景 `{colors.surface-card}`，文字 `{colors.ink}`，圆角 `{rounded.md}`（8px），内边距 12px × 16px，高度 44px，1px `{colors.hairline-strong}` 边框。聚焦时边框加粗至 2px 墨色。
 
-**`badge-pill`** — Small uppercase pill. Background `{colors.surface-strong}`, text `{colors.ink}`, type `{typography.caption-uppercase}`, rounded `{rounded.pill}`, padding 4px × 10px.
+**`badge-pill`** — 小型大写胶囊。背景 `{colors.surface-strong}`，文字 `{colors.ink}`，类型 `{typography.caption-uppercase}`，圆角 `{rounded.pill}`，内边距 4px × 10px。
 
-### 中导/页脚
+### CTA / 页脚
 
-**`cta-band`** — Pre-footer band. Background `{colors.canvas}`, centered display headline in `{typography.display-lg}`, single black pill CTA. 96px padding.
+**`cta-band`** — 页脚前带。背景 `{colors.canvas}`，居中显示标题（`{typography.display-lg}`），单个黑色胶囊型CTA。96px 内边距。
 
-**`footer-light`** — Closing white footer. Background `{colors.canvas}`, text `{colors.body}`. 5-column link list. 64×48px padding.
+**`footer-light`** — 页脚结束白色区域。背景 `{colors.canvas}`，文字 `{colors.body}`。5 列链接列表。64×48px 内边距。
 
-**`footer-link`** — Background transparent, text `{colors.body}`, type `{typography.body-sm}`.
+**`footer-link`** — 背景透明，文字 `{colors.body}`，字体 `{typography.body-sm}`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到开发平台时，保持“天蓝光晕白底工具风”的视觉层次。用于印刷报纸前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}`（黑色）用于主操作按钮。
+- 仅用于正文内链接使用 `{colors.text-link}`（蓝色）——绝不用于CTA或按钮。
+- 所有CTA均设置为 `{rounded.md}`（8px）——开发者语境。
+- 显示文本使用 Inter 字重 600，正文使用 400。
+- 所有代码区域均使用 JetBrains Mono 渲染。
+- 将主视觉与设备模拟图组合——这是页面的整体风格。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` (黑色) 初级CTA。
-- 使用 `{colors.text-link}` (蓝色)仅用于内置体链接——从不在CTA或按钮上.
-- 设定每一次 CTA 时间 `{rounded.md}` (8px) ——开发者方言.
-- 使用 Inter 字重 600 用于展示, 400 给身体。
-- 将每个代码表面都显示在 JetBrains Mono.
-- 给首屏配上设备-模具复合材料——是页染色体.
-
-### 应避免的做法
-- Don't introduce a saturated brand action color. Black is the only CTA fill.
-- 少用蓝( 蓝)`{colors.text-link}`)在CTA上,仅内置链接.
-- Don't drop display below weight 600 or above 700.
-- 止痛药上不要用满药——丸只用徽章.
-- 应避免的做法 replicate 首屏外的天空蓝度背景。
-- Don't extract a CTA color from a third-party widget (cookie consent, OneTrust). The brand's CTA is what appears on actual page CTAs.
+### 不做
+- 不引入饱和的品牌行动色。黑色是唯一的CTA填充色。
+- 不在CTA上使用蓝色（`{colors.text-link}`）。仅用于内联链接。
+- 不要将显示字重低于 600 或高于 700。
+- 不要在主操作按钮（CTA）上使用完整的胶囊形按钮——胶囊形按钮仅用于徽章。
+- 不要在首屏之外复制天蓝色渐变背景。
+- 不要从第三方组件（如 Cookie 同意、OneTrust）中提取 CTA 颜色。页面实际 CTA 上显示的颜色才是品牌 CTA 颜色。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 640px | Hero h1 64→32px; device mockup → single iPhone screen; feature grid 1-up; nav hamburger. |
-| Tablet | 640–1024px | Hero h1 48px; device mockup compresses; feature grid 2-up. |
-| Desktop | 1024–1280px | Full hero h1 64px; full MacBook + iPhone composite; feature grid 3-up. |
-| Wide | > 1280px | Content caps at 1200px. |
+| 移动端 | < 640px | 首屏 h1 64→32px；设备 mockup → 单 iPhone 屏幕；功能网格 1 列；导航汉堡菜单。|
+| 平板 | 640–1024px | 首屏 h1 48px；设备 mockup 压缩；功能网格 2 列。|
+| 台式机 | 1024–1280px | 全屏首屏 h1 64px；完整 MacBook + iPhone 组合图；功能网格 3 列。|
+| 宽屏 | > 1280px | 内容高度限制在 1200px。|
 
-### 触控区域
-- 初级CTA 时间 40px 高度——在WCAG AA,为AAA加注.
-- Search input 44px — at AAA.
+### 触摸目标
+- 主操作按钮高度为 40px ——符合 WCAG AA 标准，并为 AAA 标准预留了间距。
+- 搜索输入框 44px — 字重为 AAA。
 
-### 窄屏布局调整
-- 顶端导航切换到下面的汉堡包 768px.
-- 设备模拟MacBook + iPhone在移动中崩溃为单个iPhone预览.
-- 特性 grid: 3-up → 2-up → 1-up.
-- 生态系统瓦 grid: 8-up → 4-up → 3-up → 2-up.
+### 压缩策略
+- 视口宽度低于 768px 时，顶部导航收起为汉堡菜单。
+- 设备 mockup MacBook + iPhone 在移动端收缩为单个 iPhone 预览。
+- 功能网格：3-up → 2-up → 1-up。
+- 生态系统卡片网格：8 列 → 4 列 → 3 列 → 2 列。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注单个组件.
-2. 默认 CTAs 至 `{rounded.md}` (8px。卡片使用( ) `{rounded.lg}` (12px).
-3. 变体作为单独的条目存在.
-4. 使用 `{token.refs}` 到处都是,从不内含六分法。
-5. 霍弗州从未有文献记载.
-6. Inter 600 用于展示, Inter 400 给身体。 JetBrains Mono 密码上
-7. 黑色保持唯一的CTA颜色; text-link 蓝色只保留内含。
+1. 每次只调整一个组件。
+2. CTA 默认为 `{rounded.md}`（8px）。卡片使用 `{rounded.lg}`（12px）。
+3. 变体作为独立条目存在。
+4. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+5. 不记录悬停状态。
+6. Inter 600 用于显示，Inter 400 用于正文。JetBrains Mono 用于代码。
+7. 黑色是唯一的 CTA 颜色；文本链接蓝色仅限内联使用。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- Inter 和 JetBrains Mono 免费——不考虑许可证发放问题。
-- 动画计时(device smoup pallax,首屏入口) 出镜.
-- 应用中的表面(EAS仪表板互动, Expo 模拟器)通过营销模型只捕获了部分.
-- 形式验证状态超出焦点,在捕获的表面看不到。
+- Inter 和 JetBrains Mono 均可免费使用——无授权问题。
+- 动画时长（设备 mockup 平移、首屏入场）超出范围。
+- 应用内界面（EAS 仪表盘交互、Expo Go 模拟器）仅部分通过营销 mockup 捕获。
+- 超出聚焦范围的表单验证状态在捕获界面中不可见。
 
 ## 设计词元原值
 

@@ -1,29 +1,25 @@
 # ElevenLabs · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　浅灰背景包住柔和渐变波形，播放位置用深色竖线标记。试听与编辑共用一条时间轴。
 
+ElevenLabs 读起来像一本安静的印刷类杂志，恰好是一款语音AI产品。页面底色为浅米白 `{colors.canvas}` (#f5f5f5)，搭配温暖的近黑色墨迹 `{colors.ink}` (#0c0a09)。品牌调性是 **摄影感，而非色彩感**：柔和的粉彩大气渐变球体（薄荷绿、桃色、薰衣草、天空蓝、玫瑰色）在页面中漂浮，成为唯一的“色彩”时刻。没有霓虹强调色，没有饱和的主操作按钮颜色，也没有深色画布的工具类氛围。
 
+字体搭配使用 **Waldenburg Light**（自定义衬线字体，字重 300）用于展示，**Inter** 用于正文、导航和字幕。展示字重 300 是编辑风格的标志——从不加粗，从不厚重。
 
-**中文初译与保留英文 · 待复核**
+主操作按钮设计克制：近黑色墨迹的胶囊形按钮（`{component.button-primary}`）为主，透明轮廓（`{component.button-outline}`）为次。品牌信任摄影氛围与适度的字重来承载品牌表达。
 
-ElevenLabs 读起来像一本编辑杂志, 恰好是声优AI产品。 `{colors.canvas}` (#f5f5f5) 握着温暖的近黑墨水 `{colors.ink}` (#0c0a09)品牌辨识度是. **照片,不是色调**:软面的大气梯度圆形(薄荷,桃子,薰衣草,天空,玫瑰)漂移在页面中作为唯一的"彩色"时刻,没有霓虹强调色,没有饱和的CTA颜色,没有暗色的cavas dev-tools大气.
-
-Type pairs **Waldenburg Light** (custom serif at weight 300) for display with **Inter** for body, navigation, captions. The display weight at 300 is the editorial signature — never bold, never heavy.
-
-反恐怖药很微妙:一种近黑墨胶囊形(`{component.button-primary}`)是初级,a transparent 大纲(`{component.button-outline}`)是次要的,品牌信任大气摄影和适度的类型重量来承载品牌作品.
-
-**关键特征 :**
-- 外白页面底色,温暖的近黑墨水,没有饱和的CTA颜色.
-- 单次主要动作:墨药 `{rounded.pill}`大气梯度带视觉品牌辨识度.
-- 显示运行 Waldenburg 字重轻 300 ——编辑杂志语音.
-- 运行 Inter 时 间 400 和微妙的 letter-spacing (+0.15-0.18px).
-- 贴度梯度圆形( R)5 标志:薄荷,桃子,薰衣草,天,玫瑰)仅用作大气品牌装饰.
-- 软药几何( 微米)`{rounded.pill}` 适用于《协定》, `{rounded.xl}` ),为牌.
-- 96px 节奏。
+**关键特性：**
+- 浅米白画布，温暖的近黑色墨迹。没有饱和的主操作按钮颜色。
+- 唯一主操作：近黑色墨迹的胶囊形按钮 `{rounded.pill}`。大气渐变传递视觉品牌张力。
+- 展示部分使用 Waldenburg Light 字重 300 —— 像杂志编辑的语气。
+- 正文使用 Inter 字重 400，字间距适度（+0.15-0.18px）。
+- 水彩渐变球体 (5 tokens: mint, peach, lavender, sky, rose) 仅用于营造氛围的品牌装饰。
+- 软胶囊形状 (`{rounded.pill}` 用于主操作按钮，`{rounded.xl}` 用于卡片)。
+- 96px 段落节奏。
 
 ## 配色
 
@@ -59,48 +55,46 @@ Type pairs **Waldenburg Light** (custom serif at weight 300) for display with **
 | `semantic-error` | `#dc2626` | `语义状态` |
 | `semantic-success` | `#16a34a` | `语义状态` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **Ink Primary** (`{colors.primary}` — #292524): 主操作色 — 温暖的近黑色胶囊。使用极少。
+- **Ink Primary Active** (`{colors.primary-active}` — #0c0a09): 按下状态。
 
-### 品牌色与强调色
-- **墨水小学** (`{colors.primary}` — #292524:主要动作颜色——温暖的近黑胶囊形,很少使用.
-- **墨水初活跃** (`{colors.primary-active}` — #0c0a09:新闻州.
+### 界面底色
+- **Canvas** (`{colors.canvas}` — #f5f5f5): 浅米色页面底色。
+- **Canvas Soft** (`{colors.canvas-soft}` — #fafafa): 更浅的带状区域，用于微妙的交替部分。
+- **Canvas Deep** (`{colors.canvas-deep}` — #0c0a09): 与 Ink 相同，用于罕见的深色模式首屏（Agents 页面）。
+- **Surface Card** (`{colors.surface-card}` — #ffffff): 纯白色卡片。
+- **Surface Strong** (`{colors.surface-strong}` — #f0efed): 标签、语音图标面板。
+- **Surface Dark** (`{colors.surface-dark}` — #0c0a09): 深色首屏/主操作按钮背景。
+- **Surface Dark Elevated** (`{colors.surface-dark-elevated}` — #1c1917): 深色背景上的卡片。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #f5f5f5: 脱白页楼.
-- **软画帘** (`{colors.canvas-soft}` — #fafafa: 更轻的带用于微妙的交替部分.
-- **深层的页面底色** (`{colors.canvas-deep}` — #0c0a09:与墨水相同——用于罕见的暗模首屏(Agents page).
-- **表面卡片** (`{colors.surface-card}` — #ffffff:纯白牌.
-- **表面坚固** (`{colors.surface-strong}` — #f0efed:徽章,语音-icon板.
-- **表面暗色( T)** (`{colors.surface-dark}` — #0c0a09:黑暗首屏/CTA乐队页面底色.
-- **表面暗线** (`{colors.surface-dark-elevated}` — #1c1917:暗页面底色上的卡片.
+### 轻线
+- **Hairline** (`{colors.hairline}` — #e7e5e4): 默认 1px 分隔线。
+- **Hairline Soft** (`{colors.hairline-soft}` — #f0efed): 更浅的分隔线。
+- **Hairline Strong** (`{colors.hairline-strong}` — #d6d3d1): 更明显的面板边框。
 
-### Hairlines
-- **细边线** (`{colors.hairline}` — #e7e5e4: 默认 1px 分数。
-- **柔软的细边线** (`{colors.hairline-soft}` — #f0efed:轻分者.
-- **发条坚固** (`{colors.hairline-strong}` — #d6d3d1: 更强的面板大纲.
+### 文字
+- **Ink** (`{colors.ink}` — #0c0a09): 显示文本、主要正文。
+- **Body** (`{colors.body}` — #4e4e4e): 默认运行文本。
+- **Body Strong** (`{colors.body-strong}` — #292524): 与主色相同 — 强调。
+- **Muted** (`{colors.muted}` — #777169): 副标题。
+- **Muted Soft** (`{colors.muted-soft}` — #a8a29e): 禁用文本。
+- **On Primary** (`{colors.on-primary}` — #ffffff): 白色文本在墨色胶囊上。
+- **On Dark** (`{colors.on-dark}` — #ffffff): 白色文本在深色首屏上。
+- **On Dark Soft** (`{colors.on-dark-soft}` — #a8a29e): 淡灰白色在深色背景上。
 
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #0c0a09: 显示,主文本.
-- **体质** (`{colors.body}` — #4e4e4e: 默认的运行文本.
-- **强体** (`{colors.body-strong}` — #292524:与初级相同——强调。
-- **静音** (`{colors.muted}` — #777169: 字幕组.
-- **静音软体** (`{colors.muted-soft}` — #a8a29e: 已禁用文本。
-- **小学** (`{colors.on-primary}` — #ffffff:白文本在墨药上.
-- **黑暗时** (`{colors.on-dark}` — #ffffff: 黑暗首屏的白文本.
-- **暗软** (`{colors.on-dark-soft}` — #a8a29e: 哑巴在黑暗中关闭白色。
+### 大气渐变停点（签名设计）
+- **Gradient Mint** (`{colors.gradient-mint}` — #a7e5d3): 绿色气球。
+- **Gradient Peach** (`{colors.gradient-peach}` — #f4c5a8): 桃色气球。
+- **Gradient Lavender** (`{colors.gradient-lavender}` — #c8b8e0): 紫罗兰色气球。
+- **Gradient Sky** (`{colors.gradient-sky}` — #a8c8e8): 天蓝色气球。
+- **Gradient Rose** (`{colors.gradient-rose}` — #e8b8c4): 玫瑰色气球。
 
-### 大气梯度停止(签名)
-- **Gradient Mint** (`{colors.gradient-mint}` — #a7e5d3): Mint green orb.
-- **Gradient Peach** (`{colors.gradient-peach}` — #f4c5a8): Peach orb.
-- **渐变的拉风机** (`{colors.gradient-lavender}` — #c8b8e0:薰衣草圆形.
-- **渐变天空** (`{colors.gradient-sky}` — #a8c8e8:天蓝色圆形.
-- **渐变玫瑰** (`{colors.gradient-rose}` — #e8b8c4:玫瑰圆珠.
-
-These appear ONLY as soft radial-gradient atmospheric orbs inside `{component.gradient-orb-card}` and as background atmospheric blooms behind hero copy. Never as button fills, never as text colors.
+这些仅作为软径向渐变大气气球出现在 `{component.gradient-orb-card}` 内部，以及作为首屏文案背后的氛围绽放效果。绝不作为按钮填充，也不作为文本颜色。
 
 ### 语义色
-- **Success** (`{colors.semantic-success}` — #16a34a): Confirmation.
-- **错误** (`{colors.semantic-error}` — #dc2626:验证错误.
+- **Success** (`{colors.semantic-success}` — #16a34a): 确认状态。
+- **Error** (`{colors.semantic-error}` — #dc2626): 验证错误。
 
 ## 字体排版
 
@@ -123,37 +117,35 @@ These appear ONLY as soft radial-gradient atmospheric orbs inside `{component.gr
 | `button` | `'Inter', sans-serif` | `15px` | `500` | `1.0` | `0` |
 | `nav-link` | `'Inter', sans-serif` | `15px` | `500` | `1.4` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**Waldenburg 光线** 属于特许显示 serif 字重 300. **Inter** 携带身体、导航、标题和按钮。 `'Times New Roman', serif` 资源 Waldenburg, `sans-serif` 资源 Inter.
+**Waldenburg Light** 是授权的显示衬线字体，字重 300。**Inter** 用于正文、导航、字幕和按钮。备用字体：Waldenburg 用 `'Times New Roman', serif`，Inter 用 `sans-serif`。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-mega}` | 64px | 300 | 1.05 | -1.92px | Homepage hero h1 |
-| `{typography.display-xl}` | 48px | 300 | 1.08 | -0.96px | Subsidiary heroes |
-| `{typography.display-lg}` | 36px | 300 | 1.17 | -0.36px | Section heads |
-| `{typography.display-md}` | 32px | 300 | 1.13 | -0.32px | Sub-section heads |
-| `{typography.display-sm}` | 24px | 300 | 1.2 | 0 | Card group titles |
-| `{typography.title-md}` | 20px | 500 | 1.35 | 0 | Component titles — Inter |
-| `{typography.title-sm}` | 18px | 500 | 1.44 | 0.18px | List labels |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0.16px | Default body — Inter |
-| `{typography.body-strong}` | 16px | 500 | 1.5 | 0.16px | Emphasized body |
-| `{typography.body-sm}` | 15px | 400 | 1.47 | 0.15px | Footer body |
-| `{typography.caption}` | 14px | 400 | 1.5 | 0 | Photo captions |
-| `{typography.caption-uppercase}` | 12px | 600 | 1.4 | 0.96px | Section labels, badges |
-| `{typography.button}` | 15px | 500 | 1.0 | 0 | CTA pill |
-| `{typography.nav-link}` | 15px | 500 | 1.4 | 0 | Top-nav menu |
+| `{typography.display-mega}` | 64px | 300 | 1.05 | -1.92px | 首屏主视觉 h1 |
+| `{typography.display-xl}` | 48px | 300 | 1.08 | -0.96px | 附属主视觉 |
+| `{typography.display-lg}` | 36px | 300 | 1.17 | -0.36px | 段落标题 |
+| `{typography.display-md}` | 32px | 300 | 1.13 | -0.32px | 子段落标题 |
+| `{typography.display-sm}` | 24px | 300 | 1.2 | 0 | 卡片组标题 |
+| `{typography.title-md}` | 20px | 500 | 1.35 | 0 | 组件标题 — Inter |
+| `{typography.title-sm}` | 18px | 500 | 1.44 | 0.18px | 列表标签 |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0.16px | 默认正文 — Inter |
+| `{typography.body-strong}` | 16px | 500 | 1.5 | 0.16px | 加粗正文 |
+| `{typography.body-sm}` | 15px | 400 | 1.47 | 0.15px | 底部正文 |
+| `{typography.caption}` | 14px | 400 | 1.5 | 0 | 图片说明 |
+| `{typography.caption-uppercase}` | 12px | 600 | 1.4 | 0.96px | 段落标签、徽章 |
+| `{typography.button}` | 15px | 500 | 1.0 | 0 | CTA 胶囊按钮 |
+| `{typography.nav-link}` | 15px | 500 | 1.4 | 0 | 顶部导航菜单 |
 
-### 原则
-- **显示字重停留在 300.** Waldenburg 光是编辑签名,绝不是粗体显示副本。
-- **浅 letter-spacing 身体上,我们有** Inter 时 间 +0.15-0.18px 跟踪——比默认松一点 Inter 更能表达编辑的感受
-- **负数 letter-spacing 显示中。** Waldenburg 牵引 -0.32px 改为: -1.92px 更紧的显示大小 。
+### 排版原则
+- **显示字重保持为 300。** Waldenburg Light 是编辑风格签名。绝不使用粗体显示文本。
+- **正文采用轻微字距。** Inter 字体 +0.15 到 0.18px 字距 — 相比默认 Inter 略宽松，以营造更符合编辑风格的视觉效果。
+- **显示区域负字距。** Waldenburg 在显示尺寸下将 -0.32px 缩进至 -1.92px。
 
-### 替代字体
-Waldenburg 已获得许可。开源替换 : **贾蒙德** 字重 300 (略多一点的人文主义)或 **区级** (关闭到 Waldenburg's immerity. 使用 Inter 直接为了身体,是同一个家庭 ElevenLabs 使用时。
+### 关于字体替代方案
+Waldenburg 有授权。开源替代方案：**EB Garamond** 字重 300（更具人文主义风格）或 **GT Sectra**（更接近 Waldenburg 的现代感）。正文直接使用 Inter —— 这是 ElevenLabs 所使用的同一字体族。
 
 ## 布局与间距
 
@@ -171,42 +163,36 @@ Waldenburg 已获得许可。开源替换 : **贾蒙德** 字重 300 (略多一�
 | `xxl` | `48px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px.
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.
-- **科 科 padding:** 96px.
+- **基线单位：** 4px。
+- **代币：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px。
+- **段落间距：** 96px。
 
 ### 网格与容器
-- 最大内容 width: ~1200px.
-- 编辑机构: 12- 列网格 - 列网格 - Colind grade.
-- Feature card grids: 2-up at desktop for hero splits, 3-up for benefit grids.
-- Footer: 5-column at desktop.
+- 最大内容宽度：约 1200px。
+- 编辑正文：12 列网格。
+- 特性卡片网格：桌面端首屏分屏为 2 列以上，优势网格为 3 列以上。
+- 页脚：桌面端为 5 列。
 
-### 留白规则
-Generous editorial pacing — print-magazine feel. 96px between bands; cards inside bands sit close (16-24px gap). The atmospheric gradient orbs occupy generous breathing space without competing with copy.
+### 空白空间设计哲学
+丰富的编辑节奏 —— 像印刷杂志的感觉。各板块之间间距为 96px；板块内的卡片间距较近（16 到 24px 间距）。大气渐变球占据充足的呼吸空间，且不与文字内容产生竞争。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
+系统采用 **极细线 + 软阴影**。卡片通过 1px 极细线和单层微妙阴影悬浮于浅米色背景之上。大气纵深感来自渐变球。
 
-
-**中文初译与保留英文 · 待复核**
-
-系统使用 **细边线+软滴**。卡片通过非白页面底色上方浮动 1px 细边线和单一的细微的阴影层,大气深度来自梯度圆形.
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat (canvas) | `{colors.canvas}` (#f5f5f5) | Body bands, footer |
-| Card | `{colors.surface-card}` (#ffffff) | Content cards |
-| Hairline border | 1px `{colors.hairline}` | Card outlines |
-| Soft drop | `0 4px 16px rgba(0, 0, 0, 0.04)` | Hovered cards (single shadow tier) |
-| Gradient orb | Radial gradient with one of `{colors.gradient-*}` | Atmospheric depth — never a card surface |
+| 平面（背景） | `{colors.canvas}` (#f5f5f5) | 正文板块、页脚 |
+| 卡片 | `{colors.surface-card}` (#ffffff) | 内容卡片 |
+| 极细线边框 | 1px `{colors.hairline}` | 卡片轮廓 |
+| 软阴影 | `0 4px 16px rgba(0, 0, 0, 0.04)` | 悬停卡片（单层阴影） |
+| 渐变球 | 径向渐变，使用其中一种 `{colors.gradient-*}` | 大气纵深感 —— 卡片表面永不出现 |
 
 ### 装饰性深度
-- **Pastel gradient orbs** are the brand's strongest atmospheric pattern. Soft radial blooms in mint, peach, lavender, sky, or rose drift through hero bands and feature sections without containing any content — they are pure atmosphere.
+- **柔和渐变气泡** 是品牌的最强氛围图案。在青绿、桃粉、薰衣草、天蓝或玫瑰色中呈现柔和的径向扩散，贯穿首屏带和功能区域，不包含任何内容 —— 它们纯粹是氛围。
 
 ## 形状与圆角
 
@@ -224,21 +210,19 @@ Generous editorial pacing — print-magazine feel. 96px between bands; cards ins
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Reserved |
-| `{rounded.xs}` | 4px | Inline tags |
-| `{rounded.sm}` | 6px | Compact rows |
-| `{rounded.md}` | 8px | Form inputs |
-| `{rounded.lg}` | 12px | Compact cards |
-| `{rounded.xl}` | 16px | Feature cards, pricing tiers |
-| `{rounded.xxl}` | 24px | Gradient orb cards (extra-soft) |
-| `{rounded.pill}` | 9999px | All CTA buttons, badges |
-| `{rounded.full}` | 9999px | Voice icon circles, avatars |
+| `{rounded.none}` | 0px | 保留 |
+| `{rounded.xs}` | 4px | 行内标签 |
+| `{rounded.sm}` | 6px | 紧凑行 |
+| `{rounded.md}` | 8px | 输入表单 |
+| `{rounded.lg}` | 12px | 紧凑卡片 |
+| `{rounded.xl}` | 16px | 功能卡片、定价层级 |
+| `{rounded.xxl}` | 24px | 渐变气泡卡片（超软） |
+| `{rounded.pill}` | 9999px | 所有操作按钮、徽章 |
+| `{rounded.full}` | 9999px | 语音图标圆圈、头像 |
 
 ## 组件与状态
 
@@ -267,141 +251,123 @@ Generous editorial pacing — print-magazine feel. 96px between bands; cards ins
 | `footer` | `背景色 {colors.canvas} · 文字色 {colors.body} · 排版 {typography.body-sm} · 内边距 64px 48px` |
 | `footer-link` | `背景色 transparent · 文字色 {colors.body} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
-
-**`top-nav`** — Background `{colors.canvas}`, text `{colors.ink}`, height 64px. Layout: ElevenLabs wordmark left, primary horizontal menu (Creative / Agents / Video / Pricing / Enterprise / Docs), Sign In + "Try free" primary CTA right.
+**`top-nav`** — 背景 `{colors.canvas}`，文字 `{colors.ink}`，高度 64px。布局：ElevenLabs 品牌标识居左，主水平菜单（创意 / 代理 / 视频 / 定价 / 企业 / 文档），登录 + “免费试用” 主操作按钮居右。
 
 ### 按钮
 
-**`button-primary`** 近黑墨胶囊形。 `{colors.primary}`文本中,请输入 `{colors.on-primary}`类型 `{typography.button}` (15px / 500), 贴 10px × 20px高度( 高度) 40px,四舍五入 `{rounded.pill}`.
+**`button-primary`** — 接近黑色的墨色胶囊。背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button}`（15px / 500），内边距 10px × 20px，高度 40px，圆角 `{rounded.pill}`。
 
-**`button-primary-active`** ——新闻状况。背景 `{colors.primary-active}`.
+**`button-primary-active`** — 点击状态。背景 `{colors.primary-active}`。
 
-**`button-outline`** — Transparent pill with 1px ink border. Background transparent, text `{colors.ink}`, 1px `{colors.hairline-strong}` border.
+**`button-outline`** — 透明胶囊，带有 1px 墨色边框。背景透明，文字 `{colors.ink}`，1px `{colors.hairline-strong}` 边框。
 
-**`button-tertiary-text`** ——内含墨文字链接.
+**`button-tertiary-text`** — 行内墨色文字链接。
 
-### 首屏与大气
+### 首屏与氛围设计
 
-**`hero-band`** — Background `{colors.canvas}`, full-width display headline in `{typography.display-mega}` (64px / 300 / -1.92px), subhead in `{typography.body-md}`, two CTAs, and an atmospheric gradient orb behind the centered headline.
+**`hero-band`** — 背景 `{colors.canvas}`，全宽展示标题使用 `{typography.display-mega}`（64px / 300 / -1.92px），副标题使用 `{typography.body-md}`，两个操作按钮，以及居中标题后方的氛围渐变气泡。
 
-**`gradient-orb-card`** ——一张大卡,在中心显示副本后方有软光圈级的圆形圆形。背景 `{colors.canvas-soft}`,四舍五入 `{rounded.xxl}` (24px), 贴 32px。每个变体使用五个梯度符号中的一个(`gradient-mint`, `gradient-peach`, `gradient-lavender`, `gradient-sky`, `gradient-rose`).
+**`gradient-orb-card`** — 一个大型卡片，中央显示文案，背后带有柔和的径向渐变球形。背景 `{colors.canvas-soft}`，圆角 `{rounded.xxl}`（24px），内边距 32px。每个变体使用五个渐变色标之一（`gradient-mint`、`gradient-peach`、`gradient-lavender`、`gradient-sky`、`gradient-rose`）。
 
-**`audio-waveform-card`** — A waveform visualization card. Background `{colors.surface-card}`, rounded `{rounded.xl}`, padding 24px. Holds a play button + waveform glyph + voice metadata.
+**`audio-waveform-card`** — 一个波形可视化卡片。背景 `{colors.surface-card}`，圆角 `{rounded.xl}`，内边距 24px。包含播放按钮 + 波形图标 + 语音元数据。
 
-### 纸牌
+### 卡片
 
-**`feature-card`** — 2- 上层或 3- 上网格。背景 `{colors.surface-card}`文本中,请输入 `{colors.ink}`,四舍五入 `{rounded.xl}`, 编译 24px, 1px 细边线边界.
+**`feature-card`** — 2 列或 3 列网格。背景 `{colors.surface-card}`，文字 `{colors.ink}`，圆角 `{rounded.xl}`，内边距 24px，1px 线条边框。
 
-**`product-card-stack`** ——堆叠产品预览卡。背景 `{colors.surface-card}`,四舍五入 `{rounded.xl}`,不贴(孩子填充卡片边缘对接)。
+**`product-card-stack`** — 堆叠的产品预览卡片。背景 `{colors.surface-card}`，圆角 `{rounded.xl}`，无内边距（子元素填充卡片边缘至边缘）。
 
-**`testimonial-card`** ——引文卡。背景 `{colors.surface-card}`文本中,请输入 `{colors.body}`,四舍五入 `{rounded.xl}`, 编译 32px.
+**`testimonial-card`** — 引用卡片。背景 `{colors.surface-card}`，文字 `{colors.body}`，圆角 `{rounded.xl}`，内边距 32px。
 
 ### 语音库
 
-**`voice-row`** — Horizontal row in voice list. Background transparent, 1px hairline divider. Layout: 32px circular voice icon (`{component.voice-icon-circular}`) left, voice name + accent stack, optional preview button right.
+**`voice-row`** — 语音列表中的横向行。背景透明，1px细线分隔线。布局：左侧 32px 圆形语音图标（`{component.voice-icon-circular}`），语音名称 + 强调色堆叠，右侧可选的预览按钮。
 
-**`voice-icon-circular`** — Background `{colors.surface-strong}`, rounded `{rounded.full}`, 32px diameter. Holds initials or voice glyph.
+**`voice-icon-circular`** — 背景 `{colors.surface-strong}`，圆角 `{rounded.full}`，直径 32px。包含首字母或语音图标。
 
-### 定价
+### 价格
 
-**`pricing-tier-card`** — Background `{colors.surface-card}`, rounded `{rounded.xl}`, padding 32px, 1px hairline border.
+**`pricing-tier-card`** — 背景 `{colors.surface-card}`，圆角 `{rounded.xl}`，内边距 32px，1px细线边框。
 
-**`pricing-tier-featured`** ——特色层次反转。 `{colors.surface-dark}`文本中,请输入 `{colors.on-dark}`形状相同,阴暗的反转。
+**`pricing-tier-featured`** — 特色层级反转。背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`。相同形状，深色反转。
 
-### 窗体标记( T)
+### 表单与标签
 
-**`text-input`** — Background `{colors.surface-card}`, text `{colors.ink}`, rounded `{rounded.md}` (8px), padding 12px × 16px, height 44px, 1px `{colors.hairline-strong}` border. On focus, border thickens to 2px ink.
+**`text-input`** — 背景 `{colors.surface-card}`，文字 `{colors.ink}`，圆角 `{rounded.md}`（8px），内边距 12px × 16px，高度 44px，1px `{colors.hairline-strong}` 边框。聚焦时，边框变粗为 2px 墨色。
 
-**`badge-pill`** — Background `{colors.surface-strong}`, text `{colors.ink}`, type `{typography.caption-uppercase}`, rounded `{rounded.pill}`, padding 4px × 10px.
+**`badge-pill`** — 背景 `{colors.surface-strong}`，文字 `{colors.ink}`，字型 `{typography.caption-uppercase}`，圆角 `{rounded.pill}`，内边距 4px × 10px。
 
-### 中导/页脚
+### CTA / 页脚
 
-**`cta-band`** — Pre-footer. Background `{colors.canvas}`, centered display headline in `{typography.display-lg}`, single ink pill CTA. 96px padding.
+**`cta-band`** — 页脚前部分。背景 `{colors.canvas}`，居中显示标题于 `{typography.display-lg}`，单个墨色胶囊型 CTA。96px 内边距。
 
-**`footer`** — Closing footer. Background `{colors.canvas}`, text `{colors.body}`. 5-column link list. 64×48px padding.
+**`footer`** — 闭合页脚。背景 `{colors.canvas}`，文字 `{colors.body}`。5 列链接列表。64×48px 内边距。
 
-**`footer-link`** — Background transparent, text `{colors.body}`, type `{typography.body-sm}`.
+**`footer-link`** — 背景透明，文字 `{colors.body}`，字体 `{typography.body-sm}`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到音频工具时，保持“浅灰柔光渐变球体”的视觉层次。用于密集表格前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}`（墨色胶囊）用于主要 CTA。
+- 所有展示标题使用 Waldenburg Light 字重 300，绝不加粗。
+- 正文使用 Inter 字体，+0.15-0.18px 字距 —— 编辑语体。
+- 仅作为装饰使用大气渐变球体（薄荷/桃色/薰衣草/天空/玫瑰）。
+- 所有 CTA 和徽章均使用胶囊形状。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 初级CTA(胶囊形)
-- 使用 Waldenburg 字重轻 300 每一个显示标题, 绝不是粗体。
-- 使用 Inter 时 间 +0.15-0.18px 跟踪身体——编辑方言.
-- 仅使用大气梯度圆柱(mint/peach/lavender/sky/rose)作为装饰.
-- Use the pill shape for every CTA and badge.
-
-### 应避免的做法
-- Don't introduce a saturated brand action color. Ink pill is the only CTA color.
-- Don't bold display copy. Display sits at weight 300 — bolding shifts the brand voice from editorial to consumer-marketing.
-- Don't use gradient orbs as button fills, text colors, or component backgrounds. They are pure atmosphere.
-- Don't use sharp `{rounded.none}` (0px) on CTAs. Pill geometry is the brand button.
-- Don't drop body Inter to weight 300 to match Waldenburg — body stays at 400/500 for legibility.
-- Don't extract a CTA color from a third-party widget (cookie consent, OneTrust). The brand's CTA color is what appears on actual product CTAs.
+### 不做
+- 不引入饱和的品牌行动色。仅墨色胶囊为 CTA 颜色。
+- 不对展示文案加粗。展示文本保持字重 300 —— 加粗会使品牌语调从编辑型转向消费者营销型。
+- 不将渐变球体用于按钮填充、文字颜色或组件背景。它们仅为氛围装饰。
+- 不在 CTA 上使用锐利的 `{rounded.none}`（0px）。胶囊几何形状是品牌按钮。
+- 不将正文 Inter 字重降至 300 以匹配 Waldenburg —— 正文保持 400/500 以确保可读性。
+- 不从第三方组件（Cookie 同意、OneTrust）中提取 CTA 颜色。品牌 CTA 颜色应是实际产品 CTA 中显示的颜色。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 640px | Hero h1 64→32px; feature cards 1-up; nav hamburger; gradient orbs shrink. |
-| Tablet | 640–1024px | Hero h1 48px; feature cards 2-up. |
-| Desktop | 1024–1280px | Full hero h1 64px; feature cards 3-up. |
-| Wide | > 1280px | Content caps at 1200px. |
+| 移动端 | < 640px | 首屏 h1 64→32px；功能卡片 1行以上；导航汉堡菜单；渐变气泡缩小。|
+| 平板端 | 640–1024px | 首屏 h1 48px；功能卡片 2行以上。|
+| 台式机端 | 1024–1280px | 全屏首屏 h1 64px；功能卡片 3行以上。|
+| 宽屏 | > 1280px | 内容高度限制在 1200px。|
 
-### 触控区域
-- 初药 40px 高度——在WCAG AA,为AAA加注.
-- 语音图标圆圈 32px ——加字行创建有效 48px 电磁带
+### 触摸目标
+- 主操作胶囊按钮高度为 40px — 符合 WCAG AA 标准，为 AAA 标准预留内边距。
+- 语音图标圆圈 32px — 带内边距的行创建有效的 48px 点击区域。
 
-### 窄屏布局调整
-- 顶端导航切换到下面的汉堡包 768px.
-- 特性 grid: 3-up → 2-up → 1-up.
-- 渐变圆形在每一个断点上都降低直径,但永不消失.
+### 压缩策略
+- 视口宽度低于 768px 时，顶部导航收起为汉堡菜单。
+- 功能网格：3-up → 2-up → 1-up。
+- 渐变气泡在每个断点处直径减小，但永不消失。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注单个组件.
-2. 默认 CTAs 至 `{rounded.pill}`。卡片使用量 `{rounded.xl}` (16px).
-3. 变体作为单独的条目存在.
-4. 使用 `{token.refs}` 到处都是,从不内含六分法。
-5. 霍弗州从未有文献记载.
-6. Waldenburg 300 用于展示, Inter 400/500 给身体。
-7. 渐变圆形被测量到大气装饰.
+1. 每次只调整一个组件。
+2. 行动按钮默认为`{rounded.pill}`。卡片使用`{rounded.xl}`（16px）。
+3. 变体作为独立条目存在。
+4. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+5. 不记录悬停状态。
+6. Waldenburg 300 用于显示，Inter 400/500 用于正文。
+7. 渐变圆球用于大气装饰。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- Waldenburg 是一种特许型号; EB Garamond / GT sectra 被记录为代用品。
-- 动画计时(orb 漂移,波形脉冲,首屏入口) 出镜.
-- 产品表面(语音库编辑器,代理操场)仅通过营销模型部分捕获.
-- 形式验证状态超出焦点,在捕获的表面看不到。
+- Waldenburg 是授权字体；EB Garamond / GT Sectra 是已记录的替代字体。
+- 动画时长（气泡漂移、波形脉动、首屏入场）超出范围。
+- 产品内界面（语音库编辑器、代理游乐场）仅部分通过营销草图体现。
+- 超出聚焦范围的表单验证状态在捕获界面中不可见。
 
 ## 设计词元原值
 

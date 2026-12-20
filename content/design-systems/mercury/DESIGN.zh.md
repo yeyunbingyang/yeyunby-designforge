@@ -1,28 +1,24 @@
 # Mercury · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　墨紫与浅灰区分总览和明细。币种、金额和审批状态保持一致的阅读顺序。
 
+水银的感觉像是一家私行银行，恰好转型成了软件公司：安静、精准且略带夜色。首屏主视觉沉浸于深墨紫色的夜色（`{colors.night}` — #171721）。标题采用浅薰衣草白（`{colors.on-dark}`），卡片略微提亮一阶（`{colors.night-raised}`），产品图片从黑暗中柔和地浮现。进入产品与定价页面后，整个系统切换到白天：近白色画布（`{colors.canvas}`），深紫墨色文字（`{colors.ink}`），浅薰衣草色的功能卡片（`{colors.lavender}`）。导航栏和页脚在每一页都保持夜色，使每个明亮页面都被深色所包围。
 
+一种颜色贯穿两个世界中的操作：水银靛蓝 (`{colors.primary}` — #5266eb)。它填充导航栏和首屏中“开账户”胶囊按钮、年度定价切换开关，以及计划名称中的品牌强调色。其余所有可点击元素都更柔和：半透明的次级胶囊按钮染有薰衣草灰、淡紫或靛蓝的 10% 染色，均带有 generous 40px 胶囊圆角。整体效果平静而自信，仅有一个饱和按钮，其余部分则轻声细语。
 
-**中文初译与保留英文 · 待复核**
+字体是墨水（Mercury）自研的系列：标题使用 arcadiaDisplay，正文使用 arcadia，采用异常轻的可变字重（360 用于正文，420 用于 UI，480 用于标题）。页面上没有任何传统意义上的粗体。标题的视觉存在感来自尺寸和略微增加的字距，而非字重。
 
-Mercury feels like a private bank that happens to be a software company: quiet, precise and slightly nocturnal. The homepage lives in a deep ink-violet night (`{colors.night}` — #171721). Headlines are pale lavender-white (`{colors.on-dark}`), cards sit one shade lifted (`{colors.night-raised}`), and product imagery glows softly out of the dark. Move to the product and pricing pages and the whole system flips to day: a near-white canvas (`{colors.canvas}`), deep plum-ink text (`{colors.ink}`) and pale lavender feature cards (`{colors.lavender}`). The nav bar and footer stay in the night colour on every page, so each light page is bracketed in dark.
-
-One colour carries the actions in both worlds: Mercury Indigo (`{colors.primary}` — #5266eb). It fills the "Open account" pill in the nav and hero, the annual-pricing toggle, and the brand accent in plan names. Everything else that is clickable is softer: translucent secondary pills tinted with lavender-grey, periwinkle or a 10% wash of the indigo, all with generous 40px capsule corners. The effect is calm and confident, with one saturated button and everything around it whispering.
-
-Typography is Mercury's own custom family: arcadiaDisplay for headlines and arcadia for text, set at unusually light variable weights (360 for body copy, 420 for UI, 480 for headlines). Nothing on the page is bold in the usual sense. Headlines get presence from size and a hair of extra tracking, not weight.
-
-**关键特征 :**
-- Two native surface worlds: a dark homepage (`{colors.night}` / `{colors.night-raised}`) and light product pages (`{colors.canvas}` / `{colors.lavender}`), both framed by the night nav and footer.
-- 单饱和动作颜色, `{colors.primary}`,在一个 `{rounded.xl}` 胶囊形.
-- Secondary actions as translucent capsules (`{rounded.pill}`) rather than outlines or grey buttons.
-- Custom arcadia / arcadiaDisplay type at light variable weights (360–480).
-- 软圆形牌( Name`{rounded.md}`慷慨无比 `{spacing.xxl}` 铺设和没有阴影。
-- 页面节奏:夜 导航 / 黑暗或轻首屏 / 交替卡格 / 中间引号 / 关闭 CTA / 夜脚.
+**关键特性：**
+- 两个原生界面主题：暗色首页（`{colors.night}` / `{colors.night-raised}`）和浅色产品页（`{colors.canvas}` / `{colors.lavender}`），均以夜间导航栏和底部栏为框架。
+- 唯一饱和的行动色 `{colors.primary}`，呈现于一个 `{rounded.xl}` 胶囊按钮上。
+- 次要操作以半透明胶囊（`{rounded.pill}`）形式呈现，而非轮廓线或灰色按钮。
+- 使用自研 arcadia / arcadiaDisplay 字体，字重为轻可变字重（360–480）。
+- 卡片采用柔和圆角（`{rounded.md}`），搭配充足的 `{spacing.xxl}` 内边距，无阴影。
+- 页面节奏：夜间导航栏 → 暗色或浅色首屏主视觉 → 交替出现的卡片网格 → 居中的引言 → 结尾 CTA → 夜间底部栏。
 
 ## 配色
 
@@ -45,29 +41,27 @@ Typography is Mercury's own custom family: arcadiaDisplay for headlines and arca
 | `fog` | `#c3c3cc` | `专用色，参照下文` |
 | `slate` | `#70707d` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+> 分析来源页面：首页、定价页以及企业银行产品页。
 
-> 来源页分析:主页,定价页,以及商业-银行产品页.
+### 品牌与强调色
+- **墨水靛蓝**（`{colors.primary}` — #5266eb）：“开账户”胶囊按钮、年度定价切换开关、品牌强调色用于计划名称（“Plus”、“Pro”），以及浅色世界次要胶囊背后的 10% 色调。
+- **主色** (`{colors.on-primary}` — #ffffff): 用于靛蓝色背景上的标签。
+- **薰衣草色** (`{colors.periwinkle}` — #9cb4e8): 在深色区域中作为“联系销售”胶囊按钮的填充色，透明度为 20%。
 
-### 品牌色与强调色
-- **Mercury 英迪戈语Name** (`{colors.primary}` — #5266eb:"开户"药,年价切换,计划名称中的品牌强调色("Plus","Pro"),以及"P". 10% 轻度世界二次胶囊形后面的颜色
-- **On Primary** (`{colors.on-primary}` — #ffffff): labels on indigo.
-- **佩里温克勒** (`{colors.periwinkle}` — #9cb4e8: 使用时间 20% 透明度作为"接触销售"胶囊形在暗处的填充.
+### 界面底色
+- **画布色** (`{colors.canvas}` — #fbfcfd): 产品页和定价页的浅色页面背景。
+- **界面底色** (`{colors.surface}` — #ffffff): 定价卡片内的层级列，以及邮箱收集字段。
+- **界面底色渐变** (`{colors.surface-tint}` — #fbfbff): 定价对比卡片的包装层，比白色略冷。
+- **薰衣草色** (`{colors.lavender}` — #edecfb): 在浅色页面上用于功能和产品卡片。
+- **夜色** (`{colors.night}` — #171721): 每页的导航栏、首页画布以及页脚。
+- **夜色提升** (`{colors.night-raised}` — #1e1e2a): 在深色首页上的功能和亮点卡片。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #fbfcfd:产品和定价页的浅页背景.
-- **界面表面** (`{colors.surface}` — #ffffff):定价卡内的分级栏,以及 email-capture 字段。
-- **表面细纹** (`{colors.surface-tint}` — #fbfbff:定价比较卡包装,比白话低语凉爽.
-- **薰衣草** (`{colors.lavender}` — #edecfb: 光页上的特性和产品卡.
-- **夜 间** (`{colors.night}` — #171721: 导航栏,主页页面底色,每个页页页的页脚.
-- **夜升起,我爱她** (`{colors.night-raised}` — #1e1e2a: 暗黑主页上的特色和聚光灯卡.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #28253b:头条和身体在光页上.
-- **墨水中学** (`{colors.ink-secondary}` — #554e7b: 说明,标题和光页上的眉毛.
-- **黑暗时** (`{colors.on-dark}` — #ededf3:头条和主文在夜光下.
-- **雾** (`{colors.fog}` — #c3c3cc:夜间表面的副文本,导航眉毛,以及 1px 手风琴之间 光线上的规则
-- **标 题** (`{colors.slate}` — #70707d): 1px 暗黑主页列表行之间的分隔符。
+### 文字
+- **墨色** (`{colors.ink}` — #28253b): 浅色页面上的标题和正文。
+- **墨色次级** (`{colors.ink-secondary}` — #554e7b): 浅色页面上的描述、副标题和眉线。
+- **在深色背景上** (`{colors.on-dark}` — #ededf3): 在夜色背景上用于标题和主文本。
+- **雾色** (`{colors.fog}` — #c3c3cc): 在夜色背景上的次级文本、导航眉线，以及浅色页面中accordion行之间的 1px 边线。
+- **灰石色** (`{colors.slate}` — #70707d): 深色首页中列表行之间的 1px 分隔线。
 
 ## 字体排版
 
@@ -87,35 +81,33 @@ Typography is Mercury's own custom family: arcadiaDisplay for headlines and arca
 | `eyebrow` | `arcadia` | `14px` | `500` | `1` | `0.28px` |
 | `legal` | `arcadia` | `12px` | `400` | `1.4` | `0.24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **arcadiaDisplay**: Mercury标题、 统计和大引用的自定义显示面, 以字重计 480 并且卡片大小的追踪显示有微弱的正数
-- **arcadia**: 匹配文本面值以复制体( ) (360–400),UI标签和按钮(420),和小大写眉毛(500).
+- **arcadiaDisplay**：Mercury 为标题、数据统计和大引文定制的显示字体，字重 480，在卡片尺寸下采用轻微正向字距。
+- **arcadia**：与正文内容相匹配的文本字体（360–400），用于 UI 标签和按钮（420），以及小型大写眉饰（500）。
 
-### 字号层级
+### 层级
 
-| Token | Family | Size | Weight | Line Height | Letter Spacing | Use |
+| Token | 家族 | 尺寸 | 字重 | 行高 | 字距 | 用途 |
 |---|---|---|---|---|---|---|
-| `{typography.stat}` | arcadiaDisplay | 60px | 480 | 1.1 | 0 | Large stat numerals ("300K+") |
-| `{typography.display}` | arcadiaDisplay | 52px | 480 | 1.1 | 0 | Hero headlines |
-| `{typography.heading-1}` | arcadiaDisplay | 42px | 480 | 1.15 | 0.42px | Section headlines |
-| `{typography.heading-2}` | arcadiaDisplay | 28px | 480 | 1.2 | 0.42px | Card titles, plan names |
-| `{typography.lead}` | arcadiaDisplay | 24px | 480 | 1.2 | 0.48px | Lead statements, pull quotes |
-| `{typography.body-lg}` | arcadia | 18px | 360 | 1.35 | 0 | Card descriptions, intro copy |
-| `{typography.body}` | arcadia | 16px | 400 | 1.4 | 0 | Default body copy |
-| `{typography.ui}` | arcadia | 16px | 420 | 1 | 0 | Buttons, nav, inputs |
-| `{typography.ui-sm}` | arcadia | 14px | 420 | 1 | 0.07px | Small pills, accordion labels |
-| `{typography.eyebrow}` | arcadia | 14px | 500 | 1 | 0.28px | Uppercase eyebrows ("COMPARE PLANS") |
-| `{typography.legal}` | arcadia | 12px | 400 | 1.4 | 0.24px | Disclaimers, footer fine print |
+| `{typography.stat}` | arcadiaDisplay | 60px | 480 | 1.1 | 0 | 大型数据数字（"300K+"） |
+| `{typography.display}` | arcadiaDisplay | 52px | 480 | 1.1 | 0 | 首屏标题 |
+| `{typography.heading-1}` | arcadiaDisplay | 42px | 480 | 1.15 | 0.42px | 小节标题 |
+| `{typography.heading-2}` | arcadiaDisplay | 28px | 480 | 1.2 | 0.42px | 卡片标题、计划名称 |
+| `{typography.lead}` | arcadiaDisplay | 24px | 480 | 1.2 | 0.48px | 引言语句、突出引文 |
+| `{typography.body-lg}` | arcadia | 18px | 360 | 1.35 | 0 | 卡片描述、开头内容 |
+| `{typography.body}` | arcadia | 16px | 400 | 1.4 | 0 | 默认正文内容 |
+| `{typography.ui}` | arcadia | 16px | 420 | 1 | 0 | 按钮、导航、输入框 |
+| `{typography.ui-sm}` | arcadia | 14px | 420 | 1 | 0.07px | 小型胶囊按钮、折叠面板标签 |
+| `{typography.eyebrow}` | arcadia | 14px | 500 | 1 | 0.28px | 大写眉饰（"COMPARE PLANS"） |
+| `{typography.legal}` | arcadia | 12px | 400 | 1.4 | 0.24px | 声明、页脚细小文字 |
 
-### 原则
-- 到处都是轻重量:身体在 360,UI 时 420,头条 480. 等级来自大小和颜色.
-- 头条在卡片大小下获得一触正追踪,而不是通常的负收紧.
-- Uppercase is reserved for small eyebrows.
+### 排版原则
+- 全处使用轻字重：正文 360，UI 420，标题 480。层级来自大小和颜色。
+- 标题在卡片尺寸下采用轻微正字距，而非通常的负字距收紧。
+- 大写仅用于小标题。
 
-### 替代字体
-arcadia and arcadiaDisplay are proprietary. Inter (variable, used at 350–480) is the closest open-source match for both. Keep the light weights, and add about 0.01em of tracking at display sizes to match arcadiaDisplay's open fit.
+### 关于字体替代方案
+arcadia 和 arcadiaDisplay 为自有字体。Inter（可变字体，用于 350–480）是两者最接近的开源替代方案。保留轻字重，并在显示尺寸下增加约 0.01em 的字距，以匹配 arcadiaDisplay 的开敞效果。
 
 ## 布局与间距
 
@@ -133,61 +125,55 @@ arcadia and arcadiaDisplay are proprietary. Inter (variable, used at 350–480) 
 | `section` | `80px` |
 | `section-lg` | `128px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px.
-- **脚本**: `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 40px · `{spacing.section}` 80px · `{spacing.section-lg}` 128px.
-- 纸牌垫 `{spacing.xxl}` 和胶囊形 20px 水平。 区域由 `{spacing.section}` 改为: `{spacing.section-lg}` 垂直空间。
+- **基础单位**：8px。
+- **配色单元**：`{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 20px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 40px · `{spacing.section}` 80px · `{spacing.section-lg}` 128px。
+- 卡片在水平方向内边距 `{spacing.xxl}`，胶囊形按钮在水平方向内边距 20px。每页各部分之间垂直间距为 `{spacing.section}` 至 `{spacing.section-lg}`。
 
 ### 网格与容器
-- Content is centered in a column of roughly 1100–1200px. Headlines are narrower (~600px) and centered.
-- Feature cards run in 2- and 3-up grids. The pricing card is a 3-column comparison table about 900px wide.
-- 拆分部分将文本栏与产品模拟对齐.
+- 内容居中于约 1100–1200px 的列中。标题更窄（约 600px），并居中。
+- 特性卡片以 2 和 3 列布局呈现。定价卡片是一个 3 列的对比表格，宽约 900px。
+- 分栏区域配对一列文本与一个产品原型图。
 
-### 留白规则
-宽大的垂直空间和中心头条使每个部分都有一个平静的,类似画廊的速度。纸牌依赖于填充颜色而不是边框来与页面底色分开。
+### 空白空间设计哲学
+丰富的垂直空间和居中的标题使每个部分都呈现出宁静、类似画廊的节奏。卡片通过填充色而非边框与画布分离。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Desktop | ≥ 1200px | Full nav with dropdown pills; 3-up grids; split sections side by side |
-| Laptop | 1024–1199px | Narrower container; headlines scale down fluidly |
-| Tablet | 768–1023px | Grids go 2-up; split sections stack |
-| Mobile | < 768px | Nav collapses to a menu; single-column cards; the pricing table becomes stacked tiers |
+| 台式机 | ≥ 1200px | 完整导航栏带下拉胶囊按钮；3列网格；分段内容并列显示 |
+| 笔记本 | 1024–1199px | 容器更窄；标题流畅缩放 |
+| 平板 | 768–1023px | 网格以 2 列布局；分段区域堆叠 |
+| 手机 | < 768px | 导航折叠为菜单；单列卡片；定价表变为堆叠层级 |
 
-#### 触控区域
-胶囊形是 40px 高, 电子邮件抓取是 46px。在触摸设备上,垫子击中区域到 44px.
+#### 触摸目标
+胶囊形按钮高为 40px，邮件收集功能为 46px。在触控设备上，将触控区域扩展至 44px。
 
-#### 窄屏布局调整
-- 导航滴药会倒入菜单,“开户”胶囊形会一直可见。
-- Card grids reflow 3 → 2 → 1 columns.
-- 头条大小为流体,与景点为比例.
-- 电子邮件将字段堆放在狭长屏幕上的按钮上方。
+#### 压缩策略
+- 导航下拉胶囊按钮折叠为菜单。"开通账户"胶囊按钮保持可见。
+- 卡片网格从 3 列重新排列为 2 列，再变为 1 列。
+- 标题尺寸为流体，随视口大小缩放。
+- 邮箱收集在窄屏上将输入框堆叠在按钮上方。
 
-#### 图片适配
-Product mockups and illustrations sit inside rounded cards (`{rounded.md}`) or float on the canvas. Hero photography on the homepage is full-bleed and fades into the night canvas.
+#### 图片行为
+产品示意图和插画置于圆角卡片（`{rounded.md}`）内或浮于画布上。首页首屏摄影为全屏覆盖，并渐变融入夜色画布。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — Flat | No shadow; separated by fill colour | Canvas, cards, pills |
-| 1 — Soft stack | Very faint layered shadow (≈2–9% ink) | Pricing card and product mockups on light pages |
-| 2 — Glow | Photography and luminous illustrations on `{colors.night}` | Homepage hero and feature art |
+| 0 — 平面 | 无阴影；由填充色分隔 | 画布、卡片、胶囊按钮 |
+| 1 — 轻柔堆叠 | 极浅的层叠阴影（≈2–9% 印墨） | 浅色页面上的定价卡片和产品示意图 |
+| 2 — 光晕 | `{colors.night}`上的摄影图片和发光插画 | 首页首屏区域和功能艺术 |
 
-深度几乎完全为直径:卡片以一阶颜色,而不是阴影方式抬高,唯一的阴影是定价卡下发深,低不透明堆栈和浮动产品模型.
+深度几乎完全是明暗对比的：卡片通过颜色的一级变化提升，而非阴影。唯一的阴影是定价卡片和悬浮产品预览下方极细、低透明度的叠加层。
 
 ### 装饰性深度
-暗黑主页使用光亮,柔软的光线 3D插图(闪烁的圆柱形,光纹,指纹图案),在UI染色体本身中,给予夜布大气而无梯度.
+深色首页使用明亮、柔和照明的 3D 图形（发光球体、光迹、指纹图案），在UI边框本身不使用渐变的情况下赋予夜色画布氛围。
 
 ## 形状与圆角
 
@@ -204,23 +190,21 @@ Product mockups and illustrations sit inside rounded cards (`{rounded.md}`) or f
 | `pill` | `40px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Nav, footer, table columns |
-| `{rounded.xs}` | 4px | Small tags, checkboxes |
-| `{rounded.sm}` | 8px | Images, small controls, selects |
-| `{rounded.md}` | 12px | Feature cards, pricing card, regions |
-| `{rounded.lg}` | 16px | Larger panels and media frames |
-| `{rounded.xl}` | 32px | Primary "Open account" pill, input left edge |
-| `{rounded.pill}` | 40px | Secondary and nav pills |
-| `{rounded.full}` | 9999px | Round icon buttons, toggles, email capture |
+| `{rounded.none}` | 0px | 导航栏、页脚、表格列 |
+| `{rounded.xs}` | 4px | 小标签、复选框 |
+| `{rounded.sm}` | 8px | 图片、小控件、下拉选择 |
+| `{rounded.md}` | 12px | 功能卡片、定价卡片、区域 |
+| `{rounded.lg}` | 16px | 较大面板和媒体框 |
+| `{rounded.xl}` | 32px | 主要“开通账户”胶囊按钮、输入框左侧边缘 |
+| `{rounded.pill}` | 40px | 次要按钮和导航胶囊按钮 |
+| `{rounded.full}` | 9999px | 圆形图标按钮、切换开关、邮箱收集 |
 
-### 图片形状
-Product screenshots and illustrations sit in `{rounded.md}` or `{rounded.lg}` frames. Hero photography is full-bleed. Customer logos appear as a flat monochrome strip.
+### 摄影几何
+产品截图和插图置于 `{rounded.md}` 或 `{rounded.lg}` 框内。首屏摄影为全屏覆盖。客户Logo以扁平化单色条形式出现。
 
 ## 组件与状态
 
@@ -261,121 +245,115 @@ Product screenshots and illustrations sit in `{rounded.md}` or `{rounded.lg}` fr
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.surface} · 圆角 {rounded.md} · 内边距 {spacing.huge} · 图注排版 {typography.body}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.surface} · 圆角 {rounded.md} · 内边距 {spacing.sm} {spacing.md} · 排版 {typography.body}` |
 
-**中文初译与保留英文 · 待复核**
-
-> Only Default states are documented. Variants live as separate `components:` entries.
+> 仅记录默认状态。变体以独立的 `components:` 条目存在。
 
 ### 导航
 
-**`nav-bar`**: a 72px `{colors.night}` 栏,每页 16px × 32px 挂起,左侧有字签,放下 `nav-link` 中间的胶囊形,还有"Log in"加一 `button-primary` 右边
+**`nav-bar`**：每页均有一个 72px `{colors.night}` 条，内含 16px × 32px 内边距。左侧为品牌标识，中央为下拉 `nav-link` 胶囊按钮，右侧为“登录”加一个 `button-primary`。
 
-**`nav-link`**: transparent 40px 胶囊形(`{rounded.pill}`, 0 × 20px 挂载), 以 `{colors.on-dark}` `{typography.ui}` 和小雪佛兰。
+**`nav-link`**: 透明 40px 胶囊形 (`{rounded.pill}`, 0 × 20px 内边距) 在 `{colors.on-dark}` `{typography.ui}` 中，带有小型箭头。
 
 ### 按钮
 
-**`button-primary`**: a `{colors.primary}` 胶囊形加一 `{colors.on-primary}` `{typography.ui}` 标签, `{rounded.xl}` 转角 0 × 20px 贴纸和 40px 高度。 用于“ 打开账户 ” 。
+**`button-primary`**: 一个 `{colors.primary}` 胶囊形，带有 `{colors.on-primary}` `{typography.ui}` 标签，`{rounded.xl}` 圆角，0 × 20px 内边距和 40px 高度。用于“开立账户”。
 
-**`button-glass-dark`**: a translucent lavender-grey pill (20% fill, with a 1px border at 36%) holding an `{colors.on-dark}` label. Used on the dark hero ("Launch demo").
+**`button-glass-dark`**: 一个半透明的淡薰衣草灰胶囊形 (20% 填充，带有 1px 边框在 36% 处)，包含一个 `{colors.on-dark}` 标签。用于深色首屏（“启动演示”）。
 
-**`button-tint-dark`**: 一种近温克丸,在 20% 与一个 `{colors.on-dark}` 标签,用于暗片的"接触销售".
+**`button-tint-dark`**: 一个淡薰衣草色胶囊形，透明度为 20%，带有 `{colors.on-dark}` 标签。用于深色区域中的“联系销售”。
 
-**`button-tint-light`**: 一种Indigo胶囊形,在 10% 与一个 `{colors.ink}` 标签。用于“爆炸演示”和光页上的卡片“打开账户”。
+**`button-tint-light`**: 一个靛蓝色胶囊形，透明度为 10%，带有 `{colors.ink}` 标签。用于“探索演示”以及浅色页面中的卡片内“开立账户”。
 
-**`button-outline-light`**: a grey-violet pill at 10% opacity with a 1px border at 22% and an `{colors.ink}` label. Used for "Contact sales" on light heroes.
+**`button-outline-light`**: 一个灰紫色胶囊形，透明度为 10%，带有 1px 边框在 22% 处，以及一个 `{colors.ink}` 标签。用于浅色首屏中的“联系销售”。
 
-**`button-small`**: a 32px- 整个版本 `button-tint-light` 输入 `{typography.ui-sm}` 配合 0 × 16px 垫( “扩展全部 ” ) 。
+**`button-small`**: `button-tint-light` 的 32px 高版本，在 `{typography.ui-sm}` 中，内边距为 0 × 16px（“展开全部”）。
 
-**`button-icon-round`**: circular 图标控件( 图标控件) (`{rounded.full}`)用于游戏/暂停和聚光灯卡上的"+"支付.
+**`button-icon-round`**: 圆形图标控件 (`{rounded.full}`)，用于播放/暂停和聚光灯卡片中的“+”交互。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`**: 电子邮件字段 `{typography.ui}` 文本, 单词 20px 左边的垫子, 46px 高度,还有 `{rounded.xl}` 左边缘,所以它会连接到旁边的按钮上
+**`text-input`**: 一个邮箱输入框，文本为 `{typography.ui}`，左侧内边距为 20px，高度为 46px，仅在左侧边缘有 `{rounded.xl}`，因此与旁边按钮融合。
 
-**`email-capture`**首屏的注册太空舱,一个 `text-input` 加入到一个 `button-primary` 在一个圆形的全壳内。
+**`email-capture`**: 首屏注册胶囊，一个 `text-input` 与一个 `button-primary` 相连，整体位于一个圆角完整的壳中。
 
-**`toggle-switch`**: a `{colors.primary}` 胶囊形开关在旁边 `{colors.ink-secondary}` `{typography.ui}` 标签(“年度定价”15% )),"("关闭").
+**`toggle-switch`**: 一个 `{colors.primary}` 胶囊形开关，旁边是 `{colors.ink-secondary}` `{typography.ui}` 标签（“年度定价（15% 折）”）。
 
 ### 卡片与容器
 
-**`feature-card-dark`**: `{colors.night-raised}` 满, `{rounded.md}` 转角 `{spacing.xxl}` 贴纸, a `{typography.heading-2}` 标题在 `{colors.on-dark}` 和 `{colors.fog}` 身体复制,用于主页聚光灯和特征卡片。
+**`feature-card-dark`**: `{colors.night-raised}` 填充，`{rounded.md}` 圆角，`{spacing.xxl}` 内边距，一个 `{typography.heading-2}` 标题，使用 `{colors.on-dark}` 和 `{colors.fog}` 正文内容。用于首页焦点展示和功能卡片。
 
-**`feature-card-light`**: 相同的形状 `{colors.lavender}`,与 `{colors.ink}` 标题和标题 `{colors.ink-secondary}` `{typography.body-lg}` 用于产品平台卡。
+**`feature-card-light`**: 在 `{colors.lavender}` 上保持相同形状，带有 `{colors.ink}` 标题和 `{colors.ink-secondary}` `{typography.body-lg}` 描述。用于产品-平台卡片。
 
-**`pricing-card`**: a `{colors.surface-tint}` wrapper with `{rounded.md}` corners and a very faint shadow. It holds a header row with a `eyebrow-label` and `toggle-switch`, then three `pricing-tier-column`s.
+**`pricing-card`**: 一个 `{colors.surface-tint}` 包裹容器，具有 `{rounded.md}` 圆角和非常微弱的阴影。内部包含一个首行标题，包含 `eyebrow-label` 和 `toggle-switch`，然后是三个 `pricing-tier-column`。
 
-**`pricing-tier-column`**: 白色柱,计划名称在 `{typography.heading-2}` (计划后缀在 `{colors.primary}`),价格,a `{colors.ink-secondary}` 说明,a `button-tint-light` 或 `button-primary`,并有一个图标引导的特性列表。
+**`pricing-tier-column`**: 一个白色列，包含计划名称（`{typography.heading-2}`，计划后缀在 `{colors.primary}`），价格，一个 `{colors.ink-secondary}` 描述，一个 `button-tint-light` 或 `button-primary`，以及图标引导的功能列表。
 
-**`accordion-row`**: 一条全宽的行, 并带有主要图标, a `{typography.ui-sm}` 标签,一个后期的切夫龙, 10px 垂直粘贴和 a 1px `{colors.fog}` 用于计划比较和FAQs。
+**`accordion-row`**: 一个全宽行，包含前置图标、`{typography.ui-sm}` 标签、尾部箭头，10px 垂直内边距，以及行间 1px `{colors.fog}` 分隔线。用于计划对比和常见问题解答。
 
 ### 标志性组件
 
-**`eyebrow-label`**: uppercase `{typography.eyebrow}` in `{colors.ink-secondary}` on light pages and `{colors.fog}` on dark ("COMPARE PLANS").
+**`eyebrow-label`**：在浅色页面中使用 `{typography.eyebrow}` 大小的全大写 `{colors.ink-secondary}`，在深色页面中使用 `{colors.fog}`（“对比方案”）。
 
-**`stat-block`**: a `{typography.stat}` 数字单位 `{colors.on-dark}` 过一个小 `{colors.fog}` 标题, 设置在主页的四行 。
+**`stat-block`**: 一个 `{typography.stat}` 数字，使用 `{colors.on-dark}` 字体，置于一个小的 `{colors.fog}` 副标题上方，排列在首页的一行四格中。
 
-**`quote-block`**: 中调引号 `{typography.lead}` 下表的归属 `{typography.body}`.
+**`quote-block`**: 一个居中的引言，使用 `{typography.lead}` 字体，下方署名使用 `{typography.body}` 字体。
 
-**`logo-strip`**: 夜间页面底色上单色客户单行字标记.
+**`logo-strip`**: 夜间画布上一行单色客户品牌标识。
 
-**`site-footer`**: a `{colors.night}` 带多列链接列表的带 `{colors.fog}`,列头输入 `{colors.on-dark}`,并长块 `{typography.legal}` 免责声明。
+**`site-footer`**：一个 `{colors.night}` 条带，包含多列链接列表，列表在 `{colors.fog}` 中显示，列标题在 `{colors.on-dark}` 中，下方是一段长的 `{typography.legal}` 声明。
 
-### 组合示例
+### 示例（示意性）
 
-> 自动生成的工具包-模拟演示表面(`scripts/derive-examples-block.mjs`。每个 `ex-*` 条目参考: 下游消费者的品牌原始产品(`/preview-design`, `/generate-kit`) 重新皮肤相同 10 表面一致。
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游使用者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`**：面向 SaaS / B2B 场景的套餐权益摘要卡。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`**：SaaS / B2B 订阅摘要，每个附加项单独列出。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到企业银行时，保持“墨紫与浅灰金融分层”的视觉层次。用于儿童游戏前，先复核信息密度与主操作的可见性。
 
+### 做
+- 使用 `{colors.primary}` 作为视图中最关键的操作，通常为“开通账户”。
+- 将次要操作设计为半透明胶囊按钮 (`{rounded.pill}`)：深灰紫色或薰衣草色在深色背景上，靛蓝色或灰紫色在浅色背景上。
+- 用 `{colors.night}` 导航栏和页脚框住浅色页面。
+- 保持字体轻盈：`{typography.body-lg}` 为 360，UI 字体为 420，标题为 480。
+- 用填充 (`{colors.lavender}`, `{colors.night-raised}`) 而非边框或厚重阴影来区分卡片与画布。
+- 居中段落标题，并为每个段落提供 `{spacing.section}` 或以上垂直空间。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 使用 `{colors.primary}` 用于视图上最重要的单一动作,通常为"打开账户".
-- 制作半透明避孕药(`{rounded.pill}`:紫色-灰色或近温克色在暗色,英迪戈或灰紫色的色线在光线上.
-- 带有 `{colors.night}` 导航和脚步。
-- 保持类型亮度 : `{typography.body-lg}` 时 间 360,UI 时 420,头条 480.
-- 将牌与页面底色分开, 并填充( Name`{colors.lavender}`, `{colors.night-raised}`而不是边际或沉重的阴影。
-- 中心部分头条和给条 `{spacing.section}` 或更多垂直空间。
-
-### 应避免的做法
-- 少用一个固件 `{colors.primary}` 按钮。其他的都保持半透明。
-- Don't set text in heavy bold weights. The brand never goes above 500.
-- 动作上不要使用硬的简写按钮或方角.
-- Don't put light-world ink (`{colors.ink}`) on night surfaces or `{colors.on-dark}` on the light canvas.
-- Don't add strong drop shadows. Elevation is tonal.
-- Don't introduce status greens or oranges into the chrome. They belong to product mockups, not the interface.
+### 不做
+- 一个组内不要使用超过一个实心 `{colors.primary}` 按钮。其余全部保持半透明。
+- 不要使用粗体加粗的文本。品牌字体从未超过 500。
+- 不要使用带有硬边框的按钮或方形角的交互操作。
+- 不要在夜间界面使用浅色文字 (`{colors.ink}`)，或在浅色画布上使用 `{colors.on-dark}`。
+- 不要添加强烈的投影阴影。层级是通过明暗变化实现的。
+- 不要在 Chrome 中引入状态绿色或橙色。这些颜色属于产品原型，不属于界面设计。
 
 ## 设计词元原值
 

@@ -1,29 +1,25 @@
 # Raycast · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　近黑底板用细分隔线归类命令。选中行和快捷键提示保持在视线范围内。
 
+Raycast 的营销网站看起来像是一张扩展的产品截图。Chrome 是产品内命令面板在营销尺度上的呈现：纯近黑色画布（`{colors.canvas}` — `#07080a`），细线 1px 边框（`{colors.hairline}` — `#242728`），带有圆角的命令面板风格卡片，圆角在 6 到 16px 之间，采用 Inter 字体搭配全局启用的 **ss03 风格集**（一个单字符——替代字符 `g`——赋予 Raycast 字体其标志性的微妙差异），一个单一的白色 CTA 胶囊按钮锚定每一个主要操作，以及为分类插图保留的小块饱和强调色。
 
+该系统实际上只有一种界面模式——深色模式——并配有微弱的三层界面层级（`{colors.canvas}` → `{colors.surface}` → `{colors.surface-elevated}` → `{colors.surface-card}`），用于承载卡片、卡片内的面板以及键位图标背景。标志性的装饰性细节是首页 hero 区域顶部的一条 **红色对角条渐变带**，作为标题背景的启动提示（红色在 chrome 中仅此一次出现）。除此之外，chrome 中的颜色仅用于扩展和功能插图内的分类强调色：Hacker News 黄色、Slack 红色、Linear 绿色、信息蓝色。
 
-**中文初译与保留英文 · 待复核**
+设计理念是“营销页面即产品”。页面节奏宽松（`{spacing.section}` 96px），但页面从未中断调性连续性——整个网站保持单一深色模式，全屏展示 Raycast 的实际命令面板/商店/AI 聊天界面，字体连字设置（`ss03`）继承自产品内应用的文本渲染。
 
-Raycast销售网站读作扩展产品截图。 界面框架是销售规模的内产指挥调色板:纯近黑页面底色( )`{colors.canvas}` — `#07080a`),细边线 1px 边框( E)`{colors.hairline}` — `#242728`),命令式纸牌,在中间有圆角 6 和 16px, Inter 带有打印 **编号03 启用全站台的样式集** (一个单一字符——候补字符) `g` ——这样就 Raycast一种白色的CTA胶囊形 将每个主动作锁定在原处 以及小片饱和强调色 保留给分类插图
-
-该系统实际上有一个表面模式——暗色,有一个微弱的三步式表面梯子(`{colors.canvas}` → `{colors.surface}` → `{colors.surface-elevated}` → `{colors.surface-card}`) 携带卡片,卡片面板,以及密钥盖格莱弗背景。签名装饰刻度是 **红色对角- 斜线梯度带** 跨越主页的主角顶端,作为头条后面的发射屏形模具(唯一一次饱和红色出现在界面框架上),在那个单一时刻之外,界面框架中的颜色被保留给扩展内类的强调色和特征插图:Hacker News 黄色, Slack 红色 Linear 绿色,信息蓝色。
-
-The design philosophy is "the marketing page is the product." Section rhythm is generous (`{spacing.section}` 96px) but the page never breaks tonal continuity — the whole site sits in one continuous dark mode, full-bleed product UI screenshots show Raycast's actual command palette / store / AI chat surfaces, and the typography ligature settings (`ss03`) are inherited from the in-product app's text rendering.
-
-**关键特征 :**
-- 单色暗面模式,带有 4- 步态表面梯度: `{colors.canvas}` (#07080a) → `{colors.surface}` (#0d0d0d) → `{colors.surface-elevated}` (#101111) → `{colors.surface-card}` (#121212)
-- 白CTA药(`{colors.primary}` — #ffffff)是普遍的首要行动;其他一切都是单色的暗色.
-- Inter 打印为 `font-feature-settings: "calt", "kern", "liga", "ss03"` 启用全站点的 Ss03 备选 `g` 也是品牌声音的一部分
-- 细边线 1px 边框( E)`{colors.hairline}` — #242728) 携带每张牌边缘;系统中没有投影
-- Multi-radius card vocabulary: `{rounded.sm}` (6px) for keycaps, `{rounded.md}` (8px) for buttons and small cards, `{rounded.lg}` (10px) for feature cards, `{rounded.xl}` (16px) for hero command-palette mockup containers
-- 饱和类强调色(`{colors.accent-yellow}` 黑客新闻公司 `{colors.accent-red}` 资源 Slack/Apple, `{colors.accent-green}` 用于生产工具, `{colors.accent-blue}` 缩写为“在信息中”),只显示在扩展图片内——从未出现在界面框架上。
-- Signature red diagonal-stripe gradient band at the very top of the hero — three angled stripes in `{colors.hero-stripe-start}` → `{colors.hero-stripe-end}`, used once per page maximum
+**关键特性：**
+- 单一深色表面模式，搭配 4 级别表面层级：`{colors.canvas}`（#07080a）→ `{colors.surface}`（#0d0d0d）→ `{colors.surface-elevated}`（#101111）→ `{colors.surface-card}`（#121212）
+- 白色 CTA 胶囊按钮（`{colors.primary}` — #ffffff）是通用的主操作；其余所有元素均为单色深色
+- 使用 Inter 字体，全局开启 `font-feature-settings: "calt", "kern", "liga", "ss03"` —— ss03 替代字体 `g` 是品牌语调的一部分
+- 细线 1px 边框（`{colors.hairline}` — #242728）承载所有卡片边缘；系统中不存在阴影效果
+- 多圆角卡片语汇：`{rounded.sm}`（6px）用于按键，`{rounded.md}`（8px）用于按钮和小型卡片，`{rounded.lg}`（10px）用于功能卡片，`{rounded.xl}`（16px）用于首屏命令面板模拟容器
+- 饱和度较高的类别强调色（`{colors.accent-yellow}` 用于 Hacker News，`{colors.accent-red}` 用于 Slack/Apple，`{colors.accent-green}` 用于生产力工具，`{colors.accent-blue}` 用于信息类）仅出现在扩展程序图标图像中——绝不出现在 chrome 中
+- 首屏顶部的标志性红色斜条渐变带 — 三个斜向条纹在 `{colors.hero-stripe-start}` → `{colors.hero-stripe-end}` 之间，每页最多使用一次
 
 ## 配色
 
@@ -63,44 +59,42 @@ The design philosophy is "the marketing page is the product." Section rhythm is 
 | `key-bg-start` | `#121212` | `专用色，参照下文` |
 | `key-bg-end` | `#0d0d0d` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** `/`（首页），`/store`（扩展市场页），`/core-features/ai`（功能页），`/pricing`（套餐层级页），`/thomas/hacker-news`（单个扩展详情页）。Chrome 色彩方案在所有五页中完全一致 — 深色底面阶梯、细线边框、白色 CTA、ss03 支持的字体样式在每页中均相同。
 
-> **Source pages:** `/` (home), `/store` (extension marketplace), `/core-features/ai` (feature page), `/pricing` (plan tiers), `/thomas/hacker-news` (single extension detail). The chrome palette is identical across all five pages — the dark surface ladder, hairline borders, white CTA, and ss03-enabled typography are the same on every page.
+### 品牌与强调色
+- **白色**（`{colors.primary}` — `#ffffff`）：通用主操作按钮胶囊形背景。“下载” / “安装扩展” / “获取专业版” — 每个主操作均采用此背景。
+- **白色按压态**（`{colors.primary-pressed}` — `#e8e8e8`）：主按钮胶囊的按压状态 — 单个凹陷暗化。
+- **在主色上**（`{colors.on-primary}` — `#000000`）：纯黑色文字在白色 CTA 上 — 系统中黑色文字仅出现在此位置。
 
-### 品牌色与强调色
-- **白色** (`{colors.primary}` — `#ffffff`:通用的初级CTA避孕药背景. "下载"/"安装扩展"/"Get Pro"——每个初级动作都携带.
-- **白色按键** (`{colors.primary-pressed}` — `#e8e8e8`:按下-状态为主药——一个单调.
-- **小学** (`{colors.on-primary}` — `#000000`:白色的CTA上纯黑色文本——只有黑色作为文本出现在系统中.
+### 界面底色
+- **画布**（`{colors.canvas}` — `#07080a`）：纯近黑色页面背景。所有页面的主导底色。
+- **底面**（`{colors.surface}` — `#0d0d0d`）：卡片和提升面板的背景 — 比画布浅一个灰度层级。
+- **提升底面**（`{colors.surface-elevated}` — `#101111`）：按钮三级填充、文本输入框填充、商店搜索栏填充、胶囊标签激活填充。
+- **表面卡片** (`{colors.surface-card}` — `#121212`): app-icon-tile 背景，键帽填充，命令面板行悬停状态。
+- **按钮前景色（在卡片内）** (`{colors.button-fg}` — `#18191a`): 用于特色定价层级卡片背景中的稀有深色卡片变体。
+- **细线** (`{colors.hairline}` — `#242728`): 全局的 1px 卡片边框，贯穿所有页面的每一条卡片边缘。
+- **细线柔和** (`{colors.hairline-soft}` — `rgba(255,255,255,0.08)`): 在半透明叠加图层上的更细微边框。
+- **细线加强** (`{colors.hairline-strong}` — `rgba(255,255,255,0.16)`): 在常规细线显得过于柔和时使用的更强 1px 分隔线。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#07080a`:纯-近黑页背景,每页的主导面.
-- **界面表面** (`{colors.surface}` — `#0d0d0d`:卡片和高架面板背景——比页面底色轻一个诺奇.
-- **地面升华** (`{colors.surface-elevated}` — `#101111`): button-tertiary 满, text-input 满, store-search-bar 满, pill-tab-active 满座。
-- **表面卡片** (`{colors.surface-card}` — `#121212`): app-icon-tile 尾部,键盘填充,命令-盘列悬浮。
-- **Button FG (in-card)** (`{colors.button-fg}` — `#18191a`): rare deep-card variant used inside featured pricing tier card backgrounds.
-- **细边线** (`{colors.hairline}` — `#242728`: 普遍性 1px 纸牌边框,每页都夹着每张纸牌边框
-- **柔软的细边线** (`{colors.hairline-soft}` — `rgba(255,255,255,0.08)`:甚至半透明超像覆盖上更微弱的边界.
-- **发条坚固** (`{colors.hairline-strong}` — `rgba(255,255,255,0.16)`: 强壮 1px 平分,正常细边线读作太软。
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#f4f4f6`: 暗布上的主头条,略为淡白,以图与近黑背景的通体一致性.
-- **体质** (`{colors.body}` — `#cdcdcd`:默认段落文本和内线链接颜色.
-- **木炭矿** (`{colors.charcoal}` — `#d3d3d4`: 浅色的更亮身体,其中墨水读音太软.
-- **静音** (`{colors.mute}` — `#9c9c9d`:元数据,页脚链接文本,副标题.
-- **灰尘** (`{colors.ash}` — `#6a6b6c`: 禁用状态文本,最小强调的效用.
-- **石头** (`{colors.stone}` — `#434345`: 最小强调标题文本和禁用的图标颜色。
-- **黑暗时** (`{colors.on-dark}` — `#ffffff`:交互式状态主文本(按钮标签,焦点标签).
-- **暗哑** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.72)`: 暗面半透明二次文字.
+### 文字
+- **墨色** (`{colors.ink}` — `#f4f4f6`): 在深色画布上的主标题文字，略微偏浅白以与近黑色背景保持色调一致。
+- **正文** (`{colors.body}` — `#cdcdcd`): 默认段落文字和内联链接颜色。
+- **炭色** (`{colors.charcoal}` — `#d3d3d4`): 当墨色显得过暗时，略微更明亮的正文颜色。
+- **中性色** (`{colors.mute}` — `#9c9c9d`): 元数据、页脚链接文字、次要标题文字。
+- **灰色** (`{colors.ash}` — `#6a6b6c`): 禁用状态文字，最低优先级的辅助信息。
+- **石色** (`{colors.stone}` — `#434345`): 最低优先级的标题文字和禁用图标颜色。
+- **在深色背景上的文字** (`{colors.on-dark}` — `#ffffff`): 交互状态下的主文字（按钮标签、聚焦标签）。
+- **在深色背景上的中性色** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.72)`): 在深色表面上的半透明次要文字。
 
 ### 语义色
-- **蓝天** (`{colors.accent-blue}` — `#57c1ff`) + **软** (`{colors.accent-blue-soft}` — `rgba(87,193,255,0.15)`:信息与信息徽章——内用特征插图和稀有的"新"胶囊形.
-- **红调** (`{colors.accent-red}` — `#ff6161`) + **软** (`{colors.accent-red-soft}` — `rgba(255,97,97,0.15)`:破坏性/误差指标+ Slack/Apple 扩展插图中的类别强调色。
-- **青绿** (`{colors.accent-green}` — `#59d499`) + **软** (`{colors.accent-green-soft}` — `rgba(89,212,153,0.15)`: 扩展插图中成功状态+生产力类别强调色.
-- **黄褐色** (`{colors.accent-yellow}` — `#ffc533`) + **软** (`{colors.accent-yellow-soft}` — `rgba(255,197,51,0.15)`:"警告"语义+"黑客新闻"橙黄色,作为主页首屏中最突出的强调色插图出现.
+- **Accent Blue** (`{colors.accent-blue}` — `#57c1ff`) + **Soft** (`{colors.accent-blue-soft}` — `rgba(87,193,255,0.15)`): 信息提示和信息徽章 — 用于特征插图内部以及罕见的“新”胶囊按钮。
+- **Accent Red** (`{colors.accent-red}` — `#ff6161`) + **Soft** (`{colors.accent-red-soft}` — `rgba(255,97,97,0.15)`): 破坏性/错误提示 + Slack/Apple 类别强调色，在扩展插图中使用。
+- **Accent Green** (`{colors.accent-green}` — `#59d499`) + **Soft** (`{colors.accent-green-soft}` — `rgba(89,212,153,0.15)`): 成功状态 + 扩展插图中的生产力类别强调色。
+- **Accent Yellow** (`{colors.accent-yellow}` — `#ffc533`) + **Soft** (`{colors.accent-yellow-soft}` — `rgba(255,197,51,0.15)`): “警告”语义 + Hacker News 的橙黄色，在首页 hero 区域中作为最显著的强调色出现。
 
 ### 品牌渐变
-- **首屏们 Stripe 渐变** ——三条对角红条纹层跨主页首屏顶端,从. `{colors.hero-stripe-start}` (`#ff5757`改为: `{colors.hero-stripe-end}` (`#a1131a`),系统在界面框架上唯一的色度梯度——每页最大使用一次,并保留给首屏发射-散弹瞬间.
-- **键首梯度** ——小键格背景使用微妙的 linear- 毕业从 `{colors.key-bg-start}` (`#121212`改为: `{colors.key-bg-end}` (`#0d0d0d`),该数值表示 Raycast键盘盖UI的微弱 3戴基的感觉。
+- **Hero Stripe Gradient** — 三条对角红色条纹叠加在首页 hero 非常顶部，从 `{colors.hero-stripe-start}` (`#ff5757`) 渐变到 `{colors.hero-stripe-end}` (`#a1131a`)。Chrome 系统中唯一的色彩渐变 — 每页最多使用一次，专用于 hero 弹窗启动时刻。
+- **Keycap Gradient** — 小型键形背景使用从 `{colors.key-bg-start}` (`#121212`) 到 `{colors.key-bg-end}` (`#0d0d0d`) 的微妙线性渐变，赋予 Raycast 的键帽 UI 一丝 3D-key 的质感。
 
 ## 字体排版
 
@@ -124,38 +118,36 @@ The design philosophy is "the marketing page is the product." Section rhythm is 
 | `link-md` | `Inter` | `16px` | `500` | `1.4` | `0.3px` |
 | `button-md` | `Inter` | `14px` | `500` | `1.6` | `0.2px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**Inter** is the system's primary face, loaded with the `Inter Fallback` system fallback variant. Critically, Raycast enables `font-feature-settings: "calt", "kern", "liga", "ss03"` site-wide — the **ss03 stylistic set** swaps in Inter's alternate `g` glyph (single-story open `g`), which is the brand's signature typographic detail. Standard ligatures (`liga`), kerning (`kern`), and contextual alternates (`calt`) are also active. The display tier additionally enables `ss02` and `ss08` and disables standard `liga` to render the hero "Raycast Pro" wordmark with its distinctive geometric construction.
+**Inter** 是系统的主字体，包含 `Inter Fallback` 系统的备用变体。关键的是，Raycast 全站启用 `font-feature-settings: "calt", "kern", "liga", "ss03"` —— **ss03 风格集** 替换为 Inter 的替代 `g` 字形（单层开口 `g`），这是品牌的核心字型细节。标准连字 (`liga`)、字距调整 (`kern`) 和上下文替代 (`calt`) 也均被激活。显示层级还启用 `ss02` 和 `ss08`，并禁用标准 `liga`，以呈现首屏“Raycast Pro”字标其独特的几何结构。
 
-根本没有 monospace 内含外使用的面额 `<code>` 文档中的芯片; 营销页面使用 Inter 给一切。
+在文档中，除内联 `<code>` 标签外，未使用任何等宽字体；营销页面所有内容均使用 Inter。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 64px | 600 | 1.1 | 0 | Hero "Built for the perfect tools" / "The new way to..." headline (with `liga: 0`, `ss02`, `ss08`) |
-| `{typography.display-lg}` | 56px | 500 | 1.17 | 0.2px | Section headline ("Explore", "Pricing", store hero "Store") |
-| `{typography.heading-xl}` | 24px | 500 | 1.6 | 0.2px | Sub-section heading, pricing-tier name |
-| `{typography.heading-lg}` | 22px | 500 | 1.15 | 0 | Mid-section feature heading |
-| `{typography.heading-md}` | 20px | 500 | 1.4 | 0.2px | Card group title, in-card heading |
-| `{typography.heading-sm}` | 18px | 500 | 1.4 | 0.2px | Small heading, extension card title |
-| `{typography.body-lg}` | 18px | 400 | 1.6 | 0 | Pricing tier description, hero subtitle |
-| `{typography.body-md}` | 16px | 400 | 1.6 | 0 | Default body, paragraph text |
-| `{typography.body-strong}` | 16px | 500 | 1.4 | 0.2px | Inline emphasis, primary nav link |
-| `{typography.body-sm}` | 14px | 400 | 1.6 | 0 | Card description, secondary copy |
-| `{typography.body-sm-strong}` | 14px | 500 | 1.6 | 0.2px | In-card label, table-header text |
-| `{typography.caption-md}` | 13px | 400 | 1.4 | 0.1px | Caption, metadata |
-| `{typography.caption-sm}` | 12px | 400 | 1.5 | 0.4px | Smallest utility text, badge label |
-| `{typography.link-md}` | 16px | 500 | 1.4 | 0.3px | Inline body anchor link |
-| `{typography.button-md}` | 14px | 500 | 1.6 | 0.2px | Standard button label |
+| `{typography.display-xl}` | 64px | 600 | 1.1 | 0 | 首屏“为完美工具而生” / “全新方式……”标题（含 `liga: 0`、`ss02`、`ss08`） |
+| `{typography.display-lg}` | 56px | 500 | 1.17 | 0.2px | 小节标题（“探索”、“定价”、商店首屏“商店”） |
+| `{typography.heading-xl}` | 24px | 500 | 1.6 | 0.2px | 子小节标题、定价层级名称 |
+| `{typography.heading-lg}` | 22px | 500 | 1.15 | 0 | 中段功能标题 |
+| `{typography.heading-md}` | 20px | 500 | 1.4 | 0.2px | 卡片组标题、卡片内标题 |
+| `{typography.heading-sm}` | 18px | 500 | 1.4 | 0.2px | 小标题、扩展卡片标题 |
+| `{typography.body-lg}` | 18px | 400 | 1.6 | 0 | 首屏主视觉，首屏副标题 |
+| `{typography.body-md}` | 16px | 400 | 1.6 | 0 | 默认正文，段落文本 |
+| `{typography.body-strong}` | 16px | 500 | 1.4 | 0.2px | 行内强调，主导航链接 |
+| `{typography.body-sm}` | 14px | 400 | 1.6 | 0 | 卡片描述，次要文案 |
+| `{typography.body-sm-strong}` | 14px | 500 | 1.6 | 0.2px | 卡片标签，表格表头文本 |
+| `{typography.caption-md}` | 13px | 400 | 1.4 | 0.1px | 标注文本，元数据 |
+| `{typography.caption-sm}` | 12px | 400 | 1.5 | 0.4px | 最小功能文本，徽章标签 |
+| `{typography.link-md}` | 16px | 500 | 1.4 | 0.3px | 行内正文锚点链接 |
+| `{typography.button-md}` | 14px | 500 | 1.6 | 0.2px | 普通按钮标签 |
 
-### 原则
-等级制度在 1.6- 身体和一具高线梯子 1.1–1.4 用于显示/标题的梯子。 Letter-spacing 始终是积极的(0.1–0.4px)——略开类型——它给出了: Raycast界面框架是空气质量的 体型虽然深色。 `ss03` 风格化的套装是品牌最独特的印刷细节;没有它,身体面部就完全一样的变质了. Inter 输了 Raycast签名渲染。
+### 排版原则
+层级采用 1.6 行高阶梯适用于正文，采用 1.1–1.4 阶梯适用于显示/标题。字间距始终为正（0.1–0.4px），略微拉开字形，使 Raycast 的界面在深色背景下的正文部分呈现出通透感。`ss03` 的风格设定是品牌最具辨识度的排版细节；若缺少它，正文字体将与普通 Inter 无异，失去 Raycast 的独特渲染效果。
 
-### 替代字体
-Inter is open-source and Google-Fonts-hosted; load it directly. To preserve the brand's signature look, you must enable `font-feature-settings: "calt", "kern", "liga", "ss03"` on the body element. Without `ss03`, the typography is recognizably "Inter default" rather than "Raycast." On systems where Inter cannot be loaded, the documented fallback is `Inter Fallback` (a self-hosted variant) → `system-ui`. **JetBrains Mono** or **Geist Mono** are acceptable substitutes for inline code chips when needed, though Raycast's marketing chrome rarely uses code-styled text.
+### 关于字体替代方案
+Inter 是开源字体，并托管于 Google Fonts；可直接加载。为保持品牌标志性外观，必须在正文元素上启用 `font-feature-settings: "calt", "kern", "liga", "ss03"`。缺少 `ss03` 时，字体风格会明显呈现为“Inter 默认样式”而非“Raycast”风格。在无法加载 Inter 的系统中，文档规定的降级方案是 `Inter Fallback`（自托管变体）→ `system-ui`。**JetBrains Mono** 或 **Geist Mono** 可作为需要时的内联代码标签替代字体，尽管 Raycast 的营销界面极少使用代码风格文本。
 
 ## 布局与间距
 
@@ -172,47 +164,41 @@ Inter is open-source and Google-Fonts-hosted; load it directly. To preserve the 
 | `xxl` | `32px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 8px (与 2/4/12px 步骤,以填补内在的紧缺。
-- **托肯斯(前题):** `{spacing.xxs}` (2px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (96px).
-- **Universal section rhythm:** every page in the set uses `{spacing.section}` (96px) as the vertical gap between major content blocks. Card grids use `{spacing.lg}` (16px) gutters; in-card padding sits at `{spacing.xl}` (24px) for feature cards and `{spacing.lg}` (16px) for store extension cards.
+- **基础单位：** 8px（支持 2/4/12px 步用于紧凑的内联间距）。
+- **令牌（前言部分）：** `{spacing.xxs}` (2px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (96px)。
+- **通用页面节奏：** 集合中每页均采用 `{spacing.section}` (96px) 作为主要内容区块之间的垂直间距。卡片网格使用 `{spacing.lg}` (16px) 的栏间距；卡片内边距在功能卡片中为 `{spacing.xl}` (24px)，在商店扩展卡片中为 `{spacing.lg}` (16px)。
 
 ### 网格与容器
-- **最大 width:** ~1240px content area at desktop with 24px gutters (~48px at ultrawide). Hero command-palette mockups run wider (~1080px) with the page background extending to full bleed.
-- **存储扩展名 grid:** 2-up at desktop with rows of 2 cards stacked, collapsing to 1-up at mobile. Each card is a horizontal layout with a large square app icon at the left and copy + Install button at the right.
-- **定价等级 grid:** 3-up at desktop (Free / Pro / Pro+Advanced AI), collapsing to 1-up stacked at mobile.
-- **特性扩展卡 grid:** 3-up at desktop in the "Featured" row at the top of the store page.
-- **比较表:** 等级牌以下的定价页面全宽—— 5-栏表(Free / Pro / Advanced AI / Custom for Teams / Entertainment),有特征行.
-- **Footer:** 6-column horizontal link grid at desktop, collapsing to 2-up at tablet and 1-up at mobile.
+- **最大宽度：** 桌面端内容区域约为 ~1240px，栏间距为 24px（超宽屏下约为 ~48px）。首屏命令面板 Mockup 会更宽（约为 ~1080px），页面背景延伸至全 bleed。
+- **扩展插件网格：** 在桌面端为 2 列，卡片以 2 行堆叠排列，移动端收缩为 1 列。每个卡片为横向布局，左侧为大型方形应用图标，右侧为文案和“安装”按钮。
+- **定价层级网格：** 在桌面端为 3 列（免费 / 专业 / 专业+高级AI），在移动端收缩为 1 列堆叠排列。
+- **推荐插件卡片网格：** 在桌面端位于商店页面顶部的“推荐”行中为 3 列。
+- **对比表格：** 在定价页面中位于层级卡片下方，全宽显示 —— 5 列表格（免费 / 专业 / 高级AI / 为团队定制 / 企业版），包含功能行。
+- **页脚：** 在桌面端为 6 列横向链接网格，移动端在平板端收缩为 2 列，在手机端收缩为 1 列。
 
-### 留白规则
-Whitespace is generous and the canvas is uninterrupted. Sections sit 96px apart with no decorative dividers between them — the dark canvas continues edge-to-edge from hero to footer. Inside a section, content is left-aligned in a tight column, with command-palette mockup imagery occupying the right 50–60% of the band on home-page feature rows. The signature decorative element — the red diagonal-stripe gradient band — only appears in the very first hero band; from the second section down, the page is monochrome dark.
+### 空白空间设计哲学
+空白空间充裕，画布连续无断点。各板块之间间距为 96px，无任何装饰性分隔线——从首屏主视觉到页脚，深色画布始终边缘相连。在每个板块内，内容左对齐，呈紧凑列布局，首页功能行中命令面板示意图占据右侧 50 至 60% 区域。标志性的装饰元素——红色对角条渐变带——仅出现在首个主视觉区块中；从第二区块开始，页面整体为单色深灰。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — Flat | No border, no shadow | Default for canvas-on-canvas blocks, hero text, footer body |
-| 1 — Hairline border | 1px solid `{colors.hairline}` (#242728) | Every card on `{colors.surface}`, store extension card, pricing tier card |
-| 2 — Hairline strong | 1px solid `{colors.hairline-strong}` | Stronger inline divider, table-row separator on the comparison table |
-| 3 — Surface ladder elevation | `{colors.canvas}` → `{colors.surface}` → `{colors.surface-elevated}` → `{colors.surface-card}` | Multi-step background-color ladder used to create elevation without shadows |
+| 0 — 实线 | 无边框，无阴影 | 用于画布叠加区块、主视觉文字、页脚正文的默认样式 |
+| 1 — 轻边框 | 1px 实线 `{colors.hairline}` (#242728) | `{colors.surface}` 上的所有卡片、店铺扩展卡片、定价层级卡片 |
+| 2 — 强边框 | 1px 实线 `{colors.hairline-strong}` | 更强的行内分隔线，对比表格中的行分隔线 |
+| 3 — 表面层级高度 | `{colors.canvas}` → `{colors.surface}` → `{colors.surface-elevated}` → `{colors.surface-card}` | 用于构建层级感的多级背景色阶梯，无需阴影实现深度感 |
 
-系统根本没有滴影高地. 深度完全由表面-颜色梯度构建:每个深尺度的 Notch 轻机读作接近查看器的一步.
+系统完全不使用投影阴影层级。深度完全由表面颜色阶梯构建：在深色色阶中，每级更浅的色调均被视为离用户更近的一层。
 
 ### 装饰性深度
-深度来自产品图像和单张 stripe- 毕业乐队:
-- **首屏们 stripe 渐变** ——三条对角红条纹(.`{colors.hero-stripe-start}` → `{colors.hero-stripe-end}`) 分层跨主页首屏乐队,引出一个发射-banner / 运动-blur效果. 系统标志装饰的瞬间.
-- **Command-palette mockups** — full-fidelity Raycast in-product UI screenshots (the actual Spotlight-style overlay with rounded keycaps, command rows, and accent-color glyphs) sitting inside the home-page hero and feature rows. These ARE the brand decoration.
-- **应用程序图标牌** ——小额 48–64px 圆角牌砖块显示真实的应用图标(Slack, Spotify, Figma, Notion, Linear,"黑客新闻") 内置商店和特色插画.
-- **键盘格片** ——微妙的梯度填充键盘盖格法,用于内含键盘快捷键(例如,. `⌘ K`), 出现晕厥 `{colors.key-bg-start}` → `{colors.key-bg-end}` linear 梯度表示物理键表面。
+深度来自产品图片和一条条带渐变色的条带：
+- **首屏条带渐变** — 三条对角线红色条带（`{colors.hero-stripe-start}` → `{colors.hero-stripe-end}`）叠加在首页首屏条带上，营造出发布banner/运动模糊的效果。这是系统标志性的装饰时刻。
+- **命令面板示意图** — 完整 fidelity 的 Raycast 产品内 UI 截图（实际的 Spotlight 风格覆盖层，带有圆角键帽、命令行以及强调色图标）嵌入在首页首屏和功能条目中。这些才是品牌装饰。
+- **应用图标方块** — 小型 48–64px 圆角方块，展示真实应用图标（Slack、Spotify、Figma、Notion、Linear、Hacker News）嵌入在商店和功能插图中。
+- **键帽图标** — 在线使用微小的渐变填充圆角键帽图标，用于表示键盘快捷键（例如 `⌘ K`），并带有轻微的 `{colors.key-bg-start}` → `{colors.key-bg-end}` 线性渐变，暗示物理键帽表面。
 
 ## 形状与圆角
 
@@ -228,28 +214,26 @@ Whitespace is generous and the canvas is uninterrupted. Sections sit 96px apart 
 | `xl` | `16px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Hero band, primary nav, footer, full-bleed structural surfaces |
-| `{rounded.xs}` | 4px | Keycap glyphs, badge-pro chips, small inline tags |
-| `{rounded.sm}` | 6px | Command-palette row, inline buttons, micro chips |
-| `{rounded.md}` | 8px | Standard buttons, text inputs, store search bar, app-icon tiles, store extension card |
-| `{rounded.lg}` | 10px | Feature card, command-palette mockup card, pricing tier card |
-| `{rounded.xl}` | 16px | Large hero command-palette mockup container, oversized feature panel |
-| `{rounded.full}` | 9999px | Pill-tab chips, avatar circles |
+| `{rounded.none}` | 0px | 首屏条带、主导航、页脚、全屏结构表面 |
+| `{rounded.xs}` | 4px | 键帽图标、徽章型芯片、小型内嵌标签 |
+| `{rounded.sm}` | 6px | 命令面板行、内嵌按钮、微芯片 |
+| `{rounded.md}` | 8px | 标准按钮、文本输入框、店铺搜索栏、应用图标卡片、店铺扩展卡片 |
+| `{rounded.lg}` | 10px | 特性卡片、命令面板模拟卡片、定价层级卡片 |
+| `{rounded.xl}` | 16px | 大型首屏命令面板模拟容器、超大特性面板 |
+| `{rounded.full}` | 9999px | 胶囊型标签、头像圆圈 |
 
-半径词汇群紧密地在 4 和 16px, 以大多数界面框架在 6–10px系统从未平坦(0px)在牌上,从未超过 16px 惟圆圆丸.
+圆角词汇集群在 4 和 16px 之间紧密分布，大部分 chrome 为 6–10px。系统在卡片上从不采用平面设计（0px），除非是完全圆润的胶囊形组件，否则不会超过 16px。
 
-### 图片形状
-There is no traditional photography. Visual elements are limited to:
-- **命令-盘式模型** ——完全忠诚. Raycast 用户界面截图 16:9 或 4:3 内侧 `{rounded.xl}` (16px(a) 集装箱。
-- **应用程序图标牌** — 48–64px 平方圆 `{rounded.md}` (8px),显示真实的应用程序图标.
-- **幻象圆圈** — 32–40px 时 间 `{rounded.full}` 用于扩展作者属性。
-- **Hero stripe gradient** — full-bleed wash with no aspect ratio.
+### 摄影几何
+不存在传统摄影。视觉元素仅限于：
+- **命令面板模拟** —— 完整保真度的 Raycast 界面截图，尺寸为 16:9 或 4:3，置于 `{rounded.xl}`（16px）容器内。
+- **应用图标卡片** —— 48–64px 的正方形，尺寸为 `{rounded.md}`（8px），显示真实应用图标。
+- **头像圆圈** —— 32–40px，尺寸为 `{rounded.full}`，用于扩展插件作者署名。
+- **首屏条渐变** —— 全屏填充，无宽高比。
 
 ## 组件与状态
 
@@ -286,222 +270,204 @@ There is no traditional photography. Visual elements are limited to:
 | `footer-section` | `背景色 {colors.canvas} · 文字色 {colors.body} · 排版 {typography.body-sm} · 圆角 {rounded.none} · 内边距 64px 48px` |
 | `link-inline` | `文字色 {colors.on-dark} · 排版 {typography.link-md}` |
 
-**中文初译与保留英文 · 待复核**
-
-> **No hover states documented** per system policy. Each spec covers Default and Active/Pressed only.
+> **根据系统政策，未记录悬停状态**。每个设计规范仅包含默认状态和激活/按下状态。
 
 ### 按钮
 
-**`button-primary`** ——普及性 Raycast 反恐中心
-- Background `{colors.primary}` (white), text `{colors.on-primary}` (black), type `{typography.button-md}`, padding `8px 16px`, height ~36px, rounded `{rounded.md}`.
-- 用于"下载"(Download)sticky top-nav CTA),"Get Pro","Install"——每一个跨表面的初级动作.
-- 国家住在这里 `button-primary-pressed` ——背景暗淡到 `{colors.primary-pressed}`.
+**`button-primary`** —— Raycast 的通用 CTA
+- 背景 `{colors.primary}`（白色），文字 `{colors.on-primary}`（黑色），字体 `{typography.button-md}`，内边距 `8px 16px`，高度约 36px，圆角 `{rounded.md}`。
+- 用于“下载”（固定在顶部导航栏的 CTA）、“获取专业版”、“安装”——所有表面中的每一个主要操作。
+- 按下状态存在于 `button-primary-pressed` — 背景变暗为 `{colors.primary-pressed}`。
 
-**`button-secondary`** — transparent 文本按钮
-- Background transparent, text `{colors.on-dark}`, type `{typography.button-md}`, padding `8px 16px`, height ~36px, rounded `{rounded.md}`.
-- 下划线动作:"签名"(顶部导航),"更多学习~","View on" GitHub".
+**`button-secondary`** — 透明文字按钮
+- 背景透明，文字 `{colors.on-dark}`，字体 `{typography.button-md}`，内边距 `8px 16px`，高度 ~36px，圆角 `{rounded.md}`。
+- 低强调操作：“登录”（顶部导航）、“了解更多 →”、“在 GitHub 查看”。
 
-**`button-tertiary`** 软表面按钮
-- Background `{colors.surface-elevated}`, text `{colors.on-dark}`, type `{typography.button-md}`, padding `8px 16px`, height ~36px, rounded `{rounded.md}`.
-- 中线:"看样演示","视线扩展","管理"的按钮在卡片内部.
+**`button-tertiary`** — 软表面按钮
+- 背景 `{colors.surface-elevated}`，文字 `{colors.on-dark}`，类型 `{typography.button-md}`，内边距 `8px 16px`，高度 ~36px，圆角 `{rounded.md}`。
+- 中等强调：“观看演示”、“查看扩展”、“管理”按钮位于卡片内。
 
 **`button-disabled`**
-- Background `{colors.surface-elevated}`, text `{colors.ash}` — dim utility state.
+- 背景 `{colors.surface-elevated}`，文字 `{colors.ash}` — 显示为浅色的辅助状态。
 
-**`install-button`** ——存储页安装胶囊形.
-- Background transparent with 1px solid `{colors.hairline-strong}` border, text `{colors.on-dark}`, type `{typography.button-md}`, padding `6px 14px`, rounded `{rounded.md}`.
-- 坐在每张店铺扩展卡的右侧边缘,并贴有"Install扩展"的标签.
+**`install-button`** — 店铺页安装胶囊按钮
+- 背景透明，带有 1px 实心 `{colors.hairline-strong}` 边框，文字 `{colors.on-dark}`，字体 `{typography.button-md}`，内边距 `6px 14px`，圆角 `{rounded.md}`。
+- 位于每个店铺扩展卡片的右边缘，标注“安装扩展”。
 
-### 过滤标签芯片( T)
+### 过滤与标签芯片
 
-**`pill-tab`** + **`pill-tab-active`** ——小滤波芯片条
-- 默认 : transparent 文本, 文本 `{colors.body}`类型 `{typography.body-sm}`, 编译 `4px 10px`,四舍五入 `{rounded.full}`.
-- 活动:背景翻转到 `{colors.surface-elevated}`文本中,请输入 `{colors.on-dark}` ——芯片"升降机"由一个表面的notch.
-- 用于商店过滤行("All Expletes","最近添加","Most Popular")和类似分区控件.
+**`pill-tab`** + **`pill-tab-active`** — 小型筛选标签条
+- 默认：背景透明，文字 `{colors.body}`，字体 `{typography.body-sm}`，内边距 `4px 10px`，圆角 `{rounded.full}`。
+- 激活状态：背景变为 `{colors.surface-elevated}`，文字 `{colors.on-dark}` — 标签“抬升”一个界面层级。
+- 用于店铺筛选行（“所有扩展”、“最近添加”、“最受欢迎”）及类似分段控件。
 
-**`badge-pro`** 小型Pro/Plan标签
-- Background `{colors.surface-elevated}`, text `{colors.on-dark-mute}`, type `{typography.caption-sm}`, padding `2px 6px`, rounded `{rounded.xs}`.
-- 内置定价等级卡的"Pro"/"Pro+"/"免费"等级指标.
+**`badge-pro`** — 小型 Pro/计划标签
+- 背景 `{colors.surface-elevated}`，文字 `{colors.on-dark-mute}`，类型 `{typography.caption-sm}`，内边距 `2px 6px`，圆角 `{rounded.xs}`。
+- 价格层级卡片上的行内“Pro”/“Pro+”/“Free”层级标识。
 
-**`badge-info-soft`** ——半透明信息芯片
-- Background `{colors.accent-blue-soft}`, text `{colors.accent-blue}`, type `{typography.caption-sm}`, padding `2px 8px`, rounded `{rounded.xs}`.
-- 稀有的"新"/"Beta"内含标记.
+**`badge-info-soft`** — 透明信息标签
+- 背景 `{colors.accent-blue-soft}`，文字 `{colors.accent-blue}`，类型 `{typography.caption-sm}`，内边距 `2px 8px`，圆角 `{rounded.xs}`。
+- 罕见的“New”/“Beta”行内标签。
 
-### 输入框与表单
+### 输入与表单
 
 **`text-input`** + **`text-input-focused`**
-- Default: background `{colors.surface-elevated}`, text `{colors.on-dark}`, 1px solid `{colors.hairline}`, type `{typography.body-md}`, padding `8px 12px`, height ~36px, rounded `{rounded.md}`.
-- 焦点:同一表面; 1px 边框变为 `{colors.hairline-strong}` ——微妙的亮度而非彩色的戒指.
+- 默认：背景 `{colors.surface-elevated}`，文字 `{colors.on-dark}`，1px 实线 `{colors.hairline}`，类型 `{typography.body-md}`，内边距 `8px 12px`，高度 ~36px，圆角 `{rounded.md}`。
+- 聚焦状态：相同底色；1px 边框变为 `{colors.hairline-strong}` —— 是一种微妙的变亮效果，而非彩色边框。
 
-**`store-search-bar`** ——存储页面搜索字段
-- Background `{colors.surface-elevated}`, text `{colors.on-dark}`, type `{typography.body-md}`, padding `10px 16px`, height ~44px, rounded `{rounded.md}`.
-- 坐在商店页面的顶端,左边有一个放大镜图标,“搜索商店...” 占位符。 其高度略高于标准 。 `text-input`.
+**`store-search-bar`** — 店铺页面搜索框
+- 背景 `{colors.surface-elevated}`，文字 `{colors.on-dark}`，类型 `{typography.body-md}`，内边距 `10px 16px`，高度 ~44px，圆角 `{rounded.md}`。
+- 位于店铺页面首屏主视觉顶部，左侧有放大镜图标，以及“Search the store...”占位文本。高度略大于标准 `text-input`。
 
 ### 卡片与容器
 
-**`command-palette-card`** ——主页首屏指挥-palette模型
-- 集装箱:背景 `{colors.surface}`, 1px 固态 `{colors.hairline}`, 编译 0 (模拟内容填充卡),四舍五入 `{rounded.lg}` 或 `{rounded.xl}` 取决于首屏的大小。
-- Layout: top header strip with macOS traffic-light dots + a search input row, body with a vertical stack of `{component.command-palette-row}` items, bottom-right keycap hint cluster.
+**`command-palette-card`** — 首页主视觉命令面板示意
+- 容器：背景 `{colors.surface}`，1px 实线 `{colors.hairline}`，内边距 0（面板内容填满卡片），圆角 `{rounded.lg}` 或 `{rounded.xl}`，取决于主视觉尺寸。
+- 布局：顶部标题条带，带有 macOS 交通灯圆点 + 一个搜索输入行，主体部分为垂直堆叠的 `{component.command-palette-row}` 项目，底部右角为键帽提示集群。
 
-**`command-palette-row`** + **`command-palette-row-active`** 命令调色板内单行
-- 默认 : transparent 文本, 文本 `{colors.on-dark}` 输入 `{typography.body-md}`, 编译 `6px 10px`,四舍五入 `{rounded.sm}`.
-- Active: background `{colors.surface-card}` (one notch lighter than the surrounding palette card) — the selection state.
-- Each row contains a small app-icon tile + label + optional keycap shortcut at the right edge.
+**`command-palette-row`** + **`command-palette-row-active`** — 命令面板内的单行项
+- 默认：透明背景，文字 `{colors.on-dark}` 使用 `{typography.body-md}`，内边距 `6px 10px`，圆角 `{rounded.sm}`。
+- 激活状态：背景 `{colors.surface-card}`（比周围配色卡片浅一个等级）——表示选中状态。
+- 每行包含一个小的应用图标方块 + 标签 + 可选的键位快捷键位于右侧边缘。
 
-**`feature-card-dark`** ——标准产品特色卡.
-- 集装箱:背景 `{colors.surface}`, 1px 固态 `{colors.hairline}`, 编译 `{spacing.xl}` (24px),四舍五入 `{rounded.lg}`.
-- 用于 2- 或 说 3- 家庭和专题网页上的网格——将一个小产品模拟或应用相机排成一排,并附有体型副本和“更多学习” `{component.button-secondary}`.
+**`feature-card-dark`** — 标准产品功能卡片
+- 容器：背景 `{colors.surface}`，1px 实心 `{colors.hairline}`，内边距 `{spacing.xl}`（24px），圆角 `{rounded.lg}`。
+- 用于首页和功能页上的 2 或 3 列布局 —— 将小型产品预览图或应用图标行与正文内容及“了解更多 →”`{component.button-secondary}` 配对。
 
-**`feature-card-elevated`** — slightly-elevated variant
-- Same chrome as `feature-card-dark` but background flips to `{colors.surface-elevated}` — used to break visual rhythm in alternating feature rows.
+**`feature-card-elevated`** — 略微抬升的变体
+- 与 `feature-card-dark` 相同的边框样式，但背景变为 `{colors.surface-elevated}` —— 用于交替功能行中打破视觉节奏。
 
-**`store-extension-card`** ——存储页扩展卡
-- 集装箱:背景 `{colors.surface}`, 1px 固态 `{colors.hairline}`, 编译 `{spacing.lg}` (16px),四舍五入 `{rounded.md}`.
-- 版式 : 48px `{component.app-icon-tile}` 左侧,名称的垂直堆栈+代理作者元数据+ 1- 中心线条描述, `{component.install-button}` 右侧边缘
+**`store-extension-card`** — 店铺页扩展卡片
+- 容器：背景 `{colors.surface}`，1px 实心 `{colors.hairline}`，内边距 `{spacing.lg}`（16px），圆角 `{rounded.md}`。
+- 布局：左侧 48px `{component.app-icon-tile}`，中间垂直堆叠产品名称 + 作者元数据 + 1 行描述，右侧边缘 `{component.install-button}`。
 
-**`pricing-tier-card`** ——定价计划卡(默认等级).
-- 集装箱:背景 `{colors.surface}`, 1px 固态 `{colors.hairline}`, 编译 `{spacing.xl}` (24px),四舍五入 `{rounded.lg}`.
-- Layout: tier name in `{typography.heading-xl}` (24px), price in larger numeric in `{typography.display-lg}`, body description in `{typography.body-lg}`, CTA `{component.button-primary}` (or `{component.button-secondary}` for free tier), feature checklist with `✓` glyphs.
+**`pricing-tier-card`** — 价格计划卡片（默认层级）
+- 容器：背景 `{colors.surface}`，1px 实心 `{colors.hairline}`，内边距 `{spacing.xl}`（24px），圆角 `{rounded.lg}`。
+- 布局：层级名称使用 `{typography.heading-xl}`（24px），价格以较大数字显示在 `{typography.display-lg}`，正文描述在 `{typography.body-lg}`，CTA `{component.button-primary}`（或 `{component.button-secondary}` 用于免费层级），功能清单包含 `✓` 图标。
 
-**`pricing-tier-card-featured`** 中间的“Pro”等级
-- 同样的界面框架,但背景翻转到 `{colors.surface-elevated}` (一个noch打火机)——唯一能将突出的等级与周围的牌区分开的视觉提示.
+**`pricing-tier-card-featured`** — 中间“Pro”特色层级
+- 相同的边框但背景翻转为 `{colors.surface-elevated}`（亮度降低一个等级）—— 唯一区分特色层级与周围卡片的视觉提示。
 
-**`hero-stripe-band`** ——主页红字首屏. stripe 渐变
-- Background `{colors.canvas}` with three diagonal red stripes layered across the top half (`{colors.hero-stripe-start}` → `{colors.hero-stripe-end}`).
-- Padding `{spacing.section}` 96px vertical / 48px horizontal, rounded `{rounded.none}`.
-- 将主角头条带入 `{typography.display-xl}` 和单曲 `{component.button-primary}` "下载"CTA.
+**`hero-stripe-band`** — 首页首屏主视觉，带有红色条纹渐变
+- 背景 `{colors.canvas}`，顶部一半叠加三条对角红色条纹（`{colors.hero-stripe-start}` → `{colors.hero-stripe-end}`）。
+- 内边距 `{spacing.section}` 96px 垂直 / 48px 水平，圆角 `{rounded.none}`。
+- 包含首屏标题文字 `{typography.display-xl}` 和一个单个 `{component.button-primary}` “下载” 主操作按钮。
 
 ### 装饰性
 
-**`app-icon-tile`** ——小额 48px 平方应用程序图标
-- Background `{colors.surface-card}`, padding 0 (icon fills the tile), rounded `{rounded.md}`, size 48×48.
-- 用于命令-palette行和存储扩展卡.
+**`app-icon-tile`** — 小型 48px 方形应用图标
+- 背景 `{colors.surface-card}`，内边距 0（图标填满卡片区域），圆角 `{rounded.md}`，尺寸 48×48。
+- 用于命令面板行和商店扩展卡片中。
 
 **`app-icon-tile-large`** — 64px 特性变体
-- 相同但时间 64×64。用于特别的商店卡和主页首屏插图行。
+- 相同但尺寸为 64×64。用于特色商店卡片和首页主视觉插画行中。
 
-**`keycap`** ——键盘快捷键
-- Background `{colors.surface-card}` with a subtle linear gradient `{colors.key-bg-start}` → `{colors.key-bg-end}`, text `{colors.body}` in `{typography.caption-md}`, padding `1px 6px`, height ~20px, rounded `{rounded.xs}`.
-- 线性命令- palette 快捷键提示 `⌘ K`, `⏎`, `Esc`。“物理键”的签名在平面暗布上产生感觉。
+**`keycap`** — 键盘快捷键图标
+- 背景 `{colors.surface-card}`，带有微妙的线性渐变 `{colors.key-bg-start}` → `{colors.key-bg-end}`，文字 `{colors.body}` 使用 `{typography.caption-md}` 字体，内边距 `1px 6px`，高度约 20px，圆角 `{rounded.xs}`。
+- 用于内联命令面板快捷键提示，如 `⌘ K`、`⏎`、`Esc`。在纯黑色背景上呈现“物理按键”的质感。
 
 ### 导航
 
 **`primary-nav`**
-- Background `{colors.canvas}`, text `{colors.on-dark}`, height ~56px, type `{typography.body-sm-strong}`, rounded `{rounded.none}`, with a 1px `{colors.hairline}` bottom rule.
-- Layout (desktop): Raycast wordmark at left, centered nav cluster ("Pro · AI · Store · Manual · Changelog · Blog · Pricing"), right cluster (Sign in link + the always-white `{component.button-primary}` "Download" CTA pill).
+- 背景 `{colors.canvas}`，文字 `{colors.on-dark}`，高度约 56px，字体 `{typography.body-sm-strong}`，圆角 `{rounded.none}`，底部带有 1px `{colors.hairline}` 边线。
+- 布局（桌面端）：左侧为 Raycast 字样标志，中间对齐的导航集群（“Pro · AI · Store · Manual · Changelog · Blog · Pricing”），右侧集群（登录链接 + 始终为白色 `{component.button-primary}` 的“下载”操作按钮胶囊）。
 
-**顶部导航( 移动)**
-- 汉堡菜单图标左侧, Raycast 中点为“ Download” 白色 CTA 胶囊形。 初等导航崩溃为从左侧滑动的全屏抽屉。
+**顶部导航（移动端）**
+- 左侧为汉堡菜单图标，中央为 Raycast 字样标志，右侧为“下载”白色操作按钮胶囊。主导航折叠为一个全屏抽屉，从左侧滑出。
 
-### Footer
+### 页脚
 
 **`footer-section`**
-- Background `{colors.canvas}`, text `{colors.body}` in `{typography.body-sm}`, padding `64px 48px`, with a 1px `{colors.hairline}` top rule.
-- Layout: 6-column horizontal link grid (Product · Core Features · Top Extensions · Company · Community · By Raycast) with column headers in `{typography.body-sm-strong}` `{colors.on-dark}` and link lists in `{typography.body-sm}` `{colors.body}`.
-- Bottom row: small Raycast wordmark + a subscribe newsletter input field with `{component.button-primary}` "Subscribe" at the right.
-- 脚步乐队的顶部有一道微弱的红色 stripe- 渐渐重复——小回声 首屏的对角 stripe 即时.
+- 背景 `{colors.canvas}`，文字 `{colors.body}`，使用 `{typography.body-sm}` 字体，内边距 `64px 48px`，带有 1px `{colors.hairline}` 的顶部分隔线。
+- 布局：6 列横向链接网格（产品 · 核心功能 · 热门扩展 · 公司 · 社区 · Raycast 旗下）；列标题使用 `{typography.body-sm-strong}` `{colors.on-dark}` 字体，链接列表使用 `{typography.body-sm}` `{colors.body}` 字体。
+- 底部行：小型 Raycast 字样标志 + 一个订阅新闻通讯输入框，右侧为 `{component.button-primary}` “订阅”。
+- 页脚区域最顶部有一条细微的红色渐变条纹重复——是首屏对角条纹主题的微弱呼应。
 
-### 内置
+### 行内
 
-**`link-inline`** ——体质-导引主机链接.
-- `{colors.on-dark}` 文本默认不下划线; 突出点下划线。 内置体链接是全白的, 而不是一种锡色的强调色颜色, 使深色页面底色保持纯度。
+**`link-inline`** — 正文段落中的锚点链接
+- 默认无下划线的 `{colors.on-dark}` 文字；聚焦时添加下划线。行内正文链接为纯白色，而非带色调的强调色，以保持深色背景在色调上的纯净。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到快捷启动时，保持“近黑细线命令面板”的视觉层次。用于海报画廊前，先复核信息密度与主操作的可见性。
 
+### 做
+- 整个网站统一渲染为连续的深色模式。系统中不存在浅色主题变体。
+- 使用 `{colors.primary}`（白色胶囊形）作为每一个主操作按钮。没有第二种主色——白色就是品牌行动。
+- 从界面底色梯度中构建层级（`{colors.canvas}` → `{colors.surface}` → `{colors.surface-elevated}` → `{colors.surface-card}`），永远不要使用阴影。
+- 在正文元素上启用 `font-feature-settings: "calt", "kern", "liga", "ss03"`。ss03 替代版 `g` 是品牌标识的一部分。
+- 将 `{component.command-palette-card}` 的 mockup 固定为首屏的承重视觉。真实 Raycast UI 是品牌。
+- 在正文中使用 `{component.keycap}` 字形以指示键盘快捷键。微妙的键位背景渐变（`{colors.key-bg-start}` → `{colors.key-bg-end}`）是品牌唯一的“深度”装饰。
+- 仅在首屏带中使用 `{colors.hero-stripe-start}` → `{colors.hero-stripe-end}` 红色渐变一次，每页仅一次。绝不在页面更深层处重复条形渐变。
+- 仅在扩展功能和特性插图内部使用饱和类别强调色（`{colors.accent-yellow}`、`{colors.accent-red}`、`{colors.accent-green}`、`{colors.accent-blue}`）——绝不用于 Chrome 按钮或文本。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 将整个站点以一个连续的暗模式渲染。 系统中没有光变体 。
-- Use `{colors.primary}` (white pill) for every primary CTA. There is no second primary color — white IS the brand action.
-- 建造从表面颜色梯度的高度(`{colors.canvas}` → `{colors.surface}` → `{colors.surface-elevated}` → `{colors.surface-card}`永远不要从阴影中消失
-- 启用 `font-feature-settings: "calt", "kern", "liga", "ss03"` 身体元素上,这些ss03 备选 `g` 也是品牌身份的一部分。
-- 锁定 a `{component.command-palette-card}` 装作首屏的影像 真实的 Raycast 联合调查局是品牌。
-- 使用 `{component.keycap}` 格言内含以指示键盘快捷键。 subtle key- bg 梯度(`{colors.key-bg-start}` → `{colors.key-bg-end}`)是该品牌唯一的"深度"装饰.
-- 准备金 `{colors.hero-stripe-start}` → `{colors.hero-stripe-end}` 首屏乐队每页红色梯度精确一次。 永远不要重复 stripe 页面中更深的梯度。
-- 使用饱和类强调色( S)`{colors.accent-yellow}`, `{colors.accent-red}`, `{colors.accent-green}`, `{colors.accent-blue}`)只使用内部扩展和特征插图——从不使用界面框架按钮或文本.
-
-### 应避免的做法
-- Don't introduce a light mode. The system is dark-only by design.
-- Don't add drop shadows on cards. Elevation is built from the surface ladder, not from shadows.
-- Don't replace `{colors.primary}` (white) with a tinted accent for the primary CTA. Pure white is the brand action color.
-- Don't use the saturated accent colors (`{colors.accent-yellow}`, `{colors.accent-red}`, `{colors.accent-green}`, `{colors.accent-blue}`) on text, buttons, or chrome surfaces. They belong inside extension illustrations.
-- Don't repeat the hero stripe gradient outside the top hero band. The one-band rule is the system's restraint.
-- Don't use Inter without the `ss03` feature flag enabled. The chrome will lose its signature voice.
-- Don't pad cards with 32px+ on all sides. The system runs tight at 16–24px in-card padding.
+### 不做
+- 不引入浅色模式。系统从设计上仅支持深色模式。
+- 不在卡片上添加阴影效果。层级效果由表面色阶构建，而非通过阴影实现。
+- 不将 `{colors.primary}`（白色）替换为带色调的强调色作为主操作按钮。纯白色是品牌行动色。
+- 不要在文本、按钮或chrome表面使用饱和的强调色（`{colors.accent-yellow}`、`{colors.accent-red}`、`{colors.accent-green}`、`{colors.accent-blue}`）。这些颜色应用于扩展插件的视觉表现中。
+- 不要在首屏主视觉带之外重复使用首屏条渐变。单带规则是系统的限制。
+- 不要在 `ss03` 特性标志未启用的情况下使用 Inter 字体。Chrome 将失去其独特的声音。
+- 不要在卡片的四周边距都添加 32px+。系统在卡片内部的边距控制在 16 至 24px 之间。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| ultrawide | 1920px+ | Content max-width holds at 1240px; outer gutters grow to ~80px |
-| desktop-large | 1440px | Default — 3-up pricing grid, 2-up store extension grid |
-| desktop | 1280px | Same with narrower outer gutters |
-| desktop-small | 1024px | 3-up pricing collapses to 2+1; primary nav remains horizontal |
-| tablet | 768px | Pricing → 1-up stacked; primary nav becomes hamburger drawer |
-| mobile | 480px | Single-column everything; hero `{typography.display-xl}` scales 64px → ~36px |
-| mobile-narrow | 320px | Section padding tightens to 48px |
+| ultrawide | 1920px+ | 内容最大宽度保持在 1240px；外侧栏间距扩展至 ~80px |
+| desktop-large | 1440px | 默认 — 3 及以上为定价网格，2 及以上为商店扩展网格 |
+| desktop | 1280px | 与更窄的外侧栏间距相同 |
+| desktop-small | 1024px | 3 及以上定价坍缩至 2+1；主导航保持横向 |
+| tablet | 768px | 定价 → 1 及以上堆叠；主导航变为汉堡菜单抽屉 |
+| mobile | 480px | 所有内容为单列；首屏 `{typography.display-xl}` 尺寸缩放至 64px → ~36px |
+| mobile-narrow | 320px | 段落边距收紧至 48px |
 
-### 触控区域
-All interactive elements meet WCAG AA at 36px+. `{component.button-primary}` and `{component.button-tertiary}` sit at 36px height with 16px padding. `{component.text-input}` sits at 36px. `{component.store-search-bar}` sits at 44px (above AAA). `{component.pill-tab}` is ~24–28px height with 10px padding extending to 36–40px tappable via inline padding (above AA but below AAA — intentional, the chips are compact). `{component.install-button}` sits at ~32px height with 14px padding.
+### 触摸目标
+所有交互元素符合 WCAG AA 标准 36px+。`{component.button-primary}` 和 `{component.button-tertiary}` 高度为 36px，内边距为 16px。`{component.text-input}` 高度为 36px。`{component.store-search-bar}` 高度为 44px（高于 AAA）。`{component.pill-tab}` 高度约为 24–28px，内边距为 10px，延伸至 36–40px，通过内边距实现可点击（高于 AA 但低于 AAA —— 故意设计，芯片布局紧凑）。`{component.install-button}` 高度约为 ~32px，内边距为 14px。
 
-### 窄屏布局调整
-- **初等导航 :** 桌面水平组 – 平板汉堡抽屉 768px。白色的“下载”CTA在每一个断点都保持可见。
-- **首屏命令- palette 模拟:** 桌面全真性 2- 列,左侧有副本 + 右侧有模拟 + 平板堆放,下方有模拟 + 移动模拟天平下至 ~80% 宽度。
-- **存储扩展名 grid:** 2-up → 1-up at tablet.
-- **定价等级 grid:** 3-up → 2+1 at desktop-small → 1-up stacked at tablet.
-- **比较表:** 桌面全数 5-栏 ~ 平板横向卷轴 ~ 移动垂直卡堆每张卡有一层.
-- **Footer:** 6-up link columns → 3-up at tablet → 2-up at mobile-landscape → 1-up at mobile.
-- **科 科 padding:** `{spacing.section}` (96px(台式计算机) – 64px 平板电脑 48px 移动。
-- **Hero headline:** `{typography.display-xl}` (64px) at desktop, scaling 56px / 44px / 36px down the breakpoint stack.
+### 压缩策略
+- **主导航栏：** 桌面端水平集群 → 平板端折叠菜单抽屉 768px。白色“下载”操作按钮在所有断点均保持可见。
+- **首屏命令面板示意：** 桌面端全保真 2 列布局，左侧为文案 + 右侧为示意 → 平板端垂直堆叠，示意位于文案下方 → 移动端示意缩放至约 ~80% 宽度。
+- **商店扩展网格：** 2 及以上设备 → 1 及以上设备在平板端。
+- **定价层级网格：** 3 及以上设备 → 2+1 在桌面小屏端 → 1 及以上设备在平板端堆叠。
+- **对比表格：** 桌面端全 5 列布局 → 平板端水平滚动 → 移动端垂直卡片堆叠，每张卡片对应一个层级。
+- **页脚：** 6 及以上设备链接列 → 平板端 3 列 → 移动端横屏端 2 列 → 移动端 1 列。
+- **区块内边距：** `{spacing.section}`（96px）在台式机 → 64px 在平板 → 48px 在移动端。
+- **首屏标题：** 桌面端为 `{typography.display-xl}`（64px），随断点层级按 56px / 44px / 36px 缩放。
 
-### 图片适配
-系统里唯一的"形象"是产品 Raycast UI 截图和小型app-icon 资产 :
-- **命令-盘式模型** 与容器一起流动的缩放; 产品内UI本身对每个断点具有响应性和重置性。
-- **缩写** 留在原地 继续 48–64px fixed 大小,在每一断点上;它们用软的行块,以较窄的宽度包裹。
-- **首屏们 stripe 渐变** 留在首屏乐队的顶端 与每一个断点 stripe 角度保留。
+### 图片行为
+系统中唯一的“视觉元素”是产品内的 Raycast UI 截图和小型应用图标资产：
+- **命令面板示意图** 随容器动态缩放；产品内 UI 本身是响应式的，并在每个断点处重新渲染。
+- **应用图标卡片** 在每个断点处始终保持 48–64px 的固定尺寸；它们以灵活的行形式排列，当宽度变窄时自动换行。
+- **首屏条形渐变** 在每个断点处始终位于首屏区域顶部，且条形角度保持不变。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次聚焦一个组件。 调用其 YAML 条目并验证每个属性解析 。
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.md}`)——不要用句子解释.
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后 - `broken-ref`, `contrast-ratio`,以及 `orphaned-tokens` 自动发出警告。
-4. 添加新的变体作为单独的组件条目( Q)`-pressed`, `-disabled`, `-active`()——不要把他们埋在传言里.
-5. 默认正文为 `{typography.body-md}` (16px / 400 / 1.6; 伸缩范围 `{typography.body-strong}` 用于强调; 储备金 `{typography.display-xl}` 严格来说是首屏乐队的
-6. Keep `{colors.primary}` (white CTA pill) scarce per viewport — at most one solid white pill per fold.
-7. When introducing a new component, ask whether it can be expressed with the existing surface-ladder + 8px-radius + ss03-Inter vocabulary before adding new tokens. The system's strength is that it almost never needs new ones.
+1. 一次只聚焦一个组件。提取其 YAML 配置并验证每个属性均能正确解析。
+2. 直接引用组件名称和令牌（`{colors.primary}`, `{component.button-primary-pressed}`, `{rounded.md}`）—— 不作同义改写。
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md` — `broken-ref`、`contrast-ratio` 和 `orphaned-tokens` 警告自动标记问题。
+4. 新增变体作为独立组件条目（`-pressed`、`-disabled`、`-active`）添加——不要将其嵌套在正文内容中。
+5. 默认正文使用 `{typography.body-md}`（16px / 400 / 1.6）；需要强调时使用 `{typography.body-strong}`；严格保留 `{typography.display-xl}` 仅用于首屏区域。
+6. 每个视口内保持 `{colors.primary}`（白色 CTA 胶囊）的稀有性——每个折叠区域最多一个实心白色胶囊。
+7. 引入新组件时，先询问是否能使用现有的界面层级 + 8px-半径 + ss03-Inter 字体词汇来表达，再添加新 token。系统的强大之处在于几乎无需新增 token。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- **Mobile screenshots not captured** — responsive behavior synthesizes Raycast's mobile pattern (hamburger drawer, single-column grid, hero downscale) from desktop evidence and the breakpoint stack.
-- **Hover states not documented** by system policy. Raycast's in-product app has rich hover behavior on command-palette rows that this document doesn't capture.
-- **产品中的应用界面框架** (实际数) Raycast 运行于macOS上的发射装置)在营销截图中被引用,但没有作为单独的UI系统在这里被记录. 营销网站被记录;产品内应用表面是它自己的设计系统.
-- **黑暗模式是唯一模式** ——在捕获的表面没有光变.
-- **Form validation states** beyond the focused-input border treatment are not present in the captured surfaces.
-- **认证的界面框架** (账号仪表板,计费设置,团队管理)不包含在抓取的页面中.
+- **移动端截图未捕获** — 响应式行为基于桌面证据和断点堆栈，合成 Raycast 的移动端模式（汉堡菜单、单列网格、首屏缩放）。
+- **悬停状态未被系统政策记录**。Raycast 产品内的命令面板行具有丰富的悬停交互，本文件未涵盖这些内容。
+- **产品内应用边框**（实际运行在 macOS 上的 Raycast 启动器）在营销截图中被引用，但在此未作为独立 UI 系统进行文档化。营销网站有相关记录；产品内应用界面是其自身的设计系统。
+- **仅存在深色模式** — 捕获的界面中不存在亮色模式。
+- **表单验证状态** 除聚焦输入框边框处理外，其余状态均未出现在捕获的界面中。
+- **认证边框**（账户仪表盘、账单设置、团队管理）未包含在捕获的页面中。
 
 ## 设计词元原值
 

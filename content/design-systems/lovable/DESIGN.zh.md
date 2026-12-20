@@ -1,30 +1,26 @@
 # Lovable · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　把输入框放在奶油色空白区中央。轻描边收拢生成结果，控制区保留柔和圆角。
 
+Lovable 的网站通过克制展现出温暖。整个页面置于一种奶油色、羊皮纸色调的背景上（`#f7f4ed`），立即与大多数开发者工具网站常见的冷白色调区分开来。这并非为了简约而简约——这是一种刻意的选择，旨在显得亲切，近乎手写风格，如同一本精心制作的笔记本。这种接近黑色的文字（`#1c1c1c`）与温暖的奶油背景形成对比，视觉对比度适中，既舒适又保持清晰可读。
 
+自定义的 Camera Plain Variable 字体是系统的核心武器。不同于传达“科技公司”感的几何无衬线字体，Camera Plain 拥有更人性化的温暖——末端略带圆润、曲线自然，阅读节奏舒适。在显示尺寸（48px–60px）下，使用字重 600，并采用强烈的负字距（-0.9px 到 -1.5px），将标题压缩成自信、有编辑感的陈述。该字体以 `ui-sans-serif, system-ui` 作为备用字体，承认定制字体承载了品牌个性。
 
-**中文初译与保留英文 · 待复核**
+Lovable 视觉系统独特之处在于其基于透明度的深度模型。不同于传统灰度层级，该系统通过在不同透明度下调节 `#1c1c1c`（0.03、0.04、0.4、0.82–0.83）来构建统一的色调范围。页面上的每一种灰色在技术上都属于同一色相——只是透明度不同。这种视觉一致性几乎无法通过随意设定的十六进制值实现。边框系统也遵循这一原则：`1px solid #eceae4` 用于轻度分隔，`1px solid rgba(28, 28, 28, 0.4)` 用于更强的交互边界。
 
-Lovable's website radiates warmth through restraint. The entire page sits on a creamy, parchment-toned background (`#f7f4ed`) that immediately separates it from the cold-white conventions of most developer tool sites. This isn't minimalism for minimalism's sake — it's a deliberate choice to feel approachable, almost analog, like a well-crafted notebook. The near-black text (`#1c1c1c`) against this warm cream creates a contrast ratio that's easy on the eyes while maintaining sharp readability.
-
-定制的相机平面变形器是系统的秘密武器,与信号"科技公司"的几何色素分离器不同,相机平面具有人文主义的温暖性——略微圆形终端,有机曲线,以及舒适的读取节奏. at example systems ()48px–60px),字重 600 带有强烈的负数 letter-spacing (-0.9px 改为: -1.5px)将头条压缩为自信的,编辑性的声明. `ui-sans-serif, system-ui` 承认定制型号带有品牌个性
-
-何谓 Lovable视觉系统的独特之处在于它的不透明驱动深度模型。系统不是使用传统的灰色尺度,而是调制 `#1c1c1c` 不同不透明(0.03, 0.04, 0.4, 0.82–0.83) 创建统一的直肠范围。页面上每个灰色的阴影在技术上都是一样的——只是大致 transparent。这创造了一种视觉一致性,用任意的六极值几乎不可能实现。边框系统也遵循了这样的标准: `1px solid #eceae4` 光分和光分 `1px solid rgba(28, 28, 28, 0.4)` 以更强大的交互边界。
-
-**关键特征 :**
-- 温暖的羊皮纸背景( E) :`#f7f4ed`)——不是白色,不是白米,是一种有意的奶油,感觉自己是亲手挑选的.
-- 摄影机平面变形 带有人文主义的温暖和编辑 letter-spacing 显示大小
-- Opacity-driven color system: all grays derived from `#1c1c1c` at varying transparency levels
-- 按钮上的嵌入阴影技术 : `rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset`
-- 温暖的中性边框调色板 : `#eceae4` 以微妙的言语发誓, `rgba(28,28,28,0.4)` 用于交互式要素
-- Full-pill radius (`9999px`) used extensively for action buttons and icon containers
-- 焦点状态使用 `rgba(0,0,0,0.1) 0px 4px 12px` 影子,用于软的,温暖的强调
-- 阴影/ 井 + Radix UI 组件原始,带有 Tailwind CSS 工具样式
+**关键特性：**
+- 温暖的羊皮纸背景（`#f7f4ed`）——不是白色，也不是米色，是一种刻意选择的奶油色
+- Camera Plain Variable 字体，具备人文气息，且在显示尺寸下采用编辑类字符间距
+- 基于透明度的色彩系统：所有灰色均源自 `#1c1c1c`，通过不同透明度层级生成
+- 按钮采用内嵌阴影技术：`rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset`
+- 温和中性边框配色：`#eceae4` 用于细微边框，`rgba(28,28,28,0.4)` 用于交互元素
+- 全胶囊圆角（`9999px`）被广泛应用于操作按钮和图标容器
+- 聚焦状态使用 `rgba(0,0,0,0.1) 0px 4px 12px` 阴影，实现柔和温暖的强调效果
+- shadcn/ui + Radix UI 组件基础元素，搭配 Tailwind CSS 工具类样式
 
 ## 配色
 
@@ -40,32 +36,30 @@ Lovable's website radiates warmth through restraint. The entire page sits on a c
 | `palette-6` | `#eceae4` | `原文色板` |
 | `palette-7` | `#3b82f6` | `原文色板` |
 
-**中文初译与保留英文 · 待复核**
+### 主要颜色
+- **奶油色** (`#f7f4ed`): 首页背景、卡片底色、按钮底色。基础色——温暖、纸质感、人性化。
+- **炭灰** (`#1c1c1c`): 主要文字、标题、深色按钮背景。并非纯黑——带有有机的温暖感。
+- **米白** (`#fcfbf8`): 深色背景上的按钮文字、细微高光。几乎与纯白无法区分。
 
-### 主要
-- **奶油** (`#f7f4ed`:页背景,卡片表面,按钮表面,基座——温,纸状,人.
-- **Charcoal** (`#1c1c1c`): Primary text, headings, dark button backgrounds. Not pure black — organic warmth.
-- **脱白** (`#fcfbf8`: 暗背景上的按钮文字,微妙的突出,几乎可以与纯白色区分.
+### 中性色阶（基于透明度）
+- **炭灰 100%** (`#1c1c1c`): 主要文字、标题、深色表面。
+- **炭灰 83%** (`rgba(28,28,28,0.83)`): 强调的次要文字。
+- **炭灰 82%** (`rgba(28,28,28,0.82)`): 正文内容。
+- **浅灰** (`#5f5f5d`): 次要文字、描述、标题副文本。
+- **炭灰 40%** (`rgba(28,28,28,0.4)`): 交互边框、按钮轮廓。
+- **炭灰 4%** (`rgba(28,28,28,0.04)`): 微弱悬停背景、细微色调变化。
+- **炭灰 3%** (`rgba(28,28,28,0.03)`): 几乎不可见的叠加层、背景深度。
 
-### Neutral Scale (Opacity-Based)
-- **Charcoal 100%** (`#1c1c1c`): Primary text, headings, dark surfaces.
-- **木炭矿 83%** (`rgba(28,28,28,0.83)`: 强辅文.
-- **木炭矿 82%** (`rgba(28,28,28,0.82)`: 身体副本.
-- **静音灰** (`#5f5f5d`: 副文本,说明,标题.
-- **木炭矿 40%** (`rgba(28,28,28,0.4)`: 交互式边框,按钮大纲.
-- **木炭矿 4%** (`rgba(28,28,28,0.04)`: 细细的徘徊背景,微调.
-- **木炭矿 3%** (`rgba(28,28,28,0.03)`:几乎可以看见的覆面,背景深度.
+### 表面与边框
+- **浅奶油色** (`#eceae4`): 卡片边框、分隔线、图片轮廓。温暖的分隔线。
+- **奶油色表面** (`#f7f4ed`): 卡片背景、区域填充——与页面背景相同，实现无缝融合。
 
-### 表面边框( B)
-- **浅色奶油** (`#eceae4`:卡边框,分隔符,图像轮廓. 暖分隔符线.
-- **凝胶表面** (`#f7f4ed`:卡片背景,部分填充——与无缝集成的页面背景相同.
+### 交互状态
+- **环形蓝色** (`#3b82f6` 在 50% 透明度): `--tw-ring-color`，Tailwind 悬停环。
+- **聚焦阴影** (`rgba(0,0,0,0.1) 0px 4px 12px`): 聚焦与激活状态的阴影 — 温和、温暖、柔和扩散。
 
-### 交互式
-- **环蓝** (`#3b82f6` 时 间 50% 透明度 : `--tw-ring-color`尾风焦点戒指
-- **聚焦阴影** (`rgba(0,0,0,0.1) 0px 4px 12px`:焦与活性状态阴影——柔软,温暖,分散.
-
-### 内置阴影
-- **按钮设置** (`rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.05) 0px 1px 2px 0px`: 暗按钮上的多层签名内置阴影.
+### 内嵌阴影
+- **按钮内嵌** (`rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.05) 0px 1px 2px 0px`): 暗色按钮上的标志性多层内嵌阴影。
 
 ## 字体排版
 
@@ -75,35 +69,33 @@ Lovable's website radiates warmth through restraint. The entire page sits on a c
 |---|---|---|---|---|---|
 | `heading` | `Camera Plain Variable` | `48px` | `600` | `1.0` | `-1.2px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **主要**: `Camera Plain Variable`,带有后退: `ui-sans-serif, system-ui`
-- **字重范围**: 400 (身体/阅读), 480 (特别展示), 600 (标题/强调)
-- **特性**: 具有连续字重轴的可变字体——允许微调中间字重,如 480.
+- **主要样式**: `Camera Plain Variable`，备用方案: `ui-sans-serif, system-ui`
+- **字重范围**: 400（正文/阅读），480（特殊显示），600（标题/强调）
+- **特性**: 可变字体，支持连续字重轴 — 可精细调节中间字重，如 480。
 
-### 字号层级
+### 层级
 
-| Role | Font | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字体 | 大小 | 字重 | 行高 | 字间距 | 说明 |
 |------|------|------|--------|-------------|----------------|-------|
-| Display Hero | Camera Plain Variable | 60px (3.75rem) | 600 | 1.00–1.10 (tight) | -1.5px | Maximum impact, editorial |
-| Display Alt | Camera Plain Variable | 60px (3.75rem) | 480 | 1.00 (tight) | normal | Lighter hero variant |
-| Section Heading | Camera Plain Variable | 48px (3.00rem) | 600 | 1.00 (tight) | -1.2px | Feature section titles |
-| Sub-heading | Camera Plain Variable | 36px (2.25rem) | 600 | 1.10 (tight) | -0.9px | Sub-sections |
-| Card Title | Camera Plain Variable | 20px (1.25rem) | 400 | 1.25 (tight) | normal | Card headings |
-| Body Large | Camera Plain Variable | 18px (1.13rem) | 400 | 1.38 | normal | Introductions |
-| Body | Camera Plain Variable | 16px (1.00rem) | 400 | 1.50 | normal | Standard reading text |
-| Button | Camera Plain Variable | 16px (1.00rem) | 400 | 1.50 | normal | Button labels |
-| Button Small | Camera Plain Variable | 14px (0.88rem) | 400 | 1.50 | normal | Compact buttons |
-| Link | Camera Plain Variable | 16px (1.00rem) | 400 | 1.50 | normal | Underline decoration |
-| Link Small | Camera Plain Variable | 14px (0.88rem) | 400 | 1.50 | normal | Footer links |
-| Caption | Camera Plain Variable | 14px (0.88rem) | 400 | 1.50 | normal | Metadata, small text |
+| 首屏主视觉 | 相机平滑可变字体 | 60px (3.75rem) | 600 | 1.00–1.10（紧凑） | -1.5px | 最大冲击力，编辑类内容 |
+| 替代主视觉 | 相机平滑可变字体 | 60px (3.75rem) | 480 | 1.00（紧凑） | normal | 更轻盈的主视觉变体 |
+| 小节标题 | 相机平滑可变字体 | 48px (3.00rem) | 600 | 1.00（紧凑） | -1.2px | 特色小节标题 |
+| 副标题 | 相机平滑可变字体 | 36px (2.25rem) | 600 | 1.10（紧凑） | -0.9px | 副小节内容 |
+| 卡片标题 | 相机平滑可变字体 | 20px (1.25rem) | 400 | 1.25（紧凑） | normal | 卡片标题 |
+| 大正文 | 相机平滑可变字体 | 18px (1.13rem) | 400 | 1.38 | normal | 引言内容 |
+| 正文 | 相机平滑可变字体 | 16px (1.00rem) | 400 | 1.50 | normal | 标准阅读文本 |
+| 按钮 | Camera Plain Variable | 16px (1.00rem) | 400 | 1.50 | 正常 | 按钮文字 |
+| 小按钮 | Camera Plain Variable | 14px (0.88rem) | 400 | 1.50 | 正常 | 紧凑型按钮 |
+| 链接 | Camera Plain Variable | 16px (1.00rem) | 400 | 1.50 | 正常 | 下划线装饰 |
+| 小链接 | Camera Plain Variable | 14px (0.88rem) | 400 | 1.50 | 正常 | 页脚链接 |
+| 标题字 | Camera Plain Variable | 14px (0.88rem) | 400 | 1.50 | 正常 | 元数据，小字号文本 |
 
-### 原则
-- **温暖的人文主义声音**: 相机平面变量 Lovable 稍微圆形的终端和有机曲线与大多数开发者工具所用的尖锐几何色的桑斯-塞里夫相对应。
-- **Variable weight as design tool**: The font supports continuous weight values (e.g., 480), enabling nuanced hierarchy beyond standard weight stops. Weight 480 at 60px creates a display style that feels lighter than semibold but stronger than regular.
-- **缩放**: 标题使用负数 letter-spacing (-0.9px 改为: -1.5px)用于编辑效果. 身体文本保持正常的跟踪,以方便阅读.
-- **双重, 清晰的角色**: 400 (体/UI/链接/按钮)和 600 (头部/下划线) 狭重范围通过大小和间距产生层次,而不是字重变化.
+### 排版原则
+- **温暖的人文语气**：Camera Plain Variable 为 Lovable 带来了亲切的人格特质。略微圆润的末端和有机曲线，与大多数开发者工具采用的锐利几何无衬线字体形成鲜明对比。
+- **可变字重作为设计工具**：该字体支持连续的字重值（例如 480），能够在标准字重断点之外实现更细腻的层级表达。字重 480 在 60px 处形成一种既比粗体轻、又比常规更有力的显示风格。
+- **在大尺寸下的压缩效果**：标题采用负字距（-0.9px 到 -1.5px）以增强编辑效果。正文文本保持正常字距，确保阅读舒适。
+- **两种字重，明确角色**：400（正文/界面/链接/按钮）和 600（标题/强调）。狭窄的字重范围通过尺寸和间距建立层级，而非依赖字重变化。
 
 ## 组件与状态
 
@@ -113,100 +105,98 @@ Lovable's website radiates warmth through restraint. The entire page sits on a c
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-6} · 背景色 #1c1c1c · 文字色 #fcfbf8 · 内边距 8px 16px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**Primary Dark (Inset Shadow)**
-- Background: `#1c1c1c`
-- 文本 : `#fcfbf8`
-- 铺垫: 8px 16px
-- 半径 : 6px
-- 阴影 : `rgba(0,0,0,0) 0px 0px 0px 0px, rgba(0,0,0,0) 0px 0px 0px 0px, rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.05) 0px 1px 2px 0px`
-- 活动:不透明 0.8
-- 重点: `rgba(0,0,0,0.1) 0px 4px 12px` 阴影
-- 使用:主 CTA ("开始建筑","开始")
+**主色深灰（内嵌阴影）**
+- 背景：`#1c1c1c`
+- 文字：`#fcfbf8`
+- 内边距：8px 16px
+- 圆角：6px
+- 阴影：`rgba(0,0,0,0) 0px 0px 0px 0px, rgba(0,0,0,0) 0px 0px 0px 0px, rgba(255,255,255,0.2) 0px 0.5px 0px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.05) 0px 1px 2px 0px`
+- 激活状态：透明度 0.8
+- 聚焦状态：`rgba(0,0,0,0.1) 0px 4px 12px` 阴影
+- 用途：主操作按钮（“开始构建”、“立即开始”）
 
-**鬼/ 大纲**
-- Background: transparent
-- 文本 : `#1c1c1c`
-- 铺垫: 8px 16px
-- 半径 : 6px
-- 边框 : `1px solid rgba(28,28,28,0.4)`
-- 活动:不透明 0.8
-- 重点: `rgba(0,0,0,0.1) 0px 4px 12px` 阴影
-- 使用:二级动作(“输入”、“文件”)
+**透明/轮廓样式**
+- 背景：透明
+- 文字：`#1c1c1c`
+- 内边距：8px 16px
+- 圆角：6px
+- 边框：`1px solid rgba(28,28,28,0.4)`
+- 激活状态：透明度 0.8
+- 聚焦状态：`rgba(0,0,0,0.1) 0px 4px 12px` 阴影
+- 用途：次要操作（“登录”、“文档”）
 
-**凝胶表面**
-- Background: `#f7f4ed`
-- 文本 : `#1c1c1c`
-- 铺垫: 8px 16px
-- 半径 : 6px
-- No border
-- 活动:不透明 0.8
-- 使用: 三级动作,工具栏按钮
+**奶油色背景**
+- 背景：`#f7f4ed`
+- 文字：`#1c1c1c`
+- 内边距：8px 16px
+- 圆角：6px
+- 无边框
+- 激活状态：透明度 0.8
+- 用途：次级操作，工具栏按钮
 
-**胶囊形/ 图标按钮**
-- Background: `#f7f4ed`
-- 文本 : `#1c1c1c`
-- 半径 : 9999px (满药)
-- 阴影: 与主暗相同内置模式
-- Opacity: 0.5 (default), 0.8 (active)
-- 使用: 附加动作, 计划模式切换, 语音记录
+**胶囊形 / 图标按钮**
+- 背景：`#f7f4ed`
+- 文字：`#1c1c1c`
+- 圆角：9999px（完整胶囊形）
+- 阴影：与主色深色一致的内嵌阴影模式
+- 透明度：0.5（默认），0.8（激活状态）
+- 用途：额外操作，计划模式切换，语音录制
 
 ### 卡片与容器
-- Background: `#f7f4ed` (matches page)
-- 边框 : `1px solid #eceae4`
-- 半径 : 12px (标准), 16px (特写), 8px (契约)
-- No box-shadow by default — borders define boundaries
-- 图像卡 : `1px solid #eceae4` 配合 12px 半径
+- 背景：`#f7f4ed`（与页面一致）
+- 边框：`1px solid #eceae4`
+- 圆角：12px（标准），16px（特色），8px（紧凑）
+- 默认无箱阴影——边框定义边界
+- 图片卡片：`1px solid #eceae4`，圆角 12px
 
-### 输入框与表单
-- Background: `#f7f4ed`
-- 文本 : `#1c1c1c`
-- 边框 : `1px solid #eceae4`
-- 半径 : 6px
-- 焦点: 环蓝色( Q)`rgba(59,130,246,0.5)`) 大纲
-- 占位符 : `#5f5f5d`
+### 输入与表单
+- 背景：`#f7f4ed`
+- 文字：`#1c1c1c`
+- 边框：`1px solid #eceae4`
+- 圆角：6px
+- 聚焦：蓝色环（`rgba(59,130,246,0.5)`）轮廓
+- 占位符：`#5f5f5d`
 
 ### 导航
-- 奶油背景上清洁水平导航, fixed
-- 标记/ 字签左对齐( Q)128.75 x 22px)
-- 链接: 相机平面 14–16px 字重 400, `#1c1c1c` 文本
-- 暗按钮 暗的阴影, 6px 半径
-- 移动:汉堡菜单 6px 半径按钮
-- 滚动时的下边框或无边框
+- 乳白色背景上的干净水平导航，固定
+- Logo/wordmark 左对齐 (128.75 x 22px)
+- 链接：Camera Plain 14–16px 字重 400，`#1c1c1c` 文字
+- CTA：深色按钮带内嵌阴影，6px 圆角
+- 移动端：汉堡菜单搭配 6px 圆角按钮
+- 滚动时呈现细微边框或无边框
 
 ### 链接
-- 颜色 : `#1c1c1c`
-- 装饰:下划线(默认)
-- 强调色:主强调色(通过 CSS 变量) `hsl(var(--primary))`)
-- 悬浮时没有颜色变化——装饰带有交互式信号
+- 颜色：`#1c1c1c`
+- 装饰：下划线（默认）
+- 悬停：主强调色（通过 CSS 变量 `hsl(var(--primary))`）
+- 悬停时不改变颜色——装饰元素承载交互信号
 
-### 图像处理
-- 显示大小写/ 组合图像 `1px solid #eceae4` 边框
-- Consistent 12px border radius on all image containers
-- 首屏内容后面的柔软梯度背景( 温暖多彩洗涤)
-- 模板/项目展示的图片库样式演示文稿
+### 图片处理规范
+- 展示/作品集图片带 `1px solid #eceae4` 边框
+- 所有图片容器保持一致的 12px 圆角
+- 首屏内容后方使用柔和渐变背景（暖色调多色晕染）
+- 模板/项目展示采用画廊式布局
 
-### 区分成分
+### 独特组件
 
 **AI 聊天输入**
-- 带软边框的大型快速输入区
-- 服用建议药 `#eceae4` 边框
-- Voice recording / plan mode toggle buttons as pill shapes (9999px)
-- 温暖,邀请输入区域——不临床
+- 大尺寸提示输入区域，带有柔和边框
+- 建议标签带 `#eceae4` 边框
+- 语音录制/计划模式切换按钮采用胶囊形状 (9999px)
+- 温暖、亲切的输入区域——不具临床感
 
-**模板图片库**
-- 显示项目模板的卡片网格
-- Each card: image + title, `1px solid #eceae4` border, 12px radius
-- 弯曲:微妙的阴影或边界变暗
-- 以标签为文本链接的分类
+**模板画廊**
+- 展示项目模板的卡片网格
+- 每个卡片：图片 + 标题，`1px solid #eceae4` 边框，12px 圆角
+- 悬停时：轻微阴影或边框变暗
+- 分类标签作为文本链接
 
-**数据栏**
-- 大型计量标准: "0M+" 模式在 48px+ 字重 600
-- Descriptive text below in muted gray
-- 宽广间距的横向布局
+**统计条**
+- 大型数据指标：采用 "0M+" 格式，48px+ 字重 600
+- 下方描述文字使用淡化灰色
+- 水平布局，间距充足
 
 ## 布局与间距
 
@@ -222,156 +212,138 @@ Lovable's website radiates warmth through restraint. The entire page sits on a c
 | `space-32` | `32px` |
 | `space-40` | `40px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- 基部单位: 8px
-- 缩放 : 8px, 10px, 12px, 16px, 24px, 32px, 40px, 56px, 80px, 96px, 128px, 176px, 192px, 208px
-- 规模在顶端慷慨扩张——各科使用. 80px–208px 编辑呼吸室的垂直间距
+- 基础单位：8px
+- 尺寸比例：8px, 10px, 12px, 16px, 24px, 32px, 40px, 56px, 80px, 96px, 128px, 176px, 192px, 208px
+- 尺寸比例在顶部端点扩展充分——各部分使用 80px–208px 垂直间距以提供编辑呼吸空间
 
 ### 网格与容器
-- 最大内容 width: approximately 1200px (centered)
-- 首屏:以大型垂直贴板为中心单柱(96px+)
-- 特性部分 : 2–3 列网格
-- 带多栏链接布局的全宽页脚
-- 显示带有居中卡网格的大小写区域
+- 最大内容宽度：约 1200px（居中）
+- 首屏：居中单列布局，垂直间距极大 (96px+)
+- 特色区域：2–3 列网格
+- 全宽页脚，多列链接布局
+- 展示区域，采用居中卡片网格
 
-### 留白规则
-- **编辑慷慨**: Lovable区段边界的间隔为粗略( ) 。80px–208px) 温暖的奶油背景使得这些外延人感觉舒适而不是空洞.
-- **内容驱动节奏**: 紧凑的卡片内部间隔(12–24px)与宽的节间隙形成对比,形成一种读取节奏,在焦点内容和视觉休息之间替换.
-- **Section separation**: Footer uses `1px solid #eceae4` border and 16px radius container. Sections defined by generous spacing rather than border lines.
+### 空白空间设计哲学
+- **编辑性慷慨**：Lovable 的间距在区域边界处非常充裕（80px–208px）。温暖的米色背景让这些空间显得亲切，而非空旷。
+- **内容驱动的节奏**：卡片内部间距紧凑（12–24px），与宽幅区域间隙形成对比，营造出交替聚焦内容与视觉休憩的阅读节奏。
+- **区域分隔**：页脚使用 `1px solid #eceae4` 边框和 16px 圆角容器。区域通过充裕的间距而非边框线来定义。
 
-### 圆角层级
-- Micro (4px): Small buttons, interactive elements
-- Standard (6px): Buttons, inputs, navigation menu
-- 舒适( 舒适( 舒适) )8px: 压缩卡, divis
-- Card (12px): Standard cards, image containers, templates
-- 集装箱(16px:大型集装箱,页脚部分
-- 完全胶囊形( E)9999px:动作胶囊形,图标按钮,切换
+### 圆角尺寸层级
+- 微型（4px）：小按钮，交互元素
+- 标准（6px）：按钮，输入框，导航菜单
+- 舒适（8px）：紧凑卡片，div 区域
+- 卡片（12px）：标准卡片，图片容器，模板
+- 容器（16px）：大容器，页脚区域
+- 完整胶囊形（9999px）：操作胶囊，图标按钮，切换开关
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |-------|-----------|-----|
-| Flat (Level 0) | No shadow, cream background | Page surface, most content |
-| Bordered (Level 1) | `1px solid #eceae4` | Cards, images, dividers |
-| Inset (Level 2) | `rgba(255,255,255,0.2) 0px 0.5px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.05) 0px 1px 2px` | Dark buttons, primary actions |
-| Focus (Level 3) | `rgba(0,0,0,0.1) 0px 4px 12px` | Active/focus states |
-| Ring (Accessibility) | `rgba(59,130,246,0.5)` 2px ring | Keyboard focus on inputs |
+| 平面（层级 0） | 无阴影，米色背景 | 页面底色，大部分内容 |
+| 边框（层级 1） | `1px solid #eceae4` | 卡片，图片，分隔线 |
+| 内嵌（层级 2） | `rgba(255,255,255,0.2) 0px 0.5px 0px inset, rgba(0,0,0,0.2) 0px 0px 0px 0.5px inset, rgba(0,0,0,0.05) 0px 1px 2px` | 深色按钮，主要操作 |
+| 聚焦（层级 3）| `rgba(0,0,0,0.1) 0px 4px 12px` | 激活/聚焦状态 |
+| 环形（可访问性）| `rgba(59,130,246,0.5)` 2px 环形 | 输入框的键盘聚焦 |
 
-**影子哲学**: Lovable深度系统有意是浅薄的。系统不使用带有戏剧性的滴影的浮牌,而是依赖于温暖的边界(`#eceae4`)与奶油表面相对,以产生温柔的抑制. 唯一显著的阴影模式是暗按钮上的内置阴影——一种微妙的多层技术,即白色的突出线坐落在顶端边缘,而一个暗环和软滴则会操纵底部. 产生一种触觉,压在地上的感觉,而不是盘旋的上表面的感觉. 温暖的焦点阴影( 温暖的焦点阴影 )`rgba(0,0,0,0.1) 0px 4px 12px`)被故意扩散和大,产生柔软的光辉而不是尖锐的轮廓.
+**阴影哲学**：Lovable 的深度系统是刻意浅层的。并非使用浮起卡片搭配强烈的阴影，而是通过温暖的边框（`#eceae4`）与奶油色背景形成柔和的包裹感。唯一显著的阴影效果是深色按钮上的内嵌阴影——一种微妙的多层技法，顶部有一条白色高光线，底部则由深色环和柔和的下落阴影处理。这种设计营造出被按压在表面的触感，而非悬空于表面的视觉效果。温暖的聚焦阴影（`rgba(0,0,0,0.1) 0px 4px 12px`）被刻意扩散并放大，形成柔和的发光效果，而非锐利的轮廓线。
 
 ### 装饰性深度
-- 首屏:在首屏身后柔软温暖的多颜色梯度洗涤(平板,橙色,蓝色)——大气,几乎看不见
-- Footer: gradient background with warm tones transitioning to the bottom
-- No harsh section dividers — spacing and background warmth handle transitions
+- 首屏：柔和的温暖多色渐变（粉、橙、蓝）置于首屏背景——氛围感强，几乎不可见
+- 底部栏：带有暖色调渐变的背景，向底部自然过渡
+- 无突兀的区域分隔线——通过间距和背景的温暖感实现过渡
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到创意生成时，保持“奶油纸感轻界面”的视觉层次。用于监控大屏前，先复核信息密度与主操作的可见性。
 
+### 做
+- 使用温暖的奶油色背景（`#f7f4ed`）作为页面基础——这是品牌的标志性温暖感
+- 在负字距的显示尺寸上使用 Camera Plain Variable (-0.9px 到 -1.5px)
+- 从 `#1c1c1c` 在不同不透明度层级中派生所有灰色，以确保色调统一
+- 在深色按钮上使用内嵌阴影技术以增强触感深度
+- 使用 `#eceae4` 边框代替阴影来实现卡片的边界封装
+- 保持字重系统狭窄：400 用于正文/UI，600 用于标题
+- 仅在操作胶囊按钮和图标按钮上使用完整胶囊圆角 (9999px)
+- 在激活状态应用 0.8 不透明度，以提供响应式的触感反馈
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- Use the warm cream background (`#f7f4ed`) as the page foundation — it's the brand's signature warmth
-- Use Camera Plain Variable at display sizes with negative letter-spacing (-0.9px to -1.5px)
-- 衍生出所有灰色 `#1c1c1c` 不同程度的不透明 肾脏统一
-- 使用暗按钮上的内置阴影技术进行触觉深度
-- 使用 `#eceae4` 边框,而不是用于卡片封装的阴影
-- 保持字重系统窄度: 400 身体/UI, 用于 600 标题
-- Use full-pill radius (9999px) only for action pills and icon buttons
-- 应用不透明 0.8 用于反应触觉反馈的状态
-
-### 应避免的做法
-- Don't use pure white (`#ffffff`) as a page background — the cream is intentional
-- Don't use heavy box-shadows for cards — borders are the containment mechanism
-- Don't introduce saturated accent colors — the palette is intentionally warm-neutral
-- Don't use weight 700 (bold) — 600 is the maximum weight in the system
-- 不许申请 9999px 半径在长方形按钮上——丸是用于图标/动作切换的
-- Don't use sharp focus outlines — the system uses soft shadow-based focus indicators
-- Don't mix border styles — `#eceae4` for passive, `rgba(28,28,28,0.4)` for interactive
-- Don't increase letter-spacing on headings — Camera Plain is designed to run tight at scale
+### 不做
+- 不使用纯白色 (`#ffffff`) 作为页面背景——奶油色是刻意设计的
+- 不使用厚重的盒阴影来呈现卡片——边框是封装机制
+- 不引入饱和的强调色——配色方案刻意保持温暖中性
+- 不使用字重 700（粗体）——600 是系统中的最大字重
+- 不在矩形按钮上应用 9999px 圆角——胶囊形仅用于图标/操作切换
+- 不使用锐利的聚焦边框——系统采用软阴影为基础的聚焦指示
+- 不混合边框样式——`#eceae4` 用于非交互态，`rgba(28,28,28,0.4)` 用于交互态
+- 不在标题上增加字距——Camera Plain 在缩放下是为紧凑设计的
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |------|-------|-------------|
-| Mobile Small | <600px | Tight single column, reduced padding |
-| Mobile | 600–640px | Standard mobile layout |
-| Tablet Small | 640–700px | 2-column grids begin |
-| Tablet | 700–768px | Card grids expand |
-| Desktop Small | 768–1024px | Multi-column layouts |
-| Desktop | 1024–1280px | Full feature layout |
-| Large Desktop | 1280–1536px | Maximum content width, generous margins |
+| 移动端小尺寸 | <600px> | 紧凑单列布局，减少内边距 |
+| 移动端 | 600–640px | 标准移动端布局 |
+| 平板小尺寸 | 640–700px | 2 列网格开始 |
+| 平板 | 700–768px | 卡片网格扩展 |
+| 台式机小尺寸 | 768–1024px | 多列布局 |
+| 台式机 | 1024–1280px | 完整功能布局 |
+| 大台式机 | 1280–1536px | 最大内容宽度，充裕边距 |
 
-### 触控区域
-- 按钮 : 8px 16px 垫( 舒适的触摸)
-- 导航:各项目之间适当的间隔
-- 胶囊形按钮 : 9999px 半径可创建大型的容易开发的目标
-- 菜单切换 : 6px 带适当尺寸的半径按钮
+### 触摸目标
+- 按钮：8px 16px 内边距（触控舒适）
+- 导航：项目间保持充足间距
+- 胶囊按钮：9999px 圆角形成大尺寸触控目标
+- 菜单切换按钮：6px 圆角按钮，尺寸适中
 
-### 窄屏布局调整
-- Hero: 60px → 48px → 36px headline scaling with proportional letter-spacing
-- 导航:水平链接 = 汉堡菜单 768px
-- 特性卡 : 3-栏目 – 2-栏 – 单栏叠叠
-- 模板库:网格 ~ 堆叠的垂直卡片
-- 立体栏:水平 ~ 堆叠垂直
-- Footer: multi-column → stacked single column
-- 区域间距 : 128px+ → 64px 移动
+### 压缩策略
+- 首屏主视觉：60px → 48px → 36px 标题层级变化，字间距成比例
+- 导航：水平链接 → 768px 处切换为汉堡菜单
+- 功能卡片：3 列 → 2 列 → 单列堆叠
+- 模板画廊：网格 → 垂直堆叠卡片
+- 数据条：水平 → 垂直堆叠
+- 底部：多列 → 堆叠单列
+- 模块间距：128px+ → 64px 在移动端
 
-### 图片适配
-- 维护模板截图 `1px solid #eceae4` 大小边框
-- 12px 跨断点保存的边界半径
-- 符合一致的图像图片库图像
-- 移动式上首屏梯度软化/简化
+### 图片行为
+- 模板截图在所有尺寸下保持 `1px solid #eceae4` 边框
+- 12px 圆角在断点之间保持一致
+- 相册图片响应式，保持一致的宽高比
+- 首屏渐变在移动端变柔和/简化
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-### 快速颜色引用
-- 初级CTA:木炭(`#1c1c1c`)
-- · 乳油(含焦糖)`#f7f4ed`)
-- Heading text: Charcoal (`#1c1c1c`)
-- 文字: 静音灰色( Q)`#5f5f5d`)
-- 边框 : `#eceae4` (被动), `rgba(28,28,28,0.4)` (互动)
-- 重点: `rgba(0,0,0,0.1) 0px 4px 12px`
-- 暗色上按钮文本 : `#fcfbf8`
+### 快速颜色参考
+- 主操作按钮：深灰 (`#1c1c1c`)
+- 背景：米白 (`#f7f4ed`)
+- 标题文字：深灰 (`#1c1c1c`)
+- 正文文字：浅灰 (`#5f5f5d`)
+- 边框：`#eceae4`（被动状态），`rgba(28,28,28,0.4)`（交互状态）
+- 聚焦状态：`rgba(0,0,0,0.1) 0px 4px 12px`
+- 深色背景上的按钮文字：`#fcfbf8`
 
 ### 示例组件提示
-- "Create a hero section on cream background (#f7f4ed). Headline at 60px Camera Plain Variable weight 600, line-height 1.10, letter-spacing -1.5px, color #1c1c1c. Subtitle at 18px weight 400, line-height 1.38, color #5f5f5d. Dark CTA button (#1c1c1c bg, #fcfbf8 text, 6px radius, 8px 16px padding, inset shadow) and ghost button (transparent bg, 1px solid rgba(28,28,28,0.4) border, 6px radius)."
-- "Design a card on cream (#f7f4ed) background. Border: 1px solid #eceae4. Radius 12px. No box-shadow. Title at 20px Camera Plain Variable weight 400, line-height 1.25, color #1c1c1c. Body at 14px weight 400, color #5f5f5d."
-- "Build a template gallery: grid of cards with 12px radius, 1px solid #eceae4 border, cream backgrounds. Each card: image with 12px top radius, title below. Hover: subtle border darkening."
-- "创造导航: sticky 奶油( 奶油) (#f7f4ed) 摄像头平原 16px 字重 400 链接, #1c1c1c 文本。暗的 CTA 按钮右侧与内置阴影对齐。移动:汉堡菜单与 6px 半径".
-- "Design a stats section: large numbers at 48px Camera Plain weight 600, letter-spacing -1.2px, #1c1c1c. Labels below at 16px weight 400, #5f5f5d. Horizontal layout with 32px gap."
+- “在米白背景 (#f7f4ed) 上创建一个首屏区域。标题使用 60px Camera Plain Variable 字重 600，行高 1.10，字间距 -1.5px，颜色 #1c1c1c。副标题使用 18px 字重 400，行高 1.38，颜色 #5f5f5d。深色 CTA 按钮（背景 #1c1c1c，文字 #fcfbf8，圆角 6px，内边距 8px 16px，内阴影）和透明背景的悬浮按钮（背景透明，1px 实线 rgba(28,28,28,0.4) 边框，6px 圆角）。”
+- “设计一个卡片，背景为米白 (#f7f4ed)。边框：1px 实线 #eceae4。圆角 12px。无阴影。标题使用 20px Camera Plain Variable 字重 400，行高 1.25，颜色 #1c1c1c。正文使用 14px 字重 400，颜色 #5f5f5d。”
+- 构建模板画廊：卡片网格，圆角 12px，实线 1px #eceae4 边框，奶油背景色。每张卡片：顶部圆角 12px，标题位于下方。悬停状态：边框轻微变暗
+- “创建导航栏：固定在奶油色背景上（#f7f4ed）。链接使用 Camera Plain 16px 字重 400，文字为 #1c1c1c。深色 CTA 按钮右对齐，并带有内嵌阴影。移动端：使用汉堡菜单，圆角为 6px。”
+- “设计一个数据统计区域：大数字采用 48px Camera Plain 字重 600，字间距为 -1.2px，颜色为 #1c1c1c。标签位于下方，字重为 16px，颜色为 400，#5f5f5d。水平布局，间距为 32px。”
 
 ### 迭代指南
-1. 总是使用奶油( Name`#f7f4ed`)作为基础——永远不纯白
-2. 衍生灰色来自 `#1c1c1c` 透明度水平,而不是使用明显的六进制值
-3. 使用 `#eceae4` 用于封隔的边框,而不是阴影
-4. Letter-spacing 大小的天平 : -1.5px 时 间 60px, -1.2px 时 间 48px, -0.9px 时 间 36px,正常时间 16px
-5. 重两重: 400 (除标题外的一切都包括在内) 600 (头)
-6. 暗按钮上的内置阴影是签名细节——不要跳过它
-7. 相机平面变数, 字重 480 仅用于特殊显示时刻
+1. 始终以奶油色（`#f7f4ed`）作为基础色——绝不可使用纯白色
+2. 从 `#1c1c1c` 推导出不同透明度层级的灰色，而非使用独立的十六进制值
+3. 使用 `#eceae4` 边框进行包裹，而非阴影
+4. 字间距随大小变化：-1.5px 在 60px，-1.2px 在 48px，-0.9px 在 36px，正常值在 16px
+5. 两种字重：400（除标题外的所有内容）和 600（标题）
+6. 深色按钮上的内嵌阴影是标志性细节——不要省略
+7. Camera Plain Variable 在 480 字重仅用于特殊展示时刻
 
 ## 设计词元原值
 

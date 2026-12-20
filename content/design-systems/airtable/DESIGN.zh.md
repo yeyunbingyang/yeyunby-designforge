@@ -1,28 +1,24 @@
 # Airtable · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　浅底网格保证字段整齐，彩色标签让同一条记录在表格和看板里都容易辨认。
 
+Airtable 的营销界面呈现出低调的编辑风格。整体氛围是白色画布、深色文字、充足的留白，以及接近黑色的胶囊型 CTA 按钮——除非某个部分需要突出，否则没有任何元素争夺注意力。品牌张力并非来自渐变或强调色块，而是来自每两到三屏中出现的 **全屏覆盖的签名卡片**，使用 `{colors.signature-coral}`、`{colors.signature-forest}`、`{colors.surface-dark}` 字体，突出长滚动解释页的视觉重点。在这些签名卡片之间，页面阅读起来如同印刷杂志：一个标题、辅助文案、一组小图像，再配上呼吸空间。
 
+字体风格采用 Haas Grotesk，中等字重（显示标题用 400，副标题和按钮用 500）。显示标题的粗细从不超过 500 —— 强调来自尺寸和色彩对比，而非字重。正文始终保持 14px / 400。定价页面拥有自己的语言体系：**Inter Display** 采用不寻常的中等字重（475 / 575），以及 **胶囊形状的按钮**（`{rounded.pill}`），这些元素仅出现在本页面，构成一个刻意的子系统，传达“本页面聚焦商业精准性”的信息。
 
-**中文初译与保留英文 · 待复核**
-
-Airtable营销表面是悄悄的编辑。底部的氛围是白色页面底色、深色墨水类型、宽大的白色空间和一种近黑胶囊形CTA,除非某一部分需要,否则没有什么值得注意的。品牌辨识度不是来自梯度洗涤或强调色墙;它来自 **满血签名卡** 输入 `{colors.signature-coral}`, `{colors.signature-forest}`,以及 `{colors.surface-dark}` 页面的读写方式是: 一张头条、一张支持的拷贝、一张小图像组,然后是呼吸室。
-
-Type voice is Haas Grotesk at modest weights (400 for display, 500 for sub-titles and buttons). Display headlines never go bolder than 500 — emphasis comes from size and color contrast, not from weight. Body copy stays at 14px / 400 throughout. The pricing surface runs its own dialect: **Inter Display** at unusual mid-weights (475 / 575) and **pill-shaped buttons** (`{rounded.pill}`) that don't appear on any other page — a deliberate sub-system signaling "this page is about commercial precision."
-
-**关键特征 :**
-- 初级CTA是 `{colors.primary}` (近黑墨水) 白文本和一个 `{rounded.lg}` (12px)角——读作自信和最终,从不装饰.
-- 二级CTA是 `{colors.canvas}` 按钮 `{colors.ink}` 文字和细边线大纲。两者并存形成 Airtable's sign 按钮对 。
-- 首屏是白色页面底色,没有大气梯度,没有网状,没有背景繁荣,品牌强度来自类型和坐落在干净的白空间的按钮.
-- Brand voltage lives in **signature surface cards**: `{colors.signature-coral}`, `{colors.signature-forest}`, and `{colors.surface-dark}` carry full-bleed product callouts every few screens.
-- 解码卡网格携带产品UI碎片 `{colors.signature-peach}`, `{colors.signature-mint}`, `{colors.signature-cream}` 还有其他温暖的面部
-- 节奏:白色页面底色 – 珊瑚签名卡 → 白色身体 → 奶油呼喊乐队 → 暗海军 CTA → 浅灰色 CTA 旗 → 脚步. 页面底色重新位于每个签名表面之间.
-- Border radius is hierarchical: `{rounded.lg}` (12px) for primary CTAs and large signature cards, `{rounded.md}` (10px) for content cards and demo grids, `{rounded.sm}` (6px) for inputs, `{rounded.full}` for icon buttons. Pricing buttons jump to `{rounded.pill}` to mark themselves as a separate dialect.
-- 垂直节奏是 `{spacing.section}` (96px),主要乐队之间——每页都通用.
+**关键特性：**
+- 主操作按钮使用 `{colors.primary}`（近黑墨色）搭配白字，圆角为 `{rounded.lg}`（12px）。它要传达明确、果断的操作意图，不能仅作装饰。
+- 次级操作按钮为 `{colors.canvas}` 按钮，文字为 `{colors.ink}`，并带有细线描边。二者共同构成 Airtable 的标志性按钮组合。
+- 首屏为白色背景。没有大气渐变，没有网格，也没有背景装饰。品牌力源自字体与按钮在干净空白空间中的呈现。
+- 品牌张力体现在 **标志性界面卡片** 中：`{colors.signature-coral}`、`{colors.signature-forest}` 和 `{colors.surface-dark}` 每几屏都会完整展示产品信息。
+- 演示卡片网格中，产品界面片段以 `{colors.signature-peach}`、`{colors.signature-mint}`、`{colors.signature-cream}` 及其他暖色调柔和背景呈现。
+- 首屏节奏：白色画布 → 珊瑚色签名卡片 → 白色正文 → 米色提示带 → 深海军绿色主操作按钮 → 浅灰色操作横幅 → 底部栏。每次签名界面之间，画布都会重置。
+- 圆角具有层级结构：`{rounded.lg}` (12px) 用于主操作按钮和大型签名卡片，`{rounded.md}` (10px) 用于内容卡片和演示网格，`{rounded.sm}` (6px) 用于输入框，`{rounded.full}` 用于图标按钮。定价按钮跳转至 `{rounded.pill}`，以标示其为独立语系。
+- 垂直节奏在主要区块之间为 `{spacing.section}` (96px) —— 全页统一。
 
 ## 配色
 
@@ -59,38 +55,36 @@ Type voice is Haas Grotesk at modest weights (400 for display, 500 for sub-title
 | `success-border` | `#39bf45` | `成功` |
 | `pricing-ink` | `#1d1f25` | `专用色，参照下文` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **主色** (`{colors.primary}` — #181d26)：品牌主色调。用于主操作按钮背景、h1/h2 显示字体以及 `{component.surface-dark}` 区域。并非“蓝色，再变黑色”——黑色在整个营销体系中就是主色。
+- **主色激活态** (`{colors.primary-active}` — #0d1218)：主按钮的按下状态。
 
-### 品牌色与强调色
-- **主要** (`{colors.primary}` — #181d26: 主导品牌颜色. 用于主要CTA背景, h1/h2 显示类型,以及 `{component.surface-dark}` 黑色是整个营销系统的首要产品
-- **初等活动** (`{colors.primary-active}` — #0d1218:主按钮上的新闻状态.
+### 界面底色
+- **画布** (`{colors.canvas}` — #ffffff)：页面默认背景；所有内容区块的基底。
+- **界面柔和色** (`{colors.surface-soft}` — #f8fafc)：标签式功能卡片和主打定价层级。
+- **界面强烈色** (`{colors.surface-strong}` — #e0e2e6)：靠近底部的浅灰色“开始使用 Airtable”操作横幅。
+- **深色底面**（`{colors.surface-dark}` — #181d26）：用于页面中部的深海军绿色 CTA 卡片（例如“通往 10× 每一位组织成员的路径”）。
+- **界面底色深抬升** (`{colors.surface-dark-elevated}` — #1d1f25): 文章页首屏背景，位于彩虹条叠加层之下。
+- **极细线**（`{colors.hairline}` — #dddddd）：输入框边框、表格分隔线、次级按钮边框所采用的 1px 色调。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #ffffff:默认的页面表面;每个编辑机构的地板.
-- **表面软** (`{colors.surface-soft}` — #f8fafc:标签功能卡和特色定价等级.
-- **表面坚固** (`{colors.surface-strong}` — #e0e2e6: 浅灰色的"开始建筑与 Airtable" 脚步器附近的CTA旗.
-- **表面暗色( T)** (`{colors.surface-dark}` — #181d26:暗海军CTA卡片使用中页(例如"通往 10×你们组织中的每一个人").
-- **表面暗线** (`{colors.surface-dark-elevated}` — #1d1f25:彩虹纹饰背后的文章页首屏基础.
-- **Hairline** (`{colors.hairline}` — #dddddd): The 1px border tone for input outlines, table dividers, secondary-button outlines.
+### 文字
+- **墨色** (`{colors.ink}` — #181d26): 最强的文本——h1/h2展示字体及主按钮在浅色背景上的文字。其十六进制值与`{colors.primary}`相同，因为它们在文本和按钮层级上表达的是相同角色。
+- **正文** (`{colors.body}` — #333840): 默认的行文本颜色。
+- **弱化色** (`{colors.muted}` — #41454d): 页脚链接、面包屑导航、图注。
+- **边框强** (`{colors.border-strong}` — #9297a0): 禁用次级按钮上的 1px 边框颜色。
+- **在主色 / 在深色背景上** (`{colors.on-primary}` — #ffffff): 主按钮和深色背景上的文字颜色。
 
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #181d26:最强文本——h1/h2 显示类型和主按钮文本。 `{colors.primary}` 因为它们在类型和按钮层上表达的作用相同。
-- **体质** (`{colors.body}` — #333840:默认的运行文本颜色.
-- **静音** (`{colors.muted}` — #41454d:页脚链接,面包屑,标题.
-- **Border Strong** (`{colors.border-strong}` — #9297a0): The 1px outline color on disabled secondary buttons.
-- **小学/ 黑暗** (`{colors.on-primary}` — #ffffff:主按钮和暗面上的文字颜色.
-
-### 签名卡表面
-These are the colors that carry Airtable's brand voltage. They appear as full-bleed, full-card surfaces — never as accents on a small element.
-- **Coral** (`{colors.signature-coral}` — #aa2d00): The largest signature card on the homepage ("Production apps in prototype speed"). Full-bleed dark coral with white type.
-- **Forest** (`{colors.signature-forest}` — #0a2e0e): A deep-green signature card used in the homepage demo-grid cluster.
-- **奶油** (`{colors.signature-cream}` — #f5e9d4:奶油呼唤乐队("通往 10×你们组织中的每一个人")——软的蜂窝表面,握着暗型和产品UI碎片.
-- **桃子( 桃子)** (`{colors.signature-peach}` — #fcab79), **薄荷** (`{colors.signature-mint}` — #a8d8c4), **黄色** (`{colors.signature-yellow}` — #f4d35e), **芥末酱** (`{colors.signature-mustard}` — #d9a441: 降M卡表面,在多卡网块内承载小产品UI碎片.
+### 签名卡片界面底色
+这些颜色承载着Airtable的品牌张力。它们以全屏、全卡片的形式呈现——从不作为小元素上的强调色。
+- **珊瑚色** (`{colors.signature-coral}` — #aa2d00): 首页最大的签名卡片（“以原型速度生产应用”）。全屏深珊瑚色背景，白色文字。
+- **森林** (`{colors.signature-forest}` — #0a2e0e): 用于首页演示网格集群的深绿色标志性卡片。
+- **米色** (`{colors.signature-cream}` — #f5e9d4): 米色提示条（“通往组织中每位成员的 10× 路径”）—— 一种柔和的米黄色背景，包含深色文字和产品 UI 元素。
+- **桃色** (`{colors.signature-peach}` — #fcab79)，**薄荷绿** (`{colors.signature-mint}` — #a8d8c4)，**黄色** (`{colors.signature-yellow}` — #f4d35e)，**芥末黄** (`{colors.signature-mustard}` — #d9a441): 演示卡片背景，承载多卡片网格区域内的小型产品 UI 片段。
 
 ### 语义色
-- **Link** (`{colors.link}` — #1b61c9): Inline body links and anchor text. Darker on press to `{colors.link-active}` (#1a3866). Despite the `--theme_button-background-primary` CSS-variable name, this color is **not** the primary button color — it is the link color.
-- **Info** (`{colors.info}` — #254fad) and **Info Border** (`{colors.info-border}` — #458fff): Inline info badges and focused-input outline.
-- **Success** (`{colors.success}` — #006400) and **Success Border** (`{colors.success-border}` — #39bf45): Confirmation states.
+- **链接**（`{colors.link}` — #1b61c9）：用于正文中的行内链接和锚文本。按下时加深为 `{colors.link-active}`（#1a3866）。虽然 CSS 变量名为 `--theme_button-background-primary`，该颜色**不用于**主按钮，仅表示链接。
+- **信息** (`{colors.info}` — #254fad) 和 **信息边框** (`{colors.info-border}` — #458fff): 行内信息标签和聚焦输入框的轮廓。
+- **成功** (`{colors.success}` — #006400) 和 **成功边框** (`{colors.success-border}` — #39bf45): 确认状态。
 
 ## 字体排版
 
@@ -113,39 +107,37 @@ These are the colors that carry Airtable's brand voltage. They appear as full-bl
 | `pricing-section` | `Inter Display, system-ui, sans-serif` | `28px` | `475` | `1.2` | `0` |
 | `pricing-card-title` | `Inter Display, system-ui, sans-serif` | `20px` | `475` | `1.3` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-The system runs **Haas / Haas Groot Disp** (Airtable's licensed display + text type). Haas Groot Disp covers display sizes (h1 / h2); Haas Grotesk covers everything 24px and below. The fallback stack walks `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif`.
+系统使用 **Haas / Haas Groot Disp**（Airtable 授权的显示字体与文本字体）。Haas Groot Disp 适用于显示尺寸（h1 / h2）；Haas Grotesk 适用于 24px 及以下所有尺寸。备用字体层级依次为 `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif`。
 
-定价表面是分开运行的 **Inter Display** 中量级堆栈( 中量级)475 / 575)——故意的子系统信号商业精度.
+价格界面采用独立的**Inter Display**字栈，字重为中等（475 / 575）——一个明确的子系统，传达商业精准性。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 48px | 500 | 1.1 | 0 | Articles page h2 — second-tier editorial headline |
-| `{typography.display-lg}` | 40px | 400 | 1.2 | 0 | Homepage h1 hero |
-| `{typography.display-md}` | 32px | 400 | 1.2 | 0 | Platform-page h2 — feature-section headlines |
-| `{typography.title-lg}` | 24px | 400 | 1.35 | 0.12px | Section titles |
-| `{typography.title-md}` | 20px | 400 | 1.5 | 0 | Sub-section titles in tabbed feature cards |
-| `{typography.title-sm}` | 18px | 500 | 1.4 | 0 | Article-card titles |
-| `{typography.label-md}` | 16px | 500 | 1.4 | 0 | Demo-card titles, list labels |
-| `{typography.button}` | 16px | 500 | 1.4 | 0 | Standard CTA button labels |
-| `{typography.body-md}` | 14px | 400 | 1.25 | 0 | Body copy, footer links, top-nav items |
-| `{typography.caption}` | 14px | 500 | 1.35 | 0.16px | Light captions and meta text |
-| `{typography.legal}` | 13.12px | 600 | 1.2 | 0 | Cookie/legal CTA buttons |
-| `{typography.pricing-display}` | 44.8px | 475 | 1.1 | 0 | Pricing-page h1 |
-| `{typography.pricing-section}` | 28px | 475 | 1.2 | 0 | Pricing-page section heads |
-| `{typography.pricing-card-title}` | 20px | 475 | 1.3 | 0 | Pricing tier card plan name |
+| `{typography.display-xl}` | 48px | 500 | 1.1 | 0 | 文章页 h2 — 二级编辑标题 |
+| `{typography.display-lg}` | 40px | 400 | 1.2 | 0 | 首页 h1 主视觉 |
+| `{typography.display-md}` | 32px | 400 | 1.2 | 0 | 平台页 h2 — 特性区域标题 |
+| `{typography.title-lg}` | 24px | 400 | 1.35 | 0.12px | 栏目标题 |
+| `{typography.title-md}` | 20px | 400 | 1.5 | 0 | 选项卡特性卡片中的子栏目标题 |
+| `{typography.title-sm}` | 18px | 500 | 1.4 | 0 | 文章卡片标题 |
+| `{typography.label-md}` | 16px | 500 | 1.4 | 0 | 演示卡片标题，列表标签 |
+| `{typography.button}` | 16px | 500 | 1.4 | 0 | 标准 CTA 按钮标签 |
+| `{typography.body-md}` | 14px | 400 | 1.25 | 0 | 正文内容，页脚链接，顶部导航项 |
+| `{typography.caption}` | 14px | 500 | 1.35 | 0.16px | 浅色字幕和元信息文本 |
+| `{typography.legal}` | 13.12px | 600 | 1.2 | 0 | 隐私政策/法律 CTA 按钮 |
+| `{typography.pricing-display}` | 44.8px | 475 | 1.1 | 0 | 价格页 h1 |
+| `{typography.pricing-section}` | 28px | 475 | 1.2 | 0 | 价格页区域标题 |
+| `{typography.pricing-card-title}` | 20px | 475 | 1.3 | 0 | 价格层级卡片的计划名称 |
 
-### 原则
-The Haas system prefers weight 400 for display sizes — a 40px h1 is **not** bold. Visual emphasis is delegated to size, color contrast, and the signature surface cards. Where the system does want weight, it pivots to 500 (sub-titles, buttons, article titles), never 600 or 700 in the editorial body. The only true bold (600) lives in `{typography.legal}` — a sign that boldness is reserved for terms-of-service surfaces, not marketing.
+### 排版原则
+Haas 的展示文字偏好 400 字重，即使是 40px 的 h1 也**不加粗**。重点靠字号、色彩对比和标志性的卡片底色体现。副标题、按钮和文章标题需要强调时用 500，编辑正文不用 600 或 700。只有 `{typography.legal}` 使用真正的粗体（600），可见粗体留给服务条款页面，营销页面不用。
 
-The pricing-page sub-system uses Inter Display at `font-weight: 475` — a custom mid-weight between regular (400) and medium (500), shipped as a variable font.
+价格页子系统使用 Inter Display 字体 `font-weight: 475` —— 一种介于常规（400）与中等（500）之间的自定义中等字重，以可变字体形式提供。
 
-### 替代字体
-若缺少 Haas Groot Disp 和 Haas Grotesk，可用开源可变字体 **Inter Display** 替代。将 line-height 下调 ~5%，使排版更接近 Haas 较紧凑的大写字母高度。定价区直接使用 Inter Display。macOS / iOS 可使用 **system-ui**。Windows 会回退到 Segoe UI，视觉风格略偏冷。
+### 关于字体替代方案
+若 Haas Groot Disp 和 Haas Grotesk 无法使用，**Inter Display**（可变字体）是两者最接近的开源替代方案 —— 将行高向下调整约 5%，以匹配 Haas 更紧凑的顶线高度。在价格页子系统中，直接使用 Inter Display。在 macOS / iOS 上，**system-ui** 足够；在 Windows 上，字体链会降级至 Segoe UI，这是一种可用但略显冷调的替代方案。
 
 ## 布局与间距
 
@@ -162,45 +154,39 @@ The pricing-page sub-system uses Inter Display at `font-weight: 475` — a custo
 | `xxl` | `48px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px (所有间隔速率) 4- 数倍数
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.
-- **节贴( 垂直) :** `{spacing.section}` (96px)是通用的垂直节奏常数——每个页面上每个主要编辑带都使用 96px 顶端 + 96px 底部内垫.
-- **Card internal padding:** `{spacing.xl}` (32px) for tabbed feature cards and pricing tier cards; `{spacing.xxl}` (48px) inside signature coral / forest / dark cards; `{spacing.lg}` (24px) for cream callouts and demo-grid cards.
-- **Gutters:** `{spacing.lg}` (24px) between cards in 3-up grids; `{spacing.md}` (16px) inside denser logo strips and footer column gutters.
+- **基础单位：** 4px（所有间距均对齐至 4 的倍数）。
+- **令牌：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px。
+- **首屏间距（垂直）：** `{spacing.section}` (96px) 是通用的垂直节奏常量 — 每个页面上的所有主要编辑区块均采用 96px 顶部 + 96px 底部内部间距。
+- **卡片内部间距：** `{spacing.xl}` (32px) 用于标签式功能卡片和定价层级卡片；`{spacing.xxl}` (48px) 用于签名珊瑚色 / 森林色 / 深色卡片内部；`{spacing.lg}` (24px) 用于米色提示卡片和演示网格卡片。
+- **栏间距：** `{spacing.lg}` (24px) 用于 3 列网格中的卡片之间；`{spacing.md}` (16px) 用于更密集的Logo条和页脚列之间的栏间距。
 
 ### 网格与容器
-- **Max content width:** ~1280px centered, with `{spacing.xxl}` (48px) horizontal breathing room.
-- **编辑机构:** 单身 8/12- 柱子在大断点, 崩溃为单柱移动。
-- **Demo-card grids:** 3 or 4 columns at desktop, 2 at tablet, 1 at mobile. Card sizes are deliberately uneven within the grid to dodge a uniform "spec sheet" feel.
-- **logo 条 :** 6 桌面上单行单色伙伴标志; 包到 3- 移动。
+- **最大内容宽度：** 约 1280px 居中，左右预留 `{spacing.xxl}` (48px) 的水平空间。
+- **正文内容：** 在大断点处为单列 8/12，在移动端收缩为单列。
+- **演示卡片网格：** 在桌面端为 3 或 4 列，平板端为 2 列，移动端为 1 列。卡片尺寸在网格内刻意不均匀，以避免呈现统一的“规格表”感。
+- **Logo条：** 在桌面端为单行 6 种单色合作伙伴Logo；在移动端转为 3 列排列。
 
-### 留白规则
-Airtable 使用白空间作为大气工具。首屏区域坐落于 96px+ 头条上下纯白空间 + 副头条对, 白空间中没有装饰。 主角故意平静 —— 类型后面没有梯度、 极光、 大气网格。 系统只信任白空间来做框架 。
+### 空白空间设计哲学
+Airtable 将空白空间作为主要的视觉氛围工具。首屏主视觉部分在标题与副标题配对之上和之下，均留有 96px+ 的纯空白空间，该空白区域中不添加任何装饰。主视觉刻意保持平静——没有渐变、没有极光、没有背景网状纹理。系统相信仅靠空白空间即可完成视觉框定。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat | No shadow, no border | Body sections, top nav, footer |
-| Soft hairline | 1px `{colors.hairline}` border | Inputs, sub-nav rails, comparison-table dividers, secondary buttons |
-| Button rest | Soft drop with subtle blue-tinted glow at low alpha | Primary CTA buttons (the blue tint is a holdover from the link color and reads as a faint accent under the dark button) |
-| Button focus | Outer 2px blue ring at higher alpha | Keyboard focus state on primary buttons |
-| Card flat | No shadow; relies on color contrast against the surface band | Signature coral / forest / dark cards, cream callouts, demo-grid cards |
+| 平面 | 无阴影，无边框 | 正文区域、顶部导航、页脚 |
+| 轻柔的细线边框 | 1px `{colors.hairline}` 边框 | 输入框、次级导航轨道、对比表格分隔线、次级按钮 |
+| 按钮静止态 | 带有微弱蓝色色调光晕的柔和下压效果，透明度较低 | 主操作按钮（蓝色调源自链接颜色，作为深色按钮下微弱的强调色呈现） |
+| 按钮聚焦态 | 在较高透明度下呈现外层 2px 蓝色环 | 主操作按钮的键盘聚焦状态 |
+| 卡片平面态 | 无阴影；依赖与界面底色之间的色彩对比 | 特色珊瑚色/森林绿/深色卡片、米色提示框、演示网格卡片 |
 
-高地哲学是 **颜色块第一,阴影第二**。阴影是最小的;深层被下放到白色页面底色和签名表层卡之间的对比。营销系统任何地方都没有软光/大气阴影/重线语言。
+层级设计哲学是**色块优先，阴影其次**。阴影极简；深度通过白色画布与标志性表面卡片之间的对比来体现。营销系统中不存在任何软光晕 / 大气阴影 / 重层级的语言。
 
 ### 装饰性深度
-- **垂直彩虹条纹** 仅出现在文章主角上——多彩垂直带坐落在 `{colors.surface-dark-elevated}`。这是单页处理,而不是全系统的签名。
-- **摄影-深入** 演示卡中 grid: every card carries a real product UI screenshot or mockup, contributing depth through legible artifact density rather than decorative effects.
+- **垂直彩虹条纹**仅出现在文章首屏主视觉中——多色垂直条带置于 `{colors.surface-dark-elevated}` 上。这是一种单页处理，非系统级标志性设计。
+- 演示卡片网格采用**摄影式深度**：每张卡片均包含真实产品 UI 截图或原型图，通过可读的视觉元素密度来营造深度，而非依赖装饰性效果。
 
 ## 形状与圆角
 
@@ -215,21 +201,19 @@ Airtable 使用白空间作为大气工具。首屏区域坐落于 96px+ 头条�
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 2px | Cookie-consent and legal CTA buttons — system-required surfaces |
-| `{rounded.sm}` | 6px | Text inputs, small inline buttons |
-| `{rounded.md}` | 10px | Secondary content cards, article cards, cream callouts |
-| `{rounded.lg}` | 12px | Primary CTA buttons, signature surface cards, tabbed feature cards |
-| `{rounded.pill}` | 9999px | Pricing-page CTA buttons (sub-system only) |
-| `{rounded.full}` | 9999px / 50% | Circular icon buttons, avatar surfaces |
+| `{rounded.xs}` | 2px | Cookie 同意及法律 CTA 按钮 — 系统必需表面 |
+| `{rounded.sm}` | 6px | 文本输入框，小型内联按钮 |
+| `{rounded.md}` | 10px | 次要内容卡片，文章卡片，米色提示框 |
+| `{rounded.lg}` | 12px | 主操作按钮，标志性表面卡片，带标签的功能卡片 |
+| `{rounded.pill}` | 9999px | 价格页 CTA 按钮（子系统专属） |
+| `{rounded.full}` | 9999px / 50% | 圆形图标按钮，头像表面 |
 
-### 图片形状
-演示卡网格内的产品 UI 截图保留了本地的宽度比( 通常为 ) 4:3 或 16:10并收成为 `{rounded.md}` 首屏插图全线流血,没有圆形。 Article-card 缩略图使用 16:9 配合 `{rounded.md}` 角 证物中的神通 `{rounded.full}` 定价的表格图像保持长方形,没有圆形。
+### 摄影几何
+产品 UI 截图在演示卡片网格中保留原生宽高比（通常为 4:3 或 16:10），并裁剪进 `{rounded.md}` 容器内。首屏主视觉插图横向溢出，无圆角。文章卡片缩略图使用 16:9，带有 `{rounded.md}` 圆角。评论中的头像使用 `{rounded.full}`（完美圆形）。价格对比表图片保持矩形，无圆角。
 
 ## 组件与状态
 
@@ -264,165 +248,147 @@ Airtable 使用白空间作为大气工具。首屏区域坐落于 96px+ 头条�
 | `cta-band-light` | `背景色 {colors.surface-strong} · 文字色 {colors.ink} · 排版 {typography.display-md} · 圆角 {rounded.lg} · 内边距 48px` |
 | `footer` | `背景色 {colors.canvas} · 文字色 {colors.body} · 排版 {typography.body-md} · 内边距 64px` |
 
-**中文初译与保留英文 · 待复核**
+> **未记录悬停状态。** 根据全局无悬停政策（步骤 6），以下每个组件规格仅记录默认状态和激活/按下状态。变体作为 `components:` 前置内容中的独立条目存在。
 
-> **No hover states documented.** Per the global no-hover policy (Step 6), every component spec below documents only Default and Active/Pressed states. Variants live as separate entries in the `components:` front matter.
-
-**`top-nav`** — A 64px- 白条钉在每一页的顶端 Airtable 单词标记坐落在左;主水平菜单(Platform, Solutions, 资源, Enterprise, 定价)坐落在中左 `{typography.body-md}`;右组装有"Book Demo"大纲链接,"签名免费" `{component.button-primary}`,以及“Log In”文本链接。导航在每个页面上保持光线—— Airtable 不可逆着黑暗的段。
+**`top-nav`** — 一个高为 64px 的白色条形，固定在每页顶部。Airtable 品牌标识位于左侧；主水平菜单（平台、解决方案、资源、企业、定价）位于左中部，使用 `{typography.body-md}`；右侧区域包含“预约演示”的轮廓链接、“免费注册”`{component.button-primary}` 和“登录”文本链接。导航在所有页面均保持浅色，Airtable 不会在深色区域反转导航。
 
 ### 按钮
 
-**`button-primary`** — The signature primary CTA. Background `{colors.primary}` (near-black), text `{colors.on-primary}`, type `{typography.button}`, padding 16px × 24px, rounded `{rounded.lg}` (12px). This is the "Get started for free" / "Sign up for free" button visible on every hero. It reads as confident and final — not decorative — which is why the system uses it sparingly (one per viewport).
-- 活动状态 : `button-primary-active` 变暗为 `{colors.primary-active}` (#0d1218).
+**`button-primary`** — 标志性的主操作按钮。背景 `{colors.primary}`（近黑色），文字 `{colors.on-primary}`，字型 `{typography.button}`，内边距 16px × 24px，圆角 `{rounded.lg}` (12px)。这是在每个首屏主视觉中可见的“免费开始”/“免费注册”按钮，风格自信且具有最终性——并非装饰性——因此系统使用极为克制（每个视口仅一个）。
+- 激活状态：`button-primary-active` 变为 `{colors.primary-active}`（#0d1218）。
 
-**`button-secondary`** — White outline button (e.g. "Book demo"). Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.button}`, rounded `{rounded.lg}` (12px), 1px hairline outline. Sits next to `{component.button-primary}` as the "less-committed" choice.
+**`button-secondary`** — 白色描边按钮（例如“预约演示”）。背景 `{colors.canvas}`，文字 `{colors.ink}`，字型 `{typography.button}`，圆角 `{rounded.lg}` (12px)，1px 线条描边。与 `{component.button-primary}` 并列，作为“较不积极”的选择。
 
-**`button-secondary-on-dark`** 形状与 `{component.button-secondary}` 用于标志珊瑚/森林/暗表面。 `{colors.canvas}`文本中,请输入 `{colors.ink}` ——白色按钮在暗色表面保持白色,因为系统从不反转到半透明. on-dark 市场营销网站的样式。
+**`button-secondary-on-dark`** — 与 `{component.button-secondary}` 相同形状，但用于标志性的珊瑚色/森林色/深色背景界面。背景 `{colors.canvas}`，文字 `{colors.ink}` —— 白色按钮在深色背景上保持白色，因为系统在营销网站上从未采用半透明深色风格进行反色处理。
 
-**`button-pricing-pill`** ——定价页 CTA家族. `{colors.canvas}`文本中,请输入 `{colors.pricing-ink}`,四舍五入 `{rounded.pill}` (9999px), 贴 12px × 24px。在营销系统中,胶囊形形是唯一的出现地点。把它作为定价子系统信号的一部分。
+**`button-pricing-pill`** — 价格页的主操作按钮系列。背景 `{colors.canvas}`，文字 `{colors.pricing-ink}`，圆角 `{rounded.pill}` (9999px)，内边距 12px × 24px。这是营销系统中唯一出现胶囊形状的地方。将其视为价格子系统信号的一部分。
 
-**`button-legal`** — Cookie-consent and legal-banner CTAs. Background `{colors.link}`, text `{colors.on-primary}`, type `{typography.legal}` (13.12px / 600), rounded `{rounded.xs}` (2px), padding 12px × 10px. The 2px corner radius and 600 weight signal "this is a required system surface," not a designed brand surface.
+**`button-legal`** — Cookie-consent 和法律声明栏的按钮。背景 `{colors.link}`，文字 `{colors.on-primary}`，字体 `{typography.legal}`（13.12px / 600），圆角 `{rounded.xs}`（2px），内边距 12px × 10px。2px 的圆角和 600 的字重表明“这是一个必需的系统界面”，而非设计的品牌界面。
 
-**`button-icon-circular`** — 40px × 40px circular button with `{colors.canvas}` background, hairline border, and `{colors.ink}` icon. Used for carousel controls, "share", and "back" affordances.
+**`button-icon-circular`** — 40px × 40px 的圆形按钮，背景为 `{colors.canvas}`，细线边框，带有 `{colors.ink}` 图标。用于轮播控件、“分享”和“返回”操作。
 
-**`text-link`** ——内置体链接于 `{colors.link}` (#1b61c9。默认情况下没有下划线。类型继承 `{typography.body-md}`.
+**`text-link`** — 正文中链接，使用 `{colors.link}`（#1b61c9，实际链接的蓝色）。默认无下划线。字体继承 `{typography.body-md}`。
 
 ### 卡片与容器
 
-**`hero-band`** — The full-page-width white-canvas hero. No surface card, no border, no shadow, no atmospheric gradient — just the headline, sub-headline, and primary + secondary button pair sitting in 96px of whitespace. Vertical padding `{spacing.section}` (96px).
+**`hero-band`** — 全页宽度的白色画布首屏主视觉。无界面卡片，无边框，无阴影，无大气渐变——仅包含标题、副标题，以及主按钮和次按钮组合，置于 96px 的空白空间中。垂直内边距 `{spacing.section}`（96px）。
 
-**`signature-coral-card`** — The large full-bleed coral card on the homepage ("Production apps in prototype speed"). Background `{colors.signature-coral}` (#aa2d00, a dark coral / oxide red), text `{colors.on-primary}`, rounded `{rounded.lg}` (12px), internal padding `{spacing.xxl}` (48px). Carries an h2 in `{typography.display-md}`, supporting copy in `{typography.body-md}`, and `{component.button-secondary-on-dark}` as the CTA.
+**`signature-coral-card`** — 首页上的大尺寸全屏珊瑚色卡片（“以原型速度生产应用”）。背景 `{colors.signature-coral}`（#aa2d00，深珊瑚色/氧化红色），文字 `{colors.on-primary}`，圆角 `{rounded.lg}`（12px），内部内边距 `{spacing.xxl}`（48px）。包含一个 h2 文字 `{typography.display-md}`，辅助文案 `{typography.body-md}`，以及 `{component.button-secondary-on-dark}` 作为 CTA。
 
-**`signature-forest-card`** ——深绿色签名卡(.`{colors.signature-forest}` — #0a2e0e)作为主页上珊瑚卡的演示-网格兄弟.
+**`signature-forest-card`** — 一个深绿色的签名卡片（`{colors.signature-forest}` — #0a2e0e），作为首页珊瑚色卡片的演示网格兄弟组件使用。
 
-**`hero-card-dark`** — The dark navy mid-page CTA card (e.g. "The path to 10× every person in your organization"). Background `{colors.surface-dark}` (#181d26), text `{colors.on-dark}`, rounded `{rounded.lg}` (12px), internal padding `{spacing.xxl}` (48px). The same color as `{colors.primary}` because the system uses ink as both type color and signature dark surface.
+**`hero-card-dark`** — 中间页的深海军绿色 CTA 卡（例如“通往组织中每位成员的 10× 路径”）。背景 `{colors.surface-dark}` (#181d26)，文字 `{colors.on-dark}`，圆角 `{rounded.lg}` (12px)，内部内边距 `{spacing.xxl}` (48px)。颜色与 `{colors.primary}` 相同，因为该系统将墨色同时用作文字颜色和标志性深色背景。
 
-**`feature-card-tabbed`** ——轻乳卡(如主页上的"Coke / Pelosi / Conde Nast / Time Inc"),贴板特征卡. `{colors.surface-soft}`,四舍五入 `{rounded.lg}` (12px),内部粘贴 `{spacing.xl}` (32px。左侧的侧栏带有垂直的标签标签。 `{typography.title-md}`;右面板显示活动标签的内容(ilustation + body copy + 小型 CTA).
+**`feature-card-tabbed`** — 浅米色卡片（例如：首页“Coke / Pelosi / Conde Nast / Time Inc”选项卡式功能卡片）。背景 `{colors.surface-soft}`，圆角 `{rounded.lg}` (12px)，内部内边距 `{spacing.xl}` (32px)。左侧轨道承载垂直堆叠的选项卡标签，使用 `{typography.title-md}` 字体；右侧面板展示当前选项卡的内容（插图 + 正文 + 小型CTA）。
 
-**`cream-callout-card`** — Beige callout cards (`{colors.signature-cream}`). Rounded `{rounded.md}` (10px), internal padding `{spacing.lg}` (24px). Carry product UI fragments or stat callouts — softer than the dark/coral signature cards but still a deliberate brand surface.
+**`cream-callout-card`** — 米色突出卡片 (`{colors.signature-cream}`)。圆角 `{rounded.md}` (10px)，内部内边距 `{spacing.lg}` (24px)。承载产品UI片段或数据突出信息——比深色/珊瑚色签名卡片更柔和，但仍是一种明确的品牌表面。
 
-**`demo-grid-card`** — Used in multi-card grids that punctuate every page. Background `{colors.canvas}` or one of the demo-grid surfaces (`{colors.signature-peach}`, `{colors.signature-mint}`, `{colors.signature-yellow}`, `{colors.signature-mustard}`), rounded `{rounded.md}` (10px), internal padding `{spacing.md}` (16px). Each card frames a product UI fragment. Card heights vary deliberately to dodge a uniform "spec sheet" feel.
+**`demo-grid-card`** — 用于每页多卡片网格中，以突出页面结构。背景 `{colors.canvas}` 或其中一个演示网格底色 (`{colors.signature-peach}`, `{colors.signature-mint}`, `{colors.signature-yellow}`, `{colors.signature-mustard}`)，圆角 `{rounded.md}` (10px)，内部内边距 `{spacing.md}` (16px)。每张卡片框住一个产品UI片段。卡片高度刻意变化，以避免产生统一的“规格表”感。
 
-**`logo-strip`** — Horizontal monochrome partner-logo row (HBO, Netflix, Amazon, Time, Conde Nast). Logos render in `{colors.muted}`, surface is `{colors.canvas}`, vertical padding `{spacing.xl}` (32px). 6 logos at desktop, 3 at mobile.
+**`logo-strip`** — 水平单色合作伙伴Logo行（HBO、Netflix、Amazon、Time、Conde Nast）。Logo 使用 `{colors.muted}` 字重，背景为 `{colors.canvas}`，垂直内边距为 `{spacing.xl}`（32px）。桌面端为 6 个Logo，移动端为 3 个。
 
-**`article-card`** — The trending-stories grid on the articles page. Background `{colors.canvas}`, rounded `{rounded.md}` (10px), internal padding `{spacing.md}` (16px). Each card carries a colorful illustrated thumbnail (16:9), a small uppercase category tag, an `{typography.title-sm}` title, and a meta line. 3-up at desktop.
+**`article-card`** — 文章页面上的热门故事网格。背景为 `{colors.canvas}`，圆角为 `{rounded.md}`（10px），内部内边距为 `{spacing.md}`（16px）。每个卡片包含一个彩色插图缩略图（16:9），一个小型大写分类标签，一个 `{typography.title-sm}` 标题，以及一行元信息。桌面端显示 3 个及以上。
 
-**`topic-filter-rail`** — The left rail on the articles page. 240px wide, `{colors.canvas}` background, `{typography.body-md}`, vertically grouped category headings ("Marketing", "Product", "Project management", "Operations") with sub-bullets. Active item carries a small numeric count badge.
+**`topic-filter-rail`** — 文章页面左侧的侧栏。240px 宽，`{colors.canvas}` 背景色，`{typography.body-md}`，垂直分组的类别标题（“营销”、“产品”、“项目管理”、“运营”），带有子项目符号。当前项带有小型数字计数徽章。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准文本输入。背景 `{colors.canvas}`文本中,请输入 `{colors.ink}`类型 `{typography.body-md}`,四舍五入 `{rounded.sm}` (6px), 贴 12px × 16px高度( 高度) 44px. 1px 细边线边界在 `{colors.hairline}`.
+**`text-input`** — 标准文本输入框。背景色 `{colors.canvas}`，文字颜色 `{colors.ink}`，输入类型 `{typography.body-md}`，圆角 `{rounded.sm}`（6px），内边距 12px × 16px，高度 44px。1px 线条边框，颜色为 `{colors.hairline}`。
 
-**`text-input-focus`** 焦点状态。边框加厚或重彩 `{colors.info-border}`.
+**`text-input-focus`** — 聚焦状态。边框变粗或变色为`{colors.info-border}`。
 
-### 定价子系统
+### 价格子系统
 
-**`pricing-tier-card`** — Standard tier card. Background `{colors.canvas}`, text `{colors.pricing-ink}`, type `{typography.pricing-card-title}` for the plan name, rounded `{rounded.md}` (10px), internal padding `{spacing.xl}` (32px). Carries the plan name, a price block in `{typography.pricing-display}` (44.8px / 475), feature checklist, and a `{component.button-pricing-pill}` at the bottom.
+**`pricing-tier-card`** — 标准层级卡片。背景`{colors.canvas}`，文字`{colors.pricing-ink}`，计划名称使用`{typography.pricing-card-title}`字重，圆角`{rounded.md}`（10px），内部内边距`{spacing.xl}`（32px）。包含计划名称、价格区块（`{typography.pricing-display}`（44.8px / 475））、功能清单，以及底部的`{component.button-pricing-pill}`。
 
-**`pricing-tier-card-featured`** — The featured tier (typically "Team" or "Business"). Background shifts to `{colors.surface-soft}`. No accent border, no badge — the background tone shift is the only signal.
+**`pricing-tier-card-featured`** — 特色层级（通常为“团队”或“企业”）。背景变为 `{colors.surface-soft}`。无强调边框，无徽章——背景色调的改变是唯一的信号。
 
-**`pricing-comparison-row`** — Each row of the long comparison table at the bottom of the pricing page. Labels in the left column; checkmarks or values across 4 plan columns. 12px vertical padding per row, hairline divider between rows.
+**`pricing-comparison-row`** — 价格页底部长对比表格的每一行。左侧列显示标签；检查标记或数值分布在 4 计划列中。每行 12px 垂直内边距，行间以细线分隔。
 
 ### 导航变体
 
-**`footer`** 光面( )`{colors.canvas}`), 6- 覆盖平台/ 解决方案/ 资源/ 学习/ 连子树的桌面列链接列表。 垂直编目 `{spacing.section}` 将上行链接块和下行合法块分隔开。类型 `{typography.body-md}`.
+**`footer`** — 浅色背景 (`{colors.canvas}`)，桌面端覆盖“平台 / 解决方案 / 资源 / 学习 / 公司”子树的 6 列链接列表。垂直内边距 `{spacing.section}` 分配在上部链接区块和底部法律行之间。字体 `{typography.body-md}`。
 
-**`cta-band-light`** — The light gray "Start building with Airtable" CTA strip near the footer. Background `{colors.surface-strong}` (#e0e2e6), text `{colors.ink}`, rounded `{rounded.lg}` (12px), padding `{spacing.xxl}` (48px). Carries an h2 in `{typography.display-md}` and a `{component.button-primary}`.
+**`cta-band-light`** — 位于页脚附近的“开始使用 Airtable”CTA 条。背景 `{colors.surface-strong}`（#e0e2e6），文字 `{colors.ink}`，圆角 `{rounded.lg}`（12px），内边距 `{spacing.xxl}`（48px）。包含一个 `{typography.display-md}` 字体的 h2 和一个 `{component.button-primary}`。
 
 ### 标志性组件
 
-**Articles Vertical Rainbow Stripe Hero** — The articles-page hero treatment. Multi-color vertical bands at varying widths sitting on `{colors.surface-dark-elevated}`. The h1 + sub-head + CTA cluster sits center-left on top of the stripes. This is a single-page hero treatment, not a system-wide signature — do not promote it to a multi-page pattern.
+**文章垂直彩虹条主视觉** — 文章页的主视觉设计。多色垂直条带，宽度不一，置于 `{colors.surface-dark-elevated}` 上。h1 + 副标题 + CTA 集群位于条带上方的左上角居中位置。这是一个单页主视觉设计，而非系统级标志性组件——不得推广为多页模式。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到协作工具时，保持“白底彩色模块编排”的视觉层次。用于单图展览前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保持 `{component.button-primary}` 接近黑色。品牌的主操作按钮是 `{colors.primary}`，而不是链接蓝色。混淆两者会使自信的首屏视觉变成困惑的。
+- 每个视口仅保留一个 `{component.button-primary}` 作为主要操作。系统在品牌操作层级上设计为稀缺性。
+- 使用 `{component.button-secondary}`（白色带细线描边）与 `{component.button-primary}` 自然搭配。二者组合构成 Airtable 的标志性按钮行。
+- 信任留白作为首屏的氛围。首屏带状区域刻意保持平静——没有渐变、没有网状纹理、没有氛围背景。违背这一点会显得偏离品牌调性。
+- 使用 `{component.signature-coral-card}`、`{component.signature-forest-card}` 和 `{component.hero-card-dark}` 来打破内容的单调性。这些是品牌的关键视觉时刻。
+- 保持 `{component.demo-grid-card}` 在网格中的高度不一致。统一高度会像产品规格表。
+- 将定价界面视为独立的语系：保持 `{typography.pricing-display}`、`{typography.pricing-card-title}` 和 `{component.button-pricing-pill}` 一起出现。将它们与 Haas Grotesk 按钮字体混合会破坏子系统的语感。
+- 每个内容带均以 `{spacing.section}`（96px）的垂直内边距作为锚点。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 保留 `{component.button-primary}` 几乎是黑色的,品牌的主要CTA是 `{colors.primary}`把它们混在一起会让自信的首屏变成一个困惑的首屏
-- 准备金 `{component.button-primary}` 系统的设计是为了在品牌操作层中稀缺。
-- Use `{component.button-secondary}` (white with hairline outline) as the natural pair with `{component.button-primary}`. The two together form Airtable's signature button row.
-- Trust whitespace as the hero atmosphere. Hero bands are intentionally calm — no gradient, no mesh, no atmospheric backdrop. Going against this reads as off-brand.
-- Use `{component.signature-coral-card}`, `{component.signature-forest-card}`, and `{component.hero-card-dark}` to break editorial monotony. These are the brand's voltage moments.
-- 保留 `{component.demo-grid-card}` 网格内高度不均匀,统一高度感觉像一个光谱表.
-- 将定价表面当作自己的方言: 保留 `{typography.pricing-display}`, `{typography.pricing-card-title}`,以及 `{component.button-pricing-pill}` 一起,把它们混在一起 Haas 格罗特斯克按钮类型打破子系统的声音.
-- 锁定每个编辑乐队 `{spacing.section}` (96px)垂直贴垫.
-
-### 应避免的做法
-- Don't make `{colors.link}` (#1b61c9) the primary button color. It is the link color. The primary button is `{colors.primary}` (#181d26, near-black). Treating link-blue as the brand action is the most common mistake when reading Airtable's CSS variables.
-- Don't add a gradient backdrop to the hero. Airtable's hero is white, full stop. Mesh, aurora, spotlight gradients all read as "another SaaS template" — not Airtable.
-- Don't bold display-weight type. `{typography.display-xl}` and `{typography.display-lg}` are intentionally weight 400 / 500 — going to 700 reads as marketing-page-template.
-- Don't use `{rounded.pill}` outside the pricing surface. It's a sub-system signal, not a general radius option.
-- 连续两段别重复相同的表面模式,社论的节奏取决于节奏:白 – 签名卡 → 白 → 奶油 → 暗 → 白 ,连续读作打字博客的两名白人.
-- Don't add hover state styling beyond what the system already encodes. The system documents Default and Active/Pressed only.
-- 系统电压已经使用珊瑚,森林,暗海军,奶油,桃子,薄荷,黄,芥子.
+### 不做
+- 不要把 `{colors.link}`（#1b61c9）作为主按钮颜色。它是链接色。主按钮颜色是 `{colors.primary}`（#181d26，接近黑色）。将链接蓝色视为品牌操作是最常见的误解，尤其是在阅读 Airtable 的 CSS 变量时。
+- 首屏主视觉不要添加渐变背景。Airtable 的首屏是白色，绝对不能变。Mesh、aurora、spotlight 渐变都看起来像是“另一个 SaaS 模板”——不是 Airtable。
+- 不要加粗显示字重的字体。`{typography.display-xl}` 和 `{typography.display-lg}` 是故意设置为字重 400 / 500 —— 使用 700 会看起来像营销页模板。
+- 不要在定价区域之外使用 `{rounded.pill}`。它是子系统信号，不是通用圆角选项。
+- 不要在连续两个区块中重复相同的底色模式。编辑节奏依赖于韵律：白色 → 标志性卡片 → 白色 → 米色 → 深色 → 白色。连续两个白色会看起来像一篇排版博客。
+- 不要在系统已编码之外增加悬停状态样式。系统仅定义了默认状态和激活/按下状态。
+- 不要引入系统之外的额外强调色。系统已有的电压色系包含珊瑚、森林绿、深海军、米色、桃色、薄荷绿、黄色和芥末黄。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 768px | Single-column body; top nav collapses to hamburger; demo-grid drops to 1-up; signature cards stay full-bleed; logo strip wraps to 2 rows; footer collapses to single-column |
-| Tablet | 768–1024px | 2-up demo-grid; top nav stays horizontal but tightens; cream-callout cards stack 2-up; pricing comparison table becomes horizontally scrollable |
-| Desktop | 1024–1440px | 3-up demo-grid (and 4-up for tighter content); full top-nav with all menu items visible; pricing tier cards render 4-across |
-| Wide | > 1440px | Same as Desktop with more outer breathing room; max content width caps at ~1280px and the page adds outer margin rather than scaling type up |
+| 移动端 | < 768px | 单列正文；顶部导航折叠为汉堡菜单；演示网格下移至 1 列以上；标志性卡片保持全屏展示；logo 条折叠至 2 行 |
+| 平板 | 768–1024px | 2及以上展示网格；顶部导航保持水平但更紧凑；奶油色提示卡片在 2 及以上时堆叠；价格对比表格变为水平滚动 |
+| 台式机 | 1024–1440px | 3及以上展示网格（4及以上内容更紧凑）；顶部导航完整显示所有菜单项；价格层级卡片横向排列为 4 |
+| 宽屏 | > 1440px | 与台式机相同，但外边距更大；内容最大宽度限制在约 1280px，页面增加外边距而非放大字体 |
 
-### 触控区域
-- `{component.button-primary}` 和兄弟姐妹在 48 × 48px 最低(16px 垂直粘贴+ 16px line-height——舒适地凌驾于WCAG AAA之上. 44 × 44.
-- `{component.button-icon-circular}` 完全就是这个意思 40 × 40px - 略低于世界妇女咨询组的建议 44,但中心图标和点射线可以视线补偿.
-- `{component.text-input}` 高度为 44px.
+### 触摸目标
+- `{component.button-primary}` 及其兄弟元素渲染尺寸为 48 × 48px 最小值（16px 垂直内边距 + 16px 行高）——舒适地高于 WCAG AAA 的 44 × 44。
+- `{component.button-icon-circular}` 恰好是 40 × 40px — 略低于 WCAG 推荐的 44，但居中的图标和圆点半径在视觉上进行了补偿。
+- `{component.text-input}` 的高度是 44px。
 
-### 窄屏布局调整
-- 顶级导航崩溃到汉堡 < 768px;菜单作为全屏工作表而不是下拉打开.
-- Card grids reduce columns rather than scaling cards down.
-- 电话 `{component.feature-card-tabbed}` 将标签栏重新安装在移动中的内容窗格上方。
-- 定价比较表转换为水平可滚动刷卡, 时间为 < 1024px;四个计划头在身体卷轴时保持可见.
+### 压缩策略
+- 顶部导航在小于 768px 时折叠为汉堡菜单；菜单以全屏弹窗形式展开，而非下拉菜单。
+- 卡片网格通过减少列数而非缩小卡片尺寸来实现。
+- `{component.feature-card-tabbed}` 在移动端将选项卡轨道重新堆叠到内容区域之上。
+- 价格对比表格在小于 1024px 时转为水平滑动；四个计划标题保持可见，内容行滚动
 
-### 图片适配
-- 解码卡UI截图可以切换到容器,而不是放大.
-- 首屏插图在移动上全线流血,失去水平边距.
-- 签名卡图像(内珊瑚/森林/暗卡)不裁剪地压缩到其卡宽.
+### 图片行为
+- 首屏主视觉的 UI 截图裁剪以适应其容器，而非放大缩放。
+- 首屏插图在移动端扩展至全宽，丢失水平边距。
+- 签名卡片图片（位于珊瑚色/森林色/深色卡片内）压缩至卡片宽度，不进行裁剪。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次聚焦一个组件。直接引用其 YAML 密钥( Q)`{component.button-primary}`, `{component.signature-coral-card}`).
-2. When adding a new component, decide first which sub-system it belongs to: the main editorial system (Haas, `{rounded.lg}`/`{rounded.md}`) or the pricing sub-system (Inter Display, `{rounded.pill}`).
-3. 现有组成部分的备选案文(第2款)`-active`, `-disabled`, `-focus`)作为单独的条目在 `components:` 永远不能成为巢穴状态的物体
-4. 使用 `{token.refs}` 随处可见的散文中都提到一个颜色,半径,打字角色,或者一个间隔值. Hex代码最多出现在引用旁边一次.
-5. 绝不允许文档徘徊。系统只记录默认和主动/已显示状态 。
-6. 运行 `npx @google/design.md lint DESIGN.md` 编辑后 - `broken-ref`, `contrast-ratio`,以及 `orphaned-tokens` 自动发出警告。
-7. When in doubt about emphasis: bigger type before bolder type, signature surface card before solid accent.
+1. 一次只聚焦一个组件。直接引用其 YAML 键名（`{component.button-primary}`、`{component.signature-coral-card}`）。
+2. 添加新组件时，首先决定它属于哪个子系统：主编辑系统（Haas，`{rounded.lg}`/`{rounded.md}`）还是定价子系统（Inter Display，`{rounded.pill}`）。
+3. 已有组件的变体（`-active`、`-disabled`、`-focus`）作为独立条目存在于 `components:` 中——绝不以嵌套状态对象形式存在。
+4. 在所有文本中提及颜色、圆角、排版角色或间距值时，一律使用 `{token.refs}`。十六进制代码最多仅出现在参考值旁边。
+5. 从不记录悬停状态。系统仅记录默认状态和激活/按下状态。
+6. 编辑后运行 `npx @google/design.md lint DESIGN.md` ——`broken-ref`、`contrast-ratio` 和 `orphaned-tokens` 警告会自动标记问题。
+7. 对强调存疑时：优先使用更大的字体，再使用更粗的字体；签名表面卡片优先于实心强调色。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- 面部演示网格表面的精确六进制值(`{colors.signature-peach}`, `{colors.signature-mint}`, `{colors.signature-yellow}`, `{colors.signature-mustard}`某些产品发射可能会季节性地交换这些表面。
-- 跨越所有组成部分的过度行为没有记录(按全球无过度政策)。
-- 动画和过渡时间范围不在此限.
-- 表格验证状态超出 `text-input-focus` 输入错误和成功状态需要专门的格式页才能确认。
-- 定价比较表的检查标记格莱弗和柱-凹面宽度被描述为结构上,但没有正式化为符号.
-- CSS 变量 `--theme_button-background-primary: #1b61c9` 存在于 `:root` 但它并不被用作营销网站中任何地点的主要 CTA 颜色。它将映射到链接/信息颜色角色。在这里记录了这样以后的提取不会重新对误导变量名称进行检索。
+- 首屏主视觉中柔和色样演示网格界面底色（`{colors.signature-peach}`、`{colors.signature-mint}`、`{colors.signature-yellow}`、`{colors.signature-mustard}`）的精确十六进制值是通过截图像素采样推断得出的。部分产品发布可能会季节性地更换这些界面底色。
+- 所有组件的悬停行为未被记录（根据全局无悬停政策）。
+- 动画与过渡时长不在范围之内。
+- 除 `text-input-focus` 之外的表单验证状态未被提取——输入框的错误和成功状态需要单独的表单页面来确认。
+- 价格对比表中的勾选标记图标和列分隔线宽度仅在结构上被描述，未被正式定义为设计令牌。
+- CSS 变量 `--theme_button-background-primary: #1b61c9` 存在于 `:root`，但在营销网站的任何位置均未作为主操作按钮颜色使用。它对应的是链接/信息色角色。此处记录以便未来提取时避免再次陷入误导性的变量命名问题。
 
 ## 设计词元原值
 

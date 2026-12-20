@@ -1,29 +1,25 @@
 # NVIDIA · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　黑色背景和荧绿色数据突出计算结果。性能指标用大数字和简洁刻度呈现。
 
+NVIDIA 的营销系统如同一份学习了图形设计的工程文档——每一页都是结构化、密集且信息量大的事实内容，排列在纸白色网格上，顶部和底部由深黑色的首屏/页脚章节框住。整个系统中仅有一种强调色，且它承担了所有视觉重点：NVIDIA 绿色（`{colors.primary}` — `#76b900`），用于所有主操作按钮、所有激活标签、所有在深色背景上的链接交互提示，以及标记卡片容器的小装饰角块。除此之外，没有任何其他元素争夺注意力。
 
+该系统的风格源于极端的排版克制和近乎苛刻的角化几何结构。每个容器、按钮和图像均使用 `{rounded.sm}` (2px) —— 一种几乎不可见但又绝不为零的细线，使系统呈现出精准、技术化的 CAD 输出感，而非温暖的消费级软件界面。卡片置于纯 `{colors.canvas}` 背景上，带有极细的 `{colors.hairline}` 边框（无阴影，无层级），各卡片之间以紧凑的 8px 基础间距节奏排列。长篇页面将这些卡片堆叠成 6–10 列的多列技术网格，从未引入任何装饰性断开。
 
-**中文初译与保留英文 · 待复核**
+黑色画布的首屏和页脚章节是系统的“标题时刻”——一个全屏的摄影图像或 3D 渲染图像，搭配 `{typography.display-xl}` 标题文案，以白色呈现，仅包含一个绿色主操作按钮，以及一个小型绿色角落方块作为唯一装饰。其余内容均处于从属地位。
 
-NVIDIA其营销系统就像一部学习图形设计的工程文献——每页都是由密密,事实信息排列在纸白网格上的层次分级,由深黑首屏/脚的章节来布置上下. 整个系统都有一种强调色颜色,它正在做所有的工作: NVIDIA 绿色( G)`{colors.primary}` — `#76b900`),用于每个初级CTA,每个活动标签,每个连接在暗色表面的承受能力,以及标记卡片容器的小装饰角方块。其他的都无所竞争。
-
-系统字符来自极强的排版约束和几乎惩罚性的角几何。每个容器、按钮和图像都使用 `{rounded.sm}` (2px)——一个几乎没有但从未出现零的符号,使系统具有CAD输出的精确,技术的感觉,而不是温暖的消费软件. Cards sit on plain `{colors.canvas}` 带细边线的 `{colors.hairline}` 边界(无阴影,无高地),用紧线分隔 8px- 基底间隔节奏。长窗形的页面堆栈 6–10 将这些卡片装入多柱技术网格,而从未引入装饰性断层。
-
-The black-canvas hero and footer chapters are the system's "headline moments" — a single full-bleed photographic or 3D-rendered image with `{typography.display-xl}` headline copy laid in white, a single green CTA button, and a small green corner square as the only ornamentation. Everything else is subordinate.
-
-**关键特征 :**
-- 单身津贴制度: `{colors.primary}` 带有每个 CTA, 活动状态, 以及装饰性调制。 其余的为单色黑白/ 灰色。
-- 双模表面建筑: `{colors.surface-dark}` 首屏/脚的章节; `{colors.canvas}` 以可预测的节奏在页面下交替
-- 超方形几何 : `{rounded.sm}` (2px),在每个交互元素上。没有避孕药按钮,没有圆形卡片,没有软色调。
-- NVIDIA-EMEA proprietary sans-serif at weights 400 and 700, scaled across a 12-tier hierarchy from `{typography.utility-xs}` (10px) up to `{typography.display-xl}` (48px)
-- 纸牌库靠到细边线 `{colors.hairline}` 边界和边界 `{colors.surface-soft}` 分离的背景而不是阴影
-- 签名装饰元素:小 `{component.corner-square}` (~12px 绿色广场)锚定在资源和功能卡的一角
-- 深色多列页脚 4–6 链接列 : `{colors.surface-dark}` ——每页关闭时,均采用相同的结构化全球导航.
+**关键特性：**
+- 单色系系统：`{colors.primary}` 负责所有 CTA、激活状态及装饰元素。其余部分为纯黑/白/灰。
+- 双模式界面架构：`{colors.surface-dark}` 用于首屏/页脚章节；`{colors.canvas}` 用于正文——页面下行按可预测的节奏交替呈现
+- 超锐角几何结构：`{rounded.sm}`（2px）应用于所有交互元素。不存在胶囊形按钮、圆角卡片或软 chrome 效果。
+- NVIDIA-EMEA 专有无衬线字体，字重为 400 和 700，在 12 级别层级中从 `{typography.utility-xs}`（10px）延伸至 `{typography.display-xl}`（48px）
+- 卡片库采用细线 `{colors.hairline}` 边框和 `{colors.surface-soft}` 背景而非阴影进行分隔
+- 特色装饰元素：一个微小的 `{component.corner-square}`（~12px 绿色方块），固定在资源与功能卡片的一个角落
+- 密集的多列页脚，包含 4 至 6 个链接列，位于 `{colors.surface-dark}` — 每个页面均以相同的全局导航收尾
 
 ## 配色
 
@@ -60,45 +56,43 @@ The black-canvas hero and footer chapters are the system's "headline moments" �
 | `accent-purple-pale` | `#f9d4ff` | `强调` |
 | `accent-green-pale` | `#bff230` | `强调` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** `/tr-tr/`（主首页），`/en-eu/industries/healthcare-life-sciences/`，`/en-eu/solutions/ai/`，`/en-eu/ai/foundry/`。Chrome 色彩方案在所有四个页面中完全一致——仅摄影风格和文案内容有所不同。
 
-> **Source pages:** `/tr-tr/` (primary homepage), `/en-eu/industries/healthcare-life-sciences/`, `/en-eu/solutions/ai/`, `/en-eu/ai/foundry/`. The chrome palette is identical across all four — only photography and copy vary.
+### 品牌与强调色
+- **NVIDIA 绿色**（`{colors.primary}` — `#76b900`）：品牌色。所有主操作按钮、所有激活状态、所有在深色背景上的链接交互、每个角落方块，以及品牌标识本身。
+- **NVIDIA 绿色深色**（`{colors.primary-dark}` — `#5a8d00`）：主按钮的按下状态——比品牌绿色深一个细微层次。
+- **强调绿色浅调**（`{colors.accent-green-pale}` — `#bff230`）：用于编辑性强调区域和装饰性微区块的稀有高光色调；绝不用于 chrome 元素。
 
-### 品牌色与强调色
-- **NVIDIA 绿色** (`{colors.primary}` — `#76b900`:品牌,每个主CTA,每个活跃状态,每个连接在暗面上承受,每个角广场,以及品牌的词标本身.
-- **NVIDIA 绿色暗色** (`{colors.primary-dark}` — `#5a8d00`:按下状态为主按钮——一个比品牌绿色更深的单音节.
-- **青色苍白** (`{colors.accent-green-pale}` — `#bff230`:编辑点名和装饰性微块中常用的罕见突出点锡;从未在界面框架上使用过.
+### 界面底色
+- **页面画布**（`{colors.canvas}` — `#ffffff`）：每页正文内容。卡片直接放置其上，使用细线规则。
+- **柔和底色**（`{colors.surface-soft}` — `#f7f7f7`）：面包屑导航条、次级导航、并列对比面板、交替行背景。
+- **黑色画布**（`{colors.surface-dark}` — `#000000`）：首屏章节、深色 CTA 区域、页脚、主导航。系统的“框架”颜色。
+- **底色抬升**（`{colors.surface-elevated}` — `#1a1a1a`）：页脚内部嵌套的深色面板（列分隔线、细小印刷条）。
+- **细线**（`{colors.hairline}` — `#cccccc`）：1px 卡片边框、表格规则线、页脚链接区之间的分隔线。
+- **Hairline Strong** (`{colors.hairline-strong}` — `#5e5e5e`): 1px 分割线用于深色背景（页脚列规则、深色模式卡片边缘）。
 
-### 界面表面
-- **页面页面底色** (`{colors.canvas}` — `#ffffff`:每页的正文,卡片直接在上面坐着,上面有细边线规则.
-- **软表面** (`{colors.surface-soft}` — `#f7f7f7`面包屑条, sub-nav,边边比较面板,交替行背景。
-- **黑页面底色** (`{colors.surface-dark}` — `#000000`:首屏章,暗CTA条,页脚,主导航,系统"框架"颜色.
-- **地面升华** (`{colors.surface-elevated}` — `#1a1a1a`):在脚下嵌入的暗板(柱形分隔器, fine-print ),该词的词句为:
-- **细边线** (`{colors.hairline}` — `#cccccc`): 1px 纸牌边框,表格规则,页脚链接区之间的分隔符.
-- **发条坚固** (`{colors.hairline-strong}` — `#5e5e5e`): 1px 暗面上的分隔符(脚列规则,暗模卡边缘).
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#000000`: 头条和正文 `{colors.canvas}`.
-- **体质** (`{colors.body}` — `#1a1a1a`:纯黑太重的长式段落文本.
-- **静音** (`{colors.mute}` — `#757575`:元数据,面包屑分离器,页脚版权.
-- **石头** (`{colors.stone}` — `#898989`: 最小强调文本和禁用状态.
-- **灰尘** (`{colors.ash}` — `#a7a7a7`: 已禁用图标颜色和微弱的效用文本.
-- **On Dark** (`{colors.on-dark}` — `#ffffff`): primary text on `{colors.surface-dark}`.
-- **暗哑** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.7)`:二级脚步链接文本和暗黑扫描体复制.
+### 文字
+- **Ink** (`{colors.ink}` — `#000000`): 标题和正文文字在 `{colors.canvas}` 上。
+- **Body** (`{colors.body}` — `#1a1a1a`): 长段落文本，纯黑色过于沉重时使用。
+- **Mute** (`{colors.mute}` — `#757575`): 元数据、面包屑分隔符、页脚版权信息。
+- **Stone** (`{colors.stone}` — `#898989`): 最低强调级别的文本和禁用状态。
+- **Ash** (`{colors.ash}` — `#a7a7a7`): 禁用图标颜色和微弱的辅助文本。
+- **On Dark** (`{colors.on-dark}` — `#ffffff`): 在 `{colors.surface-dark}` 上的主文本。
+- **On Dark Mute** (`{colors.on-dark-mute}` — `rgba(255,255,255,0.7)`): 次级页脚链接文本和深色画布正文内容。
 
 ### 语义色
-- **错误** (`{colors.error}` — `#e52020`:验证消息,破坏性确认.
-- **深处出错** (`{colors.error-deep}` — `#650b0b`:按下错误按钮的状态;按下悬浮的验证图标.
-- **警告** (`{colors.warning}` — `#df6500`:小心点名,失色的文献标语.
-- **提示亮度** (`{colors.warning-bright}` — `#ef9100`:在暗布上反向警告.
-- **成功 深处** (`{colors.success-deep}` — `#3f8500`: 肯定,如果 NVIDIA 格林的饱和会引发冲突
-- **链接蓝色** (`{colors.link-blue}` — `#0046a4`:光帆上内置锚链颜色——系统中唯一的蓝色,保留给亲信嵌入的超链接.
+- **Error** (`{colors.error}` — `#e52020`): 验证消息、破坏性确认。
+- **Error Deep** (`{colors.error-deep}` — `#650b0b`): 错误按钮的按下状态；悬停-按下验证图标。
+- **Warning** (`{colors.warning}` — `#df6500`): 警告提示、已弃用的文档公告。
+- **Warning Bright** (`{colors.warning-bright}` — `#ef9100`): 深色画布上的反向警告。
+- **Success Deep** (`{colors.success-deep}` — `#3f8500`): 正向确认，避免 NVIDIA Green 饱和度冲突。
+- **Link Blue** (`{colors.link-blue}` — `#0046a4`): 在浅色画布上的内联锚链接颜色——系统中唯一的蓝色，专用于嵌入文本中的超链接。
 
-### 编辑节点(在长式内使用)
-- **紫色铜色** (`{colors.accent-purple}` — `#952fc6`:研究/科学计算编辑强调色.
-- **紫深号** (`{colors.accent-purple-deep}` — `#4d1368`:对紫色锁箱的配对黑.
-- **紫色圆光** (`{colors.accent-purple-pale}` — `#f9d4ff`: 洗背景为编辑点名.
-- **黄褐色** (`{colors.accent-yellow-pale}` — `#feeeb2`:文档提示/软调值填充.
+### 编辑性强调色（仅在长篇内容中少量使用）
+- **强调紫色** (`{colors.accent-purple}` — `#952fc6`): 编辑内容中的研究/科学计算主题强调色。
+- **深紫强调色** (`{colors.accent-purple-deep}` — `#4d1368`): 用于紫色配色方案的深色搭配。
+- **浅紫强调色** (`{colors.accent-purple-pale}` — `#f9d4ff`): 用于编辑性提示的背景淡化。
+- **浅黄强调色** (`{colors.accent-yellow-pale}` — `#feeeb2`): 文档提示/柔和提示的填充色。
 
 ## 字体排版
 
@@ -125,42 +119,40 @@ The black-canvas hero and footer chapters are the system's "headline moments" �
 | `caption-xs` | `NVIDIA-EMEA` | `11px` | `700` | `1` | `0` |
 | `utility-xs` | `NVIDIA-EMEA` | `10px` | `700` | `1.5` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **NVIDIA-EMEA** is the proprietary brand sans-serif used across every text role on the site. It carries weights 400 (regular) and 700 (bold) and falls back to Arial → Helvetica.
-- **字体帅呆了 6 专业版** 和 **字体帅呆了 6 锐利** 专门用于图示(切夫龙、社会格言、面包屑分离器、搜索/菜单图标),尺寸 14–22px.
+- **NVIDIA-EMEA** 是网站上所有文本角色使用的专有无衬线字体。该字体提供 400（常规）和 700（粗体）字重，并在无法使用时降级为 Arial → Helvetica。
+- **Font Awesome 6 Pro** 和 **Font Awesome 6 Sharp** 专用于图标（箭头、社交图标、面包屑分隔符、搜索/菜单图标）在 14 至 22px 大小下的显示。
 
-NVIDIA's type system is unusually flat: most chrome and body roles render at the same line-height (1.25–1.5) with the only meaningful variation coming from weight (400 vs 700) and size. The system relies on weight contrast — not size jumps and not color tinting — to establish hierarchy, which gives marketing copy and technical documentation an editorial newspaper feel.
+NVIDIA 的字体系统较为扁平：大多数界面元素和正文行高均保持一致（1.25–1.5），唯一有意义的差异来自字重（400 与 700）和尺寸。系统依赖字重对比而非尺寸跳跃或色彩调色来建立层级，使营销文案和技术文档呈现出类似编辑类报纸的风格。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 48px | 700 | 1.25 | 0 | Hero headline on `{component.hero-card-dark}` |
-| `{typography.display-lg}` | 36px | 700 | 1.25 | 0 | Section headline ("Explore Our AI Solutions"), large stat callouts |
-| `{typography.heading-xl}` | 24px | 700 | 1.25 | 0 | Sub-section title, dark CTA-strip headline |
-| `{typography.heading-lg}` | 22px | 400 | 1.75 | 0 | Long-form intro paragraph that doubles as a heading |
-| `{typography.heading-md}` | 20px | 700 | 1.25 | 0 | Card group title, sub-nav anchor heading |
-| `{typography.heading-sm}` | 18px | 700 | 1.4 | 0 | Side-rail filter group, small section label |
-| `{typography.card-title}` | 17px | 700 | 1.47 | 0 | Resource card title, product card title |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Body copy, default paragraph |
-| `{typography.body-strong}` | 16px | 700 | 1.5 | 0 | Inline emphasis, primary nav link, label |
-| `{typography.body-sm}` | 15px | 400 | 1.67 | 0 | Card description, secondary copy |
-| `{typography.button-lg}` | 18px | 700 | 1.25 | 0 | Hero primary CTA |
-| `{typography.button-md}` | 16px | 700 | 1.25 | 0 | Standard primary/secondary buttons |
-| `{typography.button-sm}` | 14.4px | 700 | 1 | 0.144px | Compact pill tab, in-card secondary CTA |
-| `{typography.link-md}` | 15px | 400 | 1.5 | 0 | Inline anchor link in body prose |
-| `{typography.caption-md}` | 14px | 700 | 1.43 | 0 | Eyebrow over section heading, breadcrumb (uppercase) |
-| `{typography.caption-sm}` | 12px | 400 | 1.25 | 0 | Footnote copy, metadata, table caption |
-| `{typography.caption-xs}` | 11px | 700 | 1 | 0 | Pill chip label, utility-bar text |
-| `{typography.utility-xs}` | 10px | 700 | 1.5 | 0 | Legal fine-print bar at the very bottom (uppercase) |
+| `{typography.display-xl}` | 48px | 700 | 1.25 | 0 | 首屏标题在 `{component.hero-card-dark}` |
+| `{typography.display-lg}` | 36px | 700 | 1.25 | 0 | 首屏主视觉 ("探索我们的AI解决方案"), 大型数据展示 |
+| `{typography.heading-xl}` | 24px | 700 | 1.25 | 0 | 子模块标题，深色CTA条标题 |
+| `{typography.heading-lg}` | 22px | 400 | 1.75 | 0 | 长段引言，兼具标题功能 |
+| `{typography.heading-md}` | 20px | 700 | 1.25 | 0 | 卡片组标题，子导航锚点标题 |
+| `{typography.heading-sm}` | 18px | 700 | 1.4 | 0 | 侧边栏筛选组，小型区域标签 |
+| `{typography.card-title}` | 17px | 700 | 1.47 | 0 | 资源卡片标题，产品卡片标题 |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 正文内容，默认段落 |
+| `{typography.body-strong}` | 16px | 700 | 1.5 | 0 | 行内强调，主导航链接，标签 |
+| `{typography.body-sm}` | 15px | 400 | 1.67 | 0 | 卡片描述，次要内容 |
+| `{typography.button-lg}` | 18px | 700 | 1.25 | 0 | 首屏主操作按钮 |
+| `{typography.button-md}` | 16px | 700 | 1.25 | 0 | 标准主按钮/次按钮 |
+| `{typography.button-sm}` | 14.4px | 700 | 1 | 0.144px | 紧凑胶囊式标签，卡片内次要操作按钮 |
+| `{typography.link-md}` | 15px | 400 | 1.5 | 0 | 正文中的行内锚点链接 |
+| `{typography.caption-md}` | 14px | 700 | 1.43 | 0 | 段落标题上方的副标题，面包屑（大写） |
+| `{typography.caption-sm}` | 12px | 400 | 1.25 | 0 | 小注文本，元数据，表格标题 |
+| `{typography.caption-xs}` | 11px | 700 | 1 | 0 | 胶囊形标签，工具栏文本 |
+| `{typography.utility-xs}` | 10px | 700 | 1.5 | 0 | 最底部的法律声明栏（大写） |
 
-### 原则
-The typography is brand-locked: NVIDIA-EMEA is used at every level, no serif, no display variant, no monospace, no italic. Hierarchy is built almost entirely from size and weight — color is reserved for emphasis (`{colors.primary}` on links over dark, `{colors.link-blue}` on light) and never used to separate type tiers.
+### 排版原则
+字体为品牌锁定：所有层级均使用 NVIDIA-EMEA，不使用衬线体，不使用显示变体，不使用等宽字体，不使用斜体。层级结构几乎完全由字号和字重构建——颜色仅用于强调（链接在深色背景上使用 `{colors.primary}`，在浅色背景上使用 `{colors.link-blue}`），从未用于区分字体层级。
 
-### 替代字体
-NVIDIA-EMEA is proprietary. The closest open-source pairing is **Inter** (weights 400/700) — its x-height and stroke contrast match NVIDIA-EMEA's optical metrics within ~2% at body sizes. **Arial** is the official documented fallback and is acceptable for any system where Inter is unavailable. Avoid Helvetica Now or Helvetica Neue substitutes; their slightly tighter cap heights drift away from the brand's geometry.
+### 关于字体替代方案
+NVIDIA-EMEA 为专有字体。最接近的开源搭配是 **Inter**（字重 400/700）——其 x 高度和笔画对比度在正文尺寸下与 NVIDIA-EMEA 的光学指标相差约 2%。**Arial** 是官方文档记录的降级方案，适用于 Inter 无法使用的所有系统。避免使用 Helvetica Now 或 Helvetica Neue 替代字体；它们略微更紧凑的大写字母高度会偏离品牌的几何结构。
 
 ## 布局与间距
 
@@ -177,47 +169,41 @@ NVIDIA-EMEA is proprietary. The closest open-source pairing is **Inter** (weight
 | `xxl` | `32px` |
 | `section` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 8px
-- **托肯斯(前题):** `{spacing.xxs}` (2px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (64px)
-- **Universal section rhythm:** every page in the set uses `{spacing.section}` (64px) as the vertical gap between major content blocks. Card grids use `{spacing.xl}` (24px) gutters; in-card padding sits at `{spacing.xl}` to `{spacing.xxl}` depending on density.
-- **首屏专辑 padding:** 80px vertical / 48px horizontal — the largest spacing in the system, reserved for `{component.hero-card-dark}`.
+- **基础单位：** 8px
+- **Tokens（前置内容）：** `{spacing.xxs}` (2px) · `{spacing.xs}` (4px) · `{spacing.sm}` (8px) · `{spacing.md}` (12px) · `{spacing.lg}` (16px) · `{spacing.xl}` (24px) · `{spacing.xxl}` (32px) · `{spacing.section}` (64px)
+- **通用章节节奏：** 设计集中的每一页均使用 `{spacing.section}` (64px) 作为主要内容区块之间的垂直间距。卡片网格使用 `{spacing.xl}` (24px) 的栏间距；卡片内部填充为 `{spacing.xl}` 至 `{spacing.xxl}`，根据密度变化。
+- **首屏章节间距：** 80px 垂直 / 48px 水平 —— 系统中最大的间距，专用于 `{component.hero-card-dark}`。
 
 ### 网格与容器
-- **最大 width:** ~1280px content area at desktop, with 24px gutters that grow to ~48px at ultrawide.
-- **列图案 :**
-  - Card grids: 4-up at desktop, 3-up at 1024px, 2-up at 768px, 1-up at 480px.
-  - 长式文本 : 2- 栏 60/40 桌面、 单列和侧边栏的分割( body + sidebar) < 960px.
-  - Footer: 6-up link columns at desktop, collapsing to 2-up on tablet, full accordion on mobile.
-- **纸牌方面 :** 产品卡 1:1 或 4:3 配合 16:9 上方的图像 + 1–2 中,将使用“资源卡” 3:2 图像带有更长的描述块.
+- **最大宽度：** 桌面端内容区域约为 ~1280px，搭配 24px 的栏间距，在超宽屏下扩展至 ~48px。
+- **列模式：**
+  - 卡片网格：桌面端 4 列，1024px 时 3 列，768px 时 2 列，480px 时 1 列。
+  - 长文：桌面端采用 2 栏，正文和侧栏按 60/40 分配宽度，低于 960px 时改为单栏。
+  - 页脚：桌面端链接分 6 列，平板端收为 2 列，移动端全部改用折叠面板。
+- **卡片比例：** 产品卡片倾向 1:1 或 4:3，顶部采用 16:9 图片，下方配 1–2 行元数据。资源卡片采用 3:2 图片比例，并配有更长的描述区块。
 
-### 留白规则
-白空间是结构的,不是大气的。 `{spacing.section}` 节奏——没有装饰性的分化器,没有空的"呼吸室"带,没有各节间梯度过渡. 空气感来自 `{colors.canvas}` 身体部分在 `{colors.surface-dark}` 章节块,而不是来自任意一个组件内的慷慨铺设。
+### 空白空间设计哲学
+空白是结构性的，而非氛围性的。各部分以 `{spacing.section}` 的节奏相互衔接——没有装饰性分隔线，没有空旷的“呼吸空间”带，也没有各部分之间的渐变过渡。空气感来自 `{colors.canvas}` 正文区块被夹在 `{colors.surface-dark}` 章节块之间，而非来自任何单一组件内部的 generous padding。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — Flat | No border, no shadow | Canvas-on-canvas blocks, hero chapter content, footer column body |
-| 1 — Hairline border | 1px solid `{colors.hairline}` | All cards on `{colors.canvas}`, table cells, comparison panels |
-| 2 — Hairline strong | 1px solid `{colors.hairline-strong}` | Dividers on `{colors.surface-dark}` (footer column rules, dark-card edges) |
-| 3 — Soft shadow | `0 0 5px 0 rgba(0,0,0,0.3)` | Sticky nav bottom edge when scrolled, sticky CTA bar — used very sparingly |
+| 0 — 实线 | 无边框，无阴影 | 层叠的画布块、首屏章节内容、页脚列正文 |
+| 1 — 轻边框 | 1px 实线 `{colors.hairline}` | 所有卡片在 `{colors.canvas}` 上，表格单元格，对比面板 |
+| 2 — 强边框 | 1px 实线 `{colors.hairline-strong}` | `{colors.surface-dark}` 上的分隔线（页脚列规则、深色卡片边缘） |
+| 3 — 软阴影 | `0 0 5px 0 rgba(0,0,0,0.3)` | 滚动时固定导航栏底部边缘，固定 CTA 条——使用非常稀少 |
 
-NVIDIA's system has effectively no drop-shadow elevation in card or content surfaces. The only "shadow" in the extracted tokens is a subtle 5px ambient on sticky chrome bars. Cards do not lift; cards are flat rectangles with hairline borders.
+NVIDIA 的系统在卡片或内容表面中实际上没有使用 drop-shadow 的层级效果。提取的 token 中唯一的“阴影”是固定铬色栏上的细微 5px 环境阴影。卡片不会抬升；卡片是带有轻边框的平直矩形。
 
 ### 装饰性深度
-深度为 NVIDIA系统来自摄影和 3D- 重装首屏图像而不是来自 CSS 效果 :
-- **首屏图像 :** 完全的血压摄影或制作场景(数据中心硬件,神经网可视化,生命科学显微镜)坐在首屏复制后,为可识别性使用暗梯形覆盖.
-- **装饰性角方形:** 小型 `{component.corner-square}` (~12px 固态 `{colors.primary}` )锚定在资源和特征卡的左上角或右下角——系统唯一的一贯的装饰装置.
-- **Editorial 3D accents:** isometric or wireframe 3D renderings appear as illustration-style fills inside long-form articles, never as chrome.
+NVIDIA 系统中的深度感来自摄影和 3D 渲染的首屏图像，而非 CSS 效果：
+- **首屏视觉：** 全屏覆盖的摄影作品或渲染场景（数据中心硬件、神经网络可视化、生命科学显微镜图像）位于主文案背后，叠加深色渐变以确保可读性。
+- **装饰性角落方块：** 小型 `{component.corner-square}`（约 12px 的实心 `{colors.primary}` 方块）固定在资源和功能卡片的左上角或右下角——系统中唯一的持续性装饰元素。
+- **编辑性 3D 强调：** 以等轴或线框 3D 渲染作为插图式填充出现在长篇文章中，绝不以 chrome 形式呈现。
 
 ## 形状与圆角
 
@@ -230,24 +216,22 @@ NVIDIA's system has effectively no drop-shadow elevation in card or content surf
 | `sm` | `2px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Hero chapter, footer, dark CTA strips, primary nav |
-| `{rounded.xs}` | 1px | Decorative micro-rules and inset accent strips |
-| `{rounded.sm}` | 2px | Every interactive element — buttons, cards, inputs, pill tabs, badges |
-| `{rounded.full}` | 9999px / 50% | Avatar circles, social-icon dots, brand wordmark icon |
+| `{rounded.none}` | 0px | 首章、页脚、深色 CTA 条、主导航栏 |
+| `{rounded.xs}` | 1px | 装饰性细线和内嵌强调条 |
+| `{rounded.sm}` | 2px | 每个交互元素——按钮、卡片、输入框、胶囊标签、徽章 |
+| `{rounded.full}` | 9999px / 50% | 头像圆圈、社交图标点、品牌文字标志图标 |
 
-The system is aggressively angular. Outside of avatar/icon circles, no element exceeds 2px radius. The 2px is enough to soften the optical aliasing on a sharp edge but small enough that the system reads as engineering-grade rather than consumer-friendly.
+系统整体呈现尖锐的角状设计。除头像/图标圆圈外，所有元素的圆角均不超过 2px。2px 的圆角足以缓解锐角的视觉锯齿，又足够小，使系统呈现出工程级质感而非消费级友好感。
 
-### 图片形状
-- **首屏图像 :** 满血 16:9 (桌面)裁剪到 4:5 手机上画像
-- **纸卡图像 :** 16:9 资源卡顶部的缩略图; 1:1 产品/SKU卡的方形; 3:2 编辑文章卡。
-- **装饰性角方形:** 12×12px 标准牌,缩放为 16×16 首屏的呼唤
-- **幻象/社会图标:** 32–40px 圆圈为 1px 细边线.
+### 摄影几何
+- **首屏视觉图片：** 全屏覆盖 16:9（桌面端），在移动端裁剪为 4:5 的竖版。
+- **卡片视觉图片：** 资源卡片顶部使用 16:9 的缩略图；产品/SKU 卡片使用 1:1 的正方形；编辑类文章卡片使用 3:2。
+- **装饰角方块：** 标准卡片为 12×12px，在首屏号召语中缩放为 16×16。
+- **头像/社交图标：** 32–40px 的圆形，带有 1px 的发线。
 
 ## 组件与状态
 
@@ -281,215 +265,197 @@ The system is aggressively angular. Outside of avatar/icon circles, no element e
 | `link-inline` | `文字色 {colors.link-blue} · 排版 {typography.link-md}` |
 | `badge-tag` | `背景色 {colors.surface-soft} · 文字色 {colors.body} · 排版 {typography.caption-md} · 圆角 {rounded.sm} · 内边距 4px 10px` |
 
-**中文初译与保留英文 · 待复核**
-
-> **No hover states documented** per system policy. Each spec covers Default and Active/Pressed only; variants live as separate `components:` entries in the front matter.
+> **根据系统政策，未记录悬停状态。** 每个规范仅包含默认态和激活/按下态；变体以独立的 `components:` 条目存在于前言部分。
 
 ### 按钮
 
-**`button-primary`** ——普及性 NVIDIA 反恐中心
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button-md}`, padding `11px 24px`, height `44px`, rounded `{rounded.sm}`.
-- 系统中单曲最重复的组件:首屏CTA,暗CTA条,每张卡片组上"Learn More",每张长式页底上"Sign Up"/"Get Started".
-- 国家住在这里 `button-primary-active` - 后台空降为 `{colors.primary-dark}` (`#5a8d00`),文字颜色相同.
+**`button-primary`** — NVIDIA 的通用主行动按钮
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `11px 24px`，高度 `44px`，圆角 `{rounded.sm}`。
+- 系统中出现频率最高的组件：首屏行动按钮、深色行动条、每组卡片上的“了解更多”，以及每个长篇页面底部的“注册”/“开始使用”。
+- 按下状态存在于 `button-primary-active` — 背景变为 `{colors.primary-dark}`（`#5a8d00`），文字颜色保持不变。
 
-**`button-outline`** - 轻型页面底色上的次要
-- Background transparent, text `{colors.ink}`, 2px solid `{colors.primary}` border, type `{typography.button-md}`, padding `11px 13px`, rounded `{rounded.sm}`.
-- The system's most distinctive secondary CTA: a clear pane bordered in NVIDIA Green. Used for "Read the Documentation", "Watch the Video", "Compare Products" — second-tier actions that still earn the brand color.
+**`button-outline`** — 浅色背景上的次要按钮
+- 背景透明，文字 `{colors.ink}`，2px 的实线 `{colors.primary}` 边框，字体 `{typography.button-md}`，内边距 `11px 13px`，圆角 `{rounded.sm}`。
+- 系统最具辨识度的次要行动按钮：一个透明面板，边框为 NVIDIA 绿色。用于“阅读文档”、“观看视频”、“对比产品”等二层级操作，仍保留品牌色。
 
-**`button-outline-on-dark`** ——纲要 `{colors.surface-dark}`
-- Background transparent, text `{colors.on-dark}`, 1px solid `{colors.on-dark}`, type `{typography.button-md}`, rounded `{rounded.sm}`.
-- 深色首屏/脚手CTA条中使用的白色黑边变型与主绿色按钮对齐.
+**`button-outline-on-dark`** — 在 `{colors.surface-dark}` 上的轮廓样式
+- 背景透明，文字 `{colors.on-dark}`，1px 实心 `{colors.on-dark}`，字体 `{typography.button-md}`，圆角 `{rounded.sm}`
+- 白色文字搭配黑色背景，用于深色首屏/页脚CTA条，搭配一个主绿色按钮。
 
-**`button-ghost-link`** ——内置箭头链接
-- 文字颜色 `{colors.primary}` 带有小右箭头图标,类型 `{typography.button-md}`,没有背景,没有边框,四舍五入 `{rounded.none}`.
-- “ 学习更多 + ” 付薪 , 坐在资源卡和长形区块的底部。 箭头为大写和粗体 。 `{typography.caption-md}`- 等同治疗
+**`button-ghost-link`** — 行内箭头链接
+- 文字 `{colors.primary}`，带一个小右箭头图标，字体 `{typography.button-md}`，无背景，无边框，圆角 `{rounded.none}`。
+- “了解更多 →” 的交互提示位于资源卡片和长内容区块的底部。箭头为大写且粗体，遵循 `{typography.caption-md}` 的同等处理规范。
 
 **`button-disabled`**
-- Background `{colors.surface-soft}`, text `{colors.ash}`, rounded `{rounded.sm}` — flat gray.
+- 背景 `{colors.surface-soft}`，文字 `{colors.ash}`，圆角 `{rounded.sm}` — 平面灰色。
 
-### 标签芯片( C)
+### 选项卡与标签
 
 **`pill-tab`** + **`pill-tab-active`**
-- 默认 : transparent 文本, 文本 `{colors.ink}`类型 `{typography.button-sm}`, 编译 `10px 18px`,四舍五入 `{rounded.sm}`.
-- 活动:背景 `{colors.ink}`文本中,请输入 `{colors.on-dark}` ——选择上反转了标签翻转。在“ AI 资源中的最后一张” 过滤条和类似的分区控制中使用。
+- 默认：透明背景，文字 `{colors.ink}`，字体 `{typography.button-sm}`，内边距 `10px 18px`，圆角 `{rounded.sm}`。
+- 选中状态：背景 `{colors.ink}`，文字 `{colors.on-dark}` —— 选项卡在选择时翻转为反向。用于“AI 资源最新动态”过滤条及类似分段控件。
 
 **`badge-tag`**
-- Background `{colors.surface-soft}`, text `{colors.body}`, type `{typography.caption-md}`, padding `4px 10px`, rounded `{rounded.sm}` (uppercase).
-- 文档类型 / 类别标签位于资源卡("WHITE PAPER","WEBINAR","BLOG")的顶端.
+- 背景 `{colors.surface-soft}`，文字 `{colors.body}`，类型 `{typography.caption-md}`，内边距 `4px 10px`，圆角 `{rounded.sm}`（大写）。
+- 资源卡片顶部的文档类型/分类标签（“白皮书”、“网络研讨会”、“博客”）。
 
-### 输入框与表单
+### 输入与表单
 
 **`text-input`** + **`text-input-focused`**
-- Default: background `{colors.canvas}`, text `{colors.ink}`, 1px solid `{colors.hairline}`, type `{typography.body-md}`, padding `12px 16px`, height `44px`, rounded `{rounded.sm}`.
-- 焦点: 相同的表面,边框变为 2px 固态 `{colors.primary}` ——绿色边框是系统中唯一的焦点信号.
+- 默认：背景 `{colors.canvas}`，文字 `{colors.ink}`，1px 实线 `{colors.hairline}`，类型 `{typography.body-md}`，内边距 `12px 16px`，高度 `44px`，圆角 `{rounded.sm}`。
+- 聚焦状态：背景保持不变，边框变为 2px 实线 `{colors.primary}` —— 系统中仅使用绿色边框作为聚焦提示。
 
 **`search-input`**
-- Used in the global search overlay — same treatment as `text-input` but at 40px height with a magnifier glyph at left.
+- 用于全局搜索弹窗 — 与 `text-input` 相同处理，但高度为 40px，左侧带有放大镜图标。
 
-### 纸牌
+### 卡片
 
 **`product-card`**
-- 集装箱:背景 `{colors.canvas}`, 1px 固态 `{colors.hairline}`, 编译 `{spacing.xl}` (24px),四舍五入 `{rounded.sm}`.
-- 版式 : 16:9 产品图像在顶部, `{typography.card-title}` 标题, `{typography.body-sm}` 说明, `{component.button-ghost-link}` "学习更多 ~"付得起底.
-- The `{component.corner-square}` sits at the top-left corner.
+- 容器：背景 `{colors.canvas}`，1px 实心 `{colors.hairline}`，内边距 `{spacing.xl}`（24px），圆角 `{rounded.sm}`。
+- 布局：顶部 16:9 产品图片，`{typography.card-title}` 标题，`{typography.body-sm}` 描述，底部 `{component.button-ghost-link}` “了解更多 →” 操作提示。
+- `{component.corner-square}` 位于左上角。
 
 **`feature-card`**
-- 集装箱:背景 `{colors.canvas}`, 1px 固态 `{colors.hairline}`, 编译 `{spacing.xxl}` (32px),四舍五入 `{rounded.sm}`.
-- Layout: icon (Font Awesome at 22–24px) at top in `{colors.primary}` followed by `{typography.heading-md}` title and `{typography.body-md}` body.
-- 用于 3- 上层或 4- 解释产品能力的上网格(“Agentic AI”、“数据科学”、“推论”、“Conversational AI”)。
+- 容器：背景 `{colors.canvas}`，1px 实心 `{colors.hairline}`，内边距 `{spacing.xxl}`（32px），圆角 `{rounded.sm}`。
+- 布局：顶部使用 22–24px 的 Font Awesome 图标，颜色为 `{colors.primary}`，随后为 `{typography.heading-md}` 标题和 `{typography.body-md}` 正文。
+- 用于 3 及以上或 4 及以上网格，用于说明产品能力（“代理 AI”、“数据科学”、“推理”、“对话式 AI”）。
 
 **`resource-card`**
-- 集装箱:背景 `{colors.canvas}`, 1px 固态 `{colors.hairline}`, 编译 `{spacing.xl}`,四舍五入 `{rounded.sm}`.
-- 头条 : `{component.badge-tag}` 文档类型标签。
-- 体 : 3:2 缩略图 `{typography.card-title}` 标题, `{typography.body-sm}` 说明。
-- 页脚:幽灵链接 "Read More ~" 右键的chevron in `{colors.primary}`.
+- 容器：背景 `{colors.canvas}`，1px 实心 `{colors.hairline}`，内边距 `{spacing.xl}`，圆角 `{rounded.sm}`。
+- 顶部标签：`{component.badge-tag}` 文档类型标签。
+- 正文：3:2 缩略图，`{typography.card-title}` 标题，`{typography.body-sm}` 描述。
+- 底部：带有右向箭头的“阅读更多 →”虚链接，颜色为 `{colors.primary}`。
 
 **`callout-stat`**
-- Background `{colors.canvas}` with 1px hairline `{colors.hairline}`, padding `{spacing.xxl}`, rounded `{rounded.sm}`.
-- Massive `{typography.display-lg}` (36px) numeric in `{colors.primary}` followed by `{typography.body-md}` caption underneath ("4× faster training", "60% lower cost", etc.). Used inside long-form industry pages.
+- 背景 `{colors.canvas}`，带有 1px 的细线 `{colors.hairline}`，内边距 `{spacing.xxl}`，圆角 `{rounded.sm}`。
+- 大型 `{typography.display-lg}`（36px）数字，颜色为 `{colors.primary}`，下方配以 `{typography.body-md}` 标注（“4 倍更快训练”，“60% 更低成本”等）。用于长篇行业页面内部。
 
-### 首屏和CTA条
+### 首屏与 CTA 条
 
 **`hero-card-dark`**
-- Background `{colors.surface-dark}` with full-bleed 16:9 photographic/3D image and dark gradient overlay; copy slot at left.
-- `{typography.display-xl}` 标题 `{colors.on-dark}`, `{typography.heading-lg}` 单项 `{component.button-primary}` 中导导电站(有时与 `{component.button-outline-on-dark}`).
-- 锁定每个主登陆页的顶部.
+- 背景 `{colors.surface-dark}`，全屏覆盖 16:9 的摄影/3D 图片，叠加深色渐变；左侧留出文案区域。
+- `{typography.display-xl}` 标题 `{colors.on-dark}`，`{typography.heading-lg}` 副标题，单个 `{component.button-primary}` 主操作按钮（有时与 `{component.button-outline-on-dark}` 配对）。
+- 固定在每个主落地页顶部。
 
 **`cta-strip-dark`**
-- 和首屏一样的表面,但压缩到一个 1- 带子和 `{typography.heading-xl}` 头条+单CTA.
-- 坐在内容段之间,作为"准备开始吗?"的桥.
+- 与首屏主视觉相同底色，但压缩为 1 行带，包含 `{typography.heading-xl}` 标题 + 单个主操作按钮。
+- 位于内容板块之间，作为“准备开始了吗？”的连接桥。
 
 ### 装饰性
 
 **`corner-square`**
-- 12×12px 固态 `{colors.primary}` 方块固定在牌角上 品牌的标志装饰性动画
-- Used on resource cards, feature cards, and editorial callouts. Position varies (top-left, bottom-right) but the size and color are constant.
+- 12×12px 固定 `{colors.primary}` 方形，锚定在卡片角落。品牌标志性装饰图案。
+- 用于资源卡片、功能卡片和编辑类提示。位置可变（左上、右下），但尺寸和颜色保持一致。
 
 ### 导航
 
 **`utility-bar`**
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, height 32px, type `{typography.caption-sm}`, rounded `{rounded.none}`.
-- 右对齐的集群: locale selectionor / "Login" / "Account" 。 总是在页面的顶端显示 。
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`，高度 32px，字体 `{typography.caption-sm}`，圆角 `{rounded.none}`。
+- 右对齐组合：区域选择器 / “登录” / “账户”。始终位于页面最顶部。
 
 **`primary-nav`**
-- Background `{colors.surface-dark}`, text `{colors.on-dark}`, height 64px, type `{typography.body-strong}`, rounded `{rounded.none}`.
-- 版式 : NVIDIA 左侧的单词标记,中端的导航行("Productions / Solutions / Industries / Resources / Supports / Company"),右侧集群(search-glyph + "Login"按钮 + 绿色 CTA "Get Started").
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark}`，高度 64px，字体 `{typography.body-strong}`，圆角 `{rounded.none}`。
+- 布局：左侧为 NVIDIA 标识，居中导航行（“产品 / 解决方案 / 行业 / 资源 / 支持 / 公司”），右侧组合（搜索图标 + “登录”按钮 + 绿色主操作按钮“立即开始”）。
 
 **`breadcrumb-bar`**
-- Background `{colors.surface-soft}`, text `{colors.body}`, height 48px, type `{typography.caption-md}` (uppercase).
-- 直接位于每个内页的主导航下;chevron分隔器 in `{colors.mute}`.
+- 背景 `{colors.surface-soft}`，文字 `{colors.body}`，高度 48px，字体 `{typography.caption-md}`（大写）。
+- 位于每个内部页面主导航下方；使用 `{colors.mute}` 的箭头分隔符。
 
 **`sub-nav-strip`**
-- Background `{colors.surface-soft}`, text `{colors.ink}`, height 56px, type `{typography.button-md}`, rounded `{rounded.none}`.
-- 科内特定导航锚在内容上方(如"保健-药物发现/医学成像/基因组/病人护理").
+- 背景 `{colors.surface-soft}`，文字 `{colors.ink}`，高度 56px，类型 `{typography.button-md}`，圆角 `{rounded.none}`。
+- 针对页面的导航锚定在内容上方（例如：“医疗健康 → 药物发现 / 医疗影像 / 基因组学 / 患者护理”）。
 
-**顶部导航( 移动)**
-- Hamburger menu icon (left), NVIDIA wordmark (center), search + locale icons (right). Primary nav collapses into a full-screen drawer that slides in from the right.
+**顶部导航（移动端）**
+- 三横线菜单图标（左），NVIDIA 标识（中），搜索 + 语言图标（右）。主要导航折叠为一个全屏抽屉，从右侧滑入。
 
-### Footer
+### 页脚
 
 **`footer-section`**
-- Background `{colors.surface-dark}`, text `{colors.on-dark-mute}`, padding `{spacing.section}` (64px) vertical / 48px horizontal, rounded `{rounded.none}`.
-- 版式 : 6-栏链接网格(产品/软件/资源/公司信息/解决方案/支持),列标题在 `{typography.body-strong}` `{colors.on-dark}` 和链接列表 `{typography.body-sm}` `{colors.on-dark-mute}`.
-- 列下: 社会-虹带+ 地方选择器+ 法律/隐私 fine-print 排行为一 `{typography.utility-xs}` (uppercase) `{colors.mute}`.
+- 背景 `{colors.surface-dark}`，文字 `{colors.on-dark-mute}`，内边距 `{spacing.section}` (64px) 垂直 / 48px 水平，圆角 `{rounded.none}`。
+- 布局：6列链接网格（产品 / 软件 / 资源 / 公司信息 / 解决方案 / 支持），列标题使用 `{typography.body-strong}` `{colors.on-dark}` 字体，链接列表使用 `{typography.body-sm}` `{colors.on-dark-mute}` 字体。
+- 列下方：社交图标条 + 语言选择器 + 法律/隐私声明行，使用 `{typography.utility-xs}`（大写）`{colors.mute}`。
 
-### 内置
+### 行内
 
 **`link-inline`**
-- Body-prose anchor link: `{colors.link-blue}` text with underline. The ONLY blue in the system — appears nowhere except inline links inside `{typography.body-md}` paragraphs.
+- 正文锚点链接：`{colors.link-blue}` 文字带下划线。系统中唯一的蓝色——仅出现在 `{typography.body-md}` 段落内的内链中。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到计算产品时，保持“黑场亮绿计算展台”的视觉层次。用于柔和健康内容前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}` 用于主操作按钮、激活状态、装饰角方块以及 NVIDIA 标志本身。将其视为宝贵资源。
+- 将首屏主视觉/页脚章节堆叠在 `{colors.surface-dark}` 中，正文内容堆叠在 `{colors.canvas}` 中 —— 按可预测的节奏沿页面交替排列。
+- 将 `{component.corner-square}` 锁定在每个可复用卡片的一个角落。它是系统的身份标签。
+- 在每个交互元素上使用 `{rounded.sm}`（2px）。绝不切换至 0，绝不越过 4。
+- 通过字重（400 与 700）和尺寸构建层级，而非通过颜色调性。正文文本始终为 `{colors.ink}` 或 `{colors.body}`，无论上下文如何。
+- 以 `{spacing.section}`（64px）的节奏堆叠内容区块，其间不使用任何装饰性分隔线。
+- 将 `{component.button-primary}`（绿色填充）与 `{component.button-outline}`（绿色边框）配对，用于主要操作与次要操作组合。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 初级CTA、活动状态、装饰角方形和 NVIDIA 将它视为宝贵的资源。
-- 堆栈首屏/脚的章节 `{colors.surface-dark}` 和身体科室 `{colors.canvas}` - 换成一段可以预测的节奏
-- 锁定 a `{component.corner-square}` 以至每张可复用卡的一角。这是系统的身份标记。
-- Use `{rounded.sm}` (2px) on every interactive element. Never go to 0, never go past 4.
-- Build hierarchy from font weight (400 vs 700) and size, not from color tinting. Body text stays `{colors.ink}` or `{colors.body}` regardless of context.
-- Stack content sections at `{spacing.section}` (64px) rhythm with no decorative dividers between them.
-- 平对 `{component.button-primary}` (绿色填充) `{component.button-outline}` (绿色边框),用于初级+二级动作对.
-
-### 应避免的做法
-- Don't introduce drop shadows on cards or content surfaces. The only allowed shadow is the 5px ambient on sticky chrome.
-- Don't substitute `{colors.success-deep}`, `{colors.accent-green-pale}`, or any other green for `{colors.primary}` in CTAs. The brand green is precise.
-- Don't use `{colors.link-blue}` outside of inline body-prose links. It is not a button color, not a chrome color.
-- Don't soften the geometry. No pill buttons, no rounded cards, no `{rounded.lg}` or higher anywhere except avatars and social icons.
-- Don't pad the hero `{component.hero-card-dark}` symmetrically. Copy hugs the left third; imagery fills the right.
-- Don't add a second accent color for variety. The system is intentionally one-color.
-- Don't put `{component.button-primary}` on a `{colors.canvas}` background where green-on-white would clash with photo content — use `{component.button-outline}` instead and reserve fill for dark surfaces.
+### 不做
+- 不在卡片或内容表面添加阴影。唯一允许的阴影是粘性 Chrome 上的 5px 环境阴影。
+- 不用 `{colors.success-deep}`、`{colors.accent-green-pale}` 或任何其他绿色替代 CTA 中的 `{colors.primary}`。品牌绿色是精确的。
+- 不在行内正文链接之外使用 `{colors.link-blue}`。它不是按钮颜色，也不是 Chrome 颜色。
+- 不软化几何形态。禁止使用胶囊形按钮、圆角卡片，禁止在任何地方使用 `{rounded.lg}` 或更高字重，仅限于头像和社交图标。
+- 不对首屏 `{component.hero-card-dark}` 进行对称内边距处理。文案紧贴左侧三分之一；图像填充右侧。
+- 不添加第二种强调色以增加多样性。系统刻意保持单色。
+- 不要在 `{colors.canvas}` 背景上使用 `{component.button-primary}`，因为绿色在白色背景上会与图片内容冲突——改用 `{component.button-outline}`，并将填充色保留用于深色表面。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| ultrawide | 1920px+ | Content max-width holds at 1280px; outer gutters grow to ~80px |
-| desktop-large | 1440px | Default desktop layout — 4-up card grid, 6-col footer |
-| desktop | 1280px | Same as large with slightly narrower outer gutters |
-| desktop-small | 1024px | 4-up cards collapse to 3-up; sub-nav remains horizontal |
-| tablet | 768px | 3-up cards collapse to 2-up; primary nav becomes hamburger drawer |
-| mobile | 480px | Single-column everything; footer columns collapse to accordion |
-| mobile-narrow | 320px | Hero `{typography.display-xl}` scales from 48px → 32px |
+| ultrawide | 1920px+ | 内容最大宽度保持在 1280px；外边距扩展至 ~80px |
+| desktop-large | 1440px | 默认桌面布局——4 及以上为卡片网格，6 列 footer |
+| desktop | 1280px | 与 large 相同，但外边距稍窄 |
+| desktop-small | 1024px | 4 及以上卡片收缩为 3 列；次导航保持横向 |
+| tablet | 768px | 3 及以上卡片收缩为 2 列；主导航变为汉堡菜单抽屉 |
+| mobile | 480px | 全部为单列布局；页脚列收缩为折叠面板 |
+| mobile-narrow | 320px | 首屏 `{typography.display-xl}` 从 48px 缩放至 32px |
 
-### 触控区域
-All interactive elements meet WCAG AA (≥ 44×44px). `{component.button-primary}` sits at 44px height with 24px horizontal padding. `{component.text-input}` sits at 44px. `{component.pill-tab}` sits at ~40px height with extended hit-target padding to 44px. `{component.button-outline}` matches the 44px standard. Footer links are 18–20px line-height with 8–12px vertical padding to keep tap targets at ~36–44px depending on link length.
+### 触摸目标
+所有交互元素符合 WCAG AA 标准（≥ 44×44px）。`{component.button-primary}` 高度为 44px，水平内边距为 24px。`{component.text-input}` 位于 44px。`{component.pill-tab}` 高度约为 40px，并扩展点击目标内边距至 44px。`{component.button-outline}` 符合 44px 标准。页脚链接行高为 18–20px，垂直内边距为 8–12px，以确保点击区域在 ~36–44px 之间，具体取决于链接长度。
 
-### 窄屏布局调整
-- **初等导航 :** 桌面中心组 – 平板汉堡抽屉 768px.
-- **纸牌 grid:** 4-up → 3-up → 2-up → 1-up at 1024, 768, and 480px; 沟槽从 24px 改为: 16px 手机上,我刚从电话里找到的
-- **Footer:** 6-up link columns → 2-up at tablet → full accordion at mobile (each column header becomes a tap-to-expand row).
-- **首屏副本 :** 桌面 `{typography.display-xl}` (48px) ——平板电脑 36px ■ 流动 32px; line-height 暂停 1.25.
-- **Sub-nav 条形:** 桌面水平锚行 → 平板横向卷轴 → 移动崩溃成选定的下拉。
-- **科 科 padding:** `{spacing.section}` (64px(台式计算机) – 48px 平板电脑 32px 移动。
-- **长式文本 :** 桌面 60/40 车体+侧栏 → 平板/移动单柱,并用侧栏推向下方。
+### 压缩策略
+- **主导航：** 桌面端居中集群 → 平板端汉堡菜单抽屉位于 768px。
+- **卡片网格：** 4列及以上 → 3列及以上 → 2列及以上 → 1列及以上，分别在 1024、768 和 480px 处；在移动端栏间距从 24px 降至 16px。
+- **页脚：** 6列及以上链接列 → 平板端 2列及以上 → 移动端全展开折叠面板（每列标题变为可点击展开的行）。
+- **首屏文案：** 桌面端 `{typography.display-xl}`（48px）→ 平板端 36px → 移动端 32px；行高保持在 1.25。
+- **次级导航条：** 桌面端水平锚点行 → 平板端水平滚动 → 移动端折叠为下拉选择框。
+- **板块内边距：** 桌面端 `{spacing.section}`（64px）→ 平板端 48px → 移动端 32px。
+- **长文本内容：** 桌面端 60/40 正文+侧边栏 → 平板/移动端单列，侧边栏下移至底部。
 
-### 图片适配
-- 首屏形象使用艺术指导作物: 16:9 桌面交换中的宽首屏 4:5 移动上的肖像,所以主题保持中心,标题文本仍然有覆盖空间.
-- 纸牌图像是 fixed 方面(16:9 资源, 1:1 以产品为单位),其比例比值而非断点之间的重生.
-- All non-critical imagery is lazy-loaded as the user scrolls into the next grid row.
+### 图片行为
+- 首屏图片采用艺术构图裁剪：桌面端 16:9 宽幅首屏切换为移动端 4:5 竖幅，确保主体居中且标题仍保留叠加空间。
+- 卡片图片采用固定比例（资源类 16:9，产品类 1:1），在断点间按比例缩放而非重新裁剪。
+- 所有非关键图片在用户滚动进入下一行网格时延迟加载。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次聚焦一个组件。 将 YAML 输入从前置事务中拉出, 并验证每个属性解析 。
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{component.button-primary-active}`, `{rounded.sm}`)——不要用句子解释.
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后 - `broken-ref`, `contrast-ratio`,以及 `orphaned-tokens` 自动发出警告。
-4. 添加新的变体作为单独的组件条目( Q)`-active`, `-disabled`, `-focused`()——不要把他们埋在传言里.
-5. 默认正文为 `{typography.body-md}`; 联系范围 `{typography.body-strong}` 用于强调; 储备金 `{typography.display-xl}` 严格地说,首屏篇头条。
-6. 保留 `{colors.primary}` 稀有的每个视图——如果一个以上的固绿色CTA出现在同一折叠上,则将一个中和到 `{component.button-outline}`.
-7. When introducing a new component, ask whether it can be expressed with the existing card + 2px-radius + corner-square + green-CTA vocabulary before adding new tokens. The system's strength is that it almost never needs new ones.
+1. 一次只聚焦一个组件。从前端元数据中提取其 YAML 配置，验证每个属性均能正确解析。
+2. 直接引用组件名称和令牌 (`{colors.primary}`, `{component.button-primary-active}`, `{rounded.sm}`) — 不作同义改写。
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md` — `broken-ref`、`contrast-ratio` 和 `orphaned-tokens` 警告自动标记问题。
+4. 新变体作为独立组件条目添加 (`-active`, `-disabled`, `-focused`) — 不将其嵌入正文内容中。
+5. 正文默认使用 `{typography.body-md}`；强调时使用 `{typography.body-strong}`；`{typography.display-xl}` 严格保留用于首屏章节标题。
+6. 每视口的 `{colors.primary}` 保持稀有性 — 若同一视图中出现多个实绿色 CTA，需将其中一个中性化为 `{component.button-outline}`。
+7. 引入新组件时，先询问是否能用现有卡片 + 2px-圆角 + 角落方形 + 绿色 CTA 语汇表达，再添加新令牌。系统的优势是几乎无需新增令牌。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- **Mobile screenshots not captured** — responsive behavior synthesizes NVIDIA's known mobile pattern (hamburger drawer, accordion footer, 1-up card grid, hero downscale) from desktop evidence and the documented breakpoint stack.
-- **Hover states not documented** by system policy.
-- **对话框/ 模式样式** 超越在捕获表面看不到的本地环境选择器覆盖。
-- **窗体字段样式** 用于完整注册/联系表在捕获的表面中不存在——只记录内在搜索和基本文本输入。
-- **登录/ 认证的界面框架** 而不是在被俘的页面。
+- **移动端截图未捕获** — 响应式行为基于桌面证据和已知断点堆栈，合成 NVIDIA 的移动端已知模式（汉堡菜单、折叠式底部、1-向上卡片网格、首屏缩小）。
+- **悬停状态未按系统政策记录**。
+- **对话框/模态框样式** 超出本地化选择器覆盖层的部分，在捕获的界面中不可见。
+- **表单字段样式** 用于完整注册 / 联系表单的在捕获的界面中未出现 — 仅记录了内联搜索和基础文本输入。
+- **登录 / 已认证界面** 在捕获的页面中未出现。
 
 ## 设计词元原值
 

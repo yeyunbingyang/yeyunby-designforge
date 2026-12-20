@@ -1,28 +1,24 @@
 # Jobright · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　薄荷绿突出匹配分数，黑色胶囊承载主要动作。职位信息沿同一左边界排列。
 
+Jobright 是一个 AI 求职平台的营销网站，其设计充满初创公司的活力。系统以单一的电光绿作为主色调 —— 春意薄荷绿（`{colors.primary}` — #00f0a0）—— 与清晰的黑色（`{colors.ink}`）和白色（`{colors.canvas}`）形成对比。标志性设计是浅薄荷色的横带区域（`{colors.canvas-mint}` — #ecffe0），该区域承载了页面大部分内容：首屏主视觉、功能区块、常见问题和结尾的 CTA 均位于这一柔和的绿色背景上，其间以全黑横带作为滚动职位列表和突出用户评价的分隔。
 
+字体系统采用粗壮且略显紧凑的 Titillium Web（`{typography.display}`）用于大而自信的标题，搭配简洁的 Inter（`{typography.body-md}`）用于界面元素和正文内容。标题尺寸大且字重强；正文保持轻盈且易读。整体风格亲切且充满活力，而非企业化 —— 圆润的产品预览卡片、emoji 强调元素以及充足的留白使其更具亲和力。
 
-**中文初译与保留英文 · 待复核**
+CTA 系统基于高对比度的胶囊按钮构建。主要操作使用一个**黑色胶囊按钮**（`{colors.ink}` 填充，白色标签），圆角为大 28px；品牌标志性强调按钮为一个**薄荷绿胶囊按钮**（`{colors.primary}` 填充，黑色标签，细黑边框），圆角为更圆润的 36px。产品特性通过白色样张卡片展示，具有明显的 40px 非对称圆角，悬浮在薄荷色条带上。层级效果轻盈——仅使用极细的线条或极柔和的阴影，绝不使用厚重的模糊效果。
 
-Jobright is the marketing site of an AI job-hunting platform, and its design radiates startup energy. The system is anchored by a single electric accent — a spring-mint green (`{colors.primary}` — #00f0a0) — set against crisp black (`{colors.ink}`) and white (`{colors.canvas}`). The signature move is a pale-mint section band (`{colors.canvas-mint}` — #ecffe0) that carries most of the page: heroes, feature blocks, FAQ, and the closing CTA all sit on this soft green wash, punctuated by full-black bands for the scrolling job ticker and a featured testimonial.
-
-类型系统对一个粗体,略微缩合 Titillium Web (`{typography.display}`以清净的自信为头条 Inter (`{typography.body-md}`标题大而重;身体保持轻而易读。 product-mockup 牌, emoji强调色, 和慷慨的白空间保持它接近。
-
-反导系统建立在高孔片胶囊形按钮上。 **黑药** (`{colors.ink}` 填充,白色标签),大写 28px 半径;品牌的签名强调色按钮是 a **薄荷绿胶囊形** (`{colors.primary}` 填充、 黑色标签、 细黑色边框), 位于圆形 36px。产品特性用白色模拟卡显示,并带有显著的 40px 不对称角,浮在薄荷带上,高度轻巧——一条细边线或低声柔软的影子,从不沉模糊.
-
-**关键特征 :**
-- 单电音:春明 `{colors.primary}` 拥有标志,链接,标志性绿色胶囊形,以及每一个亮点——用信念对付黑白.
-- 薄荷区段段段( 微小) (P)`{colors.canvas-mint}`) 带有页面节奏,与白色和全黑色的带子交替.
-- 双药扣系统:黑胶囊形(含:`{rounded.lg}`初级CTA,一种薄荷绿色胶囊形(`{rounded.pill}`)用于签名强调色动作.
-- 粗体 Titillium Web 显示类型( E)`{typography.display}`光线过,干净 Inter 体 体 (单位:千兆赫)`{typography.body-lg}`)——自信头条,静默抄袭.
-- Rounded product-mockup cards with a distinctive 40px asymmetric corner (`{rounded.card}`), floating over the mint bands to demo AI features.
-- 页面节奏:薄荷首屏 ~ 薄荷统计 → 白色工作胡 → 黑色卷轴滴答键 → 交替薄荷特征带 → 白色检验 → 黑色特色引文 → 薄荷 FAQ → 薄荷 CCA → 白色脚步.
+**关键特性：**
+- 一个鲜明的电感色系：春季薄荷色 `{colors.primary}` 主导品牌标识、链接、标志性绿色胶囊按钮以及所有重点元素——始终以黑白色背景为对比，坚定使用。
+- 浅薄荷色节段条带（`{colors.canvas-mint}`）承载页面节奏，交替出现于白色与全黑条带之间。
+- 双胶囊按钮系统：黑色胶囊按钮（`{rounded.lg}`）用于主要 CTA，薄荷绿色胶囊按钮（`{rounded.pill}`）用于标志性强调操作。
+- 勇敢的 Titillium Web 显示字体（`{typography.display}`）搭配轻盈简洁的 Inter 正文字体（`{typography.body-lg}`）——自信的标题，安静的正文。
+- 圆角产品样张卡片，具有独特 40px 非对称圆角（`{rounded.card}`），悬浮在薄荷色条带上，用于展示 AI 功能。
+- 首屏主视觉节奏：青柠主视觉 → 青柠数据展示 → 白色职位中心 → 黑色滚动动态条 → 交替出现的青柠功能区块 → 白色用户评价 → 黑色重点引述 → 青柠常见问题 → 青柠主操作按钮 → 白色页脚。
 
 ## 配色
 
@@ -40,24 +36,22 @@ Jobright is the marketing site of an AI job-hunting platform, and its design rad
 | `hairline` | `#e5e7eb` | `细边线` |
 | `surface-soft` | `#f2f4f5` | `界面表面` |
 
-**中文初译与保留英文 · 待复核**
+分析页面：首页、职位推荐页、企业页、关于我们页、TNT页面。五页配色系统一致 —— 严格控制的青柠/黑色/白色体系。
 
-源页分析:主页、推荐工作页、雇主页、大约页和tnt页。调色板在五大调色板上是一致的,是一种严格控制的薄荷/黑色/白色系统。
+### 品牌与强调色
+- **春青柠** (`{colors.primary}` — #00f0a0)：品牌的唯一高亮主色。用于品牌标志、链接、标志性绿色胶囊按钮、评分高亮部分以及行内强调。
+- **主色背景** (`{colors.on-primary}` — #000000)：青柠绿色按钮上叠加的黑色标签，深色文字在青柠背景下呈现最强视觉冲击力。
 
-### 品牌色与强调色
-- **春明会** (`{colors.primary}` — #00f0a0:品牌为一电强调色,颜色为标志标志,链接,签名绿胶囊形按钮,分数亮点,内置强调.
-- **On-Primary** (`{colors.on-primary}` — #000000:薄荷绿色按钮上方使用的黑色标签,其中暗色的薄荷读取时用最大拳头.
+### 界面底色
+- **画布** (`{colors.canvas}` — #ffffff)：默认页面和卡片的背景色。
+- **浅青柠画布** (`{colors.canvas-mint}` — #ecffe0)：淡春青柠色带，承载首屏、功能区块、常见问题及主操作按钮等区域 —— 系统中的主要界面底色。
+- **柔和底色** (`{colors.surface-soft}` — #f2f4f5)：浅灰色用于内嵌面板和输入框的填充。
+- **细线边框** (`{colors.hairline}` — #e5e7eb)：1px 卡片和分隔线的边框。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #ffffff: 默认页和卡片背景.
-- **薄荷页面底色** (`{colors.canvas-mint}` — #ecffe0: 带着主角,特征块,FAQ,和CTA部分的苍白的弹簧薄荷乐队——系统的主要表面.
-- **软表面** (`{colors.surface-soft}` — #f2f4f5:用于套面板和输入的浅灰色工具填充.
-- **细边线** (`{colors.hairline}` — #e5e7eb): 1px 纸牌和分割边框。
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — #000000:标题,体文,以及每个黑胶囊形按钮和暗带的填充.
-- **静音** (`{colors.muted}` — #86909c: 副文本,标题,和页脚链接.
-- **黑暗时** (`{colors.on-dark}` — #ffffff: 黑色滴答和睾丸带上设置的文本.
+### 文字
+- **墨色** (`{colors.ink}` — #000000)：标题、正文内容，以及所有黑色胶囊按钮和深色区块的填充色。
+- **灰度色** (`{colors.muted}` — #86909c): 次级文本、标题说明和页脚链接。
+- **深色背景上** (`{colors.on-dark}` — #ffffff): 黑色滚动条和评价带上的文本。
 
 ## 字体排版
 
@@ -77,32 +71,30 @@ Jobright is the marketing site of an AI job-hunting platform, and its design rad
 | `nav-link` | `Inter` | `14px` | `600` | `1.4` | `0` |
 | `caption` | `Inter` | `13px` | `500` | `1.4` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-双家作么生. **Titillium Web** ——一个大胆,略微凝固的人文主义的桑斯——搭载每一个显示标题和章节标题,使该页充满自信,高能的声音. **Inter** 处理所有身体复制、UI标签、按钮和标题,保持内容密集的清洁和清晰。重缩头条和光线、空气化身体复制之间的对比是系统的核心打印张力。
+两个家庭负责工作。**Titillium Web** — 一种粗壮、略微紧凑的人体无衬线字体 — 承载所有展示标题和板块标题，赋予页面自信而充满活力的语气。**Inter** 负责所有正文内容、UI标签、按钮和说明文字，使密集内容保持清晰易读。厚重紧凑的标题与轻盈空旷的正文之间的对比，是该系统的核心排版张力。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display}` | 80px | 700 | 1.05 | -1px | Largest hero / section headline (Titillium Web) |
-| `{typography.heading-1}` | 60px | 700 | 1.1 | -0.5px | Primary section headings (Titillium Web) |
-| `{typography.heading-2}` | 48px | 700 | 1.15 | 0 | Feature-band headings (Titillium Web) |
-| `{typography.heading-3}` | 38px | 700 | 1.2 | 0 | Stat numbers, sub-headings (Titillium Web) |
-| `{typography.heading-4}` | 32px | 600 | 1.25 | 0 | Card titles, quotes (Titillium Web) |
-| `{typography.body-lg}` | 18px | 300 | 1.6 | 0 | Lead paragraphs (Inter light) |
-| `{typography.body-md}` | 16px | 500 | 1.6 | 0 | Default body copy (Inter) |
-| `{typography.body-sm}` | 14px | 500 | 1.5 | 0 | Dense body, ticker, footer (Inter) |
-| `{typography.button}` | 16px | 600 | 1 | 0 | Button labels (Inter) |
-| `{typography.nav-link}` | 14px | 600 | 1.4 | 0 | Top-nav links (Inter) |
-| `{typography.caption}` | 13px | 500 | 1.4 | 0 | Fine print, metadata (Inter) |
+| `{typography.display}` | 80px | 700 | 1.05 | -1px | 最大首屏主视觉/板块标题（Titillium Web）|
+| `{typography.heading-1}` | 60px | 700 | 1.1 | -0.5px | 主板块标题（Titillium Web）|
+| `{typography.heading-2}` | 48px | 700 | 1.15 | 0 | 特色带标题（Titillium Web）|
+| `{typography.heading-3}` | 38px | 700 | 1.2 | 0 | 数据数值、副标题（Titillium Web）|
+| `{typography.heading-4}` | 32px | 600 | 1.25 | 0 | 卡片标题、引言（Titillium Web）|
+| `{typography.body-lg}` | 18px | 300 | 1.6 | 0 | 引言段落（Inter轻量）|
+| `{typography.body-md}` | 16px | 500 | 1.6 | 0 | 默认正文（Inter）|
+| `{typography.body-sm}` | 14px | 500 | 1.5 | 0 | 密集正文、滚动条、页脚（Inter）|
+| `{typography.button}` | 16px | 600 | 1 | 0 | 按钮标签（Inter）|
+| `{typography.nav-link}` | 14px | 600 | 1.4 | 0 | 顶部导航链接（Inter）|
+| `{typography.caption}` | 13px | 500 | 1.4 | 0 | 细则说明、元数据（Inter）|
 
-### 原则
-Headlines are big, heavy, and condensed for maximum confidence; body copy stays light (Inter 300) and roomy. The pairing lets marketing headlines shout while product detail stays quiet and scannable.
+### 排版原则
+标题大、粗重且紧凑，以增强可信度；正文保持轻盈（Inter 300）且留有充足空间。这种搭配让营销标题响亮突出，而产品详情则保持低调且易于浏览。
 
-### 替代字体
-Both Titillium Web and Inter are open-source Google fonts — use them directly. If a fallback is needed, Titillium Web degrades to a condensed sans (e.g. "Arial Narrow", system-ui) and Inter to Helvetica/Arial with no metric adjustment.
+### 关于字体替代方案
+Titillium Web 和 Inter 都是开源的 Google 字体，可直接使用。若需降级，Titillium Web 会降级为紧凑无衬线字体（例如 "Arial Narrow"、system-ui），Inter 降级为 Helvetica/Arial，且不调整度量值。
 
 ## 布局与间距
 
@@ -119,56 +111,50 @@ Both Titillium Web and Inter are open-source Google fonts — use them directly.
 | `xxl` | `48px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px.
-- **托肯斯(前题)**: `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px.
-- 特写牌坐着 `{spacing.lg}`;全宽带呼吸 `{spacing.section}`大型主药用的是宽的 `{spacing.sm} {spacing.section}` 贴纸
+- **基础单位**：8px。
+- **令牌（前言部分）**：`{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 96px。
+- 特性卡片间距为 `{spacing.lg}`；全宽区块间距为 `{spacing.section}`；大型主胶囊按钮采用宽 `{spacing.sm} {spacing.section}` 内边距。
 
 ### 网格与容器
-内容以 ~1200px 容器(一个宽度最大的断点) 1600→575px ) 特性块作为两栏行运行——复制+CTA在一边,a product-mockup 另一张牌——在页面下交替,然后倒塌,在窄屏幕上堆叠单列。 3-上;页脚求职栏作为单水平控制行运行.
+内容居中于一个约 ~1200px 的容器内（在宽屏 1600→575px 的断点层级中占主导）。特性区块以两列行形式呈现——一侧为文案加 CTA，另一侧为产品示意图卡片，页面向下交替切换两侧，在窄屏上坍缩为堆叠的单列。评价内容以 3 列以上显示；页脚的求职搜索栏以单行水平控件形式呈现。
 
-### 留白规则
-白空间慷慨且由乐队驱动. 页面通过交替全宽的色彩带来进行内容组合——用于营销的淡薄薄荷,用于中性内容的白色,用于滴答器和有特色的引文的全黑色,同时带有室内垂直的垫板,可以防止高能量类型感到拥挤.
+### 空白空间设计哲学
+空白空间充裕且以色带为驱动。页面通过交替的全宽色带分组内容——营销部分使用浅薄荷色，中性内容使用白色，ticker 和推荐语使用全黑——并配备充足的垂直内边距，使高能量的文本不会显得拥挤。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 576px | Single column; nav → hamburger; feature rows stack; pills go full-width |
-| Tablet | 576–991px | Two-column feature rows collapse toward stacked; testimonials drop to 1–2 up |
-| Laptop | 992–1199px | Multi-column grids intact; tightened gutters |
-| Desktop | ≥ 1200px | Full layout; centered ~1200px column; full-bleed bands |
+| 移动端 | < 576px | 单列布局；导航变为汉堡菜单；功能行堆叠；胶囊形按钮全宽显示 |
+| 平板 | 576–991px | 两列功能行向堆叠收缩；评价内容下移至 1–2 位置 |
+| 台式机 | 992–1199px | 多列网格结构保持不变；栏间距收紧 |
+| 桌面端 | ≥ 1200px | 完整布局；居中显示 ~1200px 列；色带全屏覆盖 |
 
-#### 触控区域
-初级(`{component.button-primary}`)和绿色(`{component.button-green}`胶囊形能充裕的垫子 供舒适的 ≥44px 跳动高度。 导航崩溃到汉堡下方 768px 同时也保持黑色的"现在的Join"胶囊形的可见性.
+#### 触摸目标
+主要色 (`{component.button-primary}`) 和绿色 (`{component.button-green}`) 胶囊形按钮具有充足的内边距，确保 ≥44px 的触控高度舒适。导航在 768px 以下收缩为汉堡菜单，同时保留黑色“立即加入”胶囊形按钮。
 
-#### 窄屏布局调整
-The top nav collapses to a hamburger under 768px, keeping the black CTA pill. Two-column feature rows stack image-below-copy; the 3-up testimonial grid reflows to 1–2 up; the footer job-search bar wraps its select controls. The full-width mint and black bands stay full-bleed at every width.
+#### 压缩策略
+顶部导航在 768px 以下收缩为汉堡菜单，保留黑色 CTA 胶囊形按钮。两列功能行采用图片在下、文案在上的布局；3 及以上宽度的评价网格重新排列至 1–2 位置；底部求职搜索栏包裹其下拉控件。全宽的浅薄荷色和黑色色带在所有宽度下均保持全屏覆盖。
 
-#### 图片适配
-Product-mockup 图像坐落在圆形白卡内( Name`{rounded.card}` / `{rounded.md}`),以柔软的影子飘过薄荷乐队. 首屏用圆形的视频卡带领,神通和记分环是 circular (`{rounded.full}`),折叠下图像懒惰;工作勾勒卷轴作为连续的马奎.
+#### 图片行为
+产品 Mockup 图片置于圆角白色卡片中（`{rounded.card}` / `{rounded.md}`），悬停在青色条带上，带有柔和阴影。首屏以一个圆角视频卡片为主视觉。头像和得分环为圆形（`{rounded.full}`）。图片在页面折叠处懒加载；工作列表滚动为持续的滚动条。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 — Flat | 1px `{colors.hairline}` border or none | Bands, list rows, inputs |
-| 1 — Hairline | `rgba(0,0,0,0.5)` 0px 0px 0px 0.5px inset | Bordered chips and outlined controls |
-| 2 — Soft float | whisper-soft drop shadow | Product-mockup cards floating over mint bands |
+| 0 — 平面 | 1px `{colors.hairline}` 边框或无 | 条带、列表行、输入框 |
+| 1 — 薄边线 | `rgba(0,0,0,0.5)` 0px 0px 0px 0.5px 内嵌边框 | 有边框的芯片和轮廓控件 |
+| 2 — 轻浮 | 微弱的投影阴影 | 产品 Mockup 卡片悬浮在青色条带上 |
 
-高度刻意轻巧——设计依赖于色带对比和圆形的卡片形状而非重影. 深度来自模版卡片的提拔,脱薄荷带和全黑带的翻页.
+层级刻意保持轻盈——设计依赖于色带对比和圆角卡片形状，而非厚重阴影。深度来自 Mockup 卡片从青色条带中升起，以及全黑条带在页面中的突出。
 
 ### 装饰性深度
-There is no gradient system; depth is band-and-card based. Playful accents — emoji, a pink heart, hand-drawn illustration marks — add lightweight texture, and the scrolling black job ticker adds motion-based depth between static sections.
+不存在渐变系统；深度基于条带与卡片结构。活泼的强调元素——表情符号、粉色心形、手绘插画标记——增加轻量纹理，滚动的黑色工作列表在静态部分之间带来基于运动的深度。
 
 ## 形状与圆角
 
@@ -186,23 +172,21 @@ There is no gradient system; depth is band-and-card based. Playful accents — e
 | `card` | `40px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.sm}` | 12px | Square dark button, small chips, inputs |
-| `{rounded.md}` | 16px | Cards, tab lists, video card |
-| `{rounded.lg}` | 24px | Testimonial and content cards |
-| `{rounded.lg}` | 28px | Primary black CTA pill (large) |
-| `{rounded.pill-nav}` | 18px | Compact nav pill button |
-| `{rounded.pill}` | 36px | Signature mint-green pill button |
-| `{rounded.card}` | 40px | Product-mockup feature cards (asymmetric 0/40/40 corner) |
-| `{rounded.full}` | 9999px | Avatars, score rings, footer search bar |
+| `{rounded.sm}` | 12px | 方形深色按钮、小型芯片、输入框 |
+| `{rounded.md}` | 16px | 卡片、标签列表、视频卡片 |
+| `{rounded.lg}` | 24px | 评价与内容卡片 |
+| `{rounded.lg}` | 28px | 主色黑色主操作胶囊按钮（大尺寸）|
+| `{rounded.pill-nav}` | 18px | 紧凑型导航胶囊按钮|
+| `{rounded.pill}` | 36px | 标志性的青绿色胶囊按钮|
+| `{rounded.card}` | 40px | 产品示意图特征卡片（非对称 0/40/40 角）|
+| `{rounded.full}` | 9999px | 头像、得分环、底部搜索栏|
 
-### 图片形状
-产品模型坐落在圆形白卡内 16–40px 角数( E)`{rounded.md}` / `{rounded.card}`),通常有一个不对称的尖角,用于一个独特的斜角。 circular 记分环是圆的(`{rounded.full}`),首屏视频是圆形卡片(英语:`{rounded.md}`).
+### 摄影几何
+产品效果图置于带有 16–40px 圆角的白色卡片中（`{rounded.md}` / `{rounded.card}`），通常包含一个非对称的锐角，以形成独特轮廓。头像和圆形评分环均为完全圆形（`{rounded.full}`）。首屏视频为一个圆角卡片（`{rounded.md}`）。
 
 ## 组件与状态
 
@@ -240,132 +224,126 @@ There is no gradient system; depth is band-and-card based. Playful accents — e
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.canvas} · 圆角 {rounded.lg} · 内边距 {spacing.xl} · 图注排版 {typography.body-md}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.canvas} · 圆角 {rounded.lg} · 内边距 {spacing.sm} {spacing.md} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** ——大黑丸CTA("Try For Free","Find My Matches","开始自动填充") .
-- Background `{colors.ink}`, white label `{colors.on-dark}`, type `{typography.button}`, rounded `{rounded.lg}`, wide padding `{spacing.sm} {spacing.section}`.
+**`button-primary`** — 大型黑色胶囊型 CTA（“免费试用”、“找到我的匹配”、“开始自动填充”）
+- 背景 `{colors.ink}`，白色标签 `{colors.on-dark}`，字体 `{typography.button}`，圆角 `{rounded.lg}`，宽边距 `{spacing.sm} {spacing.section}`
 
-**`button-primary-sm`** ——紧凑的黑色导航胶囊形("Join Now").
-- Background `{colors.ink}`, white label `{colors.on-dark}`, type `{typography.nav-link}`, rounded `{rounded.pill-nav}`, padding `{spacing.xxs} {spacing.md}`.
+**`button-primary-sm`** — 紧凑的黑色导航胶囊按钮（“立即加入”）
+- 背景 `{colors.ink}`，白色标签 `{colors.on-dark}`，字体 `{typography.nav-link}`，圆角 `{rounded.pill-nav}`，内边距 `{spacing.xxs} {spacing.md}`。
 
-**`button-green`** ——签下薄荷绿色胶囊形("Try For Free" on the complete CTA).
-- Background `{colors.primary}`, black label `{colors.on-primary}`, 1px black border `{colors.ink}`, type `{typography.button}`, rounded `{rounded.pill}`, padding `{spacing.sm} {spacing.xxl}`.
+**`button-green`** — 具有标志性的青绿色胶囊按钮（结尾 CTA 上的“免费试用”）
+- 背景 `{colors.primary}`，黑色标签 `{colors.on-primary}`，1px 黑色边框 `{colors.ink}`，字体 `{typography.button}`，圆角 `{rounded.pill}`，内边距 `{spacing.sm} {spacing.xxl}`。
 
-**`button-dark-square`** ——一个平方黑色的通用按钮
-- Background `{colors.ink}`, white label `{colors.on-dark}`, type `{typography.button}`, rounded `{rounded.sm}`, padding `{spacing.sm} {spacing.md}`.
+**`button-dark-square`** — 一个更方正的黑色功能按钮
+- 背景 `{colors.ink}`，白标 `{colors.on-dark}`，文字 `{typography.button}`，圆角 `{rounded.sm}`，内边距 `{spacing.sm} {spacing.md}`
 
 ### 卡片与容器
 
-**`feature-card`** ——白头翁 product-mockup 显示一个 AI 特性的卡片
-- Background `{colors.canvas}`, type `{typography.body-md}`, rounded `{rounded.card}` (40px, with one asymmetric sharp corner), padding `{spacing.lg}`, floating on a soft shadow over the mint band.
+**`feature-card`** — 白色产品示意图卡片，展示一个AI功能
+- 背景 `{colors.canvas}`，文字 `{typography.body-md}`，圆角 `{rounded.card}`（40px，其中一个角为不规则锐角），内边距 `{spacing.lg}`，悬浮在青色条带之上，带有柔和阴影
 
-**`video-card`** ——圆形首屏视频帧
-- Background `{colors.canvas}`, 1px `{colors.ink}` border, rounded `{rounded.md}`.
+**`video-card`** — 首屏圆角视频框
+- 背景 `{colors.canvas}`，1px `{colors.ink}` 边框，圆角 `{rounded.md}`
 
-**`testimonial-card`** ——用户爱的引号卡
-- Background `{colors.canvas}`, 1px `{colors.hairline}` border, rounded `{rounded.lg}`, padding `{spacing.lg}`, with an avatar, name, and quote.
+**`testimonial-card`** — 用户喜爱语录卡片
+- 背景 `{colors.canvas}`，1px `{colors.hairline}` 边框，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`，包含头像、姓名和引言
 
-**`score-ring`** - 电话 circular AI 匹配分数指标
-- 白色表面 `{colors.canvas}`,薄荷值 `{colors.primary}` 输入 `{typography.heading-4}`,四舍五入 `{rounded.full}`大小 64px.
+**`score-ring`** — 圆形 AI 匹配评分指示器
+- 白色界面底色 `{colors.canvas}`，青绿色强调色 `{colors.primary}` 在 `{typography.heading-4}`，圆角 `{rounded.full}`，尺寸 64px。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** 搜索和形成字段
-- Background `{colors.canvas}`, 1px `{colors.hairline}` border, text `{colors.ink}`, type `{typography.body-md}`, rounded `{rounded.sm}`, padding `{spacing.sm} {spacing.md}`.
+**`text-input`** — 搜索与表单字段
+- 背景 `{colors.canvas}`，1px `{colors.hairline}` 边框，文字 `{colors.ink}`，字体类型 `{typography.body-md}`，圆角 `{rounded.sm}`，内边距 `{spacing.sm} {spacing.md}`。
 
-**`job-search-bar`** ——页脚求职控制行
-- 白药 `{colors.canvas}`, 1px `{colors.hairline}` 边框,四舍五入 `{rounded.full}`, 编译 `{spacing.xs} {spacing.md}`,并持有工作模型/位置/经验选择控制和提交。
+**`job-search-bar`** — 页脚求职控制行
+- 白色胶囊形 `{colors.canvas}`，1px `{colors.hairline}` 边框，圆角 `{rounded.full}`，内边距 `{spacing.xs} {spacing.md}`，包含工作模式 / 位置 / 体验选择控件以及一个提交按钮。
 
 ### 导航
 
-**`nav-bar`** ——顶部导航(台式机)
-- Background `{colors.canvas}`, links `{colors.ink}` in `{typography.nav-link}`, padding `{spacing.md}`. Logo left, link cluster center, "Sign In" plus a persistent black `{component.button-primary-sm}` "Join Now" pill right. Collapses to a hamburger under 768px.
+**`nav-bar`** — 顶部导航（桌面端）
+- 背景 `{colors.canvas}`，`{colors.ink}` `{typography.nav-link}` 链接，内边距 `{spacing.md}`。Logo 左对齐，链接组居中，“登录”加上一个持久的黑色 `{component.button-primary-sm}` “立即加入”胶囊形按钮靠右。在 768px 处折叠为汉堡菜单。
 
-**`footer`** ——站点页脚
-- Background `{colors.canvas}`, muted `{colors.muted}` links in `{typography.body-sm}`, padding `{spacing.section}`. Multi-column link groups, logo, social icons, and the `{component.job-search-bar}` above it.
+**`footer`** — 网站页脚
+- 背景 `{colors.canvas}`，灰化 `{colors.muted}` 链接在 `{typography.body-sm}`，内边距 `{spacing.section}`。多列链接组，Logo，社交图标，以及上方的 `{component.job-search-bar}`。
 
 ### 标志性组件
 
-**`hero`** - 白薄荷首屏乐队
-- Background `{colors.canvas-mint}`, black display headline `{typography.display}`, padding `{spacing.section}`, with a rounded `{component.video-card}` and a black `{component.button-primary}`.
+**`hero`** — 浅 mint 色首屏带
+- 背景 `{colors.canvas-mint}`，黑色显示标题 `{typography.display}`，内边距 `{spacing.section}`，带有圆角 `{component.video-card}` 和黑色 `{component.button-primary}`。
 
-**`stat-item`** — a trust statistic (2,000,000 users, 80%, No.1 Choice)
-- 薄荷带上 `{colors.canvas-mint}`黑色大数字 `{typography.heading-3}` 超过一个标题, 带有一个小行图标。
+**`stat-item`** — 一个信任数据指标（2、000、000 用户，80%，首选之选）
+- 在铸造带 `{colors.canvas-mint}` 上，大号黑色数字 `{typography.heading-3}` 上方配以说明文字，带有小线条图标。
 
-**`job-ticker`** - 卷轴黑名单的马奎
-- Full-width black band `{colors.ink}`, white text `{colors.on-dark}` in `{typography.body-sm}`, padding `{spacing.md}`, with continuously scrolling job titles and mint Jobright marks.
+**`job-ticker`** — 滚动的黑色职位列表横幅
+- 全宽黑色带 `{colors.ink}`，白色文字 `{colors.on-dark}` 使用 `{typography.body-sm}`，内边距 `{spacing.md}`，持续滚动职位名称和铸造 Jobright 标记。
 
-**`feature-band`** ——关于薄荷洗的AI版面部分.
-- Background `{colors.canvas-mint}`, black headline `{typography.heading-2}`, padding `{spacing.section}`; copy + a black `{component.button-primary}` on one side, a `{component.feature-card}` mockup on the other.
+**`feature-band`** — 铸造清洗页面上的 AI 功能模块
+- 背景 `{colors.canvas-mint}`，黑色标题 `{typography.heading-2}`，内边距 `{spacing.section}`；文案 + 一侧黑色 `{component.button-primary}`，另一侧 `{component.feature-card}` 模拟图。
 
-**`testimonial-band-dark`** ——特色黑色证监会乐队.
-- Background `{colors.ink}`, white quote `{colors.on-dark}` in `{typography.heading-4}`, padding `{spacing.section}`, with an author avatar and title.
+**`testimonial-band-dark`** — 精选黑色用户评价带
+- 背景 `{colors.ink}`，白色引文 `{colors.on-dark}` 使用 `{typography.heading-4}`，内边距 `{spacing.section}`，带有作者头像和头衔。
 
-**`faq-item`** - 问号手风琴
-- 薄荷带上 `{colors.canvas-mint}`, 1px `{colors.hairline}` 分隔符, 问题 `{colors.ink}` 输入 `{typography.body-md}`, 编译 `{spacing.md}`,带有加/扩展切换。
+**`faq-item`** — 一个问答折叠行
+- 在铸造带 `{colors.canvas-mint}` 上，1px `{colors.hairline}` 分隔线，问题 `{colors.ink}` 使用 `{typography.body-md}`，内边距 `{spacing.md}`，带有加号/展开切换按钮。
 
-**`cta-band`** - 结束"让我们 Jobright 带你们去... 乐队
-- Background `{colors.canvas-mint}`, black headline `{typography.heading-2}`, padding `{spacing.section}`, with a `{component.button-green}` and a hand-drawn illustration.
+**`cta-band`** — 结尾“让 Jobright 带你前往……”带
+- 背景 `{colors.canvas-mint}`，黑色标题 `{typography.heading-2}`，内边距 `{spacing.section}`，带有 `{component.button-green}` 和手绘插图。
 
-### 组合示例
+### 示例（示意性）
 
-> 以下组合场景由 `scripts/derive-examples-block.mjs` 生成。各 `ex-*` 条目复用品牌基础样式，供 `/preview-design` 和 `/generate-kit` 以统一风格呈现同一套 10 个示例。`TO_FILL` 提示有待核对的基础样式。
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游消费者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。`TO_FILL` 标记表示缺失的组件 —— 在 LLM 判断阶段解决。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`**：面向 SaaS / B2B 场景的套餐权益摘要卡。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`**：SaaS / B2B 订阅摘要，每个附加项单独列出。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到职位匹配时，保持“薄荷绿黑色胶囊风”的视觉层次。用于档案目录前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}` 用于 logo、链接、签名绿色胶囊，以及亮点——品牌唯一的电光强调色。
+- 在浅薄荷色条带（`{colors.canvas-mint}`）上保持节律，交替使用白色和全黑色条带。
+- 使用黑色胶囊按钮（`{rounded.lg}`）作为主要操作按钮，使用薄荷绿色胶囊按钮（`{rounded.pill}`）作为唯一标志性强调操作。
+- 重weight Titillium Web 大标题（`{typography.display}`）搭配轻weight Inter 正文（`{typography.body-lg}`），形成自信却沉稳的层级关系。
+- 将产品示意图卡片（`{rounded.card}`）悬浮在浅薄荷色条带上的柔和阴影中，以展示AI功能。
+- 保持按钮为胶囊形状且高对比度——黑色配薄荷色或白色配黑色。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 标志、链接、绿色胶囊形 和突出的—— 一种带有品牌的电动强调色。
-- 将节奏带在薄荷带上(`{colors.canvas-mint}`),与白色和全黑色的带交替.
-- 使用黑药( U)`{rounded.lg}`初级CTA和薄荷绿胶囊形(`{rounded.pill}`),用于一个签名强调色动作.
-- 重对等 Titillium Web 头条( A)`{typography.display}`) 光线 Inter 体 体 (单位:千兆赫)`{typography.body-lg}`),为自信-尚不静的等级.
-- 浮点 product-mockup 纸牌(`{rounded.card}`)在薄荷带上软阴影上演示AI特性.
-- 保持按键的胶囊形形状和高孔不透——黑上薄荷或白上薄荷.
-
-### 应避免的做法
-- Don't introduce the product-UI tag/score palette (Ant-style pastels) as brand chrome — the marketing system is mint, black, and white only.
-- Don't fill a primary CTA with `{colors.primary}` green as the default — the everyday primary is the black pill; green is the one accent pill.
-- Don't set body copy in Titillium Web or headlines in Inter — the display/UI font roles are fixed.
-- Don't put heavy shadows on cards — elevation is a hairline or a whisper-soft float.
-- 薄荷带不要冷却或蓝调——部分洗涤是温泉薄荷 `{colors.canvas-mint}`.
-- Don't square off the pills or the mockup cards — the rounded pill + 40px card silhouette is core to the friendly feel.
+### 不做
+- 不引入产品UI标签/评分色系（Ant风格柔和色）作为品牌元素——营销系统仅使用薄荷色、黑色和白色。
+- 不将主要操作按钮默认填充为`{colors.primary}`绿色——日常主要操作按钮为黑色胶囊按钮；绿色仅为单一强调胶囊按钮。
+- 不将正文使用Titillium Web或标题使用Inter——显示/UI字体角色已固定。
+- 不在卡片上使用厚重阴影——层级效果仅为细线或极轻柔的浮起感。
+- 不使薄荷色条带变冷或偏蓝——该区域的色彩基调为温暖的春日薄荷色`{colors.canvas-mint}`。
+- 不要让胶囊按钮或mockup卡片呈现方形——带有圆角的胶囊按钮 + 40px 卡片轮廓是友好感的核心。
 
 ## 设计词元原值
 

@@ -1,0 +1,136 @@
+<script>
+(()=>{
+const id='ibm', m=id==='miro', b=id==='ibm', s=!m&&!b
+const labels=m?['收集','整理','投票']:b?['计算节点 A','计算节点 B','计算节点 C']:['序曲','主奏','尾声']
+const notes=m?['先让想法自由散开，用颜色标记不同线索。','对齐便签边缘，让相关想法自然成组。','投票集中到一张便签上，视觉重心也随之确定。']:b?['输入数据沿固定的网格进入计算节点。','用等距分层显示并行计算，层与层共用同一基线。','只点亮输出结果，让蓝色成为明确的状态信号。']:['留出暗部，让低音的轮廓慢慢浮现。','节拍加强，波峰随亮度一起上升。','压低波幅，留一束绿色作为乐句的收尾。']
+const repeat=(n,fn)=>Array.from({length:n},(_,i)=>fn(i)).join('')
+const css=document.createElement('style')
+css.textContent=`
+body div.hero.cStory{position:relative!important;display:block!important;box-sizing:border-box;width:100%!important;max-width:100%;height:auto!important;min-height:0!important;inset:auto!important;padding:36px 0 30px!important;margin:auto!important;background:none!important;color:${m?'#151449':b?'#161616':'#fff'};text-align:left!important;overflow:visible}
+.hero.cStory:before,.hero.cStory:after{display:none!important}
+.cStory .cHead,.cStory .cFoot,.cStory .cNav{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.cStory .cHead{margin:0 0 23px;align-items:flex-end}
+.hero.cStory h1{font: ${b?400:850} clamp(34px,4.2vw,72px)/1.18 system-ui!important;letter-spacing:-.05em!important;max-width:none!important;color:inherit!important;text-align:left!important;margin:8px 0 0!important}
+.cStory .cNav button,.cStory .cFoot button{background:none;border:none;border-radius:0;padding:9px 0;color:inherit;font:600 14px system-ui}
+.cStory .cNav button:hover,.cStory .cFoot button:hover{text-decoration:underline}
+.cStory .cNav button:last-child{background:${m?'#ffd02f':b?'#0f62fe':'#1ed760'};color:${m?'#151449':b?'white':'black'};padding:13px 20px;border-radius:${m?'10px':b?'0':'40px'}}
+.cStory .cLabel{font:600 13px/1.4 Consolas,monospace;letter-spacing:.09em;color:${s?'#1ed760':'inherit'}}
+.cStory .cFilm{display:grid;grid-template-columns:repeat(3,1fr);background:${m?'transparent':b?'#001d6c':'#080a09'};position:relative;gap:${m?'14px':'0'};isolation:isolate;overflow:hidden}
+.cStory .cFilm button{display:block;position:relative;text-align:left;min-width:0;padding:0;border:0;border-radius:${m?'22px':'0'};background:transparent;color:${m?'#151449':'#fff'};border-right:${m?'none':'1px solid #ffffff35'};overflow:hidden;transition:none}
+.cStory .cFilm button:focus-visible{outline-offset:-5px}
+.cStory .cFilm svg{display:block;position:relative;width:100%;height:auto;transition:transform .45s}
+.cStory .cFilm button:hover svg{transform:translateY(-4px)}
+.cStory .cFilm button strong{display:flex;align-items:center;justify-content:space-between;font: ${b?400:700} 21px system-ui;padding:18px 23px;border-top:1px solid #ffffff36}
+.cStory .cFilm button[aria-pressed=true] strong{background:${m?'#ffe680':b?'#0f62fe':'#1ed760'};color:${b?'white':'#101027'}}
+.cStory .cFilm em{font:14px Consolas,monospace}
+.cStory .cFilm .cWave{position:absolute;top:0;left:0;z-index:-1}
+.cStory .cFoot{padding:15px 0;font:15px/1.5 system-ui}
+.cStory .cFoot span{flex:1}
+@media(max-width:760px){.cStory .cHead{align-items:start;flex-direction:column}.cStory .cFilm{grid-template-columns:1fr}.cStory .cFilm button[aria-pressed=false] svg{display:none}.cStory .cFilm .cWave{width:300%}.cStory .cFoot{flex-wrap:wrap}.cStory .cFoot span{min-width:60%}}
+@media(prefers-reduced-motion:reduce){.cStory *{transition:none!important}}
+`
+document.head.append(css)
+const svg=x=>'<svg viewBox="0 0 360 276" aria-hidden="true">'+x+'</svg>'
+function board(i){
+const card=(x,y,a,color,marks)=>`<g transform="translate(${x} ${y}) rotate(${a})"><path d="M-59 -54H59V42L44 56H-59Z" fill="#15144922" transform="translate(2 6)"/><path d="M-59 -54H59V42L44 56H-59Z" fill="${color}"/><path d="M44 56V42H59" fill="#0002"/><g fill="none" stroke="#191546" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">${marks}</g></g>`
+const star='<path d="M-6 -38L6 -11L36 -10L14 7L20 36L-5 17L-32 31L-23 3L-42 -19L-12 -14Z"/>',lines='<path d="M-36 -19L31 -22M-36 0Q-7 -3 38 0M-36 18L8 17"/>',heart='<path d="M0 32C-80 -19 -18 -50 0 -19C20 -55 76 -11 0 32Z"/>'
+return svg(`<defs><pattern id="dot${i}" patternUnits="userSpaceOnUse" width="16" height="16"><circle cx="8" cy="8" r=".95" fill="#12135638"/></pattern></defs><rect width="360" height="276" fill="url(#dot${i})"/>`+
+[i===0?card(106,110,-14,'#ff9ac7',lines)+card(240,146,11,'#b3edaa',heart)+card(166,166,-5,'#ffe46b',star):i===1?card(106,139,0,'#ff9ac7',lines)+card(251,139,0,'#b3edaa',heart)+'<path d="M21 85H340M21 195H340" stroke="#165fff" stroke-width="2" stroke-dasharray="6 4"/>':'<g transform="translate(180 138) scale(1.48)">'+card(0,0,-4,'#ffe46b',star)+'</g>'+repeat(3,j=>`<circle cx="${194+j*28}" cy="199" r="12" fill="#4747ed" stroke="white" stroke-width="2"/>`)]+
+`<g transform="translate(${[220,170,244][i]} ${[74,184,83][i]})"><path d="M0 0L9 31L15 18L29 14Z" stroke="white" stroke-width="2" fill="#17163d"/><rect x="15" y="21" width="67" height="29" rx="7" fill="#17163d"/><text x="49" y="41" font-size="14" fill="white" text-anchor="middle">${labels[i]}</text></g>`)
+}
+function machine(i){
+return svg('<rect width="360" height="276" fill="#001141"/>'+repeat(14,j=>`<path d="M${j*41-420} 276l520 -300M${j*41-180} 0l520 300" stroke="#285699" opacity=".36"/>`)+repeat(i===1?7:1,j=>{
+let y=i===1?198-j*20:135
+return `<g transform="translate(180 ${y})"><path d="M-120 0L0 -62L120 0V9L0 72L-120 9Z" fill="#062c77" stroke="#4589ff"/><path d="M-120 0L0 -62L120 0L0 62Z" fill="${i===1?'#0f62fe':'#002d9c'}" stroke="#78a9ff"/>${repeat(100,n=>{
+let x=(n%10-Math.floor(n/10))*11,t=(n%10+Math.floor(n/10)-9)*5.7,h=i===2?90*Math.exp(-((x-12)**2+t*t*2)/1500):0
+return `<path d="M${x} ${t}v-${h}" stroke="#33b1ff" stroke-width="2"/><circle cx="${x}" cy="${t-h}" r="${i===0?2.7:1.6}" fill="${h>30?'#fff':'#82cfff'}"/>`
+})}</g>`})+`<text x="20" y="28" fill="#99ccff" font-family="monospace">SYS / 0${i+1}　+　${['INPUT','COMPUTE','OUTPUT'][i]}</text>`)
+}
+const wave='<svg class="cWave" viewBox="0 0 1080 276"><rect width="1080" height="276" fill="#041913"/>'+repeat(55,j=>`<path d="${repeat(271,k=>{
+ const x=k*4,t=x-j*2,h=166*Math.exp(-(((t-526)/141)**2))+65*Math.exp(-(((t-166)/80)**2))+92*Math.exp(-(((t-850)/95)**2))
+ return (k?'L':'M')+x+' '+(148+j*2.14-h*(.70+.28*Math.sin(t*.024+j*.07)+.05*Math.sin(t*.14)) +10*Math.sin(x/44-j*.09)).toFixed(1)
+})}" stroke="hsl(${128+j*.76} 88% ${70-j*.73}%)" fill="#031911" stroke-width="1.3"/>`)+'</svg>'
+function mount(){
+const h=document.querySelector('.hero:not(.cStory)')
+if(!h||!h.querySelector('h1'))return
+const t=h.querySelector('h1').textContent
+h.className='hero cStory'
+h.innerHTML=`<div class="cHead"><div><div class="cLabel">${m?'Miro　/　方案评审　✳　协作白板':b?'IBM　/　SYSTEMS　　01—03':'Spotify　/　夜航　·　NIGHT TRANSIT　　03:42'}</div><h1>${t}</h1></div><div class="cNav"><button onclick="go(1)">设计参数</button><button onclick="go(2)">阅读规范</button><button onclick="go(3)">相关实例　↗</button></div></div><div class="cFilm">${s?wave:''}${repeat(3,i=>`<button type="button" style="background:${m?['#f4edff','#d9f1ff','#fff1d6'][i]:'transparent'}">${m?board(i):b?machine(i):svg('<text x="22" y="30" fill="#fff" font-family="monospace">'+['00:00','01:14','02:28'][i]+'</text>')}<strong>${labels[i]}<em>0${i+1} ↗</em></strong></button>`)}</div><div class="cFoot"><span aria-live="polite"></span><button>下一幕　→</button></div>`
+let active=0
+const panels=h.querySelectorAll('.cFilm button')
+function select(i){active=i;panels.forEach((x,j)=>x.setAttribute('aria-pressed',i===j));h.querySelector('.cFoot span').textContent='0'+(i+1)+' / 03　　'+notes[i]}
+panels.forEach((x,i)=>x.onclick=()=>select(i))
+h.querySelector('.cFoot button').onclick=()=>select((active+1)%3)
+select(0)
+}
+new MutationObserver(mount).observe(document.body,{childList:true,subtree:true})
+mount()
+})()
+
+</script><script>
+(()=>{
+const id='ibm'
+const style=document.createElement('style');document.head.append(style)
+style.textContent=`
+@keyframes bounceHF{0%{scale:.91}65%{scale:1.05}100%{scale:1}}
+#productB .btask button[aria-pressed=true]{outline:3px solid #5842df;outline-offset:6px}
+#productB .btask button[aria-pressed=true] span{background:#3821bc;color:white}
+#productB .btask button[aria-pressed=true] small{color:#302075}
+#productB .hfMsg{color:#342785;font-weight:600;text-align:center;flex:1}
+#productB .btask button small{color:#21213a}
+#productB .bbox{border:1px solid #dedce8}
+.cStory .hfStats{display:grid;grid-template-columns:1.8fr 1fr 1fr 1.2fr;align-items:center;background:#eef4ff;color:#001d6c;border-top:1px solid #0f62fe}
+.hfStats>div{padding:14px 20px;border-right:1px solid #c1d6ff;min-width:0}.hfStats span{font:13px monospace}.hfStats strong{display:block;font:600 23px/1.5 monospace}.hfStats svg{display:block;width:100%}
+.hfStats button{background:#0f62fe;color:white;border:0;border-radius:0;align-self:stretch;padding:12px 18px;font-weight:bold}
+.hero.v4a .hfPlayer{background:#111015;display:flex;align-items:center;gap:20px;padding:16px 6%;color:#fff;font:14px Arial}
+.hfPlayer button{border:0;background:none;color:white;cursor:pointer;font-size:21px;line-height:1;min-width:42px;padding:9px}
+.hfPlayer .playHF{background:#1ed760;color:#070d09;border-radius:50%;width:48px;height:48px;flex:none}
+.hfPlayer .timeHF{height:5px;border-radius:3px;flex:1;background:#504b50;overflow:hidden}.timeHF i{display:block;height:100%;background:#1ed760}
+.hfPlayer small{color:#cfccd2;font:14px monospace}
+.v4a.spotify .actions{top:68%!important;bottom:auto!important}
+.v4a.spotify.hold .wave{animation-play-state:paused!important}
+.hfPlayer button:hover{scale:1.07}
+@media(prefers-reduced-motion:no-preference){#productB .btask button[aria-pressed=true]{animation:bounceHF .35s}.hfStats svg{animation:bounceHF .4s}}
+@media(max-width:1024px){.hero.v4a .hfPlayer{padding:12px 3%;gap:10px}.hfStats>div{padding:10px}.hfStats strong{font-size:18px}.hfMsg{font-size:12px}}
+`
+function mount(){
+const el=document.querySelector('#productB,.cStory,.v4a');if(!el||el.dataset.hf)return;el.dataset.hf='ready'
+const $=q=>el.querySelector(q)
+if(id==='miro'){
+const cards=[...el.querySelectorAll('.btask button')],reset=$('#breset'),msg=document.createElement('div')
+msg.className='hfMsg';msg.setAttribute('aria-live','polite');reset.previousElementSibling.replaceWith(msg)
+let choice=-1
+function vote(n){choice=n;cards.forEach((b,i)=>{b.setAttribute('aria-pressed',i===n);b.querySelector('span').textContent='♥ '+([2,4,1][i]+(i===n?1:0))})
+$('#bsum').textContent=(n<0?7:8)+' 票';msg.textContent=n<0?'你有 1 票，选择本轮重点':'已投「'+['收集','整理','投票'][n]+'」 · 可改投或再次点击撤回';reset.textContent=n<0?'恢复初始状态 ↺':'撤回投票 ↶'}
+cards.forEach((b,i)=>b.onclick=()=>vote(choice===i?-1:i));reset.onclick=()=>vote(-1);vote(-1)
+}else if(id==='ibm'){
+const stats=document.createElement('div');stats.className='hfStats';stats.setAttribute('aria-live','polite');el.append(stats)
+let active=0
+function refresh(i){active=i
+const a=[[48,12,360],[81,23,720],[63,16,540]][i]
+const points=Array.from({length:46},(_,j)=>[j*6,34-Math.sin(j*.4+i*3)*9-13*Math.cos(j*1.3+i)-i*3].join(',')).join(' ')
+stats.innerHTML='<div><span>NODE '+'ABC'[i]+'　/　模拟运行记录</span><svg viewBox="0 0 270 56"><polyline points="'+points+'" fill="none" stroke="#0f62fe" stroke-width="2"/></svg></div><div><span>节点负载</span><strong>'+a[0]+'%</strong></div><div><span>响应时延</span><strong>'+a[1]+' ms</strong></div><div><span>吞吐量</span><strong>'+a[2]+' /s</strong></div>'}
+const btn=[...el.querySelectorAll('.cFilm button')]
+btn.forEach((b,i)=>b.addEventListener('click',()=>refresh(i)))
+$('.cFoot button').addEventListener('click',()=>refresh((active+1)%3));refresh(0)
+}else{
+const bar=document.createElement('div');bar.className='hfPlayer';el.append(bar)
+bar.innerHTML='<button aria-label="上一首">◀│</button><button class="playHF" aria-label="播放动画">▶</button><button aria-label="下一首">│▶</button><small>00:00</small><div class="timeHF"><i></i></div><small></small><button aria-label="收藏曲目" aria-pressed="false">♡</button><small>无声演示</small>'
+let num=0,pos=48,playing=false,last=0
+const liked=[false,false,false],buttons=bar.querySelectorAll('button'),tracks=[['夜航','Night Transit',222,0],['晨光','Dawn Signals',194,88],['潮汐','Tidal Echo',245,225]]
+const disc=$('g[clip-path]'),texts=el.querySelectorAll('.canvas text'),time=s=>String(Math.floor(s/60)).padStart(2,'0')+':'+String(Math.floor(s%60)).padStart(2,'0')
+const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches
+function draw(){let [cn,en,len,hue]=tracks[num]
+ texts[1].textContent=cn;texts[2].textContent=en;texts[3].textContent=time(len)
+ $('.canvas').style.filter='hue-rotate('+hue+'deg)';bar.querySelectorAll('small')[1].textContent=time(len)
+ buttons[1].textContent=playing?'Ⅱ':'▶';buttons[1].setAttribute('aria-label',playing?'暂停动画':'播放动画');buttons[3].textContent=liked[num]?'♥':'♡';buttons[3].style.color=liked[num]?'#1ed760':'white';buttons[3].setAttribute('aria-pressed',liked[num]);el.classList.toggle('hold',!playing);tick()}
+function tick(){bar.querySelector('small').textContent=time(pos);bar.querySelector('i').style.width=(100*pos/tracks[num][2])+'%';if(!reduced)disc.setAttribute('transform','rotate('+pos*9+' 1090 290)')}
+function next(n){num=(num+n+3)%3;pos=0;draw()}
+buttons[0].onclick=()=>next(-1);buttons[2].onclick=()=>next(1);buttons[1].onclick=()=>{playing=!playing;draw()};buttons[3].onclick=()=>{liked[num]=!liked[num];draw()}
+function frame(t){if(!el.isConnected)return;if(playing&&!document.hidden){pos+=Math.min(.1,(t-last)/1000);if(pos>=tracks[num][2])next(1);tick()}last=t;requestAnimationFrame(frame)}
+playing=!reduced;draw();requestAnimationFrame(frame)
+}}
+new MutationObserver(mount).observe(document.body,{childList:true,subtree:true});mount()
+})()
+
+</script>

@@ -1,29 +1,25 @@
 # Slack · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　茄紫色侧栏与浅色消息面板划分空间，线程回复缩进以维持上下文。
 
+Slacc 的设计语言以深紫色为主色（`{colors.primary}`）——品牌最持久的视觉元素——作为主导按钮颜色、页脚条带、主打定价层级以及品牌标志。围绕这一深紫色，系统构建了一个异常精巧的生态体系：奶油薰衣草色的首屏背景搭配柔和的粉彩网状渐变（桃橙色、薰衣草色、尘土绿），在悬浮的产品 UI 模拟图后方脉动，实际界面元素以 3:2 的比例精细呈现。
 
+字体设计采用两套专有的人体主义无衬线字体。展示层级在 32–64px 大小下使用 700 字重，并采用负字距以实现首屏标题的紧凑视觉密度。UI 层级使用第二套字体，在 400–700 字重下略微放宽行高（1.55）——品牌正文内容安静呈现，不与深紫色的视觉焦点产生竞争。
 
-**中文初译与保留英文 · 待复核**
+按钮为胶囊形，圆角为 90px，拥有异常丰富的水平内边距（28–30px），带来一种明显舒适、近乎过度填充的触感。大多数场景中，主色深紫色的胶囊按钮是唯一填充的按钮；次要操作使用柔和的薰衣草色胶囊（`{colors.canvas-lavender}`），作为主表面的更温和呼应。内联链接转为饱和蓝色（`{colors.link-blue}`）——品牌在深紫色与米色世界中唯一的色彩偏离。
 
-Slacc's design language centers on a deep aubergine primary (`{colors.primary}`) — the brand's most enduring visual asset — applied as the dominant button color, the footer band, the featured pricing tier, and the brand wordmark. Around that aubergine the system stages an unusually delicate ecosystem: cream-lavender hero canvases with soft pastel-mesh gradients (peachy oranges, lavenders, dusty greens) that pulse behind floating product UI mockups, with the actual interface chrome rendered in fine detail at 3:2 aspect.
-
-两种专有的人文主义家庭的字型划分。 700 字重,大小 32–64px 负数 letter-spacing 用于在首屏头条上进行紧凑的光学密度。UI级使用第二家族,位于 400–700 稍松的领先地位(1.55)——品牌体型副本在读时不与aubergine 瞬间竞争时静悄悄地读.
-
-按钮是避孕药的形状 90px 半径,水平粘贴量异常( )28–30px),让他们有一种特别舒适,几乎是过度增加的感觉。 主要的安培胶囊形是大多数情况下唯一装满的按钮;次要动作使用软薰衣草胶囊形(L.`{colors.canvas-lavender}`)读作主表面的较温和的回声。内线链接会转换成饱和的蓝色(`{colors.link-blue}`)——该品牌唯一与美式乳汁世界的色调性区别.
-
-**关键特征 :**
-- 单体卵状初级(`{colors.primary}`) 跨CTAs再利用,特色定价等级,脚步乐队,以及词标——品牌的色调一神论.
-- 奶油-薰衣草首屏页面底色( Name`{colors.canvas-cream}` / `{colors.canvas-lavender}`),上面有扩散的糊状层层大气梯度和浮动的UI模型。
-- 胶囊形按钮在 `{rounded.pill}` (90px 半径),宽宏大量. 28–30px 水平垫板——被SaaS-默认标准加高,故意加高.
-- 紧负 letter-spacing 显示大小( R)-0.768px 打开 64px 编辑密度头条。
-- 蓝色内线链接( E)`{colors.link-blue}`)——体型中唯一一种非亚麻色的色调.
-- 帕斯特尔-梅什梯度大气:每个首屏乐队背后都有细微的桃色-薰衣草-杜斯底-绿色洗涤;产品UI坐上,从不内,梯度.
-- 大规模aubergine显示型号的统计卡(90% / 43 / 87%),白色——仅通过规模进行定量强调.
+**关键特性：**
+- 单一深紫色主色（`{colors.primary}`）在各种 CTA、主打定价层级、页脚区域和品牌标识中重复使用——品牌色彩的“一神论”。
+- 米色薰衣草色首屏画布（`{colors.canvas-cream}` / `{colors.canvas-lavender}`），带有扩散的柔和网状大气渐变，上方叠加浮动的 UI 原型。
+- 圆角为 `{rounded.pill}`（90px 半径）的胶囊按钮，拥有充裕的 28–30px 水平内边距——超出 SaaS 默认标准，刻意为之。
+- 在展示尺寸（-0.768px 在 64px 首屏）上采用紧密的负字符间距，以增强编辑密度的标题。
+- 蓝色内联链接（`{colors.link-blue}`）——正文类型中唯一非深紫色的色彩强调。
+- 轻柔网状渐变氛围：每个首屏主视觉区块背后都带有微妙的桃粉-薰衣草-尘绿渐变；产品 UI 位于其上，从不嵌入其中，渐变本身不参与层级。
+- 数据卡片采用巨大茄子色显示字体（90% / 43 / 87%）呈现于白色背景上——仅通过尺寸实现量化强调。
 
 ## 配色
 
@@ -51,34 +47,32 @@ Slacc's design language centers on a deep aubergine primary (`{colors.primary}`)
 | `semantic-success` | `#007a5a` | `语义状态` |
 | `on-aubergine-mute` | `#d9bdde` | `对应背景上的前景色` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** 首页（`/`），`/features/channels`，`/pricing`，`/contact-sales`。
 
-> **Source pages:** home (`/`), `/features/channels`, `/pricing`, `/contact-sales`.
+### 品牌与强调色
+- **茄子色**（`{colors.primary}` — `#4a154b`）：品牌的主界面底色和主操作按钮颜色。深沉温暖的紫色带一丝红调，用于填充按钮、主打定价层级、页脚区块以及品牌标识。
+- **茄子色深**（`{colors.primary-deep}` — `#481a54`）：与 `{colors.primary}` 几乎完全相同，但从不同背景中提取出的兄弟色；功能上等同。
+- **茄子色压印**（`{colors.primary-press}` — `#611f69`）：主色在被按下状态下的抬升效果，略轻且更温暖。
+- **茄子色 tint**（`{colors.primary-tint}` — `#592466`）：在茄子色背景上的茄子色边框强调色。
+- **链接蓝**（`{colors.link-blue}` — `#1264a3`）：行内链接颜色——饱和、略带暖调的蓝色。正文字体中唯一与茄子色形成色彩差异的选项。
+- **链接悬停**（`{colors.link-hover}` — `#3860be`）：链接悬停状态使用的更饱和蓝色。
 
-### 品牌色与强调色
-- **Aubergine** (`{colors.primary}` — `#4a154b`): The brand's primary surface and CTA color. Deep, warm purple with a hint of ruby — used on filled buttons, the featured pricing tier, the footer band, and the brand wordmark.
-- **Aubergine Deep** (`{colors.primary-deep}` — `#481a54`): A near-identical sibling of `{colors.primary}` extracted from a different surface; treat as functionally equivalent.
-- **Aubergine Press** (`{colors.primary-press}` — `#611f69`): Pressed-state lift of the primary, slightly lighter and warmer.
-- **欧贝金丁丁** (`{colors.primary-tint}` — `#592466`: aubergine上方的边音.
-- **链接蓝色** (`{colors.link-blue}` — `#1264a3`:内含链接颜色——饱和,略微温暖的蓝色,是体型中唯一一种取代aubergine的色素替代品.
-- **连接** (`{colors.link-hover}` — `#3860be`: 连接悬浮状态上使用的更饱和的蓝色.
+### 界面底色
+- **画布白色**（`{colors.canvas}` — `#ffffff`）：默认内容界面底色。
+- **Canvas Cream** (`{colors.canvas-cream}` — `#f4ede4`): 暖色调的浅米色，用于首屏渐变和功能条。增添编辑风格的温暖感。
+- **Canvas Lavender** (`{colors.canvas-lavender}` — `#f9f0ff`): 浅薰衣草色调，用作次级按钮底色和柔和的分区条。
+- **Surface Aubergine** (`{colors.surface-aubergine}` — `#4a154b`): 主要的薰衣草色再次用作底色 —— 用于定价层级、页脚、深色功能条。
+- **Hairline** (`{colors.hairline}` — `#e6e6e6`): 1px 用于卡片和表格分隔线的边框。
 
-### 界面表面
-- **白色页面底色** (`{colors.canvas}` — `#ffffff`: 默认内容表面.
-- **油菜酱** (`{colors.canvas-cream}` — `#f4ede4`: 首屏梯度和特征带上使用的温暖淡白, 添加编辑温暖.
-- **彩虹薰衣草** (`{colors.canvas-lavender}` — `#f9f0ff`: 淡紫色锡作为副扣表面和软节带使用.
-- **地表奥贝里** (`{colors.surface-aubergine}` — `#4a154b`: 原生的aubergine作为表面再利用——以定价等级,脚步,暗色特征带为特色.
-- **细边线** (`{colors.hairline}` — `#e6e6e6`): 1px 牌和桌牌分隔符上的边框。
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#1d1d1d`: 轻表面的主体体文字,只是害羞纯黑色.
-- **墨水哑声** (`{colors.ink-mute}` — `#696969`: 副文本,标题,帮助者副本.
-- **小学** (`{colors.on-primary}` — `#ffffff`: aubergine表面和填充的CTA上文本.
-- **On Aubergine Mute** (`{colors.on-aubergine-mute}` — `#d9bdde`): Secondary text on aubergine surfaces — a desaturated mauve that reads as muted-light.
+### 文字
+- **Ink** (`{colors.ink}` — `#1d1d1d`): 在浅色背景上的正文文本。接近纯黑。
+- **Ink Mute** (`{colors.ink-mute}` — `#696969`): 次级文本、图注、辅助说明文字。
+- **On Primary** (`{colors.on-primary}` — `#ffffff`): 在薰衣草色背景或填充式CTA上的文本。
+- **On Aubergine Mute** (`{colors.on-aubergine-mute}` — `#d9bdde`): 在薰衣草色背景上的次级文本 —— 一种去饱和的紫罗兰色，呈现为柔和浅色。
 
 ### 语义色
-- **错误** (`{colors.semantic-error}` — `#cc4117`: 形式错误和破坏性动作颜色.
-- **成功** (`{colors.semantic-success}` — `#007a5a`: 内含成功指标.
+- **Error** (`{colors.semantic-error}` — `#cc4117`): 表单错误和破坏性操作的颜色。
+- **Success** (`{colors.semantic-success}` — `#007a5a`): 行内成功提示。
 
 ## 字体排版
 
@@ -102,43 +96,41 @@ Slacc's design language centers on a deep aubergine primary (`{colors.primary}`)
 | `caption` | `Salesforce-Sans, system-ui, -apple-system, sans-serif` | `14px` | `400` | `1.43` | `0.1px` |
 | `micro-cap` | `Salesforce-Sans, system-ui, -apple-system, sans-serif` | `12px` | `700` | `1.0` | `0.96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-The display tier is **Salesforce Avant Garde** — a proprietary humanist sans with broad apertures and a slightly geometric character. When unavailable, fall back to the system font stack (`system-ui, -apple-system, BlinkMacSystemFont`).
+显示层级为 **Salesforce Avant Garde** —— 一种专有的人体主义无衬线字体，具有宽开口和略微几何化的特征。当不可用时，回退至系统字体堆栈 (`system-ui, -apple-system, BlinkMacSystemFont`)。
 
-用户界面等级是: **销售力系列** 用于身体、标题和按钮标签的单独专有面孔。同样的倒置链条。
+UI 层采用 **Salesforce Sans** —— 一种专有字体，用于正文、标题和按钮标签。 fallback 链路相同。
 
-两者面孔都是专有的,不能免费取用。 **Inter** (通过Google字体开源) 显示和身体的重量匹配—— Inter 是对两层最接近的开放模拟。
+两种字体均为专有字体，不可自由获取。在显示和正文层级均使用 **Inter**（通过 Google Fonts 开源）对应字重进行替代 —— Inter 是两个层级中最为接近的开源替代方案。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xxl}` | 64px | 700 | 1.12 | -0.768px | Marketing hero headline |
-| `{typography.display-xl}` | 58px | 600 | 1.25 | -0.464px | Section openers |
-| `{typography.display-lg}` | 50px | 700 | 1.12 | -0.6px | Statistics callouts |
-| `{typography.display-md}` | 32px | 700 | 1.25 | -0.256px | Card / feature titles |
-| `{typography.heading-lg}` | 24px | 700 | 1.33 | -0.096px | Pricing tier names |
-| `{typography.heading-md}` | 22px | 600 | 1.4 | 0 | Sub-section heading |
-| `{typography.heading-sm}` | 18px | 600 | 1.56 | -0.0216px | Compact card title |
-| `{typography.body-lg}` | 18px | 400 | 1.55 | -0.0216px | Marketing body lead |
-| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Default UI body |
-| `{typography.body-strong}` | 16px | 700 | 1.5 | 0.16px | Emphasized body |
-| `{typography.button-lg}` | 18px | 700 | 1.0 | 0 | Hero pill button label |
-| `{typography.button-md}` | 16px | 700 | 1.38 | 0.2px | Standard pill button label |
-| `{typography.button-cap}` | 14.4px | 700 | 1.0 | 0.144px | Compact pill label |
-| `{typography.caption}` | 14px | 400 | 1.43 | 0.1px | Helper, footnote |
-| `{typography.micro-cap}` | 12px | 700 | 1.0 | 0.96px | All-caps eyebrow |
+| `{typography.display-xxl}` | 64px | 700 | 1.12 | -0.768px | 市场主视觉标题 |
+| `{typography.display-xl}` | 58px | 600 | 1.25 | -0.464px | 小节开头标题 |
+| `{typography.display-lg}` | 50px | 700 | 1.12 | -0.6px | 数据提示说明 |
+| `{typography.display-md}` | 32px | 700 | 1.25 | -0.256px | 卡片/功能标题 |
+| `{typography.heading-lg}` | 24px | 700 | 1.33 | -0.096px | 价格层级名称 |
+| `{typography.heading-md}` | 22px | 600 | 1.4 | 0 | 子小节标题 |
+| `{typography.heading-sm}` | 18px | 600 | 1.56 | -0.0216px | 精简卡片标题 |
+| `{typography.body-lg}` | 18px | 400 | 1.55 | -0.0216px | 市场正文引导语 |
+| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | 默认 UI 正文 |
+| `{typography.body-strong}` | 16px | 700 | 1.5 | 0.16px | 加粗正文 |
+| `{typography.button-lg}` | 18px | 700 | 1.0 | 0 | 主视觉胶囊按钮标签 |
+| `{typography.button-md}` | 16px | 700 | 1.38 | 0.2px | 标准胶囊按钮标签 |
+| `{typography.button-cap}` | 14.4px | 700 | 1.0 | 0.144px | 精简胶囊标签 |
+| `{typography.caption}` | 14px | 400 | 1.43 | 0.1px | 辅助文本、脚注 |
+| `{typography.micro-cap}` | 12px | 700 | 1.0 | 0.96px | 所有大写标题 |
 
-### 原则
-- **紧跟显示。** 负数 letter-spacing 横跨 32–64px 大小; 专有面默认宽, 负跟踪将其拉入编辑密度 。
-- **身体在 1.55 领先。** 稍稍放松,以方便销售,而不进入空气状态。 1.7+ 领土。
-- **Caps for eyebrows.** All eyebrows render uppercase with positive 0.96–0.144px tracking depending on size.
+### 排版原则
+- **显示区域字距紧凑。** 32 到 64px 尺寸之间采用负字距；该专有字体默认较宽，负字距使其呈现编辑性密度。
+- **正文采用 1.55 行高。** 适度放松以提升营销可读性，但不会进入松散 / 1.7+ 的区域。
+- **标题使用大写。** 所有标题均以大写呈现，字距根据尺寸采用正 0.96 到 0.144px 字距。
 
-### 替代字体
-Use **Inter** (open-source Google Fonts) for both display and UI tiers — Inter at 700 weight with `-0.768px` letter-spacing closely approximates the brand's display behavior. For maximum brand fidelity, **Lato** is a softer humanist alternative that pairs well at body sizes. Avoid System UI fonts on the body — the brand's subtle warmth disappears at default weights.
+### 关于字体替代方案
+使用 **Inter**（开源 Google 字体）用于显示和 UI 层级——700 字重、`-0.768px` 字距能很好地模拟品牌显示行为。为获得最佳品牌一致性，**Lato** 是一种更柔和的人文风格替代方案，适合用于正文尺寸。避免在正文使用系统 UI 字体——品牌微妙的温暖感在默认字重下会消失。
 
 ## 布局与间距
 
@@ -154,40 +146,34 @@ Use **Inter** (open-source Google Fonts) for both display and UI tiers — Inter
 | `xxl` | `24px` |
 | `huge` | `28px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px (与 4 / 12 / 16 / 20 / 24 / 28 用于精细垂直节奏的子音节)。
-- **脚本**: `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 20px · `{spacing.xxl}` 24px · `{spacing.huge}` 28px.
-- **分区编栏**: 64–96px ; 紧紧地 48px 交易页面。
-- **Card internal padding**: 32px on pricing cards; 48px on aubergine band cards.
+- **基础单位**：8px（含 4 / 12 / 16 / 20 / 24 / 28 子令牌，用于精细的垂直节奏）。
+- **令牌**：`{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 20px · `{spacing.xxl}` 24px · `{spacing.huge}` 28px。
+- **节区内边距**：在营销界面中为 64 到 96px；在交易页面中收紧至 48px。
+- **卡片内部边距**：价格卡片为 32px；紫罗兰色带卡片为 48px。
 
 ### 网格与容器
-- 销售页面中心a ~1240px 容器中含有脱落的粘贴层梯度。
-- Pricing collapses 4-up → 2-up → 1-up at 992 / 768 breakpoints.
-- 统计行 : 3- 柱状网格,巨大的 50px aubergine 显示数字 。
+- 首页页面中心位于一个 ~1240px 容器内，边缘溢出的粉质网格渐变从容器中逸出。
+- 价格模块在 992 / 768 断点处按 4-up → 2-up → 1-up 缩放。
+- 统计行：3 列网格，搭配巨大的 50px 藤蔓色数字显示。
 
-### 留白规则
-贴面-mesh梯度填补了营销页面上的大部分负空格——各节感觉宽阔而不字面是空的。在交易页面上,梯度下降,白空格恢复到传统 48px- 剖腹呼吸室 - 切腹呼吸室 - 切腹呼吸室
+### 空白空间设计哲学
+粉质网格渐变填充营销页面大部分负空间——各区域显得开阔，却并非真正空白。在交易类页面中，渐变减弱，空白区域回归传统 48px-段的呼吸空间。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 | Flat | Default surface |
-| 1 | `box-shadow: rgba(0,0,0,0.1) 0 5px 20px 0` | Floating buttons on hero |
-| 2 | `box-shadow: rgba(0,0,0,0.1) 0 0 32px 0` | Product UI mockup composites |
-| 3 | `box-shadow: rgba(0,0,0,0.2) 0 1px 10px 0` | Toast / notification chrome |
-| 4 | `box-shadow: rgb(97,31,105) 0 0 0 1px inset` | Aubergine inset border (button focus, special chrome) |
+| 0 | 平面 | 默认界面底色 |
+| 1 | `box-shadow: rgba(0,0,0,0.1) 0 5px 20px 0` | 首屏中的浮动按钮 |
+| 2 | `box-shadow: rgba(0,0,0,0.1) 0 0 32px 0` | 产品 UI 模拟组合图 |
+| 3 | `box-shadow: rgba(0,0,0,0.2) 0 1px 10px 0` | 提示/通知组件边框 |
+| 4 | `box-shadow: rgb(97,31,105) 0 0 0 1px inset` | 藤蔓色内嵌边框（按钮聚焦、特殊组件状态） |
 
 ### 装饰性深度
-品牌的深度语言是 **贴面梅斯梯度** ——桃,薰衣草,灰绿色在大圆形的圆形上一起停止模糊,在产品UI截图后产生柔软的大气背景,梯度是品牌的口味"深无阴影":眼觉产品模拟浮在无任何升力的光滑背景之上.
+品牌的深度语言是 **粉质网格渐变**——以桃色、薰衣草、尘绿等色阶在大圆角下模糊融合，形成产品 UI 截图后方柔和的氛围背景。该渐变是品牌“无阴影的深度”表达：用户视觉上感知产品模拟图悬浮于发光背景之上，却无任何真实立体感。
 
 ## 形状与圆角
 
@@ -203,22 +189,20 @@ Use **Inter** (open-source Google Fonts) for both display and UI tiers — Inter
 | `xxl` | `48px` |
 | `pill` | `90px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 2px | Hairline tags, status pills (rare) |
-| `{rounded.sm}` | 4px | Form inputs |
-| `{rounded.md}` | 8px | Compact card chrome, video frames |
-| `{rounded.lg}` | 12px | Mid-size cards, secondary surface |
-| `{rounded.xl}` | 16px | Pricing cards, feature cards |
-| `{rounded.xxl}` | 48px | Stat badge backdrops |
-| `{rounded.pill}` | 90px | All buttons |
+| `{rounded.xs}` | 2px | 细线标签，状态胶囊（罕见） |
+| `{rounded.sm}` | 4px | 表单输入项 |
+| `{rounded.md}` | 8px | 紧凑型卡片铬色，视频帧 |
+| `{rounded.lg}` | 12px | 中等尺寸卡片，次要底色 |
+| `{rounded.xl}` | 16px | 价格卡片，功能卡片 |
+| `{rounded.xxl}` | 48px | 数据标签背景 |
+| `{rounded.pill}` | 90px | 所有按钮 |
 
-### 图片形状
-The brand uses **product UI screenshots** more than photography. UI mockups sit on top of pastel-mesh gradients at roughly 4:3 aspect, with no shadow but with the gradient providing the "lift" the eye expects. Real photography appears in customer-logo strips and the occasional case-study card, treated as full-bleed inside `{rounded.xl}` containers.
+### 摄影几何
+品牌使用 **产品 UI 截图** 而非摄影。UI 模拟图置于浅网状渐变之上，比例约为 4:3，无阴影，但渐变提供用户预期的“抬升”效果。真实摄影仅出现在客户Logo条和偶尔的案例研究卡片中，且在 `{rounded.xl}` 容器内以全屏形式呈现。
 
 ## 组件与状态
 
@@ -243,141 +227,127 @@ The brand uses **product UI screenshots** more than photography. UI mockups sit 
 | `link-on-aubergine` | `背景色 {colors.surface-aubergine} · 文字色 {colors.on-primary} · 排版 {typography.body-md} · 圆角 {rounded.xs} · 内边距 0px` |
 | `footer-aubergine` | `背景色 {colors.surface-aubergine} · 文字色 {colors.on-primary} · 排版 {typography.caption} · 圆角 {rounded.xs} · 内边距 32px 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary-pill`** ——在全系统主导CTA.
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button-md}`, padding `14px 28px`, rounded `{rounded.pill}` 90px.
-- Pressed state `button-primary-pill-pressed` shifts background to `{colors.primary-press}`.
+**`button-primary-pill`** — 全局主导的 CTA 系统。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `14px 28px`，圆角 `{rounded.pill}` 90px。
+- 按下状态 `button-primary-pill-pressed` 将背景变为 `{colors.primary-press}`。
 
-**`button-secondary-pill`** ——软薰衣草的替代.
-- Background `{colors.canvas-lavender}`, text `{colors.ink}`, padding `10px 30px`, same pill geometry. Used as the second action beside the primary aubergine pill.
+**`button-secondary-pill`** — 柔和的薰衣草色替代方案。
+- 背景 `{colors.canvas-lavender}`，文字 `{colors.ink}`，内边距 `10px 30px`，保持胶囊形状。作为主操作深紫色胶囊的第二个操作使用。
 
-**`button-outline-aubergine`** ——提纲变种在白色表面.
-- Background `{colors.canvas}`, text `{colors.primary}`, 2px solid `{colors.primary}` border, same pill shape.
+**`button-outline-aubergine`** — 白色底面上的轮廓变体。
+- 背景 `{colors.canvas}`，文字 `{colors.primary}`，2px 实线 `{colors.primary}` 边框，保持胶囊形状。
 
-**`button-outline-on-aubergine`** 欧贝金页面底色上的轮廓
-- Background `{colors.surface-aubergine}` (transparent over the surface), text `{colors.on-primary}`, 2px solid `{colors.on-primary}` border, same pill shape.
+**`button-outline-on-aubergine`** — 深紫色底面上的轮廓变体。
+- 背景 `{colors.surface-aubergine}`（表面透明叠加），文字 `{colors.on-primary}`，2px 实线 `{colors.on-primary}` 边框，保持胶囊形状。
 
 ### 卡片与容器
 
-**`card-pricing`** ——标准定价等级卡.
-- Background `{colors.canvas}`, padding `{spacing.xxl}+` (32px), rounded `{rounded.xl}` 16px, 1px `{colors.hairline}` border. Title in `{typography.heading-lg}`, price in `{typography.display-md}`, body in `{typography.body-md}`, CTA pinned to bottom as `button-primary-pill`.
+**`card-pricing`** — 标准定价层级卡片。
+- 背景 `{colors.canvas}`，内边距 `{spacing.xxl}+`（32px），圆角 `{rounded.xl}` 16px，1px `{colors.hairline}` 边框。标题用 `{typography.heading-lg}`，价格用 `{typography.display-md}`，正文用 `{typography.body-md}`，CTA 固定在底部为 `button-primary-pill`。
 
-**`card-pricing-featured`** 反转的欧贝金 具有突出的层次。
-- Background `{colors.surface-aubergine}`, text `{colors.on-primary}`, otherwise identical to `card-pricing`. The aubergine fill is the brand's signature featured-tier choice.
+**`card-pricing-featured`** — 反向茄子色的特色层级。
+- 背景 `{colors.surface-aubergine}`，文字 `{colors.on-primary}`，其余与 `card-pricing` 相同。紫罗兰色填充是品牌的标志性高级层级选择。
 
-**`card-feature-cream`** ——奶油赛道上的特色解释卡.
-- Background `{colors.canvas-cream}`, text `{colors.ink}`, rounded `{rounded.xl}`, padding 32px.
+**`card-feature-cream`** — 奶油色轨道上的特色说明卡片。
+- 背景 `{colors.canvas-cream}`，文字 `{colors.ink}`，圆角 `{rounded.xl}`，内边距 32px。
 
-**`card-aubergine-band`** ——带aubergine full的大型横向乐队卡,经常包含一个营销页面的关闭式CTA.
-- Background `{colors.surface-aubergine}`, text `{colors.on-primary}`, padding 48px, rounded `{rounded.xl}` 16px.
+**`card-aubergine-band`** — 大型横向带状卡片，填充为茄子色，常包含营销页面的结束 CTA。
+- 背景 `{colors.surface-aubergine}`，文字 `{colors.on-primary}`，内边距 48px，圆角 `{rounded.xl}` 16px。
 
-**`card-stat`** ——统计挂牌.
-- Background `{colors.canvas}`, text `{colors.primary}` rendered in `{typography.display-lg}` (50px aubergine numeral). Holds a single percentage/number with a small caption underneath.
+**`card-stat`** — 数据提示卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.primary}` 以 `{typography.display-lg}`（50px 深紫数字字体）呈现。包含一个百分比/数字，下方配有小副标题。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准表单字段.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, padding `10px 12px`, rounded `{rounded.sm}` 4px, 1px `{colors.hairline}` border.
+**`text-input`** — 标准表单字段。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-md}`，内边距 `10px 12px`，圆角 `{rounded.sm}` 4px，1px `{colors.hairline}` 边框。
 
 ### 导航
 
-**`nav-bar-light`** ——所有营销页面的顶端导航.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.lg} {spacing.xxl}`. Logo wordmark on the left, nav items center, two pill buttons on the right (`button-secondary-pill` for "Sign In", `button-primary-pill` for "Try For Free").
+**`nav-bar-light`** — 所有营销页面顶部导航。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.lg} {spacing.xxl}`。左侧为标志文字，中间为导航项，右侧有两个胶囊按钮（`button-secondary-pill` 用于“登录”，`button-primary-pill` 用于“免费试用”）。
 
-### 胶囊形、标签和芯片
+### 胶囊、标签和芯片
 
-**`pill-cap-shade`** ——小全头丸作为上方眉毛使用. pricing-tier 标题。
-- Background `{colors.canvas-cream}`, text `{colors.ink}`, type `{typography.micro-cap}`, padding `4px 12px`, rounded `{rounded.pill}`.
+**`pill-cap-shade`** — 用于定价层级标题上方的细小全大写胶囊按钮。
+- 背景 `{colors.canvas-cream}`，文字 `{colors.ink}`，字体 `{typography.micro-cap}`，内边距 `4px 12px`，圆角 `{rounded.pill}`。
 
 ### 标志性组件
 
-**贴贴- 列斯梯度后投** ——桃( 桃子 )`#fff0e6`-ish)+薰衣草(英语:`#e9d8ff`)+ 灰尘绿色停止在首屏乐队后方模糊在一起. 执行为CSS光圈级堆栈,而非单一图像. 提供品牌的深度/光度,而不带有文字阴影.
+**浅色网状渐变背景** — 粉色（`#fff0e6` 风格）+ 薰衣草色（`#e9d8ff`）+ 沙色绿色渐变模糊融合，置于首屏主视觉条之后。以 CSS 径向渐变堆叠实现，非单一图片。提供品牌深度与亮度，但不使用真实阴影。
 
-**Floating Product UI Mockup** — product screenshots framed in `{rounded.lg}` (12px) containers, positioned above the pastel-mesh gradient with no border or shadow. The gradient does the lifting.
+**悬浮产品 UI 模拟图** — 产品截图置于 `{rounded.lg}`（12px）容器内，位于浅色网状渐变之上，无边框或阴影。渐变负责“悬浮”效果。
 
-**Aubergine Footer Band** — every marketing page closes with a full-bleed `card-aubergine-band` containing a closing CTA in white type. The band height is generous (~480–600px on desktop) and reads as the page's signature.
+**紫罗兰色页脚条** — 每个营销页面均以全屏填充的 `card-aubergine-band` 结尾，包含白色文字的收尾 CTA。该条高度充足（桌面端约 480–600px），成为页面的标志性元素。
 
-**`link-on-light`** ——在光面上进行体型复制的内置链接.
-- 文字颜色 `{colors.link-blue}` 交付 `{typography.body-md}`。默认情况下没有下划线;下划线出现在通过 link-hover 行为
+**`link-on-light`** — 正文中的行内链接，在浅色背景上。
+- 文字 `{colors.link-blue}` 使用 `{typography.body-md}` 渲染。默认无下划线；悬停时通过链接悬停行为出现下划线。
 
-**`link-on-aubergine`** 连接在欧贝里海面上
-- 文字颜色 `{colors.on-primary}` 以坚固的划线盟誓,
+**`link-on-aubergine`** — 位于aubergine背景内的链接。
+- 文字 `{colors.on-primary}` 带有持续性下划线。
 
-**`footer-aubergine`** ——全站页脚.
-- Background `{colors.surface-aubergine}`, text `{colors.on-primary}` rendered in `{typography.caption}`, padding `{spacing.huge}+ {spacing.xxl}` (32px 24px). Holds 4–5 columns of `{colors.on-aubergine-mute}` link groups, social icons, and a small legal/copyright row at the bottom.
+**`footer-aubergine`** — 全站页脚。
+- 背景 `{colors.surface-aubergine}`，文字 `{colors.on-primary}` 使用 `{typography.caption}` 渲染，内边距 `{spacing.huge}+ {spacing.xxl}`（32px 24px）。包含 4–5 列的 `{colors.on-aubergine-mute}` 链接组、社交图标，以及底部一小行法律/版权信息。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到团队沟通时，保持“茄紫暖彩协作风”的视觉层次。用于单色终端前，先复核信息密度与主操作的可见性。
 
+### 做
+- 预留 `{colors.primary}` 深紫用于填充主操作按钮、主打定价层级以及结尾深紫条带——这是品牌的色彩一神论。
+- 系统中所有按钮均使用 `{rounded.pill}` (90px) —— 严禁使用圆角矩形按钮。
+- 将展示层级与负字距（`-0.768px` 为 64px）搭配；该专有字体需要字距拉伸。
+- 首屏主视觉条带采用柔和网格渐变背景 + 浮动产品 UI 模拟图；渐变构成深度。
+- 内联链接使用 `{colors.link-blue}` —— 这是唯一偏离深紫的色彩，也是品牌语调的一部分。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` aubergine代表填充式CTA,特色定价等级,以及关闭式aubergine乐队——这是品牌的色调单神主义.
-- 使用 `{rounded.pill}` (90px),对于整个系统的每一个按钮——从没有圆形的矩形按钮.
-- 平面显示等级为负数 letter-spacing (`-0.768px` 时 间 64px);专有面部需要跟踪拉力.
-- 编译首屏乐队,带有pastel-mesh梯度背景+浮动产品UI模拟;梯度是深度.
-- Use `{colors.link-blue}` for inline links — it's the only chromatic departure from aubergine and is part of the brand voice.
-
-### 应避免的做法
-- Don't add a third accent color to the system — the aubergine + blue link combination is exhaustive.
-- 下方别收缩按钮 `14px 28px` ——加片过量的胶囊形是品牌感受的一部分.
-- Don't render display tiers at default tracking (0) — without negative letter-spacing the headlines read loose and unedited.
-- Don't put product UI screenshots inside cards — they sit ABOVE the pastel-mesh gradient, never inside chrome.
-- Don't use aubergine for body text — it's a surface and CTA color, not a type color at body sizes.
-- Don't replace the pill shape with a square button anywhere.
+### 不做
+- 不添加第三个强调色到系统中——深紫 + 蓝色链接组合已足够。
+- 不将按钮内边距缩小至低于 `14px 28px` —— 过大的内边距胶囊形是品牌风格的一部分。
+- 不将展示层级设置为默认字距（0）——缺少负字距时，标题会显得松散且未经雕琢。
+- 不将产品 UI 截图置于卡片内——它们位于柔和网格渐变之上，绝不能嵌入 chrome 中。
+- 不将深紫用于正文文本——它是界面底色和 CTA 颜色，而非正文字号下的字体颜色。
+- 任何地方都不用方形按钮替代胶囊形。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Wide | ≥ 1440px | Full-bleed pastel-mesh hero; pricing 4-up |
-| Desktop | 1024–1440px | Default content max-width; pricing 4-up |
-| Tablet | 768–1023px | Pricing 2-up; product UI mockups crop to focal panel |
-| Mobile | < 768px | Pricing 1-up; hamburger nav; display-xxl drops 64 → 40px |
+| 宽屏 | ≥ 1440px | 全屏覆盖的柔和网格首屏视觉；价格 4 级以上 |
+| 台式机 | 1024–1440px | 默认内容最大宽度；价格 4 级以上 |
+| 平板 | 768–1023px | 价格 2 级以上；产品 UI 模板裁剪至焦点面板 |
+| 移动端 | < 768px | 价格 1 级以上；汉堡菜单；display-xxl 从 64 跳转至 40px |
 
-### 触控区域
-- Pill buttons hit ≥ 48×48px due to the over-padded geometry. WCAG AAA compliant.
-- 窗体字段停留在 44px 最低身高。
+### 触摸目标
+- 圆角按钮因过度填充的几何结构，触达 ≥ 48×48px。符合 WCAG AAA 标准。
+- 表单字段保持 44px 最小高度。
 
-### 窄屏布局调整
-- 显示阶梯级 64 → 50 → 32 → 28 → 24 跨越断点。
-- 帕斯特尔-梅什梯度在移动上重置瓦片,以防止洗涤完全消失.
-- 将产品UI模型化为移动上最可操作的内板。
-- 定价等级 4 → 2 → 1; aubergine 的特色 等级保持区分。
-- 顶端导航崩溃到下面的汉堡 768px;菜单继承页面底色颜色。
+### 压缩策略
+- 在断点间，层级显示阶梯式 64 → 50 → 32 → 28 → 24。
+- 移动端过去尔网格渐变重新铺贴，防止渐变完全消失。
+- 移动端浮动产品 UI 模板裁剪至最易操作的内层面板。
+- 价格层级阶梯式 4 → 2 → 1；薰衣草色主打层级保持突出。
+- 顶部导航在低于 768px 时折叠为汉堡菜单；菜单继承画布颜色。
 
-### 图片适配
-产品 UI 模型使用 `srcset` 用于桌面/平板/移动作物;移动作物中心位于最可操作的内部面板上,而不是缩小整个复合材料。
+### 图片行为
+产品 UI 模板在桌面/平板/移动端均使用 `srcset` 进行裁剪；移动端裁剪聚焦于最易操作的内层面板，而非整体复合图缩小。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注一个组件.
-2. 直接引用组件名称和符号( Q)`{colors.primary}`, `{button-primary-pill}-pressed`, `{rounded.pill}`).
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后。
-4. 添加新的变体作为单独的条目.
-5. 默认正文为 `{typography.body-md}`; 储备金 `{typography.body-lg}` 市场营销线索
-6. 保持aubergine的稀缺性——每个景点一个填充的aubergine按钮.
-7. 给每个首屏乐队配上贴纸的梯度背景;赤裸的canvas首屏读作离品牌.
+1. 一次只聚焦一个组件。
+2. 直接引用组件名称和令牌（`{colors.primary}`，`{button-primary-pill}-pressed`，`{rounded.pill}`）。
+3. 编辑完成后运行 `npx @google/design.md lint DESIGN.md`。
+4. 新增变体作为独立条目添加。
+5. 正文默认使用 `{typography.body-md}`；营销引导保留 `{typography.body-lg}`。
+6. 保持茄子色按钮稀有——每个视口仅显示一个填充茄子色的按钮。
+7. 将每个首屏元素与浅色网状渐变背景搭配；裸画布的首屏元素会显得品牌不一致。
 
 ## 设计词元原值
 

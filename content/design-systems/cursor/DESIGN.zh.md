@@ -1,29 +1,25 @@
 # Cursor · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　暖灰色代码面板用橙色标记变更。原文与提议保持逐行对齐，接受前能先看影响。
 
+Cursor 的营销网站呈现出一种沉稳自信的开发者品牌形象，强调编辑内容的宁静，而非 IDE 的黑暗界面。页面底色为 **暖奶油色**（`{colors.canvas}` — #f7f7f4），正文与显示内容均采用暖近黑色墨水（`{colors.ink}` — #26251e）。品牌主色调为 **Cursor橙色**（`{colors.primary}` — #f54e00），仅用于主操作按钮和品牌标识，使用频率极低。
 
+字体采用 **CursorGothic** 作为唯一的无衬线字体族。显示文本采用 400 字重，并带有负字间距——呈现出杂志式编辑风格，而非技术类的夸张风格。JetBrains Mono 负责所有代码界面（代码界面约占页面一半）。
 
-**中文初译与保留英文 · 待复核**
+品牌最显著的视觉特征是 **AI时间轴胶囊配色**：五个柔和的胶囊色（桃色 `{colors.timeline-thinking}`、薄荷绿 `{colors.timeline-grep}`、蓝色 `{colors.timeline-read}`、薰衣草紫 `{colors.timeline-edit}`、金色 `{colors.timeline-done}`），用于标记产品内时间轴可视化中的 AI 操作阶段。仅在产品界面中使用，绝不会作为系统操作的颜色。
 
-Cursor's marketing site reads as a quietly-confident developer brand that believes in editorial calm over IDE-darkness. The base canvas is **warm cream** (`{colors.canvas}` — #f7f7f4) holding warm near-black ink (`{colors.ink}` — #26251e) for body and display alike. The single brand voltage is **Cursor Orange** (`{colors.primary}` — #f54e00) reserved for primary CTAs and the wordmark — used scarcely.
-
-类型运行 **CursorGothic** 以单色的家族为主。显示为重 400 负数 letter-spacing ——杂志编辑的声音,而不是技术炸弹的. JetBrains Mono 携带每个代码表面(和代码表面大约是页的一半).
-
-The brand's strongest visual signature is the **AI-timeline pill palette**: five pastel pills (peach `{colors.timeline-thinking}`, mint `{colors.timeline-grep}`, blue `{colors.timeline-read}`, lavender `{colors.timeline-edit}`, gold `{colors.timeline-done}`) marking AI-action stages inside in-product timeline visualizations. Used only in product UI — never as system action colors.
-
-**关键特征 :**
-- 暖奶油页面底色,不是白色,墨水是暖的(#26251e),并非纯黑色.
-- Single CTA color: `{colors.primary}` (Cursor Orange #f54e00). Used scarcely.
-- 显示字重停留在 400 绝对不要大胆 杂志的声音
-- AI 时间线贴纸 : 5 用于产品代理作用阶段的专用标志。
-- 压缩 8px CTA半径——开发商方言.
-- 仅限细边线深度;无滴影.
-- 80px 节奏。
+**关键特性：**
+- 画布为暖奶油色，而非白色。墨色为暖色（#26251e），而非纯黑色。
+- 主操作按钮颜色：`{colors.primary}`（Cursor橙色 #f54e00）。使用频率极低。
+- 显示文本字重保持在 400，绝不使用粗体。保持杂志风格。
+- AI时间线柔和色系：5 专用于产品内代理操作阶段的token。
+- 紧凑的 8px 主操作按钮圆角 —— 开发者语境。
+- 仅使用极细线条深度；无阴影效果。
+- 80px部分的节奏韵律。
 
 ## 配色
 
@@ -54,41 +50,39 @@ The brand's strongest visual signature is the **AI-timeline pill palette**: five
 | `semantic-error` | `#cf2d56` | `语义状态` |
 | `semantic-success` | `#1f8a65` | `语义状态` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **光标橙色** (`{colors.primary}` — #f54e00)：主操作按钮胶囊、字标、首屏强调色。使用频率极低。
+- **光标橙色激活态** (`{colors.primary-active}` — #d04200)：点击状态。
 
-### 品牌色与强调色
-- **Cursor 橙色** (`{colors.primary}` — #f54e00: 初级CTA胶囊形,词签,首屏强调色,很少使用.
-- **Cursor 橙色活动** (`{colors.primary-active}` — #d04200:新闻州.
+### 界面底色
+- **画布** (`{colors.canvas}` — #f7f7f4)：暖奶油色页面底色。
+- **画布柔和** (`{colors.canvas-soft}` — #fafaf7)：在mockup中IDE面板的背景色。
+- **卡片底色** (`{colors.surface-card}` — #ffffff)：纯白色卡片表面 — 与奶油色画布形成轻微对比。
+- **强底色** (`{colors.surface-strong}` — #e6e5e0)：徽章、标签胶囊。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #f7f7f4:温暖的奶油页楼.
-- **软画帘** (`{colors.canvas-soft}` — #fafaf7): IDE-pane 模拟器内的背景。
-- **表面卡片** (`{colors.surface-card}` — #ffffff:纯白牌表面——与奶油页面底色的微小对比.
-- **表面坚固** (`{colors.surface-strong}` — #e6e5e0:徽,标丸.
+### 轻线
+- **极细线** (`{colors.hairline}` — #e6e5e0)：1px 分隔线。
+- **极细线柔和** (`{colors.hairline-soft}` — #efeee8)：更浅的分隔线。
+- **极细线强** (`{colors.hairline-strong}` — #cfcdc4)：更明显的面板边框。
 
-### Hairlines
-- **细边线** (`{colors.hairline}` — #e6e5e0): 1px 分数。
-- **柔软的细边线** (`{colors.hairline-soft}` — #efeee8:轻分者.
-- **发条坚固** (`{colors.hairline-strong}` — #cfcdc4: 更强的面板大纲.
+### 文字
+- **墨色** (`{colors.ink}` — #26251e)：显示文本、正文强调。暖近黑色。
+- **正文** (`{colors.body}` — #5a5852)：默认运行文本。
+- **强正文** (`{colors.body-strong}` — #26251e)：与墨色相同。
+- **灰调** (`{colors.muted}` — #807d72): 副标题。
+- **浅灰** (`{colors.muted-soft}` — #a09c92): 禁用文本。
+- **主色文字** (`{colors.on-primary}` — #ffffff): 白色文字在游标橙色背景上。
 
-### 文字颜色
-- **Ink** (`{colors.ink}` — #26251e): Display, body emphasis. Warm near-black.
-- **体质** (`{colors.body}` — #5a5852: 默认的运行文本.
-- **Body Strong** (`{colors.body-strong}` — #26251e): Same as ink.
-- **静音** (`{colors.muted}` — #807d72: 字幕组.
-- **静音软体** (`{colors.muted-soft}` — #a09c92: 已禁用文本。
-- **小学** (`{colors.on-primary}` — #ffffff: 打开白文本 Cursor 橙色的,我记得
-
-### 时间线(AI-行动签名)
-- **思考中 爱思索** (`{colors.timeline-thinking}` — #dfa88f:桃子,只在产品内用剂内用时段.
-- **格瑞普语Name** (`{colors.timeline-grep}` — #9fc9a2: 薄荷(原变种).
-- **读取** (`{colors.timeline-read}` — #9fbbe0: 帕斯德尔蓝.
-- **编辑** (`{colors.timeline-edit}` — #c0a8dd: 薰衣草.
-- **完成( E)** (`{colors.timeline-done}` — #c08532:温暖的金色.
+### 时间线（AI操作签名）
+- **思考中** (`{colors.timeline-thinking}` — #dfa88f): 粉色。仅用于产品内代理时间线内部。
+- **搜索** (`{colors.timeline-grep}` — #9fc9a2): 青绿色。
+- **阅读** (`{colors.timeline-read}` — #9fbbe0): 浅蓝色。
+- **编辑** (`{colors.timeline-edit}` — #c0a8dd): 紫罗兰色。
+- **完成** (`{colors.timeline-done}` — #c08532): 温暖金色。
 
 ### 语义色
-- **成功** (`{colors.semantic-success}` — #1f8a65:确认指标。
-- **错误** (`{colors.semantic-error}` — #cf2d56:验证错误.
+- **成功** (`{colors.semantic-success}` — #1f8a65): 确认指示器。
+- **错误** (`{colors.semantic-error}` — #cf2d56): 验证错误。
 
 ## 字体排版
 
@@ -111,37 +105,35 @@ The brand's strongest visual signature is the **AI-timeline pill palette**: five
 | `button` | `'CursorGothic', sans-serif` | `14px` | `500` | `1.0` | `0` |
 | `nav-link` | `'CursorGothic', sans-serif` | `14px` | `500` | `1.4` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**CursorGothic** is the licensed display + body family. Fallback: `system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif`. Code surfaces switch to **JetBrains Mono**.
+**CursorGothic** 是授权的显示字体与正文字体族。备用字体：`system-ui, "Helvetica Neue", Helvetica, Arial, sans-serif`。代码界面切换为 **JetBrains Mono**。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-mega}` | 72px | 400 | 1.1 | -2.16px | Homepage hero h1 |
-| `{typography.display-lg}` | 36px | 400 | 1.2 | -0.72px | Section heads |
-| `{typography.display-md}` | 26px | 400 | 1.25 | -0.325px | Sub-section heads |
-| `{typography.display-sm}` | 22px | 400 | 1.3 | -0.11px | Card group titles |
-| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | Component titles |
-| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | List labels |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Default body |
-| `{typography.body-tracked}` | 16px | 400 | 1.5 | 0.08px | Tracked editorial body |
-| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | Footer body |
-| `{typography.caption}` | 13px | 400 | 1.4 | 0 | Photo captions |
-| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 0.88px | Section labels, timeline pill labels |
-| `{typography.code}` | 13px | 400 | 1.5 | 0 | Code blocks — JetBrains Mono |
-| `{typography.button}` | 14px | 500 | 1.0 | 0 | CTA pill labels |
-| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | Top-nav menu |
+| `{typography.display-mega}` | 72px | 400 | 1.1 | -2.16px | 首页首屏 h1 |
+| `{typography.display-lg}` | 36px | 400 | 1.2 | -0.72px | 小节标题 |
+| `{typography.display-md}` | 26px | 400 | 1.25 | -0.325px | 子小节标题 |
+| `{typography.display-sm}` | 22px | 400 | 1.3 | -0.11px | 卡片组标题 |
+| `{typography.title-md}` | 18px | 600 | 1.4 | 0 | 组件标题 |
+| `{typography.title-sm}` | 16px | 600 | 1.4 | 0 | 标签列表 |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 默认正文 |
+| `{typography.body-tracked}` | 16px | 400 | 1.5 | 0.08px | 跟踪的编辑正文 |
+| `{typography.body-sm}` | 14px | 400 | 1.5 | 0 | 底部正文 |
+| `{typography.caption}` | 13px | 400 | 1.4 | 0 | 图片说明 |
+| `{typography.caption-uppercase}` | 11px | 600 | 1.4 | 0.88px | 小节标签、时间线胶囊标签 |
+| `{typography.code}` | 13px | 400 | 1.5 | 0 | 代码块 — JetBrains Mono |
+| `{typography.button}` | 14px | 500 | 1.0 | 0 | CTA 胶囊标签 |
+| `{typography.nav-link}` | 14px | 500 | 1.4 | 0 | 顶部导航菜单 |
 
-### 原则
-- **显示字重停留在 400.** 杂志的声音,从来不大胆。
-- **负数 letter-spacing 仅显示。** -0.11px 改为: -2.16px 追踪。
-- **JetBrains Mono 每一个代码表面。**
+### 排版原则
+- **显示字重保持为 400。** 杂志风格，永不加粗。
+- **仅在显示文本上使用负字距。** -0.11px 到 -2.16px 字距。
+- **所有代码界面使用 JetBrains Mono。**
 
-### 替代字体
-CursorGothic is licensed. Open-source substitute: **Inter** at weight 400 with letter-spacing -1.5%. Or **GT Sectra** for a more editorial feel.
+### 关于字体替代方案
+CursorGothic 有授权。开源替代方案：**Inter** 字重 400，字距 -1.5%。或使用 **GT Sectra** 以获得更贴近编辑风格的视觉效果。
 
 ## 布局与间距
 
@@ -159,42 +151,36 @@ CursorGothic is licensed. Open-source substitute: **Inter** at weight 400 with l
 | `xxl` | `48px` |
 | `section` | `80px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px.
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 80px.
-- **科 科 padding:** 80px.
+- **基线单位：** 4px。
+- **Token 示例：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.base}` 16px · `{spacing.md}` 20px · `{spacing.lg}` 24px · `{spacing.xl}` 32px · `{spacing.xxl}` 48px · `{spacing.section}` 80px。
+- **小节内边距：** 80px。
 
 ### 网格与容器
-- 最大内容 width: ~1200px.
-- 编辑机构: 12- 列网格 - 列网格 - Colind grade.
-- Feature card grids: 2-up at desktop for splits, 3-up for benefits.
-- Footer: 5-column at desktop.
+- 最大内容宽度：约 1200px。
+- 编辑正文：12 列网格。
+- 功能卡片网格：在桌面端支持 2 列以上用于分栏，3 列以上用于优势展示。
+- 页脚：桌面端为 5 列。
 
-### 留白规则
-热衷的编辑节奏——比技术网站更接近印刷杂志。 奶油页面底色有很多呼吸室;乐队内的卡片坐得很近(例如:16-24px —— —— —— —— 。
+### 空白空间设计哲学
+丰富的编辑节奏——更接近印刷杂志而非科技网站。奶油色画布留有充足空间；各板块内的卡片间距较近（16 到 24px 间距）。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
+该系统采用**仅使用极细线条的层级效果**。无阴影，无层级区分。卡片通过 1px 条极细线条及浅色与奶油色之间的微弱对比浮于画布之上。
 
-
-**中文初译与保留英文 · 待复核**
-
-系统使用 **仅限细边线深度**。没有投影,没有高架。卡片通过屏幕上浮 1px 细边线和轻微的白色对乳激素对比.
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat (canvas) | `{colors.canvas}` (#f7f7f4) | Body bands, footer |
-| Card | `{colors.surface-card}` (#ffffff) | Content cards |
-| Hairline border | 1px `{colors.hairline}` | Card outlines, dividers |
-| IDE pane | `{colors.canvas-soft}` (#fafaf7) | Inside IDE mockup cards |
+| 平面（画布） | `{colors.canvas}` (#f7f7f4) | 正文板块、页脚 |
+| 卡片 | `{colors.surface-card}` (#ffffff) | 内容卡片 |
+| 极细线条边框 | 1px `{colors.hairline}` | 卡片轮廓、分隔线 |
+| IDE 区域 | `{colors.canvas-soft}` (#fafaf7) | IDE 模拟卡片内部 |
 
 ### 装饰性深度
-- **IDE 挂卡** 唯一“ 外延” 元素。 白卡在奶油页面底色上, 内部的窗格结构模仿实际 Cursor 编辑。
-- **时间线贴纸胶囊形** 添加无表面高度的色深。
+- **IDE 模拟卡片** 是唯一一个“抬升”元素。白色卡片置于奶油色背景上，内部结构模拟实际 Cursor 编辑器。
+- **时间轴柔和胶囊** 增加色彩层次，但不产生表面抬升效果。
 
 ## 形状与圆角
 
@@ -211,20 +197,18 @@ CursorGothic is licensed. Open-source substitute: **Inter** at weight 400 with l
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Reserved |
-| `{rounded.xs}` | 4px | Inline tags |
-| `{rounded.sm}` | 6px | Compact rows |
-| `{rounded.md}` | 8px | CTA buttons, form inputs |
-| `{rounded.lg}` | 12px | Cards, IDE panes |
-| `{rounded.xl}` | 16px | Larger feature cards (rare) |
-| `{rounded.pill}` | 9999px | Timeline pills, badges |
-| `{rounded.full}` | 9999px | Avatars (rare) |
+| `{rounded.none}` | 0px | 保留 |
+| `{rounded.xs}` | 4px | 行内标签 |
+| `{rounded.sm}` | 6px | 紧凑行 |
+| `{rounded.md}` | 8px | CTA 按钮、表单输入 |
+| `{rounded.lg}` | 12px | 卡片、IDE 区域 |
+| `{rounded.xl}` | 16px | 较大的功能卡片（罕见） |
+| `{rounded.pill}` | 9999px | 时间轴胶囊、徽章 |
+| `{rounded.full}` | 9999px | 头像（罕见） |
 
 ## 组件与状态
 
@@ -258,153 +242,135 @@ CursorGothic is licensed. Open-source substitute: **Inter** at weight 400 with l
 | `footer` | `背景色 {colors.canvas} · 文字色 {colors.body} · 排版 {typography.body-sm} · 内边距 64px 48px` |
 | `footer-link` | `背景色 transparent · 文字色 {colors.body} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
-
-**`top-nav`** — Background `{colors.canvas}`, text `{colors.ink}`, height 64px. Layout: Cursor wordmark left, primary horizontal menu (Pricing / Features / Enterprise / Blog / Forum / Careers), Sign In + Download primary CTA right.
+**`top-nav`** — 背景 `{colors.canvas}`，文字 `{colors.ink}`，高度 64px。布局：左侧为 Cursor 标识，右侧为主水平菜单（定价 / 功能 / 企业 / 博客 / 论坛 / 职位），Sign In + Download 为主操作按钮。
 
 ### 按钮
 
-**`button-primary`** — The signature Cursor Orange CTA. Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.button}` (14px / 500), padding 10px × 18px, height 40px, rounded `{rounded.md}` (8px).
+**`button-primary`** — 标志性的 Cursor 橙色主操作按钮。背景 `{colors.primary}`，文字 `{colors.on-primary}`，字体 `{typography.button}`（14px / 500），内边距 10px × 18px，高度 40px，圆角 `{rounded.md}`（8px）。
 
-**`button-primary-active`** ——新闻状况。背景 `{colors.primary-active}`.
+**`button-primary-active`** — 点击状态。背景 `{colors.primary-active}`。
 
-**`button-secondary`** 奶油布上的白卡片胶囊形。 `{colors.surface-card}`文本中,请输入 `{colors.ink}`, 1px `{colors.hairline-strong}` 边框。
+**`button-secondary`** — 奶油色背景上的白色胶囊卡片。背景 `{colors.surface-card}`，文字 `{colors.ink}`，1px `{colors.hairline-strong}` 边框。
 
-**`button-tertiary-text`** ——内含墨文字链接.
+**`button-tertiary-text`** — 行内墨色文字链接。
 
-**`button-download`** — Larger ink-canvas CTA. Background `{colors.ink}`, text `{colors.canvas}`, padding 12px × 20px, height 44px. Used for "Download for macOS" type CTAs.
+**`button-download`** — 更大的墨色画布主操作按钮。背景 `{colors.ink}`，文字 `{colors.canvas}`，内边距 12px × 20px，高度 44px。用于“下载 macOS 版”类主操作按钮。
 
-### 首屏和IDE 杂耍
+### 首屏与 IDE 模拟图
 
-**`hero-band`** — Background `{colors.canvas}`, full-width display headline in `{typography.display-mega}` (72px / 400 / -2.16px), subhead in `{typography.body-md}`, two CTAs (`button-download` + `button-tertiary-text`), and a centered IDE-mockup card below the hero copy.
+**`hero-band`** — 背景 `{colors.canvas}`，全宽展示标题使用 `{typography.display-mega}`（72px / 400 / -2.16px），副标题使用 `{typography.body-md}`，两个操作按钮（`button-download` + `button-tertiary-text`），下方居中放置一个 IDE 模拟卡片。
 
-**`ide-mockup-card`** ——一张包含多面板 IDE 模拟的白卡(侧边栏+主编辑+聊天面板+终端). `{colors.surface-card}`,四舍五入 `{rounded.lg}` (12px), 1px `{colors.hairline}` 边框,不设垫(纸板填充卡边对边)。
+**`ide-mockup-card`** — 一个白色卡片，包含多面板的 IDE 模拟（侧边栏 + 主编辑区 + 聊天面板 + 终端）。背景 `{colors.surface-card}`，圆角 `{rounded.lg}`（12px），1px `{colors.hairline}` 边框，无内边距（各面板边缘到边缘填充卡片）。
 
-**`ide-pane`** ——模型内单个的IDE窗格。 `{colors.canvas-soft}`文本中,请输入 `{colors.body}` 输入 `{typography.code}` (JetBrains Mono 13px),四舍五入 `{rounded.md}` (8px), 贴 16px.
+**`ide-pane`** — IDE 模拟内部的单个面板。背景 `{colors.canvas-soft}`，文字 `{colors.body}` 使用 `{typography.code}`（JetBrains Mono 13px），圆角 `{rounded.md}`（8px），内边距 16px。
 
-### 纸牌
+### 卡片
 
-**`feature-card`** — Background `{colors.surface-card}`, text `{colors.ink}`, type `{typography.title-md}`, rounded `{rounded.lg}`, padding 24px. 1px `{colors.hairline}` border.
+**`feature-card`** — 背景 `{colors.surface-card}`，文字 `{colors.ink}`，类型 `{typography.title-md}`，圆角 `{rounded.lg}`，内边距 24px。1px `{colors.hairline}` 边框。
 
-**`comparison-card`** — Side-by-side "Cursor vs other tools" card. Same surface and rounding; internally split into 2 columns.
+**`comparison-card`** — 左右并列的“光标 vs 其他工具”卡片。相同底色和圆角；内部分为 2 列。
 
-**`testimonial-card`** ——引文卡。背景 `{colors.surface-card}`文本中,请输入 `{colors.body}`,四舍五入 `{rounded.lg}`, 编译 24px.
+**`testimonial-card`** — 引用卡片。背景 `{colors.surface-card}`，文字 `{colors.body}`，圆角 `{rounded.lg}`，内边距 24px。
 
-### AI 时间线(签名)
+### AI 时间线（签名）
 
-**`timeline-pill-thinking`** 桃子丸,背景 `{colors.timeline-thinking}`文本中,请输入 `{colors.ink}`类型 `{typography.caption-uppercase}` (11px / 600 / 0.88px 跟踪,大写),四舍五入 `{rounded.pill}`, 编译 4px × 10px. 标注产品时间线中的"思索"阶段.
+**`timeline-pill-thinking`** — 石榴色胶囊。背景 `{colors.timeline-thinking}`，文字 `{colors.ink}`，类型 `{typography.caption-uppercase}`（11px / 600 / 0.88px 字距，大写），圆角 `{rounded.pill}`，内边距 4px × 10px。标记产品时间线中的“思考”阶段。
 
-**`timeline-pill-grep`** 薄荷丸,形状和背景都一样 `{colors.timeline-grep}`. 标记"Greping"阶段.
+**`timeline-pill-grep`** — 绿松石色胶囊。相同形状，背景 `{colors.timeline-grep}`。标记“查找”阶段。
 
-**`timeline-pill-read`** — Pastel-blue pill. Background `{colors.timeline-read}`. Marks "Reading" stage.
+**`timeline-pill-read`** — 浅天蓝色胶囊。背景 `{colors.timeline-read}`。标记“阅读”阶段。
 
-**`timeline-pill-edit`** ——熏烟药。 `{colors.timeline-edit}`. 标记"编辑"舞台.
+**`timeline-pill-edit`** — 紫罗兰色胶囊。背景 `{colors.timeline-edit}`。标记“编辑”阶段。
 
-**`timeline-pill-done`** ——金胶囊形。 `{colors.timeline-done}`文本中,请输入 `{colors.on-primary}` 白色,标记"完成"舞台
+**`timeline-pill-done`** — 金胶囊。背景 `{colors.timeline-done}`，文字 `{colors.on-primary}` 白色。标记“已完成”阶段。
 
 ### 代码
 
-**`code-block`** ——内置代码块。背景 `{colors.surface-card}`文本中,请输入 `{colors.ink}` 输入 `{typography.code}`,四舍五入 `{rounded.lg}`, 编译 20px, 1px `{colors.hairline}` 边框。
+**`code-block`** — 内联代码块。背景 `{colors.surface-card}`，文字 `{colors.ink}` 为 `{typography.code}`，圆角 `{rounded.lg}`，内边距 20px，1px `{colors.hairline}` 边框。
 
-### 定价
+### 价格
 
-**`pricing-tier-card`** — Background `{colors.surface-card}`, rounded `{rounded.lg}`, padding 32px, 1px `{colors.hairline}` border.
+**`pricing-tier-card`** — 背景 `{colors.surface-card}`，圆角 `{rounded.lg}`，内边距 32px，1px `{colors.hairline}` 边框。
 
-**`pricing-tier-featured`** —— 墨水的层次倒转。 `{colors.ink}`文本中,请输入 `{colors.canvas}`,形状相同,暗反转信号"高亮",没有彩色丝带.
+**`pricing-tier-featured`** — 特色层级变为墨色。背景 `{colors.ink}`，文字 `{colors.canvas}`。相同形状，深色反相表示“突出”，无需彩色条带。
 
-### 窗体标记( T)
+### 表单与标签
 
-**`text-input`** — Background `{colors.surface-card}`, text `{colors.ink}`, rounded `{rounded.md}` (8px), padding 12px × 16px, height 44px.
+**`text-input`** — 背景 `{colors.surface-card}`，文字 `{colors.ink}`，圆角 `{rounded.md}`（8px），内边距 12px × 16px，高度 44px。
 
-**`badge-pill`** — Small uppercase pill. Background `{colors.surface-strong}`, text `{colors.ink}`, type `{typography.caption-uppercase}`, rounded `{rounded.pill}`, padding 4px × 10px.
+**`badge-pill`** — 小型大写胶囊。背景 `{colors.surface-strong}`，文字 `{colors.ink}`，类型 `{typography.caption-uppercase}`，圆角 `{rounded.pill}`，内边距 4px × 10px。
 
-### 中导/页脚
+### CTA / 页脚
 
-**`cta-band`** — Pre-footer "Try Cursor now" band. Background `{colors.canvas}`, centered display headline in `{typography.display-lg}`, single Cursor Orange CTA. 96px vertical padding.
+**`cta-band`** — 页脚前的“现在试用 Cursor”条带。背景 `{colors.canvas}`，居中显示标题为 `{typography.display-lg}`，单个 Cursor 橙色 CTA。96px 垂直内边距。
 
-**`footer`** — Closing footer. Background `{colors.canvas}`, text `{colors.body}`. 5-column link list. 64×48px padding.
+**`footer`** — 闭合页脚。背景 `{colors.canvas}`，文字 `{colors.body}`。5 列链接列表。64×48px 内边距。
 
-**`footer-link`** — Background transparent, text `{colors.body}`, type `{typography.body-sm}`.
+**`footer-link`** — 背景透明，文字 `{colors.body}`，字体 `{typography.body-sm}`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到编辑器介绍时，保持“暖灰橙点代码展台”的视觉层次。用于缤纷活动页前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}`（Cursor 橙色）用于主要 CTA 和品牌标志。
+- 保持显示字重为 400。编辑风格依赖于此。
+- 使用奶油色 `{colors.canvas}` 页面底色——永远不要使用纯白色。
+- 所有代码界面（内联、代码块、IDE 区域）均使用 JetBrains Mono 渲染。
+- 仅在产品内代理可视化中使用时间线柔和色——绝不能作为系统操作颜色。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` (Cursor 橙色),用于初级CTA和品牌词标.
-- Keep display weight at 400. The editorial voice depends on this.
-- 来,用奶油 `{colors.canvas}` 页面层——永远不要纯白。
-- 将每个代码表面( 内置、 块、 IDE 窗体) 渲染为 JetBrains Mono.
-- 只在产品内代理可视化内部使用时间线贴面——从不作为系统动作颜色.
-
-### 应避免的做法
-- Don't introduce a secondary brand action color. Cursor Orange is the only one.
-- 显示时不要降为粗体重量( Q)700+). 杂志的声音取决于 400.
-- Don't add drop shadows. Hairlines + ink-on-cream contrast carry the depth.
-- Don't use timeline pastels on non-timeline UI. They're scoped to the agent timeline only.
-- Don't extract a CTA color from a third-party widget (cookie consent, OneTrust). The brand's CTA is what appears on actual product CTAs.
+### 不做
+- 不引入第二个品牌操作色。仅 Cursor Orange 一种。
+- 不将字重降至粗体（700+）。杂志风格依赖于 400。
+- 不添加阴影效果。细线加奶油背景的对比度承载深度。
+- 不在非时间线 UI 上使用时间线柔和色。这些颜色仅限于代理时间线。
+- 不从第三方组件（如 Cookie 同意、OneTrust）中提取 CTA 颜色。实际产品 CTA 上显示的品牌 CTA 才是正确的。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 640px | Hero h1 72→32px; IDE mockup collapses to single pane preview; feature grid 1-up; nav hamburger. |
-| Tablet | 640–1024px | Hero h1 56px; IDE mockup compresses; feature grid 2-up. |
-| Desktop | 1024–1280px | Full hero h1 72px; full multi-pane IDE mockup; feature grid 3-up. |
-| Wide | > 1280px | Content caps at 1200px. |
+| 移动端 | < 640px | 首屏 h1 72→32px；IDE 模拟图坍缩为单面板预览；功能网格 1-up；导航汉堡菜单。 |
+| 平板 | 640–1024px | 首屏 h1 56px；IDE 模拟图压缩；功能网格 2-up。 |
+| 台式机 | 1024–1280px | 完整首屏 h1 72px；完整多面板 IDE 模拟图；功能网格 3-up。 |
+| 宽屏 | > 1280px | 内容高度限制在 1200px。|
 
-### 触控区域
-- 初级CTA 时间 40px 高度——在WCAG AA,为AAA加注.
-- Download CTA at 44px — at AAA.
+### 触摸目标
+- 主操作按钮高度为 40px ——符合 WCAG AA 标准，并为 AAA 标准预留了间距。
+- 下载 CTA 在 44px 处，等级为 AAA。
 
-### 窄屏布局调整
-- 顶端导航切换到下面的汉堡包 768px.
-- IDE模拟多面板崩溃为移动上单一主面板预览.
-- 特性 grid: 3-up → 2-up → 1-up.
+### 压缩策略
+- 视口宽度低于 768px 时，顶部导航收起为汉堡菜单。
+- IDE 模拟图多面板在移动端坍缩为单个主面板预览。
+- 功能网格：3-up → 2-up → 1-up。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注单个组件.
-2. 默认 CTAs 至 `{rounded.md}` (8px。卡片使用( ) `{rounded.lg}` (12px).
-3. 变式作为单独的条目在内部存在 `components:`.
-4. 使用 `{token.refs}` 到处都是,从不内含六分法。
-5. 霍弗州从未有文献记载.
-6. CursorGothic 400 用于展示, 400/500/600 给身体。 JetBrains Mono 每一个代码表面。
-7. Cursor 橙子还是很少吃
-8. 时光糕点仍可被限定为产品内代理可视化.
+1. 每次只调整一个组件。
+2. CTA 默认为 `{rounded.md}`（8px）。卡片使用 `{rounded.lg}`（12px）。
+3. 变体作为独立条目存在于`components:`中。
+4. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+5. 不记录悬停状态。
+6. CursorGothic 400 用于显示，400/500/600 用于正文。JetBrains Mono 应用于所有代码界面。
+7. 橙色光标始终保持稀缺。
+8. 时间线柔和色调仍限定在产品内代理可视化范围内。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- CursorGothic is a licensed typeface; Inter is the substitute.
-- 动画时间(时间线胶囊形入口,IDE paine 揭示) 出范围.
-- 内部应用表面(代码编辑器,聊天面板,代理时长)仅通过营销IDE模型部分捕获.
-- 形式验证状态超出焦点,在捕获的表面看不到。
+- CursorGothic 是授权字体；Inter 为替代字体。
+- 动画时长（时间轴胶囊入场、IDE 区域显现）超出范围。
+- 产品内界面（代码编辑器、聊天面板、代理时间轴）仅部分通过营销 IDE 模拟图呈现。
+- 超出聚焦范围的表单验证状态在捕获界面中不可见。
 
 ## 设计词元原值
 

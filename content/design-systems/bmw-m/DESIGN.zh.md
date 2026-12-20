@@ -1,29 +1,25 @@
 # BMW M · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　黑色大画幅托住车身轮廓，蓝紫红三条斜带标出运动系列，数据用短行大字。
 
+BMW M 的营销界面底色是一块近乎纯黑的画布（`{colors.canvas}` — #000），采用白色 BMW Type Next Latin 字体呈现大标题，文字为 **自信的全大写 UPPERCASE**。该系统本身无任何装饰性元素；品牌能量源自 **全覆盖的汽车摄影** —— 车辆高速过弯、碳纤维轮毂细节、驾驶舱视角、赛车维修区场景 —— 这些画面以边缘对齐的方式填满整个区域。围绕摄影内容的 UI 银色元素保持极简：使用细的无衬线字体文字、分隔线为 1px 线条（`{colors.hairline}`），所有大写按钮标签在悬停前无填充效果。
 
+**M 三色条纹** — `{colors.m-blue-light}` (#0066b1) → `{colors.m-blue-dark}` (#1c69d4) → `{colors.m-red}` (#e22718) — 作为品牌的标志性强调色，仅在 M 字标、赛车铬色、车辆科技亮点提示及车型标识上出现。它绝不会作为 CTA 颜色使用，也绝不用于背景填充 —— 三色条纹仅为品牌标识元素。
 
-**中文初译与保留英文 · 待复核**
+字体类型使用 **BMW Type Next Latin** 分为两种样式：常规字重用于显示和导航标签，轻字重用于正文和次要内容。显示尺寸采用字重 700（BMW 的标志性重但紧凑的设置），正文字体则降为字重 300（轻）。重显示与轻正文之间的对比是该系统的编辑特征。
 
-BMW M's marketing surface is a near-pure black canvas (`{colors.canvas}` — #000) holding white BMW Type Next Latin headlines in **confident UPPERCASE**. The system has no decorative voltage of its own; brand energy comes from **full-bleed automotive photography** — cars cornering at speed, carbon-fiber wheel detail, driver cockpit shots, motorsport pit lanes — placed as edge-to-edge content that fills entire bands. UI chrome around the photography stays minimal: thin sans-serif copy, dividers as 1px hairlines (`{colors.hairline}`), all-caps button labels with no fill until hovered.
-
-The **M tricolor stripe** — `{colors.m-blue-light}` (#0066b1) → `{colors.m-blue-dark}` (#1c69d4) → `{colors.m-red}` (#e22718) — appears sparingly as the brand's signature accent, used on the M wordmark, motorsport chrome, vehicle-tech callouts, and model badges. It is never a CTA color and never used as a background fill — the tricolor is exclusively a brand-identity marker.
-
-Type voice runs **BMW Type Next Latin** in two cuts: regular for display + nav labels and Light for body + secondary copy. Display sizes use weight 700 (BMW's signature heavy-but-tight setting), while body type drops to weight 300 (Light). The contrast between heavy display and light body is the system's editorial signature.
-
-**关键特征 :**
-- Near-pure black canvas (`{colors.canvas}` — #000) with white type. The system inverts almost nothing — there is no light-mode marketing surface.
-- Display headlines in UPPERCASE BMW Type Next Latin at weight 700. Sub-heads stay sentence-case at lighter weight.
-- 红色( M)`{colors.m-blue-light}` / `{colors.m-blue-dark}` / `{colors.m-red}`)用作 4px 品牌的分音器,M字标记强调色,以及运动运动的界面框架——从不作为按钮或填充.
-- 摄影可以填充整个波段的边缘对角. 汽车总是视觉主题;UI染色体回落到摄影上覆盖的小白色标签上.
-- 按钮是平的 `{rounded.none}` (0px)角和大写字母间隔标签,"工业精度"长方形的圆筒是品牌.
-- 整个系统的边界半径大多为零。 `{rounded.full}` 打开 circular 图标按钮(木卫一箭头、聊天机器人发射器)和 `{rounded.sm}` 吃一小片切片胶囊形
-- Spacing is generous and grid-aligned: `{spacing.section}` (96px) between major bands; `{spacing.xxl}` (64px) inside hero photo bands; `{spacing.xl}` (40px) inside content cards.
+**关键特性：**
+- 几乎纯黑色的背景（`{colors.canvas}` — #000），文字为白色。系统几乎不进行任何反色处理——没有轻模式的营销界面。
+- 显示标题使用大写 UPPERCASE 的 BMW Type Next Latin 字体，字重为 700。副标题保持句子格式，采用更轻的字重。
+- M 三色（`{colors.m-blue-light}` / `{colors.m-blue-dark}` / `{colors.m-red}`）用于 4px 品牌条分隔线、M 字标装饰以及赛车运动铬色——绝不用于按钮或填充色。
+- 照片完整填充整个区域，从边缘到边缘。车辆始终是视觉主体；UI 铬色退居为小尺寸的白色标签，叠加在照片上。
+- 按钮为平面设计，圆角为 `{rounded.none}`（0px），标签采用大写且字距均匀。具有“工业精准感”的矩形轮廓就是品牌本身。
+- 圆角在系统中大多为零。少数例外：`{rounded.full}` 在圆形图标按钮上（轮播箭头、聊天机器人启动器）和 `{rounded.sm}` 在少数小型切换胶囊按钮上。
+- 间距充裕且对齐网格：`{spacing.section}`（96px）在主要区块之间；`{spacing.xxl}`（64px）在首屏图片区块内部；`{spacing.xl}`（40px）在内容卡片内部。
 
 ## 配色
 
@@ -53,35 +49,33 @@ Type voice runs **BMW Type Next Latin** in two cuts: regular for display + nav l
 | `warning` | `#f4b400` | `警告` |
 | `success` | `#0fa336` | `成功` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **主要色**（`{colors.primary}` — #ffffff）：系统的主字体和主操作按钮颜色。用于 h1/h2/h3 显示、深色背景下的正文文本以及主按钮标签（按钮本身为透明或画布色——白色文字加轮廓才是按钮）。
+- **M蓝光** (`{colors.m-blue-light}` — #0066b1): M三色条纹的第一个色阶，用于M徽标装饰和赛车铬色部件。
+- **M深蓝** (`{colors.m-blue-dark}` — #1c69d4): 中间色阶。与`{colors.bmw-blue}`相同的十六进制颜色——宝马的传承企业蓝，重新用于M条纹的中间部分。
+- **M红** (`{colors.m-red}` — #e22718): 第三个色阶。标志性的M动力红，用于条纹及赛车速度标注。
+- **电蓝色** (`{colors.electric-blue}` — #0653b6): 专用于M xDrive电动车型页面的电动车装饰色。与传承蓝不同——感觉更冷，更具数字化特征。
 
-### 品牌色与强调色
-- **Primary** (`{colors.primary}` — #ffffff): The system's primary type and CTA color. Used for h1/h2/h3 display, body text on dark, and primary button labels (the buttons themselves are transparent or canvas-colored — the white text + outline IS the button).
-- **M 蓝光** (`{colors.m-blue-light}` — #0066b1: M 三角彩色第一站 stripe使用在M型臂章强调色和运动车手的界面框架上.
-- **M Blue Dark** (`{colors.m-blue-dark}` — #1c69d4): The middle stop. The same hex as `{colors.bmw-blue}` — BMW's heritage corporate blue, repurposed as the middle band of the M stripe.
-- **M 红色** (`{colors.m-red}` — #e22718:第三站。在 stripe 和马达运动-快速点火。
-- **电蓝色** (`{colors.electric-blue}` — #0653b6: MxDrive电动模型页面中使用的单独电动车辆强调色,与传统蓝色的区别——感觉更冷,更数字化.
+### 界面底色
+- **画布** (`{colors.canvas}` — #000000): 每个营销场景下的默认页面底色。纯黑色。
+- **底色柔和** (`{colors.surface-soft}` — #0d0d0d): 与黑色几乎无差别的颜色，用于规格表单元格和靠近页脚的条带。
+- **卡片底色** (`{colors.surface-card}` — #1a1a1a): 卡片、次级按钮、图标按钮的背景色。
+- **抬升底色** (`{colors.surface-elevated}` — #262626): 比底色浅一级，用于深色区块内的嵌套卡片。
+- **碳纤维灰** (`{colors.carbon-gray}` — #2b2b2b): 受碳纤维启发的表面色调，用于技术规格卡片。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — #000000: 每一个营销表面的默认页面层。 true black.
-- **表面软** (`{colors.surface-soft}` — #0d0d0d:一种几乎不区分的黑色,用于光谱表细胞和脚贴条.
-- **表面卡片** (`{colors.surface-card}` — #1a1a1a:卡片,二级按钮,图标-按钮背景.
-- **地面升华** (`{colors.surface-elevated}` — #262626:一步轻一点,用于暗带内的嵌套卡.
-- **碳灰色** (`{colors.carbon-gray}` — #2b2b2b: 技术谱卡片上使用的碳纤维激发的表面语气.
+### 边线与边框
+- **细线** (`{colors.hairline}` — #3c3c3c): 在深色背景上的 1px 分隔线色调。用于段落之间、表格行之间、卡片轮廓周围。
+- **强细线** (`{colors.hairline-strong}` — #262626): 与 `{colors.surface-elevated}` 相同的十六进制值——边框看起来像是抬升一级，而非墨线。
 
-### Hairlines & Borders
-- **Hairline** (`{colors.hairline}` — #3c3c3c): The 1px divider tone on dark surfaces. Used between body sections, between table rows, around card outlines.
-- **发条坚固** (`{colors.hairline-strong}` — #262626: 与六进制相同 `{colors.surface-elevated}` ——边界感觉像一步高,而不是墨线.
-
-### 文字颜色
-- **墨水/ 暗色时** (`{colors.on-dark}` — #ffffff: 暗页面底色上所有头条和主文本.
-- **体质** (`{colors.body}` — #bbbbbb: 默认的运行文本颜色( 略微冷于纯白) 。 用于正文段落和二次元数据 。
-- **Body Strong** (`{colors.body-strong}` — #e6e6e6): Emphasized body / lead paragraph.
-- **静音** (`{colors.muted}` — #7e7e7e:页脚链接,面包屑,标题.
+### 文字
+- **墨色 / 深色背景上文字** (`{colors.on-dark}` — #ffffff): 所有标题和主要文本在深色画布上的显示颜色。
+- **正文** (`{colors.body}` — #bbbbbb): 默认的行文本颜色（略偏冷于纯白）。用于正文段落和次要元数据。
+- **强正文** (`{colors.body-strong}` — #e6e6e6): 强调的正文 / 首段段落。
+- **弱化色** (`{colors.muted}` — #7e7e7e): 页脚链接、面包屑导航、图注。
 
 ### 语义色
-- **警告** (`{colors.warning}` — #f4b400:技术警告点名令使用非常少。
-- **成功** (`{colors.success}` — #0fa336: 订单确认状态(仅见于市场营销表面).
+- **警告色** (`{colors.warning}` — #f4b400): 非常稀少地用于技术警告提示。
+- **成功** (`{colors.success}` — #0fa336): 订单确认状态（在营销界面中较为罕见）。
 
 ## 字体排版
 
@@ -103,42 +97,40 @@ Type voice runs **BMW Type Next Latin** in two cuts: regular for display + nav l
 | `button` | `BMWTypeNextLatin, sans-serif` | `14px` | `700` | `1` | `1.5px` |
 | `nav-link` | `BMWTypeNextLatin, sans-serif` | `14px` | `400` | `1.4` | `0.5px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**BMW Type Next Latin** is BMW's licensed display + body typeface. The system uses two cuts: regular and Light. The fallback stack walks `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`.
+**BMW Type Next Latin** 是宝马官方授权的显示字体和正文字体。该系统使用两种字重：常规和轻。备用层级依次为 `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif`。
 
-分量是故意的字重级:
-- 显示( E)700),用于头条,导航标签,按钮文本,以及类别标签——"标注"语音.
-- 轻( L)300),用于正文段落,描述性副本,以及二级元数据——"工程"语音.
+这种划分是刻意的字重配对：
+- 显示 (700) 用于标题、导航标签、按钮文字和分类标签 —— “压铸”风格
+- 轻 (300) 用于正文段落、描述性内容和次要元数据 —— “工程”风格
 
-The contrast between heavy display and light body is BMW's editorial signature — never blur it by using regular (400) display or medium (500) body.
+重显示字体与轻正文之间的对比是宝马编辑风格的标志 —— 请勿使用常规 (400) 显示字体或中等 (500) 正文字体来模糊这一对比。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 80px | 700 | 1.0 | 0 | Hero h1 ("THE ULTIMATE", "MORE BMW M.") |
-| `{typography.display-lg}` | 56px | 700 | 1.05 | 0 | Section heads ("MORE FROM BMW M MAGAZINE.") |
-| `{typography.display-md}` | 40px | 700 | 1.1 | 0 | Sub-section heads, model names |
-| `{typography.display-sm}` | 32px | 700 | 1.15 | 0 | CTA-band heads, category page titles |
-| `{typography.title-lg}` | 24px | 700 | 1.3 | 0 | Card titles in 3-up grids |
-| `{typography.title-md}` | 20px | 400 | 1.4 | 0 | Card sub-titles, lead paragraphs |
-| `{typography.title-sm}` | 18px | 400 | 1.4 | 0 | Spec callouts, intro paragraphs |
-| `{typography.label-uppercase}` | 14px | 700 | 1.3 | 1.5px | Category tabs, "VIEW MORE" inline labels |
-| `{typography.body-md}` | 16px | 300 (Light) | 1.5 | 0 | Default body — BMW Type Next Latin Light |
-| `{typography.body-sm}` | 14px | 300 (Light) | 1.5 | 0 | Footer body, cookie consent, fine print |
-| `{typography.caption}` | 12px | 400 | 1.4 | 0.5px | Photo captions, image-credit lines |
-| `{typography.button}` | 14px | 700 | 1.0 | 1.5px | All button labels — uppercase, letterspaced |
-| `{typography.nav-link}` | 14px | 400 | 1.4 | 0.5px | Top-nav menu items |
+| `{typography.display-xl}` | 80px | 700 | 1.0 | 0 | 首屏主标题 (“THE ULTIMATE”, “MORE BMW M.”) |
+| `{typography.display-lg}` | 56px | 700 | 1.05 | 0 | 小节标题 (“MORE FROM BMW M MAGAZINE.”) |
+| `{typography.display-md}` | 40px | 700 | 1.1 | 0 | 子小节标题、车型名称 |
+| `{typography.display-sm}` | 32px | 700 | 1.15 | 0 | CTA区域标题、分类页面标题 |
+| `{typography.title-lg}` | 24px | 700 | 1.3 | 0 | 3 列以上卡片的标题 |
+| `{typography.title-md}` | 20px | 400 | 1.4 | 0 | 卡片副标题、首段段落 |
+| `{typography.title-sm}` | 18px | 400 | 1.4 | 0 | 规格标注、引言段落 |
+| `{typography.label-uppercase}` | 14px | 700 | 1.3 | 1.5px | 首屏主视觉，分类标签，“查看更多”内联标签 |
+| `{typography.body-md}` | 16px | 300（轻）| 1.5 | 0 | 正文默认字体 — BMW Type Next Latin Light |
+| `{typography.body-sm}` | 14px | 300（轻）| 1.5 | 0 | 页脚正文、Cookie 同意弹窗、细小条款 |
+| `{typography.caption}` | 12px | 400 | 1.4 | 0.5px | 图片说明、图片版权说明 |
+| `{typography.button}` | 14px | 700 | 1.0 | 1.5px | 所有按钮标签 — 大写，字距 |
+| `{typography.nav-link}` | 14px | 400 | 1.4 | 0.5px | 顶部导航菜单项 |
 
-### 原则
-The system contrasts heavy headlines (700) against very light body (300) at all times — the gap is the editorial signature. Letter-spacing is non-trivial: button labels and category labels carry 1.5px tracking that makes them feel "machined" rather than "typed." Display headlines stay at 0 letter-spacing — BMW Type's natural cap-height handles spacing on large sizes.
+### 排版原则
+系统始终将粗重标题（700）与极轻正文（300）形成对比——这种差距是编辑风格的标志。字间距非同寻常：按钮标签和分类标签采用 1.5px 字间距，使其看起来“机械感”而非“手打”。显示标题保持 0 字间距——BMW Type 的自然帽高在大尺寸下自然处理间距。
 
-UPPERCASE display is the default voice for h1/h2 — sentence case appears on body and intro paragraphs but rarely on headlines. The all-caps treatment is a brand-voice signal, not a stylistic choice.
+大写显示是 h1/h2 的默认语调——正文和引言段落使用句子式大写，但很少用于标题。全大写处理是品牌语调的信号，而非风格选择。
 
-### 替代字体
-If BMW Type Next Latin is unavailable, **Inter** (variable) at 700/300 is the closest open-source substitute. Adjust display headline tracking to -0.5px to match BMW Type's tighter spacing at large sizes. **Saira Condensed** is an alternative for headlines if a slightly more compressed feel is desired.
+### 关于字体替代方案
+如果无法使用 BMW Type Next Latin，**Inter**（可变字体）700/300 是最接近的开源替代方案。将标题字距调整为 -0.5px，以匹配 BMW Type 在大尺寸下更紧凑的间距。如果希望标题具有略微压缩的视觉效果，可选用 **Saira Condensed**。
 
 ## 布局与间距
 
@@ -155,46 +147,40 @@ If BMW Type Next Latin is unavailable, **Inter** (variable) at 700/300 is the cl
 | `xxl` | `64px` |
 | `section` | `96px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基部单位:** 4px.
-- **脚本 :** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 40px · `{spacing.xxl}` 64px · `{spacing.section}` 96px.
-- **节贴( 垂直) :** `{spacing.section}` (96px),主要编辑乐队之间.
-- **Hero photo bands:** `{spacing.xxl}` (64px) internal vertical padding around the hero h1 + sub-headline pair.
-- **Card internal padding:** `{spacing.lg}` (24px) for content and model cards; `{spacing.xl}` (40px) for spec-cell tables.
-- **Gutters:** `{spacing.lg}` (24px) between cards in 3-up grids; `{spacing.md}` (16px) inside footer columns.
+- **基线单位：** 4px。
+- **组件值：** `{spacing.xxs}` 4px · `{spacing.xs}` 8px · `{spacing.sm}` 12px · `{spacing.md}` 16px · `{spacing.lg}` 24px · `{spacing.xl}` 40px · `{spacing.xxl}` 64px · `{spacing.section}` 96px。
+- **板块垂直间距：** `{spacing.section}`（96px）位于主要编辑板块之间。
+- **首屏图片板块：** `{spacing.xxl}`（64px）为首屏 h1 与副标题配对周围设置的内部垂直间距。
+- **卡片内部间距：** 内容卡片和车型卡片为 `{spacing.lg}`（24px）；规格单元表格为 `{spacing.xl}`（40px）。
+- **栏间距：** 在 3 列布局中卡片之间为 `{spacing.lg}`（24px）；在页脚列内为 `{spacing.md}`（16px）。
 
 ### 网格与容器
-- **最大内容 width:** ~1440px centered on marketing pages — wider than typical SaaS to give photography breathing room.
-- **编辑机构:** 单身 12-柱状网格;照片带流血成血(无) max-width).
-- **Card grids:** 3-up at desktop, 2-up at tablet, 1-up at mobile.
-- **Footer:** 4-column link list at desktop, 2-up at tablet, 1-up at mobile.
+- **最大内容宽度：** ~1440px，在营销页面居中显示——比典型 SaaS 页面更宽，为摄影内容留出空间。
+- **编辑正文：** 单列 12 网格布局；图片板块全屏溢出（无最大宽度限制）。
+- **卡片网格：** 桌面端为 3 列，平板端为 2 列，移动端为 1 列。
+- **页脚：** 桌面端为 4 列链接列表，平板端为 2 列，移动端为 1 列。
 
-### 留白规则
-BMW M trusts photography to do the visual work. Whitespace around photography is restrained — the cars fill the frame, and copy sits below or beside them in tightly-aligned columns. Where whitespace appears (between body sections, around CTAs), it's always uniform `{spacing.section}` (96px). The system never adds atmospheric backdrops, gradients, or decoration — empty space stays as empty black canvas.
+### 空白空间设计哲学
+BMW M 信任摄影来完成视觉表达。摄影周围的空间被克制地处理——车辆填满画面，文案位于其下方或旁边，以紧密对齐的列形式呈现。当出现空白区域（在正文部分之间、CTA 周围时），其始终保持统一 `{spacing.section}` (96px)。系统从不添加氛围背景、渐变或装饰——空白空间始终是纯粹的黑色画布。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Flat | No shadow, no border | Body sections, top nav, footer, photo bands |
-| Soft hairline | 1px `{colors.hairline}` border | Section dividers, card outlines, table rows |
-| Card surface | `{colors.surface-card}` background over canvas — no shadow | Feature photo cards, magazine cards, chatbot launcher |
-| Photographic depth | Full-bleed photography with edge-to-edge crop | Hero bands, motorsport features — depth via subject matter, not chrome |
+| 平面 | 无阴影，无边框 | 正文区域、顶部导航、底部栏、照片带 |
+| 轻柔的细线 | 1px `{colors.hairline}` 边框 | 区域分隔线、卡片轮廓、表格行 |
+| 卡片底面 | `{colors.surface-card}` 背景覆盖画布——无阴影 | 特写照片卡片、杂志卡片、聊天机器人启动器 |
+| 摄影纵深 | 全屏摄影，边缘到边缘裁剪 | 首屏视觉带、赛车专题——纵深来自内容本身，而非金属元素 |
 
-系统使用不落影,不层层的界面框架. 深度完全来自摄影(主题+镜头+照明),黑色页面底色与略带的对比. `{colors.surface-card}`.
+系统不使用投影阴影，也不使用分层金属效果。深度完全来源于摄影（主体 + 镜头 + 光线）以及黑色画布与略微抬升的 `{colors.surface-card}` 之间的对比。
 
 ### 装饰性深度
-- **M Stripe 分隔符** (`{component.m-stripe-divider}`): A 4px- 带M三色线的横向分线器(`{colors.m-blue-light}` → `{colors.m-blue-dark}` → `{colors.m-red}`用于运动场的界面框架、模型-尾部头部和品牌标识瞬间。 stripe 系统是唯一的"装饰性"元素——用于标注意义。
-- **碳纤维表面**: 技术- 规格页使用 `{colors.carbon-gray}` (#2b2b2b) 带有微妙纹理覆盖的单元格。这是单页处理,而不是全系统模式。
-- **摄影深度**:全弹道车是深度. 光照在摄影中(轨迹灯,日落的光线)会做投影在SaaS系统中的提升工作.
+- **M Stripe Divider** (`{component.m-stripe-divider}`): 一条 4px 高的水平分隔线，承载 M 三色（`{colors.m-blue-light}` → `{colors.m-blue-dark}` → `{colors.m-red}`）。应用于赛车铬合金、车型细节标题以及品牌标识时刻。这条条纹是系统中唯一的真正“装饰性”元素——使用极为克制，用于标示重要性。
+- **碳纤维表面**：技术规格页使用 `{colors.carbon-gray}` (#2b2b2b) 单元格，并叠加细微纹理。这是一种单页处理，而非系统级图案。
+- **摄影纵深感**：全幅覆盖的车辆是深度感，摄影中的灯光（赛道灯、日落轮廓光）承担了在 SaaS 系统中通常由阴影实现的层级效果。
 
 ## 形状与圆角
 
@@ -208,22 +194,20 @@ BMW M trusts photography to do the visual work. Whitespace around photography is
 | `md` | `6px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | All buttons, cards, photo containers, spec cells, inputs — the dominant radius |
-| `{rounded.xs}` | 2px | Almost no use — reserved for legal CTAs |
-| `{rounded.sm}` | 4px | Small toggle pills on configurator surfaces |
-| `{rounded.md}` | 6px | Rare — small dropdown menu items |
-| `{rounded.full}` | 9999px / 50% | Circular icon buttons, carousel arrows, chatbot launcher |
+| `{rounded.none}` | 0px | 所有按钮、卡片、图片容器、规格单元格、输入框——主导的圆角 |
+| `{rounded.xs}` | 2px | 几乎不使用——仅保留用于法律类 CTA |
+| `{rounded.sm}` | 4px | 配置器表面上的小切换胶囊按钮 |
+| `{rounded.md}` | 6px | 罕见——小型下拉菜单项 |
+| `{rounded.full}` | 9999px / 50% | 圆形图标按钮、轮播箭头、聊天机器人启动器 |
 
-The radius hierarchy is "almost always 0, sometimes circular." This binary radius decision is a deliberate brand-language choice — sharp rectangles read as engineered precision; circles read as functional controls. Nothing in between.
+圆角层级是“几乎总是 0，有时为圆形”。这一二元圆角决策是品牌语言的刻意选择——锐利的矩形传达工程精度；圆形则代表功能控件。中间状态不存在。
 
-### 图片形状
-首屏摄影充满全宽,没有圆形。 网格内保留照片卡 `{rounded.none}` 角,边对边图像. 碳轮详细镜头和运动场坑照片使用 16:9 或 21:9 电影-视星等比率。 4:5 画像作物,也有尖锐的角。
+### 摄影几何
+首屏摄影以全宽填充，无圆角。网格内的照片卡片保留 `{rounded.none}` 角，边缘到边缘的图片。碳轮细节图和赛车维修区照片采用 16:9 或 21:9 的电影画幅比例。赛车团队网格中的车手肖像使用 4:5 的竖版裁剪，同样保持锐利的边角。
 
 ## 组件与状态
 
@@ -253,153 +237,135 @@ The radius hierarchy is "almost always 0, sometimes circular." This binary radiu
 | `carousel-arrow` | `背景色 {colors.surface-card} · 文字色 {colors.on-dark} · 圆角 {rounded.full} · size 48px` |
 | `footer` | `背景色 {colors.canvas} · 文字色 {colors.body} · 排版 {typography.body-sm} · 内边距 64px` |
 
-**中文初译与保留英文 · 待复核**
+### 顶部导航
 
-### 顶端导航
-
-**`top-nav`** — Black nav bar pinned to the top of every page. 64px tall, `{colors.canvas}` background. Carries the BMW M logo at left (M tricolor + BMW roundel + "M" wordmark), primary horizontal menu (Models, Topics, Magazine, Configurator, Fastlane), right-side cluster with language selector, search icon, account icon. Menu items render in `{typography.nav-link}` with sentence-case labels.
+**`top-nav`** — 黑色导航栏固定在每页顶部。高度为 64px，背景色为 `{colors.canvas}`。左侧显示 BMW M 标志（M 三色 + BMW 轮廓 + “M” 文字标志），主横向菜单（车型、主题、杂志、配置器、快车道），右侧区域包含语言选择器、搜索图标、账户图标。菜单项以 `{typography.nav-link}` 字重呈现，标签采用句子大小写。
 
 ### 按钮
 
-**`button-primary`** — The signature primary CTA. Background `{colors.canvas}` (or transparent over photography), text `{colors.on-dark}` (white), 1px white border outline, rounded `{rounded.none}` (0px), padding 16px × 32px, height 48px. Type `{typography.button}` — uppercase 14px / 700 / 1.5px tracking. The rectangular silhouette and uppercase letterspaced label IS the brand button.
+**`button-primary`** — 首页主视觉的标志性主操作按钮。背景 `{colors.canvas}`（或在摄影图层上透明），文字 `{colors.on-dark}`（白色），1px 白色边框轮廓，圆角 `{rounded.none}`（0px），内边距 16px × 32px，高度 48px。字体 `{typography.button}` — 大写 14px / 700 / 1.5px 字距。矩形轮廓与大写字距标签是品牌按钮。
 
-**`button-primary-outline`** 与初级相同但具有 transparent 仅使用背景和白色轮廓。在图片中,一个填充的按钮会与图像相冲突。
+**`button-primary-outline`** — 形状与主按钮相同，但背景透明，仅白色边框轮廓。用于摄影图层上，避免实心按钮与图像冲突。
 
-**`button-on-light`** 用于罕见的光面环境(配置器、账户对话框)。 `{colors.canvas}`文本中,请输入 `{colors.on-dark}` ——带有白文本的黑色按钮,从暗黑的canvas默认中倒置.
+**`button-on-light`** — 用于罕见的浅色背景场景（配置器、账户弹窗）。背景 `{colors.canvas}`，文字 `{colors.on-dark}` — 黑色按钮，白色文字，与深色画布默认状态相反。
 
-**`button-icon`** — Circular 图标按钮(木马控件、共享、最爱)。 48 × 48px,背景情况 `{colors.surface-card}`,白色图标居中,圆形 `{rounded.full}`。系统唯一的非矩形按钮形状。
+**`button-icon`** — 圆形图标按钮（轮播控制、分享、收藏）。48 × 48px，背景 `{colors.surface-card}`，居中白色图标，圆角 `{rounded.full}`。系统中唯一的非矩形按钮形状。
 
-**`carousel-arrow`** - 具体 48 × 48 circular 图片旋转木马所用的箭头。形状与 `{component.button-icon}` 与切夫龙格莱弗。
+**`carousel-arrow`** — 特定 48 × 48 圆形箭头，用于照片轮播。形状与 `{component.button-icon}` 相同，带有箭头图标。
 
-**`text-link`** — Inline uppercase letterspaced links ("VIEW ALL MODELS", "READ MORE"). `{typography.label-uppercase}`, white on dark, no underline. The chevron arrow → glyph appears next to most link labels.
+**`text-link`** — 行内大写字距链接（“查看所有型号”、“阅读更多”）。`{typography.label-uppercase}`，深色背景上白色文字，无下划线。箭头 → 图标通常出现在大多数链接标签旁边。
 
 ### 卡片与容器
 
-**`hero-photo-band`** ——全宽黑色带,全宽的汽车摄影充斥了大部分帧. h.1 使用情况 `{typography.display-xl}` (80px / 700),坐在左侧的相片上,经常在照片上加一个小字幕. `{typography.body-md}` 下方。垂直贴板 `{spacing.xxl}` (64px),无卡片框——照片就是乐队.
+**`hero-photo-band`** — 全宽黑色条带，以充满画面的汽车摄影填充大部分帧区域。h1 使用 `{typography.display-xl}`（80px / 700），左对齐置于照片上方，常配有下方的小副标题，使用 `{typography.body-md}`。垂直内边距 `{spacing.xxl}`（64px）。无卡片边框——照片本身就是条带。
 
-**`feature-photo-card`** 用于 3- 上格是"从" BMW M 和类似的编辑部分。 `{colors.surface-card}`,四舍五入 `{rounded.none}`内部粘贴 `{spacing.lg}` (24px。卡片的上半部分是a 16:9 照片( 满血在卡片内); 照片下方, 分类标签 。 `{typography.label-uppercase}`, a `{typography.title-lg}` 标题,并作简短的体型描述。
+**`feature-photo-card`** — 用于 3 列网格中的“更多来自 BMW M 杂志”及类似编辑类板块。背景 `{colors.surface-card}`，圆角 `{rounded.none}`，内部内边距 `{spacing.lg}`（24px）。卡片上半部分为 16:9 的照片（在卡片内全铺满）；照片下方为一个 `{typography.label-uppercase}` 颜色的分类标签，一个 `{typography.title-lg}` 标题，以及一段简短的正文描述。
 
-**`model-card`** - 用于"莫雷新MMODELS" 3- 上网格。背景 `{colors.canvas}` (没有卡片表面——只拍黑色照片),四舍五入 `{rounded.none}`顶部 : 16:10 模式的首屏镜头。 `{typography.display-md}` (40px / 700),简称 `{typography.body-sm}`, a `{component.text-link}` ("探索这个模样").
+**`model-card`** — 用于“更多新款 M 车型”3 列网格中的变体。背景 `{colors.canvas}`（无卡片底色——仅黑色背景上的照片），圆角 `{rounded.none}`。顶部：16:10 的主视觉照片。下方：车型名称使用 `{typography.display-md}`（40px / 700），简短规格行使用 `{typography.body-sm}`，一个 `{component.text-link}`（“探索此车型”）。
 
-**`magazine-article-card`** — A more text-forward card variant used on the magazine overview page. Background `{colors.canvas}` with hairline border, rounded `{rounded.none}`. Carries a small thumbnail at top, a category label in `{typography.label-uppercase}`, headline in `{typography.title-lg}`, and a body excerpt.
+**`magazine-article-card`** — 一种更侧重文本的卡片变体，用于杂志概览页。背景 `{colors.canvas}`，带有细线边框，圆角 `{rounded.none}`。顶部带有小缩略图，一个 `{typography.label-uppercase}` 颜色的分类标签，标题使用 `{typography.title-lg}`，以及一段正文摘要。
 
-**`spec-cell`** ——模型-细节页中使用的技术规格单元格(引擎规格,字重,最高速度, 0-100 时间。背景 `{colors.surface-soft}` (#0d0d0d),四舍五入 `{rounded.none}`, 编译 `{spacing.lg}` (24px。每个单元格都有一个值。 `{typography.display-sm}` (32px / 700)在顶部,并有一个标签在 `{typography.label-uppercase}` 下图.
+**`spec-cell`** — 用于车型详情页的技术规格单元（发动机参数、重量、最高速度、0-100 时间）。背景 `{colors.surface-soft}`（#0d0d0d），圆角 `{rounded.none}`，内边距 `{spacing.lg}`（24px）。每个单元顶部显示一个 `{typography.display-sm}`（32px / 700）的数值，下方显示一个 `{typography.label-uppercase}` 的标签。
 
-**`motorsport-photo-card`** ——赛车-小组/运动车段使用的边对边照片卡。没有卡片表面,只是一张满载的照片,上面左下方的白色文字有小的上下文。摄影就是这里的品牌。
+**`motorsport-photo-card`** — 用于赛车团队/赛车运动板块的全屏照片卡片。无卡片底色——仅是全屏照片，左下角有一小段白色文字叠加说明。摄影本身即为品牌表达。
 
-**`chatbot-launcher`** — A right-side card-style entry point ("BMW M CHATBOT") on the homepage. Background `{colors.surface-card}`, rounded `{rounded.none}`, padding `{spacing.lg}` (24px). Carries an h3 title, a short prompt, and a `{component.button-primary}` to launch.
+**`chatbot-launcher`** — 首页右侧的卡片式入口（“BMW M CHATBOT”）。背景 `{colors.surface-card}`，圆角 `{rounded.none}`，内边距 `{spacing.lg}`（24px）。包含一个 h3 标题、一段简短提示，以及一个 `{component.button-primary}` 用于启动。
 
-**`category-tab`** + **`category-tab-active`** ——杂志和专题页中使用的类别选择标签(如“ALL ^ MAGAZINE → MODELES → LIFESTYLE → MOTORSPORT ”)。标签在 `{typography.label-uppercase}`中,当前状态更改文本颜色 `{colors.body}` 改为: `{colors.on-dark}` 并添加一个 2px 标签下方为白色的下划线。没有背景填充,也没有圆角。
+**`category-tab`** + **`category-tab-active`** — 用于杂志和专题页面的分类选择标签（例如：“ALL · MAGAZINE · MODELS · LIFESTYLE · MOTORSPORT”）。标签以纯文本形式呈现，字体为 `{typography.label-uppercase}`。激活状态将文字颜色从 `{colors.body}` 更改为 `{colors.on-dark}`，并在标签下方添加一条 2px 的白色下划线。无背景填充，无圆角。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** — Standard text input on dark surfaces. Background `{colors.surface-card}`, text `{colors.on-dark}`, type `{typography.body-md}`, rounded `{rounded.none}` (0px), padding 12px × 16px, height 48px. 1px hairline border. Focus state thickens the border to white.
+**`text-input`** — 深色背景上的标准文本输入框。背景 `{colors.surface-card}`，文字 `{colors.on-dark}`，字体 `{typography.body-md}`，圆角 `{rounded.none}`（0px），内边距 12px × 16px，高度 48px。1px 线条边框。聚焦状态将边框加粗为白色。
 
-**`cookie-consent-card`** — A right-side cookie-banner card visible on the homepage. Background `{colors.canvas}` with 1px hairline, rounded `{rounded.none}`, padding `{spacing.lg}` (24px). Body text in `{typography.body-sm}` (14px / 300) — Light weight even for legal text. Two buttons stacked at bottom: primary outline + text-link.
+**`cookie-consent-card`** — 首页右侧显示的 Cookie 提示卡片。背景 `{colors.canvas}`，带有 1px 线条边框，圆角 `{rounded.none}`，内边距 `{spacing.lg}`（24px）。正文文字使用 `{typography.body-sm}`（14px / 300）—— 法律文本也采用轻量字重。底部堆叠两个按钮：主按钮为轮廓边框 + 文本链接。
 
 ### 标志性组件
 
-**`m-stripe-divider`** — The 4px horizontal stripe carrying the M tricolor (`{colors.m-blue-light}` → `{colors.m-blue-dark}` → `{colors.m-red}`). Used as a divider on motorsport chrome, between brand-identity sections, and as a hover-state indicator on category tabs. The most distinctive non-typographic element in the system.
+**`m-stripe-divider`** — 水平条带 4px，承载 M 三色标志（`{colors.m-blue-light}` → `{colors.m-blue-dark}` → `{colors.m-red}`）。用于运动赛车铬色背景中品牌标识部分之间的分隔线，以及分类标签悬停状态的指示。系统中最具辨识度的非文字元素。
 
-**`cta-band-photo`** — A pre-footer "Drive an M" CTA band carrying full-bleed photography of a car cornering on a track, with a centered headline in `{typography.display-md}` and a `{component.button-primary-outline}` below. Vertical padding 80px. The CTA inherits the editorial gravity of the rest of the page through full-bleed photography rather than chrome.
+**`cta-band-photo`** — 页脚上方的“驾驶 M”主行动带，包含全屏汽车在赛道上转弯的摄影画面，中央标题使用 `{typography.display-md}`，下方配以 `{component.button-primary-outline}`。垂直内边距 80px。该主行动按钮通过全屏摄影画面继承页面整体的视觉重心，而非使用铬色设计。
 
-### Footer
+### 页脚
 
-**`footer`** — Black footer that closes every page. Background `{colors.canvas}`, text `{colors.body}`. 4-column link list at desktop covering BMW M Models / BMW M Lifestyle / Owners / Company. Vertical padding 64px. Bottom row carries the BMW corporate disclaimer in `{typography.caption}` and language selector. The footer never inverts — it stays black even when the body might transition.
+**`footer`** — 黑色页脚，贯穿所有页面。背景 `{colors.canvas}`，文字 `{colors.body}`。桌面端采用 4 列链接列表，涵盖 BMW M 车型 / BMW M 生活方式 / 车主 / 公司。垂直内边距 64px。底部行显示 BMW 公司免责声明（`{typography.caption}`）及语言选择器。页脚永不反转——即使正文可能过渡，页脚始终为黑色。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到赛事专题时，保持“黑底三色赛道海报”的视觉层次。用于财务报表前，先复核信息密度与主操作的可见性。
 
+### 做
+- 每页以全屏汽车摄影作为锚点。车辆是品牌的核心；铬色元素退居次要。
+- 使用大写显示标题（`{typography.display-xl}` 或 `{typography.display-lg}`）。句式大小写显示会显得非品牌风格。
+- 重字显示（700）搭配轻体正文（300）。字重对比是编辑风格的标志。
+- 仅在品牌身份关键节点使用 M 三色条——如品牌标志点缀、赛车铬色元素、车型铭牌。不得用于按钮填充或界面背景。
+- 默认使用 `{rounded.none}`（0px）。仅将 `{rounded.full}` 用于圆形图标按钮。
+- 所有大写标签的字距设置为 1.5px。"机加工"质感不可更改。
+- 在主要编辑区块之间使用 `{spacing.section}`（96px）作为分隔，形成网格对齐的垂直节奏。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 装满血压的汽车摄影每页都锁定,汽车是品牌辨识度;界面框架反向关闭.
-- 使用 UPPERCASE 显示头条 `{typography.display-xl}` 或 `{typography.display-lg}`。句子显示为非品牌。
-- Pair heavy display (700) with light body (300). The weight contrast is the editorial signature.
-- 保留 M 三角色 stripe 品牌标识时刻——文字标记强调色,运动车手的染色体,模具徽章. 永不作为扣填或表面.
-- 使用 `{rounded.none}` (0px)默认。 `{rounded.full}` 资源 circular 图标按钮。
-- 字母空格全页标签, 位于 1.5px. "机器"的感觉是不可谈判的.
-- 使用 `{spacing.section}` (96px),主要编辑段之间,用于网格对齐的垂直节奏.
-
-### 应避免的做法
-- 千万别在M三色外引入品牌颜色(`{colors.m-blue-light}` / `{colors.m-blue-dark}` / `{colors.m-red}`)和遗产 `{colors.bmw-blue}`.
-- Don't bold body type. Body stays at 300 (Light) — bumping to 400 or 500 makes the page feel marketing-bombastic instead of European-engineered.
-- Don't use rounded buttons. The rectangular silhouette IS the brand. Rounded corners read as consumer-tech, not motorsport.
-- Don't put gradient backdrops behind hero type. The hero IS the photography — the page floor stays pure black, and the photo provides the depth.
-- Don't repeat the same surface mode in two consecutive bands. Rhythm: photo band → spec table → photo band → magazine grid → photo band. Two text-only bands in a row read as a corporate site.
-- Don't use the M stripe as a button fill. The stripe is a divider / accent — never an action surface.
-- 下方不要大写追踪 1.5px 按钮标签上——间隔让他们感觉"机器化".
+### 不做
+- 不得引入超出 M 三色（`{colors.m-blue-light}` / `{colors.m-blue-dark}` / `{colors.m-red}`）和传承色 `{colors.bmw-blue}` 的品牌色。
+- 正文不要加粗。正文保持 300（常规）字重——提升到 400 或 500 会让人感觉像营销过度，而非欧洲工程风格。
+- 不要使用圆角按钮。矩形轮廓才是品牌本色。圆角会显得像消费科技，而非赛车运动。
+- 不要在首屏文字后添加渐变背景。首屏本身就是摄影——页面底色保持纯黑，照片提供深度感。
+- 不要在两个连续的区块中使用相同的底色模式。节奏是：照片区块 → 规格表 → 照片区块 → 杂志网格 → 照片区块。连续两个纯文字区块会显得像企业官网。
+- 不要用 M 条纹作为按钮填充。条纹是分隔线/强调元素，绝不能作为操作表面。
+- 不要在按钮标签中加粗 1.5px 字重的全大写字距——正是字距让按钮看起来“机械感”十足。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 768px | Hamburger nav; hero h1 scales 80→48px; demo grid 1-up; photo cards stack full-width; footer 4 cols → 1 |
-| Tablet | 768–1024px | Top nav stays horizontal but tightens; 2-up card grids; spec tables 2-up |
-| Desktop | 1024–1440px | Full top-nav; 3-up card grids; spec tables 4-up |
-| Wide | > 1440px | Same as desktop with more breathing room; max content 1440px |
+| 移动端 | < 768px | 采用汉堡菜单；首屏 h1 字体缩放 80→48px；演示网格 1 列及以上；照片卡片全宽堆叠；页脚 4 列 → 1 列 |
+| 平板 | 768–1024px | 顶部导航保持横向但更紧凑；2 列及以上卡片网格；规格表 2 列及以上 |
+| 台式机 | 1024–1440px | 全屏顶部导航；3 列及以上卡片网格；规格表 4 列及以上 |
+| 宽屏 | > 1440px | 与桌面端相同，但留有更多空间；最大内容 1440px |
 
-### 触控区域
-- `{component.button-primary}` 制作时间为 48 × 48px 最低——满足世界水兵大会AAA的要求。
-- `{component.button-icon}` 和 `{component.carousel-arrow}` 完全一样 48 × 48 - 舒适地高于 44 × 44 最低点
-- `{component.text-input}` 高度为 48px.
-- 分类标签为文本专用标签 12px 垂直粘贴; 有效的水龙头区域会合 44px 与周围的间隔。
+### 触摸目标
+- `{component.button-primary}` 在 48 × 48px 最小尺寸下渲染 — 满足 WCAG AAA 标准。
+- `{component.button-icon}` 和 `{component.carousel-arrow}` 恰好为 48 × 48 — 明显高于 44 × 44 的最小要求。
+- `{component.text-input}` 的高度为 48px。
+- 分类标签以纯文本标签形式呈现，垂直内边距为 12px；有效点击区域满足 44px，并包含周围间距。
 
-### 窄屏布局调整
-- 顶端导航崩溃到汉堡单 < 768px;菜单打开时为满屏黑色,上面为M 三角彩色 stripe 顶端的
-- 摄影在每一个断点都保持满血状态——从不倒塌到边角的容器.
-- Card grids reduce columns rather than scaling cards down; photography retains its native aspect ratio.
-- 光谱表崩溃从 4- 最多为 2- 最多为 1-上; 光谱值保持为 `{typography.display-sm}` 不论栏数。
-- M型分裂器留在 4px 高度跨越所有断点。
+### 压缩策略
+- 顶部导航在 < 768px 时折叠为汉堡菜单；菜单以全屏黑色覆盖层形式展开，并在顶部显示 M 三色条纹。
+- 摄影内容在所有断点处保持全屏显示 — 从未收缩至带边距的容器。
+- 卡片网格减少列数，而非缩小卡片尺寸；摄影内容保持其原始宽高比。
+- 规格表格从 4-up 缩减至 2-up 再至 1-up；规格值始终为 `{typography.display-sm}`，与列数无关。
+- M 条纹分隔线在所有断点处高度保持为 4px。
 
-### 图片适配
-- 首屏摄影作物反应敏捷——桌面上更宽的作物,移动上垂直的作物.
-- 生活方式和运动场的照片保留了原生的侧面比例;系统从不写字母框或柱框.
-- M字标记+三彩色标志按视港宽度比例进行比例比例标定.
+### 图片行为
+- 首屏摄影内容响应式裁剪 — 桌面端为更宽裁剪，移动端为竖向裁剪。
+- 生活方式与赛车摄影内容保持原始宽高比；系统从未进行黑边或边框填充。
+- M 字标 + 三色标志随视口宽度按比例缩放。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次关注一个组件。请参考其 YAML 密钥( Q)`{component.hero-photo-band}`, `{component.spec-cell}`).
-2. New components default to `{rounded.none}` (0px). Only use `{rounded.full}` if it's a circular icon button.
-3. 备选案文(`-active`, `-disabled`)作为单独的条目在 `components:`.
-4. 使用 `{token.refs}` 到处都是,从不内含六分法。
-5. 文档中从未显示悬浮状态。 默认和主动/ 仅显示 。
-6. Display headlines stay UPPERCASE 700; body stays sentence-case 300. Never blur the contrast.
-7. M三色是品牌标识的唯独——从不将其延伸至系统符号,用于"主动作".
-8. When in doubt about emphasis: bigger photography before bigger type.
+1. 一次只聚焦一个组件。参考其 YAML 键名（`{component.hero-photo-band}`, `{component.spec-cell}`）。
+2. 新组件默认为 `{rounded.none}`（0px）。仅在是圆形图标按钮时使用 `{rounded.full}`。
+3. 变体（`-active`, `-disabled`）作为独立条目存在于 `components:` 中。
+4. 统一使用 `{token.refs}`，不直接写入十六进制色值。
+5. 从不记录悬停状态。仅记录默认状态和激活/按下状态。
+6. 标题显示保持全大写 700；正文保持句子式大小写 300。永远不要降低对比度。
+7. M 三色仅用于品牌标识 —— 从不将其扩展至系统令牌用于“主要操作”。
+8. 对强调存疑时：优先增大图片尺寸，而非增大文字尺寸。
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- 调幅频率分析器捕获了白文本( 计数) 955)作为最高频率的标志. 黑页面底色是从截图推断出来的——德姆布兰特的身体-背景取样没有把它作为顶部调色板条目表面,但页面是毫不含糊的黑白文字.
-- The exact M tricolor stops are documented from public BMW brand guidelines; the screenshots show the stripe as a small element but pixel-sampling at this resolution doesn't reliably distinguish #0066b1 from #1c69d4. Treat the documented stops as canonical based on BMW Design Works' published brand spec.
-- BMW Type Next Latin 光线以外的字重轴值( Q)300)和经常(700)没有记载——只有截图中观察到的静态字重.
-- 动画和过渡时间(光滑旋转过渡,悬浮-回光效应,配置器相互作用)不在范围.
-- 表格验证状态超出 `{component.text-input}` 默认不提取 – 错误/ 成功输入变体需要配置符或命令流来确认 。
-- 配置器表面(带有颜色/轮/内部采样器的车辆建构页)没有在分析的URL集中;其监视网格,比较面板和价格总结卡在这里没有记录.
-- 饼干同意在被捕获的截图中覆盖了主页首屏的部分模糊;二级首屏治疗(不同的车型骑着首屏乐队)可能携带没有捕获的变体.
+- dembrandt 频率分析器捕获了白色文本（计数 955）为最高频令牌。黑色画布来自截图推断 —— dembrandt 的背景采样未将其列为顶级配色，但页面明确为黑底白字。
+- BMW 品牌官方指南中明确记录了 M 三色条的精确位置；截图中条纹仅作为小元素呈现，但在该分辨率下像素采样无法可靠地区分 #0066b1 与 #1c69d4。基于 BMW Design Works 发布的品牌规范，将文档记录的条纹位置视为标准。
+- BMW Type Next Latin 字重轴在轻量级（300）和常规（700）之外的值未被记录——仅包含截图中观察到的静态字重。
+- 动画与过渡时长（照片轮播过渡、悬停揭示效果、配置器交互）不在本范围之内。
+- 除 `{component.text-input}` 默认状态外的表单验证状态未被提取——错误/成功输入变体需通过配置器或下单流程才能确认。
+- 配置器界面（包含车身配置页面中的颜色/轮毂/内饰选择器）未包含在分析的 URL 集中；其色样网格、对比面板以及价格摘要卡片在此未被记录。
+- Cookie 同意弹窗在截图中遮挡了首页 hero 区域的一部分；次要 hero 设计（不同车型在 hero 区轮流展示）可能包含未被捕捉到的变体。
 
 ## 设计词元原值
 

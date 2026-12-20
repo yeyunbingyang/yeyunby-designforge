@@ -1,28 +1,24 @@
 # Zapier · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　用橙色连接暖白底上的流程卡片。每步只展示一个触发器或动作，方便检查数据流向。
 
+Zapier 是最早的“连接你的应用”工作流自动化平台——而当前的营销界面呈现出自信成熟的气质。品牌采用暖奶油色背景 `{colors.canvas}` (`#fffefb`) 与深咖啡色墨迹 `{colors.ink}` (`#201515`) 相搭配，并辅以一个饱和的橙色 `{colors.primary}` (`#ff4f00`) 主操作按钮。中性色中的温暖感——略微偏奶油而非纯白——是品牌的温度信号。
 
+字体承担着第二重声音。专有 `Degular Display` 字体族在首屏主视觉中采用 500 字重。品牌其余部分（子标题、正文、按钮、标题栏）均使用 `Inter`。这种双面搭配呈现出“品牌为突出时刻配备了专属字体，其余场景则采用实用型字体”的感觉——低调而不张扬。
 
-**中文初译与保留英文 · 待复核**
+卡片统一采用 `{rounded.md}` 12 px 圆角。按钮共享相同的 12 px 圆角——并非胶囊形，也非方形。品牌在友好圆润与技术方形之间，刻意保持中立位置。
 
-Zapier is the original "connect your apps" workflow automation platform — and the marketing surface today reads as confidently-mature. The brand pairs a warm-cream canvas `{colors.canvas}` (`#fffefb`) with a deep coffee-ink `{colors.ink}` (`#201515`) and a single saturated orange `{colors.primary}` (`#ff4f00`) CTA. The warmth in the neutrals — slightly cream rather than pure white — is the brand's defining temperature signal.
-
-Type carries the second voice. The proprietary `Degular Display` family carries hero displays at weight 500. The brand uses `Inter` for everything else — sub-displays, body, button, eyebrow. The two-face pairing reads as "the brand has its own typeface for the loud moments and uses the workhorse for the rest" — modest and unflashy.
-
-Cards are universally `{rounded.md}` 12 px. Buttons share the same 12 px radius — not pills, not square. The brand sits between the friendly-rounded and the technical-square camps with a deliberate middle position.
-
-**关键特征 :**
-- 单一的初级 CTA 颜色 `{colors.primary}` (`#ff4f00`)——饱和橙色,品牌的转换标志.
-- 暖油页面底色 `{colors.canvas}` (`#fffefb`)——不是纯白,温度是品牌声音.
-- Deep coffee ink `{colors.ink}` (`#201515`) — not pure black. Warmth carries through to text.
-- 专有 Degular Display 以首屏级的盟誓, Inter 双面系统,
-- `{rounded.md}` 12 px 用于按钮和卡片——品牌的中线签名.
-- 一种哑巴奶油/咖啡中性梯子—— `{colors.canvas-soft}` (`#f8f4f0`), `{colors.mute}` (`#c5c0b1`), `{colors.body-mid}` (`#939084`), `{colors.body}` (`#605d52`)——每一个中性携带的都是温暖的,没有一种是凉爽的灰色.
+**关键特性：**
+- 一个主操作按钮颜色 `{colors.primary}` (`#ff4f00`) — 饱和橙色。品牌的转化标志性配色。
+- 暖奶油背景 `{colors.canvas}` (`#fffefb`) — 不是纯白。温度就是品牌的声音。
+- 深咖啡色墨迹 `{colors.ink}` (`#201515`) — 不是纯黑。温暖感延伸至文字中。
+- 非公开的 Degular 显示字体用于首屏主视觉，Inter 用于其余场景。双面系统。
+- `{rounded.md}` 12 px 用于按钮和卡片 — 品牌的中等圆角特征。
+- 一种柔和的米色/咖啡中性色梯度 — `{colors.canvas-soft}` (`#f8f4f0`), `{colors.mute}` (`#c5c0b1`), `{colors.body-mid}` (`#939084`), `{colors.body}` (`#605d52`) — 每一种中性色都带有温暖感，没有冷灰色。
 
 ## 配色
 
@@ -41,25 +37,23 @@ Cards are universally `{rounded.md}` 12 px. Buttons share the same 12 px radius 
 | `canvas` | `#fffefb` | `画布` |
 | `canvas-soft` | `#f8f4f0` | `画布` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **Zapier橙色** (`{colors.primary}` — `#ff4f00`)：唯一的品牌强调色。每一个主要操作按钮，每一个转化目标。饱和的橙色就是品牌本身。
 
-### 品牌色与强调色
-- **Zapier 橙色** (`{colors.primary}` — `#ff4f00`:单一品牌强调色,每粒初级CTA丸,每颗转化靶,饱和橙色是品牌.
+### 界面底色
+- **画布** (`{colors.canvas}` — `#fffefb`): 温暖的米白色页面背景。
+- **Canvas Soft** (`{colors.canvas-soft}` — `#f8f4f0`): 奶油色调的柔和底面，用于卡片/内嵌区域。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#fffefb`:温暖的离白页背景.
-- **软画帘** (`{colors.canvas-soft}` — `#f8f4f0`: 用于卡片/内置区域的凝胶-丁酸软表面.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#201515`:深咖啡——每个标题和主文本.
-- **墨水软** (`{colors.ink-soft}` — `#2f2a26`:近黑带褐色暖气.
-- **墨水中间** (`{colors.ink-mid}` — `#36342e`:中强调文.
-- **体质** (`{colors.body}` — `#605d52`: 默认体文本颜色.
-- **体中点** (`{colors.body-mid}` — `#939084`: 二级正文/元数据。
-- **静音** (`{colors.mute}` — `#c5c0b1`:最低优先的文字——精细的印刷,低强调的字幕.
+### 文字
+- **Ink** (`{colors.ink}` — `#201515`): 深咖啡色——所有标题和主要文本。
+- **Ink Soft** (`{colors.ink-soft}` — `#2f2a26`): 接近黑色，带有棕色的暖意。
+- **Ink Mid** (`{colors.ink-mid}` — `#36342e`): 中等强调级别的文本。
+- **Body** (`{colors.body}` — `#605d52`): 默认正文文本颜色。
+- **正文中等** (`{colors.body-mid}` — `#939084`): 次级正文/元数据。
+- **静音** (`{colors.mute}` — `#c5c0b1`): 最低优先级文本——细小印刷、低强调的标题。
 
 ### 语义色
-The brand doesn't surface a separate semantic palette on its marketing pages. Status / validation cues borrow from the ink + orange hierarchy.
+品牌在营销页面上不单独定义语义色系。状态/验证提示借用了 Ink 与橙色层级的组合。
 
 ## 字体排版
 
@@ -84,43 +78,41 @@ The brand doesn't surface a separate semantic palette on its marketing pages. St
 | `button-md` | `Inter, system-ui, sans-serif` | `18px` | `600` | `27px` | `未指定` |
 | `button-sm` | `Inter, system-ui, sans-serif` | `14.4px` | `700` | `14.4px` | `0.144px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-两人的面孔 系统梯子:
-1. **Degular Display** — proprietary geometric display sans used for hero headlines at weight 500. The brand's typographic signature.
-2. **Inter** 用于子播放、身体、链接、按钮和眉毛。 400 / 500 / 600 / 700 现时在场。
+两种字体构成系统层级：
+1. **Degular Display** — 专有几何风格无衬线字体，用于首屏主标题，字重 500。品牌的排版标志。
+2. **Inter** — 用于次级显示、正文、链接、按钮和眉线。字重 400 / 500 / 600 / 700 均有。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xl}` | 56px | 500 | 56px | 0 | Hero headline (Degular Display). |
-| `{typography.display-lg}` | 48px | 500 | 48px | 0 | Sub-hero displays (Degular Display). |
-| `{typography.display-md}` | 32px | 500 | 36px | 1px | Section displays (Degular Display, positive tracking). |
-| `{typography.display-sub-lg}` | 48px | 500 | 49.92px | 0 | Inter-rendered sub-display. |
-| `{typography.display-sub-md}` | 32px | 400 | 40px | 0 | Inter sub-display. |
-| `{typography.display-sub-sm}` | 24px | 600 | 30px | -0.6px | Card titles (Inter, semibold). |
-| `{typography.display-xs}` | 20px | 700 | 25px | -0.5px | Inline display micro-headings. |
-| `{typography.body-lg}` | 20px | 400 | 30px | -0.2px | Lead paragraphs. |
-| `{typography.body-md}` | 18px | 400 | 27px | 0 | Default body. |
-| `{typography.body-md-strong}` | 18px | 600 | 27px | 0 | Bolded inline body. |
-| `{typography.body-sm}` | 16px | 400 | 24px | 0 | Secondary body. |
-| `{typography.body-sm-strong}` | 16px | 600 | 24px | 0 | Bold caption. |
-| `{typography.caption}` | 14px | 400 | 21px | 0 | Fine print. |
-| `{typography.eyebrow-uppercase}` | 14px | 500 | 14px | 1px | UPPERCASE eyebrow (Degular Display, positive tracking). |
-| `{typography.button-md}` | 18px | 600 | 27px | 0 | Primary button label. |
-| `{typography.button-sm}` | 14.4px | 700 | 14.4px | 0.144px | Small button label. |
+| `{typography.display-xl}` | 56px | 500 | 56px | 0 | 首屏主标题（Degular Display）。|
+| `{typography.display-lg}` | 48px | 500 | 48px | 0 | 次级主标题（Degular Display）。|
+| `{typography.display-md}` | 32px | 500 | 36px | 1px | 段落显示（Degular Display，正字距）。|
+| `{typography.display-sub-lg}` | 48px | 500 | 49.92px | 0 | Inter 渲染的次级显示。|
+| `{typography.display-sub-md}` | 32px | 400 | 40px | 0 | Inter 次级显示。|
+| `{typography.display-sub-sm}` | 24px | 600 | 30px | -0.6px | 卡片标题（Inter，中粗）。|
+| `{typography.display-xs}` | 20px | 700 | 25px | -0.5px | 行内显示的小标题。|
+| `{typography.body-lg}` | 20px | 400 | 30px | -0.2px | 引言段落。|
+| `{typography.body-md}` | 18px | 400 | 27px | 0 | 默认正文。|
+| `{typography.body-md-strong}` | 18px | 600 | 27px | 0 | 加粗行内正文。|
+| `{typography.body-sm}` | 16px | 400 | 24px | 0 | 次要正文。|
+| `{typography.body-sm-strong}` | 16px | 600 | 24px | 0 | 加粗副标题。|
+| `{typography.caption}` | 14px | 400 | 21px | 0 | 细体说明文字。|
+| `{typography.eyebrow-uppercase}` | 14px | 500 | 14px | 1px | 大写眉线（Degular Display，正字距）。|
+| `{typography.button-md}` | 18px | 600 | 27px | 0 | 主操作按钮文字。|
+| `{typography.button-sm}` | 14.4px | 700 | 14.4px | 0.144px | 小按钮文字。|
 
-### 原则
-- **Degular Display 500 给首屏的 Inter 其它一切的都一样** 严格角色分离.
-- **Positive tracking on the Degular eyebrow** — `1 px` at 14 px is the brand's signature label style.
-- **判决案头条。** 品牌从不大写显示大小.
+### 排版原则
+- **主视觉使用 Degular Display 500，其余场景使用 Inter。** 严格的角色分离。
+- **Degular 字眉采用正向字距** — `1 px` 在 14 px 处是品牌的标志性标签样式。
+- **标题采用句子大小写。** 品牌从不将显示字号大写。
 
-### 替代字体
-Degular Display 专有。开源替代品 :
-- **Display** — *Inter* weight 500 at hero scale comes closest. *Mona Sans* weight 500 is a softer alternative.
-- **Sub-display + body** — *Inter* is the brand's actual second face.
+### 关于字体替代方案
+Degular Display 为品牌专有。开源替代方案：
+- **显示字体** — *Inter* 字重 500 在主视觉尺寸下最接近。*Mona Sans* 字重 500 是更柔和的替代方案。
+- **副显示 + 正文** — *Inter* 是品牌的实际第二字体。
 
 ## 布局与间距
 
@@ -138,48 +130,42 @@ Degular Display 专有。开源替代品 :
 | `3xl` | `48px` |
 | `4xl` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4 px.
-- **脚本**: `{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 24 px · `{spacing.2xl}` 32 px · `{spacing.3xl}` 48 px · `{spacing.4xl}` 64 px.
-- **分区编栏**: 带使用 `{spacing.4xl}` 64 px 上下两层
-- **纸牌内部**: 牌数 `{spacing.xl}` 24 px.
+- **基础单位**：4 px。
+- **设计 token**：`{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 24 px · `{spacing.2xl}` 32 px · `{spacing.3xl}` 48 px · `{spacing.4xl}` 64 px。
+- **节段内边距**：带状区域使用 `{spacing.4xl}` 64 px 的上/下间距。
+- **卡片内部**：卡片内边距为 `{spacing.xl}` 24 px。
 
 ### 网格与容器
-- 销售集装箱 ~1280 px 宽;以沟为中心。
-- 首屏:在桌面上拆分(左头,右头插图);在移动上堆叠.
-- 定价等级 grid: 3 / 4-up at desktop.
+- 营销容器宽度为 ~1280 px；居中对齐，使用栏间距。
+- 主视觉：在桌面端分割（标题在左，插图在右）；在移动端堆叠。
+- 价格层级网格：在桌面端为 3 / 4 及以上。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 768px | Hero stacks; grids 1-up; hamburger nav. |
-| Tablet | 768–1023px | 2-up grids. |
-| Desktop | ≥ 1024px | Full grids; hero split. |
+| 移动端 | < 768px | 主视觉堆叠；网格 1 及以上；汉堡菜单导航。|
+| 平板 | 768–1023px | 2 列网格。 |
+| 桌面端 | ≥ 1024px | 完整网格；主视觉分割。|
 
-#### 触控区域
-按钮渲染 ~48 px 高( 高)12 垂直粘贴+ 27 WCAG AAA 已经见过了。
+#### 触摸目标
+按钮高度约为 ~48 px（垂直内边距 12 + 行高 27）。符合 WCAG AAA 标准。
 
-#### 图片适配
-The brand uses illustrative SVGs of zaps / workflows + product screenshots inside `{rounded.md}` framed cards. Photography is rare.
+#### 图片行为
+品牌使用 zaps / 工作流的示意 SVG 图片以及产品截图，嵌入 `{rounded.md}` 边框的卡片中。摄影极少使用。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**保留英文原文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Level 0 — Flat | No shadow, no border. | Default for hero. |
-| Level 1 — Hairline | 1 px solid `{colors.ink}` border. | Pricing-tier card chrome, outline buttons. |
-| Level 2 — Soft Card | `{colors.canvas-soft}` cream fill against `{colors.canvas}` page. | Default content cards — surface contrast carries elevation. |
+| 级别 0 — 平面 | 无阴影，无边框。| 主视觉的默认样式。|
+| 等级 1 — 薄边 | 1 px 实线 `{colors.ink}` 边框。| 价格层级卡片金属感，轮廓按钮。|
+| 等级 2 — 软卡片 | `{colors.canvas-soft}` 米色填充 against `{colors.canvas}` 页面。| 默认内容卡片 — 底色对比体现层级。|
 
 ## 形状与圆角
 
@@ -193,17 +179,15 @@ The brand uses illustrative SVGs of zaps / workflows + product screenshots insid
 | `pill` | `9999px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Full-bleed bands. |
-| `{rounded.sm}` | 6px | Inline pills, form inputs. |
-| `{rounded.md}` | 12px | The brand's canonical button + card radius. |
-| `{rounded.pill}` | 9999px | Status pills, badges. |
-| `{rounded.full}` | 9999px | Circular icon containers. |
+| `{rounded.none}` | 0px | 全屏带状区域。|
+| `{rounded.sm}` | 6px | 行内胶囊，表单输入。|
+| `{rounded.md}` | 12px | 品牌标准按钮 + 卡片圆角。|
+| `{rounded.pill}` | 9999px | 状态胶囊，徽章。|
+| `{rounded.full}` | 9999px | 圆形图标容器。|
 
 ## 组件与状态
 
@@ -241,131 +225,125 @@ The brand uses illustrative SVGs of zaps / workflows + product screenshots insid
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.canvas-soft} · 圆角 {rounded.md} · 内边距 {spacing.3xl} · 图注排版 {typography.body-md}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.canvas} · 圆角 {rounded.md} · 内边距 {spacing.md} {spacing.lg} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** - 橙色的CTA(英语:CTA).
-- Background `{colors.primary}`, text `{colors.on-primary}` (warm white), label `{typography.button-md}`, padding `{spacing.md} {spacing.xl}`, shape `{rounded.md}` 12 px.
+**`button-primary`** — 橙色的主操作按钮。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`（暖白色），标签 `{typography.button-md}`，内边距 `{spacing.md} {spacing.xl}`，形状 `{rounded.md}` 12 px。
 
-**`button-secondary`** - 暗咖啡的CTA(CTA) - 黑咖啡的CTA(CTA) - 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的CTA(C) 黑咖啡的CTA(CTA) 黑咖啡的CTA(CTA) 黑咖啡的C(CTA) 黑的C(CTA) 黑的C(CA(CTA) 的CA)
-- Background `{colors.ink}`, text `{colors.on-primary}`, same typography / padding / shape.
+**`button-secondary`** — 深咖啡墨色的主操作按钮。
+- 背景 `{colors.ink}`，文字 `{colors.on-primary}`，相同字体 / 内边距 / 形状。
 
-**`button-tertiary`** ——CTA纲要.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, same typography / padding / shape.
+**`button-tertiary`** — 边框型操作按钮。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，相同字体/内边距/形状。
 
-**`button-text`** ——只使用文本的CTA 内卡 / nave.
-- Background `{colors.canvas}`, text `{colors.ink}`, body in `{typography.button-sm}`, padding `{spacing.sm} {spacing.lg}`, shape `{rounded.md}`.
+**`button-text`** — 仅文本型操作按钮，用于卡片 / 导航内部。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，正文使用 `{typography.button-sm}`，内边距 `{spacing.sm} {spacing.lg}`，形状 `{rounded.md}`。
 
 ### 卡片与容器
 
-**`card-content`** ——默认奶油内容卡.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.xl}`, shape `{rounded.md}`.
+**`card-content`** — 默认的米色内容卡片。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，内边距 `{spacing.xl}`，形状 `{rounded.md}`。
 
-**`card-feature-cream`** ——奶油特色卡.
-- 与 `card-content`,主机头条+正体+插图.
+**`card-feature-cream`** — 乳白色特色卡片。
+- 与 `card-content` 相同的铬色。承载标题 + 正文 + 图示。
 
-**`card-feature-dark`** 极性飞腾的黑咖啡卡
-- Background `{colors.ink}`, text `{colors.on-primary}`, padding `{spacing.xl}`, shape `{rounded.md}`.
+**`card-feature-dark`** — 极性反转的深咖啡色卡片。
+- 背景 `{colors.ink}`，文字 `{colors.on-primary}`，内边距 `{spacing.xl}`，形状 `{rounded.md}`。
 
-**`pricing-card`** ——默认定价等级卡.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, padding `{spacing.xl}`, shape `{rounded.md}`.
+**`pricing-card`** — 默认定价层级卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，内边距 `{spacing.xl}`，形状 `{rounded.md}`。
 
-**`pricing-card-featured`** 极性倾斜的定价等级。
-- Background `{colors.ink}`, text `{colors.on-primary}`, same shape / padding.
+**`pricing-card-featured`** — 极性反转的特色定价层级。
+- 背景 `{colors.ink}`，文字 `{colors.on-primary}`，相同形状 / 内边距。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——文体文字输入.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, body in `{typography.body-md}`, padding `{spacing.md} {spacing.lg}`, shape `{rounded.sm}` 6 px.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，正文使用 `{typography.body-md}`，内边距 `{spacing.md} {spacing.lg}`，形状 `{rounded.sm}` 6 px。
 
 ### 导航
 
-**`nav-bar`** - 电话 sticky 顶级导航
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.xl}`.
+**`nav-bar`** — 固定在顶部的导航栏。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.md} {spacing.xl}`
 
-**`nav-link`** ——在导航内链接项目.
-- 文字颜色 `{colors.ink}`,设置在 `{typography.body-sm}`.
+**`nav-link`** — 导航栏内的链接项。
+- 文字 `{colors.ink}`，使用字体 `{typography.body-sm}`。
 
-**`footer`** - 深咖啡页脚。
-- Background `{colors.ink}`, text `{colors.canvas-soft}`, padding `{spacing.3xl} {spacing.xl}`. Body in `{typography.body-sm}`.
+**`footer`** — 深咖啡色页脚。
+- 背景 `{colors.ink}`，文字 `{colors.canvas-soft}`，内边距 `{spacing.3xl} {spacing.xl}`。正文使用 `{typography.body-sm}`。
 
 ### 标志性组件
 
-**`hero-band`** 奶油首屏乐队
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.4xl} {spacing.xl}`. Headline in `{typography.display-xl}` (Degular Display 56 px / 500).
+**`hero-band`** — 奶白色首屏带。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.4xl} {spacing.xl}`。标题使用 `{typography.display-xl}`（Degular Display 56 px / 500）。
 
-**`hero-band-dark`** 极性飞腾的深咖啡首屏
-- Background `{colors.ink}`, text `{colors.on-primary}`, same scale.
+**`hero-band-dark`** — 极性反转的深咖啡色首屏。
+- 背景 `{colors.ink}`，文字 `{colors.on-primary}`，相同缩放比例。
 
-**`content-band-cream`** ——追随首屏的奶油内容乐队.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, padding `{spacing.4xl} {spacing.xl}`. Section headline in `{typography.display-lg}`.
+**`content-band-cream`** — 随首屏之后的奶白色内容带。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，内边距 `{spacing.4xl} {spacing.xl}`。章节标题使用 `{typography.display-lg}`。
 
-**`content-band-light`** ——白内容乐队.
-- Background `{colors.canvas}`, text `{colors.ink}`, same padding / scale.
+**`content-band-light`** — 白色内容带。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，相同内边距 / 缩放比例。
 
-**`eyebrow-uppercase`** ——小UPPERCASE Degular眉毛在片段头条上方.
-- 文字颜色 `{colors.ink}`,设置在 `{typography.eyebrow-uppercase}` (14 px / 500 / `1 px` 追踪).
+**`eyebrow-uppercase`** — 首屏标题上方的小 UPPERCASE Degular 字眉。
+- 文字 `{colors.ink}`，使用 `{typography.eyebrow-uppercase}` 字体（14 px / 500 / `1 px` 字距）。
 
-**`badge-pill`** 元数据/标签的内置胶囊形。
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, body in `{typography.body-sm}`, padding `{spacing.xs} {spacing.md}`, shape `{rounded.pill}`.
+**`badge-pill`** — 元数据/标签的 inline 胶囊按钮。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，正文使用 `{typography.body-sm}`，内边距 `{spacing.xs} {spacing.md}`，形状 `{rounded.pill}`。
 
-### 组合示例
+### 示例（示意性）
 
-> 以下组合场景由 `scripts/derive-examples-block.mjs` 生成。各 `ex-*` 条目复用品牌基础样式，供 `/preview-design` 和 `/generate-kit` 以统一风格呈现同一套 10 个示例。`TO_FILL` 提示有待核对的基础样式。
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游消费者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。`TO_FILL` 标记表示缺失的组件 —— 在 LLM 判断阶段解决。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`**：面向 SaaS / B2B 场景的套餐权益摘要卡。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`**：SaaS / B2B 订阅摘要，每个附加项单独列出。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到自动化流程时，保持“暖白亮橙流程插画”的视觉层次。用于正式财报前，先复核信息密度与主操作的可见性。
 
+### 做
+- 保留 `{colors.primary}` Zapier 橙色用于所有主操作按钮。饱和橙色是转化的关键标志。
+- 保持画布温暖 — `{colors.canvas}` `#fffefb` 奶油色，而非纯白色。温度是品牌调性。
+- 首屏标题使用 `{typography.display-xl}` Degular Display 字重 500，句式大小写，不使用大写。
+- 将 Degular Display（首屏、字眉）与 Inter（其余内容）搭配使用。两种字体，两种角色。
+- 按钮和卡片使用 `{rounded.md}` 12 px。中间圆角是品牌的标志性设计。
+- 橙色主操作按钮搭配奶油背景上的深墨文字 — 三元素节奏是品牌完整的转化叙事。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- Reserve `{colors.primary}` Zapier orange for every primary CTA. The saturated orange IS the conversion signature.
-- 保持页面底色的温暖 - `{colors.canvas}` `#fffefb` 奶油,不是纯白色,温度是品牌声音
-- 设置首屏头条 `{typography.display-xl}` Degular Display 字重 500。句子 - 大小写,没有大写。
-- 平对 Degular Display (首屏,眉毛) 与 Inter 双面人,两个角色
-- 使用 `{rounded.md}` 12 px 用于按钮+卡片。中间半径是品牌的签名。
-- 配对橙色 CTA 与 ink-dark 有关奶油背景的文本——三趾节奏是品牌的整个转换故事.
-
-### 应避免的做法
-- Don't replace cream canvas with pure white. The warmth is the brand.
-- Don't use pure black ink. The coffee-warmth in `#201515` carries through every text color.
-- Don't render CTAs as pills. The brand's button is 12 px rounded rectangle.
-- Don't introduce a second chromatic accent. Orange + cream + coffee is the entire palette.
-- Don't substitute Degular Display with a cool geometric sans (e.g., generic Helvetica) — the brand's display face has warm proportions that the substitute doesn't capture.
+### 不做
+- 不将奶油画布替换为纯白色。温暖感是品牌特征。
+- 不使用纯黑色文字。`#201515` 中的咖啡色温暖贯穿所有文字颜色。
+- 不将主操作按钮设计为胶囊形。品牌的按钮是 12 px 圆角矩形。
+- 不引入第二个色彩强调。橙色 + 奶油色 + 咖啡色是整个配色方案。
+- 不要将 Degular Display 替换为一种冷色调的几何无衬线字体（例如通用的 Helvetica）——品牌专属的无衬线字体具有温暖的比例，而替代字体无法体现这一点。
 
 ## 设计词元原值
 

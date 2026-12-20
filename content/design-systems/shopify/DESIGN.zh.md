@@ -1,29 +1,25 @@
 # Shopify · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　以暗场商品摄影吸引注意，用明绿色标明经营动作。库存编辑与商品预览并列。
 
+Shopifi 运行两条并行的设计路径，共享字体基因和统一的按钮语汇，但在画布极性上存在差异。营销路径存在于 `{colors.canvas-night}` (`#000000`) — 采用全幅电影级摄影展现商户，搭配 Neue Haas Grotesk Display 字体的巨型 `{typography.display-xxl}` 标题，字重设为 330（一种纤细、近乎编辑风格的字重），并仅保留一个行动号召：一个白描黑色胶囊形按钮，形态为 `button-outline-on-dark`。页面呈现如同高端印刷杂志的单页布局：大量黑色，大量留白，摄影不与文字竞争，且每个板块仅包含一个行动项。
 
+交易路径切换至 `{colors.canvas-light}` 和 `{colors.canvas-cream}`（一种略带暖意的浅米白，几乎与纯白无异）。定价层级、对比表格和注册流程布局于该较浅的画布上，采用相同的胶囊按钮系统，但极性相反（即为实心黑色胶囊按钮配白色文字，或为 `{colors.aloe-10}` 绿色胶囊按钮用于主打 / “免费试用”层级）。强调色 —— `{colors.aloe-10}` 绿色和 `{colors.pistachio-10}` 薄荷色 —— 仅出现在浅色路径上，从未出现在电影风格的深色首屏页面中。
 
-**中文初译与保留英文 · 待复核**
+字体分为三个系列。**Neue Haas Grotesk Display** 在细体字重（330–500）下用于所有展示、标题和专题内容——品牌的核心特征是细体显示字。**Inter Variable** 在 420–550 字重下用于所有 UI 正文、按钮标签、副标题和表单字段——实用文本不会与展示字体冲突。**ui-monospace** 仅在代码块和极少数技术性强调中出现。在所有三个系列中，OpenType `ss03` 风格集均被启用——这是品牌在字符层级上的标志，全面应用。
 
-Shopify 运行两个平行的设计轨道,共享打印DNA和一个单一按钮词汇,但在页面底色极性上却存在差异。 `{colors.canvas-night}` (`#000000`)——满腔血色的影视摄影商,巨型. `{typography.display-xxl}` 诺伊语头条 Haas 字重显示格罗捷斯克 330 (一种薄薄的,几乎是编辑剪辑的),和单CTA:一种白色的黑胶囊形,带有形态. `button-outline-on-dark`。这些页面读起来就像一个高档印刷杂志的传播:很多黑色,很多负空间,摄影不与文本竞争,每个乐队只有一个动作.
-
-交易音轨翻转到 `{colors.canvas-light}` 和 `{colors.canvas-cream}` 价格水平、比较表和注册流量都坐落在这个更轻的页面底色上, 上面有相同的胶囊形按钮系统,但反极性(一种用白文本的坚固黑胶囊形,或一种 `{colors.aloe-10}` 薄荷丸,用于特色/"开始免费试听"级,强调色—— `{colors.aloe-10}` 薄荷和 `{colors.pistachio-10}` 活塞——只出现在轻轨上,从未出现在电影黑暗首屏的页面.
-
-Typography is split across three families. **Neue Haas Grotesk Display** at thin weights (330–500) handles every display, headline, and editorial moment — the brand's identity is that thin display cut. **Inter Variable** at 420–550 weights handles every UI body, button label, caption, and form field — utility text that doesn't fight the display. **ui-monospace** appears only in code blocks and rare technical eyebrows. Across all three families, the OpenType `ss03` stylistic set is enabled — it's the brand's character-level signature, applied universally.
-
-**关键特征 :**
-- 双扫描仪系统: `{colors.canvas-night}` 电影营销, `{colors.canvas-light}` / `{colors.canvas-cream}` 交易表面——从未混合。
-- 胶囊形形状( Name`{rounded.pill}`)是两轨上唯一一个按钮形状;圆形矩形不存在用于按钮.
-- Thin-weight (330) display typography is the signature; `{typography.display-xxl}` at 96px / weight 330 is the brand's loudest visual.
-- Aloe and pistachio greens (`{colors.aloe-10}`, `{colors.pistachio-10}`) are reserved for the light track — they signal commerce, growth, transactional success.
-- Photography is full-bleed, edge-to-edge, never inset in cards on the cinematic track; merchants and storefront imagery do the heavy visual lifting that gradients and illustrations would do elsewhere.
-- 打开的Type `ss03` 样式集可以跨过每个文本角色——一个字符级的统一符,可以跟踪两条轨道.
-- 紧紧 letter-spacing 显示大小( R)2.4px 正在正跟踪 96px ) 使薄字重增加光学空气。
+**关键特性：**
+- 双画布系统：`{colors.canvas-night}` 用于电影级营销，`{colors.canvas-light}` / `{colors.canvas-cream}` 用于交易类界面——绝不混合。
+- 胶囊形（`{rounded.pill}`）是两个轨道中唯一的按钮形状；按钮中不存在圆角矩形。
+- 细体字重（330）的显示字体是标志；`{typography.display-xxl}` 在 96px 字重 / 字重 330 是品牌的最强烈视觉表现。
+- 青绿与 pistachio 绿色（`{colors.aloe-10}`, `{colors.pistachio-10}`）仅用于亮色轨道——它们代表商业、增长和交易成功。
+- 摄影为全屏、边缘到边缘，不会被嵌入卡片中，营销轨道上由商户与店铺场景图像承担主要视觉重量，替代了其他位置原本的渐变与插画。
+- 在所有文本角色中启用 OpenType `ss03` 风格集 —— 一种字符级统一方案，贯穿两条设计轨道。
+- 在显示尺寸上采用紧密字距（2.4px 正向字距设置于 96px 显示）使纤细字重获得更强的视觉空隙感。
 
 ## 配色
 
@@ -54,34 +50,32 @@ Typography is split across three families. **Neue Haas Grotesk Display** at thin
 | `link-cool-3` | `#bdbdca` | `链接` |
 | `link-mint` | `#99b3ad` | `链接` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** 首页（`/`），`/start`，`/website/builder`，`/pricing`。
 
-> **Source pages:** home (`/`), `/start`, `/website/builder`, `/pricing`.
+### 品牌与强调色
+- **Aloe** (`{colors.aloe-10}` — `#c1fbd4`): 首选层级和“增长”强调色。用于浅色背景上的胶囊按钮背景，以及定价对比区域中的特征卡片填充。
+- **Pistachio** (`{colors.pistachio-10}` — `#d4f9e0`): 比 Aloe 更柔和；用于浅色轨道上的宽幅区域填充，以标识不同功能类别，同时仍保持在绿色家族范围内。
+- **Cool Link Tones** (`{colors.link-cool-1}` `#9dabad`, `{colors.link-cool-2}` `#9797a2`, `{colors.link-cool-3}` `#bdbdca`, `{colors.link-mint}` `#99b3ad`): 淡化版页脚/三级链接颜色，用于深色背景，以在主白色文字之下形成安静的层级结构。
 
-### 品牌色与强调色
-- **Aloe** (`{colors.aloe-10}` — `#c1fbd4`): The featured-tier and "growth" accent. Used as a pill button background on light surfaces and as a feature-card fill in the pricing comparison band.
-- **皮萨奇奥** (`{colors.pistachio-10}` — `#d4f9e0`:柔软于aloe;用作宽段带填充轻轨,以信号不同类别的特点,而不离开绿色家族.
-- **Cool Link Tones** (`{colors.link-cool-1}` `#9dabad`, `{colors.link-cool-2}` `#9797a2`, `{colors.link-cool-3}` `#bdbdca`, `{colors.link-mint}` `#99b3ad`): Muted footer / tertiary link colors used on dark surfaces to create a quiet hierarchy below the primary white type.
+### 界面底色
+- **Canvas Night** (`{colors.canvas-night}` — `#000000`): 纯黑色首屏视觉，电影级功能页面，页脚。
+- **Canvas Night Elevated** (`{colors.canvas-night-elevated}` — `#0a0a0a`): 卡片置于电影感背景上，视频帧画面。
+- **Surface Elevated Dark** (`{colors.surface-elevated-dark}` — `#1e2c31`): 采用深青色调偏移的暗色底面，用于少数暗色卡片中，以引入微妙的层次感而不破坏黑色基调。
+- **Canvas Light** (`{colors.canvas-light}` — `#ffffff`): 价格页、注册页、对比表格。
+- **Canvas Cream** (`{colors.canvas-cream}` — `#fbfbf5`): 一种略带暖意的浅米色，用于价格页背景画布 —— 与 `#ffffff` 相比不可见差异，但增添编辑上的温暖感。
+- **Hairline Light** (`{colors.hairline-light}` — `#e4e4e7`): 1px 用于浅色卡片的边框及表格分隔线。
+- **Hairline Dark** (`{colors.hairline-dark}` — `#1e2c31`): 1px 用于极少数带有可见金属光泽的暗色卡片边框。
 
-### 界面表面
-- **风景之夜** (`{colors.canvas-night}` — `#000000`:纯黑色首屏,电影故事页,页脚.
-- **夜幕降临** (`{colors.canvas-night-elevated}` — `#0a0a0a`: 电影表面的卡片,视频帧.
-- **Surface Elevated Dark** (`{colors.surface-elevated-dark}` — `#1e2c31`): Dark teal-shifted surface used on a small subset of dark cards to introduce subtle depth without breaking the black.
-- **光线** (`{colors.canvas-light}` — `#ffffff`:定价,注册,比较表.
-- **油菜酱** (`{colors.canvas-cream}` — `#fbfbf5`:定价页背景页面底色上使用的微小温暖的淡白——与 `#ffffff` 却增加了编辑上的热情
-- **细边线光** (`{colors.hairline-light}` — `#e4e4e7`): 1px 边框,在轻卡,桌牌分隔符上。
-- **细边线暗** (`{colors.hairline-dark}` — `#1e2c31`): 1px 边框上,有可见界面框架的稀有暗卡。
+### 颜色渐变层级
+- **Shade-30** (`{colors.shade-30}` — `#d4d4d8`): 标签/芯片背景在浅色背景上，底部边框在深色背景上。
+- **Shade-40** (`{colors.shade-40}` — `#a1a1aa`): 三级文本在浅色背景上，二级文本在深色背景上。
+- **Shade-50** (`{colors.shade-50}` — `#71717a`): 二级文本在浅色背景上。
+- **Shade-60** (`{colors.shade-60}` — `#52525b`): 三级文本在浅色背景上，深色在深色背景上。
+- **Shade-70** (`{colors.shade-70}` — `#3f3f46`): 主胶囊按钮的按下状态；深色底面强调色。
 
-### 阴影梯
-- **Shade-30** (`{colors.shade-30}` — `#d4d4d8`): Tag / chip background on light, footer hairline on dark.
-- **Shade-40** (`{colors.shade-40}` — `#a1a1aa`): Tertiary text on light, secondary text on dark.
-- **Shade-50** (`{colors.shade-50}` — `#71717a`): Secondary text on light.
-- **Shade-60** (`{colors.shade-60}` — `#52525b`): Tertiary text on light, deep on dark.
-- **Shade-70** (`{colors.shade-70}` — `#3f3f46`): Pressed-state of the primary pill button; deep dark surface accent.
-
-### 文字颜色
-- **Ink** (`{colors.ink}` — `#000000`): All text on light canvas.
-- **小学** (`{colors.on-primary}` — `#ffffff`: 暗布上的所有文字+填充的溢出标签.
+### 文字
+- **Ink** (`{colors.ink}` — `#000000`): 所有文本在浅色画布上。
+- **On Primary** (`{colors.on-primary}` — `#ffffff`): 所有文本在深色画布上，以及填充式胶囊标签。
 
 ## 字体排版
 
@@ -105,45 +99,43 @@ Typography is split across three families. **Neue Haas Grotesk Display** at thin
 | `eyebrow-cap` | `Inter Variable, Inter, Helvetica, Arial, sans-serif` | `12px` | `400` | `1.2` | `0.72px` |
 | `code` | `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace` | `16px` | `400` | `1.5` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-The display tier is **Neue Haas Grotesk Display** at thin weights (330–500). When unavailable, fall back to **Helvetica** at light weight, then Arial. The thin-weight cut is the brand — no substitution should default to weight 400+.
+首屏主视觉使用 **Neue Haas Grotesk Display** 字体，字重为细体（330–500）。当不可用时，降级为 **Helvetica** 的轻体，再为 Arial。细体是品牌标识，不得默认替换为 400 及以上字重。
 
-The UI tier is **Inter Variable** at 420–550 — a variable font with sub-weight precision that lets the system span body (420), strong (550), and caption (500) without jumping to heavier tiers. Inter is open-source via Google Fonts.
+UI 字体层级使用 **Inter Variable**，字重为 420–550 —— 一种具备子字重精度的可变字体，使系统在正文（420）、粗体（550）和标题（500）之间平滑过渡，无需跳转到更重的字体层级。Inter 通过 Google Fonts 开源。
 
-代码层是 **ui-monospace**,系统单——比网络font单机更喜欢,以避免不必要的下载.
+代码层级使用 **ui-monospace**，系统默认的等宽字体，优先于网页字体等宽字体，以避免不必要的下载。
 
-打开的Type `ss03` 样式集可以在每个角色中被启用。它会改变特定的格律形式(小写) `a`, `g`,单层数字),用于略微多几何字符。 `font-feature-settings: "ss03"` 身体元素或根。
+OpenType `ss03` 风格集在所有角色中启用。它会修改特定字形（小写 `a`、`g`、单层数字）以获得更几何化的视觉效果。通过 `font-feature-settings: "ss03"` 应用于正文元素或根元素。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xxl}` | 96px | 330 | 1.0 | 2.4px | Cinematic hero headline |
-| `{typography.display-xl}` | 70px | 330 | 1.0 | 0 | Section opener on cinematic pages |
-| `{typography.display-lg}` | 55px | 330 | 1.16 | 0 | Pricing-page page title |
-| `{typography.display-md}` | 48px | 330 | 1.14 | 0 | Sub-section headline on light track |
-| `{typography.heading-xl}` | 28px | 500 | 1.28 | 0.42px | Card title / pricing tier name |
-| `{typography.heading-lg}` | 24px | 400 | 1.14 | 0.36px | Compact card title |
-| `{typography.heading-md}` | 20px | 500 | 1.4 | 0.3px | Section sub-heading |
-| `{typography.heading-sm}` | 18px | 500 | 1.25 | 0.72px | Eyebrow / mini-section label |
-| `{typography.body-lg}` | 18px | 550 | 1.56 | 0 | Marketing body lead, large body |
-| `{typography.body-md}` | 16px | 420 | 1.5 | 0 | Default UI body, pill-button labels |
-| `{typography.body-strong}` | 16px | 550 | 1.5 | 0 | Emphasized body run |
-| `{typography.caption}` | 14px | 500 | 1.49 | 0.28px | Helper copy, footnotes |
-| `{typography.micro}` | 13px | 500 | 1.5 | -0.13px | Pricing fine print |
-| `{typography.eyebrow-cap}` | 12px | 400 | 1.2 | 0.72px | All-caps eyebrow above large headlines |
-| `{typography.code}` | 16px | 400 | 1.5 | 0 | Code blocks |
+| `{typography.display-xxl}` | 96px | 330 | 1.0 | 2.4px | 电影感首屏标题 |
+| `{typography.display-xl}` | 70px | 330 | 1.0 | 0 | 电影页面的章节开头标题 |
+| `{typography.display-lg}` | 55px | 330 | 1.16 | 0 | 价格页页面标题 |
+| `{typography.display-md}` | 48px | 330 | 1.14 | 0 | 轻轨子章节标题 |
+| `{typography.heading-xl}` | 28px | 500 | 1.28 | 0.42px | 卡片标题 / 价格层级名称 |
+| `{typography.heading-lg}` | 24px | 400 | 1.14 | 0.36px | 紧凑卡片标题 |
+| `{typography.heading-md}` | 20px | 500 | 1.4 | 0.3px | 小节副标题 |
+| `{typography.heading-sm}` | 18px | 500 | 1.25 | 0.72px | 标题栏 / 小节标签 |
+| `{typography.body-lg}` | 18px | 550 | 1.56 | 0 | 广告正文，大段正文 |
+| `{typography.body-md}` | 16px | 420 | 1.5 | 0 | 默认 UI 正文，胶囊按钮标签 |
+| `{typography.body-strong}` | 16px | 550 | 1.5 | 0 | 加粗正文 |
+| `{typography.caption}` | 14px | 500 | 1.49 | 0.28px | 辅助文本，脚注 |
+| `{typography.micro}` | 13px | 500 | 1.5 | -0.13px | 价格详情说明 |
+| `{typography.eyebrow-cap}` | 12px | 400 | 1.2 | 0.72px | 大标题上方全大写标题栏 |
+| `{typography.code}` | 16px | 400 | 1.5 | 0 | 代码块 |
 
-### 原则
-- **显示瘦弱是品牌。** 总是以字重渲染显示大小 330 - 从来没有 400+. 薄度是一个有意的编辑选择,使巨型大小感到安静.
-- **Display in NHGD, body in Inter.** Don't push body roles up to NHGD; don't push display roles down to Inter.
-- **追踪电梯在展示中** 电话 96px 首屏会得到 +2.4px 积极跟踪——薄胶片需要空气。 70px 下方,跟踪返回 0.
+### 排版原则
+- **显示字重是品牌。** 始终在 330 字重下渲染显示尺寸 —— 从不使用 400 及以上。这种纤细感是刻意的编辑选择，让巨大尺寸显得沉静。
+- **显示使用 NHGD，正文使用 Inter。** 不要把正文角色提升到 NHGD；不要把显示角色下放到 Inter。
+- **显示字形间距加大。** 96px 首屏主视觉获得 +2.4px 正向字距 —— 纤细字形需要空间。在 70px 及以下，字距恢复为 0。
 
-### 替代字体
-Open substitutes for Neue Haas Grotesk Display: **Helvetica Now Display** (proprietary) or **Inter Display** at light weights (open-source) are the closest matches. Avoid Helvetica Neue at default weight — it's too heavy for the brand's thin tier. **Inter Variable** is open-source via Google Fonts and is the canonical body face — no substitute needed.
+### 关于字体替代方案
+Neue Haas Grotesk Display 的开源替代方案：**Helvetica Now Display**（专有）或 **Inter Display** 在轻字重下（开源）最为接近。避免使用 Helvetica Neue 的默认字重——它对于品牌的纤细层级来说太重。**Inter Variable** 通过 Google Fonts 提供开源支持，是正文字体的官方选择——无需替代方案。
 
 ## 布局与间距
 
@@ -160,40 +152,34 @@ Open substitutes for Neue Haas Grotesk Display: **Helvetica Now Display** (propr
 | `xxl` | `32px` |
 | `huge` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px (有较密集的子单元) 1, 2, 3, 4 工作需要,但必须进行。
-- **脚本**: `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 64px.
-- **分区编栏**: `{spacing.huge}` 64–128px ; 崩溃到 ~48px 以密度为优先的交易页面。
-- **Card internal padding**: `{spacing.xxl}` 32px on pricing cards; `{spacing.xl}` 24px on compact tag rows.
+- **基础单位**：8px（细部工作使用更密集的子单位 1、2、3、4）。
+- **令牌**：`{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 64px。
+- **章节内边距**：在电影式营销页面中为 `{spacing.huge}` 64–128px（极端负空间是重点）；在交易型页面中收缩至约 48px，以密度优先。
+- **卡片内部边距**：在定价卡片中为 `{spacing.xxl}` 32px；在紧凑标签行中为 `{spacing.xl}` 24px。
 
 ### 网格与容器
-- 电影首屏的网页使用宽 max-width 集装箱(~1440–1600px)与脱落边缘摄影,逃出容器.
-- Pricing collapses through 4-up → 2-up → 1-up tiers based on viewport.
-- 机构内容中心 ~720–840px 读取长窗体页面上的列。
+- 电影式首屏页面使用宽幅最大容器（约 ~1440–1600px），并采用溢出容器边界的摄影画面。
+- 定价内容根据视口尺寸按 4 级 → 2 级 → 1 级层级进行折叠。
+- 长篇内容在长文页面中居中于约 ~720–840px 的阅读列中。
 
-### 留白规则
-The cinematic track treats whitespace as the brand's most valuable asset — sections often have 128–192px of vertical air between content blocks, with photography filling the rest. The transactional track tightens to ~48–64px between bands because users are scanning, comparing, and acting. The contrast between the two whitespace philosophies is part of the brand voice.
+### 空白空间设计哲学
+电影化视觉风格将空白空间视为品牌最宝贵的资产——各内容区块之间常保留 128–192px 的垂直间距，摄影内容则填充其余空间。交易型视觉风格则压缩至 ~48–64px 的间距，因为用户在浏览、对比和行动。这两种空白空间理念的差异构成了品牌调性的一部分。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 | Flat, no shadow | Default surface |
-| 1 | `0 1px 2px rgba(255,255,255,0.05), inset 0 1px 0 rgba(255,255,255,0.04)` | Subtle inset highlight on dark cards (a top-edge sheen) |
-| 2 | `0 0 0 1px rgba(255,255,255,0.08), 0 1px 3px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.2)` | Dark elevated cards with hairline + drop shadow stack |
-| 3 | `0 8px 8px rgba(0,0,0,0.1), 0 4px 4px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.1), 0 0 0 1px rgba(0,0,0,0.1)` | Stacked-shadow card on light surfaces; layered tiny shadows produce a soft halo |
-| 4 | `0 25px 50px -12px rgba(0,0,0,0.25)` | Modal / floating panel on light |
+| 0 | 平面，无阴影 | 默认底色 |
+| 1 | `0 1px 2px rgba(255,255,255,0.05), inset 0 1px 0 rgba(255,255,255,0.04)` | 深色卡片上的细微内嵌高光（顶部边缘反光） |
+| 2 | `0 0 0 1px rgba(255,255,255,0.08), 0 1px 3px rgba(0,0,0,0.3), 0 5px 10px rgba(0,0,0,0.2)` | 深色提升卡片，搭配细线边框与投影叠加 |
+| 3 | `0 8px 8px rgba(0,0,0,0.1), 0 4px 4px rgba(0,0,0,0.1), 0 2px 2px rgba(0,0,0,0.1), 0 0 0 1px rgba(0,0,0,0.1)` | 在浅色背景上叠加阴影的卡片；层层叠加的微小阴影形成柔和的光环效果 |
+| 4 | `0 25px 50px -12px rgba(0,0,0,0.25)` | 在浅色背景上的模态框/浮动面板 |
 
 ### 装饰性深度
-On the cinematic track, depth comes from photography — full-bleed merchant imagery layered behind cards, with subtle inset top-edge highlights creating the illusion of light hitting a glass surface. On the light track, the layered tiny-shadow stack (Level 3) produces a soft, paper-like halo around pricing cards — depth without harshness.
+在电影化视觉风格中，深度来自摄影——卡片后方叠加全屏商户图片，配合细微的顶部边缘高光，营造出光线照射在玻璃表面的视觉效果。在轻量化视觉风格中，层层叠加的微小阴影堆叠（层级 3）为价格卡片营造出柔和的纸张质感光环——实现深度而不失柔和。
 
 ## 形状与圆角
 
@@ -208,21 +194,19 @@ On the cinematic track, depth comes from photography — full-bleed merchant ima
 | `xl` | `20px` |
 | `pill` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Inputs, hairline tags |
-| `{rounded.sm}` | 5px | Image containers (small) |
-| `{rounded.md}` | 8px | Form inputs, video frames, smaller cards |
-| `{rounded.lg}` | 12px | Pricing cards, feature cards |
-| `{rounded.xl}` | 20px (top-only on some asymmetric cards) | Hero photo frames, cinematic card chrome |
-| `{rounded.pill}` | 9999px | All buttons, pill tags, mint chips |
+| `{rounded.xs}` | 4px | 输入框、细线标签 |
+| `{rounded.sm}` | 5px | 图片容器（小型） |
+| `{rounded.md}` | 8px | 表单输入框、视频帧、较小的卡片 |
+| `{rounded.lg}` | 12px | 价格卡片、功能卡片 |
+| `{rounded.xl}` | 20px（在部分非对称卡片中仅位于顶部）| 首屏照片帧、电影风格卡片边框 |
+| `{rounded.pill}` | 9999px | 所有按钮、胶囊标签、 mint 标签 |
 
-### 图片形状
-摄影完全无边框。在电影版的页面上,它完全从容器中逃出;在交易版上,它坐落在内部 `{rounded.lg}` 客户-日志条条中的“神通”处理是统一高度的简单灰度文字标记(~24–32px),在单横向条形中对齐.
+### 摄影几何
+摄影内容为全屏填充且无边框。在电影风格页面中完全脱离容器；在交易类页面中则位于 `{rounded.lg}` 容器内部且无阴影。客户Logo条中的头像处理为统一高度（~24–32px）的简单灰度文字标志，排列在一条水平条上。
 
 ## 组件与状态
 
@@ -249,144 +233,130 @@ On the cinematic track, depth comes from photography — full-bleed merchant ima
 | `footer-dark` | `背景色 {colors.canvas-night} · 文字色 {colors.on-primary} · 排版 {typography.caption} · 圆角 {rounded.xs} · 内边距 64px 24px` |
 | `footer-light` | `背景色 {colors.canvas-light} · 文字色 {colors.ink} · 排版 {typography.caption} · 圆角 {rounded.xs} · 内边距 64px 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary-pill`** ——整个系统占主导地位的CTA.
-- Background `{colors.primary}` (black), text `{colors.on-primary}`, type `{typography.body-md}`, padding `{spacing.md} {spacing.xl}` (12px 24px), rounded `{rounded.pill}` 9999px.
-- Pressed state `button-primary-pill-pressed`: background lifts to `{colors.shade-70}`.
+**`button-primary-pill`** — 系统中的主操作（CTA）。
+- 背景 `{colors.primary}`（黑色），文字 `{colors.on-primary}`，字体 `{typography.body-md}`，内边距 `{spacing.md} {spacing.xl}`（12px 24px），圆角 `{rounded.pill}` 9999px。
+- 按下状态 `button-primary-pill-pressed`：背景提升至 `{colors.shade-70}`。
 
-**`button-outline-on-dark`** 电影首屏CTA.
-- Background `{colors.canvas-night}` (transparent on the canvas), 2px solid `{colors.on-primary}` border, text `{colors.on-primary}`, same pill geometry.
+**`button-outline-on-dark`** — 电影风格首屏的行动号召（CTA）。
+- 背景 `{colors.canvas-night}`（在画布上透明），2px 实心 `{colors.on-primary}` 边框，文字 `{colors.on-primary}`，保持相同的胶囊形状。
 
-**`button-outline-on-light`** ——轻轨等效.
-- Background `{colors.canvas-light}`, 1px solid `{colors.ink}` border, text `{colors.ink}`, same pill geometry.
+**`button-outline-on-light`** — 光线追踪的等效版本。
+- 背景 `{colors.canvas-light}`，1px 实心 `{colors.ink}` 边框，文字 `{colors.ink}`，保持相同的胶囊形状。
 
-**`button-aloe-pill`** 定价页面上的CTA。
-- Background `{colors.aloe-10}`, text `{colors.ink}`, same pill geometry. Used for the "Start free trial" tier.
+**`button-aloe-pill`** — 价格页面上的重点行动号召（CTA）。
+- 背景 `{colors.aloe-10}`，文字 `{colors.ink}`，保持相同的胶囊形状。用于“免费试用”层级。
 
 ### 卡片与容器
 
-**`card-pricing`** ——定价页上的标准等级卡.
-- Background `{colors.canvas-light}`, padding `{spacing.xxl}`, rounded `{rounded.lg}` 12px, 1px `{colors.hairline-light}` border. Title in `{typography.heading-xl}`, price in `{typography.display-md}`, body in `{typography.body-md}`, CTA pinned to the bottom as `button-primary-pill`.
+**`card-pricing`** — 价格页上的标准层级卡片。
+- 背景 `{colors.canvas-light}`，内边距 `{spacing.xxl}`，圆角 `{rounded.lg}` 12px，1px `{colors.hairline-light}` 边框。标题用 `{typography.heading-xl}`，价格用 `{typography.display-md}`，正文用 `{typography.body-md}`，CTA 固定在底部为 `button-primary-pill`。
 
-**`card-pricing-featured`** ——突出定价等级.
-- Background `{colors.aloe-10}`, otherwise identical to `card-pricing`. The mint fill (rather than a brand-color border) is the brand's distinctive featured-tier choice.
+**`card-pricing-featured`** — 突出显示的定价层级。
+- 背景 `{colors.aloe-10}`，否则与 `card-pricing` 相同。青色填充（而非品牌色边框）是品牌特色层级的选择。
 
-**`card-feature-cinematic`** ——电影轨迹上的特色卡.
-- Background `{colors.canvas-night-elevated}`, text `{colors.on-primary}`, rounded `{rounded.lg}`, often with a top-edge inset highlight (Level 1 elevation). Holds full-bleed photography or a single large statement.
+**`card-feature-cinematic`** — 电影级轨道上的功能卡片。
+- 背景 `{colors.canvas-night-elevated}`，文字 `{colors.on-primary}`，圆角 `{rounded.lg}`，常带有顶部边缘内嵌高亮（层级 1）。包含全幅摄影或单张主视觉内容。
 
-**`card-pistachio-band`** ——宽水平带卡用于突出轻轨上一类特征.
-- Background `{colors.pistachio-10}`, text `{colors.ink}`, rounded `{rounded.lg}` 12px, padding `{spacing.xxl}`.
+**`card-pistachio-band`** — 用于在轻轨上突出展示功能类别的宽横向带状卡片。
+- 背景 `{colors.pistachio-10}`，文字 `{colors.ink}`，圆角 `{rounded.lg}` 12px，内边距 `{spacing.xxl}`。
 
-**`card-photo-frame`** — full-bleed photography container on cinematic pages.
-- Background `{colors.canvas-night}`, padding 0, rounded `{rounded.xl}` 20px (often top-only). The photo IS the content; no inner padding, no overlay text inside the card.
+**`card-photo-frame`** — 电影页面上的全屏摄影容器。
+- 背景 `{colors.canvas-night}`，内边距 0，圆角 `{rounded.xl}` 20px（通常仅顶部）。照片即为内容；无内部内边距，卡片内无叠加文字。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——光表面标准文字输入.
-- Background `{colors.canvas-light}`, text `{colors.ink}`, type `{typography.body-md}`, padding `{spacing.sm}+ {spacing.md}` (10px 12px), rounded `{rounded.md}` 8px, 1px `{colors.hairline-light}` border.
+**`text-input`** — 轻表面上的标准文本输入。
+- 背景 `{colors.canvas-light}`，文字 `{colors.ink}`，字体 `{typography.body-md}`，内边距 `{spacing.sm}+ {spacing.md}`（10px 12px），圆角 `{rounded.md}` 8px，1px `{colors.hairline-light}` 边框。
 
 ### 导航
 
-**`nav-bar-light`** ——光线页上最高的导航.
-- Background `{colors.canvas-light}`, text `{colors.ink}`, padding `{spacing.lg} {spacing.xl}`. Logo wordmark on the left, nav items center, two pill buttons on the right (`button-outline-on-light` for "Log in", `button-primary-pill` for "Start free trial").
+**`nav-bar-light`** — 轻页面上的顶部导航。
+- 背景 `{colors.canvas-light}`，文字 `{colors.ink}`，内边距 `{spacing.lg} {spacing.xl}`。左侧放置品牌文字标志，导航项居中，右侧两个胶囊按钮（`button-outline-on-light` 用于“登录”，`button-primary-pill` 用于“免费试用”）。
 
-**`nav-bar-dark`** ——电影版页上最高的导航.
-- Background `{colors.canvas-night}`, text `{colors.on-primary}`, otherwise identical structure. Two pill buttons on the right (`button-outline-on-dark` for both, with the rightmost subtly more prominent via type weight).
+**`nav-bar-dark`** — 电影级页面的顶部导航。
+- 背景 `{colors.canvas-night}`，文字 `{colors.on-primary}`，其他结构相同。右侧两个胶囊按钮（`button-outline-on-dark` 用于两个按钮，右侧按钮通过字重略微突出）。
 
-### 胶囊形、标签和芯片
+### 胶囊、标签和芯片
 
-**`pill-tag-mint`** ——轻表面的小标记,表示特征类别.
-- Background `{colors.aloe-10}`, text `{colors.ink}`, type `{typography.eyebrow-cap}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.pill}`.
+**`pill-tag-mint`** — 在浅色背景上显示的小标签，标识功能类别。
+- 背景 `{colors.aloe-10}`，文字 `{colors.ink}`，字型 `{typography.eyebrow-cap}`，内边距 `{spacing.xs} {spacing.md}`，圆角 `{rounded.pill}`。
 
-**`pill-tag-shade`** ——在光面上贴上中立标记.
-- Background `{colors.shade-30}`, text `{colors.ink}`, otherwise same shape as `pill-tag-mint`.
+**`pill-tag-shade`** — 在浅色背景上的中性标签。
+- 背景 `{colors.shade-30}`，文字 `{colors.ink}`，形状与 `pill-tag-mint` 相同。
 
 ### 标志性组件
 
-**电影摄影层** ——首屏身上的满血商画照片,不覆盖斜纹,不覆盖文字形象;相反,该类型坐落在照片上下方的干净的负空间,品牌将摄影视为编辑传播,而不是装饰.
+**电影摄影层** — 首屏展示商家全图覆盖的图片，无叠加遮罩，无图文叠加；文字置于图片上方或下方的干净负空间中。品牌将摄影视为编辑式内容展示，而非装饰。
 
-**Stacked Tiny Shadows (Level 3 Elevation)** — pricing cards on the light track use 4 stacked tiny drop shadows (each 1–8px Y offset, 10% black) to produce a soft, layered paper halo. This is the brand's distinctive depth on light.
+**堆叠的微阴影（层级 3）** — 在浅色轨道上的定价卡片使用 4 堆叠的微小外阴影（每个 Y 偏移量为 1–8px，黑色 10%）形成柔和、分层的纸张光环。这是品牌在浅色背景上的独特深度表现。
 
-**`link-on-dark`** ——影视版页面内含链接.
-- 颜色 `{colors.on-primary}`,默认情况下不下划线(链接依赖上下文);对于第三页脚链接,颜色转换为其中一种凉爽的哑音(`{colors.link-cool-1}` 以坚固的划线表示。
+**`link-on-dark`** — 电影级页面中的内联链接。
+- 颜色 `{colors.on-primary}`，默认无下划线（链接依赖上下文）；对于三级页脚链接，颜色切换为一种冷调柔和色调（`{colors.link-cool-1}` 等），并始终带有下划线。
 
-**`footer-dark`** ——电影轨迹全页宽脚步.
-- Background `{colors.canvas-night}`, text `{colors.on-primary}`, type `{typography.caption}`, padding `{spacing.huge} {spacing.xl}`. Contains 4–5 columns of muted-tone link groups, social icons, and a small legal row.
+**`footer-dark`** — 在电影化页面轨道上呈现全页宽度的页脚。
+- 背景 `{colors.canvas-night}`，文字 `{colors.on-primary}`，字体 `{typography.caption}`，内边距 `{spacing.huge} {spacing.xl}`。包含 4 至 5 列的柔和色调链接组、社交图标以及一行小型法律信息。
 
-**`footer-light`** 交易轨道上相当的
-- Background `{colors.canvas-light}`, text `{colors.ink}`, otherwise same structure.
+**`footer-light`** — 在交易型页面轨道上同样呈现。
+- 背景 `{colors.canvas-light}`，文字 `{colors.ink}`，其余结构相同。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到电商服务时，保持“电影暗场亮绿电商”的视觉层次。用于账务明细前，先复核信息密度与主操作的可见性。
 
+### 做
+- 仅将 `{colors.aloe-10}` 和 `{colors.pistachio-10}` 保留用于浅色轨道——它们不会出现在电影化黑色页面上。
+- 按钮始终使用 `{rounded.pill}`；绝不能使用 `{rounded.md}` 或 `{rounded.lg}`。
+- 显示层级的字重使用 330；提升至 400 或 500 会破坏品牌的细体显示特征。
+- 在电影化页面上使用全幅摄影——让其突破容器边界。
+- 全局应用 `font-feature-settings: "ss03"`；风格化字体组合是品牌的排版标志。
+- 黑色背景搭配白色文字和白色描边胶囊按钮；浅色背景搭配黑色文字和实心黑色胶囊按钮。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.aloe-10}` 和 `{colors.pistachio-10}` 光线赛道上没有出现 电影黑页上没有
-- 总是使用 `{rounded.pill}` 按钮; 永远 `{rounded.md}` 或 `{rounded.lg}`.
-- 显示字重级 330; 颠倒到 400 或 500 打破品牌的薄片签名.
-- Use full-bleed photography on cinematic pages — let it escape the container.
-- Apply `font-feature-settings: "ss03"` globally; the stylistic set is the brand's typographic signature.
-- 配白型黑页面底色和白斑状轮廓药;配黑型黑页面底色和充装黑丸.
-
-### 应避免的做法
-- Don't introduce a third canvas color — stick to black or light/cream. Greys, beiges, and blues are not in the system.
-- Don't add drop shadows on cinematic dark cards beyond the subtle inset top-highlight; the cinematic track wants flat blackness.
-- 下方不要缩小显示等级 `{typography.display-md}` (48px)在首屏表面;下面是作为片段头读的,而不是显示.
-- Don't put aloe / pistachio greens behind type — they're surface fills, not text colors.
-- Don't replace the pill shape with a rounded-rectangle button anywhere.
+### 不做
+- 不引入第三种背景色——仅限黑色或浅色/米色。灰色、米黄和蓝色均不在系统中。
+- 不要在电影风格深色卡片上添加超出轻微内嵌顶部高光的投影阴影；电影风格轨道需要的是纯黑色。
+- 不要在首屏表面将显示层级缩小至 `{typography.display-md}` (48px) 以下；低于该尺寸它们会呈现为小节标题，而非显示层级。
+- 不要把藻类/榛子绿放在文字背后——它们是界面填充色，不是文字颜色。
+- 不要在任何地方用圆角矩形按钮替代胶囊形按钮。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Wide | ≥ 1440px | Full cinematic hero with edge-bleeding photography; pricing 4-up |
-| Desktop | 1024–1440px | Default content max-width; pricing 4-up tightens |
-| Tablet | 768–1023px | Pricing 2-up; cinematic hero photography crops |
-| Mobile | < 768px | Pricing 1-up; hamburger nav; display-xxl drops to ~56–64px |
+| 宽屏 | ≥ 1440px | 完整的电影风格首屏，带有边缘溢出摄影；价格从 4 起 |
+| 桌面端 | 1024–1440px | 默认内容最大宽度；价格从 4 起会更紧凑 |
+| 平板端 | 768–1023px | 价格从 2 起；电影风格首屏摄影会裁剪 |
+| 移动端 | < 768px | 价格从 1 起；汉堡菜单；display-xxl 缩小至 ~56–64px |
 
-### 触控区域
-- Pill buttons hit ≥ 44×44px on mobile via 12px vertical padding × 16px line-height. WCAG AAA compliant.
-- 窗体字段停留在 44px 最小高度跨越所有断点。
+### 触摸目标
+- 胶囊形按钮在移动端达到 ≥ 44×44px 的尺寸，通过 12px 垂直内边距 × 16px 行高实现。符合 WCAG AAA 标准。
+- 表单字段在所有断点下保持 44px 最小高度。
 
-### 窄屏布局调整
-- Display sizes scale down through the breakpoint stair: 96 → 70 → 55 → 48 → 36px on mobile.
-- 电影摄影的收成宽度小 将焦点放在边缘的高度
-- Pricing tiers stair-step 4-up → 2-up → 1-up; the featured aloe tier stays visually distinguished at every step.
-- 顶端导航崩溃到下面的汉堡 768px;菜单继承页面底色极性。
+### 压缩策略
+- 显示尺寸通过断点阶梯递减：移动端为 96 → 70 → 55 → 48 → 36px。
+- 电影风格摄影在较窄宽度下会剧烈裁剪，优先突出主体内容而非边缘溢出。
+- 价格层级阶梯式 4-up → 2-up → 1-up；主打芦荟层级在每一步都保持视觉区分。
+- 顶部导航在 768px 以下折叠为汉堡菜单；菜单继承画布极性。
 
-### 图片适配
-摄影用反应能力 `srcset` 移动作物更喜欢近身作物; 宽广作物更喜欢环境/储存前缘。
+### 图片行为
+摄影使用响应式 `srcset`，在主要断点处进行艺术方向裁剪。移动端裁剪侧重近景主体；宽幅裁剪侧重环境或店铺场景。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注一个组件.
-2. 直接引用组件名称和符号( Q)`{colors.aloe-10}`, `{button-primary-pill}-pressed`, `{rounded.pill}`).
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后。
-4. 添加新的变体作为单独的条目.
-5. 默认正文为 `{typography.body-md}`; 储备金 `{typography.body-lg}` 市场营销线索
-6. 将两个页面底色轨迹分开——在设计新页时,选择电影OR交易,而不是两者.
-7. 丸形不可谈判;新扣变体在填充/边框/页面底色上各有不同,从未出现形状.
+1. 一次只聚焦一个组件。
+2. 直接引用组件名称和令牌 (`{colors.aloe-10}`, `{button-primary-pill}-pressed`, `{rounded.pill}`)。
+3. 编辑完成后运行 `npx @google/design.md lint DESIGN.md`。
+4. 新增变体作为独立条目添加。
+5. 正文默认使用 `{typography.body-md}`；营销引导保留 `{typography.body-lg}`。
+6. 保持两个画布轨道分离——在设计新页面时，选择 cinematic 或 transactional，而非两者兼有。
+7. 胶囊形是不可更改的；新按钮变体在填充/边框/画布上有所变化，形状始终不变。
 
 ## 设计词元原值
 

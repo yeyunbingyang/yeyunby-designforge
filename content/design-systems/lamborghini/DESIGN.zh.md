@@ -1,31 +1,27 @@
 # Lamborghini · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　以黑色大底和金色直角按钮衬托楔形车身。高反差标题与车身锐边保持一致。
 
+Lamborghini 的官网是一座黑暗的教堂——一个数字舞台，其中深黑色的表面无限延伸，每一个元素都如同在聚光灯下运转的机器般从虚无中浮现。页面几乎完全是黑色。不是深灰色，不是接近黑色——是真正、毫不妥协的黑色（`#000000`），完全占据视口并拒绝退让。在这片深渊中，白色文字和 Lamborghini Gold（`#FFC000`）被以外科手术般的精准部署，形成一种视觉语言，仿佛置身于夜间赛车活动之中，除了重要事物外，所有表面都吸收了光线。
 
+首屏主视觉是一段全视口视频——深色、电影感、沉浸式——展示活动画面或车型发布， Lamborghini 公牛标志轻盈地悬浮于画面之上。导航极简：左侧为一个居中的公牛标志，左侧为“MENU”汉堡菜单，右侧为搜索/书签图标，所有元素均以白色呈现于黑色画布背景上。无边框，无可见导航容器，头部无背景色——仅是黑暗中漂浮的白色标记。整体氛围是夜色奢华：专属、戏剧化且刻意具有压迫感。每个板块的切换都是在黑暗中滚动进入下一个揭示。
 
-**中文初译与保留英文 · 待复核**
+字体是这一黑暗风格的表达。由字体设计机构 Character Type 和 Strichpunkt 创作的定制 Neo-Grotesk 字体 LamboType，被用于从 120px 大写显示标题到 10px 微型标签的一切场景。其独特的 12° 斜角终端受到 Lamborghini 超级跑车气动线条的启发，字形比例从正常到超压缩宽度不等。标题以大写形式在巨大尺寸下强烈呈现，行高紧凑（0.92 在 120px），形成密集的文本块，仿佛由钢铁压印而成。该字体具有六边形几何基因——由六边形、三臂星形和圆形构成——这一特征贯穿整个界面，在六边形暂停按钮和 UI 图标中得以呼应。基于 Bootstrap 网格系统，结合 68 Element Plus/UI 组件，其技术架构在戏剧性表象之下十分扎实。
 
-Lamborghini网站是一座黑暗的教堂——一个数字舞台,喷气式黑色表面无限伸展,每一个元素都像聚光灯下的机器一样从空隙中涌出,页面几乎是全黑色的,不是深灰色的,不是近黑色的——真实的,毫不妥协的黑色().`#000000`饱和的视门,拒绝屈服。 Lamborghini 黄金( O)`#FFC000`)以手术精度部署,创造出一种视觉语言,感觉就像走过夜间运动会的活动,每个表面都吸收光线,但重要的东西除外.
-
-The hero is a full-viewport video — dark, cinematic, immersive — showing event footage or vehicle reveals with the Lamborghini bull logo floating ethereally above. The navigation is minimal: a centered bull logo, a "MENU" hamburger on the left, and search/bookmark icons on the right, all rendered in white against the black canvas. There are no borders, no visible nav containers, no background color on the header — just white marks floating in darkness. The overall mood is nocturnal luxury: exclusive, theatrical, and deliberately intimidating. Each section transition is a scroll through darkness into the next revelation.
-
-Typography is the voice of this darkness. LamboType — a custom Neo-Grotesk typeface created by Character Type and design agency Strichpunkt — is used for everything from 120px uppercase display headlines to 10px micro labels. Its distinctive 12° angled terminals are inspired by the aerodynamic lines of Lamborghini's super sports cars, and its proportions range from Normal to Ultracompressed width. Headlines SHOUT in uppercase at enormous scales with tight line-heights (0.92 at 120px), creating dense blocks of text that feel stamped from steel. The typeface carries hexagonal geometric DNA — constructed from hexagons, three-armed stars, and circles — that echoes throughout the interface in the hexagonal pause button and UI icons. Built on Bootstrap grid with 68 Element Plus/UI components, the technical infrastructure is substantial beneath the theatrical surface.
-
-**关键特征 :**
-- True black (`#000000`) dominant surfaces with white and gold as the only relief colors
-- LamboType custom Neo-Grotesk font with 12° angled terminals inspired by aerodynamic car lines
-- Lamborghini 黄金( O)`#FFC000`)作为唯一的强调色颜色——专门用于主CTA按钮.
-- All-uppercase display typography at extreme scales (120px, 80px, 54px) with tight line-heights
-- Full-viewport video heroes with cinematic event/vehicle content
-- 零点 border-radius 按钮上——尖锐,角形,无妥协矩形
-- 用户界面元素中的六边形齿轮(暂停按钮,图标系统)与品牌几何相呼应
-- 靴子网格系统+元素加/UI 68 下方组件
-- Transparent ghost buttons with white borders at 50% opacity as the secondary CTA pattern
+**关键特性：**
+- 真正的黑色（`#000000`）作为主导表面，白色和金色为唯一对比色
+- LamboType 自定义 Neo-Grotesk 字体，终端角度为 12°，灵感源自流线型汽车线条
+- 兰博基尼金色（`#FFC000`）作为唯一强调色——专用于主操作按钮（primary CTA）
+- 全大写显示字体在极端尺寸下 (120px, 80px, 54px) 采用紧凑的行高
+- 全视口视频首屏，呈现电影级活动/车辆内容
+- 按钮无圆角——锐利、角锐、毫不妥协的矩形
+- UI 元素中采用六边形图案（暂停按钮、图标系统），呼应品牌几何结构
+- 响应式栅格系统 + Element Plus/UI 68 组件底层支持
+- 透明虚按钮，带有白色边框，透明度为 50%，作为次要操作按钮样式
 
 ## 配色
 
@@ -53,45 +49,43 @@ Typography is the voice of this darkness. LamboType — a custom Neo-Grotesk typ
 | `palette-18` | `#313131` | `原文色板` |
 | `palette-19` | `#1EAEDB` | `原文色板` |
 
-**中文初译与保留英文 · 待复核**
+### 主要颜色
+- **兰博基尼金色** (`#FFC000`)：标志性强调色 —— 一种温暖且饱和的琥珀金色（rgb 255, 192, 0），仅用于主要操作按钮（“了解更多”、“购票”、“开始配置”）。整个界面中唯一的色彩，如同车灯穿透黑夜般在黑色背景上闪耀
+- **纯白色** (`#FFFFFF`)：在深色背景上的主文本颜色、logo 渲染、导航元素以及浅色模式按钮填充 —— 从黑暗中发出的声音
 
-### 主要
-- **Lamborghini 黄金** (`#FFC000`: 标志性强调色颜色——一种温暖饱和的琥珀金色(rgb). 255, 192, 0) 专用于主动作按钮("Discover More","Tickets","Start配置"). 整个界面中唯一的色调颜色,它像剪断夜光一样点燃黑页面底色
-- **纯白** (`#FFFFFF`: 暗面上的主要文字颜色,标志渲染,导航元素,和光模按钮填充——从暗面说话的声音
+### 次要色与强调色
+- **深金色** (`#917300`)：金色按钮的悬停/按下状态 —— 一种深琥珀色（rgb 145, 115, 0），加深金色以表明交互状态
+- **金色文字** (`#FFCE3E`): 略浅的金色变体 (rgb 255, 206, 62)，用于行内文本强调和高亮标签
+- **青色脉动** (`#29ABE2`): 电蓝色-青色 (rgb 41, 171, 226)，作为信息性强调元素和交互项高亮使用
+- **链接蓝** (`#3860BE`): 中等蓝色 (rgb 56, 96, 190)，用于所有文本颜色下的链接悬停状态
 
-### 中学和中学
-- **Dark Gold** (`#917300`): Hover/pressed state for gold buttons — a deep amber (rgb 145, 115, 0) that darkens the gold to signal interaction
-- **Gold Text** (`#FFCE3E`): Slightly lighter gold variant (rgb 255, 206, 62) used for inline text accents and highlighted labels
-- **Cyan Pulse** (`#29ABE2`): Electric blue-cyan (rgb 41, 171, 226) appearing as an informational accent and interactive element highlight
-- **链接蓝色** (`#3860BE`: 中蓝色( rgb) 56, 96, 190) 通用用于链接所有文本颜色的悬浮状态
+### 界面底色与背景
+- **绝对黑色** (`#000000`): 主要背景色 — 用于页面背景、首屏主视觉、头部、底部以及大多数容器
+- **炭黑** (`#202020`): 提升的深色背景 (rgb 32, 32, 32) — 卡片、面板和文本容器的主“深灰色”，位于黑色背景之上
+- **深铁色** (`#181818`): 轻微表面变体 (rgb 24, 24, 24) — 几乎与黑色难以区分，用于底部和深层区域
+- **叠加黑色** (`rgba(0,0,0,0.7)`): 用于模态框和视频暗化效果的半透明叠加层
+- **近白色** (`#F8F8F8`): 极少使用的浅色背景 (rgb 248, 248, 248)，用于白色模式下的内容区块
+- **雾白** (`#E6E6E6`): 浅灰色背景，用于次级浅色模式容器
 
-### 表面背景( B)
-- **Absolute 黑色** (`#000000`: 主要的表面颜色——用于页面背景,首屏部分,页眉,页脚,以及大多数容器.
-- **木炭矿** (`#202020`: 高耸的暗色表面( rgb) 32, 32, 32)——坐落在黑页面底色上方的卡片,面板和文本容器的主要"暗灰色".
-- **暗铁** (`#181818`:亚表层变体(rgb). 24, 24, 24)——几乎无法与黑色区分,用于脚部和深部.
-- **重叠黑色** (`rgba(0,0,0,0.7)`: 模式和视频淡化半透明复盖
-- **Near White** (`#F8F8F8`): Rare light surface (rgb 248, 248, 248) for content blocks in white-mode sections
-- **雾** (`#E6E6E6`:二级光电模组容器的浅灰色表面
+### 中性色与文本
+- **纯白** (`#FFFFFF`): 深色背景上的主文本——标题、正文、导航标签
+- **烟灰** (`#F5F5F5`): 深色界面上的次要文本——比纯白稍柔和
+- **灰黑色** (`#494949`): 浅色背景上的深灰色文本（rgb 73, 73, 73）
+- **灰烬** (`#7D7D7D`): 中间灰度用于低调文本、时间戳和元数据（rgb 125, 125, 125）
+- **钢铁色** (`#969696`): 浅灰色用于禁用文本和细微标签（rgb 150, 150, 150）
+- **灰石色** (`#666666`): 用于次要内容的替代中灰
+- **铁色** (`#555555`): 深中灰用于正文文本变体
+- **阴影色** (`#313131`): 极深灰色，用于深色背景上的文本，避免白色过强
 
-### 中立文本( T)
-- **纯白** (`#FFFFFF`: 暗背景的主要文本——头条,体,导航标签
-- **烟** (`#F5F5F5`: 暗面上的次要文字——略微柔软于纯白色.
-- **Graphite** (`#494949`): Dark gray text on light surfaces (rgb 73, 73, 73)
-- **灰尘** (`#7D7D7D`: 中程灰色,用于变音文本、时间戳和元数据(rgb) 125, 125, 125)
-- **钢** (`#969696`: 较轻的灰色,用于禁用的文本和微妙标签(rgb) 150, 150, 150)
-- **标 题** (`#666666`: 二级内容的替代中性
-- **铁** (`#555555`: 身体文本变体的暗中灰色
-- **阴影** (`#313131`: 黑色表面的文字非常暗灰色, 白色太强
-
-### 语义和调值
-- **青色脉冲** (`#29ABE2`: 用于信息重点和互动反馈
-- **Link Blue** (`#3860BE`): Universal hover state for all hyperlinks
-- **Teal 动作** (`#1EAEDB`: 按钮徘徊背景 transparent/鬼变种(rgb). 30, 174, 219)
+### 语义与强调色
+- **青色脉动** (`#29ABE2`): 用于信息提示和交互反馈
+- **链接蓝** (`#3860BE`): 所有超链接的通用悬停状态
+- **青色操作** (`#1EAEDB`): 透明/幽灵样式按钮的悬停背景色（rgb 30, 174, 219）
 
 ### 渐变系统
-- 色调板中没有明显的梯度——通过表面层层实现暗向光的进化: `#000000` → `#181818` → `#202020` → `#494949` → `#7D7D7D`
-- Video heroes use natural atmospheric gradients from the content itself
-- Top-of-page gradient: subtle dark-to-darker fade at the edges of full-bleed imagery
+- 颜色调色板中无明确渐变——通过界面分层实现深到浅的过渡：`#000000` → `#181818` → `#202020` → `#494949` → `#7D7D7D`
+- 视频首屏使用内容本身带来的自然大气渐变
+- 首屏渐变：在全幅图像边缘呈现微妙的深色到更深色的渐变
 
 ## 字体排版
 
@@ -101,40 +95,38 @@ Typography is the voice of this darkness. LamboType — a custom Neo-Grotesk typ
 |---|---|---|---|---|---|
 | `heading` | `LamboType` | `120px` | `400` | `0.92` | `normal` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-- **Display & UI**: `LamboType`, Roboto, Helvetica Neue, Arial — custom Neo-Grotesk typeface by Character Type for Lamborghini's 2024 brand refresh. Available in widths from Normal to Ultracompressed and weights from Light (300) to Black. Features 12° angled terminals inspired by aerodynamic car geometry, hexagonal construction logic, and support for 200+ languages including Latin, Cyrillic, and Greek
-- **倒计时/UI**: `Open Sans` ——作为系统退缩而用于某些按钮/格式上下文
-- **No italic variants** observed on the marketing site — the brand voice is always upright
+- **显示与界面**：`LamboType`，Roboto，Helvetica Neue，Arial — 由 Character Type 为 Lamborghini 2024 品牌焕新设计的定制 Neo-Grotesk 字体。提供从正常到超压缩的宽度范围，字重从轻 (300) 到黑。包含 12° 倾斜终端，灵感源自汽车气动几何结构、六边形构造逻辑，并支持 200+ 种语言，包括拉丁文、西里尔文和希腊文
+- **备用/界面**：`Open Sans` — 用于部分按钮或表单场景作为系统备用方案
+- **未在营销网站观察到斜体变体** — 品牌语调始终为正体
 
-### 字号层级
+### 层级
 
-| Role | Size | Weight | Line Height | Letter Spacing | Notes |
+| 角色 | 字号 | 字重 | 行高 | 字距 | 说明 |
 |------|------|--------|-------------|----------------|-------|
-| Hero Display | 120px (7.50rem) | 400 | 0.92 | normal | LamboType, uppercase, maximum impact |
-| Display 2 | 80px (5.00rem) | 400 | 1.13 | normal | LamboType, uppercase, major section titles |
-| Section Title | 54px (3.38rem) | 400 | 1.19 | normal | LamboType, uppercase |
-| Sub-section | 40px (2.50rem) | 400 | 1.15 | normal | LamboType, uppercase |
-| Feature Heading | 27px (1.69rem) | 400 | 1.37 | normal | LamboType, uppercase |
-| Card Title | 24px (1.50rem) | 400 | — | normal | LamboType |
-| Body Large | 18px (1.13rem) | 400 | 1.56 | normal | LamboType, mixed case and uppercase variants |
-| Body / UI | 16px (1.00rem) | 400/700 | 1.50 | normal/0.16px | LamboType, primary body text |
-| Button Large | 16px (1.00rem) | 400 | 1.50 | normal | Gold CTA buttons |
-| Button Standard | 14.4px (0.90rem) | 300/700 | 1.00 | 0.14–0.2px | LamboType, uppercase, ghost buttons |
-| Button Small | 13px (0.81rem) | 300/500 | 1.20 | 0.13–0.2px | LamboType, compact button variant |
-| Caption | 14px (0.88rem) | 600/700 | 1.14–1.50 | -0.42px | LamboType, uppercase, negative tracking |
-| Label | 12px (0.75rem) | 400/500 | 1.83 | 0.96px | LamboType, uppercase badges and micro labels |
-| Micro | 10px (0.63rem) | 400 | 1.00–2.00 | 0.225px | LamboType, uppercase, smallest text |
+| 首屏显示 | 120px (7.50rem) | 400 | 0.92 | 正常 | LamboType，大写，最大冲击力 |
+| 显示 2 | 80px (5.00rem) | 400 | 1.13 | 正常 | LamboType，大写，主要部分标题 |
+| 小节标题 | 54px (3.38rem) | 400 | 1.19 | 正常 | LamboType，大写 |
+| 子小节 | 40px (2.50rem) | 400 | 1.15 | 正常 | LamboType，大写 |
+| 功能标题 | 27px (1.69rem) | 400 | 1.37 | 正常 | LamboType，大写 |
+| 卡片标题 | 24px (1.50rem) | 400 | — | 正常字重 | LamboType |
+| 正文大号 | 18px (1.13rem) | 400 | 1.56 | 正常字重 | LamboType, 混合大小写和大写变体 |
+| 正文 / UI | 16px (1.00rem) | 400/700 | 1.50 | 正常/0.16px | LamboType, 主要正文文本 |
+| 按钮大号 | 16px (1.00rem) | 400 | 1.50 | 正常字重 | 金色 CTA 按钮 |
+| 按钮标准 | 14.4px (0.90rem) | 300/700 | 1.00 | 0.14–0.2px | LamboType, 大写, 半透明按钮 |
+| 按钮小号 | 13px (0.81rem) | 300/500 | 1.20 | 0.13–0.2px | LamboType, 紧凑按钮变体 |
+| 标题副标 | 14px (0.88rem) | 600/700 | 1.14–1.50 | -0.42px | LamboType, 大写, 负字距 |
+| 标签 | 12px (0.75rem) | 400/500 | 1.83 | 0.96px | LamboType, 大写标签和微标签 |
+| 微型文本 | 10px (0.63rem) | 400 | 1.00–2.00 | 0.225px | LamboType, 大写, 最小字号文本 |
 
-### 原则
-- **ALL-CAPS is the default voice**: Display and feature headings are universally uppercase. This creates a shouting, commanding tone that matches the brand's aggression
-- **Extreme scale range**: From 120px heroes to 10px micro labels — a 12:1 ratio that creates dramatic visual hierarchy
-- **缩放的紧行高**: 显示所使用的大小 0.92-1.19 line-height,创建密集的压缩类型块,使其感觉有印记而不是排字
-- **字重 400 主导**: 不同于许多使用粗体强调的设计系统, Lamborghini正常字重带头条 排字本身很独特 不需要字重变化
-- **字幕的负跟踪**: -0.42px letter-spacing 打开 14px 标题创建压缩技术美学
-- **Positive tracking on micro text**: +0.225px at 10px ensures legibility at the smallest sizes
-- **单字面学科**:兰博泰普处理一切—— 12° 角终端和六边形几何提供各种大小的视觉一致性
+### 排版原则
+- **全大写是默认语态**：显示和功能标题均采用全大写。这营造出喊叫、命令式的语气，与品牌的攻击性一致
+- **极端尺寸范围**：从 120px 首屏主视觉 到 10px 微标签 —— 一个 12:1 的比例，形成强烈的视觉层级
+- **在大规模下采用紧凑的行高**：显示尺寸使用 0.92-1.19 行高，形成密集、压缩的文本块，视觉上呈现压印感而非排版感
+- **字重 400 占据主导**：与许多设计系统使用粗体来强调不同，兰博基尼采用常规字重承载标题——这种字体本身极具辨识度，因此无需字重变化
+- **字间距为负的字幕效果**：-0.42px 字距设置在 14px 字幕上，会产生一种压缩、技术化的视觉风格
+- **微文本上的正向字距**: +0.225px 在 10px 时确保在最小字号下的可读性
+- **单一字体规范**：LamboType 负责一切 —— 12° 的倾斜终端和六边形几何结构在所有尺寸下提供视觉一致性
 
 ## 组件与状态
 
@@ -144,66 +136,64 @@ Typography is the voice of this darkness. LamboType — a custom Neo-Grotesk typ
 |---|---|
 | `button-sample` | `圆角 {rounded.radius-0} · 背景色 #FFC000 · 文字色 #000000 · 内边距 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
-All buttons use **zero border-radius** — sharp, angular rectangles that echo the aggressive lines of Lamborghini vehicles.
+所有按钮均使用 **零圆角** —— 锐利、角状的矩形，呼应兰博基尼车辆的激进线条
 
-**黄金点CTA** - 首要行动:
-- Default: bg `#FFC000` (Lamborghini Gold), text `#000000`, padding 24px, fontSize 16px, fontWeight 400, borderRadius 0px, no border
-- 侧线: bg `#917300` (暗金色),明显变暗
-- 类 : `btn-accent btn-large`
-- 用于:"发现更多","Tickets","开始配置"
+**金色强调主操作按钮** —— 核心交互动作：
+- 默认状态：背景色 `#FFC000`（兰博基尼金色），文字色 `#000000`，内边距 24px，字体大小 16px，字重 400，圆角 0px，无边框
+- 悬停状态：背景色 `#917300`（深金色），显著变深
+- 类名：`btn-accent btn-large`
+- 用途：用于“了解更多”、“购票”、“开始配置”
 
-**Transparent 鬼头** - 暗色背景的次要行动:
-- Default: bg transparent, text `#FFFFFF`, border 1px solid `#FFFFFF`, padding 16px, opacity 0.5
-- 侧线: bg `#1EAEDB` (Teal Action),文本为白色,不透明 0.7
-- 重点:bg `#1EAEDB`边框 1px 固态 `#000000`,大纲 2px 固态 `#000000`
-- 用于:首屏区和暗面板上的二级CTA
+**透明幽灵** — 深色背景上的次级操作：
+- 默认：背景透明，文字 `#FFFFFF`，边框 1px 实线 `#FFFFFF`，内边距 16px，透明度 0.5
+- 悬停：背景 `#1EAEDB`（青色操作），文字白色，透明度 0.7
+- 聚焦：背景 `#1EAEDB`，边框 1px 实线 `#000000`，轮廓 2px 实线 `#000000`
+- 用于：首屏主视觉和深色面板中的次级操作按钮
 
-**白色填充** 轻度模式初级:
-- 默认: bg `#FFFFFF`文本中,请输入 `#202020`,无边框
-- 用于:在黄金不适宜的情况下,在暗处的CTA
+**白色填充** — 光亮模式下的主操作：
+- 默认：背景 `#FFFFFF`，文字 `#202020`，无边框
+- 用于：深色区域中的操作按钮，其中金色不适用
 
-**黑色填充器** —— 暗填充变体:
-- 默认: bg `#000000`文本中,请输入 `#202020`
-- 用于: 光节反转式CTA
+**黑色填充** — 深色填充变体：
+- 默认：背景 `#000000`，文字 `#202020`
+- 用于：浅色区域中的反色操作按钮
 
-**灰色中立** - 次要行动:
-- 默认: bg `#969696`文本中,请输入 `#202020`
-- 用于:二级/三级动作,类似徽章的按钮
+**灰色中性** — 轻微操作：
+- 默认：背景 `#969696`，文字 `#202020`
+- 用于：次级/三级操作，类似徽章的按钮
 
 ### 卡片与容器
-- Background: `#202020` (Charcoal) on black canvas, or `#000000` on lighter sections
-- 边框 : `0px 1px solid #202020` 分区分隔符的底边框
-- Border-radius: 0px (完全尖锐的角)
-- 阴影: 最小, 使用覆盖不透明来进行深度
-- Content: full-bleed photography + overlaid text in white
+- 背景：在黑色画布上为 `#202020`（炭黑），在较浅区域为 `#000000`
+- 边框：用于区域分隔线的底部 `0px 1px solid #202020` 边框
+- 圆角：0px（完全锐角）
+- 阴影：极简，使用叠加透明度营造层次感
+- 内容：全屏摄影 + 白色叠加文字
 
-### 输入框与表单
-- 销售站点上最小形式存在
-- 切换元素 : border-radius 20px (唯一四舍五入元素),边框 1px 固态 `#DDDDDD`
-- Cookie 横幅输入样式: 黑色白文本, 带有 `#7D7D7D` 边框
+### 输入与表单
+- 在营销网站上形式极简
+- 切换元素：圆角 20px（唯一圆润的元素），边框 1px 实线 `#DDDDDD`
+- Cookie 提示栏输入框样式：黑色背景白色文字，边框 `#7D7D7D`
 
 ### 导航
-- **桌面**: 居中公牛标志, "MENU" 汉堡包, 左边有图标, 右边有搜索图标 + 书签图标
-- **Background**: Transparent (inherits black page background)
-- **Sticky**: Fixed 上方,浮点数高于内容
-- **No visible borders or shadows** — elements float in the darkness
-- **"MENU"标签**: 白文本, 时间: 14px 字重 400,大写,汉堡包图标
-- **Hexagonal motifs**: Pause button on hero sections uses hexagonal outline shape
+- **桌面端**：居中显示牛标，左侧为“MENU”汉堡图标，右侧为搜索图标和书签图标
+- **背景**：透明（继承黑色页面背景）
+- **固定定位**：固定在顶部，浮于内容之上
+- **无可见边框或阴影** — 元素在黑暗中漂浮
+- **"MENU" 标签**：白色文字，字重 14px，400，大写，伴随汉堡图标
+- **六边形图案**：首屏区域的暂停按钮使用六边形轮廓
 
-### 图像处理
-- **Hero**: Full-viewport video sections (100vh) with cinematic event/vehicle footage
-- **事件摄影**: 满腔血清的空中射击 Lamborghini 场馆活动
-- **车辆图像**:高调工作室拍摄黑暗背景,全宽
-- **光谱比率**: 以主要为主 16:9 更宽广的电影感
-- **暗渐变叠加**: 视频上下边缘暗化,以确保文本可辨识
+### 图片处理规范
+- **首屏区域**：全视口视频区域（100vh），采用电影级事件/车辆画面
+- **活动摄影**：兰博基尼竞技场活动的全屏航拍镜头
+- **车辆影像**：高对比度的摄影棚画面，深色背景，全宽
+- **宽高比**：主要为 16:9 及更宽，营造电影感
+- **暗色渐变覆盖**：在视频顶部和底部边缘添加微妙的变暗效果，以确保文字可读性
 
-### 区分成分
-- **Hexagonal Pause Button**: Video control uses a hexagonal outline (matching the brand's geometric DNA from the typeface), positioned bottom-right of hero sections
-- **进度栏**: 显示视频/滑坡进度的首屏部分底部的细白线
-- **Badge/Tag**: bg `#969696`, text white, padding 8px, fontSize 10px, borderRadius 2px — tiny metallic pills
+### 独特组件
+- **六边形暂停按钮**：视频控件采用六边形轮廓（与品牌字体中的几何基因一致），位于首屏区域右下角
+- **进度条**：在首屏区域底部显示一条细白线条，指示视频或幻灯片的进度
+- **徽章/标签**：背景色 `#969696`，文字为白色，内边距 8px，字体大小 10px，圆角 2px —— 微小的金属胶囊形
 
 ## 布局与间距
 
@@ -221,161 +211,143 @@ All buttons use **zero border-radius** — sharp, angular rectangles that echo t
 | `space-40` | `40px` |
 | `space-48` | `48px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px
-- **全额**: 2px, 4px, 5px, 8px, 10px, 12px, 15px, 16px, 20px, 24px, 32px, 40px, 48px, 56px
-- **按钮绑定**: 16px (鬼魂),(鬼魂),(鬼魂), 24px (金色强调色) 说吧,我...
-- **分区编栏**: 48–56px 垂直, 显示 40px 水平
-- **间隔小**: 2–5px 用于细微调整(贴板、边距)
+- **基础单位**：8px
+- **全尺寸**：2px，4px，5px，8px，10px，12px，15px，16px，20px，24px，32px，40px，48px，56px
+- **按钮内边距**：16px（透明态），24px（金色强调色）
+- **区域内边距**：48–56px 垂直方向，40px 水平方向
+- **小间距**：2–5px 用于精细调整（徽章内边距、边框间距）
 
 ### 网格与容器
-- **框架**: 靴子网格系统(容器+行+col)
-- **最大宽度**: 1440px (最大断点)
-- **列数**编号: 标准 12- 柱状的靴子网格
-- **满血**:首屏区段断网以填充视点边缘到对角
-- **内容领域**: 居中 1200px max-width 容器( 容器)
+- **框架**：Bootstrap 网格系统（容器 + 行 + 列）
+- **最大宽度**：1440px（最大断点）
+- **列数**：标准 12 列 Bootstrap 网格
+- **全屏覆盖**：首屏区域突破网格布局，完整填充视口边缘到边缘
+- **内容区域**：居中置于 1200px 最大宽度容器内
 
-### 留白规则
-Lamborghini uses darkness as whitespace. The generous black expanses between content blocks serve the same function as white space in a light design — creating breathing room that elevates each element to the status of exhibit. A model name floating in the middle of a black viewport has the same visual weight as a gallery piece on a white wall. The absence of color IS the design.
+### 空白空间设计哲学
+兰博基尼将黑暗作为留白。内容区块之间的广阔黑色空间，起到了与浅色设计中白色空间相同的作用——为每个元素提供呼吸空间，使其成为展品般的存在。一个悬浮在黑色视口中央的车型名称，其视觉重量与白色墙面上的展品相同。色彩的缺失，即是设计本身。
 
-### 圆角层级
-| Value | Context |
+### 圆角尺寸层级
+| 价值 | 上下文 |
 |-------|---------|
-| 0px | Default for everything — buttons, cards, containers, images |
-| 1px | Subtle span elements |
-| 2px | Badges, close buttons, cookie elements — barely perceptible |
-| 20px | Toggle switches only — the sole rounded element |
+| 0px | 所有元素的默认值——按钮、卡片、容器、图片 |
+| 1px | 轻微的跨度元素 |
+| 2px | 标签、关闭按钮、Cookie 元素——几乎不可察觉 |
+| 20px | 仅限切换开关——唯一的圆角元素 |
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |-------|-----------|-----|
-| Level 0 (Abyss) | `#000000` flat | Page background, deepest layer |
-| Level 1 (Surface) | `#181818` or `#202020` | Cards, content panels, elevated sections |
-| Level 2 (Overlay) | `rgba(0,0,0,0.7)` | Modal backdrops, video dimming |
-| Level 3 (Fog) | `rgba(0,0,0,0.5)` | Lighter overlays, hover states |
-| Level 4 (Mist) | `rgba(0,0,0,0.25)` | Subtle depth hints |
+| 第 0 级（深渊） | `#000000` 平面 | 页面背景，最深层层级 |
+| 第 1 级（表面） | `#181818` 或 `#202020` | 卡片、内容面板、抬升区域 |
+| 第 2 级（覆盖层） | `rgba(0,0,0,0.7)` | 模态框背景、视频变暗效果 |
+| 第 3 级（雾） | `rgba(0,0,0,0.5)` | 更轻的覆盖层、悬停状态 |
+| 第 4 级（薄雾） | `rgba(0,0,0,0.25)` | 轻微的深度暗示 |
 
-### 影子哲学
-Lamborghini achieves depth through surface color layering rather than shadows. On a black canvas, traditional drop shadows are invisible — instead, the system creates elevation by shifting from absolute black to progressively lighter dark grays: `#000000` → `#181818` → `#202020` → `#494949`. This "darkness gradient" approach means that elevated elements are literally lighter than their surroundings, inverting the traditional shadow model.
+### 阴影哲学
+梅赛德斯-奔驰通过表面色彩分层来实现深度，而非依赖阴影。在黑色背景上，传统阴影效果不可见——系统通过从绝对黑色逐步过渡到渐变的深灰色实现层级感：`#000000` → `#181818` → `#202020` → `#494949`。这种“深色渐变”方法意味着提升的元素在视觉上比周围环境更亮，颠覆了传统阴影模型。
 
 ### 装饰性深度
-- Full-bleed video provides atmospheric depth through cinematic lighting
-- The hexagonal pause button floats with a thin white outline stroke
-- 首屏区底部的进度栏 创建一条微妙的视野线
-- 没有任何梯度、光线或模糊的UI元素效应——摄影提供了所有视觉丰富的
+- 全屏视频通过电影级光影营造出氛围深度
+- 六边形暂停按钮带有细白描边
+- 首屏底部的进度条形成一条微妙的地平线
+- UI 元素不使用渐变、发光或模糊效果——所有视觉丰富度均由摄影提供
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到高端车展时，保持“黑金高反差超跑风”的视觉层次。用于日常办公前，先复核信息密度与主操作的可见性。
 
+### 做
+- 使用绝对黑色 (`#000000`) 作为主要背景——绝不以深灰色替代
+- 仅将梅赛德斯-奔驰金色 (`#FFC000`) 用于主操作按钮——绝不用于装饰用途
+- 所有展示标题使用 LamboType 字体并以大写呈现——品牌语调始终是“大声喊叫”
+- 按钮和卡片均不使用圆角——锐角是不可妥协的
+- 保持显示文本的紧密行高（0.92–1.19），以形成密集、具有建筑感的文本块
+- 在深色背景上使用透明虚按钮（白色边框，50% 透明度）作为次要 CTA
+- 让全视口视频/摄影承载情感张力——UI 是基础设施，而非装饰
+- 将六边形几何结构保留用于 UI 图标和视频控制按钮
+- 头部标题使用字重 400（常规）——字体本身具有足够辨识度，无需加粗强调
+- 保持灰色调为无色调——所有中性色均为纯灰色，不添加色彩偏移
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- Use absolute black (`#000000`) as the primary background — never dark gray as a substitute
-- 应用 Lamborghini 黄金( O)`#FFC000`完全用于主要CTA按钮——从未用于装饰目的
-- Set all display headings in uppercase with LamboType — the brand voice is always SHOUTING
-- 使用零 border-radius 按钮和牌上——锐角不可谈判
-- 保持紧行高(0.92–1.19)在显示类型上创建密集的建筑文本块
-- 使用 transparent 鬼按钮( 白色边框, 或 白色边框 ) 50% 透明度)作为暗背景的二级CTA
-- Let full-viewport video/photography carry emotional weight — UI is infrastructure, not decoration
-- 保留用于UI 图标和视频控制按钮的六边形几何
-- Use weight 400 (regular) for headlines — the typeface is distinctive enough without bold emphasis
-- 保持灰色调色板的色调——所有中性都是纯灰色的,没有颜色的色调
-
-### 应避免的做法
-- 增加金色以外的强调色颜色——单色加金系是神圣的
-- 应用 border-radius 切换到按钮或卡片——曲线边缘与角车辆美学相矛盾
-- Use LamboType in italic or decorative styles — the brand is always upright and direct
-- 向按钮或表面添加梯度——深度来自表层,而不是混合
-- 使用光背景作为主页面底色——黑暗是默认状态,光是例外
-- 将小写混合到显示标题中——大写常规会传达权限和权力
-- Add hover animations with scale or translate — interactions should be color-only (background/opacity shifts)
-- Use Open Sans for display text — LamboType must handle all visible typography
-- 创建繁忙布局, 包含许多小元素 —— Lamborghini设计是单数的,粗体的
-- 将阴影应用到元素中——在黑色页面底色上,阴影是毫无意义的;使用表面颜色的变换代替
+### 不做
+- 在金色之外引入额外的强调色——单色加金色的系统是神圣不可更改的
+- 对按钮或卡片应用圆角——曲线边角与车辆的角质美学相悖
+- 使用 LamboType 在斜体或装饰性风格中——品牌始终保持直立与直接
+- 为按钮或界面添加渐变——深度来自表面叠加，而非混合融合
+- 使用浅色背景作为主要画布——黑暗是默认状态，浅色是例外
+- 在显示标题中混入小写字母——全大写惯例传达权威与力量
+- 为悬停状态添加缩放或平移动画——交互效果应仅涉及颜色变化（背景色或透明度调整）
+- 显示文本使用 Open Sans — LamboType 需负责所有可见的排版
+- 创建包含大量小元素的复杂布局——兰博基尼的设计理念是简洁而鲜明的单一表达
+- 为元素添加阴影——在黑色背景上，阴影毫无意义；改用界面底色的渐变变化
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |------|-------|-------------|
-| Mobile Small | <425px | Single column, reduced type scale, stacked buttons |
-| Mobile | 425-576px | Single column, hamburger nav, hero text ~40px |
-| Tablet Small | 576-768px | 2-column grid begins, padding adjusts |
-| Tablet | 768-1024px | 2-column layout, expanded hero, vehicle cards side-by-side |
-| Desktop | 1024-1280px | Full navigation, 3+ column grids, display text at 80px |
-| Desktop Large | 1280-1440px | Full layout, hero at 120px display, max-width containers |
-| Wide | >1440px | Content centered, margins expand, hero fills viewport |
+| 移动端小屏 | <425px> | 单列布局，字体尺寸缩小，按钮堆叠排列 |
+| 移动端 | 425-576px | 单列布局，汉堡菜单导航，主视觉文字 ~40px |
+| 平板小屏 | 576-768px | 2 列网格布局开始，内边距调整 |
+| 平板 | 768-1024px | 2 列布局，主视觉区域扩展，车辆卡片并列显示 |
+| 台式机 | 1024-1280px | 完整导航，3+ 列网格布局，显示文本位于 80px |
+| 大台式机 | 1280-1440px | 完整布局，主视觉位于 120px，最大宽度容器 |
+| 宽屏 | >1440px | 内容居中，边距扩展，主视觉填充视口 |
 
-### 触控区域
-- Gold CTA buttons: 48px+ minimum height with 24px padding (exceeds WCAG 44×44px)
-- 鬼按钮 : 48px+ 与 + 键 16px 粘贴
-- 汉堡菜单:大触摸目标(~48px 平方正方形)
-- Hexagonal pause button: approximately 48px diameter
+### 触摸目标
+- 金色 CTA 按钮：48px+ 最小高度，24px 内边距（超出 WCAG 44×44px）
+- 透明按钮：48px+，16px 内边距
+- 汉堡菜单：大触控目标（~48px 正方形）
+- 六边形暂停按钮：直径约为 48px
 
-### 窄屏布局调整
-- **导航**: 总是基于汉堡("MENU"+图标)——任何断点上都无水平导航扩展
-- **首屏视频**: 保持所有断点的全视港高度, 调整 object-fit
-- **Display type**: Scales from 120px (desktop) → 80px (tablet) → 54px/40px (mobile)
-- **按钮布局**: 桌面上逐一堆放, 垂直移动
-- **网格列**: 3-栏目 – 2-栏目 – 1- 列进
-- **节间距**: 减少从 56px → 40px → 24px 垂直粘贴
+### 压缩策略
+- **导航**：始终采用汉堡菜单形式（"菜单" + 图标）—— 任何断点均不展开水平导航
+- **首屏视频**：在所有断点下保持全视口高度，调整 object-fit
+- **显示类型**：从 120px（桌面端）→ 80px（平板端）→ 54px/40px（移动端）缩放
+- **按钮布局**：桌面端并排显示，移动端垂直堆叠
+- **网格列数**：3列 → 2列 → 1列 进阶
+- **节区间距**：垂直间距从 56px → 40px → 24px 递减
 
-### 图片适配
-- 首屏视频的使用 `object-fit: cover` 保持电影的布局,大小不一
-- 车辆图像在集装箱内标出保持宽度比例
-- 活动摄影作物在窄屏幕上显示视门宽度
-- Background images darken at edges to maintain text contrast on all viewports
+### 图片行为
+- 首屏视频使用 `object-fit: cover` 以在所有尺寸下保持电影级构图
+- 车辆图片在容器内缩放，保持原始宽高比
+- 事件摄影在窄屏上裁剪至视口宽度
+- 背景图片在边缘变暗，以在所有视口下维持文字对比度
 
 ## 提示词指南
 
 > **中文导读**　本章保留设计提示示例。复用前请核对组件与正文实际规定的参数。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-### 快速颜色引用
-- 初级CTA: "Lamborghini 黄金( O)#FFC000)"
-- Background: "Absolute Black (#000000)"
-- 表面:"夏尔科(英语:#202020)"
-- 标题文字: "纯白(#FFFFFF)"
-- Body text: "Ash (#7D7D7D)"
-- 链接悬浮:"链接蓝( L)#3860BE)"
-- Accent: "Cyan Pulse (#29ABE2)"
-- Border: "Pure White (#FFFFFF) at 50% opacity"
+### 快速颜色参考
+- 主操作按钮："兰博基尼金 (#FFC000)"
+- 背景： "绝对黑色 (#000000)"
+- 界面底色： "灰黑色 (#202020)"
+- 标题文字： "纯白色 (#FFFFFF)"
+- 正文文字： "灰烬色 (#7D7D7D)"
+- 链接悬停： "链接蓝 (#3860BE)"
+- 强调色： "青色脉动 (#29ABE2)"
+- 边框： "纯白色 (#FFFFFF) 在 50% 透明度"
 
 ### 示例组件提示
-- "Create a hero section with a full-viewport black background, the model name 'TEMERARIO' in LamboType at 120px uppercase weight 400 white text with 0.92 line-height, centered vertically, with a Lamborghini Gold (#FFC000) 'Discover More' button below — sharp corners, 0px radius, 24px padding, black text"
-- "Design a transparent ghost button with 1px solid white border at 50% opacity, white text at 14.4px uppercase with 0.2px letter-spacing, padding 16px, on a black background — hover state changes to Teal Action (#1EAEDB) background with 70% opacity"
-- "在无可见背景的导航栏上建造了一条导航栏" absolute 黑色,一个中央的公牛标志,"MENU"的文字标签,左边是汉堡图标,右边是搜索+书签图标——都用白色, sticky 位置" (中文(简体) ).
-- "Create a news card grid on charcoal (#202020) background with white headlines at 27px uppercase, body text in #7D7D7D at 16px, and a white underlined 'Read More' link that turns #3860BE on hover"
-- 使用 1px 固态底边框 #202020 黑页面底色上的高度差异 纯粹是通过表面颜色的转变 而不是阴影
+- "创建一个首屏主视觉，全视口黑色背景，模型名称 'TEMERARIO' 使用 LamboType 字体，120px 上划字重 400 白色文字，0.92 行高，垂直居中对齐，下方放置 Lamborghini Gold (#FFC000) 的 '了解更多' 按钮 —— 角落锐利，0px 圆角，24px 内边距，黑色文字"
+- "设计一个透明的幽灵按钮，带有 1px 实心白色边框，50% 透明度，白色文字 14.4px 大写，0.2px 字间距，内边距 16px，背景为黑色 —— 悬停状态背景变为 Teal Action (#1EAEDB)，透明度 70%"
+- "构建一个导航栏，绝对黑色背景不可见，居中显示牛头Logo，'MENU' 文字标签在左侧带有汉堡图标，右侧为搜索和书签图标 —— 所有元素均为白色，固定定位"
+- "创建一个新闻卡片网格，背景为炭黑色 (#202020)，标题使用白色文字 27px 大写，正文内容使用 #7D7D7D 字体，16px 行高，白色下划线的 '阅读更多' 链接悬停时变为 #3860BE"
+- “使用 1px 的实线底部边框在 #202020 背景上设计一个部分分隔区——层级差异仅通过底色变化体现，而非阴影”
 
 ### 迭代指南
-When refining existing screens generated with this design system:
-1. 一次集中关注一个部分—— Lamborghini系统很极端,每个元素都要有攻击性
-2. 引用此文档中的特定颜色名称和十六进制码 —— 调色板仅涉及 5 活动颜色
-3. 使用自然语言描述,而不是 CSS 值——"尖剪金矩形"不"border-radius: 0px; background: #FFC000"
-4. 描述想要的“ feel” 与具体的测量值相配合——“在全黑暗中漂浮” 将黑布传播得比“更好”background: #000000"
-5. 记住UPPERCASE是 防御者——如果文本在显示大小时不是大写,它可能应该是
+在使用本设计系统生成的现有屏幕进行优化时：
+1. 一次只聚焦一个组件——兰博基尼的设计体系极为激进，每个元素都应具有攻击性
+2. 参考本文件中的具体颜色名称和十六进制代码——配色方案中仅有约 5 个有效颜色
+3. 使用自然语言描述，而非 CSS 值——“锐利切割的金色矩形”而非“border-radius: 0px; background: #FFC000”
+4. 在具体尺寸之外，描述所期望的“感受”——“在完全黑暗中漂浮”比“background: #000000”更能准确传达黑色背景的氛围
+5. 请记住，大写是默认状态——如果在显示尺寸下文本未使用大写，那它很可能应该大写
 
 ## 设计词元原值
 

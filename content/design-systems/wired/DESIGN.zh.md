@@ -1,28 +1,24 @@
 # WIRED · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　报刊式分栏与墨蓝链接组织长篇报道，用衬线正文和黑色报头明确阅读层级。
 
+Wired 是康泰纳旗下旗舰科技类杂志品牌——而网页界面坚决不装扮成 SaaS 营销平台。页面清晰体现其编辑产品属性：白色画布，品牌专属的严格黑色字标，采用品牌私有的 `WiredDisplay`（一种高对比度、细长、笔画紧凑的衬线字体，字号为 64 px），以及堆叠的图文卡片，呈现出印刷杂志网格在屏幕上的自然延伸。页面中无氛围渐变，无装饰性铬色，无色相强调色——品牌除黑白二色之外，唯一使用颜色是长篇文章中内联正文链接所采用的微小 `{colors.link}`（`#057dbc`）。
 
+字体承载整个品牌身份。系统包含三个字体族：`WiredDisplay`（专有高对比度衬线字体）用于首屏主视觉和板块标题；`BreveText`（人文主义衬线字体）用于长文本正文和作者署名；`Apercu`（人文主义无衬线字体）用于元数据、图注、标题标签和按钮。字体搭配达到编辑级水准：衬线字体用于叙事内容，无衬线字体用于导航和结构标签。
 
-**中文初译与保留英文 · 待复核**
+按钮为方形。品牌在整个 UI 中统一使用 `{rounded.none}` 0 px 圆角——订阅邮件、登录表单、“阅读更多”主操作按钮均呈现为锐利的矩形。唯一圆形的形状是用于社交分享功能的 `button-icon-circular`。界面中没有软阴影效果；品牌在需要层级表现时使用极细边框。
 
-Wired 页面是编辑产品:白帆画,品牌专有的严格黑字印 `WiredDisplay` (高,窄,高的紧凑) serif 使用时间 64 px),以及堆叠的故事卡片,读作印刷杂志网格,移植到屏幕上. )没有大气梯度,没有装饰性界面框架,没有色调的强调色——该品牌除了黑白二重奏之外的唯一颜色是小的. `{colors.link}` (`#057dbc`)用于长式文章中的内含体链接.
-
-Type carries the entire identity. Three families ladder the system: `WiredDisplay` (the proprietary high-contrast serif) for hero / section headlines; `BreveText` (a humanist serif) for long-form body and bylines; and `Apercu` (a humanist sans) for metadata, captions, eyebrow tags, and buttons. The pairing is editorial-grade: serifs for narrative, sans for navigation and structural labels.
-
-按钮是方形的,品牌使用 `{rounded.none}` 0 px 整个UI的角——通讯签名,登录表格,"多读"的CTA都渲染成尖锐的矩形. circular 形状是 `button-icon-circular` 社会分担的支付费用没有软的滴影;该品牌在必要时使用细边线边界进行提升。
-
-**关键特征 :**
-- 严格的黑白二重奏,除了内线连结蓝色外,没有色调 `{colors.link}`品牌读作印刷杂志.
-- Three-face typographic system — `WiredDisplay` serif for display, `BreveText` serif for body, `Apercu` sans for metadata and buttons.
-- 平方按钮( S)`{rounded.none}`)——品牌在互动元素上从未软化角.
-- 杂志式的故事 grid: large feature card at top, two-up secondary, then a vertical stack of bylined story rows separated by `{colors.hairline}` 1 px 分数。
-- 品牌唯一标志性的装饰动作是 **桅头乐队** ——一个带有以字签为中心的细黑色条,没有其他装饰.
-- A near-black `{colors.ink}` (`#000000`) footer band, no graphics, just text columns and the wordmark repeating.
+**关键特性：**
+- 严格的黑白二元搭配，除内联链接蓝色 `{colors.link}` 外，不使用任何彩色强调色。品牌视觉呈现如同印刷杂志。
+- 三面字体系统——`WiredDisplay` 衬线字体用于展示，`BreveText` 衬线字体用于正文，`Apercu` 无衬线字体用于元数据和按钮。
+- 方形按钮（`{rounded.none}`）——品牌从未在交互元素上做圆角软化处理。
+- 杂志风格的故事网格：顶部为大型特稿卡片，随后是两栏并列的次要内容，再以下方带作者署名的故事行垂直堆叠，行间以 `{colors.hairline}` 1 px 分隔线分隔。
+- 品牌独有的标志性装饰元素是 **标题栏带** —— 一条细黑条，中央对齐品牌标志，无其他装饰。
+- 接近黑色的 `{colors.ink}` (`#000000`) 底部栏，无图形，仅包含文本列和品牌标志重复出现。
 
 ## 配色
 
@@ -40,25 +36,23 @@ Type carries the entire identity. Three families ladder the system: `WiredDispla
 | `canvas-soft` | `#f5f5f5` | `画布` |
 | `link` | `#057dbc` | `链接` |
 
-**中文初译与保留英文 · 待复核**
+### 品牌与强调色
+- **墨黑** (`{colors.primary}` — `#000000`)：品牌唯一的“强调色”。用于品牌标志、标题、CTA按钮及底部区域填充。纯黑，永不软化。
 
-### 品牌色与强调色
-- **墨黑笔** (`{colors.primary}` — `#000000`:品牌仅"accent",用于文字标记,头条,CTA,页脚填充,纯黑色,从未软化.
+### 界面底色
+- **画布** (`{colors.canvas}` — `#ffffff`)：页面的默认背景色。
+- **画布浅灰** (`{colors.canvas-soft}` — `#f5f5f5`)：罕见的色调，用于评论区背景及搜索结果行悬停状态（不用于主页面节奏）。
+- **细线** (`{colors.hairline}` — `#e0e0e0`)：故事行之间的 1 px 分隔线。品牌唯一的“线条”。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#ffffff`: 默认的页面背景.
-- **软画帘** (`{colors.canvas-soft}` — `#f5f5f5`: 用于评论区段背景和搜索结果行悬浮状态的稀有锡(不是主页节奏).
-- **细边线** (`{colors.hairline}` — `#e0e0e0`): 1 px 故事行之间的分词,品牌只有"线".
-
-### 文字颜色
-- **Ink** (`{colors.ink}` — `#000000`): Every headline, every body paragraph in BreveText.
-- **墨水软** (`{colors.ink-soft}` — `#1a1a1a`:一种近黑变体,用于 caption-strong /页脚链接强调.
-- **体质** (`{colors.body}` — `#757575`:二级元数据——旁线,时间戳,辅助体线.
+### 文字
+- **墨色** (`{colors.ink}` — `#000000`)：BreveText 中的每一个标题、每一段正文。
+- **墨色浅灰** (`{colors.ink-soft}` — `#1a1a1a`)：接近黑色的变体，用于图注强调或底部链接突出。
+- **正文** (`{colors.body}` — `#757575`)：次要元数据 —— 作者署名、时间戳、辅助正文行。
 
 ### 语义色
-The brand operates with one inline link colour and no separate error / success / warning palette in its marketing surface. Validation cues on form pages use the ink black + body grey hierarchy.
+品牌在营销界面中仅使用一种内联链接颜色，不设独立的错误/成功/警告色系。表单页面中的验证提示采用墨黑+正文灰层级。
 
-- **链接** (`{colors.link}` — `#057dbc`:内置体链接蓝色. 仅使用在长形文章体副本内,从未在UI按钮或导航上使用.
+- **链接** (`{colors.link}` — `#057dbc`): 内联正文链接蓝。仅用于长文正文内容中，绝不用于UI按钮或导航。
 
 ## 字体排版
 
@@ -81,45 +75,43 @@ The brand operates with one inline link colour and no separate error / success /
 | `caption` | `Apercu, "Helvetica Neue", Helvetica, Arial, sans-serif` | `12px` | `400` | `16px` | `未指定` |
 | `button-md` | `Apercu, "Helvetica Neue", Helvetica, Arial, sans-serif` | `16px` | `700` | `20px` | `0.3px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-三个家庭在系统上排队:
-1. **WiredDisplay** ——专有高矮高低的高低相间 serif 专用于显示头条( Q)64 px 中,缩放为 26 px 子Display),该品牌最能识别的打字签名.
-2. **BreveText** ——专有的人文主义者. serif 用于长形体、副线和编辑标题。 16 – 19 px line-height 1.45 – 1.50 以适应阅读密度。
-3. **Apercu** 用于导航、按钮标签、眉毛、元数据、和标题的人文主义的圣言。 400 / 700.
+系统分为三个系列：
+1. **WiredDisplay** — 专有的一种高对比度长条窄体衬线字体，专用于显示标题（64 px 首屏主视觉，向下缩放至 26 px 次级显示）。品牌最具辨识度的排版特征。
+2. **BreveText** — 专有的人文主义衬线字体，用于长文正文、作者署名及编辑说明。行高为 16 – 19 px，字间距为 1.45 – 1.50，以确保阅读密度舒适。
+3. **Apercu** — 一种人文主义无衬线字体，用于导航、按钮标签、分类标题、元数据及说明文字。字重为 400 / 700。
 
-Inter 被装入为嵌入式工具表面(注释部分,账户页)的第四个倒置面,但不出现在主营销/文章表面。
+Inter 作为嵌入式工具界面（评论区、账户页面）的第四种备用字体加载，但不会出现在主营销或文章页面中。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-hero}` | 64px | 400 | 59.5px | -0.5px | Cover-story headline. |
-| `{typography.display-lg}` | 48px | 400 | 50.4px | -0.4px | Major section / feature headlines. |
-| `{typography.display-md}` | 32px | 400 | 35.2px | -0.3px | Story-card large variant. |
-| `{typography.display-sm}` | 26px | 400 | 28px | 0 | Sub-display headings inside long-form articles. |
-| `{typography.display-xs}` | 20px | 700 | 24px | -0.28px | Sans (Apercu) display micro-headings for category callouts. |
-| `{typography.body-serif-lg}` | 19px | 400 | 27.93px | 0.108px | Lead paragraph of an article (BreveText). |
-| `{typography.body-serif-md}` | 16px | 400 | 24px | 0.09px | Default article body (BreveText). |
-| `{typography.body-md}` | 17px | 400 | 20px | 0 | Sans body (Apercu) for nav / metadata. |
-| `{typography.body-md-strong}` | 17px | 700 | 22px | -0.144px | Bold sans body. |
-| `{typography.body-sm}` | 14px | 400 | 18px | 0.4px | Secondary sans body. |
-| `{typography.body-sm-strong}` | 14px | 700 | 18px | 0.4px | Bold caption / nav-link. |
-| `{typography.byline}` | 12.73px | 700 | 28px | 0.108px | Article byline (BreveText). |
-| `{typography.caption}` | 12px | 400 | 16px | 0 | Fine print, image captions. |
-| `{typography.button-md}` | 16px | 700 | 20px | 0.3px | Button label. |
+| `{typography.display-hero}` | 64px | 400 | 59.5px | -0.5px | 封面故事标题。 |
+| `{typography.display-lg}` | 48px | 400 | 50.4px | -0.4px | 首屏主视觉标题。|
+| `{typography.display-md}` | 32px | 400 | 35.2px | -0.3px | 故事卡片大尺寸变体。|
+| `{typography.display-sm}` | 26px | 400 | 28px | 0 | 长文章内部的副标题。|
+| `{typography.display-xs}` | 20px | 700 | 24px | -0.28px | 无衬线（Apercu）字体用于分类提示的微标题。|
+| `{typography.body-serif-lg}` | 19px | 400 | 27.93px | 0.108px | 文章导语（BreveText）。|
+| `{typography.body-serif-md}` | 16px | 400 | 24px | 0.09px | 文章正文（BreveText）。|
+| `{typography.body-md}` | 17px | 400 | 20px | 0 | 导航/元数据使用的无衬线正文（Apercu）。|
+| `{typography.body-md-strong}` | 17px | 700 | 22px | -0.144px | 加粗无衬线正文。|
+| `{typography.body-sm}` | 14px | 400 | 18px | 0.4px | 次级无衬线正文。|
+| `{typography.body-sm-strong}` | 14px | 700 | 18px | 0.4px | 加粗副标题/导航链接。|
+| `{typography.byline}` | 12.73px | 700 | 28px | 0.108px | 文章作者署名（BreveText）。|
+| `{typography.caption}` | 12px | 400 | 16px | 0 | 小字说明、图片说明。|
+| `{typography.button-md}` | 16px | 700 | 20px | 0.3px | 按钮标签。|
 
-### 原则
-- **Serif 用于叙事, 用于结构。** 电话 serif 面部从未带有按钮标签或导航文本;面部从未带有文章体。
-- **Display weight 400** — the proprietary WiredDisplay reads as elegant by virtue of its thin-tall-narrow design at default weight, not via weight 700+.
-- **Bylines use BreveText weight 700 with relaxed line-height 2.2.** The vertical breathing is part of the editorial signature.
+### 排版原则
+- **衬线字体用于叙事，无衬线字体用于结构。** 衬线字体绝不用于按钮标签或导航文本；无衬线字体绝不用于文章正文。
+- **显示字重 400** — 专有字体 WiredDisplay 因其默认字重下的细高窄设计而显得优雅，而非通过字重 700+ 实现。
+- **作者姓名使用 BreveText 字重 700，行高放松 2.2。** 垂直留白是编辑风格的一部分。
 
-### 替代字体
-三个专有面孔没有确切的替代品。 最佳开源近似 :
-- **WiredDisplay** — *播放集显示* 字重 400 大型显示器大小能捕捉到高孔径的甜酮感,虽然比品牌的高窄比例要大.
-- **BreveText** — *洛拉,你好吗?* 或 *来源 Serif 专业版* 时 间 16 – 19 px.
-- **Apercu** — *Inter* 或 *曼罗普* 重量 400 / 700.
+### 关于字体替代方案
+三个专有字体没有完全相同的替代品。最佳开源近似方案：
+- **WiredDisplay** — *Playfair Display* 字重 400 在大尺寸显示中呈现高对比度的 Didone 风格，但宽度大于品牌自身的高窄比例。
+- **BreveText** — *Lora* 或 *Source Serif Pro* 在 16 – 19 px。
+- **Apercu** — *Inter* 或 *Manrope* 字重 400 / 700。
 
 ## 布局与间距
 
@@ -137,57 +129,51 @@ Inter 被装入为嵌入式工具表面(注释部分,账户页)的第四个倒�
 | `3xl` | `32px` |
 | `4xl` | `48px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4 px.
-- **脚本**: `{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 20 px · `{spacing.2xl}` 24 px · `{spacing.3xl}` 32 px · `{spacing.4xl}` 48 px.
-- **分区编栏**: 首屏/ 故事网格使用 `{spacing.4xl}` 48 px 桌面上上下下层。
-- **故事行编栏**: `{spacing.lg}` 16 px 垂直于旁线故事行之间。
+- **基础单位**：4 px。
+- **设计令牌**：`{spacing.xxs}` 2 px · `{spacing.xs}` 4 px · `{spacing.sm}` 8 px · `{spacing.md}` 12 px · `{spacing.lg}` 16 px · `{spacing.xl}` 20 px · `{spacing.2xl}` 24 px · `{spacing.3xl}` 32 px · `{spacing.4xl}` 48 px。
+- **栏目内边距**：首屏主视觉 / 故事网格在桌面端使用 `{spacing.4xl}` 48 px 上下边距。
+- **故事行内边距**：由作者姓名分隔的故事行之间垂直间距为 `{spacing.lg}` 16 px。
 
 ### 网格与容器
-- 销售内容使用宽容器(~1400 px 最大(最大)数。
-- 封面故事 grid: 1 large hero + 2-up secondary stories + vertical stack.
-- Story-row 堆栈:带有细边线分隔器的全宽单列。
+- 市场内容使用宽容器（最大约 1400 px）。
+- 封面故事网格：1 个大主视觉 + 2 列次级故事 + 垂直堆叠。
+- 故事行堆叠：全宽单列，带有细线分隔条。
 
-### 响应式布局
+### 响应式策略
 
 #### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile | < 768px | Cover hero 64→40 px; all grids 1-up; hamburger nav. |
-| Tablet | 768–1023px | 2-up secondary story grid. |
-| Desktop | ≥ 1024px | Full magazine grid. |
+| 移动端 | < 768px | 封面主视觉 64→40 px；所有网格 1 列以上；汉堡菜单导航。 |
+| 平板 | 768–1023px | 2 列以上次级故事网格。 |
+| 台式机 | ≥ 1024px | 全杂志网格布局。|
 
-#### 触控区域
-Button-primary 使 ~44 px 高( 高)12 垂直粘贴+ 20 。) 。 WCAG AAA , 在所有宽度。
+#### 触摸目标
+主按钮-primary 高度约为 ~44 px（垂直内边距 12 + 行高 20）。在所有宽度下符合 WCAG AAA 标准。
 
-#### 窄屏布局调整
-- 导航: 完全链接行 + 订阅 CDA 桌面 。 汉堡 移动 。
-- 杂志 grid: hero stays full-width; 2- 上二级滴水到 1- 移动。
-- 故事列:在所有的景点停留单列.
+#### 压缩策略
+- 导航栏：台式机端为完整链接行 + 订阅 CTA；移动端显示汉堡菜单。
+- 杂志网格：首屏主视觉保持全宽；2 及以下设备的次级内容在移动端降级至 1 及以上。
+- 文章行：在所有视口尺寸下保持单列布局。
 
-#### 图片适配
-- Cover images: full-bleed 16:9 hero / 4:3 secondary.
-- 文章体影像:文章栏内全线网.
-- Author avatars: small inline circular crops next to bylines.
+#### 图片行为
+- 封面图片：全屏覆盖 16:9 主视觉 / 4:3 次级内容。
+- 文章正文中的图片：在文章列内保持全宽。
+- 作者头像：位于署名旁的小型圆形裁剪头像。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**保留英文原文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| Level 0 — Flat | No shadow, no border. | Default — almost every surface lives at this level. |
-| Level 1 — Hairline | 1 px solid `{colors.hairline}` border. | Story-row dividers, input borders. |
-| Level 2 — Heavy Black Border | 2 px solid `{colors.ink}` border. | Subscribe CTA on certain campaign moments. |
+| 级别 0 — 平面 | 无阴影，无边框。 | 默认状态——几乎所有界面底色均处于此层级。|
+| 级别 1 — 轻边框 | 1 px 实线 `{colors.hairline}` 边框。 | 文章行分隔线、输入框边框。|
+| 级别 2 — 重黑边框 | 2 px 实线 `{colors.ink}` 边框。 | 某些推广活动时刻的订阅 CTA 使用。|
 
-The brand uses no drop-shadows. Surface contrast and hairline borders carry all visual hierarchy.
+品牌不使用阴影效果，界面对比度与轻边框边框承载全部视觉层级。
 
 ## 形状与圆角
 
@@ -198,20 +184,18 @@ The brand uses no drop-shadows. Surface contrast and hairline borders carry all 
 | `none` | `0px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.none}` | 0px | Every interactive shape — buttons, inputs, cards. The brand's signature square geometry. |
-| `{rounded.full}` | 9999px | Circular icon containers only (social-share, account avatar). |
+| `{rounded.none}` | 0px | 所有交互元素——按钮、输入框、卡片——品牌标志性正方形几何结构。|
+| `{rounded.full}` | 9999px | 仅圆形图标容器（社交分享、账户头像）。|
 
-### 图片形状
-- 封面故事: 16:9 首屏,边缘对角。
-- 次要故事卡: 4:3 缩略语.
-- 文章体象:原生方面,全列宽.
-- 字节/ 变形符 : circular `{rounded.full}` 28 px 作物。
+### 摄影几何
+- 封面故事：16:9 主视觉，边缘到边缘。
+- 次级故事卡片：4:3 的缩略图。
+- 文章正文图片：原生比例，全列宽度。
+- 作者名/头像：圆形 `{rounded.full}` 28 px 截取。
 
 ## 组件与状态
 
@@ -245,118 +229,112 @@ The brand uses no drop-shadows. Surface contrast and hairline borders carry all 
 | `ex-empty-state-card` | `description Empty-state illustration frame. · 背景色 {colors.canvas-soft} · 圆角 {rounded.none} · 内边距 {spacing.3xl} · 图注排版 {typography.body-md}` |
 | `ex-toast` | `description Toast notification surface — feature-card shape + medium shadow. · 背景色 {colors.canvas} · 圆角 {rounded.none} · 内边距 {spacing.md} {spacing.lg} · 排版 {typography.body-sm}` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary`** - 方形黑色的CTA(英语:CTA).
-- Background `{colors.primary}`, text `{colors.on-primary}`, label `{typography.button-md}` (Apercu 16 px / 700 / 0.3 px tracking), padding `{spacing.md} {spacing.xl}`, shape `{rounded.none}` 0 px.
+**`button-primary`** — 方形黑色 CTA。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，标签 `{typography.button-md}`（Apercu 16 px / 700 / 0.3 px 字距），内边距 `{spacing.md} {spacing.xl}`，形状 `{rounded.none}` 0 px。
 
-**`button-outline`** ——白色轮廓CTA.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, same typography / padding / shape.
+**`button-outline`** — 白色轮廓 CTA。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，相同字体/内边距/形状。
 
-**`button-icon-circular`** - 电话 circular 共享相机按钮。
-- Background `{colors.canvas}`, ink icon, shape `{rounded.full}`.
+**`button-icon-circular`** — 圆形分享图标按钮。
+- 背景 `{colors.canvas}`，墨色图标，形状 `{rounded.full}`。
 
 ### 卡片与容器
 
-**`story-card-large`** - 封面故事卡与 `{typography.display-md}` 头条.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.lg}`. No border — the card lives on the canvas with the photo doing the work.
+**`story-card-large`** — 封面故事卡片，带有 `{typography.display-md}` 标题。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.lg}`。无边框——卡片直接位于画布上，图片本身承担内容展示。
 
-**`story-card`** ——副故事卡.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md}`. Photo at top, sans display heading + body lead below.
+**`story-card`** — 次级故事卡片。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.md}`。顶部为图片，下方为无衬线标题 + 正文导语。
 
-**`story-row`** ——旁线故事列表排行.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.hairline}` bottom border, body in `{typography.body-md-strong}`, padding `{spacing.lg}` 0.
+**`story-row`** — 带作者名的故事列表行。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.hairline}` 底边框，正文在 `{typography.body-md-strong}`，内边距 `{spacing.lg}` 0。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准文本输入.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1 px solid `{colors.ink}` border, body in `{typography.body-md}`, padding `{spacing.md} {spacing.lg}`, shape `{rounded.none}`.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1 px 实线 `{colors.ink}` 边框，正文在 `{typography.body-md}`，内边距 `{spacing.md} {spacing.lg}`，形状 `{rounded.none}`。
 
 ### 导航
 
-**`nav-bar`** ——顶部导航,默认为光线.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.xl}`. Layout: hamburger left, masthead centre, Subscribe right.
+**`nav-bar`** — 首屏导航栏，默认为浅色。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.md} {spacing.xl}`。布局：左侧汉堡菜单，中部主标题，右侧订阅链接。
 
-**`nav-link`** ——在导航内链接项目.
-- 文字颜色 `{colors.ink}`,设置在 `{typography.body-sm-strong}` (Apercu 14 / 700).
+**`nav-link`** — 导航栏内的链接项。
+- 文字 `{colors.ink}`，使用 `{typography.body-sm-strong}` 字体（Apercu 14 / 700）。
 
-**`footer`** - 黑色脚步乐队。
-- Background `{colors.primary}`, text `{colors.on-primary}`, padding `{spacing.4xl} {spacing.xl}`. Body in `{typography.body-sm}` (Apercu 14 / 400). Footer column eyebrows in `{typography.body-sm-strong}`.
+**`footer`** — 黑色页脚条带。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，内边距 `{spacing.4xl} {spacing.xl}`。正文使用 `{typography.body-sm}`（Apercu 14 / 400）。页脚列标题使用 `{typography.body-sm-strong}`。
 
 ### 标志性组件
 
-**`hero-band`** ——主持封面故事的白首屏乐队.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.4xl} {spacing.xl}`. Cover headline in `{typography.display-hero}` (WiredDisplay 64 px).
+**`hero-band`** — 白色首屏条带，用于展示封面故事。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.4xl} {spacing.xl}`。封面标题使用 `{typography.display-hero}`（WiredDisplay 64 px）。
 
-**`masthead-band`** ——带词标的瘦顶带.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.xl}`. The wordmark sits centred; flanked by section nav.
+**`masthead-band`** — 上方细条带，包含品牌标志。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.md} {spacing.xl}`。品牌标志居中显示，两侧为栏目导航。
 
-**`category-eyebrow`** ——故事头条上方的小大写类标签.
-- Text `{colors.ink}`, set in `{typography.body-sm-strong}` (Apercu 14 / 700 — though some campaigns use ALL CAPS via CSS).
+**`category-eyebrow`** — 故事标题上方的小型大写分类标签。
+- 文字 `{colors.ink}`，使用 `{typography.body-sm-strong}` 字体（Apercu 14 / 700 — 尽管部分活动通过 CSS 使用全大写）。
 
-**`byline-row`** - 文章的旁线条。
-- Background `{colors.canvas}`, text `{colors.body}`, body in `{typography.byline}` (BreveText 12.73 / 700 / line-height 2.2). Includes an author avatar + name + date.
+**`byline-row`** — 文章作者信息条。
+- 背景 `{colors.canvas}`，文字 `{colors.body}`，正文使用 `{typography.byline}`（BreveText 12.73 / 700 / 行高 2.2）。包含作者头像、姓名和日期。
 
-**`hairline-divider`** - 电话 1 px 将线线条连接在故事行之间。
-- 1 px 固态 `{colors.hairline}`.
+**`hairline-divider`** — 故事行之间的 1 px 线。
+- 1 px 实线 `{colors.hairline}`。
 
-### 组合示例
+### 示例（示意性）
 
-> 以下组合场景由 `scripts/derive-examples-block.mjs` 生成。各 `ex-*` 条目复用品牌基础样式，供 `/preview-design` 和 `/generate-kit` 以统一风格呈现同一套 10 个示例。`TO_FILL` 提示有待核对的基础样式。
+> 自动推导的套件镜像演示界面 (`scripts/derive-examples-block.mjs`)。每个 `ex-*` 条目引用品牌原生组件，以便下游消费者 (`/preview-design`, `/generate-kit`) 一致地重新包装相同的 10 界面。`TO_FILL` 标记表示缺失的组件 —— 在 LLM 判断阶段解决。
 
-**`ex-pricing-tier`**：默认套餐卡，沿用功能卡结构和品牌 canvas-soft 底色。
-- 属性 : `backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
+**`ex-pricing-tier`** — 默认定价层级卡片。复用功能卡片的边框样式，搭配品牌 canvas-soft 界面底色。
+- 属性：`backgroundColor`, `textColor`, `borderColor`, `rounded`, `padding`
 
-**`ex-pricing-tier-featured`**：推荐套餐卡。浅色模式中用深底浅字，深色模式中用浅底深字。
-- 属性 : `backgroundColor`, `textColor`, `rounded`, `padding`
+**`ex-pricing-tier-featured`** — 精选/突出层级 —— 极性反转的界面（浅色模式下为深色填充+浅色文字，深色模式下为浅色填充+深色文字）。
+- 属性：`backgroundColor`, `textColor`, `rounded`, `padding`
 
-**`ex-product-selector`**：面向 SaaS / B2B 场景的套餐权益摘要卡。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-product-selector`** — 包含内容摘要卡片 —— 针对 SaaS / B2B 领域重新使用（并非实际的产品图集）。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-cart-drawer`**：SaaS / B2B 订阅摘要，每个附加项单独列出。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `item-divider`
+**`ex-cart-drawer`** — 订阅摘要 —— 针对 SaaS / B2B 领域重新使用（按附加项列出行项，非实际购物车）。
+- 属性：`backgroundColor`, `rounded`, `padding`, `item-divider`
 
-**`ex-app-shell-row`**：应用框架示例里的侧栏导航行，以品牌主色标识选中状态。
-- 属性 : `backgroundColor`, `activeIndicator`, `rounded`, `padding`
+**`ex-app-shell-row`** — 应用外壳示例中的侧边栏导航行。激活状态使用品牌主色作为指示。
+- 属性：`backgroundColor`, `activeIndicator`, `rounded`, `padding`
 
-**`ex-data-table-cell`**：数据表格中 th 与 td 的默认样式。表头采用大写等宽字，正文采用 body-sm。
-- 属性 : `headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
+**`ex-data-table-cell`** — 默认数据表格的表头与表体边框样式。表头使用等宽大写标题字体；正文使用 body-sm 字体。
+- 属性：`headerBackground`, `headerTypography`, `bodyTypography`, `cellPadding`, `rowBorder`
 
-**`ex-auth-form-card`**：登录与注册卡，复用功能卡和 text-input。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-auth-form-card`** — 登录/注册卡片。复用功能卡片的边框样式，内部嵌入文本输入组件。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-modal-card`**：对话框表面，沿用功能卡样式并加浮层投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`
+**`ex-modal-card`** — 模态对话框界面 — 与功能卡片相同的边框样式，带有提升的阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`
 
-**`ex-empty-state-card`**：空状态插图容器。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `captionTypography`
+**`ex-empty-state-card`** — 空状态插图框架。
+- 属性：`backgroundColor`, `rounded`, `padding`, `captionTypography`
 
-**`ex-toast`**：轻提示，沿用功能卡圆角并使用中等投影。
-- 属性 : `backgroundColor`, `rounded`, `padding`, `typography`
+**`ex-toast`** — 提示通知界面 — 功能卡片形状 + 中等阴影。
+- 属性：`backgroundColor`, `rounded`, `padding`, `typography`
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到深度报道时，保持“报刊分栏墨蓝链接”的视觉层次。用于单品展示前，先复核信息密度与主操作的可见性。
 
+### 做
+- 首屏主视觉、所有 CTA 及页脚填充使用 `{colors.primary}` 黑色。品牌就是严格的黑底白字二元组合。
+- 首屏标题使用 `{typography.display-hero}`（WiredDisplay 64 px 字重 400）。专有衬线字体是品牌的字体标识。
+- 所有按钮和表单输入使用 `{rounded.none}` 0 px 字重。品牌呈现为印刷杂志——方形边角不可更改。
+- 配合使用 WiredDisplay（衬线显示字体）、BreveText（衬线正文）和 Apercu（无衬线标签）。三款字体，三类角色。
+- 故事行使用 `{colors.hairline}` 1 px 分隔线——品牌唯一的层级提示。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 黑色表示字签,每张CTA,和页脚填充,品牌是严格的黑白二重唱.
-- Set hero headlines in `{typography.display-hero}` (WiredDisplay 64 px weight 400). The proprietary serif IS the brand's typographic signature.
-- 使用 `{rounded.none}` 0 px 。每个按钮和窗体输入。品牌读作印刷杂志——方角是不可谈判的。
-- 平对 WiredDisplay (serif 显示)与 BreveText (serif 和(b) 组织事项 Apercu (三指标)三面相,三面相角色.
-- 编剧故事行 `{colors.hairline}` 1 px 分牌者——品牌唯一的高调提示.
-
-### 应避免的做法
-- Don't introduce a chromatic brand accent. The link blue is reserved for inline body links inside articles only.
-- Don't round button corners. The brand never softens its rectangular geometry.
-- Don't drop a soft drop-shadow on cards. Surface contrast and hairlines carry elevation.
-- Don't substitute the proprietary serif faces with a generic sans for display. The serif voice is the brand.
-- 不要再推崇字重 400,品牌的优雅表现在打字机设计中,而非粗字重量.
+### 不做
+- 不引入彩色品牌强调色。链接蓝色仅用于文章内行内正文链接。
+- 不圆角按钮边角。品牌从不软化其矩形几何形态。
+- 不在卡片上添加柔和的阴影。表面对比度和细线承载层级感。
+- 不用通用无衬线字体替代专有衬线字体用于显示。衬线字体是品牌的声音。
+- 不将显示字重提升至 400 以上。品牌的优雅体现在字体设计本身，而非粗体字重。
 
 ## 设计词元原值
 

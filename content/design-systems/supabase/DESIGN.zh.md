@@ -1,29 +1,25 @@
 # Supabase · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　用黑白明度区分编辑器和结果表。翠绿色只提示运行与成功状态。
 
+Supabaze 的设计语言以清晰性为核心。营销界面置于 `{colors.canvas}`（纯白色）上，文字使用 `{colors.ink}`（`#171717` — 接近黑色，绝不使用纯黑色）。在整个系统中，唯一一致的色彩事件是 **翡翠绿主色**（`{colors.primary}` — `#3ecf8e`）—— 用于填充型 CTA、偶尔的强调点，以及标志中的标志性高亮色。其余部分均是经过校准的灰度梯度，从 `#ededed` 的极冷灰到 `#171717` 的墨黑，而细黑底白的字体承担了大部分视觉表现。
 
+字体在展示层级使用 **Circular** 字体，粗细为 500，正文层级为 400。展示层级采用紧密的负字距（-1.92px，64px），将圆润的人体感字形凝聚成编辑密度。系统中无氛围渐变，无全屏摄影，无深色画布营销板块——品牌坚持使用白色。
 
-**中文初译与保留英文 · 待复核**
+产品本身在每页都以拼接的 UI 截图呈现：仪表盘表格、SQL 编辑器、查询构建器、日志流。这些截图是品牌的论据。它们被放置在 `{rounded.lg}` 12px 容器内，带有细微的 1px 发线，常以 2 列或浮于首屏上方的“堆叠面板”布局呈现。
 
-Supabase设计语言的设计要清晰得多 营销表面就坐着 `{colors.canvas}` 纯白文本,文本以 `{colors.ink}` (`#171717` 整个系统唯一的一致的色调事件是 **绿宝石初等** (`{colors.primary}` — `#3ecf8e`) ——作为填充的CTA,偶尔强调色点,签名突出字标记中的颜色。其他的都是来自校准的灰色梯度。 `#ededed` hairline-cool 改为: `#171717` 墨水,用薄黑白的印刷技术做大部分视觉作品.
-
-Typography runs **Circular** at weight 500 for display and 400 for body. The display tier uses tight negative letter-spacing (-1.92px at 64px) to pull the rounded humanist letterforms into editorial density. There's no atmospheric gradient, no full-bleed photography, no dark-canvas marketing track — the brand commits to white.
-
-产品本身作为复合UI截图出现在每一页:仪表板表,SQL编辑器,查询构建器,日志流。这些截图是品牌的论据。它们坐在里面 `{rounded.lg}` 12px 装有细微的容器 1px 发条,经常安排 2- 上或放在首屏乐队上面的浮游"被打的面板"的构成中
-
-**关键特征 :**
-- Single emerald primary (`{colors.primary}` `#3ecf8e`) as the only chromatic event; everything else is monochrome.
-- 白页面底色营销轨道, 带有灰度等级 `{colors.hairline-cool}` 改为: `{colors.ink}`.
-- Custom humanist sans display tier at weight 500 with negative letter-spacing of -1.92px to -0.42px.
-- Composited product UI screenshots (dashboard, SQL editor, log stream) are the dominant decorative element — never photography, never illustrations.
-- 紧紧 6px / 8px 按钮 radi ——平方形,技术型,从未出现过丸形.
-- 深处的代码块 `{colors.canvas-night}` (`#1c1c1c`与 monospace 内置代码;品牌的开发者DNA在每个片段中可见.
-- 定价级别使用深反转 `{colors.canvas-night}` 具有特色的等级,而不是绿色的等级——绿色是留给按钮和点强调色的.
+**关键特性：**
+- 单一翠绿主色 (`{colors.primary}` `#3ecf8e`) 作为唯一的色彩事件；其余部分均为单色。
+- 白色画布营销版面，采用灰度层级从 `{colors.hairline-cool}` 到 `{colors.ink}`。
+- 自定义的人体主义无衬线显示字体，字重为 500，负字间距为 -1.92px 到 -0.42px。
+- 拼接的产品 UI 截图（仪表盘、SQL 编辑器、日志流）是主要的装饰元素——绝不使用摄影，也绝不使用插画。
+- 按钮的圆角为 6px / 8px，呈方形，技术感强，绝不采用胶囊形。
+- 代码块以深色 `{colors.canvas-night}`（`#1c1c1c`）呈现，使用等宽内联代码；每个代码片段都体现了品牌的开发者基因。
+- 价格层级采用深色反向 `{colors.canvas-night}` 的主打层级，而非绿色——绿色仅用于按钮和点状装饰。
 
 ## 配色
 
@@ -59,36 +55,34 @@ Typography runs **Circular** at weight 500 for display and 400 for body. The dis
 | `accent-indigo` | `#054cff` | `强调` |
 | `accent-crimson` | `#e2005a` | `强调` |
 
-**中文初译与保留英文 · 待复核**
+> **源页面：** 首页 (`/`)，`/database`，`/partners/integrations`，`/partners/integrations/powersync`，`/solutions/ai-builders`，`/pricing`。
 
-> **Source pages:** home (`/`), `/database`, `/partners/integrations`, `/partners/integrations/powersync`, `/solutions/ai-builders`, `/pricing`.
+### 品牌与强调色
+- **翡翠** (`{colors.primary}` — `#3ecf8e`): 主操作按钮的标志性颜色，填充背景，品牌字标强调，带点状指示器。
+- **深翡翠** (`{colors.primary-deep}` — `#24b47e`): 主按钮的按下态抬升效果。
+- **浅翡翠** (`{colors.primary-soft}` — `#4ade80`): 用于图表强调和产品界面的较浅翡翠色。
+- **辅助紫色** (`{colors.accent-purple}` — `#6b01c2`): 罕见的辅助色，用于集成Logo和图表节点；永不作为按钮使用。
+- **辅助紫罗兰** (`{colors.accent-violet}` — `#644fc1`): 与辅助紫色相同角色的次级辅助色。
+- **辅助黄色** (`{colors.accent-yellow}` — `#ffdb13`): 仅用于图表强调和状态指示。
+- **辅助粉 / 红色 / 蓝色 / 番茄红**: 专用于集成Logo和罕见图表高亮，永不作为系统颜色使用。
 
-### 品牌色与强调色
-- **翡翠** (`{colors.primary}` — `#3ecf8e`:签名的CTA颜色. 填充按钮背景,品牌字号强调色,点指标.
-- **翡翠深处** (`{colors.primary-deep}` — `#24b47e`:按下一级升降机.
-- **翡翠软** (`{colors.primary-soft}` — `#4ade80`:图音和产品UI中使用的轻度翡翠.
-- **紫色铜色** (`{colors.accent-purple}` — `#6b01c2`:整合标志和图表点中使用的罕见强调色;从不扣.
-- **紫色仙乐** (`{colors.accent-violet}` — `#644fc1`: 副强调色与强调色紫色相同的角色.
-- **黄褐色** (`{colors.accent-yellow}` — `#ffdb13`:仅图强调色/状态指标.
-- **粉红/ 红褐色/ 印地哥/ 番茄**: 保留用于集成标志和稀有图表亮点,绝不作为系统颜色.
+### 界面底色
+- **画布色** (`{colors.canvas}` — `#ffffff`)：默认页面背景色。
+- **画布浅色** (`{colors.canvas-soft}` — `#fafafa`): 极淡的米白色，用于交替区段的背景条。
+- **画布夜色** (`{colors.canvas-night}` — `#1c1c1c`): 深近黑色，用于代码块、仪表盘草图、特色定价层级。
+- **画布夜色浅** (`{colors.canvas-night-soft}` — `#202020`): 略微抬升的深色，用于嵌套的边框区域。
+- **发线** (`{colors.hairline}` — `#dfdfdf`): 1px 用于卡片和表格的边框。
+- **极细线强** (`{colors.hairline-strong}` — `#c7c7c7`): 稍暗的边框，用于强调。
+- **Hairline Cool** (`{colors.hairline-cool}` — `#ededed`) / **Hairline Cool 2** (`#efefef`) / **Hairline Cool 3** (`#d4d4d4`): 品牌的灰色阶梯，用于精细的铬色设计。
 
-### 界面表面
-- **页面底色** (`{colors.canvas}` — `#ffffff`: 默认页面背景.
-- **软画帘** (`{colors.canvas-soft}` — `#fafafa`: 用于交替的节带的短线线条。
-- **风景之夜** (`{colors.canvas-night}` — `#1c1c1c`:深近黑色,用于代码块,仪表板模型,特色定价等级.
-- **夜幕轻柔** (`{colors.canvas-night-soft}` — `#202020`:为巢状界面框架而略升黑.
-- **细边线** (`{colors.hairline}` — `#dfdfdf`): 1px 纸牌和桌子上的边框。
-- **发条坚固** (`{colors.hairline-strong}` — `#c7c7c7`: 稍暗的边框用于强调.
-- **发条酷** (`{colors.hairline-cool}` — `#ededed`) / **发条酷 2** (`#efefef`) / **发条酷 3** (`#d4d4d4`:品牌灰色梯形用于精细的界面框架工作.
-
-### 文字颜色
-- **墨水( 墨水 )** (`{colors.ink}` — `#171717`:默认的体文字,近黑,从不纯.
-- **墨水中学** (`{colors.ink-secondary}` — `#212121`: 稍凉近黑,以体力为重.
-- **墨水哑声** (`{colors.ink-mute}` — `#707070`: 副文本和助手副本.
-- **Ink Mute 2** (`{colors.ink-mute-2}` — `#9a9a9a`): Tertiary text.
-- **墨水风云** (`{colors.ink-faint}` — `#b2b2b2`: 已禁用/占位符文本。
-- **小学** (`{colors.on-primary}` — `#171717`:翡翠初填上文字——近黑而非白色,按钮读作带有暗型的"升"表面,而非彩色芯片.
-- **黑暗时** (`{colors.on-dark}` — `#ffffff`: 打开文本 canvas-night 表面, 显示
+### 文字
+- **Ink** (`{colors.ink}` — `#171717`): 正文默认字体。接近黑色，但从不纯黑。
+- **Ink Secondary** (`{colors.ink-secondary}` — `#212121`): 稍微偏冷的接近黑色，用于正文强调。
+- **Ink Mute** (`{colors.ink-mute}` — `#707070`): 次级文本和辅助说明文字。
+- **Ink Mute 2** (`{colors.ink-mute-2}` — `#9a9a9a`): 三级文本。
+- **Ink Faint** (`{colors.ink-faint}` — `#b2b2b2`): 禁用/占位文本。
+- **On Primary** (`{colors.on-primary}` — `#171717`): 在翡翠主色填充背景上的文字——接近黑色，而非白色。按钮呈现为“发光”表面，文字为深色，而非彩色块。
+- **On Dark** (`{colors.on-dark}` — `#ffffff`): 在 canvas-night 背景上的文字。
 
 ## 字体排版
 
@@ -109,40 +103,38 @@ Typography runs **Circular** at weight 500 for display and 400 for body. The dis
 | `micro` | `Circular, 'Helvetica Neue', Helvetica, Arial, sans-serif` | `12px` | `400` | `1.45` | `0` |
 | `code` | `ui-monospace, Menlo, Monaco, Consolas, 'Liberation Mono', monospace` | `14px` | `400` | `1.5` | `0` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
 
-显示和UI级是 **Circular** 由Lineto制作的专有几何人文主义的圣歌。 `'Helvetica Neue', Helvetica, Arial`.
+展示与 UI 系统采用 **Circular** — 由 Lineto 设计的专有几何人文无衬线字体。备用链：`'Helvetica Neue', Helvetica, Arial`。
 
-For maximum brand fidelity when Circular isn't licensed, use **Inter** (open-source via Google Fonts) at weight 500 for display with `letter-spacing: -1.92px` at 64px. Inter is the closest open-source analogue to Circular's geometric humanist character.
+当 Circular 未授权时，为确保品牌一致性，使用 **Inter**（通过 Google Fonts 开源）字重 500 用于展示，`letter-spacing: -1.92px` 字体大小 64px。Inter 是最接近 Circular 几何人文风格的开源替代字体。
 
-代码块使用 **系统单体** (`ui-monospace`,与 Menlo / Monaco / Consolas 倒计时).
+代码块使用 **system mono** (`ui-monospace`，Menlo / Monaco / Consolas 为备用字体）。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.display-xxl}` | 64px | 500 | 1.1 | -1.92px | Hero headline |
-| `{typography.display-xl}` | 48px | 500 | 1.1 | -1.44px | Section opener |
-| `{typography.display-lg}` | 36px | 500 | 1.15 | -0.72px | Sub-section / pricing tier |
-| `{typography.display-md}` | 28px | 500 | 1.2 | -0.42px | Card title |
-| `{typography.heading-lg}` | 22px | 500 | 1.2 | 0 | Compact heading |
-| `{typography.heading-md}` | 18px | 500 | 1.4 | 0 | Section sub-heading |
-| `{typography.body-lg}` | 18px | 400 | 1.55 | 0 | Marketing body lead |
-| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | Default UI body |
-| `{typography.button-md}` | 14px | 500 | 1.0 | 0 | Button label |
-| `{typography.caption}` | 13px | 400 | 1.45 | 0 | Helper, footnote |
-| `{typography.micro}` | 12px | 400 | 1.45 | 0 | Pill label, fine print |
-| `{typography.code}` | 14px | 400 | 1.5 | 0 | Code block content |
+| `{typography.display-xxl}` | 64px | 500 | 1.1 | -1.92px | 首屏标题 |
+| `{typography.display-xl}` | 48px | 500 | 1.1 | -1.44px | 首屏主视觉 |
+| `{typography.display-lg}` | 36px | 500 | 1.15 | -0.72px | 子章节 / 价格层级 |
+| `{typography.display-md}` | 28px | 500 | 1.2 | -0.42px | 卡片标题 |
+| `{typography.heading-lg}` | 22px | 500 | 1.2 | 0 | 紧凑标题 |
+| `{typography.heading-md}` | 18px | 500 | 1.4 | 0 | 小节副标题 |
+| `{typography.body-lg}` | 18px | 400 | 1.55 | 0 | 市场宣传首段 |
+| `{typography.body-md}` | 16px | 400 | 1.5 | 0 | 默认 UI 正文 |
+| `{typography.button-md}` | 14px | 500 | 1.0 | 0 | 按钮标签 |
+| `{typography.caption}` | 13px | 400 | 1.45 | 0 | 辅助说明，脚注 |
+| `{typography.micro}` | 12px | 400 | 1.45 | 0 | 胶囊形标签，细小说明 |
+| `{typography.code}` | 14px | 400 | 1.5 | 0 | 代码块内容 |
 
-### 原则
-- **字重 500 横跨显示。** 中量级读作是工程设计,而不是装饰.
-- **显示中负追踪 。** -1.92px 时 间 64px 按比例缩小——将圆形的人文主义字母格式收紧成编辑密度.
-- **单曲为代码.** 系统单家庭(Menlo / Monaco)——无专有单网福特.
+### 排版原则
+- **字重 500 用于显示。** 中等字重呈现为工程化风格，而非装饰性。
+- **显示时采用负字距。** -1.92px 在 64px 缩放比例下相应缩小 —— 将圆润的人体字形压缩成编辑内容的密度。
+- **代码使用等宽字体。** 系统等宽字体族（Menlo / Monaco）—— 不使用专有等宽网络字体。
 
-### 替代字体
-Circular is proprietary. Use **Inter** at weight 500 with `letter-spacing: -1.92px` for display tiers. **Geist Sans** (open-source from Vercel) is another close alternative for both display and body. Avoid Helvetica defaults — they're heavier and lack the geometric warmth.
+### 关于字体替代方案
+圆形字体为专有字体。显示层级请使用 **Inter** 字重 500 与 `letter-spacing: -1.92px`。**Geist Sans**（来自 Vercel 的开源字体）是显示和正文的另一近似替代方案。避免使用 Helvetica 默认字体——它们更重，且缺乏几何感的温暖。
 
 ## 布局与间距
 
@@ -159,39 +151,33 @@ Circular is proprietary. Use **Inter** at weight 500 with `letter-spacing: -1.92
 | `xxl` | `32px` |
 | `huge` | `64px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 8px (与 2 / 4 / 12 工作需要的子脚趾).
-- **脚本**: `{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 64px.
-- **分区编栏**: 64–96px 市场营销表面。
-- **Card internal padding**: 32px on feature/pricing cards.
+- **基础单位：8px（配合 2 / 4 / 12 子令牌进行精细调整）。**
+- **令牌**：`{spacing.xxs}` 2px · `{spacing.xs}` 4px · `{spacing.sm}` 8px · `{spacing.md}` 12px · `{spacing.lg}` 16px · `{spacing.xl}` 24px · `{spacing.xxl}` 32px · `{spacing.huge}` 64px。
+- **首屏间距**：营销界面中为 64–96px。
+- **卡片内部间距**：在功能/定价卡片中为 32px。
 
 ### 网格与容器
-- 销售页面中心a ~1280px 容器没有边缘血浆;该品牌将内容保留在盒子内。
-- Pricing collapses 4-up → 2-up → 1-up at 1024 / 768 breakpoints.
-- 产品 UI 模拟堆栈 2- 在同一容器内作为重叠的窗体上方或制成。
+- 营销页面居中于一个约 ~1280px 的容器内，无边缘溢出；品牌将内容保留在框内。
+- 价格页在 4 及以上 → 2 及以上 → 1 及以上时，于 1024 / 768 断点处收缩。
+- 产品 UI 原型以 2-堆叠或渲染为同一容器内的重叠面板形式。
 
-### 留白规则
-品牌用大方的 64–96px 部分加固,不带大气梯度填充空间——白色页面底色是设计。复合产品UI模型将部分拆解,而不需要装饰。
+### 空白空间设计哲学
+品牌采用充裕的 64–96px 首屏间距，不使用大气渐变填充空间——白色画布即为设计本身。组合的产品 UI 原型用于分割内容区域，无需额外装饰。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 | Flat, 1px hairline | Default cards |
-| 1 | `box-shadow: 0 1px 3px rgba(0,0,0,0.06)` | Subtle card lift |
-| 2 | `box-shadow: 0 8px 24px rgba(0,0,0,0.08)` | Floating composited UI mockups |
-| 3 | `box-shadow: 0 16px 48px rgba(0,0,0,0.12)` | Modal overlays, deep elevation |
+| 0 | 平面，1px 线条 | 默认卡片 |
+| 1 | `box-shadow: 0 1px 3px rgba(0,0,0,0.06)` | 轻微卡片抬升效果 |
+| 2 | `box-shadow: 0 8px 24px rgba(0,0,0,0.08)` | 浮动组合 UI 原型 |
+| 3 | `box-shadow: 0 16px 48px rgba(0,0,0,0.12)` | 模态层覆盖，深度层级 |
 
 ### 装饰性深度
-The brand's depth is **product UI mockups** rather than gradients. Stacked dashboard / SQL editor / log panes composite together with subtle Level 2 shadows to suggest spatial hierarchy.
+品牌的层次感是 **产品 UI 原型** 而非渐变。堆叠的仪表盘 / SQL 编辑器 / 日志面板通过细微的 Level 2 阴影组合，暗示空间层级关系。
 
 ## 形状与圆角
 
@@ -206,21 +192,19 @@ The brand's depth is **product UI mockups** rather than gradients. Stacked dashb
 | `xl` | `16px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Form inputs, hairline tags |
-| `{rounded.sm}` | 6px | Buttons (the brand's signature button radius), code blocks |
-| `{rounded.md}` | 8px | Compact cards, alerts |
-| `{rounded.lg}` | 12px | Pricing cards, feature cards, product mockups |
-| `{rounded.xl}` | 16px | Modal dialogs, large container chrome |
-| `{rounded.full}` | 9999px | Pill tags, avatars |
+| `{rounded.xs}` | 4px | 表单输入，细线标签 |
+| `{rounded.sm}` | 6px | 按钮（品牌标志性的按钮圆角），代码块 |
+| `{rounded.md}` | 8px | 紧凑卡片、提示框 |
+| `{rounded.lg}` | 12px | 定价卡片，功能卡片，产品原型 |
+| `{rounded.xl}` | 16px | 模态对话框，大容器边框 |
+| `{rounded.full}` | 9999px | 胶囊标签，头像 |
 
-### 图片形状
-The brand uses minimal photography. Customer logo strips display wordmarks at uniform height (~24–32px) in greyscale; case-study cards (rare) use 4:3 photos inset in `{rounded.lg}` containers.
+### 摄影几何
+品牌采用极简摄影风格。客户Logo条显示在统一高度（~24–32px）的灰度字标；案例卡片（罕见）使用 4:3 图片嵌入 `{rounded.lg}` 容器中。
 
 ## 组件与状态
 
@@ -245,134 +229,120 @@ The brand uses minimal photography. Customer logo strips display wordmarks at un
 | `link-on-light` | `背景色 {colors.canvas} · 文字色 {colors.ink} · 排版 {typography.body-md} · 圆角 {rounded.xs} · 内边距 0px` |
 | `footer-light` | `背景色 {colors.canvas} · 文字色 {colors.ink-mute} · 排版 {typography.caption} · 圆角 {rounded.xs} · 内边距 64px 24px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 按钮
 
-**`button-primary-green`** - 签署CTA。
-- Background `{colors.primary}`, text `{colors.on-primary}` (near-black, NOT white), type `{typography.button-md}`, padding `{spacing.sm} {spacing.lg}` (8px 16px), rounded `{rounded.sm}` 6px.
-- Pressed state `button-primary-green-pressed` shifts to `{colors.primary-deep}`.
+**`button-primary-green`** — 标志性主操作按钮。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`（接近黑色，非白色），字体 `{typography.button-md}`，内边距 `{spacing.sm} {spacing.lg}`（8px 16px），圆角 `{rounded.sm}` 6px。
+- 按下状态时背景 `button-primary-green-pressed` 变为 `{colors.primary-deep}`。
 
-**`button-secondary-outline`** ——概述白色上的替代方案.
-- Background `{colors.canvas}`, text `{colors.ink}`, 1px solid `{colors.hairline-strong}` border, same shape.
+**`button-secondary-outline`** — 白色背景上的轮廓替代样式。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，1px 实线 `{colors.hairline-strong}` 边框，形状相同。
 
-**`button-on-dark`** 用于暗表面/ code-block 反恐行动
-- Background `{colors.canvas-night}`, text `{colors.on-dark}`, same shape.
+**`button-on-dark`** — 用于深色背景或代码块主操作按钮。
+- 背景 `{colors.canvas-night}`，文字 `{colors.on-dark}`，形状相同。
 
-**`button-link`** ——只使用文本的内置按钮.
-- Transparent 文本, 文本 `{colors.ink}` 交付 `{typography.button-md}`不准贴垫,在悬浮上贴上细微的下划线
+**`button-link`** — 纯文本内联按钮。
+- 透明背景，文字 `{colors.ink}` 使用 `{typography.button-md}` 渲染，无内边距，悬停时带有细微下划线。
 
 ### 卡片与容器
 
-**`card-feature-light`** ——特色卡白色.
-- Background `{colors.canvas}`, padding `{spacing.xxl}`, rounded `{rounded.lg}` 12px, 1px `{colors.hairline}` border.
+**`card-feature-light`** — 白色背景上的功能卡片。
+- 背景 `{colors.canvas}`，内边距 `{spacing.xxl}`，圆角 `{rounded.lg}` 12px，1px `{colors.hairline}` 边框。
 
-**`card-pricing`** ——标准定价等级.
-- Background `{colors.canvas}`, padding `{spacing.xxl}`, rounded `{rounded.lg}`, 1px `{colors.hairline}` border. Title in `{typography.heading-lg}`, price in `{typography.display-md}`, body in `{typography.body-md}`, CTA `button-primary-green` pinned bottom.
+**`card-pricing`** — 标准定价层级。
+- 背景 `{colors.canvas}`，内边距 `{spacing.xxl}`，圆角 `{rounded.lg}`，1px `{colors.hairline}` 边框。标题用 `{typography.heading-lg}`，价格用 `{typography.display-md}`，正文用 `{typography.body-md}`，CTA按钮用 `button-primary-green` 固定在底部。
 
-**`card-pricing-featured`** 反向的黑暗的层次。
-- Background `{colors.canvas-night}`, text `{colors.on-dark}`, otherwise identical structure.
+**`card-pricing-featured`** — 反转的深色功能层级。
+- 背景 `{colors.canvas-night}`，文字 `{colors.on-dark}`，其余结构相同。
 
-**`card-feature-dark`** ——带有深黑填充的特征卡.
-- Background `{colors.canvas-night}`, text `{colors.on-dark}`, padding `{spacing.xxl}`, rounded `{rounded.lg}`. Used for code-heavy feature explanations.
+**`card-feature-dark`** — 带深色填充的功能卡片。
+- 背景 `{colors.canvas-night}`，文字 `{colors.on-dark}`，内边距 `{spacing.xxl}`，圆角 `{rounded.lg}`。用于代码密集型功能说明。
 
-**`code-block`** - 密码片段容器
-- Background `{colors.canvas-night}`, text `{colors.on-dark}` rendered in `{typography.code}`. Padding `{spacing.lg}` 16px, rounded `{rounded.sm}` 6px.
+**`code-block`** — 代码片段容器。
+- 背景 `{colors.canvas-night}`，文字 `{colors.on-dark}` 以 `{typography.code}` 显示。内边距 `{spacing.lg}` 16px，圆角 `{rounded.sm}` 6px。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准表单输入.
-- Background `{colors.canvas}`, text `{colors.ink}`, type `{typography.body-md}`, padding `{spacing.sm} {spacing.md}` (8px 12px), rounded `{rounded.sm}` 6px, 1px `{colors.hairline}` border.
+**`text-input`** — 标准表单输入。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，类型 `{typography.body-md}`，内边距 `{spacing.sm} {spacing.md}`（8px 12px），圆角 `{rounded.sm}` 6px，1px `{colors.hairline}` 边框。
 
 ### 导航
 
-**`nav-bar-light`** ——顶端导航横跨站点.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.lg} {spacing.xl}`. Logo on the left, primary nav center, "Sign In" link + filled `button-primary-green` on the right.
+**`nav-bar-light`** — 站点顶部导航。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.lg} {spacing.xl}`。左侧为Logo，中间为一级导航，“登录”链接加填充 `button-primary-green` 在右侧。
 
-### 胶囊形、标签和芯片
+### 胶囊、标签和芯片
 
-**`pill-tag-green`** ——小绿胶囊形用于"新"或特色指标.
-- Background `{colors.primary}`, text `{colors.on-primary}`, type `{typography.micro}`, padding `{spacing.xxs} {spacing.sm}`, rounded `{rounded.full}`.
+**`pill-tag-green`** — 小型绿色胶囊用于“新”或“精选”标识。
+- 背景 `{colors.primary}`，文字 `{colors.on-primary}`，类型 `{typography.micro}`，内边距 `{spacing.xxs} {spacing.sm}`，圆角 `{rounded.full}`。
 
-**`pill-tag-soft`** ——中性胶囊形在光面上.
-- Background `{colors.canvas-soft}`, text `{colors.ink}`, otherwise same shape.
+**`pill-tag-soft`** — 浅色背景上的中性胶囊。
+- 背景 `{colors.canvas-soft}`，文字 `{colors.ink}`，其余形状相同。
 
 ### 标志性组件
 
-**复合产品UI 杂包** ——多层仪表板/SQL编辑器/日志窗格复合材料,含微妙的等级 2 阴影。产品是品牌的论据;模型总是坐在白色的页面底色上,没有周围的装饰。
+**组合产品 UI 原型** — 多层仪表盘 / SQL 编辑器 / 日志面板的组合，带有微妙的 Level 2 阴影。产品是品牌的论点；原型始终置于白色画布上，无周围装饰。
 
-**`link-on-light`** ——内置机身副本链接.
-- 文字颜色 `{colors.ink}` 交付 `{typography.body-md}` 以一根横线为柱子。
+**`link-on-light`** — 正文中的内联链接。
+- 文字 `{colors.ink}` 以 `{typography.body-md}` 显示，并带有持续的下划线。
 
-**`footer-light`** ——全站页脚.
-- Background `{colors.canvas}`, text `{colors.ink-mute}`, type `{typography.caption}`, padding `{spacing.huge} {spacing.xl}` (64px 24px). Holds 4–5 columns of link groups, social icons, and a small legal row.
+**`footer-light`** — 全站页脚。
+- 背景 `{colors.canvas}`，文字 `{colors.ink-mute}`，类型 `{typography.caption}`，内边距 `{spacing.huge} {spacing.xl}`（64px 24px）。包含 4–5 列的链接组、社交图标以及一行小的法律信息。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到开发后台时，保持“黑白分层翠绿操作”的视觉层次。用于复古纸刊前，先复核信息密度与主操作的可见性。
 
+### 做
+- 预留 `{colors.primary}` 绿色用于填充主操作按钮和标志文字强调色——应稀疏使用。
+- 在显示层级中使用 500 字重并设置负字间距——这种精心设计的紧凑感是品牌的一部分。
+- 按钮使用 `{rounded.sm}` 6px ——呈方形圆角，绝不采用胶囊形。
+- 将产品 UI 原型置于 `{rounded.lg}` 容器内，并添加轻微的 Level 2 阴影。
+- 在绿色按钮上使用接近黑色 `{colors.ink}`（而非白色）——深色文字在绿色背景下呈现“发光”效果，这是品牌特有的选择。
+- 所有代码块使用系统等宽字体。
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 准备金 `{colors.primary}` 填充的CTA和单词标记强调色的翡翠——它应该看起来比较节制。
-- 显示字重级 500 负数 letter-spacing ——工程紧凑是品牌的一部分.
-- 使用 `{rounded.sm}` 6px 扣子的形状是平方的萝卜 从来不是胶囊形
-- 内部的复合产品UI模型 `{rounded.lg}` 带有微妙级的容器 2 阴.
-- Use near-black `{colors.ink}` on the emerald button (not white) — the green reads as "lit" with dark type, which is the brand's idiosyncratic choice.
-- Apply system mono for every code block.
-
-### 应避免的做法
-- Don't introduce additional accent colors as system colors — purples, yellows, and pinks belong inside chart points and integration logos only.
-- Don't bump display weight above 500 — the brand's calibrated mid-weight breaks at 600+.
-- Don't use pill-shaped buttons; the brand's button radius is square-ish 6px.
-- 翡翠按钮上不要使用白文字——品牌特意使用绿色的近黑文字.
-- Don't add atmospheric gradients to hero bands — the white canvas is the design.
+### 不做
+- 不引入额外的强调色作为系统色——紫色、黄色和粉色仅用于图表点和集成图标中。
+- 不将显示字重提升至 500 以上——品牌经过校准的中等字重在 600+ 处失效。
+- 不使用胶囊形按钮；品牌按钮的圆角为方形的 6px。
+- 不在绿色按钮上使用白色文字——品牌明确指定使用接近黑色。
+- 不在首屏带状区域添加氛围渐变——白色画布是设计本身。
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
 
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Wide | ≥ 1440px | Full container width; product mockups at full scale |
-| Desktop | 1024–1440px | Default content max-width; pricing 4-up |
-| Tablet | 768–1023px | Pricing 2-up; mockups simplify to single panel |
-| Mobile | < 768px | Pricing 1-up; hamburger nav; display drops 64 → 36px |
+| 宽屏 | ≥ 1440px | 全容器宽度；产品原型以全尺寸呈现 |
+| 台式机 | 1024–1440px | 默认内容最大宽度；价格 4 级以上 |
+| 平板 | 768–1023px | 价格 2 及以上；原型简化为单面板 |
+| 移动端 | < 768px | 价格 1 起；汉堡菜单；展示内容下移 64 → 36px |
 
-### 触控区域
-- 按钮被击中 ≥ 36×36px 移动; 垂直加载天平,以保持WCAG AA的最小值。
-- 窗体字段不变 36px 最低身高。
+### 触摸目标
+- 按钮在移动端触达 ≥ 36×36px；垂直内边距随尺寸放大以维持 WCAG AA 最低标准。
+- 表单字段保持 36px 最小高度。
 
-### 窄屏布局调整
-- 显示阶梯级 64 → 48 → 36 → 28 → 22px.
-- 产品UI模型简化为移动上单一的主面板.
-- Pricing tiers stair-step 4-up → 2-up → 1-up; dark featured tier always distinguished.
+### 压缩策略
+- 展示层级阶梯式 64 → 48 → 36 → 28 → 22px。
+- 产品 UI 原型在移动端简化为单个主面板。
+- 价格层级阶梯式 4 起 → 2 起 → 1 起；深色主打层级始终有明显区分。
 
-### 图片适配
-产品 UI 模型使用 `srcset` 与桌面/移动作物;移动作物侧重于最可操作的内部面板.
+### 图片行为
+产品 UI 原型使用 `srcset`，桌面端与移动端裁剪；移动端裁剪聚焦于最易操作的内层面板。
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注一个组件.
-2. 参考组件名称和符号直接 。
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后。
-4. 默认正文为 `{typography.body-md}`; 使用 `{typography.code}` 任何开发者 的片断。
-5. 保持翡翠稀缺;每个景点一个填充的绿色按钮.
-6. 白帆承诺是不可谈判的——增加大气背景打破品牌.
+1. 一次只聚焦一个组件。
+2. 直接引用组件名称和令牌。
+3. 编辑完成后运行 `npx @google/design.md lint DESIGN.md`。
+4. 正文默认使用 `{typography.body-md}`；任何面向开发者的代码片段使用 `{typography.code}`。
+5. 保持翡翠色稀缺性；每个视口仅一个填充绿色按钮。
+6. 白底画布承诺不可更改——添加氛围背景会破坏品牌一致性。
 
 ## 设计词元原值
 

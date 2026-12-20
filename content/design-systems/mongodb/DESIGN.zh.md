@@ -1,26 +1,22 @@
 # MongoDB · 设计规范
 
-**中文导读与初译**　按主题对应英文主稿。技术字面量、表格和难以确认的段落保留英文。译文待人工校订。
+以下按英文规范的章节顺序编排。代码、参数引用和单位保留原值。
 
 ## 概览
 
 > **中文导读**　深海蓝和荧绿色形成强对比。文档字段、键值与查询条件用等宽字体排列。
 
+MongoDB 拥有鲜明的双模式视觉标识——深 teal 首屏主视觉带搭配 unmistakable 的明亮 MongoDB 绿色（{colors.brand-green}）强调色胶囊按钮，搭配 stark white 的文档与定价界面底色。首页以“一个数据平台，无限 AI 潜力”作为主标题，置于深海军蓝首屏背景之上，绿色胶囊按钮位于视觉中心，作为主要操作按钮。页面下方，嵌入式代码模拟卡片（终端风格）置于深色首屏带之上，下方延伸出白色功能卡片。定价页面呈现 3 等级对比（免费 / 灵活 / 专属），其中突出的等级以柔和的薄荷绿背景和明亮绿色边框呈现。MongoDB 学院页面展示课程目录网格，每个卡片均带有彩色类别标签（橙色、紫色、绿色、青色）——这些是 MongoDB 的类别编码强调色，是除品牌绿色外唯一出现饱和色彩的地方。
 
+系统采用 Euclid Circular A 作为显示字体。该字体为当代几何风格——自信但不过于活泼——与数据库产品的开发工具美学以及学习界面的教育定位自然契合。卡片使用 `{rounded.lg}` (12px) 圆角；按钮普遍使用 `{rounded.full}` 胶囊形。品牌青色调 ({colors.brand-teal-deep}) 作为主视觉带、底部栏、代码示例和深色 CTA 弹窗的锚点。
 
-**中文初译与保留英文 · 待复核**
-
-MongoDB carries a strong dual-mode visual identity — dark deep-teal hero bands with the unmistakable bright MongoDB green ({colors.brand-green}) CTA pill paired with stark white documentation and pricing surfaces. The homepage opens with "One data platform. Unlimited AI potential." headline over a deep navy hero, the green pill sitting at the visual center as the primary CTA. Lower on the page, embedded code mockup cards (terminal-aesthetic) sit on the dark hero band, breaking out into white feature cards below. The pricing page renders a 3-tier comparison (Free / Flex / Dedicated) with a featured tier highlighted in soft mint background and bright green border. The MongoDB University page presents a course catalog grid where each tile carries a colored category tag (orange, purple, green, teal) — these are MongoDB's category-encoding accent colors and are the only place outside the brand green where saturated color appears.
-
-The system uses Euclid Circular A as its display face. The face is contemporary geometric — confident but not overly playful — and pairs naturally with both the developer-tool aesthetic of the database product and the educational positioning of the learning surfaces. Cards use `{rounded.lg}` (12px) corners; buttons use `{rounded.full}` pills universally. The brand-teal palette ({colors.brand-teal-deep}) anchors hero bands, footer, code mockups, and the dark CTA banners.
-
-**关键特征 :**
-- Deep navy/teal hero bands ({colors.brand-teal-deep}) with bright MongoDB green ({colors.brand-green}) CTA pills
-- Stark white pricing/documentation surfaces with colored category tags for course tiles (purple, orange, green, teal)
-- Euclid Circular A 跨越每个UI表面
-- 胶囊形形状的按钮( ${rounded.full}和 (中文(简体) ). 12px- 圆形牌
-- 3- 与显式薄荷突出层进行一级定价比较(自由/弹性/专用)
-- 带有终端美学暗页面底色的代码模拟卡
+**关键特性：**
+- 深海军蓝/青色主视觉带 ({colors.brand-teal-deep})，搭配明亮的 MongoDB 青色 ({colors.brand-green}) CTA 胶囊按钮
+- 纯白色的价格页/文档界面，课程卡片使用彩色分类标签（紫色、橙色、绿色、青色）
+- 所有 UI 表面均使用 Euclid Circular A
+- 胶囊形按钮 ({rounded.full}) 和 12px 圆角的卡片
+- 3 级别价格对比（免费 / 灵活 / 专属），其中突出显示“mint”特色层级
+- 代码示例卡片采用终端风格深色画布
 
 ## 配色
 
@@ -63,49 +59,47 @@ The system uses Euclid Circular A as its display face. The face is contemporary 
 | `on-dark` | `#ffffff` | `对应背景上的前景色` |
 | `on-dark-muted` | `#a8b3bc` | `对应背景上的前景色` |
 
-**中文初译与保留英文 · 待复核**
+> 来源页面：mongodb.com/（首页），/products/platform/atlas-database（Atlas产品页），/products/self-managed/community-edition，learn.mongodb.com/（MongoDB大学），/solutions/use-cases/artificial-intelligence（AI场景），/pricing（3级对比）。六个页面的令牌覆盖完全一致。
 
-> Source pages: mongodb.com/ (homepage), /products/platform/atlas-database (Atlas product), /products/self-managed/community-edition, learn.mongodb.com/ (MongoDB University), /solutions/use-cases/artificial-intelligence (AI), /pricing (3-tier comparison). Token coverage was identical across all six pages.
+### 品牌与强调色
+- **MongoDB绿**（{colors.brand-green}）：品牌最显著的识别信号——明亮的胶囊型CTA颜色
+- **深绿**（{colors.brand-green-dark}）：行内链接颜色，次级绿色
+- **中绿**（{colors.brand-green-mid}）：中频绿色，用于氛围色调
+- **浅绿**（{colors.brand-green-soft}）：淡薄荷色背景色调，用于成功徽章和推荐定价层级
+- **品牌青深**（{colors.brand-teal-deep}）：深海军青色，用于首屏带和页脚
+- **品牌青**（{colors.brand-teal}）：中频青色
+- **品牌青中**（{colors.brand-teal-mid}）：较浅的青色，用于首屏平台卡片
 
-### 品牌色与强调色
-- **MongoDB 绿色** ({colors.brand-green}:品牌最可识别的信号——亮胶囊形-CTA颜色
-- **Green Dark** ({colors.brand-green-dark}): Inline link color, secondary green
-- **绿色中间** ({colors.brand-green-mid}: 大气锡的中色谱绿色
-- **绿色软** ({colors.brand-green-soft}: 成功徽章和特色定价等级的淡薄薄薄薄底锡
-- **品牌Teal深处** ({colors.brand-teal-deep}:深海军为首屏乐队,脚步
-- **品牌提尔** ({colors.brand-teal}: 中谱纹
-- **品牌 Teal 中间** ({colors.brand-teal-mid}: 首屏平台卡的轻质图案
+### 类别强调色（课程标签）
+- **强调紫**（{colors.accent-purple}）：用于“数据库与安全”课程标签
+- **强调橙**（{colors.accent-orange}）：用于“搜索”课程标签
+- **强调粉**（{colors.accent-pink}）：课程标签变体
+- **强调蓝**（{colors.accent-blue}）：用于atlas/云相关主题的课程标签变体
 
-### 类别 : 分类 :
-- **紫色铜色** ({colors.accent-purple}: “数据库和安全”课程标签
-- **亚青橙** ({colors.accent-orange}: 搜索的航线标记
-- **粉红色** ({colors.accent-pink}: 课程标签变体
-- **蓝天** ({colors.accent-blue}:地图集/云层专题的路线标记变体
+### 界面底色
+- **画布白色** ({colors.canvas}): 页面背景和主卡片底色
+- **画布深色**（{colors.canvas-dark}）：代码块背景，深色原型画布
+- **界面底色** ({colors.surface}): 轻微的区域背景、搜索胶囊的默认状态
+- **界面底色浅** ({colors.surface-soft}): 更安静的区域分隔
+- **表面特征** ({colors.surface-feature}): 浅薄荷色背景用于主打定价层级
+- **细线** ({colors.hairline}): 1px 边框和主要分隔线
+- **Hairline Soft** ({colors.hairline-soft}): 更安静的分隔线
+- **细线强** ({colors.hairline-strong}): 输入框中更强的 1px 边框
+- **细线深色** ({colors.hairline-dark}): 深色背景上的边框
 
-### 界面表面
-- **Canvas White** ({colors.canvas}): Page background and primary card surface
-- **暗色画** ({colors.canvas-dark}): Code-block 黑底模布,背景
-- **界面表面** ({colors.surface}: 细小的一节背景, search-pill 休息时间
-- **表面软** ({colors.surface-soft}: 静静分科
-- **表面特性** ({colors.surface-feature}: 显式定价等级的淡薄荷背景
-- **细边线** ({colors.hairline}): 1px 边界和主要分隔
-- **柔软的细边线** ({colors.hairline-soft}: 静者
-- **发条坚固** ({colors.hairline-strong}: 强壮 1px 输入边框
-- **细边线暗** ({colors.hairline-dark}: 暗面的边框
-
-### 文字颜色
-- **墨水( 墨水 )** ({colors.ink}:主要头条和正文(深海军-舰队)
-- **木炭矿** ({colors.charcoal}:机构重点
-- **标 题** ({colors.slate}: 副文本
-- **Steel** ({colors.steel}): Tertiary text, captions
-- **石头** ({colors.stone}: 哑标签
-- **静音** ({colors.muted}: 残疾、占位符
-- **黑暗时** ({colors.on-dark}: 暗面的白文本
-- **黑暗的静音** ({colors.on-dark-muted}: 减少不透明度的白色
+### 文字
+- **墨色** ({colors.ink}): 主标题和正文文字（深海军绿）
+- **Charcoal** ({colors.charcoal}): 正文强调色
+- **Slate** ({colors.slate}): 次级文本
+- **Steel** ({colors.steel}): 三级文本、标题说明
+- **Stone** ({colors.stone}): 淡化标签
+- **Muted** ({colors.muted}): 禁用状态、占位符文本
+- **深色背景上** ({colors.on-dark}): 白色文字在深色背景上
+- **On Dark Muted** ({colors.on-dark-muted}): 透明度降低的白色
 
 ### 语义色
-- **Warning Background** ({colors.semantic-warning-bg}): Pale yellow callout bg
-- **警告文本** ({colors.semantic-warning-text}: 警告状态副本颜色
+- **警告背景** ({colors.semantic-warning-bg}): 浅黄色提示背景
+- **警告文字** ({colors.semantic-warning-text}): 警告状态的文案颜色
 
 ## 字体排版
 
@@ -132,37 +126,35 @@ The system uses Euclid Circular A as its display face. The face is contemporary 
 | `button-md` | `Euclid Circular A` | `14px` | `600` | `1.3` | `未指定` |
 | `code-md` | `Source Code Pro` | `14px` | `400` | `1.55` | `未指定` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 字体族
-**Euclid Circular A** (primary): MongoDB's geometric sans-serif. Fallbacks: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif.
-**Source Code Pro** (代码): Monospace 用于代码模型。退后: 'SF Mono', Menlo, Consolas, monospace.
+**Euclid 圆形 A** (主色): MongoDB 的几何无衬线字体。备用字体: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif。
+**Source Code Pro** (代码): 用于代码示例的等宽字体。备用字体: 'SF Mono', Menlo, Consolas, monospace。
 
-### 字号层级
+### 层级
 
-| Token | Size | Weight | Line Height | Letter Spacing | Use |
+| 标记 | 尺寸 | 字重 | 行高 | 字间距 | 使用场景 |
 |---|---|---|---|---|---|
-| `{typography.hero-display}` | 72px | 500 | 1.10 | -1.5px | Hero ("One data platform") |
-| `{typography.display-lg}` | 56px | 500 | 1.15 | -1px | Major section openers |
-| `{typography.heading-1}` | 48px | 500 | 1.20 | -0.5px | Page-level headlines |
-| `{typography.heading-2}` | 36px | 500 | 1.25 | -0.5px | Subsection headlines |
-| `{typography.heading-3}` | 28px | 500 | 1.30 | 0 | Card titles |
-| `{typography.heading-4}` | 22px | 500 | 1.35 | 0 | Feature tile titles |
-| `{typography.heading-5}` | 18px | 600 | 1.40 | 0 | Smaller card titles, FAQ questions |
-| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | Hero subtitle, lead body |
-| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | Primary body text |
-| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | Secondary body, table cells |
-| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | Active sidebar, button labels |
-| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | Badge labels |
-| `{typography.micro-uppercase}` | 11px | 600 | 1.40 | 1px | Section eyebrows, course category tags |
-| `{typography.button-md}` | 14px | 600 | 1.30 | 0 | Pill button labels |
-| `{typography.code-md}` | 14px | 400 | 1.55 | 0 | Code mockups |
+| `{typography.hero-display}` | 72px | 500 | 1.10 | -1.5px | 首屏（“一个数据平台”） |
+| `{typography.display-lg}` | 56px | 500 | 1.15 | -1px | 主要部分标题 |
+| `{typography.heading-1}` | 48px | 500 | 1.20 | -0.5px | 页面级标题 |
+| `{typography.heading-2}` | 36px | 500 | 1.25 | -0.5px | 子部分标题 |
+| `{typography.heading-3}` | 28px | 500 | 1.30 | 0 | 卡片标题 |
+| `{typography.heading-4}` | 22px | 500 | 1.35 | 0 | 特性卡片标题 |
+| `{typography.heading-5}` | 18px | 600 | 1.40 | 0 | 较小卡片标题、常见问题提问 |
+| `{typography.subtitle}` | 18px | 400 | 1.50 | 0 | 首屏副标题，引言正文 |
+| `{typography.body-md}` | 16px | 400 | 1.55 | 0 | 主要正文内容 |
+| `{typography.body-sm}` | 14px | 400 | 1.50 | 0 | 次级正文，表格单元格 |
+| `{typography.body-sm-medium}` | 14px | 500 | 1.50 | 0 | 激活的侧边栏、按钮标签 |
+| `{typography.caption-bold}` | 13px | 600 | 1.40 | 0 | 标签标签 |
+| `{typography.micro-uppercase}` | 11px | 600 | 1.40 | 1px | 首屏主视觉的标题栏，课程分类标签 |
+| `{typography.button-md}` | 14px | 600 | 1.30 | 0 | 胶囊按钮的标签文字 |
+| `{typography.code-md}` | 14px | 400 | 1.55 | 0 | 代码示意图 |
 
-### 原则
-- Tight hero leading (1.10) on 72px display
-- 负数 letter-spacing 显示大小( R)-1.5px 改为: -0.5px)
-- 600 按钮和小强调(FAQ标题、徽章)的字重
-- Generous body leading (1.55) for technical documentation readability
+### 排版原则
+- 首屏主视觉（1.10）在 72px 屏幕上采用紧凑布局
+- 在 -1.5px 到 -0.5px 的显示尺寸上采用负字距
+- 600 字重专用于按钮及小型强调（FAQ标题、徽章）
+- 技术文档正文采用宽松行高（1.55），以提升可读性
 
 ## 布局与间距
 
@@ -183,42 +175,36 @@ The system uses Euclid Circular A as its display face. The face is contemporary 
 | `section-lg` | `96px` |
 | `hero` | `120px` |
 
-**中文初译与保留英文 · 待复核**
-
 ### 间距系统
-- **基地单位**: 4px (8px 小学加薪)
-- **脚本**: `{spacing.xxs}` (4px)通过 `{spacing.hero}` (120px)
-- **节奏**: 销售页面使用 `{spacing.section-lg}` (96px),定价收紧到 `{spacing.section}` (64px)
+- **基础单位**：4px（8px 主要增量）
+- **令牌**: `{spacing.xxs}` (4px) 至 `{spacing.hero}` (120px)
+- **节段节奏**: 营销页面使用 `{spacing.section-lg}` (96px); 价格部分收紧至 `{spacing.section}` (64px)
 
 ### 网格与容器
-- 1280px max-width 配合 32px 沟槽
-- 定价 : 3- 等级牌行, 密度特性比较表下方
-- 学习目录 : 3- 上层的砖块网格, 4- 上层认证网格
-- AI 使用案例 : 2- 柱式首屏,带有大气插图
+- 1280px 最大宽度，搭配 32px 栏间距
+- 价格：3 级别卡片行，下方为紧凑的特性对比表格
+- 学习目录：3 以上课程卡片网格，4 以上认证卡片网格
+- AI 使用场景：2 列布局的首屏主视觉，搭配氛围感插画
 
-### 留白规则
-Marketing surfaces give content generous breathing room — `{spacing.hero}` (120px) hero padding for deep teal bands. Pricing/learn surfaces tighten dramatically.
+### 空白空间设计哲学
+营销界面提供充足的内容留白——`{spacing.hero}` (120px) 首屏边距，用于深青色条带。定价/了解页面则大幅收紧。
 
 ## 层次与阴影
 
 > **中文导读**　观察边线、表面明度和投影如何区分前后关系。参数页的三档阴影仅供对照，使用时请以本章原文为准。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-| Level | Treatment | Use |
+| 等级 | 处理方式 | 使用场景 |
 |---|---|---|
-| 0 (flat) | No shadow; `{colors.hairline}` border | Default cards, table rows |
-| 1 (subtle) | `rgba(0, 30, 43, 0.04) 0px 1px 2px 0px` | Hover-elevated tiles |
-| 2 (card) | `rgba(0, 30, 43, 0.08) 0px 4px 12px 0px` | Feature cards |
-| 3 (mockup) | `rgba(0, 30, 43, 0.12) 0px 12px 24px -4px` | Code mockup over hero |
-| 4 (modal) | `rgba(0, 30, 43, 0.16) 0px 16px 48px -8px` | Modals, dropdowns |
+| 0（扁平）| 无阴影；`{colors.hairline}` 边框 | 默认卡片、表格行 |
+| 1（轻微）| `rgba(0, 30, 43, 0.04) 0px 1px 2px 0px` | 悬停时抬升的卡片 |
+| 2 (卡片) | `rgba(0, 30, 43, 0.08) 0px 4px 12px 0px` | 特性卡片 |
+| 3 (mockup) | `rgba(0, 30, 43, 0.12) 0px 12px 24px -4px` | 代码 mockup 覆盖首屏主视觉 |
+| 4 (modal) | `rgba(0, 30, 43, 0.16) 0px 16px 48px -8px` | 弹窗、下拉菜单 |
 
 ### 装饰性深度
-- 深层首屏带带带 带有大气梯度深度
-- 首屏使用的代码模拟卡 canvas-dark 表面带有终端美学
-- 薄荷定价- 地貌级使用品牌特制阴影
+- 深青色首屏条带呈现氛围渐变深度
+- 首屏代码示例卡片采用 canvas-dark 背景色，具备终端风格
+- 浅薄荷色定价-功能层级使用品牌色调阴影
 
 ## 形状与圆角
 
@@ -234,24 +220,22 @@ Marketing surfaces give content generous breathing room — `{spacing.hero}` (12
 | `xxl` | `24px` |
 | `full` | `9999px` |
 
-**中文初译与保留英文 · 待复核**
+### 圆角尺寸层级
 
-### 圆角层级
-
-| Token | Value | Use |
+| 令牌 | 值 | 使用场景 |
 |---|---|---|
-| `{rounded.xs}` | 4px | Course category tags |
-| `{rounded.sm}` | 6px | Type badges, code chips |
-| `{rounded.md}` | 8px | Inputs, search-pill, code blocks |
-| `{rounded.lg}` | 12px | Cards, pricing tiers, course tiles |
-| `{rounded.xl}` | 16px | Larger feature panels |
-| `{rounded.xxl}` | 24px | Featured product showcases |
-| `{rounded.full}` | 9999px | All buttons, status badges |
+| `{rounded.xs}` | 4px | 课程分类标签 |
+| `{rounded.sm}` | 6px | 类型徽章、代码标签 |
+| `{rounded.md}` | 8px | 输入框、搜索胶囊、代码块 |
+| `{rounded.lg}` | 12px | 卡片、定价层级、课程卡片 |
+| `{rounded.xl}` | 16px | 更大的功能面板 |
+| `{rounded.xxl}` | 24px | 精选产品展示 |
+| `{rounded.full}` | 9999px | 所有按钮、状态徽章 |
 
-### 图片形状
-- 首屏插画坐落在满腔血色的黑暗背景
-- 使用图案缩略图 `{rounded.lg}` 角点
-- 客户标识墙: 一致的字签 60–80px 高度( E)
+### 摄影几何
+- 首屏主视觉插图置于全屏深色背景上
+- 课程卡片缩略图使用 `{rounded.lg}` 圆角
+- 客户Logo墙：字标高度保持一致 60–80px
 
 ## 组件与状态
 
@@ -304,253 +288,235 @@ Marketing surfaces give content generous breathing room — `{spacing.hero}` (12
 | `footer-region` | `背景色 {colors.brand-teal-deep} · 文字色 {colors.on-dark} · 排版 {typography.body-sm} · 内边距 {spacing.section} {spacing.xxl}` |
 | `footer-link` | `背景色 transparent · 文字色 {colors.on-dark-muted} · 排版 {typography.body-sm} · 内边距 {spacing.xxs} 0` |
 
-**中文初译与保留英文 · 待复核**
-
-> Per the no-hover policy, hover states are NOT documented. Default and pressed/active states only.
+> 根据无悬停政策，悬停状态未作文档。仅保留默认和按下/激活状态。
 
 ### 按钮
 
-**`button-primary`** - 明亮的 - 明亮的 - 明亮的 MongoDB 绿色胶囊形 主要的CTA, 主导动作。
-- Background `{colors.brand-green}`, text `{colors.on-primary}` (deep navy), typography `{typography.button-md}`, padding `10px 22px`, rounded `{rounded.full}`.
-- Pressed state `button-primary-pressed` deepens to `{colors.primary-pressed}`.
-- Disabled state `button-primary-disabled` uses `{colors.hairline}` background.
+**`button-primary`** — 明亮的 MongoDB 绿色胶囊型主操作按钮，为主要行动元素。
+- 背景 `{colors.brand-green}`，文字 `{colors.on-primary}`（深海军蓝），字体 `{typography.button-md}`，内边距 `10px 22px`，圆角 `{rounded.full}`。
+- 按下状态 `button-primary-pressed` 变为 `{colors.primary-pressed}`。
+- 禁用状态 `button-primary-disabled` 使用 `{colors.hairline}` 背景。
 
-**`button-secondary`** 二级手术的避孕药。
-- Background transparent, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, typography `{typography.button-md}`, padding `10px 22px`, rounded `{rounded.full}`.
+**`button-secondary`** — 轮廓线胶囊按钮用于次要操作
+- 背景透明，文字 `{colors.ink}`，边框 `1px solid {colors.hairline-strong}`，字体 `{typography.button-md}`，内边距 `10px 22px`，圆角 `{rounded.full}`。
 
-**`button-on-dark`** —— 深色首屏乐队上的亮绿色胶囊形.
-- Background `{colors.brand-green}`, text `{colors.on-primary}`, typography `{typography.button-md}`, padding `10px 22px`, rounded `{rounded.full}`.
+**`button-on-dark`** — 深绿色胶囊按钮在深色首屏带状背景上。
+- 背景 `{colors.brand-green}`，文字 `{colors.on-primary}`，字体 `{typography.button-md}`，内边距 `10px 22px`，圆角 `{rounded.full}`。
 
-**`button-secondary-on-dark`** —— 浅述暗色背景的胶囊形.
-- Background transparent, text `{colors.on-dark}`, border `1px solid {colors.hairline-dark}`, typography `{typography.button-md}`, padding `10px 22px`, rounded `{rounded.full}`.
+**`button-secondary-on-dark`** — 在深色背景上带描边的胶囊按钮。
+- 背景透明，文字 `{colors.on-dark}`，边框 `1px solid {colors.hairline-dark}`，字体 `{typography.button-md}`，内边距 `10px 22px`，圆角 `{rounded.full}`。
 
-**`button-ghost`** ——静静的长方形鬼按键.
-- Background transparent, text `{colors.ink}`, typography `{typography.button-md}`, padding `8px 12px`, rounded `{rounded.md}`.
+**`button-ghost`** — 更安静的矩形透明按钮。
+- 背景透明，文字 `{colors.ink}`，字体 `{typography.button-md}`，内边距 `8px 12px`，圆角 `{rounded.md}`。
 
-**`button-link`** ——内含绿色文本链接.
-- Background transparent, text `{colors.brand-green-dark}`, typography `{typography.body-sm-medium}`, padding `0`.
+**`button-link`** — 行内绿色文字链接。
+- 背景透明，文字 `{colors.brand-green-dark}`，字体 `{typography.body-sm-medium}`，内边距 `0`。
 
 ### 卡片与容器
 
-**`card-base`** ——标准内容卡.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.
+**`card-base`** — 标准内容卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline}`。
 
-**`card-feature`** ——特色卡带较大垫片.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.
+**`card-feature`** — 特性卡片，内边距更大。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline}`。
 
-**`card-product-deploy`** ——产品部署卡(").MongoDB 地图集/社区").
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.
+**`card-product-deploy`** — 产品部署卡片（“MongoDB Atlas / Community”）。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline}`。
 
-**`card-feature-dark`** ——首屏乐队的暗色特写卡.
-- Background `{colors.brand-teal-deep}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`.
+**`card-feature-dark`** — 深青色特性卡片在首屏带状背景上。
+- 背景 `{colors.brand-teal-deep}`，文字 `{colors.on-dark}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`。
 
-**`card-course`** — MongoDB 大学课程瓦片.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.
-- Top: colored category tag. Below: title `{typography.heading-5}`, description `{typography.body-sm}`, "Get Started →" link.
+**`card-course`** — MongoDB University 课程卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline}`。
+- 顶部：彩色分类标签。下方：标题 `{typography.heading-5}`，描述 `{typography.body-sm}`，“开始 →” 链接。
 
-**`card-cert`** ——证书.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.
+**`card-cert`** — 证书卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline}`。
 
-**`pricing-card`** ——标准定价等级卡.
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.
+**`pricing-card`** — 标准定价层级卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline}`。
 
-**`pricing-card-featured`** ——特色定价等级(Flex等级,薄荷背景+绿色边框).
-- Background `{colors.surface-feature}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `2px solid {colors.brand-green}`.
+**`pricing-card-featured`** — 推荐定价层级（Flex 层级，mint 背景 + 绿色边框）。
+- 背景 `{colors.surface-feature}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `2px solid {colors.brand-green}`。
 
-### 输入框与表单
+### 输入与表单
 
-**`text-input`** ——标准文本字段.
-- Background `{colors.canvas}`, text `{colors.ink}`, border `1px solid {colors.hairline-strong}`, rounded `{rounded.md}`, padding `{spacing.sm} {spacing.md}`, height 44px.
+**`text-input`** — 标准文本输入框。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，边框 `1px solid {colors.hairline-strong}`，圆角 `{rounded.md}`，内边距 `{spacing.sm} {spacing.md}`，高度 44px。
 
-**`text-input-focused`** ——启动状态.
-- 边框切换到 `2px solid {colors.brand-green-dark}`.
+**`text-input-focused`** — 已激活状态。
+- 边框切换为 `2px solid {colors.brand-green-dark}`。
 
-**`search-pill`** - 标准 44px 搜索栏。
-- Background `{colors.surface}`, text `{colors.steel}`, typography `{typography.body-md}`, rounded `{rounded.md}`, height 44px, border `1px solid {colors.hairline-strong}`.
+**`search-pill`** — 标准 44px 搜索栏。
+- 背景 `{colors.surface}`，文字 `{colors.steel}`，字体 `{typography.body-md}`，圆角 `{rounded.md}`，高度 44px，边框 `1px solid {colors.hairline-strong}`。
 
-**`search-pill-large`** - 大型项目 56px 搜索栏( 上边) MongoDB 大学目录.
-- Background `{colors.canvas}`, text `{colors.steel}`, typography `{typography.body-md}`, rounded `{rounded.md}`, height 56px, border `1px solid {colors.hairline-strong}`.
+**`search-pill-large`** — 大尺寸 56px 搜索栏（MongoDB University 目录顶部）。
+- 背景 `{colors.canvas}`，文字 `{colors.steel}`，字体 `{typography.body-md}`，圆角 `{rounded.md}`，高度 56px，边框 `1px solid {colors.hairline-strong}`。
 
-### 标签
+### 选项卡
 
-**`pill-tab`** + **`pill-tab-active`** ——胶囊形式标签导航(最高价: "MongoDB Atlas / 企业高级").
-- Inactive: text `{colors.steel}`, border `1px solid {colors.hairline}`, padding `{spacing.xs} {spacing.md}`, rounded `{rounded.full}`.
-- 活动:背景 `{colors.ink}`文本中,请输入 `{colors.on-dark}`.
+**`pill-tab`** + **`pill-tab-active`** — 胶囊式标签导航（定价区域顶部：“MongoDB Atlas / Enterprise Advanced”）。
+- 未激活状态：文字 `{colors.steel}`，边框 `1px solid {colors.hairline}`，内边距 `{spacing.xs} {spacing.md}`，圆角 `{rounded.full}`。
+- 激活状态：背景 `{colors.ink}`，文字 `{colors.on-dark}`。
 
-**`segmented-tab`** + **`segmented-tab-active`** ——底线式标签导航.
-- Inactive: text `{colors.steel}`, no border. Active: text `{colors.brand-green-dark}`, 2px bottom border in `{colors.brand-green-dark}`.
+**`segmented-tab`** + **`segmented-tab-active`** — 下划线式标签导航。
+- 未激活状态：文字 `{colors.steel}`，无边框。激活状态：文字 `{colors.brand-green-dark}`，底部边框为 2px，颜色 `{colors.brand-green-dark}`。
 
-### 徽章状态( S)
+### 标签与状态
 
-**`badge-green`** ——新产品亮点亮绿色徽章.
-- Background `{colors.brand-green}`, text `{colors.on-primary}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.
+**`badge-green`** — 新产品亮点的亮绿色徽章。
+- 背景 `{colors.brand-green}`，文字 `{colors.on-primary}`，字体 `{typography.caption-bold}`，圆角 `{rounded.sm}`，内边距 `2px 8px`。
 
-**`badge-green-soft`** ——淡薄荷胶囊形成功/无指标.
-- Background `{colors.brand-green-soft}`, text `{colors.brand-green-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-green-soft`** — 浅 mint 胶囊状标签，用于表示成功/免费标识。
+- 背景 `{colors.brand-green-soft}`，文字 `{colors.brand-green-dark}`，字体 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`badge-purple`** 紫色课程分类标签。
-- Background `{colors.accent-purple}`, text `{colors.on-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.
+**`badge-purple`** — 紫色课程分类标签。
+- 背景 `{colors.accent-purple}`，文字 `{colors.on-dark}`，字体 `{typography.caption-bold}`，圆角 `{rounded.sm}`，内边距 `2px 8px`。
 
-**`badge-orange`** - 橙色课程分类标签。
-- Background `{colors.accent-orange}`, text `{colors.on-dark}`, typography `{typography.caption-bold}`, rounded `{rounded.sm}`, padding `2px 8px`.
+**`badge-orange`** — 橙色课程分类标签。
+- 背景 `{colors.accent-orange}`，文字 `{colors.on-dark}`，字体 `{typography.caption-bold}`，圆角 `{rounded.sm}`，内边距 `2px 8px`。
 
-**`badge-popular`** ——"最受欢迎"级指标(带有绿色文字的暗色舌丸).
-- Background `{colors.brand-teal-deep}`, text `{colors.brand-green}`, typography `{typography.caption-bold}`, rounded `{rounded.full}`, padding `4px 10px`.
+**`badge-popular`** — “最受欢迎”层级指示器（深青色胶囊形，绿色文字）。
+- 背景 `{colors.brand-teal-deep}`，文字 `{colors.brand-green}`，字型 `{typography.caption-bold}`，圆角 `{rounded.full}`，内边距 `4px 10px`。
 
-**`promo-banner`** - 暗色的纹章 sticky 宣传带 ABOVE顶端导航。
-- Background `{colors.brand-teal-deep}`, text `{colors.on-dark}`, typography `{typography.body-sm-medium}`, padding `{spacing.sm} {spacing.md}`.
+**`promo-banner`** — 深青色固定促销条，位于顶部导航条上方。
+- 背景 `{colors.brand-teal-deep}`，文字 `{colors.on-dark}`，字型 `{typography.body-sm-medium}`，内边距 `{spacing.sm} {spacing.md}`。
 
 ### 代码
 
-**`code-block`** - 密码容器。
-- Background `{colors.canvas-dark}`, text `{colors.on-dark}`, typography `{typography.code-md}`, rounded `{rounded.md}`, padding `{spacing.md}`.
+**`code-block`** — 代码容器。
+- 背景 `{colors.canvas-dark}`，文字 `{colors.on-dark}`，字型 `{typography.code-md}`，圆角 `{rounded.md}`，内边距 `{spacing.md}`。
 
-**`code-mockup-card`** 首屏乐队的内置密码模型
-- Background `{colors.canvas-dark}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `{spacing.lg}`. Carries terminal-aesthetic code snippet.
+**`code-mockup-card`** — 首屏带中嵌入的代码预览。
+- 背景 `{colors.canvas-dark}`，文字 `{colors.on-dark}`，圆角 `{rounded.lg}`，内边距 `{spacing.lg}`。包含终端风格代码片段。
 
 ### 表格
 
-**`comparison-table`** ——定价特征比较表.
-- Background `{colors.canvas}`, text `{colors.ink}`, typography `{typography.body-sm}`, rounded `{rounded.md}`, border `1px solid {colors.hairline}`.
+**`comparison-table`** — 价格功能对比表格。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，字体 `{typography.body-sm}`，圆角 `{rounded.md}`，边框 `1px solid {colors.hairline}`。
 
-**`comparison-row`** ——个人特色栏目.
-- Background `{colors.canvas}`, text `{colors.ink}`, padding `{spacing.md} {spacing.lg}`, bottom border `1px solid {colors.hairline-soft}`.
+**`comparison-row`** — 单个功能行。
+- 背景 `{colors.canvas}`，文字 `{colors.ink}`，内边距 `{spacing.md} {spacing.lg}`，底部边框 `1px solid {colors.hairline-soft}`。
 
-### Documentation Components
+### 文档组件
 
-**`service-tile`** ——"自觉部署"中标注. 6- 电网上
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xl}`, border `1px solid {colors.hairline}`.
+**`service-tile`** — “自定义部署”6列网格中的卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`，边框 `1px solid {colors.hairline}`。
 
-**`why-card`** ——"被建筑师喜爱"特色卡.
-- Background `{colors.surface}`, rounded `{rounded.lg}`, padding `{spacing.xl}`.
+**`why-card`** — “被开发者喜爱”功能卡片。
+- 背景 `{colors.surface}`，圆角 `{rounded.lg}`，内边距 `{spacing.xl}`。
 
-**`customer-testimonial-card`** - 客户报价卡。
-- Background `{colors.canvas}`, rounded `{rounded.lg}`, padding `{spacing.xxl}`, border `1px solid {colors.hairline}`.
+**`customer-testimonial-card`** — 客户评价卡片。
+- 背景 `{colors.canvas}`，圆角 `{rounded.lg}`，内边距 `{spacing.xxl}`，边框 `1px solid {colors.hairline}`。
 
-**`logo-wall-item`** ——客户标识文字标记单元格.
-- Background transparent, text `{colors.steel}`, typography `{typography.body-md-medium}`, padding `{spacing.lg}`.
+**`logo-wall-item`** — 客户Logo文字标识单元格。
+- 背景透明，文字 `{colors.steel}`，字体 `{typography.body-md-medium}`，内边距 `{spacing.lg}`
 
-**`faq-accordion-item`** - 足协小组
-- Background `{colors.canvas}`, rounded `{rounded.md}`, padding `{spacing.xl}`, bottom border `1px solid {colors.hairline}`.
+**`faq-accordion-item`** — 常见问题面板。
+- 背景 `{colors.canvas}`，圆角 `{rounded.md}`，内边距 `{spacing.xl}`，底部边框 `1px solid {colors.hairline}`。
 
 ### 导航
 
-**顶端导航( 市场营销)** — Sticky 白条.
-- Background `{colors.canvas}`, height ~64px, bottom border `1px solid {colors.hairline}`.
-- 左边 : MongoDB 叶徽+"流经/资源/公司/定价"链接.
-- 右:"签入"链接+亮绿丸 "试自由"CTA.
+**顶部导航（营销）** — 固定白色栏。
+- 背景 `{colors.canvas}`，高度 ~64px，底部边框 `1px solid {colors.hairline}`
+- 左侧：MongoDB 叶形 logo + “解决方案 / 资源 / 公司 / 价格”链接。
+- 右侧：“登录”链接 + 明亮绿色胶囊形“免费试用”主操作按钮。
 
 ### 标志性组件
 
-**`hero-band-dark`** ——深塔首屏乐队,内嵌代码模拟.
-- Background `{colors.brand-teal-deep}`, text `{colors.on-dark}`, padding `{spacing.hero}`.
-- Layout: centered headline `{typography.hero-display}`, subtitle, button row, `code-mockup-card` below.
+**`hero-band-dark`** — 深青色首屏主视觉带嵌入代码示意图。
+- 背景 `{colors.brand-teal-deep}`，文字 `{colors.on-dark}`，内边距 `{spacing.hero}`。
+- 布局：居中主标题 `{typography.hero-display}`，副标题，按钮行，`code-mockup-card` 位于下方。
 
-**`hero-platform-card`** ——浅色腾讯平台展示卡片亮相黑暗首屏.
-- Background `{colors.brand-teal-mid}`, text `{colors.on-dark}`, rounded `{rounded.xl}`, padding `{spacing.xxl}`.
+**`hero-platform-card`** — 浅青色平台展示卡片置于深色首屏背景上。
+- 背景 `{colors.brand-teal-mid}`，文字 `{colors.on-dark}`，圆角 `{rounded.xl}`，内边距 `{spacing.xxl}`。
 
-**`cta-banner-dark`** —— 功能页底部的暗CTA旗.
-- Background `{colors.brand-teal-deep}`, text `{colors.on-dark}`, rounded `{rounded.lg}`, padding `{spacing.section}`.
+**`cta-banner-dark`** — 特性页面底部的深色 CTA 广告栏。
+- 背景 `{colors.brand-teal-deep}`，文字 `{colors.on-dark}`，圆角 `{rounded.lg}`，内边距 `{spacing.section}`。
 
-**`footer-region`** ——暗纹多柱脚.
-- Background `{colors.brand-teal-deep}`, padding `{spacing.section} {spacing.xxl}`.
-- 6- 柱状链接网格。
-- 节标题 `{typography.body-sm-medium}` `{colors.on-dark}`.
+**`footer-region`** — 深青色多列页脚。
+- 背景 `{colors.brand-teal-deep}`，内边距 `{spacing.section} {spacing.xxl}`。
+- 6 列链接网格。
+- 小节标题使用 `{typography.body-sm-medium}` `{colors.on-dark}`。
 
-**`footer-link`** ——个人页脚链接.
-- Background transparent, text `{colors.on-dark-muted}`, typography `{typography.body-sm}`, padding `{spacing.xxs} 0`.
+**`footer-link`** — 个体页脚链接
+- 背景透明，文字 `{colors.on-dark-muted}`，字体 `{typography.body-sm}`，内边距 `{spacing.xxs} 0`。
 
 ## 设计建议与禁忌
 
 > **中文导读**　应用到数据库服务时，保持“深海蓝荧绿技术风”的视觉层次。用于生活杂志前，先复核信息密度与主操作的可见性。
 
+### 做
+- 所有主操作按钮使用 `{colors.brand-green}`（明亮的 MongoDB 绿色）
+- 将深青色首屏主视觉与明亮绿色 CTA 胶囊按钮搭配
+- 将 `{rounded.full}` 应用于所有按钮、所有状态徽章
+- 一致地将 `{rounded.lg}`（12px）应用于卡片
+- 仅在课程标签中使用类别强调色（紫色、橙色、绿色、青色）
+- 所有 UI 表面统一使用 Euclid Circular A 字体
+- 产品展示使用带有终端风格内容的代码示例卡片
 
-
-**中文初译与保留英文 · 待复核**
-
-### 建议做法
-- 使用 `{colors.brand-green}` (轻声) MongoDB 绿色),用于各地初级CTA
-- 配上亮绿色的CTA胶囊形的深色首屏乐队
-- 应用 `{rounded.full}` 切换到每个按钮,每个状态徽章
-- 应用 `{rounded.lg}` (12px) 一直使用牌
-- 仅用于课程标记的类别强调色颜色( 纯色、 橙色、 绿色、 色调)
-- 维护 Euclid Circular A 跨越每个UI表面
-- 产品展示使用带有终端美学内容的代码模拟卡
-
-### 应避免的做法
-- 身体文字或大表面不要用亮绿色
-- 品牌绿色和分类编码调色板之外,不要增加其他强调色颜色
-- Don't soften corners on buttons; the pill is a brand signature
-- Don't replace deep teal hero bands with white hero bands
-- 平面文档卡上不要使用重阴影; 保留高架用于代码模型
-- Don't use Source Code Pro for prose
+### 不做
+- 不要在正文或大面积区域使用亮绿色
+- 不得引入除品牌绿色和类别编码色系之外的额外强调色
+- 不对按钮圆角进行软化；胶囊形是品牌标志性设计
+- 不得用白色首屏带替代深青色首屏带
+- 不要在平铺文档卡片上使用厚重阴影；阴影效果仅用于代码示例
+- 不使用 Source Code Pro 作为正文文本
 
 ## 响应式布局
 
 > **中文导读**　对照原文的断点、栅格和控件变化。参数页的模拟容器用于理解重排，不代替产品端的实际断点。
 
-
-
-**中文初译与保留英文 · 待复核**
-
 ### 断点
-| Name | Width | Key Changes |
+| 名称 | 宽度 | 关键变更 |
 |---|---|---|
-| Mobile (small) | < 480px | Single column. Hero 36px. Pricing 1-up. Course catalog 1-up. |
-| Mobile (large) | 480 – 767px | Course tiles 2-up. Hero 48px. |
-| Tablet | 768 – 1023px | 2-column feature grids. Hero 56px. |
-| Desktop | 1024 – 1279px | 3-tier pricing card row. 3-up course catalog. Hero 64px. |
-| Wide Desktop | ≥ 1280px | Full 72px hero presentation. |
+| 移动端（小屏） | < 480px | 单列布局。首屏区 36px。定价 1-列。课程目录 1-列。|
+| 移动端（大屏） | 480 – 767px | 课程卡片 2-列。首屏区 48px。|
+| 平板 | 768 – 1023px | 2 列功能网格。首屏区 56px。|
+| 台式机 | 1024 – 1279px | 3 级别定价卡片行。3 门课程目录。首屏主视觉 64px |
+| 宽屏台式机 | ≥ 1280px | 全屏 72px 首屏展示。|
 
-### 触控区域
-- 胶囊形按钮渲染到 40–44px 有效高度
-- 格式输入提供时间 44px 高度( E)
-- Search pill (large) renders at 56px
-- 胶囊形标签 ~32px → 44px 移动
+### 触摸目标
+- 胶囊按钮的实际高度为 40–44px
+- 表单输入框的高度为 44px
+- 大型搜索胶囊按钮高度为 56px
+- 胶囊标签在移动端的切换高度为 ~32px → 44px
 
-### 窄屏布局调整
-- **宣传旗** 保持全宽; 切换到 < 480px
-- **顶端导航** 下级 1024px 倒塌到汉堡
-- **首屏乐队**: 代码模拟卡移动到手机文本以下
-- **定价等级**: 3-栏目 – 2-柱状石板 - 柱状石板 - 柱状石板 1- 列移动
-- **Course catalog**: 3-up → 2-up tablet → 1-up mobile
-- **首屏打字技术**: 72px → 56px → 48px → 36px
-- **Footer**: 6-column desktop → 3-column tablet → accordion mobile
+### 压缩策略
+- **促销横幅** 保持全宽；在 < 480px 时截断
+- **顶部导航** 在低于 1024px 时收起为汉堡菜单
+- **首屏带状区域**：移动端代码示例卡片移至文本下方
+- **定价层级**：3 列 → 2 列平板 → 1 列移动端
+- **课程目录**：3 门以上 → 2 门以上平板 → 1 门以上移动端
+- **首屏字体**：72px → 56px → 48px → 36px
+- **页脚**：6列桌面 → 3列平板 → 折叠式移动端
 
-### 图片适配
-- Atmospheric AI imagery uses 16:9 ratio with full-bleed scaling
-- 代码模拟卡内容仍可读取,可跨断点
-- 客户标识墙: 一致的字标记 60–80px 高度( E)
+### 图片行为
+- 环境氛围AI图像采用 16:9 比例并全屏扩展
+- 代码示例卡片内容在断点之间保持可读性
+- 客户Logo墙：文字标志高度保持一致的 60–80px
 
 ## 迭代指南
 
 > **中文导读**　迭代时先核实组件引用的基础参数。更改后对照原文、译稿、样张与真实首页封面。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-1. 一次集中关注一个部分
-2. 直接引用组件名称和符号
-3. 运行 `npx @google/design.md lint DESIGN.md` 编辑后
-4. 添加新的变体作为单独的 `components:` 条目
-5. 默认为 `{typography.body-md}` 用于身体
-6. Keep `{colors.brand-green}` as the primary CTA across all surfaces
-7. 胶囊形形状的按钮( $`{rounded.full}`总是
-8. 暗纹首屏乐队框架主 CTAs
+1. 一次只聚焦一个组件
+2. 直接引用组件名称和令牌
+3. 编辑后运行 `npx @google/design.md lint DESIGN.md`
+4. 新增变体作为独立的 `components:` 条目
+5. 正文默认使用 `{typography.body-md}`
+6. 主操作按钮保持 `{colors.brand-green}` 作为所有界面的主CTA
+7. 按钮始终为胶囊形（`{rounded.full}`）
+8. 深青色首屏主视觉边框框住主CTA
 
 ## 已知缺口
 
 > **中文导读**　本章列出尚未证实的部分。示例中的教学参数不能用来补全证据。
 
-
-
-**中文初译与保留英文 · 待复核**
-
-- 页面底色/表面超过首屏带的特定暗模符值未浮出水面
-- Animation/transition timings not extracted; recommend 150–200ms ease
-- Form validation success state not explicitly captured
-- 课程砖类别颜色图谱以观测为主
+- 深色模式下除首屏主视觉外的画布/界面底色具体数值未明确呈现
+- 动画/过渡时长未提取；建议使用 150–200ms ease
+- 表单验证成功状态未明确体现
+- 课程卡片类别颜色映射基于观察结果
 
 ## 设计词元原值
 
