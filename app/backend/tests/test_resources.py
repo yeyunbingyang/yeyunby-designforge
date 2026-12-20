@@ -269,3 +269,24 @@ def test_thumbnail_is_opt_in_and_checks_version(env):
     row = client.get(API + "/resources").json()["items"][0]
     result = client.get(API + "/files/" + row["cover_id"] + "?thumbnail=true")
     assert "attachment" in result.headers["content-disposition"]
+
+
+def test_workbenches_are_instances_with_stable_links():
+    import json
+    from app.database.models.resources import stable_id
+
+    root = Path(__file__).resolve().parents[3]
+    records = inventory(root)
+    public = json.loads((root / "tools/pages-public.json").read_text("utf8"))
+    pages = json.loads((root / "content/catalog/page-patterns.json").read_text("utf8"))
+    single_pages = {item["slug"] for item in pages["items"]}
+    demos = json.loads((root / "content/catalog/workbench-instances.json").read_text("utf8"))
+    assert len(demos["items"]) == 4
+    for item in demos["items"]:
+        key = "instance:" + item["slug"]
+        assert item["slug"] not in single_pages
+        assert "page_pattern:" + item["slug"] not in records
+        assert key in public and records[key]["values"]["kind"] == "instance"
+        assert stable_id(key) == stable_id("page_pattern:" + item["slug"])
+        assert records[key]["files"][0]["role"] == "preview"
+        assert any(f["role"] == "cover" and "content/" + f["path"] == item["coverPath"] for f in records[key]["files"])

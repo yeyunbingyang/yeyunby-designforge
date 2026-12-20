@@ -57,6 +57,7 @@ export function Card({
     ? items.find((r) => r.kind === "design_style" && r.slug === item.slug)
     : item;
   const title = style ? item.title : brand(item);
+  const demoTitle = item.kind === "instance" ? item.title.split(" · ") : [];
   const name = item.kind === "design_system" && item.title.includes(" · ") ? item.title.split(" · ")[0] : title;
   return (
     <article className="card">
@@ -68,11 +69,11 @@ export function Card({
         ) : (
           <div className="fallback">
             <Files />
-            {item.category}
+            {item.kind === "instance" ? "演示实例" : item.category}
           </div>
         )}
         <div className="info">
-          <h3>{expanded ? profile?.title || name : name}</h3>
+          <h3>{expanded ? profile?.title || name : demoTitle.length > 1 ? demoTitle.slice(1).join(" · ") : name}</h3>
           {style || expanded ? (
             <small>
               {sys ? brand(sys) : item.category}　·　
@@ -80,7 +81,7 @@ export function Card({
             </small>
           ) : (
             <small>
-              {item.title.includes(" · ")
+              {demoTitle.length > 1 ? demoTitle[0] : item.title.includes(" · ")
                 ? title
                 : item.category}
             </small>
@@ -216,6 +217,18 @@ export function Browse({
     };
   }, [q, items]);
   const systems = kind === "design_system";
+  if (kind === "page_pattern" && !items.some((item) => item.kind === kind)) {
+    return (
+      <>
+        <h1>{title} <sup>0</sup></h1>
+        <div className="empty" role="status">
+          <strong>暂未收录独立页面模板</strong>
+          <p>这里收录可单独复用的页面，例如登录页、搜索结果页或详情页。</p>
+          <Link className="btn" to="/instances">查看完整系统演示</Link>
+        </div>
+      </>
+    );
+  }
   const styles = systems && params.get("mode") === "style";
   const profiles = new Map(items.filter((r) => r.kind === "design_style").map((r) => [r.slug, r]));
   const paired = new Set(items.filter((r) => r.kind === "design_system").map((r) => r.slug));

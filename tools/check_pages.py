@@ -62,6 +62,43 @@ def drive(url, chrome, system, site):
                     (req.url.startswith("http") and (not req.url.startswith(url) or "/api/" in req.url or req.method != "GET")) else None)
             page.on("response", lambda res: issues.append(res.status) if res.status >= 400 else None)
             page.goto(url)
+            catalog = json.loads((site / "catalog.json").read_text("utf8"))
+            demos = [item for item in catalog if item["kind"] == "instance"]
+            pages = [item for item in catalog if item["kind"] == "page_pattern"]
+            if not pages:
+                page.goto(url.split("#")[0] + "#/pages")
+                expect(page.get_by_text("暂未收录独立页面模板")).to_be_visible()
+                page.get_by_role("link", name="查看完整系统演示").click()
+                expect(page.locator("main .card")).to_have_count(len(demos))
+                page.goto(url.split("#")[0] + "#/")
+            # 必须从列表进入并检查实际内容，避免只有浮动演示条也被判为正常。
+            markers = {
+                "series-archive-console": "系列资料库",
+                "media-vault-workbench": "欢迎使用 CineVault Studio",
+                "folio-download-console": "已扫描",
+                "game-catalog-desk": "25,418",
+                "interaction-workshop": "搜索恢复",
+            }
+            for demo in demos:
+                if demo["slug"] not in markers:
+                    continue
+                page.goto(url.split("#")[0] + "#/instances")
+                card = page.locator('main .card a[href="#/asset/' + demo["id"] + '"]')
+                cover = next(f for f in demo["files"] if f["role"] == "cover")
+                assert demo["cover_id"] == cover["id"]
+                image = card.locator("img")
+                expect(image).to_be_visible()
+                image.evaluate("img => img.decode()")
+                assert image.evaluate("(img, path) => img.naturalWidth > 0 && new URL(img.src).pathname.endsWith(path)", cover["url"])
+                card.click()
+                frame = page.frame_locator("main iframe")
+                expect(frame.locator("body")).to_contain_text(markers[demo["slug"]])
+                if demo["slug"] == "series-archive-console":
+                    frame.get_by_text("采集中心", exact=True).first.click()
+                    expect(frame.locator("body")).not_to_contain_text("系列资料库")
+                    page.get_by_label("重置预览").click()
+                    expect(frame.locator("body")).to_contain_text("系列资料库")
+            page.goto(url.split("#")[0] + "#/")
             page.locator('.metrics a[href="#/design-systems"]').click()
             page.get_by_role("button", name="风格视图").click()
             page.get_by_label("筛选资源").fill(system["slug"])
@@ -116,7 +153,7 @@ def drive(url, chrome, system, site):
                 page.get_by_label("刷新在线资源").click()
                 expect(frame.locator(".hero h1")).to_have_text(new_name, timeout=4000)
                 print("同路径更新已加载新版本", flush=True)
-            page.get_by_label("返回设计系统列表").click()
+            page.locator('a[aria-label="返回设计系统列表"],a[aria-label="返回设计风格列表"]').click()
             expect(save).to_have_attribute("aria-pressed", "true")
             save.click()
             expect(save).to_have_attribute("aria-pressed", "false")

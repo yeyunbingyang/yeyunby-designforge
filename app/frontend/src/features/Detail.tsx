@@ -33,6 +33,33 @@ import {
 } from "../components/library";
 import { Parameters, Tokens, glossary } from "./Parameters";
 
+// 旧工作台使用浏览器存储和地址栏。仅在隔离副本中提供临时状态，重置后清空。
+function workbenchPreview(file: AssetFile, html: string) {
+  if (!file.path.startsWith("page-patterns/real-projects/")) return html;
+  const localState = `<script>
+    (() => {
+      const values = new Map();
+      Object.defineProperty(window, "localStorage", { value: {
+        getItem: key => values.get(String(key)) ?? null,
+        setItem: (key, value) => values.set(String(key), String(value)),
+        removeItem: key => values.delete(String(key)),
+        clear: () => values.clear(),
+        key: index => Array.from(values.keys())[index] ?? null,
+        get length() { return values.size; }
+      }});
+      window.previewRoute = { hash: "" };
+      const update = (_, title, url) => {
+        window.previewRoute.hash = new URL(url, "https://preview.invalid/").hash;
+      };
+      history.replaceState = update;
+      history.pushState = update;
+    })();
+  </script>`;
+  return localState + html
+    .replaceAll("location.hash", "previewRoute.hash")
+    .replaceAll("new URL(rawUrl, location.origin)", 'new URL(rawUrl, "https://preview.invalid/")');
+}
+
 function Preview({ file, system }: { file: AssetFile; system?: Detail }) {
   const frame = useRef<HTMLIFrameElement>(null);
   const { tab = "home" } = useParams();
@@ -59,7 +86,7 @@ function Preview({ file, system }: { file: AssetFile; system?: Detail }) {
     fail(false);
     read(file)
       .then((s) => {
-        if (ok) set(s);
+        if (ok) set(workbenchPreview(file, s));
       })
       .catch(() => {
         if (ok) fail(true);

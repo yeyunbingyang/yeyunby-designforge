@@ -5,6 +5,7 @@ status: draft
 tags: [参数对比, 圆角, 搜索恢复, 单步演示]
 files:
   - {path: index.html, role: preview, language: zh}
+  - {path: cover.webp, role: cover, language: und}
 source:
   owner: DesignForge
   origin: docs/prototypes/interaction-workshop.html

@@ -21,7 +21,7 @@ ROLES = {
     "design_system": set(role for role, _ in PACKAGE.values()),
     "design_style": set(),
     "page_pattern": {"preview"},
-    "instance": {"preview"},
+    "instance": {"preview", "cover"},
     "interaction": {"guide"},
 }
 ATTRS = {"brand", "styleName", "aliases", "overview", "schemaVersion", "version"}

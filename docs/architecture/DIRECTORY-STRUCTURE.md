@@ -125,7 +125,7 @@ pages 只负责路由组合；features 承载业务界面和状态；components 
     ├── instances/<slug>/
     └── motion/<category>/<slug>/
 
-新独立资产使用 [asset.yaml 清单](resource-model-v2.md)，示例见[搜索恢复](../../content/interactions/search-recovery/asset.yaml)。旧模板继续从 catalog/page-patterns.json 登记。未知来源字段留空，待核验后再补。
+新独立资产使用 [asset.yaml 清单](resource-model-v2.md)，示例见[搜索恢复](../../content/interactions/search-recovery/asset.yaml)。旧模板继续从 catalog/workbench-instances.json 登记为演示实例。未知来源字段留空，待核验后再补。
 
 ## 5. 来源目录
 

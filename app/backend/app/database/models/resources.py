@@ -13,7 +13,17 @@ def now():
     return datetime.now(timezone.utc).isoformat()
 
 
+# 四个工作台迁移后沿用旧主键，确保历史链接、收藏和关联不变。
+_WORKBENCH_IDS = {
+    "instance:media-vault-workbench": "page_pattern:media-vault-workbench",
+    "instance:series-archive-console": "page_pattern:series-archive-console",
+    "instance:game-catalog-desk": "page_pattern:game-catalog-desk",
+    "instance:folio-download-console": "page_pattern:folio-download-console",
+}
+
+
 def stable_id(key: str) -> str:
+    key = _WORKBENCH_IDS.get(key, key)
     return str(uuid5(NAMESPACE_URL, "designforge/" + key))
 
 

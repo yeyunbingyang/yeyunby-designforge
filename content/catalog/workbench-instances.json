@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "resourceType": "instance",
+  "count": 4,
+  "note": "完整工作台归入演示实例。保留原始预览路径以兼容旧入口。",
+  "indexPath": "content/page-patterns/real-projects/index.html",
+  "items": [
+    {
+      "id": "instance:media-vault-workbench",
+      "slug": "media-vault-workbench",
+      "title": "CineVault Studio · 本地影视资产与采集工作台",
+      "category": "media-workbench",
+      "previewPath": "content/page-patterns/real-projects/media-vault-workbench.html",
+      "coverPath": "content/page-patterns/real-projects/media-vault-workbench.webp",
+      "features": [
+        "grouped-collapsible-sidebar",
+        "dashboard-metrics",
+        "reusable-creator-selector",
+        "automation-verification",
+        "dark-light-theme"
+      ]
+    },
+    {
+      "id": "instance:series-archive-console",
+      "slug": "series-archive-console",
+      "title": "AnimArchive · 番剧资料库与数据分析台",
+      "category": "analytics-archive",
+      "previewPath": "content/page-patterns/real-projects/series-archive-console.html",
+      "coverPath": "content/page-patterns/real-projects/series-archive-console.webp",
+      "features": [
+        "series-completeness-cards",
+        "collector-runs",
+        "title-localization",
+        "sqlite-schema-analytics",
+        "dark-light-theme"
+      ]
+    },
+    {
+      "id": "instance:game-catalog-desk",
+      "slug": "game-catalog-desk",
+      "title": "IndieAtlas Desk · 独立游戏资源库与 FTS5 检索台",
+      "category": "search-catalog",
+      "previewPath": "content/page-patterns/real-projects/game-catalog-desk.html",
+      "coverPath": "content/page-patterns/real-projects/game-catalog-desk.webp",
+      "features": [
+        "fts5-search-bar",
+        "platform-filter-chips",
+        "version-aggregation-cards",
+        "sticky-detail-drawer",
+        "dark-light-theme"
+      ]
+    },
+    {
+      "id": "instance:folio-download-console",
+      "slug": "folio-download-console",
+      "title": "FolioConsole · 画集与图册本地批量下载控制台",
+      "category": "download-console",
+      "previewPath": "content/page-patterns/real-projects/folio-download-console.html",
+      "coverPath": "content/page-patterns/real-projects/folio-download-console.webp",
+      "features": [
+        "batch-folder-status",
+        "checkpoint-resume",
+        "sse-progress-stream",
+        "native-dialog",
+        "dark-light-theme"
+      ]
+    }
+  ]
+}

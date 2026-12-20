@@ -71,6 +71,6 @@
 | 已有规范、译稿、样张和风格 | 相同品牌目录 workflow.yaml | 三份输入记录按 compare 初始化，未验证环节不填完成 |
 | docs/prototypes/interaction-workshop.html | content/instances/interaction-workshop/index.html | 字节相同，另建实例清单 |
 | 设计系统预览需求中的恢复流程 | content/interactions/search-recovery | 新编案例和关联，不当作品牌官方行为 |
-| 旧页面模板 | content/page-patterns/real-projects 原址 | 由 page-patterns.json 登记，无重复复制 |
+| 旧页面模板 | content/page-patterns/real-projects 原址 | 由 workbench-instances.json 登记为演示实例，无重复复制 |
 
 运行 [核对脚本](../../tools/verify_inventory.py)检查当前库、旧 Git 路径、静态相对资源、导入引用、批处理与 Manifest。切换旧入口仍需另行完成全功能验收。

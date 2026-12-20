@@ -20,7 +20,7 @@
 
 - content/design-systems 以实际目录为准，specification/DESIGN.md 是英文主稿，localized 保存翻译与旧版预览，previews 与 assets 可选。缺稿保留其他文件。docs/sources/research/getdesign-home/index.json 提供来源页和批次起始时间，不能当作最后核验时间。
 - 可选 style.yaml 同时生成 design_style 条目及描述关系。通过 brand、styleName、aliases、tags、summary、overview 检索。workflow.yaml 暴露工作步骤摘要，完整文件可按 ID 获取。导入不自动批准发布。
-- content/catalog/page-patterns.json 提供四个既有模板。其余 visual-styles、page-patterns、component-patterns、interactions、motion、instances 递归读取 asset.yaml。目录名是对应类型下唯一 slug。示例见[功能案例](../../content/interactions/search-recovery/asset.yaml)与[独立实例](../../content/instances/interaction-workshop/asset.yaml)。
+- content/catalog/page-patterns.json 保留单页入口。workbench-instances.json 将四项工作台登记为 instance，复用原始路径与历史资源 ID。其余 visual-styles、page-patterns、component-patterns、interactions、motion、instances 递归读取 asset.yaml。目录名是对应类型下唯一 slug。示例见[功能案例](../../content/interactions/search-recovery/asset.yaml)与[独立实例](../../content/instances/interaction-workshop/asset.yaml)。
 - 清单必填 title、category、files。每个文件使用当前目录内相对 path 和 role，可指定 language。可选 summary、tags、初始 status、source 和 relations。关系使用 `类型:slug`。来源 origin 可用不含账户、查询串和片段的 HTTP(S) URL 或项目内 docs/、content/ 相对路径。owner、license、collected_at、verified_at 未知时保留空值。
 - 具体类型是 design_system、design_style、page_pattern、component、interaction、motion、instance。新目录只需放入符合约定的文件并重扫。严禁在资源目录内放入密钥、未脱敏脚本、私人笔记或可访问外部的文件链接。
 

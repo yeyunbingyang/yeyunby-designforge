@@ -86,8 +86,8 @@
   "design_system:zapier",
   "instance:interaction-workshop",
   "interaction:search-recovery",
-  "page_pattern:folio-download-console",
-  "page_pattern:game-catalog-desk",
-  "page_pattern:media-vault-workbench",
-  "page_pattern:series-archive-console"
+  "instance:folio-download-console",
+  "instance:game-catalog-desk",
+  "instance:media-vault-workbench",
+  "instance:series-archive-console"
 ]

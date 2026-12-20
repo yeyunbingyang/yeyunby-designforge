@@ -341,20 +341,29 @@ def inventory(project=PROJECT):
             gaps,
         )
 
-    catalog = root / "catalog/page-patterns.json"
-    if catalog.exists():
+    for filename, kind in (
+        ("page-patterns.json", "page_pattern"),
+        ("workbench-instances.json", "instance"),
+    ):
+        catalog = root / "catalog" / filename
+        if not catalog.exists():
+            continue
         for page in load(root, catalog)["items"]:
             rel = Path(page["previewPath"]).relative_to(
                 "content/page-patterns/real-projects"
             )
+            assets = [Item(path=rel.as_posix(), role="preview", language="zh")]
+            if page.get("coverPath"):
+                cover = Path(page["coverPath"]).relative_to("content/page-patterns/real-projects")
+                assets.append(Item(path=cover.as_posix(), role="cover", language="und"))
             add(
-                "page_pattern",
+                kind,
                 page["slug"],
                 Manifest(
                     title=page["title"],
                     category=page["category"],
                     tags=page["features"],
-                    files=[Item(path=rel.as_posix(), role="preview", language="zh")],
+                    files=assets,
                 ),
                 root / "page-patterns/real-projects",
             )
